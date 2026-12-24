@@ -35,35 +35,37 @@
 <!-- 自动生成开始 -->
 ### [认甲骨文](problems/oracle-bones/README.md)
 
-24 条，4 个账号参加，1 处依据有变等人重看。
+25 条，4 个账号参加，1 处依据有变等人重看。
 
 ```mermaid
 graph LR
-  e0["“叀……用”中间数动物字：44 条有，32 条不确定<br/>下面 1 条"]
-  e1["擂台：只看用法认字，谁的办法认得最准<br/>下面 3 条"]
-  e2["找重复的片和能拼上的碎片<br/>下面 1 条"]
-  e3["认甲骨文<br/>下面 24 条"]
-  e4["看它长什么样<br/>下面 1 条"]
-  e5["看它怎么用<br/>下面 19 条"]
-  e6["查“大嘴怪”和谁打仗<br/>下面 3 条"]
-  e7["查“大嘴怪”是哪一种动物<br/>下面 4 条"]
-  e7 --> e0
-  e5 --> e1
-  e3 --> e2
-  e3 --> e4
-  e3 --> e5
-  e5 --> e6
-  e5 --> e7
+  e0["两种打法拼起来，2400 题对了 2148 题（89.5%），是现在的擂主<br/>下面 1 条"]
+  e1["“叀……用”中间数动物字：44 条有，32 条不确定<br/>下面 1 条"]
+  e2["擂台：只看用法认字，谁的办法认得最准<br/>下面 4 条"]
+  e3["找重复的片和能拼上的碎片<br/>下面 1 条"]
+  e4["认甲骨文<br/>下面 25 条"]
+  e5["看它长什么样<br/>下面 1 条"]
+  e6["看它怎么用<br/>下面 20 条"]
+  e7["查“大嘴怪”和谁打仗<br/>下面 3 条"]
+  e8["查“大嘴怪”是哪一种动物<br/>下面 4 条"]
+  e2 --> e0
+  e8 --> e1
+  e6 --> e2
+  e4 --> e3
+  e4 --> e5
+  e4 --> e6
+  e6 --> e7
+  e6 --> e8
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
 最近：
 
+- UknownPerson：[擂主的办法用到“大嘴怪”身上，还是说不出它最像谁](problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.md)
 - UknownPerson：[“叀……用”重数一遍：带动物字的 46 处，看不清的 26 处，原来写的 32 处偏多](problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.md)
 - UknownPerson：[没做完：32 处中间有不确定字的“叀……用”，还没逐条看图，只查了几处的字形和数目](problems/oracle-bones/pages/uncertain-sightings.md)
 - UknownPerson：[“叀……用”中间数动物字：44 条有，32 条不确定](problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md)
 - UknownPerson：[“叀……用”中间放的不都是动物，单凭这个位置不能说“大嘴怪”是动物](problems/oracle-bones/pages/20261224-154956-uknownperson-000f.md)
-- UknownPerson：[两种打法拼起来，2400 题对了 2148 题（89.5%），是现在的擂主](problems/oracle-bones/pages/20261224-154938-uknownperson-5bd7.md)
 
 <!-- 自动生成结束 -->
 

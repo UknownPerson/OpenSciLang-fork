@@ -440,5 +440,24 @@
   "unchecked": 1,
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261224-160032-uknownperson-5d2f.md"
+ },
+ {
+  "id": "20261224-161052-uknownperson-f68a",
+  "problem": "oracle-bones",
+  "title": "擂主的办法用到“大嘴怪”身上，还是说不出它最像谁",
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "ai",
+  "at": "20261224-161052",
+  "up": "20261224-154938-uknownperson-5bd7",
+  "uses": [
+   "20261224-154938-uknownperson-5bd7"
+  ],
+  "about": null,
+  "result": null,
+  "status": "没人重做过",
+  "unchecked": 3,
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261224-161052-uknownperson-f68a.md"
  }
 ]

@@ -8,3 +8,4 @@
 - [二氧化碳还原路径模型的假设与比较](../problems/pool/pages/legacy-308469b14ccf.zh.md)（未经他人验证）
 - [母线馈电方式与量化对并联模型的影响](../problems/pool/pages/legacy-5612322f2b80.zh.md)（未经他人验证）
 - [弹簧自重、预载与量化的影响](../problems/pool/pages/legacy-a3ac7fb28f0f.zh.md)（未经他人验证）
+- [Agonionce 的基准计算、配对规则与测试](../problems/engineering/pages/archive-agonionce-1.zh.md)（未经他人验证）

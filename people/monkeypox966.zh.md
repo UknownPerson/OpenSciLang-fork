@@ -60,4 +60,5 @@
 - [双指数模型的极限行为与单位变换](../problems/pool/pages/legacy-10c91ee38754.zh.md)（未经他人验证）
 - [伸缩指数模型的运动学公式与单位](../problems/pool/pages/legacy-371691a0ded6.zh.md)（未经他人验证）
 - [指数模型的视界、能量条件与描述长度](../problems/pool/pages/legacy-8f158ebb18fd.zh.md)（未经他人验证）
+- [Monkeypox966 的形式化模型、验证材料与测试（1/2）](../problems/engineering/pages/archive-monkeypox966-1.zh.md)（未经他人验证）
 - [Monkeypox966 的形式化模型、验证材料与测试（2/2）](../problems/engineering/pages/archive-monkeypox966-2.zh.md)（未经他人验证）

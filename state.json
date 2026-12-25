@@ -13203,5 +13203,30 @@
   "files": [],
   "leaning": 0,
   "path": "problems/pool/entries/pool-nonlinear.md"
+ },
+ {
+  "id": "engineering",
+  "problem": "engineering",
+  "title": "原项目的科学计算与工程复核",
+  "titles": {
+   "en": "Reproducing the original OpenSciLang software"
+  },
+  "by": "UknownPerson",
+  "ai": "GPT-6",
+  "decided": "human",
+  "at": "20261225-105835",
+  "up": null,
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [
+   "LICENSE.txt",
+   "history.tsv",
+   "source.json"
+  ],
+  "leaning": 0,
+  "path": "problems/engineering/entries/engineering.md"
  }
 ]

@@ -5,7 +5,7 @@
 
 **505 related records** including 6 in this topic and 499 from the verification pool.
 
-[All records](./pages/catalog/records.md) · [10,000 candidate papers](./pages/catalog/index.md) · [Blind reading](./READING.md)
+[All records](pages/catalog/records.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Replay claims and test mutations](../../docs/replay.md)
 
 ## Trial status
 
@@ -107,6 +107,12 @@ Maintainers moved some examples from [Ephemeral6/OpenSciLang](https://github.com
 - Verify an existing record independently or look for a counterexample to its conclusion.
 - Apply a method from one record to another paper. Investigate which errors it catches and misses.
 - Contribute a mathematical argument for a general claim. A formal proof is also welcome.
+
+## Reusable methods
+
+- Fractional bandwidth and band edges · ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab giant pulses may be swapped"](pages/crab-pulses-swapped-columns.md)
+- Compatibility of a rounded arithmetic mean · ["The average failure load of five specimens should be 1308.61 N, while the table gives 1228.79 N"](pages/five-specimen-average.md)
+- True skill statistic · [The counts in Figure 9 of a transit-detection paper give a TSS of 0.98, while the text reports 0.97](pages/transit-figure-9.md)
 
 ## Records submitted directly to this topic
 

@@ -56,6 +56,18 @@
 - [check.py](../files/crab-pulses-swapped-columns/check.py)，3 KB
 - [original.md](../files/crab-pulses-swapped-columns/original.md)，7 KB
 
+## 科学命题
+
+For the eight sampled rows of Table A2, reading the two MHz columns as bandwidth then centre frequency reproduces all eight printed ratios with both edges in band. The printed order passes both checks only for pulse 1804.
+
+[配套示例](../../../tools/examples/crab-pulses-swapped-columns/claim.json) · [复算指南](https://github.com/ai-native-research/OpenSciLang/blob/main/docs/replay.zh.md)
+
+用例 24 个，错误注入 3 项。仅检查给定用例，不改变验证状态。
+
+`python3 tools/hub.py replay crab-pulses-swapped-columns`
+
+待证明的命题 · Determine which column orders admit a simultaneous ratio and band-edge witness for each sampled row when all three printed quantities may vary within their rounding intervals.
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

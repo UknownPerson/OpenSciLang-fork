@@ -47,6 +47,18 @@
 - [figure9.json](../files/transit-figure-9/figure9.json)，106 字节
 - [original.md](../files/transit-figure-9/original.md)，7 KB
 
+## 科学命题
+
+The counts in Figure 9 give a true skill statistic (TSS) of 0.98 to two decimal places. The text after Eq. (12) reports 0.97.
+
+[配套示例](../../../tools/examples/transit-figure-9/claim.json) · [复算指南](https://github.com/ai-native-research/OpenSciLang/blob/main/docs/replay.zh.md)
+
+用例 9 个，错误注入 2 项。仅检查给定用例，不改变验证状态。
+
+`python3 tools/hub.py replay transit-figure-9`
+
+待证明的命题 · Determine whether the exact TSS of Figure 9 belongs to either display interval for 0.97.
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

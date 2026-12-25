@@ -49,6 +49,18 @@ Attachments are provided by participants and are not checked for security. Read 
 - [check.py](../files/five-specimen-average/check.py), 1 KB
 - [original.md](../files/five-specimen-average/original.md), 5 KB
 
+## Scientific claim
+
+The five printed failure loads average 1308.608 N. The reported mean of 1228.79 N is incompatible with equal weighting of all five specimens even allowing for display rounding.
+
+[Worked example](../../../tools/examples/five-specimen-average/claim.json) · [Replay guide](https://github.com/ai-native-research/OpenSciLang/blob/main/docs/replay.md)
+
+9 cases and 3 mutations. Replay checks only these cases and does not change verification status.
+
+`python3 tools/hub.py replay five-specimen-average`
+
+Proposed proof goal · Determine whether abs(s - n * m) ＜= n is necessary and sufficient for the possible equal-weight means to intersect the rounding interval of the reported mean.
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

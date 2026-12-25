@@ -5,7 +5,7 @@
 
 共 **505 条相关记录**，其中本课题 6 条，另有 499 条来自待验证题库。
 
-[查看全部记录](./pages/catalog/records.zh.md) · [候选论文库（10,000 篇）](./pages/catalog/index.zh.md) · [盲读与独立作答](./READING.zh.md)
+[查看全部记录](pages/catalog/records.zh.md) · [候选论文库（10,000 篇）](pages/catalog/index.zh.md) · [盲读与独立作答](READING.zh.md) · [命题复算与错误注入](../../docs/replay.zh.md)
 
 ## 试运行说明
 
@@ -107,6 +107,12 @@
 - 独立验证一条已有记录，或为其中的结论寻找反例。
 - 把一条记录中的方法用于另一篇论文，检查它能发现和漏掉哪些错误。
 - 为已有的通用命题补充数学论证，也可以提交形式化证明。
+
+## 可复用的计算方法
+
+- Fractional bandwidth and band edges · [蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换](pages/crab-pulses-swapped-columns.zh.md)
+- Compatibility of a rounded arithmetic mean · [五个试件的平均失效载荷应为 1308.61 N，表中为 1228.79 N](pages/five-specimen-average.zh.md)
+- True skill statistic · [凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97](pages/transit-figure-9.zh.md)
 
 ## 本课题直接提交的记录
 

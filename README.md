@@ -58,7 +58,7 @@ Start with a number, a formula or a quotation in a paper. Does the public eviden
 
 **505 related records** including 6 in this topic and 499 from the verification pool.
 
-[All records](problems/paper-check/pages/catalog/records.md) · [10,000 candidate papers](problems/paper-check/pages/catalog/index.md) · [Blind reading](problems/paper-check/READING.md)
+[All records](problems/paper-check/pages/catalog/records.md) · [10,000 candidate papers](problems/paper-check/pages/catalog/index.md) · [Blind reading](problems/paper-check/READING.md) · [Replay claims and test mutations](docs/replay.md)
 
 ### [Undeciphered oracle bone characters](problems/oracle-bones/README.md)
 

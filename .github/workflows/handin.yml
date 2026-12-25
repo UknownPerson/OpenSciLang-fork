@@ -1,10 +1,13 @@
-# 检查 PR，通过后自动合并。PR 有新评论时立即运行，另外每 15 分钟运行一次。
+# 检查 PR，通过后自动合并。PR 有新的推送（见 arrive.yml）或新评论时立即运行，另外每 15 分钟运行一次。
 # 此工作流有写权限，只能运行 main 上的程序，不得检出或运行 PR 中的代码。
-name: 自动检查
+name: Submission check
 
 on:
   issue_comment:
     types: [created]
+  workflow_run:
+    workflows: [Pull request received]
+    types: [completed]
   schedule:
     - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
@@ -32,7 +35,7 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-      - name: 检查 PR
+      - name: Check pull requests
         id: scan
         env:
           GH_TOKEN: ${{ github.token }}

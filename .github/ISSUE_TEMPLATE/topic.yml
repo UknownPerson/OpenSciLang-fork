@@ -1,21 +1,21 @@
-name: 提议新课题
-description: 提议一个新的研究课题。任何人都可以提议，提交后在 Issue 中讨论。
-title: "新课题："
+name: Propose a topic
+description: Propose a new research topic. Anyone may propose one, and it is then discussed in the issue.
+title: "New topic: "
 body:
   - type: textarea
     id: question
     attributes:
-      label: 研究问题
-      description: 说明要研究的问题，以及已知的研究进展。
+      label: Research question
+      description: Describe the question and the existing research.
     validations:
       required: true
   - type: textarea
     id: material
     attributes:
-      label: 公开资料
-      description: 选填。可用资料的链接和许可。
+      label: Public sources
+      description: Optional. Links to available material, and its licenses.
   - type: textarea
     id: judge
     attributes:
-      label: 判断标准
-      description: 选填。哪些证据支持或否定一个结论，哪些内容需要专家判断。
+      label: Criteria
+      description: Optional. Evidence that would support or refute a conclusion, and what must be judged by specialists.

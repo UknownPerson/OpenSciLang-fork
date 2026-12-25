@@ -1,29 +1,29 @@
-name: 提出问题
-description: 在已有课题下提出一个待研究的问题。
-title: "问题："
+name: Ask a question
+description: Propose a research question within an existing topic.
+title: "Question: "
 body:
   - type: markdown
     attributes:
-      value: 提交的内容将公开发布，采用 CC BY 4.0 许可。提交即同意在相关论文中[按贡献署名](https://github.com/ai-native-research/OpenSciLang/blob/main/RULES.md#署名与贡献)。
+      value: Submissions are published under the CC BY 4.0 license. Submitting means agreeing to be [credited in related papers](https://github.com/ai-native-research/OpenSciLang/blob/main/RULES.md#credit-and-contributions) according to your contribution. Any language is accepted.
   - type: input
     id: entry
     attributes:
-      label: 相关记录编号
-      description: 问题所属的课题或记录。从记录页面打开此表单时自动填写；手动填写时，使用页面“参与”一节中显示的编号。
-      placeholder: 例如 20261224-154808-uknownperson-31b0
+      label: Record ID
+      description: The topic or record that the question belongs to. It is filled in when you open this form from the page of a record. Otherwise, use the ID shown under “Participate” on that page.
+      placeholder: For example, 20261224-154808-uknownperson-31b0
     validations:
       required: true
   - type: input
     id: title
     attributes:
-      label: 问题
-      description: 用一句话说明要研究的内容。
+      label: Question
+      description: State the question in one sentence.
     validations:
       required: true
   - type: textarea
     id: detail
     attributes:
-      label: 问题说明
-      description: 说明问题的背景、已有的线索，以及怎样算解决。图片、CSV 等文件可以拖入文本框，将作为附件发布。
+      label: Details
+      description: Give the background, any existing leads, and what would count as a solution. Images, CSV files and other files can be dragged into the text box and are published as attachments.
     validations:
       required: true

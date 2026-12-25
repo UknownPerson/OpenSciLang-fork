@@ -5,7 +5,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
 from build import page, safe
-from lib import world
+from lib import language, tr, use, word, world
 
 REPO = os.environ.get("REPO", "")
 
@@ -57,5 +57,9 @@ def notify(added, number):
             n = origin(old) if old else None
             if n and n not in told and old.get("by") != x.get("by") and len(told) < 10:
                 told.add(n)
-                verb = f"有新的验证记录，结论为“{w.result(x)}”" if u == x.get("about") else "被新的记录引用"
-                say(n, f"记录「{safe(old.title)}」{verb}：[{safe(x.title)}]({url(x)})（#{number}）。\n\n当前状态：{w.status(u)}。")
+                use(language(old.title))  # 通知使用原记录的语言
+                said = u == x.get("about")
+                zh = f"有新的验证记录，结论为“{w.result(x)}”" if said else "被新的记录引用"
+                en = f"has been verified, with the conclusion “{word(w.result(x))}”" if said else "has been cited by a new record"
+                say(n, tr(f"记录「{safe(old.name())}」{zh}：[{safe(x.name())}]({url(x)})（#{number}）。\n\n当前状态：{w.status(u)}。",
+                          f"The record “{safe(old.name(), 240)}” {en}: [{safe(x.name(), 240)}]({url(x)}) (#{number}).\n\nCurrent status: {word(w.status(u))}."))

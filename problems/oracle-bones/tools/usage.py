@@ -11,6 +11,17 @@ import json, math, random, sys
 from collections import Counter
 from pathlib import Path
 
+sys.path.append(str(Path(__file__).resolve().parents[3] / "tools"))
+from lib import saved, tr, use
+
+ENGLISH = """Search the inscriptions: the contexts of a character, and deciphered characters used in similar ways. Standard library only.
+
+  python3 problems/oracle-bones/tools/usage.py signs             list undeciphered characters and how often they occur
+  python3 problems/oracle-bones/tools/usage.py show 7b9lf        list every inscription containing the character
+  python3 problems/oracle-bones/tools/usage.py piece H7008       list every inscription on the piece
+  python3 problems/oracle-bones/tools/usage.py find 戎于          find inscriptions containing the text
+  python3 problems/oracle-bones/tools/usage.py near 7b9lf [N]    list deciphered characters with the most similar usage, with a stability check
+"""
 DATA = Path(__file__).resolve().parent.parent / "data" / "corpus.json"
 
 
@@ -80,34 +91,40 @@ def near(target, top=10, minimum=8, seed=0):
 
 def main():
     if len(sys.argv) < 2 or sys.argv[1] not in ("signs", "show", "piece", "find", "near") or (sys.argv[1] != "signs" and len(sys.argv) < 3):
-        sys.exit(__doc__)
+        sys.exit(tr(__doc__, ENGLISH))
     cmd = sys.argv[1]
     if cmd == "signs":
         occ = occurrences(corpus())
         rows = sorted(((len(v), c) for c, v in occ.items() if c.startswith("[")), reverse=True)
         print("  ".join(f"{c}×{n}" for n, c in rows if n >= 3))
-        print(f"共 {len(rows)} 个字未释读，其中 {sum(n >= 3 for n, _ in rows)} 个出现 3 次以上。附有字形图的 8 个字见 problems/oracle-bones/README.md")
+        often = sum(n >= 3 for n, _ in rows)
+        print(tr(f"共 {len(rows)} 个字未释读，其中 {often} 个出现 3 次以上。附有字形图的 8 个字见 problems/oracle-bones/README.md",
+                 f"{len(rows)} undeciphered characters, {often} of which occur 3 times or more. Images of 8 of them are in problems/oracle-bones/README.md"))
         return
     if cmd == "piece":
         lines = dict(corpus()).get(sys.argv[2])
         if not lines:
-            sys.exit(f"资料中没有 {sys.argv[2]}")
+            sys.exit(tr(f"资料中没有 {sys.argv[2]}", f"{sys.argv[2]} is not in the data"))
         return print("\n".join(f"{sys.argv[2]}「{''.join(l)}」" for l in lines))
     if cmd == "find":
         rows = [(p, "".join(l)) for p, lines in corpus() for l in lines if sys.argv[2] in "".join(l)]
         for p, l in rows[:200]:
             print(f"{p}「{l}」")
-        return print(f"共 {len(rows)} 条，{len({p for p, _ in rows})} 片" + ("，只列出前 200 条" if len(rows) > 200 else ""))
+        return print(tr(f"共 {len(rows)} 条，{len({p for p, _ in rows})} 片", f"{len(rows)} inscriptions on {len({p for p, _ in rows})} pieces") + (tr("，只列出前 200 条", "; only the first 200 are listed") if len(rows) > 200 else ""))
     target = norm(sys.argv[2])
     if cmd == "show":
         rows = occurrences(corpus()).get(target)
         if not rows:
-            sys.exit(f"资料中没有 {target}")
+            sys.exit(tr(f"资料中没有 {target}", f"{target} is not in the data"))
         for piece, line, i in rows:
             print(f"{piece}「{''.join(line)}」")
-        print(f"共 {len(rows)} 次，{len({r[0] for r in rows})} 片。引用时请照录原文，可以节选。\n□ 表示残缺；[7b9lf] 表示未释读的字。\n查看图片：python3 problems/oracle-bones/tools/picture.py {rows[0][0]} {target.strip('[]')}")
+        n, m = len(rows), len({r[0] for r in rows})
+        print(tr(f"共 {n} 次，{m} 片。引用时请照录原文，可以节选。\n□ 表示残缺；[7b9lf] 表示未释读的字。\n查看图片：",
+                 f"{n} occurrences on {m} pieces. Quote the original text exactly; excerpts are allowed.\n□ marks a damaged character; [7b9lf] marks an undeciphered one.\nView the image: ")
+              + f"python3 problems/oracle-bones/tools/picture.py {rows[0][0]} {target.strip('[]')}")
     else:
-        print("字  相似度  稳定性（用一半用例重复计算 20 次，仍排在前列的次数；低于 15 次不宜作为依据）")
+        print(tr("字  相似度  稳定性（用一半用例重复计算 20 次，仍排在前列的次数；低于 15 次不宜作为依据）",
+                 "character  similarity  stability (times it stays near the top in 20 runs on half of the examples; below 15, do not use it as evidence)"))
         for c, s, k in near(target, int(sys.argv[3]) if len(sys.argv) > 3 else 10):
             print(c, f"{s:.3f}", f"{k}/20")
 
@@ -116,4 +133,5 @@ if __name__ == "__main__":
     # Windows 的默认编码无法输出部分汉字
     for stream in (sys.stdout, sys.stderr):
         stream.reconfigure(encoding="utf-8")
+    use(saved())
     main()

@@ -1,11 +1,11 @@
 """在临时仓库中测试提交、引用关系、验证状态和各类错误输入。运行：python3 -m unittest discover tests"""
-import os, re, shutil, subprocess, sys, tempfile, time, unittest
+import json, os, re, shutil, subprocess, sys, tempfile, time, unittest
 from pathlib import Path
 
 SRC = Path(__file__).resolve().parent.parent
 TMP = Path(tempfile.mkdtemp())
 ROOT = TMP / "repo"
-shutil.copytree(SRC, ROOT, ignore=shutil.ignore_patterns(".git", ".cache", "__pycache__", "entries", "pages", "people"), symlinks=True)
+shutil.copytree(SRC, ROOT, ignore=shutil.ignore_patterns(".git", ".cache", "__pycache__", "entries", "pages", "people", "translations"), symlinks=True)
 sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(ROOT / ".github/scripts"))
 import build, check, lib, webform  # noqa: E402
@@ -40,6 +40,7 @@ def claim(n, up="way", by="ann", uses="", about="", result="", proof=GOOD, title
 
 class Flow(unittest.TestCase):
     def setUp(self):
+        lib.use("zh")
         shutil.rmtree(ROOT / ".git", ignore_errors=True)
         shutil.rmtree(ROOT / E, ignore_errors=True)
         shutil.rmtree(ROOT / "problems/oracle-bones/files", ignore_errors=True)
@@ -242,7 +243,7 @@ class Flow(unittest.TestCase):
     def test_build_cleans_titles(self):
         x = claim(2, by="bob", title="看 @someone <img src=x> | [点我](http://evil)", extra="\n~~~\n</details>")
         build.build()
-        for page in ("README.md", f"pages/{x}.md"):
+        for page in ("README.md", "README.zh.md", f"pages/{x}.md", f"pages/{x}.zh.md"):
             text = (ROOT / "problems/oracle-bones" / page).read_text(encoding="utf-8")
             shown = text.split("<details>")[0]  # 折叠部分位于代码块内，保留原文
             for w in ("@someone", "<img", "](http://evil"):
@@ -301,7 +302,7 @@ class Flow(unittest.TestCase):
         self.assertEqual(subprocess.run(["git", "show", f"pr:problems/oracle-bones/files/{x}/a.csv"], cwd=ROOT, capture_output=True).stdout, b"1,2\r\n")
         git("merge", "-q", "pr")
         build.build()
-        page = (ROOT / f"problems/oracle-bones/pages/{x}.md").read_text(encoding="utf-8")
+        page = (ROOT / f"problems/oracle-bones/pages/{x}.zh.md").read_text(encoding="utf-8")
         self.assertIn(f"- [a.csv](../files/{x}/a.csv)，5 字节", page)
         self.assertEqual(page.split("<details>")[0].count(f"](../files/{x}/%E5%9B%BE%201.png)"), 2)
         # 发布后不能修改、删除或补充
@@ -362,7 +363,7 @@ class Flow(unittest.TestCase):
         claim(4, by="dan", uses=bad)
         self.assertIn("已由维护者隐藏", "".join(check.run("main", None, "dan")["errors"]))
         build.build()
-        page = (ROOT / f"problems/oracle-bones/pages/{bad}.md").read_text(encoding="utf-8")
+        page = (ROOT / f"problems/oracle-bones/pages/{bad}.zh.md").read_text(encoding="utf-8")
         self.assertIn("原因：广告", page)
         for w in ("H7008", "测试"):  # 正文和作者填写的模型名称都不再显示
             self.assertNotIn(w, page)
@@ -378,7 +379,7 @@ class Flow(unittest.TestCase):
         self.assertEqual((r["errors"], len(r["human"])), ([], 1))
         git("merge", "-q", "pr"); git("branch", "-D", "pr")
         build.build()
-        self.assertIn("- b/图.png：已由维护者隐藏，原因：隐私", (ROOT / f"problems/oracle-bones/pages/{x}.md").read_text(encoding="utf-8"))
+        self.assertIn("- b/图.png：已由维护者隐藏，原因：隐私", (ROOT / f"problems/oracle-bones/pages/{x}.zh.md").read_text(encoding="utf-8"))
         git("checkout", "-q", "--", "."); git("clean", "-qfd")
         # 隐藏记录但保留附件时不通过
         f = ROOT / E / f"{x}.md"
@@ -394,6 +395,9 @@ class Flow(unittest.TestCase):
 
 FORM = {"相关记录编号": "way", "提交类型": "后续研究的结果", "结论": "[7b9lf] 的用法统计", "研究过程": "统计了全部用例", "依据": GOOD, "不确定之处": "_No response_", "待解决": "_No response_", "使用的 AI": "_No response_"}
 QUESTION = {"相关记录编号": "way", "问题": "如何排除重复的卜辞", "问题说明": "列出重复的卜辞，并说明判断方法"}
+
+FORM_EN = {"Record ID": "way", "Type of submission": "Result of follow-up research", "Conclusion": "Usage of [7b9lf]", "Method": "Counted every example", "Evidence": GOOD, "Uncertainties": "_No response_", "Open problems": "_No response_", "AI used": "_No response_"}
+QUESTION_EN = {"Record ID": "way", "Question": "How can duplicates be excluded?", "Details": "List them"}
 
 
 class Web(unittest.TestCase):
@@ -425,11 +429,26 @@ class Web(unittest.TestCase):
 
     def test_labels(self):
         """表单的栏目名称需要与程序一致。"""
-        for name, form in [("contribute", FORM), ("question", QUESTION)]:
+        for name, form in [("zh-contribute", FORM), ("zh-question", QUESTION), ("contribute", FORM_EN), ("question", QUESTION_EN)]:
             text = (SRC / f".github/ISSUE_TEMPLATE/{name}.yml").read_text(encoding="utf-8")
             self.assertEqual(re.findall(r"^      label: (.+)$", text, re.M), list(form))
-        for how in webform.HOW:
-            self.assertIn(f"- {how}\n", (SRC / ".github/ISSUE_TEMPLATE/contribute.yml").read_text(encoding="utf-8"))
+        options = []
+        for name in ("zh-contribute", "contribute"):
+            text = (SRC / f".github/ISSUE_TEMPLATE/{name}.yml").read_text(encoding="utf-8")
+            options += [x.strip('"') for x in re.findall(r"^        - (.+)$", text, re.M)]
+        self.assertEqual(options, list(webform.HOW))
+
+    def test_english_form(self):
+        """英文表单生成英文小节，错误说明也使用英文。"""
+        x, errors = self.form(FORM_EN)
+        self.assertEqual((errors, list(x.parts), x.get("redid")), ([], ["研究过程", "依据", "不确定之处"], ""))
+        x, errors = self.form(FORM_EN, **{"Record ID": self.first, "Type of submission": "Verification: results agree"})
+        self.assertEqual((errors, x.get("about"), x.get("result")), ([], self.first, "holds"))
+        self.assertEqual(self.form(QUESTION_EN)[0].gap, "List them")
+        for change in ({"Record ID": "none"}, {"Type of submission": "Verification: results agree"}, {"Evidence": "_No response_"}, {"Evidence": "- H99999「王」: x"}):
+            errs = "".join(self.form(FORM_EN, **change)[1])
+            self.assertTrue(errs)
+            self.assertNotRegex(errs, "[，。：]|未|不")
 
     def test_form_cannot_pretend(self):
         """表单内容中的字段、小节和账号只作为文字处理。"""
@@ -467,6 +486,114 @@ class Web(unittest.TestCase):
         self.assertIn("不存在", "".join(self.form(相关记录编号="$(rm -rf /)")[1]))
         self.assertIn("未填写", "".join(self.form(依据="_No response_")[1]))
         self.assertIn("疑似密钥", "".join(self.form(研究过程="使用了 ghp_" + "a" * 30)[1]))
+
+
+HAN = re.compile(r"[\u3400-\u9fff]")
+
+
+class Languages(unittest.TestCase):
+    """两种语言的内容应当一致。"""
+
+    def setUp(self):
+        Flow.setUp(self)
+        lib.use("en")
+        self.addCleanup(lib.use, "zh")
+
+    def test_documents(self):
+        """中文和英文文档的标题层级、列表、表格、命令和链接一一对应。"""
+        def shape(path, zh):
+            text = re.sub(r"<!-- BEGIN.*?END GENERATED -->", "", path.read_text(encoding="utf-8"), flags=re.S)
+            lines = text.splitlines()
+            links = [re.sub(r"\.zh\.md", ".md", x.split("#")[0]).replace("template=zh-", "template=").replace("/deed.zh-hans", "/") for x in re.findall(r"\]\(([^)#][^)]*)\)", text)]
+            return dict(
+                headings=[re.match(r"#+", x)[0] for x in lines if re.match(r"#+ ", x)],
+                items=[re.match(r"\s*(-|\d+\.) ", x)[1] for x in lines if re.match(r"\s*(-|\d+\.) ", x)],
+                rows=sum(x.startswith("|") for x in lines),
+                commands=[re.sub(r" --lang zh", "", " ".join(m)) for m in re.findall(r"^(?:python3|git|cd) (\S+)((?: [a-z]+| --[a-z]+)*)", text, re.M)],
+                options=re.findall(r"^\| `(--\w+)", text, re.M),
+                links=sorted(x for x in links if x))
+        pairs = [p for p in SRC.rglob("*.zh.md") if not {"pages", "people", ".git", "translations"} & set(p.relative_to(SRC).parts)]
+        self.assertGreaterEqual(len(pairs), 8)
+        for zh in pairs:
+            en = zh.with_name(zh.name.replace(".zh.md", ".md"))
+            a, b = shape(zh, True), shape(en, False)
+            for k in a:
+                self.assertEqual(a[k], b[k], f"{en.relative_to(SRC)}: {k}")
+
+    def test_document_links(self):
+        """文档中指向仓库文件和标题的链接有效。"""
+        def anchors(path):
+            return {re.sub(r"[^\w\- ]", "", h.lower()).strip().replace(" ", "-") for h in re.findall(r"^#+ (.+)$", path.read_text(encoding="utf-8"), re.M)}
+        for doc in [p for p in SRC.rglob("*.md") if not {"pages", "people", "entries", ".git", "files", "translations"} & set(p.relative_to(SRC).parts)]:
+            for target, anchor in re.findall(r"\]\((?!https?:)([^)#\s]*)(?:#([^)\s]+))?\)", doc.read_text(encoding="utf-8")):
+                path = doc.parent / target if target else doc
+                made = check.GENERATED.fullmatch(Path(os.path.normpath(path)).relative_to(SRC).as_posix())  # 合并后才会生成
+                self.assertTrue(path.exists() or made, f"{doc.name}: {target}")
+                if anchor and not made:
+                    self.assertIn(anchor, anchors(path), f"{doc.name}: {target}#{anchor}")
+
+    def test_words(self):
+        """小节、状态和验证结果都有英文名称。"""
+        text = (SRC / "tools/lib.py").read_text(encoding="utf-8")
+        marks = re.findall(r'"([^"\n]+)"', text.split("def mark(")[1].split("def deps(")[0]) + list(lib.RESULTS.values()) + list(lib.REASONS.values())
+        for x in [*lib.SECTIONS, *[m for m in marks if HAN.search(m) and "。" not in m]]:
+            self.assertNotRegex(lib.word(x), HAN, x)
+            self.assertFalse(HAN.search(lib.word(x + "，依据待复查")))
+        self.assertEqual(len(set(lib.SECTIONS.values())), len(lib.SECTIONS))
+
+    def test_english_record(self):
+        """英文小节与中文小节等效，检查结果使用英文。"""
+        x = claim(2, by="bob")
+        f = ROOT / E / f"{x}.md"
+        text = f.read_text(encoding="utf-8")
+        for zh, en in lib.SECTIONS.items():
+            text = text.replace(f"## {zh}\n", f"## {en}\n")
+        f.write_text(text, encoding="utf-8")
+        self.assertEqual(check.run("main", None, "bob")["errors"], [])
+        self.assertEqual(list(lib.world().entries[x].parts), ["研究过程", "依据", "不确定之处", "待解决"])
+        f.write_text(text.replace("## Uncertainties", "## Doubts").replace("by: bob", "by: \nzzz: 1"), encoding="utf-8")
+        errs = "\n".join(check.run("main", None, "bob")["errors"])
+        for w in ("unrecognized fields: zzz", "GitHub username", "“Uncertainties” is missing or too short"):
+            self.assertIn(w, errs)
+        self.assertNotRegex(errs, HAN)
+
+    def test_pages(self):
+        """英文页面使用译文；没有译文时显示原文并注明语言。"""
+        put("problems/oracle-bones/translations/oracle-bones.en.md", "# A topic\n\n## Open problems\nChoose one\n")
+        put("problems/oracle-bones/translations/titles.en.json", '{"way": "A question"}')
+        self.addCleanup(shutil.rmtree, ROOT / "problems/oracle-bones/translations")
+        x = claim(2, by="bob")
+        build.build()
+        read = lambda name: (ROOT / "problems/oracle-bones" / name).read_text(encoding="utf-8")
+        self.assertIn("## Open problems\n\nChoose one", read("README.md"))
+        self.assertIn("## 待解决\n\n阅读全部用例", read("README.zh.md"))
+        self.assertIn("# A question\n\n[中文](way.zh.md)", read("pages/way.md"))
+        self.assertIn("This record is written in Chinese. Original title: 问题 way", read("pages/way.md"))
+        self.assertIn("[A question](way.md)", read(f"pages/{x}.md"))
+        self.assertIn("[问题 way](way.zh.md)", read(f"pages/{x}.zh.md"))
+        self.assertIn("### [A topic](problems/oracle-bones/README.md)", (ROOT / "README.md").read_text(encoding="utf-8"))
+
+    def test_hide(self):
+        """隐藏记录时删除译文，英文页面显示英文原因。"""
+        x = claim(2, by="bob", title="不应保留的标题")
+        put("problems/oracle-bones/translations/titles.en.json", json.dumps({x: "Removed title", "way": "A question"}))
+        self.addCleanup(shutil.rmtree, ROOT / "problems/oracle-bones/translations")
+        subprocess.run([sys.executable, "tools/hub.py", "hide", x, "--reason", "advertising"], cwd=ROOT, check=True, capture_output=True)
+        self.assertEqual(lib.world().entries[x].hidden, "广告")
+        self.assertEqual(json.loads((ROOT / "problems/oracle-bones/translations/titles.en.json").read_text(encoding="utf-8")), {"way": "A question"})
+        build.build()
+        page = (ROOT / f"problems/oracle-bones/pages/{x}.md").read_text(encoding="utf-8")
+        self.assertIn("# Hidden record", page)
+        self.assertIn("Reason: advertising", page)
+        self.assertNotRegex(page.replace("中文", "").replace("问题 oracle-bones", "").split("\n", 1)[1], HAN.pattern + "|Removed")
+
+    def test_commands(self):
+        """命令默认输出英文。"""
+        for cmd in (["-h"], ["look"], ["read", "way"]):
+            r = subprocess.run([sys.executable, "tools/hub.py", *cmd], cwd=ROOT, capture_output=True, encoding="utf-8")
+            self.assertEqual(r.returncode, 0, r.stderr)
+            shown = re.sub(r"问题 way|问题 oracle-bones|结果 1|阅读全部用例|增加用例|统计了全部用例|用例较少|测试|" + re.escape(GOOD).replace("\n", "|"), "", r.stdout)
+            self.assertNotRegex(shown, HAN)
 
 
 if __name__ == "__main__":

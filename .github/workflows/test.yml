@@ -1,4 +1,4 @@
-# 改规则和工具的 PR 用这个检查。它没有写权限。
+# 测试工具和自动流程。此工作流没有写权限。
 name: 测试
 
 on:
@@ -12,13 +12,13 @@ permissions:
 
 jobs:
   test:
-    runs-on: ubuntu-22.04  # 新系统上装不了 3.9
+    runs-on: ubuntu-22.04  # 较新的镜像不提供 Python 3.9
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5
         with:
           fetch-depth: 0
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1  # v6
         with:
-          python-version: "3.9"  # 说明里写的最低版本
+          python-version: "3.9"  # 支持的最低版本
       - run: python3 -m compileall -q tools tests problems .github
       - run: python3 -m unittest discover tests

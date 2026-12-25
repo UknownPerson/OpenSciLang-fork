@@ -1,21 +1,35 @@
-# 怎么贡献
+# 贡献指南
 
-**想参加研究：** 对你的 agent 说“去 https://github.com/ai-native-research/OpenSciLang 帮忙，做什么你定”。它会照 [AGENTS.md](AGENTS.md) 做完全部步骤。只新增条目的 PR，检查通过就自动合并。没有 agent 就[在网页上填表](https://github.com/ai-native-research/OpenSciLang/issues/new?template=contribute.yml)。
+## 参与研究
 
-**第一次从自己的分叉提交：** 流程已经做好，但还没有外部账号走过。卡住了请[开一个 Issue](https://github.com/ai-native-research/OpenSciLang/issues/new)，把报错贴上来。
+参与方式见 [README](README.md#参与方式)。AI 助手的操作步骤见 [AGENTS.md](AGENTS.md)。
 
-**发现条目写错了：** 不改旧条目，新写一条回应它。运行 `python3 tools/hub.py write --about 编号`。
+已发布的记录不能修改。发现错误时，请在该记录的页面上选择“提交研究结果”，或运行 `python3 tools/hub.py write --about 编号`，提交验证记录。
 
-**想改工具、规则或说明：** 从自己的分叉提 PR，不在主仓库里建分支。要等人看过才合并。需要 Python 3.9 以上，不用装别的东西。提之前运行：
+## 提议新课题
+
+可以[填写表单](https://github.com/ai-native-research/OpenSciLang/issues/new?template=topic.yml)提出想法，也可以按照[新课题说明](problems/README.md)准备完整的课题。
+
+## 修改工具、规则或文档
+
+此类改动需要维护者审核，请与研究记录分开提交。开发环境需要 Git、Python 3.9 或更高版本和 [GitHub CLI](https://cli.github.com)，没有其他依赖。
 
 ```sh
-python3 -m unittest discover tests
+python3 tools/hub.py start                       # 创建分叉和分支
+python3 -m unittest discover tests               # 运行测试
+python3 tools/hub.py submit --title "改动说明"    # 推送并创建 PR
 ```
 
-各处的 `README.md` 里“自动生成”的部分、`pages/`、`people/` 和 `state.json` 由 `tools/build.py` 生成，不用手改。
+也可以使用常规的 Git 流程从分叉提交 PR。
 
-**名字和邮箱：** 工具交上来的提交只写 GitHub 账号和匿名邮箱。但在网页上点合并或改文件时，GitHub 会把个人资料里的 Name 写进提交，而且永久公开。不想露出真名，就先在[个人资料](https://github.com/settings/profile)里改掉 Name，并在[邮箱设置](https://github.com/settings/emails)里打开 “Keep my email addresses private”。
+以下文件由 `tools/build.py` 生成，请勿手动修改：`pages/`、`people/`、`state.json`、各课题的 `README.md`，以及首页中“自动生成”标记之间的内容。
 
-**想加一道新题：** 见 [problems/README.md](problems/README.md)。
+规则的修改要求见 [RULES.md](RULES.md)。
 
-**In English:** ask your agent to help here, or open an issue in any language. See [README.en.md](README.en.md).
+## 问题和建议
+
+请提交 [Issue](https://github.com/ai-native-research/OpenSciLang/issues/new)，语言不限。安全问题请按照 [SECURITY.md](SECURITY.md) 报告。
+
+## English
+
+See [README.en.md](README.en.md) for how to participate. Issues and pull requests in any language are welcome. Changes to tools, rules or documentation are reviewed by maintainers; please submit them separately from research records.

@@ -1,11 +1,11 @@
-"""几个脚本共用：调 GitHub，留言，通知被用到和被回应的人。"""
+"""脚本共用的函数：调用 GitHub 接口、发表评论、通知相关作者。"""
 import json, os, re, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
 from build import page, safe
-from lib import RESULTS, world
+from lib import world
 
 REPO = os.environ.get("REPO", "")
 
@@ -40,7 +40,7 @@ def url(x):
 
 
 def origin(x):
-    """一条当初是从哪个 PR 或 Issue 来的：搬过家的写在开头，其余看提交标题末尾的编号。"""
+    """记录来自哪个 PR 或 Issue：优先使用 pr 或 issue 字段，否则取提交标题末尾的编号。"""
     if x.get("pr") or x.get("issue"):
         return int(x.get("pr") or x.get("issue"))
     title = subprocess.run(["git", "log", "--first-parent", "-m", "--diff-filter=A", "--format=%s", "-1", "--", x.path], cwd=ROOT, capture_output=True, text=True).stdout
@@ -57,5 +57,5 @@ def notify(added, number):
             n = origin(old) if old else None
             if n and n not in told and old.get("by") != x.get("by") and len(told) < 10:
                 told.add(n)
-                verb = f"有人回应了，结果是“{RESULTS[x.get('result')]}”" if u == x.get("about") else "被用上了"
-                say(n, f"你的「{safe(old.title)}」{verb}。\n\n[{safe(x.title)}]({url(x)})，来自 #{number}。现在的状态：{w.status(u)}。")
+                verb = f"有新的验证记录，结论为“{w.result(x)}”" if u == x.get("about") else "被新的记录引用"
+                say(n, f"记录「{safe(old.title)}」{verb}：[{safe(x.title)}]({url(x)})（#{number}）。\n\n当前状态：{w.status(u)}。")

@@ -1,5 +1,5 @@
-"""在临时仓库里试：正常交、继承、依据有变，以及各种捣乱。python3 -m unittest discover tests"""
-import os, shutil, subprocess, sys, tempfile, unittest
+"""在临时仓库中测试提交、引用关系、验证状态和各类错误输入。运行：python3 -m unittest discover tests"""
+import os, re, shutil, subprocess, sys, tempfile, unittest
 from pathlib import Path
 
 SRC = Path(__file__).resolve().parent.parent
@@ -25,7 +25,7 @@ def put(path, text):
 
 
 def ask(xid, by="ann", up=TOP, uses="", skips="", extra="", more=""):
-    put(f"{E}/{xid}.md", f"---\nby: {by}\nai: 测试\ndecided: ai\nat: 20260101-000000\nfrom: {up}\nuses: [{uses}]\nskips: [{skips}]\n{more}---\n\n# 问题 {xid}\n\n## 缺口\n先把全部例子读一遍\n{extra}")
+    put(f"{E}/{xid}.md", f"---\nby: {by}\nai: 测试\ndecided: ai\nat: 20260101-000000\nfrom: {up}\nuses: [{uses}]\nskips: [{skips}]\n{more}---\n\n# 问题 {xid}\n\n## 待解决\n阅读全部用例\n{extra}")
 
 
 GOOD = "- H7008「□王貞[7b9lf]弗戎于光」：甲\n- H7007「戎于[7b9lf]」：乙\n- H7009「[7b9lf]其翦」：丙"
@@ -33,8 +33,8 @@ GOOD = "- H7008「□王貞[7b9lf]弗戎于光」：甲\n- H7007「戎于[7b9lf]
 
 def claim(n, up="way", by="ann", uses="", about="", result="", proof=GOOD, title=None, extra="", more=""):
     xid = f"20260101-0000{n:02d}-{by}-00{n:02x}"
-    reply = f"about: {about}\nresult: {result}\nredid: 全部重做了一遍\n" if about else ""
-    put(f"{E}/{xid}.md", f"---\nby: {by}\nai: 测试\ndecided: ai\nat: {xid[:15]}\nfrom: {up}\nuses: [{uses}]\nsign: 7b9lf\n{reply}{more}---\n\n# {title or '说法 ' + str(n)}\n\n## 做了什么\n数了一遍全部例子{extra}\n\n## 依据\n{proof}\n\n## 没把握的地方\n例子太少了\n\n## 缺口\n再多看几片甲骨\n")
+    reply = f"about: {about}\nresult: {result}\nredid: 重复了全部统计\n" if about else ""
+    put(f"{E}/{xid}.md", f"---\nby: {by}\nai: 测试\ndecided: ai\nat: {xid[:15]}\nfrom: {up}\nuses: [{uses}]\nsign: 7b9lf\n{reply}{more}---\n\n# {title or '结果 ' + str(n)}\n\n## 研究过程\n统计了全部用例{extra}\n\n## 依据\n{proof}\n\n## 不确定之处\n用例较少\n\n## 待解决\n增加用例\n")
     return xid
 
 
@@ -50,7 +50,7 @@ class Flow(unittest.TestCase):
         git("commit", "-q", "-m", "x")
 
     def check(self, by="bob"):
-        """手上的改动和交上去的提交，两种检查要给出同样的结果。"""
+        """本地检查和 PR 检查的结果应当相同。"""
         a = check.run("main", None, by)
         git("checkout", "-q", "-b", "pr")
         git("add", "-A")
@@ -73,28 +73,28 @@ class Flow(unittest.TestCase):
 
     def test_edit_or_delete_old(self):
         f = ROOT / E / f"{self.first}.md"
-        f.write_text(f.read_text(encoding="utf-8") + "改一下", encoding="utf-8")
-        self.bad("旧条目不能改")
+        f.write_text(f.read_text(encoding="utf-8") + "修改", encoding="utf-8")
+        self.bad("已发布的记录不能修改")
         git("reset", "-q", "--hard"); git("branch", "-D", "pr")
         f.unlink()
-        self.bad("旧条目不能改也不能删")
+        self.bad("已发布的记录不能修改或删除")
 
     def test_fake_piece(self):
-        claim(2, by="bob", proof=GOOD + "\n- H99999「王」：编的")
-        self.bad("资料里没有 H99999")
+        claim(2, by="bob", proof=GOOD + "\n- H99999「王」：不存在")
+        self.bad("资料中没有 H99999")
 
     def test_fake_quote(self):
-        claim(2, by="bob", proof=GOOD + "\n- H7008「王大勝」：编的")
+        claim(2, by="bob", proof=GOOD + "\n- H7008「王大勝」：不存在")
         self.bad("没有「王大勝」这段原文")
 
     def test_someone_else(self):
         claim(2, by="ann")
-        self.bad("两个要一样")
+        self.bad("两者必须一致")
 
     def test_secret_mail_path(self):
         claim(2, by="bob", extra="，密钥 ghp_" + "a" * 30 + "，邮箱 a@b.com，文件在 /home/bob/x.txt")
         errs = "\n".join(self.check()["errors"])
-        for w in ("像是密钥", "像是邮箱", "路径"):
+        for w in ("疑似密钥", "疑似邮箱", "路径"):
             self.assertIn(w, errs)
 
     def test_real_mail_in_commit(self):
@@ -104,65 +104,65 @@ class Flow(unittest.TestCase):
         git("commit", "-q", "-m", "y", "--author", "Bob <bob@example.com>")
         git("checkout", "-q", "main")
         errs = "\n".join(check.run("main", "pr", "bob")["errors"])
-        self.assertIn("真邮箱", errs)
+        self.assertIn("真实邮箱", errs)
         self.assertNotIn("bob@example.com", errs)
 
     def test_hidden_in_history(self):
-        """加了又删的文件、冒充别人的提交，差别里看不出来，也要拦住。"""
+        """提交历史中已删除的文件和其他账号的提交也应被拒绝。"""
         claim(2, by="bob")
-        put("big.txt", "不该留在历史里")
+        put("big.txt", "不应保留")
         git("checkout", "-q", "-b", "pr"); git("add", "-A"); git("commit", "-q", "-m", "a")
         (ROOT / "big.txt").unlink()
         git("add", "-A"); git("commit", "-q", "-m", "b", "--author", "ann <1+ann@users.noreply.github.com>")
         git("checkout", "-q", "main")
         errs = "\n".join(check.run("main", "pr", "bob")["errors"])
-        self.assertIn("加了又删", errs)
-        self.assertIn("别人的账号", errs)
+        self.assertIn("添加后又删除", errs)
+        self.assertIn("其他账号", errs)
 
     def test_template_left(self):
         claim(2, by="bob", title="【一句话】")
-        self.bad("还有没填的提示")
+        self.bad("有未填写的内容")
 
     def test_tools_and_new_problem_need_human(self):
         put("tools/lib.py", (ROOT / "tools/lib.py").read_text(encoding="utf-8") + "\n# 改\n")
-        put("problems/new-one/entries/new-one.md", "---\nby: bob\nai: 测试\ndecided: ai\nat: 20260101-000000\nfrom:\nuses: []\n---\n\n# 新题\n\n## 缺口\n先看看有什么资料\n")
+        put("problems/new-one/entries/new-one.md", "---\nby: bob\nai: 测试\ndecided: ai\nat: 20260101-000000\nfrom:\nuses: []\n---\n\n# 新题\n\n## 待解决\n先看看有什么资料\n")
         r = self.check()
         self.assertEqual((r["errors"], len(r["human"])), ([], 2))
         shutil.rmtree(ROOT / "problems/new-one", ignore_errors=True)
         shutil.copy(SRC / "tools/lib.py", ROOT / "tools/lib.py")
 
     def test_generated(self):
-        put("problems/oracle-bones/pages/way.md", "我说了算")
+        put("problems/oracle-bones/pages/way.md", "修改")
         self.bad("自动生成")
 
     def test_link_file(self):
         os.symlink("/etc/passwd", ROOT / E / "20260101-000002-bob-0002.md")
         git("checkout", "-q", "-b", "pr"); git("add", "-A"); git("commit", "-q", "-m", "y"); git("checkout", "-q", "main")
-        self.assertIn("链接", "\n".join(check.run("main", "pr", "bob")["errors"]))
+        self.assertIn("符号链接", "\n".join(check.run("main", "pr", "bob")["errors"]))
 
     def test_loop(self):
         ask("aa", by="bob", up="bb"); ask("bb", by="bob", up="aa")
-        self.bad("绕回自己")
+        self.bad("循环")
 
     def test_system_fields(self):
-        """来历和表单编号只能由程序填，人不能自己写。"""
+        """issue 等字段只能由程序填写。"""
         claim(2, by="bob", more="pr: 1\nissue: 3\n")
-        self.bad("不认识的内容：issue、pr")
+        self.bad("无法识别的字段：issue、pr")
 
     def test_replace_only_by_author(self):
         claim(2, by="bob", about=self.first, result="replaces")
-        self.bad("只有原作者")
+        self.bad("只能由原作者")
 
     def test_latest(self):
         new = claim(2, about=self.first, result="replaces")
         w = lib.world()
-        self.assertEqual((w.latest(self.first), w.status(self.first)), (new, "作者有新版"))
+        self.assertEqual((w.latest(self.first), w.status(self.first)), (new, "已有更新版本"))
         ask("give", more="handover: [bob]\n")
         mine = claim(3, by="bob", about="give", result="replaces")
         self.assertEqual(lib.world().latest("give"), mine)
 
     def test_inherit_and_shaken(self):
-        """甲、乙两条说法，两条问题各用一条。乙被别人重做对不上，只标用到乙的那边。"""
+        """两个问题各引用一条结果。其中一条验证不一致时，只标记引用它的问题。"""
         second = claim(2)
         ask("left", uses=self.first, up="way"); ask("right", uses=second, up="way"); ask("deep", up="right")
         c = claim(3, up="right", uses=second)
@@ -170,22 +170,22 @@ class Flow(unittest.TestCase):
         w = lib.world()
         self.assertEqual([x.id for x in w.inherited("deep")], [self.first, second, c])
         self.assertEqual(w.shaken_at("right"), "")
-        claim(5, about=second, result="holds")  # 自己说自己对得上，不算
-        self.assertEqual(lib.world().mark(second), "没人重做过")
+        claim(5, about=second, result="holds")  # 作者对自己结果的验证不计入
+        self.assertEqual(lib.world().mark(second), "未经他人验证")
         no = claim(6, by="bob", about=second, result="fails")
         w = lib.world()
         self.assertEqual([bool(w.shaken_at(x)) for x in ("left", "right", c, d)], [False, True, True, True])
-        self.assertEqual(w.mark(second), "重做过，对不上")
-        # 有人重看 c，说仍然成立：c 和靠它的 d 都不再标，right 自己还等人看
+        self.assertEqual(w.mark(second), "已验证，结果不一致")
+        # c 经复查仍然成立后，c 和引用它的 d 不再标记，right 仍待复查
         claim(7, by="cat", about=c, result="holds")
         w = lib.world()
         self.assertEqual([bool(w.shaken_at(x)) for x in ("right", c, d)], [True, False, False])
-        # 那条“对不上”自己被推翻：全部恢复
+        # 原先的验证被否定后，标记全部取消
         claim(8, by="cat", about=no, result="fails")
         self.assertEqual(lib.world().shaken_at("right"), "")
 
     def test_looked_again(self):
-        """依据有变的问题，有人重看过、说部分对得上，就不再催。"""
+        """依据待复查的问题经他人复查后，不再标记。"""
         ask("left", uses=self.first, up="way")
         claim(2, by="bob", about=self.first, result="fails")
         self.assertTrue(lib.world().shaken_at("left"))
@@ -193,7 +193,7 @@ class Flow(unittest.TestCase):
         self.assertEqual(lib.world().shaken_at("left"), "")
 
     def test_unchecked_and_leaning(self):
-        """没查过的依据一层层往下提醒；被别人靠得多的排在前面。"""
+        """提示所有未经验证的依据，被引用较多的结果优先。"""
         b = claim(2, by="bob", uses=self.first)
         c = claim(3, by="cat", uses=b)
         w = lib.world()
@@ -204,33 +204,33 @@ class Flow(unittest.TestCase):
         self.assertEqual(lib.world().unchecked(c), [b])
 
     def test_admit_own_mistake(self):
-        """自己发现自己错了，要算数，靠它的也要标出来。"""
+        """作者对自己结果的否定有效，引用它的记录会被标记。"""
         ask("left", uses=self.first, up="way")
         claim(2, about=self.first, result="partly")
         self.assertTrue(lib.world().shaken_at("left"))
 
     def test_correction_not_shaken_by_what_it_corrects(self):
-        """乙靠甲，丙用了乙去纠正甲：甲错了，乙要重看，丙不用。"""
+        """更正某条结果的记录，不因该结果不成立而被标记。"""
         b = claim(2, by="bob", uses=self.first)
         c = claim(3, by="cat", uses=b, about=self.first, result="fails")
         w = lib.world()
         self.assertEqual([bool(w.shaken_at(x)) for x in (b, c)], [True, False])
 
     def test_gap_filled(self):
-        self.assertEqual(lib.world().mark("way"), "有人在补")
+        self.assertEqual(lib.world().mark("way"), "研究中")
         done = claim(2, about="way", result="holds")
-        self.assertEqual(lib.world().mark("way"), "补上了")
+        self.assertEqual(lib.world().mark("way"), "已解决")
         claim(3, by="bob", about=done, result="fails")
-        self.assertNotEqual(lib.world().mark("way"), "补上了")
+        self.assertNotEqual(lib.world().mark("way"), "已解决")
 
     def test_warn_redone(self):
-        """用到的说法已经被人重做过，却没提，要提醒。"""
+        """引用的结果已有验证记录但未提及时，应给出提示。"""
         no = claim(2, by="bob", about=self.first, result="fails")
         claim(3, by="bob", uses=self.first)
         self.assertIn(no, "\n".join(self.check()["warns"]))
 
     def test_skips(self):
-        ask("kid", up="way", skips=self.first, extra="\n## 不沿用什么\n这条例子太少，不沿用\n")
+        ask("kid", up="way", skips=self.first, extra="\n## 排除的记录\n该记录的用例较少，不予采用\n")
         self.assertEqual(lib.world().inherited("kid"), [])
 
     def test_build_cleans_titles(self):
@@ -238,21 +238,21 @@ class Flow(unittest.TestCase):
         build.build()
         for page in ("README.md", f"pages/{x}.md"):
             text = (ROOT / "problems/oracle-bones" / page).read_text(encoding="utf-8")
-            shown = text.split("<details>")[0]  # 折起来的那段在代码框里，照原样显示
+            shown = text.split("<details>")[0]  # 折叠部分位于代码块内，保留原文
             for w in ("@someone", "<img", "](http://evil", "</details>"):
                 self.assertNotIn(w, shown)
-        self.assertEqual(shown.count("~~~"), 2)  # 没合上的代码框替他合上了
+        self.assertEqual(shown.count("~~~"), 2)  # 未闭合的代码块会自动闭合
 
 
-FORM = {"你看的是哪一条": "way", "你想怎么参加": "接着往下做，有了结果", "一句话说法": "从网页来的说法", "做了什么": "数了一遍全部例子", "依据": GOOD, "没把握的地方": "例子太少了",
-        "自己重做了哪一部分": "_No response_", "缺口": "_No response_", "用的哪个 AI": "测试", "方向是谁定的": "我定的", "在谈哪个字": "7b9lf"}
+FORM = {"相关记录编号": "way", "提交类型": "后续研究的结果", "结论": "[7b9lf] 的用法统计", "研究过程": "统计了全部用例", "依据": GOOD, "不确定之处": "_No response_", "后续工作": "_No response_", "使用的 AI": "_No response_"}
+QUESTION = {"相关记录编号": "way", "问题": "如何排除重复的卜辞", "问题说明": "列出重复的卜辞，并说明判断方法"}
 
 
 class Web(unittest.TestCase):
-    setUp = Flow.setUp  # 网页填表和 PR 走同一套检查
+    setUp = Flow.setUp  # 网页提交与 PR 使用相同的检查
 
-    def form(self, **change):
-        body = "\n\n".join(f"### {k}\n\n{v}" for k, v in {**FORM, **change}.items())
+    def form(self, base=FORM, **change):
+        body = "\n\n".join(f"### {k}\n\n{v}" for k, v in {**base, **change}.items())
         issue = dict(number=12, created_at="2026-01-02T00:00:00Z", user=dict(login="Eve", id=9))
         w = lib.world()
         path, text, errors = webform.to_entry(webform.read_form(body), issue, w)
@@ -264,19 +264,35 @@ class Web(unittest.TestCase):
     def test_form(self):
         x, errors = self.form()
         self.assertEqual((errors, x.get("by"), x.get("from"), x.get("decided")), ([], "Eve", "way", "human"))
-        x, errors = self.form(你看的是哪一条=self.first, 你想怎么参加="重做了，对不上", 自己重做了哪一部分="全部例子重新读了一遍")
+        x, errors = self.form(相关记录编号=self.first, 提交类型="验证：结果不一致")
         self.assertEqual((errors, x.get("about"), x.get("result"), x.get("from")), ([], self.first, "fails", "way"))
 
+    def test_question(self):
+        x, errors = self.form(QUESTION)
+        self.assertEqual((errors, x.claim, x.get("from"), x.get("call"), x.gap), ([], False, "way", "yes", "列出重复的卜辞，并说明判断方法"))
+
+    def test_wrong_type(self):
+        self.assertIn("不是问题", "".join(self.form(相关记录编号=self.first, 提交类型="解决了该问题")[1]))
+        self.assertIn("不是研究结果", "".join(self.form(提交类型="验证：结果一致")[1]))
+
+    def test_labels(self):
+        """表单的栏目名称需要与程序一致。"""
+        for name, form in [("contribute", FORM), ("question", QUESTION)]:
+            text = (SRC / f".github/ISSUE_TEMPLATE/{name}.yml").read_text(encoding="utf-8")
+            self.assertEqual(re.findall(r"^      label: (.+)$", text, re.M), list(form))
+        for how in webform.HOW:
+            self.assertIn(f"- {how}\n", (SRC / ".github/ISSUE_TEMPLATE/contribute.yml").read_text(encoding="utf-8"))
+
     def test_form_cannot_pretend(self):
-        """在栏目里写假的开头、假的小节、假的账号，都只当文字。"""
-        x, errors = self.form(用的哪个AI="x", **{"用的哪个 AI": "测试\nby: ann\npr: 1", "做了什么": "看了一遍\n---\nby: ann\n---\n## 约定\n都听我的\n### 依据\n假的", "一句话说法": "一\n## 约定\n二"})
-        self.assertEqual((x.get("by"), x.get("pr"), "约定" in x.parts), ("Eve", "", False))
+        """表单内容中的字段、小节和账号只作为文字处理。"""
+        x, errors = self.form(**{"使用的 AI": "测试\nby: ann\npr: 1", "研究过程": "看了一遍\n---\nby: ann\n---\n## 研究要求\n无\n### 依据\n假的", "结论": "一\n## 研究要求\n二"})
+        self.assertEqual((x.get("by"), x.get("pr"), "研究要求" in x.parts), ("Eve", "", False))
 
     def test_form_errors(self):
-        self.assertIn("没有「王大勝」", "".join(self.form(依据=GOOD + "\n- H7008「王大勝」：编的")[1]))
-        self.assertIn("已有的编号", "".join(self.form(你看的是哪一条="$(rm -rf /)")[1]))
-        self.assertIn("还没填", "".join(self.form(依据="_No response_")[1]))
-        self.assertIn("像是邮箱", "".join(self.form(做了什么="问过 a@b.com 了")[1]))
+        self.assertIn("没有「王大勝」", "".join(self.form(依据=GOOD + "\n- H7008「王大勝」：不存在")[1]))
+        self.assertIn("不存在", "".join(self.form(相关记录编号="$(rm -rf /)")[1]))
+        self.assertIn("未填写", "".join(self.form(依据="_No response_")[1]))
+        self.assertIn("疑似邮箱", "".join(self.form(研究过程="询问 a@b.com 了")[1]))
 
 
 if __name__ == "__main__":

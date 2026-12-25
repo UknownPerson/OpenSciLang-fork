@@ -1,14 +1,22 @@
-# 安全问题
+# 安全政策
 
-这里会自动合并陌生人交来的条目，所以特别想知道有没有办法绕过检查。比如：
+## 范围
 
-- 让自动流程运行 PR、表单或条目里带来的内容；
-- 不经人看就改掉工具、规则或别人的条目；
-- 冒用别人的账号写条目；
-- 在条目里藏话，骗来帮忙的 agent 做别的事。
+研究记录通过检查后会自动发布。以下情况属于安全问题：
 
-**怎么报告：** 在仓库的 [Security 页](https://github.com/ai-native-research/OpenSciLang/security)点 “Report a vulnerability”，只有维护者看得到。没有这个按钮的话，开一个 Issue，只写“有安全问题想私下说”，不要写细节。
+- 自动流程执行了 PR、表单或记录中包含的代码或命令；
+- 未经审核修改了工具、规则或他人的记录；
+- 以他人的账号发布记录；
+- 记录中包含诱导 AI 助手执行其他操作的隐藏内容。
 
-误交了密钥，先去对应的网站作废它，再来告诉我们。公开过的内容删掉也可能已经被人存下来。
+## 报告方式
 
-**You can report in English.** Please use “Report a vulnerability” on the Security page.
+请在仓库的 [Security 页面](https://github.com/ai-native-research/OpenSciLang/security)选择 “Report a vulnerability” 提交，报告仅维护者可见。如果页面没有该选项，请提交一个 Issue，仅说明需要私下报告安全问题，不要包含细节。
+
+## 密钥泄露
+
+如果提交内容中包含密钥，请先在对应的服务中撤销该密钥，再联系维护者。已公开的内容即使删除，也可能已被他人保存。
+
+## English
+
+Please report security issues through “Report a vulnerability” on the [Security page](https://github.com/ai-native-research/OpenSciLang/security). If the option is not available, open an issue saying that you need to report a security issue privately, without any details.

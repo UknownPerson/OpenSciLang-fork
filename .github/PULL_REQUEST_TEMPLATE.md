@@ -1,4 +1,9 @@
-<!-- 建议用 python3 tools/hub.py submit 来提 PR，它会先检查一遍。-->
-交了什么：
+## 改动内容
 
-交上来表示同意：条目以 CC BY 4.0 公开，代码以 Apache License 2.0 公开。
+
+
+## 验证方式
+
+
+
+<!-- 研究记录请使用 python3 tools/hub.py submit 提交。提交即表示同意：研究记录以 CC BY 4.0 发布，代码以 Apache License 2.0 发布。 -->

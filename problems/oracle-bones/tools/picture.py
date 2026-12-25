@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""看拓片原图：从公开资料里只取这一片，不用下载整个资料包。
+"""获取拓片原图：只下载指定的一片。
 
-  python problems/oracle-bones/tools/picture.py H7008          取整片
-  python problems/oracle-bones/tools/picture.py H7008 7b9lf    取整片，并把这个字的位置裁出来（需要 Pillow）
+  python problems/oracle-bones/tools/picture.py H7008          下载整片
+  python problems/oracle-bones/tools/picture.py H7008 7b9lf    下载整片，并裁出指定的字（需要 Pillow）
 
-图片放在 .cache/ 里，不会被交上去。资料：OBIMD，CC BY 4.0。
+图片保存在 .cache/，不会提交到仓库。资料来源：OBIMD，CC BY 4.0。
 """
 import io, json, re, sys, urllib.request, zipfile
 from pathlib import Path
@@ -15,7 +15,7 @@ URL = "https://huggingface.co/datasets/KLOBIP/OBIMD/resolve/main/rubbing.zip"
 
 
 class Remote(io.RawIOBase):
-    """把网上的压缩包当成本地文件，只读需要的那几段。"""
+    """按需读取远程压缩包的部分内容。"""
 
     def __init__(self, url):
         with urllib.request.urlopen(urllib.request.Request(url, headers={"Range": "bytes=0-0"}), timeout=60) as r:
@@ -52,7 +52,7 @@ def main():
     piece, sign = sys.argv[1], sys.argv[2].strip("[]") if len(sys.argv) > 2 else None
     m = re.fullmatch(r"(HD|H)(\d+)", piece)
     if not m:
-        sys.exit("片号写成 H7008 或 HD198 这样")
+        sys.exit("片号格式为 H7008 或 HD198")
     places = json.loads((HERE / "data" / "places.json").read_text(encoding="utf-8"))
     name, marks = places.get(piece, [None, []])
     CACHE.mkdir(exist_ok=True)
@@ -63,26 +63,26 @@ def main():
                 want = Path(name).name if name else f"{m[1].lower()}{int(m[2]):05d}.jpg"
                 inside = [n for n in z.namelist() if n.endswith("/" + want) or n == want]
                 if not inside:
-                    sys.exit(f"资料包里没有 {piece} 的图")
+                    sys.exit(f"资料中没有 {piece} 的图片")
                 full.write_bytes(z.read(inside[0]))
         except OSError as e:
-            sys.exit(f"取不到图（{e}）。没有看到图，就在条目里写“没看到图”，不要描述它的样子。")
+            sys.exit(f"图片下载失败（{e}）。请在记录中注明未查看图片，不要描述字形。")
     print("整片：", full.relative_to(Path.cwd()) if full.is_relative_to(Path.cwd()) else full)
     if sign:
         spots = [p[1:] for p in marks if p[0] == sign]
         if not spots:
-            sys.exit(f"{piece} 上没有标出 [{sign}]")
+            sys.exit(f"{piece} 中没有标注 [{sign}]")
         try:
             from PIL import Image
         except ImportError:
-            sys.exit(f"没有装 Pillow，不能裁图。这个字在整片里的位置（左、上、宽、高）：{spots}")
+            sys.exit(f"未安装 Pillow，无法裁图。该字在整片中的位置（左、上、宽、高）：{spots}")
         im = Image.open(full).convert("RGB")
         for i, (x, y, w, h) in enumerate(spots, 1):
             pad = max(w, h) // 2
             crop = im.crop((max(0, x - pad), max(0, y - pad), min(im.width, x + w + pad), min(im.height, y + h + pad)))
             out = CACHE / f"{piece}-{sign}-{i}.png"
             crop.resize((crop.width * 3, crop.height * 3)).save(out)
-            print("这个字：", out.relative_to(Path.cwd()) if out.is_relative_to(Path.cwd()) else out)
+            print("裁图：", out.relative_to(Path.cwd()) if out.is_relative_to(Path.cwd()) else out)
 
 
 if __name__ == "__main__":

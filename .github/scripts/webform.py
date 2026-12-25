@@ -1,6 +1,6 @@
-"""网页上填的表：转成一条条目，过同一套检查，通过就收下。
+"""将网页提交的表单转换为研究记录，使用与 PR 相同的检查，通过后写入 main。
 
-表里的字只当文字搬，从不运行。作者一律是提交表的 GitHub 账号，表里写谁都不算。
+表单内容只作为文字处理，不会运行。作者固定为提交表单的 GitHub 账号。
 """
 import json, os, re, subprocess, sys
 from common import REPO, ROOT, api, bullets, notify, say, url
@@ -8,13 +8,13 @@ import check as checker
 from build import safe
 from lib import World, read_files, world
 
-FIELDS = {"你看的是哪一条": "target", "你想怎么参加": "how", "一句话说法": "title", "做了什么": "did", "依据": "proof", "没把握的地方": "unsure",
-          "自己重做了哪一部分": "redid", "缺口": "gap", "用的哪个 AI": "ai", "方向是谁定的": "decided", "在谈哪个字": "sign"}
-HOW = {"重做了，对得上": "holds", "重做了，对不上": "fails", "重做了，部分对得上": "partly", "它的缺口补上了": "holds", "接着往下做，有了结果": "", "只提一个问题，招人来做": "ask"}
+FIELDS = {"相关记录编号": "target", "提交类型": "how", "结论": "title", "研究过程": "did", "依据": "proof", "不确定之处": "unsure", "后续工作": "gap", "使用的 AI": "ai",
+          "问题": "title", "问题说明": "gap"}
+HOW = {"后续研究的结果": "", "验证：结果一致": "holds", "验证：结果不一致": "fails", "验证：部分一致": "partly", "解决了该问题": "holds"}
 
 
 def read_form(body):
-    """GitHub 把表单写成“### 栏目名”加内容。同名栏目只认第一个，免得在内容里伪造。"""
+    """表单内容的格式为“### 栏目名”加正文。同名栏目只取第一个。"""
     got, now = {}, None
     for line in body.replace("\r\n", "\n").split("\n"):
         name = line[4:].strip() if line.startswith("### ") else None
@@ -27,39 +27,45 @@ def read_form(body):
 
 
 def one(text, n=200):
-    """放进开头的单行内容：只取第一行，不能带有特别意思的符号。"""
+    """用于字段的单行内容：只取第一行，并去掉特殊符号。"""
     return re.sub(r"[\[\]#]", "", " ".join(text.strip().split("\n")[0].split()))[:n]
 
 
 def para(text):
-    """放进正文的内容：不能冒充小标题，不能藏注释。"""
+    """用于正文的内容：转义小标题，去掉注释。"""
     text = re.sub(r"<!--|-->", "", text)
     return re.sub(r"^(\s{0,3})(#+)", lambda m: m[1] + "＃" * len(m[2]), text, flags=re.M).strip()
 
 
 def to_entry(form, issue, w):
-    """返回 (路径, 内容, 要改的地方)。"""
+    """返回 (路径, 内容, 错误)。"""
     target = one(form.get("target", "")).strip("`")
     if target not in w.entries:
-        return "", "", [f"“你看的是哪一条”要填一条已有的编号，现在填的是“{target}”。编号在每一页的网址里"]
-    if form.get("how") not in HOW:
-        return "", "", ["“你想怎么参加”要从列出的里面选一个"]
-    if HOW[form["how"]] != "ask" and not form.get("proof"):
-        return "", "", ["“依据”还没填。还没有结果的话，“你想怎么参加”请选“只提一个问题，招人来做”"]
+        return "", "", [f"“相关记录编号”中的“{target}”不存在。编号显示在记录页面的“参与”一节，也是页面网址的最后一段"]
+    question = "how" not in form
+    if not question and form["how"] not in HOW:
+        return "", "", ["“提交类型”需要从选项中选择"]
+    if not question and not form.get("proof"):
+        return "", "", ["“依据”未填写。如果还没有研究结果，请使用“提出问题”表单"]
     x = w.entries[w.latest(target)]
-    how = HOW[form["how"]]
-    reply = how in ("holds", "fails", "partly")
-    up, uses = w.place(x.id, "about" if reply else "from")
+    how = "" if question else HOW[form["how"]]
+    if form.get("how") == "解决了该问题" and x.claim:
+        return "", "", ["所选记录是研究结果，不是问题。请将“提交类型”改为“验证”或“后续研究的结果”"]
+    if form.get("how", "").startswith("验证") and not x.claim:
+        return "", "", ["所选记录是问题，不是研究结果。请将“提交类型”改为“解决了该问题”或“后续研究的结果”"]
+    up, uses = w.place(x.id, "about" if how else "from")
     login = issue["user"]["login"]
     at = re.sub(r"[-:]", "", issue["created_at"])[:15].replace("T", "-")
     xid = f"{at}-{login.lower()}-{issue['number'] % 65536:04x}"
-    head = [("by", login), ("ai", one(form.get("ai", ""))), ("decided", "ai" if form.get("decided", "").startswith("AI") else "human"), ("at", at), ("from", up), ("uses", f"[{', '.join(uses)}]")]
-    if reply:
-        head += [("about", x.id), ("result", how), ("redid", one(form.get("redid", ""), 400))]
-    if how == "ask":
+    head = [("by", login), ("ai", one(form.get("ai", "")) or "未说明"), ("decided", "human"), ("at", at), ("from", up), ("uses", f"[{', '.join(uses)}]")]
+    if how:
+        head += [("about", x.id), ("result", how), ("redid", "见“研究过程”")]
+    if question:
         head.append(("call", "yes"))
-    head += [("sign", one(form.get("sign", "") or x.get("sign"), 20)), ("issue", issue["number"])]
-    parts = [("背景", form.get("did", "")), ("缺口", form.get("gap", ""))] if how == "ask" else [("做了什么", form.get("did", "")), ("依据", form.get("proof", "")), ("没把握的地方", form.get("unsure", "")), ("缺口", form.get("gap", ""))]
+    if x.get("sign"):
+        head.append(("sign", one(x.get("sign"), 20)))
+    head.append(("issue", issue["number"]))
+    parts = [("待解决", form.get("gap", ""))] if question else [("研究过程", form.get("did", "")), ("依据", form["proof"]), ("不确定之处", form.get("unsure") or "提交者未填写。"), ("待解决", form.get("gap", ""))]
     text = "---\n" + "".join(f"{k}: {v}".rstrip() + "\n" for k, v in head) + f"---\n\n# {re.sub(r'^#+ *', '', ' '.join(form.get('title', '').split(chr(10))[0].split()))}\n"
     text += "".join(f"\n## {k}\n{para(v)}\n" for k, v in parts if v.strip())
     return f"problems/{x.problem}/entries/{xid}.md", text, []
@@ -73,17 +79,17 @@ def main():
     event = json.load(open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8"))
     issue, n = event["issue"], event["issue"]["number"]
     form = read_form(issue.get("body") or "")
-    if "target" not in form or "how" not in form:
-        return print("不是填表来的，不处理")
+    if "target" not in form or "title" not in form:
+        return print("不是研究记录表单，跳过")
     if event["sender"]["login"] != issue["user"]["login"] or issue["user"]["type"] != "User":
-        return print("只认提交人自己的填写和修改")
+        return print("只处理提交者本人的填写和修改")
     for _ in range(3):
         git("fetch", "-q", "origin", "main")
         git("reset", "-q", "--hard", "origin/main")
         files = read_files()
         w = World(files)
         if any(x.get("issue") == str(n) for x in w.entries.values()):
-            return print("这张表已经收下过了")
+            return print("该表单已处理")
         path, text, errors = to_entry(form, issue, w)
         human = []
         if not errors:
@@ -91,10 +97,10 @@ def main():
             errors = [e.replace(f"{path}：", "") for e in errors]
             human = [e.replace(f"{path}：", "") for e in human]
         if errors:
-            say(n, f"**还没收下，请点右上角的编辑，改好再保存，会自动重新检查：**\n\n{bullets(errors)}")
+            say(n, f"**检查未通过。请编辑此 Issue 并修改以下内容，保存后会自动重新检查：**\n\n{bullets(errors)}")
             sys.exit(1)
         if human:
-            return say(n, f"**检查没有发现错误，但要等人看过才能收下：**\n\n{bullets(human)}")
+            return say(n, f"**检查未发现错误，以下情况需要维护者审核：**\n\n{bullets(human)}")
         (ROOT / path).write_text(text, encoding="utf-8")
         git("add", "--", path)
         u = issue["user"]
@@ -103,9 +109,9 @@ def main():
         if subprocess.run(["git", "push", "-q", "origin", "HEAD:main"], cwd=ROOT).returncode == 0:
             break
     else:
-        raise RuntimeError("推送了三次都没成功")
+        raise RuntimeError("推送失败，已重试三次")
     x = world().entries[added[0]["id"]]
-    say(n, f"收下了：[{safe(x.title)}]({url(x)})，写在你的名字下。页面一分钟左右生成好。以后有人用到或回应它，会在这里告诉你。")
+    say(n, f"已发布：[{safe(x.title)}]({url(x)})。页面将在几分钟内生成。该记录被引用或验证时，会在此处通知。")
     api(f"repos/{REPO}/issues/{n}", "PATCH", state="closed", state_reason="completed")
     notify(added, n)
 

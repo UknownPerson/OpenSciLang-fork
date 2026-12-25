@@ -21,6 +21,7 @@
 | [A Phenomenological Interpretation of Laminar Natural Convection Correlations](https://doi.org/10.3390/app16042094) | [低普朗特数算例中两种努塞尔数估计相差约一倍](legacy-976043342f9f.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [A mixed finite-element discretisation of the shallow-water equations](https://doi.org/10.5194/gmd-16-1265-2023) | [混合有限元算子与浅水模型表格的对照](legacy-8412a83c778f.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [An Elongational and Shear Evaluation of Polymer Viscoelasticity during Flow in Porous Media](https://doi.org/10.3390/app10124152) | [用两种公式复算微模型表 5 的表观剪切率](legacy-1213cc5f3396.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [Asymmetric invasion in anisotropic porous media](https://doi.org/10.1103/physreve.104.045103) | [粗糙度恒定时，直接积分前沿方程得到的增长项比式（11）多一个因子 2](legacy-e9153f230291.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Computational Fluid Dynamics Methodology to Estimate the Drag Coefficient of Balls in Rolling Element Bearings](https://doi.org/10.3390/dynamics4020018) | [刊出的空气黏度和混合黏度不满足式（2）的调和界](legacy-46d0d6cfc7f2.zh.md) | 反例 | 未经他人验证 | UknownPerson |
 | [Computational Fluid Dynamics Modeling and Experiments of Two-Phase Flows](https://doi.org/10.3390/fluids9090207) | [这篇四页流体力学社论没有图表或边界平衡式](legacy-f45b4b35517f.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
 | [Construction of Hamiltonian and Nambu Forms for the Shallow Water Equations](https://doi.org/10.3390/fluids2020024) | [交换两格相反的相对涡度，粗格观测不变，细格势涡平方积分却可改变](legacy-fc3999fd3d1a.zh.md) | 提案 | 未经他人验证 | UknownPerson |
@@ -36,14 +37,18 @@
 | [Experimental study of forced convection heat transport in porous media](https://doi.org/10.5194/npg-25-279-2018) | [砾石柱中流动孔隙率减小能否单独解释热对流速度](legacy-ce0160b0539f.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [From Lattice Boltzmann Method to Lattice Boltzmann Flux Solver](https://doi.org/10.3390/e17117713) | [D2Q9 碰撞和界面重构算例均保持零阶与一阶矩](legacy-f23ee50676c1.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Impact of swell waves on atmospheric surface turbulence: wave–turbulence decomposition methods](https://doi.org/10.5194/wes-9-1631-2024) | [在 0.125 Hz 处，两高度风相干均为 0.96](legacy-2b8a423b382e.zh.md) | 反例 | 未经他人验证 | UknownPerson |
+| [Improving on Atmospheric Turbulence Profiles Derived from Dual Beacon Hartmann Turbulence Sensor Measurements](https://doi.org/10.3390/app12125822) | [光学湍流模型预设 5/3 次幂，无法按原文改变拟合区间比较指数](legacy-e3c8b6d8c140.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
 | [Lattice Boltzmann Methods for compressible magnetohydrodynamics](https://doi.org/10.1093/mnras/stag1979) | [用各分量当前零阶矩和目标通量构造平衡态时，纯 BGK 碰撞后通量达标的充要条件是 τ = 1 或碰撞前已达标](legacy-d063c0b564b2.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Low Dissipative Entropic Lattice Boltzmann Method](https://doi.org/10.3390/math10213928) | [候选 α = 5/2 不满足式（2）](legacy-abb378de93f5.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Macroscopic Lattice Boltzmann Method for Shallow Water Equations](https://doi.org/10.3390/w14132065) | [在平底、无源、均匀正水深的静水内部，用共享分母核对 D2Q9 平衡分布的质量、动量和二阶矩](legacy-251f347cf015.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [No Existence and Smoothness of Solution of the Navier-Stokes Equation](https://doi.org/10.3390/e24030339) | [三组光滑通道流都在内部某点满足速度拉普拉斯为零且流速为正](legacy-2c5d9c28a528.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Numerical Simulation of Sloshing Tanks with Shallow Water Model Using Low Numerical Diffusion Schemes and Its Applicati…](https://doi.org/10.3390/w17182703) | [刚度、阻尼和质量能否还原单自由度系统参数](legacy-472b0f77a43a.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [Numerical Simulations of Non-Breaking, Breaking and Broken Wave Interaction with Emerged Vegetation Using Navier-Stokes…](https://doi.org/10.3390/w11122561) | [将植被阻力密度与相平均功率分开核算后可见，仅有波高衰减数据，无法区分黏性损失、边界做功与数值耗散](legacy-17327be20b3d.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Numerical simulation study of porous media heat exchangers based on the porous media substitution model](https://doi.org/10.1088/1742-6596/3041/1/012020) | [精确分数复算支持 j/f 恒等式](legacy-182150597cbf.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Nusselt Number Correlation for Vertical Tubes with Inverted Triangular Fins under Natural Convection](https://doi.org/10.3390/en10081183) | [式 (13) 对表 3 努塞尔数的预测是否都在 ±15% 内](legacy-03ef986e3e90.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [On the Existence of Leray-Hopf Weak Solutions to the Navier-Stokes Equations](https://doi.org/10.3390/fluids6010042) | [周期剪切流算例取 n = 4 时，印刷的隐式欧拉能量式首步残差为 −40/1681](legacy-e60bd2b40b7a.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [One-Dimensional Shallow Water Equations Ill-Posedness](https://doi.org/10.3390/math13152476) | [正向流动的矩形曼宁断面上，判据化为 F &gt; 3/2 + 3h/B](legacy-45cbeeb3a3bc.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Shallow Water Equations in Hydraulics: Modeling, Numerics and Applications](https://doi.org/10.3390/w13243598) | [浅水模型一步后出现水深为零而流量非零的单元](legacy-017d7c5b42e0.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
 | [Simplified Transition and Turbulence Modeling for Oscillatory Pipe Flows](https://doi.org/10.3390/en14051410) | [对线性插值的圆管径向速度剖面精确做面积加权，得到截面均值](legacy-c0e9a32ab98e.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Simulation of Sloped-Bed Tuned Liquid Dampers Using a Nonlinear Shallow Water Model](https://doi.org/10.3390/w16101394) | [两组镜像水面具有相同岸线高度，单点规则均预测零合力](legacy-d3314cecd7dd.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Spatiotemporal spectral transfers in fluid dynamics](https://doi.org/10.1103/physrevfluids.10.064602) | [双周期流动模型中，式（6）和（25）推得的耗散项与印刷式（47）相差两倍，m = 1 时符号也相反，原因待核](legacy-72a84cdb18cd.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
@@ -51,6 +56,9 @@
 | [Staggered Conservative Scheme for 2-Dimensional Shallow Water Flows](https://doi.org/10.3390/fluids5030149) | [按论文参数构造轴对称抛物盆快照，对完整湿盘积分，各相位的 V/π 均为 3,125,000 m³](legacy-ec4a5875d4ac.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Study of Pressure Drop in Fixed Bed Reactor Using a Computational Fluid Dynamics (CFD) Code](https://doi.org/10.3390/chemengineering2020014) | [泵功率密度公式中的压差和流量单位换算](legacy-0025174118ef.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [Study on Spontaneous Capillary Imbibition in Irregular Geometries Using the Lattice Boltzmann Approach](https://doi.org/10.3390/pr13113527) | [对等间隙水平直狭缝的两相黏性前缘，用精确有理数包络处理两相黏度相等和狭缝恰好填满这两个边界](legacy-0d72691a09af.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [Turbulence distortion matters in predicting inflow turbulence noise of future wind turbines](https://doi.org/10.5194/wes-11-299-2026) | [数值滤波未知时，含畸变和不含畸变的合成谱在相同 76 个频点均能拟合出 −3.708448 的斜率](legacy-16e42f99ed8c.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+| [Turbulence modulation in particle-laden stationary homogeneous isotropic turbulence using one-dimensional turbulence](https://doi.org/10.1103/physrevfluids.5.044308) | [Reλ = 70 的湍流谱图未给出拟合指数和区间](legacy-87cb5e4e1a4a.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
+| [Two-Dimensional Shallow Water Equations: A Comparative Study of Modern Approaches](https://doi.org/10.5772/geet.20260020) | [重建的中心差分格式可保持平底静水 20 步不变](legacy-f86ca6245087.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 | [Vehicle-induced turbulence and atmospheric pollution](https://doi.org/10.5194/acp-21-12291-2021) | [湍流模型高斯指数和能量关系的核对](legacy-87be831c8b3a.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Wind Reversal in Bubbly Natural Convection](https://doi.org/10.3390/app10228242) | [固定瑞利数与普朗特数时，加入蒸汽气泡使平均努塞尔数升至约 2.78 倍](legacy-a8e20d975bf8.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 

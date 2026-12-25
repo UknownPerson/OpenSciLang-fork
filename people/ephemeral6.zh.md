@@ -46,22 +46,32 @@
 - [三条自然数等式的约束范围](../problems/pool/pages/legacy-f61afbac5e96.zh.md)（未经他人验证）
 - [从串联电阻计算电压降时的位宽约束](../problems/pool/pages/legacy-18978483edf1.zh.md)（未经他人验证）
 - [把表列恒星半径换成式（9）的估值，中心凌星时长从 2.649 小时变为 6.743 小时](../problems/pool/pages/legacy-99e16f9ce75f.zh.md)（未经他人验证）
+- [指定高斯初值下，三组算例在数值精度内保持平方范数](../problems/pool/pages/legacy-450b1224d4ce.zh.md)（未经他人验证）
 - [拟议裂纹能量模型中，几何相似且材料阈值固定时，名义破坏应力随尺度 λ 按 λ^(−1/2) 变化](../problems/pool/pages/legacy-fd01db3d8533.zh.md)（未经他人验证）
+- [正向流动的矩形曼宁断面上，判据化为 F &gt; 3/2 + 3h/B](../problems/pool/pages/legacy-45cbeeb3a3bc.zh.md)（未经他人验证）
 - [当 Rᵣ = rₛ 且 ξ 为正，由 α 的模定义的实标量满足 (1 + z)⁴ = 1 + (rₛ/ξ)²，通常与复总红移的模不同](../problems/pool/pages/legacy-66dbe6f7ce80.zh.md)（未经他人验证）
+- [佛罗里达淹没地图情景采用每年 12.7 mm 的海平面升幅](../problems/pool/pages/legacy-fd2316203e34.zh.md)（未经他人验证）
 - [式（10）严格取 i = j 且 ω₀ &gt; 0 时，电子项分子为零](../problems/pool/pages/legacy-f9c8b4e1cffe.zh.md)（未经他人验证）
+- [ZrRuAs 的常压转变温度有 7.74 和 7.44 K 两个数值](../problems/pool/pages/legacy-1b62db3376a6.zh.md)（未经他人验证）
 - [η 大于 −1 且 χt 为正时，式 (24) 的核非负](../problems/pool/pages/legacy-1d46be014109.zh.md)（未经他人验证）
 - [无源、零初值的分数阶热方程例子在 t = 0.6 时，有限区间内热量约为 0.201389](../problems/pool/pages/legacy-fa2c55c522bc.zh.md)（未经他人验证）
 - [沿同一非平凡驱动轨道，将周期 24.00861 除以 2.77 得约 8.66737](../problems/pool/pages/legacy-214a55b2adf8.zh.md)（未经他人验证）
 - [将植被阻力密度与相平均功率分开核算后可见，仅有波高衰减数据，无法区分黏性损失、边界做功与数值耗散](../problems/pool/pages/legacy-17327be20b3d.zh.md)（未经他人验证）
+- [另设显式三点波动格式可得 CFL 必要条件](../problems/pool/pages/legacy-20c01e9c2f1d.zh.md)（未经他人验证）
+- [光学湍流模型预设 5/3 次幂，无法按原文改变拟合区间比较指数](../problems/pool/pages/legacy-e3c8b6d8c140.zh.md)（未经他人验证）
 - [电池循环寿命加倍时，模型预测与图 9a 的读数相差 34.8 个点](../problems/pool/pages/legacy-f2bfca58fc4e.zh.md)（未经他人验证）
 - [自由、无耗、各向同性板的两种体波速度和厚度同比缩放后，兰姆波群速度比不变](../problems/pool/pages/legacy-f205647a7c32.zh.md)（未经他人验证）
 - [取 h = 2、K = 9/4，分数阶逻辑斯蒂映射的倍周期方程给出 1/3 和 2/3](../problems/pool/pages/legacy-6bd8b8ec7dec.zh.md)（未经他人验证）
 - [在重建的判定器中，交替使用频率 100 和 137 后，四条单频下入选的关系被拒绝](../problems/pool/pages/legacy-55ee959f5d24.zh.md)（未经他人验证）
 - [电路组合后的契约能否覆盖各项前提](../problems/pool/pages/legacy-b2df096e9c48.zh.md)（未经他人验证）
+- [球面波阻抗在 r/λ = 1 时的复算近似值与图注相符](../problems/pool/pages/legacy-2c70e51114c6.zh.md)（未经他人验证）
+- [两式沿用同一有符号波速时，振幅和频率非零的行波代入后残差不恒为零](../problems/pool/pages/legacy-50854689ef78.zh.md)（未经他人验证）
 - [一个热源的位置从 0.8 移至 0.74 后，S1 变号](../problems/pool/pages/legacy-02908cb50b6c.zh.md)（未经他人验证）
 - [全直线上的一维离散时间热方程经精确核算，热核积分为 1，体热源逐步累加](../problems/pool/pages/legacy-c2f48679db86.zh.md)（未经他人验证）
 - [共形 BDNK 流体模型的两个大波数判据在 20 万组有理数精确测试中一致](../problems/pool/pages/legacy-45e4f5a85c8e.zh.md)（未经他人验证）
 - [周期剪切流算例取 n = 4 时，印刷的隐式欧拉能量式首步残差为 −40/1681](../problems/pool/pages/legacy-e60bd2b40b7a.zh.md)（未经他人验证）
+- [一个孤子算例中，改变 γa 项的符号并重推 β₂ 后，有限差分残差从 1.30 降至约 3 × 10⁻¹¹](../problems/pool/pages/legacy-05ad608040cf.zh.md)（未经他人验证）
+- [图 1 的整数阶特例满足式（9）至（11）](../problems/pool/pages/legacy-4bfd0eb9eb6c.zh.md)（未经他人验证）
 - [周期网格上使用同源电流时，精确运算保持跨半步的高斯残差](../problems/pool/pages/legacy-5a0c37c5e919.zh.md)（未经他人验证）
 - [式（2）中固定实数 λ，同时反演时空且不取共轭，双端衰减要求 η 为奇函数](../problems/pool/pages/legacy-935976677abe.zh.md)（未经他人验证）
 - [在另设的零通量离散模型中，取 DΔt/Δv² = 3/4，中心单位脉冲一步后的最小值为 −1/2，质量和能量恒等式仍精确成立](../problems/pool/pages/legacy-b807995432ec.zh.md)（未经他人验证）
@@ -71,19 +81,27 @@
 - [200 个振子的算例复得理论集体角频率 17/16](../problems/pool/pages/legacy-b8ab4a9460c8.zh.md)（未经他人验证）
 - [四页断裂力学社论只在行文中两次出现应力记号，无法据此重建计算](../problems/pool/pages/legacy-266c57125e2d.zh.md)（未经他人验证）
 - [300 K 下的 I 型钝裂尖，固定泊松比并用不同模量重标定同一位移场，临界应力强度因子之比随之改变](../problems/pool/pages/legacy-6136c6293146.zh.md)（未经他人验证）
+- [Reλ = 70 的湍流谱图未给出拟合指数和区间](../problems/pool/pages/legacy-87cb5e4e1a4a.zh.md)（未经他人验证）
+- [数值滤波未知时，含畸变和不含畸变的合成谱在相同 76 个频点均能拟合出 −3.708448 的斜率](../problems/pool/pages/legacy-16e42f99ed8c.zh.md)（未经他人验证）
 - [用各分量当前零阶矩和目标通量构造平衡态时，纯 BGK 碰撞后通量达标的充要条件是 τ = 1 或碰撞前已达标](../problems/pool/pages/legacy-d063c0b564b2.zh.md)（未经他人验证）
 - [固定瑞利数与普朗特数时，加入蒸汽气泡使平均努塞尔数升至约 2.78 倍](../problems/pool/pages/legacy-a8e20d975bf8.zh.md)（未经他人验证）
 - [低普朗特数算例中两种努塞尔数估计相差约一倍](../problems/pool/pages/legacy-976043342f9f.zh.md)（未经他人验证）
+- [精确分数复算支持 j/f 恒等式](../problems/pool/pages/legacy-182150597cbf.zh.md)（未经他人验证）
+- [粗糙度恒定时，直接积分前沿方程得到的增长项比式（11）多一个因子 2](../problems/pool/pages/legacy-e9153f230291.zh.md)（未经他人验证）
 - [试样尺寸固定时，模量随平行节理数增加而下降](../problems/pool/pages/legacy-d295b7432616.zh.md)（未经他人验证）
 - [取约化模量 1173 MPa、泊松比 0.35，式 (4) 算得 1029.3 MPa，原文报告 938 MPa](../problems/pool/pages/legacy-a776cc3ba140.zh.md)（未经他人验证）
 - [按 24 种加入顺序迭代并平均，五相热导率模型复算 13 项表值的偏差均不超过 0.52%](../problems/pool/pages/legacy-282f4b716f1b.zh.md)（未经他人验证）
 - [合成传感器算例中，固定温差时气隙加倍使单位长度热流减半](../problems/pool/pages/legacy-1e6d6120e980.zh.md)（未经他人验证）
+- [弱耦合 BCS 计算草案为平均场能隙消失温度给出毫开尔文上下界](../problems/pool/pages/legacy-c21aa80b48ac.zh.md)（未经他人验证）
+- [库珀对间距增加 10% 时，库仑能变化的精算值为 −11.86 meV，线性近似为 −13 meV](../problems/pool/pages/legacy-d29da9063c3f.zh.md)（未经他人验证）
 - [若氧分子吸附总结合能相同，单空位与完整石墨烯体系分别按 33 和 34 个原子归一化，前者的每原子结合能就会高约 3%](../problems/pool/pages/legacy-37fdecdbe3c1.zh.md)（未经他人验证）
 - [两篇石墨烯综述缺乏可对齐的层数与归一化信息](../problems/pool/pages/legacy-b42e1175eb23.zh.md)（未经他人验证）
 - [这篇钙钛矿特刊编者按只有两页，缺少建立效率模型所需的定量测量](../problems/pool/pages/legacy-23af8240fa45.zh.md)（未经他人验证）
 - [光伏对照论文四组效率中两组与假定辐照度下的复算相符](../problems/pool/pages/legacy-61ac00803816.zh.md)（未经他人验证）
 - [相反极化区域的应变相差 0.12 个百分点](../problems/pool/pages/legacy-2d8bccab471a.zh.md)（未经他人验证）
 - [将图 1 两个边缘场强从伏每厘米换算为伏每米，所得值约为正文的十分之一](../problems/pool/pages/legacy-15d8acbd7378.zh.md)（未经他人验证）
+- [统一单位后，30 个可解析完整行中有 25 行的热电功率因子复算偏差在 2.2% 以内](../problems/pool/pages/legacy-4d351d70de39.zh.md)（未经他人验证）
+- [涂层研究表中电导率一栏使用了电阻率单位](../problems/pool/pages/legacy-7231c955a716.zh.md)（未经他人验证）
 - [在 290 K、100 cm⁻¹ 下，把拉曼位移换算为角频率时漏乘 2π，热占据数会从 1.557 变为 12.17](../problems/pool/pages/legacy-ec71e390ed7b.zh.md)（未经他人验证）
 - [在经典极限下，误用普通频率代替角频率会使声子数估计值缩小到原来的 1/(2π)](../problems/pool/pages/legacy-7252d5ca454e.zh.md)（未经他人验证）
 - [将长度倒数直接代入式 (3.38) 的指数会使结果依赖长度单位](../problems/pool/pages/legacy-babadd8a25fd.zh.md)（未经他人验证）
@@ -96,21 +114,37 @@
 - [固定光度函数并统一星等阈值后，仅由观测体积差异，红移 1 至 2 区间的每平方度星系数可达 0 至 1 区间的约 2.81 倍](../problems/pool/pages/legacy-4306d4331ac1.zh.md)（未经他人验证）
 - [固定凌星深度、宿主和稀释比，恒星半径高估 10% 会让行星半径也高估 10%](../problems/pool/pages/legacy-600e61b35ea5.zh.md)（未经他人验证）
 - [假定双白矮星距离为 150 秒差距并固定引力波频率，其中一颗星的质量增大 5% 时，模型的行星探测质量下限约降 2.4%](../problems/pool/pages/legacy-c4569d21f24b.zh.md)（未经他人验证）
+- [同历元且误差独立时，J1023+0038 实测自转频率与 J16、B20 预测分别相差 1.777σ 和 0.089σ，均在 3σ 内](../problems/pool/pages/legacy-f0af94331486.zh.md)（未经他人验证）
 - [取 b₀ = 4m、a_T = ma_K 时，Teo 与 Kerr 的弱偏折截断式重合](../problems/pool/pages/legacy-41667c019caa.zh.md)（未经他人验证）
 - [点质量透镜的源偏移 y = 3/2 时，综述的几何光学放大率常数项为 17/30，对读公式给出 17/15，两者相差两倍](../problems/pool/pages/legacy-441bb5e458f7.zh.md)（未经他人验证）
+- [太阳风动压在 120 秒内从约 1.34 升至 2.68 nPa，符合初筛条件](../problems/pool/pages/legacy-184bd6ec5d36.zh.md)（未经他人验证）
+- [均匀磁场近似下，反转极性会使两个带符号因子同时变号，估算能量不变](../problems/pool/pages/legacy-928c6660a80a.zh.md)（未经他人验证）
+- [假设近海和验潮站海面趋势一致，取抬升为正，把地面运动加到相对海面速率上，可复现济州与仁川两站的升速排名反转](../problems/pool/pages/legacy-8c022465a346.zh.md)（未经他人验证）
+- [表 1 和第 5 节给出的全球海平面敏感度专家估计，中心值相差每世纪每开尔文 0.05 米，上限相差 0.12 米，原因未定](../problems/pool/pages/legacy-631571febbb5.zh.md)（未经他人验证）
 - [冰厚从 500 米增至 2800 米时，经验有效压力与覆冰压力之比从 1/4 降至 1/25](../problems/pool/pages/legacy-e5676b67a67b.zh.md)（未经他人验证）
 - [Bivachny 冰川跃动期间，下游 13 千米的体积增加 0.72 立方千米](../problems/pool/pages/legacy-c01f6ea0ecb8.zh.md)（未经他人验证）
+- [预印本第 3 版中，按式（2）对色散量求脉冲相位的导数，所得符号与式（26b）相反](../problems/pool/pages/legacy-a65ae5aa799c.zh.md)（未经他人验证）
 - [对整段输入做正斜率仿射变换，重新计算极值且不裁剪，土壤水分指数保持不变](../problems/pool/pages/legacy-1fc986f87dd5.zh.md)（未经他人验证）
 - [将平均标定系数乘以平均静态参考计数，得到移动仪器参考计数率约每分钟 450 次](../problems/pool/pages/legacy-dfc65d888467.zh.md)（未经他人验证）
+- [五天累计同为 30 mm 的合成算例中，降水由三天均摊改为一天集中时，饱和响应下的 γ 从 3/40 降至 3/80，线性响应下则不变](../problems/pool/pages/legacy-c979727c2344.zh.md)（未经他人验证）
+- [同样年降水 100 mm，分布在 1 到 100 个湿日时，湿日平均强度从每天 100 mm 降至 1 mm](../problems/pool/pages/legacy-fcd9eda19e53.zh.md)（未经他人验证）
 - [用混合、UNESCO 和 UNEP 三套阈值重分同一组干燥指数，表 5 的 18 个标签分别有 5、4、7 个不符](../problems/pool/pages/legacy-e1295cec073b.zh.md)（未经他人验证）
 - [按显示精度给舍入留出余量后，137 行灌溉记录仍有 22 行的日均值乘天数与累计量不相容](../problems/pool/pages/legacy-bac4b15aad4d.zh.md)（未经他人验证）
 - [太阳天顶角 70° 时，式 (5) 的臭氧气团质量比瑞利气团质量小约 1.92%](../problems/pool/pages/legacy-4973ba32219e.zh.md)（未经他人验证）
 - [气溶胶光学厚度研究未明确目标波长和随机留出的分组单位](../problems/pool/pages/legacy-88e7ad42f9a7.zh.md)（未经他人验证）
+- [合成幂律算例中，位移矩的固定剔除阈值使以米计的高阶结果缺失，改用厘米却能保留](../problems/pool/pages/legacy-4c1f0f4b1fb7.zh.md)（未经他人验证）
+- [在震级 3.5 至 7.2 的 371 个格点上，精确分数核算显示可用频带下限恰为高通截止频率的 1.25 倍，上限固定为 25.808 Hz](../problems/pool/pages/legacy-a3630d7191e6.zh.md)（未经他人验证）
 - [凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97](../problems/paper-check/pages/transit-figure-9.zh.md)（未经他人验证）
 - [两组温度同幅平移时卫星偏差不变](../problems/pool/pages/legacy-f08598874b88.zh.md)（未经他人验证）
 - [综述用前一夜的基础温度定义白天海温异常](../problems/pool/pages/legacy-f7559f30ae6a.zh.md)（未经他人验证）
+- [由实度和弦长反推两组风洞试验的叶片半径](../problems/pool/pages/legacy-96c790ebebd3.zh.md)（未经他人验证）
+- [九档风速分别计算延迟降幅再平均得到 69.2%，比较两组平均延迟则得到 70.7%](../problems/pool/pages/legacy-5c50814b3e31.zh.md)（未经他人验证）
+- [引文中最高 30% 的增益指最优条件下的发电量](../problems/pool/pages/legacy-65c586723242.zh.md)（未经他人验证）
+- [两条光伏预测的归一化功率平均绝对误差相同，日电量误差却可分别为零和 −20%](../problems/pool/pages/legacy-e42340a01de6.zh.md)（未经他人验证）
 - [产量下降时，单年回收模型的份额可达 101/11](../problems/pool/pages/legacy-a29dadb46b71.zh.md)（未经他人验证）
 - [若电池分类结果来自同一评估集，按正文各类错分率推得的召回率约为 75% 至 98.33%](../problems/pool/pages/legacy-ba268beb11e6.zh.md)（未经他人验证）
+- [按相态分段计算，1 kg 材料从 20 升至 90 °C 吸热 349 kJ](../problems/pool/pages/legacy-7b04ae243188.zh.md)（未经他人验证）
+- [单一熔点平衡模型中，半熔的芒硝须保持在熔点](../problems/pool/pages/legacy-0a7f707b5393.zh.md)（未经他人验证）
 - [真空等时半圆模型中，固定截断尺度并忽略其正幂修正，圆柱半径加倍时纠缠熵增加 (c/3) ln 2 纳特](../problems/pool/pages/legacy-69e698631b51.zh.md)（未经他人验证）
 - [长时扩散下，阶数大于 1 的算符熵及乘积初态退火 Rényi 熵上界首项按 √(Dt) 增长](../problems/pool/pages/legacy-292c5d306045.zh.md)（未经他人验证）
 - [取 b = 0.2，变分计算得到单一方向的有限时间增长率 0.06574](../problems/pool/pages/legacy-49885d34faa8.zh.md)（未经他人验证）
@@ -119,6 +153,8 @@
 - [每周期左右各碰撞一次且 ρ 为正时，按转录碰撞律，仅当边界等势，右侧碰撞损失的两倍才等于一阶总碰撞损失](../problems/pool/pages/legacy-4423be796255.zh.md)（未经他人验证）
 - [双周期流动模型中，式（6）和（25）推得的耗散项与印刷式（47）相差两倍，m = 1 时符号也相反，原因待核](../problems/pool/pages/legacy-72a84cdb18cd.zh.md)（未经他人验证）
 - [这篇四页流体力学社论没有图表或边界平衡式](../problems/pool/pages/legacy-f45b4b35517f.zh.md)（未经他人验证）
+- [浅水模型一步后出现水深为零而流量非零的单元](../problems/pool/pages/legacy-017d7c5b42e0.zh.md)（未经他人验证）
+- [重建的中心差分格式可保持平底静水 20 步不变](../problems/pool/pages/legacy-f86ca6245087.zh.md)（未经他人验证）
 - [归一化测点信号不足以检验能流守恒](../problems/pool/pages/legacy-b7313845244b.zh.md)（未经他人验证）
 - [忽略等离子体系本征频率，观测推得波长 17.20 dᵢ](../problems/pool/pages/legacy-da1192296918.zh.md)（未经他人验证）
 - [若归一化工作频率对应 4.28 GHz，可推得晶格常数约 37.4334 mm](../problems/pool/pages/legacy-5fff9744ec2c.zh.md)（未经他人验证）
@@ -126,4 +162,6 @@
 - [表中四个磁各向异性能量值均与分项之和吻合](../problems/pool/pages/legacy-22b65df61e03.zh.md)（未经他人验证）
 - [磁化率张量按迹为 3 归一化时，k′ 乘以平均磁化率绝对值的倒数](../problems/pool/pages/legacy-9a403026a657.zh.md)（未经他人验证）
 - [固定晴空与全阴下行通量，若把 0.5 的云量分数误填成 0.5%，示例中的地表短波效应就从 −75 变为 −0.75 W m⁻²](../problems/pool/pages/legacy-85f36498ad14.zh.md)（未经他人验证）
+- [在氦富集参数固定、Z = 0.001 时，一倍和两倍太阳质量模型的初始氦丰度均为 Y = 0.2485，所用关系式不含质量项](../problems/pool/pages/legacy-474d2525fc6c.zh.md)（未经他人验证）
+- [用斯特藩–玻尔兹曼定律复算两个恒星模型的光度，偏差分别为 −0.01% 和 +0.53%，后者超出简单舍入范围](../problems/pool/pages/legacy-d58170daa3b5.zh.md)（未经他人验证）
 - [两种云辐射效应同时换号，相对效应不变](../problems/pool/pages/legacy-18db22f28ccb.zh.md)（未经他人验证）

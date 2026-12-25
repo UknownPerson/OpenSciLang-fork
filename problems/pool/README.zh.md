@@ -39,13 +39,13 @@
 
 | 领域 | 论文 | 记录 | 未经他人验证 |
 |---|---:|---:|---:|
-| [凝聚态物理](pages/pool-matter.zh.md) | 26 | 26 | 26 |
-| [地球与气候](pages/pool-earth.zh.md) | 63 | 63 | 63 |
-| [天体物理](pages/pool-astro.zh.md) | 38 | 39 | 39 |
-| [数学物理](pages/pool-math.zh.md) | 34 | 34 | 34 |
+| [凝聚态物理](pages/pool-matter.zh.md) | 29 | 29 | 29 |
+| [地球与气候](pages/pool-earth.zh.md) | 70 | 70 | 70 |
+| [天体物理](pages/pool-astro.zh.md) | 44 | 45 | 45 |
+| [数学物理](pages/pool-math.zh.md) | 39 | 40 | 40 |
 | [材料科学](pages/pool-materials.zh.md) | 32 | 32 | 32 |
-| [流体力学](pages/pool-fluids.zh.md) | 36 | 36 | 36 |
-| [能源科学](pages/pool-energy.zh.md) | 29 | 29 | 29 |
+| [流体力学](pages/pool-fluids.zh.md) | 44 | 44 | 44 |
+| [能源科学](pages/pool-energy.zh.md) | 37 | 37 | 37 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 17 | 20 | 20 |
 | [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 115 | 115 |
 

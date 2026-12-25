@@ -903,6 +903,27 @@
   "path": "problems/pool/entries/legacy-99e16f9ce75f.md"
  },
  {
+  "id": "legacy-450b1224d4ce",
+  "problem": "pool",
+  "title": "指定高斯初值下，三组算例在数值精度内保持平方范数",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-090006",
+  "up": "pool-math",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-450b1224d4ce.md"
+ },
+ {
   "id": "legacy-fd01db3d8533",
   "problem": "pool",
   "title": "拟议裂纹能量模型中，几何相似且材料阈值固定时，名义破坏应力随尺度 λ 按 λ^(−1/2) 变化",
@@ -922,6 +943,27 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/legacy-fd01db3d8533.md"
+ },
+ {
+  "id": "legacy-45cbeeb3a3bc",
+  "problem": "pool",
+  "title": "正向流动的矩形曼宁断面上，判据化为 F &gt; 3/2 + 3h/B",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-090029",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-45cbeeb3a3bc.md"
  },
  {
   "id": "legacy-66dbe6f7ce80",
@@ -945,6 +987,27 @@
   "path": "problems/pool/entries/legacy-66dbe6f7ce80.md"
  },
  {
+  "id": "legacy-fd2316203e34",
+  "problem": "pool",
+  "title": "佛罗里达淹没地图情景采用每年 12.7 mm 的海平面升幅",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-090029",
+  "up": "pool-earth",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-fd2316203e34.md"
+ },
+ {
   "id": "legacy-f9c8b4e1cffe",
   "problem": "pool",
   "title": "式（10）严格取 i = j 且 ω₀ &gt; 0 时，电子项分子为零",
@@ -964,6 +1027,27 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/legacy-f9c8b4e1cffe.md"
+ },
+ {
+  "id": "legacy-1b62db3376a6",
+  "problem": "pool",
+  "title": "ZrRuAs 的常压转变温度有 7.74 和 7.44 K 两个数值",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-090103",
+  "up": "pool-matter",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-1b62db3376a6.md"
  },
  {
   "id": "legacy-1d46be014109",
@@ -1048,6 +1132,48 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/legacy-17327be20b3d.md"
+ },
+ {
+  "id": "legacy-20c01e9c2f1d",
+  "problem": "pool",
+  "title": "另设显式三点波动格式可得 CFL 必要条件",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-090224",
+  "up": "pool-math",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-20c01e9c2f1d.md"
+ },
+ {
+  "id": "legacy-e3c8b6d8c140",
+  "problem": "pool",
+  "title": "光学湍流模型预设 5/3 次幂，无法按原文改变拟合区间比较指数",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-090231",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-e3c8b6d8c140.md"
  },
  {
   "id": "legacy-f2bfca58fc4e",
@@ -1512,6 +1638,48 @@
   "path": "problems/pool/entries/legacy-46d0d6cfc7f2.md"
  },
  {
+  "id": "legacy-2c70e51114c6",
+  "problem": "pool",
+  "title": "球面波阻抗在 r/λ = 1 时的复算近似值与图注相符",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-112510",
+  "up": "pool-math",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-2c70e51114c6.md"
+ },
+ {
+  "id": "legacy-50854689ef78",
+  "problem": "pool",
+  "title": "两式沿用同一有符号波速时，振幅和频率非零的行波代入后残差不恒为零",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-112522",
+  "up": "pool-math",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-50854689ef78.md"
+ },
+ {
   "id": "legacy-02908cb50b6c",
   "problem": "pool",
   "title": "一个热源的位置从 0.8 移至 0.74 后，S1 变号",
@@ -1594,6 +1762,48 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/legacy-e60bd2b40b7a.md"
+ },
+ {
+  "id": "legacy-05ad608040cf",
+  "problem": "pool",
+  "title": "一个孤子算例中，改变 γa 项的符号并重推 β₂ 后，有限差分残差从 1.30 降至约 3 × 10⁻¹¹",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-112632",
+  "up": "pool-math",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-05ad608040cf.md"
+ },
+ {
+  "id": "legacy-4bfd0eb9eb6c",
+  "problem": "pool",
+  "title": "图 1 的整数阶特例满足式（9）至（11）",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-112642",
+  "up": "pool-math",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-4bfd0eb9eb6c.md"
  },
  {
   "id": "legacy-5a0c37c5e919",
@@ -1911,6 +2121,27 @@
   "path": "problems/pool/entries/legacy-6136c6293146.md"
  },
  {
+  "id": "legacy-87cb5e4e1a4a",
+  "problem": "pool",
+  "title": "Reλ = 70 的湍流谱图未给出拟合指数和区间",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-120009",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-87cb5e4e1a4a.md"
+ },
+ {
   "id": "legacy-d41a0ab43953",
   "problem": "pool",
   "title": "取表 1 中心值与 4 mm 自由板厚度，水平剪切波一阶截止频率约为 187.989 kHz",
@@ -1930,6 +2161,27 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/legacy-d41a0ab43953.md"
+ },
+ {
+  "id": "legacy-16e42f99ed8c",
+  "problem": "pool",
+  "title": "数值滤波未知时，含畸变和不含畸变的合成谱在相同 76 个频点均能拟合出 −3.708448 的斜率",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-120024",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-16e42f99ed8c.md"
  },
  {
   "id": "legacy-b8df453e94f8",
@@ -2079,6 +2331,48 @@
   "path": "problems/pool/entries/legacy-976043342f9f.md"
  },
  {
+  "id": "legacy-182150597cbf",
+  "problem": "pool",
+  "title": "精确分数复算支持 j/f 恒等式",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-122350",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-182150597cbf.md"
+ },
+ {
+  "id": "legacy-e9153f230291",
+  "problem": "pool",
+  "title": "粗糙度恒定时，直接积分前沿方程得到的增长项比式（11）多一个因子 2",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-122410",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-e9153f230291.md"
+ },
+ {
   "id": "legacy-d295b7432616",
   "problem": "pool",
   "title": "试样尺寸固定时，模量随平行节理数增加而下降",
@@ -2182,6 +2476,48 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/legacy-1e6d6120e980.md"
+ },
+ {
+  "id": "legacy-c21aa80b48ac",
+  "problem": "pool",
+  "title": "弱耦合 BCS 计算草案为平均场能隙消失温度给出毫开尔文上下界",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-122536",
+  "up": "pool-matter",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-c21aa80b48ac.md"
+ },
+ {
+  "id": "legacy-d29da9063c3f",
+  "problem": "pool",
+  "title": "库珀对间距增加 10% 时，库仑能变化的精算值为 −11.86 meV，线性近似为 −13 meV",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-122548",
+  "up": "pool-matter",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-d29da9063c3f.md"
  },
  {
   "id": "legacy-309e9903273f",
@@ -2413,6 +2749,48 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/legacy-c0e9a32ab98e.md"
+ },
+ {
+  "id": "legacy-4d351d70de39",
+  "problem": "pool",
+  "title": "统一单位后，30 个可解析完整行中有 25 行的热电功率因子复算偏差在 2.2% 以内",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-130159",
+  "up": "pool-energy",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-4d351d70de39.md"
+ },
+ {
+  "id": "legacy-7231c955a716",
+  "problem": "pool",
+  "title": "涂层研究表中电导率一栏使用了电阻率单位",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-130213",
+  "up": "pool-energy",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-7231c955a716.md"
  },
  {
   "id": "legacy-ec71e390ed7b",
@@ -2772,6 +3150,27 @@
   "path": "problems/pool/entries/legacy-cef2298627fa.md"
  },
  {
+  "id": "legacy-f0af94331486",
+  "problem": "pool",
+  "title": "同历元且误差独立时，J1023+0038 实测自转频率与 J16、B20 预测分别相差 1.777σ 和 0.089σ，均在 3σ 内",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-140231",
+  "up": "pool-astro",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-f0af94331486.md"
+ },
+ {
   "id": "legacy-41667c019caa",
   "problem": "pool",
   "title": "取 b₀ = 4m、a_T = ma_K 时，Teo 与 Kerr 的弱偏折截断式重合",
@@ -2814,6 +3213,90 @@
   "path": "problems/pool/entries/legacy-441bb5e458f7.md"
  },
  {
+  "id": "legacy-184bd6ec5d36",
+  "problem": "pool",
+  "title": "太阳风动压在 120 秒内从约 1.34 升至 2.68 nPa，符合初筛条件",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-140321",
+  "up": "pool-astro",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-184bd6ec5d36.md"
+ },
+ {
+  "id": "legacy-928c6660a80a",
+  "problem": "pool",
+  "title": "均匀磁场近似下，反转极性会使两个带符号因子同时变号，估算能量不变",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-140338",
+  "up": "pool-astro",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-928c6660a80a.md"
+ },
+ {
+  "id": "legacy-8c022465a346",
+  "problem": "pool",
+  "title": "假设近海和验潮站海面趋势一致，取抬升为正，把地面运动加到相对海面速率上，可复现济州与仁川两站的升速排名反转",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-140357",
+  "up": "pool-earth",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-8c022465a346.md"
+ },
+ {
+  "id": "legacy-631571febbb5",
+  "problem": "pool",
+  "title": "表 1 和第 5 节给出的全球海平面敏感度专家估计，中心值相差每世纪每开尔文 0.05 米，上限相差 0.12 米，原因未定",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-140419",
+  "up": "pool-earth",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-631571febbb5.md"
+ },
+ {
   "id": "legacy-e5676b67a67b",
   "problem": "pool",
   "title": "冰厚从 500 米增至 2800 米时，经验有效压力与覆冰压力之比从 1/4 降至 1/25",
@@ -2854,6 +3337,27 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/legacy-c01f6ea0ecb8.md"
+ },
+ {
+  "id": "legacy-a65ae5aa799c",
+  "problem": "pool",
+  "title": "预印本第 3 版中，按式（2）对色散量求脉冲相位的导数，所得符号与式（26b）相反",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-141736",
+  "up": "pool-astro",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-a65ae5aa799c.md"
  },
  {
   "id": "legacy-abb378de93f5",
@@ -2940,6 +3444,48 @@
   "path": "problems/pool/entries/legacy-dfc65d888467.md"
  },
  {
+  "id": "legacy-c979727c2344",
+  "problem": "pool",
+  "title": "五天累计同为 30 mm 的合成算例中，降水由三天均摊改为一天集中时，饱和响应下的 γ 从 3/40 降至 3/80，线性响应下则不变",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-143109",
+  "up": "pool-earth",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-c979727c2344.md"
+ },
+ {
+  "id": "legacy-fcd9eda19e53",
+  "problem": "pool",
+  "title": "同样年降水 100 mm，分布在 1 到 100 个湿日时，湿日平均强度从每天 100 mm 降至 1 mm",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-143126",
+  "up": "pool-earth",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-fcd9eda19e53.md"
+ },
+ {
   "id": "legacy-e1295cec073b",
   "problem": "pool",
   "title": "用混合、UNESCO 和 UNEP 三套阈值重分同一组干燥指数，表 5 的 18 个标签分别有 5、4、7 个不符",
@@ -3022,6 +3568,48 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/legacy-88e7ad42f9a7.md"
+ },
+ {
+  "id": "legacy-4c1f0f4b1fb7",
+  "problem": "pool",
+  "title": "合成幂律算例中，位移矩的固定剔除阈值使以米计的高阶结果缺失，改用厘米却能保留",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-143252",
+  "up": "pool-earth",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-4c1f0f4b1fb7.md"
+ },
+ {
+  "id": "legacy-a3630d7191e6",
+  "problem": "pool",
+  "title": "在震级 3.5 至 7.2 的 371 个格点上，精确分数核算显示可用频带下限恰为高通截止频率的 1.25 倍，上限固定为 25.808 Hz",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-143308",
+  "up": "pool-earth",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-a3630d7191e6.md"
  },
  {
   "id": "transit-figure-9",
@@ -3172,6 +3760,90 @@
   "path": "problems/pool/entries/legacy-f7559f30ae6a.md"
  },
  {
+  "id": "legacy-96c790ebebd3",
+  "problem": "pool",
+  "title": "由实度和弦长反推两组风洞试验的叶片半径",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-145933",
+  "up": "pool-energy",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-96c790ebebd3.md"
+ },
+ {
+  "id": "legacy-5c50814b3e31",
+  "problem": "pool",
+  "title": "九档风速分别计算延迟降幅再平均得到 69.2%，比较两组平均延迟则得到 70.7%",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-145949",
+  "up": "pool-energy",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-5c50814b3e31.md"
+ },
+ {
+  "id": "legacy-65c586723242",
+  "problem": "pool",
+  "title": "引文中最高 30% 的增益指最优条件下的发电量",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-150007",
+  "up": "pool-energy",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-65c586723242.md"
+ },
+ {
+  "id": "legacy-e42340a01de6",
+  "problem": "pool",
+  "title": "两条光伏预测的归一化功率平均绝对误差相同，日电量误差却可分别为零和 −20%",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-150031",
+  "up": "pool-energy",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-e42340a01de6.md"
+ },
+ {
   "id": "legacy-fc3999fd3d1a",
   "problem": "pool",
   "title": "交换两格相反的相对涡度，粗格观测不变，细格势涡平方积分却可改变",
@@ -3233,6 +3905,48 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/legacy-ba268beb11e6.md"
+ },
+ {
+  "id": "legacy-7b04ae243188",
+  "problem": "pool",
+  "title": "按相态分段计算，1 kg 材料从 20 升至 90 °C 吸热 349 kJ",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-150130",
+  "up": "pool-energy",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-7b04ae243188.md"
+ },
+ {
+  "id": "legacy-0a7f707b5393",
+  "problem": "pool",
+  "title": "单一熔点平衡模型中，半熔的芒硝须保持在熔点",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-150147",
+  "up": "pool-energy",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-0a7f707b5393.md"
  },
  {
   "id": "legacy-2c5d9c28a528",
@@ -3508,6 +4222,48 @@
   "path": "problems/pool/entries/legacy-f45b4b35517f.md"
  },
  {
+  "id": "legacy-017d7c5b42e0",
+  "problem": "pool",
+  "title": "浅水模型一步后出现水深为零而流量非零的单元",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-154139",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-017d7c5b42e0.md"
+ },
+ {
+  "id": "legacy-f86ca6245087",
+  "problem": "pool",
+  "title": "重建的中心差分格式可保持平底静水 20 步不变",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-154155",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-f86ca6245087.md"
+ },
+ {
   "id": "legacy-b7313845244b",
   "problem": "pool",
   "title": "归一化测点信号不足以检验能流守恒",
@@ -3653,6 +4409,48 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/legacy-85f36498ad14.md"
+ },
+ {
+  "id": "legacy-474d2525fc6c",
+  "problem": "pool",
+  "title": "在氦富集参数固定、Z = 0.001 时，一倍和两倍太阳质量模型的初始氦丰度均为 Y = 0.2485，所用关系式不含质量项",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-161231",
+  "up": "pool-astro",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-474d2525fc6c.md"
+ },
+ {
+  "id": "legacy-d58170daa3b5",
+  "problem": "pool",
+  "title": "用斯特藩–玻尔兹曼定律复算两个恒星模型的光度，偏差分别为 −0.01% 和 +0.53%，后者超出简单舍入范围",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-161252",
+  "up": "pool-astro",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-d58170daa3b5.md"
  },
  {
   "id": "legacy-cb82eb448265",

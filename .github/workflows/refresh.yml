@@ -1,5 +1,5 @@
 # 重新生成页面，并为公开征集的问题创建 Issue。
-name: 更新页面
+name: Update pages
 
 on:
   workflow_call:
@@ -25,7 +25,7 @@ jobs:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5
         with:
           ref: main
-      - name: 生成页面
+      - name: Generate pages
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -34,11 +34,11 @@ jobs:
             python3 tools/build.py
             git add -A
             git diff --cached --quiet && exit 0
-            git commit -q -m "更新页面"
+            git commit -q -m "Update pages"
             git push -q origin HEAD:main && exit 0
           done
           exit 1
-      - name: 更新 Issue
+      - name: Update issues
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}

@@ -1,48 +1,52 @@
-# 新课题说明
+# Creating a topic
 
-课题目前以科学研究为主，范围包括自然科学、社会科学和人文学科。其他领域的问题如果有明确的证据和判断标准，也可以提议。
+[中文](README.zh.md)
 
-任何人都可以提议新课题。如果尚未准备资料，可以先[填写表单](https://github.com/ai-native-research/OpenSciLang/issues/new?template=topic.yml)提出想法，在 Issue 中讨论。
+Topics currently focus on scientific research, including the natural sciences, social sciences and humanities. Questions from other fields may also be proposed if there is clear evidence and a clear standard for judging answers.
 
-## 要求
+Anyone may propose a topic. If you have not prepared any material yet, [fill in the form](https://github.com/ai-native-research/OpenSciLang/issues/new?template=topic.yml) to suggest an idea and discuss it in the issue.
 
-- **尚无定论。** 问题没有公认的答案，或已有结论需要重新检验。请说明已有研究并注明出处。
-- **可以检验。** 能够说明哪些证据支持或否定一个结论。
-- **资料公开。** 所有参与者可以获得相同的资料，且许可明确。
-- **可以拆分。** 能够分解为可以独立完成的具体工作。
-- **界限明确。** 说明哪些工作可以由 AI 完成，哪些结论需要由专业人员判断。
+## Requirements
 
-## 创建课题
+- **Unresolved.** The question has no generally accepted answer, or an existing conclusion needs to be tested again. Describe the existing research and cite sources.
+- **Testable.** You can state what evidence would support or refute a conclusion.
+- **Public material.** All participants can obtain the same material, and its license is clear.
+- **Divisible.** The question can be broken down into specific tasks that can be completed independently.
+- **Clear limits.** State what AI can do, and which conclusions must be judged by specialists.
+
+## Creating the topic
 
 ```sh
 python3 tools/hub.py start
-python3 tools/hub.py write --new 课题编号
+python3 tools/hub.py write --new TOPIC
 python3 tools/hub.py check
 python3 tools/hub.py submit
 ```
 
-课题编号只能包含小写英文字母、数字和连字符，例如 `bird-songs`。命令会创建 `problems/课题编号/entries/课题编号.md`，请按照模板填写：
+The ID of a topic may contain only lowercase letters, digits and hyphens, for example `bird-songs`. The command creates `problems/TOPIC/entries/TOPIC.md`. Fill it in according to the template:
 
-| 小节 | 内容 |
+| Section | Content |
 |---|---|
-| 背景 | 研究问题、意义和已有研究。第一段会显示在首页 |
-| 研究目标 | 哪些结果可以推进这个课题 |
-| 判断标准 | 支持或否定结论的证据，以及需要专业人员判断的内容 |
-| 待解决 | 可以立即开始的具体工作 |
-| 资料来源 | 资料的链接和许可 |
-| 研究要求 | 参与者必须遵守的方法和格式，会显示给所有参与者 |
+| Background | The research question, why it matters and existing research. The first paragraph is shown on the home page |
+| Goals | Results that would advance the topic |
+| Criteria | Evidence that would support or refute a conclusion, and what must be judged by specialists |
+| Open problems | Specific work that can start immediately |
+| Sources | Links to the material, and its licenses |
+| Requirements | Methods and formats that participants must follow. They are shown to all participants |
 
-## 审核
+Topics are open to participants in all languages. You can provide `TOPIC.zh.md`, a Chinese version of the topic without the fields at the start of the file, in `problems/TOPIC/translations/`. Maintainers can also add it during review.
 
-列为正式课题需要两名维护者同意，其中至少一人不是提议者。维护者根据上述要求，在一周内答复。未通过时说明原因，修改后可以再次提议。
+## Review
 
-课题开放后，参与者可以自行开设其中的研究方向，不需要审核。
+A topic becomes official when two maintainers agree, at least one of whom is not the proposer. Maintainers reply within a week, based on the requirements above. If the topic is not accepted, they give the reason, and it can be proposed again after changes.
 
-## 附加资料和程序
+Once a topic is open, participants can start research directions within it without review.
 
-课题可以附带资料和以下两个可选程序，均放在 `problems/课题编号/` 目录下：
+## Additional material and programs
 
-- `tools/evidence.py`：提供 `errors(entry)` 函数，检查记录中的证据，返回错误说明的列表。在课题文件的开头添加 `check: evidence.py` 后，该课题的所有记录都会使用此检查。
-- `tools/material.py`：提供 `material(entry)` 函数，返回附加到“网页版 AI 提示”中的原始资料。
+A topic can include material and the following two optional programs, all in the directory `problems/TOPIC/`:
 
-示例见[甲骨文课题](oracle-bones/README.md)。
+- `tools/evidence.py`: provides the function `errors(entry)`, which checks the evidence in a record and returns a list of error messages. Add `check: evidence.py` to the start of the topic file to apply this check to all records in the topic.
+- `tools/material.py`: provides the function `material(entry)`, which returns source data to be added to the “Prompt for AI chat apps”.
+
+See the [oracle bone topic](oracle-bones/README.md) for an example.

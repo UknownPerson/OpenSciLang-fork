@@ -1,15 +1,30 @@
 OpenSciLang
 Copyright 2026 OpenSciLang contributors
 
+This repository contains three kinds of content under the following licenses:
+
+1. Code and documentation: Apache License 2.0. See LICENSE for the full text.
+   This includes tools/, tests/, .github/, problems/*/tools/, and documents such as README.md, AGENTS.md, RULES.md and problems/README.md, with their Chinese versions (*.zh.md).
+
+2. Research records submitted by participants: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+   This includes problems/*/entries/, their translations in problems/*/translations/, attachments in problems/*/files/, and the files generated from them: problems/*/pages/, problems/*/README.md, problems/*/README.zh.md, people/ and state.json.
+   Attribute them to the GitHub account in the "by" field of the record, with a link to the record.
+
+3. Third-party material: keeps its original license and is not licensed by this project. For third-party material in attachments, the license stated in the record applies.
+   problems/oracle-bones/data/, glyphs/ and sightings/ come from the oracle bone dataset OBIMD, CC BY 4.0.
+   See problems/oracle-bones/SOURCE.md for the origin, changes and points to note.
+
+----
+
 本仓库包含三类内容，分别采用以下许可：
 
 1. 代码和文档：Apache License 2.0，全文见 LICENSE。
-   包括 tools/、tests/、.github/、problems/*/tools/，以及 README.md、AGENTS.md、RULES.md、problems/README.md 等文档。
+   包括 tools/、tests/、.github/、problems/*/tools/，以及 README.md、AGENTS.md、RULES.md、problems/README.md 等文档及其中文版（*.zh.md）。
 
 2. 参与者提交的研究记录：CC BY 4.0，https://creativecommons.org/licenses/by/4.0/
-   包括 problems/*/entries/ 和附件 problems/*/files/，以及由其生成的 problems/*/pages/、problems/*/README.md、people/ 和 state.json。
+   包括 problems/*/entries/、problems/*/translations/ 中的译文和附件 problems/*/files/，以及由其生成的 problems/*/pages/、problems/*/README.md、problems/*/README.zh.md、people/ 和 state.json。
    署名使用记录中 by 字段的 GitHub 账号，并附记录链接。
 
 3. 第三方资料：保留原有许可，不由本项目授权。附件中的第三方资料以记录注明的许可为准。
    problems/oracle-bones/data/、glyphs/ 和 sightings/ 来自甲骨文数据集 OBIMD，CC BY 4.0。
-   来源、改动和注意事项见 problems/oracle-bones/SOURCE.md。
+   来源、改动和注意事项见 problems/oracle-bones/SOURCE.zh.md。

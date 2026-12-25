@@ -18,7 +18,7 @@ RENAMED = {"做了什么": "研究过程", "没把握的地方": "不确定之�
 SECTIONS = {"研究过程": "Method", "依据": "Evidence", "不确定之处": "Uncertainties", "待解决": "Open problems", "背景": "Background", "研究要求": "Requirements",
             "排除的记录": "Excluded records", "研究目标": "Goals", "判断标准": "Criteria", "资料来源": "Sources", "试运行说明": "Trial status", "示例": "Examples"}
 RENAMED.update({en.lower(): zh for zh, en in SECTIONS.items()})
-WORDS = {"结果一致": "results agree", "结果不一致": "results disagree", "部分一致": "results partly agree", "更新版本": "updated version", "解决了该问题": "problem solved",
+WORDS = {"标题": "Title", "结果一致": "results agree", "结果不一致": "results disagree", "部分一致": "results partly agree", "更新版本": "updated version", "解决了该问题": "problem solved",
          "未经他人验证": "not verified by others", "已验证，结果一致": "verified, results agree", "已验证，结果不一致": "verified, results disagree", "已验证，结论有分歧": "verified, conclusions differ",
          "待研究": "open", "研究中": "in progress", "已解决": "solved", "已有更新版本": "superseded by an updated version", "，依据待复查": "; evidence needs review"}
 LANGS = ("zh", "en")
@@ -58,7 +58,9 @@ def saved():
 
 
 def language(text):
-    """根据标题判断记录的语言。英文记录可以引用少量汉字。"""
+    """根据标题判断使用中文还是英文与作者沟通。英文标题可以包含少量汉字，中文以外的语言使用英文。"""
+    if re.search(r"[\u3040-\u30ff\uac00-\ud7af]", text):
+        return "en"
     return "zh" if 4 * len(re.findall(r"[\u3400-\u9fff]", text)) > len(re.findall(r"[A-Za-z]", text)) else "en"
 
 
@@ -99,19 +101,19 @@ def parse(text):
     """两行 --- 之间是“字段: 值”，方括号表示列表；其后是正文。"""
     m = re.match(r"---\r?\n(.*?)\r?\n---\r?\n(.*)", text, re.S)
     if not m:
-        raise ValueError("文件开头缺少由两行 --- 包围的字段")
+        raise ValueError(tr("文件开头缺少由两行 --- 包围的字段", "the file must start with fields enclosed by two lines of ---"))
     head = OrderedDict()
     for line in m[1].splitlines():
         line = re.sub(r"(^|\s)#.*$", "", line).rstrip()
         if not line.strip():
             continue
         if ":" not in line:
-            raise ValueError(f"无法识别这一行：{line}")
+            raise ValueError(tr(f"无法识别这一行：{line}", f"cannot read this line: {line}"))
         k, v = line.split(":", 1)
         v = v.strip()
         if v.startswith("["):
             if not v.endswith("]"):
-                raise ValueError(f"{k.strip()} 的方括号没有闭合")
+                raise ValueError(tr(f"{k.strip()} 的方括号没有闭合", f"the brackets of {k.strip()} are not closed"))
             v = [x.strip().strip("\"'") for x in v[1:-1].split(",") if x.strip()]
         head[k.strip()] = v
     noted, end, rest = m[2].rpartition("-->")  # 只在最后一个注释结束之前查找，避免反复搜索没有结束的注释
@@ -136,7 +138,6 @@ class Entry:
         s = STAMPED.fullmatch(self.id)
         self.login = s[2] if s else ""  # 编号中包含的账号；自定义编号没有
         self.at = s[1] if s else self.get("at")
-
         self.other = {}  # 语言 -> (标题, 小节)，来自课题的翻译文件
 
     def name(self):

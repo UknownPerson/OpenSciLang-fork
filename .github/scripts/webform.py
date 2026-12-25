@@ -10,20 +10,24 @@ from urllib.request import Request, urlopen
 from common import REPO, ROOT, api, bullets, notify, say, url
 import check as checker
 from build import safe
-from lib import IMAGES, World, code_lines, read_files, world
+from lib import IMAGES, World, code_lines, read_files, tr, use, word, world
 
-FIELDS = {"相关记录编号": "target", "提交类型": "how", "结论": "title", "研究过程": "did", "依据": "proof", "不确定之处": "unsure", "待解决": "gap", "使用的 AI": "ai",
-          "问题": "title", "问题说明": "gap"}
-HOW = {"后续研究的结果": "", "验证：结果一致": "holds", "验证：结果不一致": "fails", "验证：部分一致": "partly", "解决了该问题": "holds"}
+# 表单有中文和英文两种，栏目和选项的名称与 .github/ISSUE_TEMPLATE 中的文件一致
+LABELS = {"zh": {"相关记录编号": "target", "提交类型": "how", "结论": "title", "研究过程": "did", "依据": "proof", "不确定之处": "unsure", "待解决": "gap", "使用的 AI": "ai", "问题": "title", "问题说明": "gap"},
+          "en": {"Record ID": "target", "Type of submission": "how", "Conclusion": "title", "Method": "did", "Evidence": "proof", "Uncertainties": "unsure", "Open problems": "gap", "AI used": "ai", "Question": "title", "Details": "gap"}}
+HOW = {"后续研究的结果": "", "验证：结果一致": "holds", "验证：结果不一致": "fails", "验证：部分一致": "partly", "解决了该问题": "solved",
+       "Result of follow-up research": "", "Verification: results agree": "holds", "Verification: results disagree": "fails", "Verification: results partly agree": "partly", "Problem solved": "solved"}
 
 
 def read_form(body):
-    """表单内容的格式为“### 栏目名”加正文。同名栏目只取第一个。"""
+    """表单内容的格式为“### 栏目名”加正文。同名栏目只取第一个。根据第一个栏目确定语言，并以该语言回复。"""
     got, now = {}, None
+    first = next((line[4:].strip() for line in body.splitlines() if line.startswith("### ")), "")
+    fields = LABELS[use("zh" if first in LABELS["zh"] else "en")]
     for line in body.replace("\r\n", "\n").split("\n"):
         name = line[4:].strip() if line.startswith("### ") else None
-        if name in FIELDS and FIELDS[name] not in got:
-            now = FIELDS[name]
+        if name in fields and fields[name] not in got:
+            now = fields[name]
             got[now] = []
         elif now:
             got[now].append(line)
@@ -46,33 +50,34 @@ def to_entry(form, issue, w):
     """返回 (路径, 内容, 错误)。"""
     target = one(form.get("target", "")).strip("`")
     if target not in w.entries:
-        return "", "", [f"“相关记录编号”中的“{target}”不存在。编号显示在记录页面的“参与”一节，也是页面网址的最后一段"]
+        return "", "", [tr(f"“相关记录编号”中的“{target}”不存在。编号显示在记录页面的“参与”一节，也是页面网址的最后一段", f"The record “{target}” given in “Record ID” does not exist. The ID is shown under “Participate” on the page of the record, and is the last part of its address")]
     question = "how" not in form
     if not question and form["how"] not in HOW:
-        return "", "", ["“提交类型”需要从选项中选择"]
+        return "", "", [tr("“提交类型”需要从选项中选择", "Choose one of the options for “Type of submission”")]
     if not question and not form.get("proof"):
-        return "", "", ["“依据”未填写。如果还没有研究结果，请使用“提出问题”表单"]
+        return "", "", [tr("“依据”未填写。如果还没有研究结果，请使用“提出问题”表单", "“Evidence” is empty. If there is no result yet, use the form “Ask a question”")]
     x = w.entries[w.latest(target)]
     how = "" if question else HOW[form["how"]]
-    if form.get("how") == "解决了该问题" and x.claim:
-        return "", "", ["所选记录是研究结果，不是问题。请将“提交类型”改为“验证”或“后续研究的结果”"]
-    if form.get("how", "").startswith("验证") and not x.claim:
-        return "", "", ["所选记录是问题，不是研究结果。请将“提交类型”改为“解决了该问题”或“后续研究的结果”"]
+    if how == "solved" and x.claim:
+        return "", "", [tr("所选记录是研究结果，不是问题。请将“提交类型”改为“验证”或“后续研究的结果”", "The record is a result, not a question. Change “Type of submission” to one of the verifications or to “Result of follow-up research”")]
+    if how in ("holds", "fails", "partly") and not x.claim:
+        return "", "", [tr("所选记录是问题，不是研究结果。请将“提交类型”改为“解决了该问题”或“后续研究的结果”", "The record is a question, not a result. Change “Type of submission” to “Problem solved” or “Result of follow-up research”")]
+    how = "holds" if how == "solved" else how
     up, uses = w.place(x.id, "about" if how else "from")
     login = issue["user"]["login"]
     at = re.sub(r"[-:]", "", issue["created_at"])[:15].replace("T", "-")
     xid = f"{at}-{login.lower()}-{issue['number'] % 65536:04x}"
-    head = [("by", login), ("ai", one(form.get("ai", "")) or "未说明"), ("decided", "human"), ("at", at), ("from", up), ("uses", f"[{', '.join(uses)}]")]
+    head = [("by", login), ("ai", one(form.get("ai", "")) or tr("未说明", "not stated")), ("decided", "human"), ("at", at), ("from", up), ("uses", f"[{', '.join(uses)}]")]
     if how:
-        head += [("about", x.id), ("result", how), ("redid", "见“研究过程”")]
+        head += [("about", x.id), ("result", how), ("redid", tr("见“研究过程”", "see “Method”"))]
     if question:
         head.append(("call", "yes"))
     if x.get("sign"):
         head.append(("sign", one(x.get("sign"), 20)))
     head.append(("issue", issue["number"]))
-    parts = [("待解决", form.get("gap", ""))] if question else [("研究过程", form.get("did", "")), ("依据", form["proof"]), ("不确定之处", form.get("unsure") or "提交者未填写。"), ("待解决", form.get("gap", ""))]
+    parts = [("待解决", form.get("gap", ""))] if question else [("研究过程", form.get("did", "")), ("依据", form["proof"]), ("不确定之处", form.get("unsure") or tr("提交者未填写。", "Not filled in by the submitter.")), ("待解决", form.get("gap", ""))]
     text = "---\n" + "".join(f"{k}: {v}".rstrip() + "\n" for k, v in head) + f"---\n\n# {re.sub(r'^#+ *', '', ' '.join(form.get('title', '').split(chr(10))[0].split()))}\n"
-    text += "".join(f"\n## {k}\n{para(v)}\n" for k, v in parts if v.strip())
+    text += "".join(f"\n## {word(k)}\n{para(v)}\n" for k, v in parts if v.strip())
     return f"problems/{x.problem}/entries/{xid}.md", text, []
 
 
@@ -103,7 +108,7 @@ def take_files(path, text, got, fetch=download):
         try:
             data, kind = got[url] = got.get(url) or fetch(url)
         except (OSError, HTTPException):
-            return head + text, {}, [f"附件 {url} 下载失败。请稍后编辑此 Issue 并保存，以重新检查；仍然失败时请重新上传文件"]
+            return head + text, {}, [tr(f"附件 {url} 下载失败。请稍后编辑此 Issue 并保存，以重新检查；仍然失败时请重新上传文件", f"The attachment {url} could not be downloaded. Edit and save this issue later to run the check again. If it still fails, upload the file again")]
         tail = unquote(url.rsplit("/", 1)[1])
         if "/assets/" in url:
             name = f"file-{len(names) + 1}{SUFFIX.get(kind, '.bin')}"
@@ -154,13 +159,13 @@ def main():
         if not errors:
             errors, human, _, added = checker.entries(files, {path: text}, issue["user"]["login"], ("issue",))
             errors += checker.attachments({p: len(d) for p, d in uploads.items()}, uploads.get, [path])[0]
-            errors = [e.replace(f"{path}：", "") for e in errors]
-            human = [e.replace(f"{path}：", "") for e in human]
+            errors = [e.replace(checker.at(path, ""), "") for e in errors]
+            human = [e.replace(checker.at(path, ""), "") for e in human]
         if errors:
-            say(n, f"**检查未通过。请编辑此 Issue 并修改以下内容，保存后会自动重新检查：**\n\n{bullets(errors)}")
+            say(n, tr(f"**检查未通过。请编辑此 Issue 并修改以下内容，保存后会自动重新检查：**\n\n{bullets(errors)}", f"**The check failed. Edit this issue to fix the following. It is checked again when you save:**\n\n{bullets(errors)}"))
             sys.exit(1)
         if human:
-            return say(n, f"**检查未发现错误，以下情况需要维护者审核：**\n\n{bullets(human)}")
+            return say(n, tr(f"**检查未发现错误，以下情况需要维护者审核：**\n\n{bullets(human)}", f"**The check found no errors. The following requires review by a maintainer:**\n\n{bullets(human)}"))
         (ROOT / path).write_text(text, encoding="utf-8")
         for p, data in uploads.items():
             (ROOT / p).parent.mkdir(parents=True, exist_ok=True)
@@ -174,7 +179,7 @@ def main():
     else:
         raise RuntimeError("推送失败，已重试三次")
     x = world().entries[added[0]["id"]]
-    say(n, f"已发布：[{safe(x.title)}]({url(x)})。页面将在几分钟内生成。该记录被引用或验证时，会在此处通知。")
+    say(n, tr(f"已发布：[{safe(x.title)}]({url(x)})。页面将在几分钟内生成。该记录被引用或验证时，会在此处通知。", f"Published: [{safe(x.title, 240)}]({url(x)}). The page will be generated within a few minutes. You will be notified here when the record is cited or verified."))
     api(f"repos/{REPO}/issues/{n}", "PATCH", state="closed", state_reason="completed")
     notify(added, n)
 

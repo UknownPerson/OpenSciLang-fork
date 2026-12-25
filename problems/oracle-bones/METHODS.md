@@ -1,38 +1,40 @@
-# 甲骨文课题的研究方法
+# Methods of the oracle bone topic
 
-本文说明课题的研究问题、方法和局限。具体要求见[课题主页](README.md)。
+[中文](METHODS.zh.md)
 
-## 研究问题
+This document describes the research questions, methods and limitations of the topic. See the [topic page](README.md) for the specific requirements.
 
-甲骨文是商代刻在龟甲和兽骨上的占卜记录。本课题使用的资料中，有 528 个字未释读，即没有对应的今字。
+## Research questions
 
-课题研究的问题是：仅根据一个字出现的语境和字形，可以在多大程度上确定它的含义范围，例如人名、地名、祭品或动作。具体包括三个方面：
+Oracle bone inscriptions are records of divination carved on turtle shells and animal bones in the Shang dynasty. In the data used by this topic, 528 characters are undeciphered, meaning that they have no corresponding modern character.
 
-1. **用法。** 卜辞的句式较为固定，例如“在”“于”之后多为地点。根据一个字常见的位置，可以推测其用法。
-2. **字形。** 核对被归为同一个字的拓片，判断归类是否正确。
-3. **方法。** 测量根据语境识字的方法的准确程度。
+The topic asks to what extent the contexts and shape of a character alone can narrow down its meaning, for example to a personal name, a place name, an offering or an action. There are three aspects:
 
-## 研究方法
+1. **Usage.** The sentence patterns of the inscriptions are fairly fixed. For example, 在 (at) and 于 (to, at) are usually followed by a place. The usual positions of a character suggest how it is used.
+2. **Shape.** Rubbings assigned to the same character are compared to determine whether the assignment is correct.
+3. **Method.** The accuracy of methods that identify characters by context is measured.
 
-| 步骤 | 说明 |
+## Research methods
+
+| Step | Description |
 |---|---|
-| 提出结论 | 结论应当可以被否定，例如“该字出现在‘在’‘于’之后的比例高于其他字” |
-| 收集证据 | 照录卜辞原文并注明片号，程序核对片号和原文是否存在。研究具体的字时至少需要 3 条；该字的用例不足 3 条，或提交的是验证记录时，至少需要 1 条 |
-| 查找反例 | 查找与结论不符的用例，并写入“不确定之处” |
-| 测试方法 | 隐去一个已释读的字，由程序从五组用例中选出属于同一个字的一组。随机选择的正确率约为 20%。调整参数和最终测试须使用不同的试题 |
-| 验证 | 由其他参与者从原始资料独立重复统计，并公开结果 |
+| State a conclusion | It should be possible to refute it, for example “this character follows 在 and 于 more often than other characters do” |
+| Collect evidence | Quote the original text and give the piece number. A program checks that both exist. Research on a specific character needs at least 3 quotations. If the character has fewer than 3 examples, or if the record is a verification, at least 1 is needed |
+| Look for counterexamples | Look for examples that do not fit the conclusion, and report them under “Uncertainties” |
+| Test the method | A deciphered character is hidden, and a program chooses which of five groups of examples belongs to the same character. Random choice scores about 20%. Use different questions for tuning parameters and for the final test |
+| Verify | Other participants repeat the counts independently from the source data and publish the results |
 
-测试程序为 [exam.py](tools/exam.py)，各方法的成绩见[方法比较](pages/best-reader.md)。
+The test program is [exam.py](tools/exam.py). See the [comparison of methods](pages/best-reader.md) for the scores.
 
-## 局限
+## Limitations
 
-- 结论仅描述用法。释读需要由甲骨文学者判断。
-- 测试使用已释读的字，成绩不能直接推广到未释读的字。
-- 部分字的用例很少。内容相近的卜辞可能是对同一件事的重复占卜，不能视为相互独立的证据。
-- 资料中未标注今字，不表示学界没有相关研究，得出结论前需要检索文献。
+- Conclusions describe usage only. Decipherment must be judged by specialists in oracle bone script.
+- The tests use deciphered characters. Their scores cannot be applied directly to undeciphered characters.
+- Some characters have very few examples. Inscriptions with similar content may be repeated divinations about the same event and cannot be treated as independent evidence.
+- The absence of a modern equivalent in the data does not mean that scholars have not studied the character. Search the literature before drawing a conclusion.
 
-## 资料
+## Data
 
-资料来自公开数据集 OBIMD，使用了其中 10077 片。来源、改动和许可见[资料说明](SOURCE.md)。
+The data comes from the public dataset OBIMD, of which 10,077 pieces are used. See [Data sources](SOURCE.md) for its origin, the changes made and the license.
 
-对研究问题或方法有意见，请提交 [Issue](https://github.com/ai-native-research/OpenSciLang/issues/new)。
+Comments on the research questions or methods can be submitted as an [issue](https://github.com/ai-native-research/OpenSciLang/issues/new).

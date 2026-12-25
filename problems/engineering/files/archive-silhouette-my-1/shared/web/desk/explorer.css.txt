@@ -1,0 +1,17 @@
+.archive {padding:var(--page-start) 0 30px;justify-content:space-between;gap:24px;flex-wrap:wrap}
+dl div {display:flex;flex-direction:column-reverse;gap:6px;padding:0 clamp(14px,1.5vw,24px);border-left:1px solid var(--edge-strong)}
+#dataset {margin:0 0 26px;background:var(--surface-alt);border-block:1px solid var(--edge);padding:12px 18px}
+#methods summary {width:fit-content;gap:9px;padding:8px 0;line-height:24px;font-size:14px;color:var(--muted)}
+.dataset-tools {padding:12px 0}
+.archive-related {display:flex;flex-wrap:wrap;gap:0 16px}
+.find .search {flex:1;min-width:0;border-color:var(--edge-strong);border-radius:var(--control-radius);background:var(--paper);height:var(--control-height);gap:14px;padding:0 18px}
+.find .btn {height:var(--control-height);font-size:16px;padding-inline:26px}
+select,#page {font:inherit;color:var(--ink);border:1px solid var(--edge-strong);background:var(--paper);border-radius:4px;padding:8px;min-width:0}
+#topic {background:var(--faint);padding:12px 20px;border-left:3px solid var(--accent);margin:-12px 0 24px;font-size:15px}
+.subtitle {display:block;margin-top:6px;font-size:14px;line-height:1.6;color:var(--ink-soft);overflow-wrap:anywhere}
+.task[open] {background:var(--surface-alt)}
+.source-title {display:block;color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+.claim-line {gap:8px 16px;flex-wrap:wrap;border-block:1px solid var(--edge);padding:12px 0;margin:18px 0}
+.claim-line code {font:14px/1.4 var(--mono);color:var(--accent);overflow-wrap:anywhere}
+  .archive {gap:8px;padding:var(--page-start) 0 20px}
+  .archive {padding-top:var(--page-start)}

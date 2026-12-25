@@ -1,0 +1,7 @@
+    const prefix = button.closest("dialog") ? "paper-dialog-" : "paper-";
+    const fallback = get(prefix + "fallback");
+    const note = get(prefix + "note");
+  for (const id of ["copy-paper", "copy-paper-dialog"]) {
+    enable(id, prompt, t("Task copied. Paste it into a fresh chat with an agent that can read the paper.",
+      "已复制题面。请新开对话，粘贴给能访问论文的 Agent。"));
+  }

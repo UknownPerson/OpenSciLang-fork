@@ -1,0 +1,7 @@
+.experiment {padding-top:var(--page-start)}
+.experiment h1 {max-width:14ch;line-height:1.09;text-wrap:balance}
+:lang(zh) .experiment h1 {max-width:10em;line-height:1.25;letter-spacing:0;text-wrap:pretty}
+:lang(zh) .experiment h1 span {display:inline-block}
+#reset-lab,.lab-notes a,footer a {text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--edge-strong)}
+ .experiment {padding:var(--page-start) 0 36px;gap:16px}
+ .experiment h1,:lang(zh) .experiment h1 {margin:11px 0}

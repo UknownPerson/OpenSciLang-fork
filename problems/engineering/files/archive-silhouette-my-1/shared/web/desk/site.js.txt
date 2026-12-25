@@ -1,0 +1,44 @@
+  const preview = document.body.classList.contains("home-page");
+  if (preview) {
+    const experiment = byId("experiment");
+    byId("replay-circuit").addEventListener("click", () => {
+      experiment.reset();
+      experiment.scrollIntoView({block:"nearest"});
+      byId("r2").focus({preventScroll:true});
+    });
+    experiment.addEventListener("input", calculate);
+    experiment.addEventListener("reset", () => requestAnimationFrame(calculate));
+  }
+
+  if (preview) byId("copy-research").addEventListener("click", () => copyPrompt());
+  function renderPreview() {
+    for (const task of tasks) {
+      const row = text("a", "", "task-link");
+      row.id = "task-" + task.id;
+      row.href = window.OSL.pageURL("featured.html#" + row.id);
+      row.append(text("span", roles[task.role], "task-role"), text("span", states.unknown, "state"),
+        text("span", task.title, "task-title"), text("span", sourceOf(task).year, "task-year"));
+      byId("task-list").append(row);
+      if (state !== "unknown") known++;
+      if (state === "open") free++;
+      if (preview) continue;
+      (preview ? "" : free + tr(" available · Check GitHub before claiming", " 项可认领 · 认领前请核对 GitHub Issue")) :
+      if (preview) {
+        tasks = tasks.slice(0, 4);
+        renderPreview();
+      } else {
+        renderTasks();
+        renderSources();
+      }
+      if (!preview) byId("source-list").replaceChildren(link(repo + "/blob/main/catalog.json", tr("Read the catalog on GitHub ↗", "在 GitHub 阅读原始目录 ↗")));
+      if (location.hash.startsWith("#task-")) {
+        if (preview) location.replace(window.OSL.pageURL("featured.html" + location.hash));
+        else jumpTo(location.hash.slice(6));
+      } else if (!preview && location.hash === "#sources") {
+        byId("sources").scrollIntoView({behavior:"instant"});
+      }
+    byId("sync").textContent = "";
+    if (!preview) {
+      if (warning) byId("sync").textContent = warning + tr(". Check claims on the issue.", "。请在任务 Issue 核对认领。");
+      filter();
+    }

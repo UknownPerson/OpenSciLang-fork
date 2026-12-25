@@ -1,0 +1,6 @@
+    <nav class="mode-index" aria-label="本页内容">
+      <a href="#heading">弹簧对照</a>
+      <a href="#pair">双模型盲评</a>
+      <a href="#run">六份首答</a>
+    </nav>
+        <h1 id="heading"><span>两份推导，</span><span>哪一步出错了？</span></h1>

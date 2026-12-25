@@ -1,0 +1,2 @@
+  <url><loc>https://ephemeral6.github.io/OpenSciLang/featured.html</loc></url>
+  <url><loc>https://ephemeral6.github.io/OpenSciLang/zh/featured.html</loc></url>

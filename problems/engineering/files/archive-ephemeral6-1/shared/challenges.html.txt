@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Try three science puzzles about a lost integration variable, relativistic velocities and integer thresholds. Find a counterexample or explain why none exists." data-zh-content="挑战三道科学问题，检验积分变量、相对论速度合成与整数阈值。找出一组反例，或说明反例为何不存在。">
+  <title data-zh="三道科学反例挑战 · OpenSciLang">Three scientific counterexample challenges · OpenSciLang</title>
+  <link rel="canonical" href="https://ephemeral6.github.io/OpenSciLang/challenges.html">
+  <link rel="alternate" hreflang="en" href="https://ephemeral6.github.io/OpenSciLang/challenges.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://ephemeral6.github.io/OpenSciLang/zh/challenges.html">
+  <link rel="alternate" hreflang="x-default" href="https://ephemeral6.github.io/OpenSciLang/challenges.html">
+  <link rel="alternate" type="application/atom+xml" title="OpenSciLang experiments" href="https://ephemeral6.github.io/OpenSciLang/feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OpenSciLang">
+  <meta property="og:title" content="Three scientific counterexample challenges · OpenSciLang">
+  <meta property="og:description" content="Try three science puzzles about a lost integration variable, relativistic velocities and integer thresholds. Find a counterexample or explain why none exists.">
+  <meta property="og:url" content="https://ephemeral6.github.io/OpenSciLang/challenges.html">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:image" content="https://ephemeral6.github.io/OpenSciLang/art/social/challenges-en.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="Three browser challenges about scientific counterexamples">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./art/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./web/shared/site.css">
+  <link rel="stylesheet" href="./web/research/challenges.css">
+  <script defer src="./web/shared/lang.js"></script>
+  <script defer src="./web/research/rules.js"></script>
+  <script defer src="./web/research/practice-card.js"></script>
+  <script defer src="./web/research/challenges.js"></script>
+</head>
+<body id="top">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="mark" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.3">
+      <path d="M22 38C20 25 14 21 3 21v11c8 0 13 2 19 6 6-4 11-6 19-6V21c-11 0-17 4-19 17Z"/>
+      <path d="M22 37C22 23 16 16 7 12v6m30 0v-6c-9 4-15 11-15 25M22 6v10m-9-9 4 6m14-6-4 6"/>
+    </symbol>
+    <symbol id="out" viewBox="0 0 20 20"><path d="M4 16 16 4M5 4h11v11"/></symbol>
+    <symbol id="copy" viewBox="0 0 20 20"><rect x="7" y="7" width="10" height="11" rx="1.5"/><path d="M13 4V2H3v11h1"/></symbol>
+    <symbol id="down" viewBox="0 0 20 20"><path d="M10 2v15m-6-6 6 6 6-6"/></symbol>
+    <symbol id="search" viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 5 5"/></symbol>
+    <symbol id="reset" viewBox="0 0 20 20"><path d="M3 9a7 7 0 1 1 1 5M3 4v5h5"/></symbol>
+    <symbol id="shuffle" viewBox="0 0 20 20"><path d="M2 5h2q3 0 6 5t6 5h2m-3-3 3 3-3 3M2 15h2q2 0 4-2.6M12 7q2-2 4-2h2m-3-3 3 3-3 3"/></symbol>
+  </svg>
+  <a class="skip" href="#main" data-zh="跳到主要内容">Skip to content</a>
+  <header class="wrap masthead">
+    <a class="brand" href="./"><svg aria-hidden="true"><use href="#mark"/></svg>OpenSciLang</a>
+    <nav aria-label="Main navigation" data-zh-aria-label="网站导航">
+      <a aria-current="page" href="./challenges.html" data-zh="科学挑战">Challenges</a>
+      <a href="./explorer.html" data-zh="研究任务库">Research atlas</a>
+      <a href="./#join" data-zh="参与研究">Contribute</a>
+    </nav>
+    <div class="utilities">
+      <a href="./zh/challenges.html" id="language" lang="zh-CN">中文</a>
+      <a class="repo" href="https://github.com/Ephemeral6/OpenSciLang#openscilang" data-zh-href="https://github.com/Ephemeral6/OpenSciLang/blob/main/README.zh-CN.md"
+         title="View the README on GitHub (new tab)" data-zh-title="在 GitHub 阅读中文 README（新标签页）"
+         aria-label="View the README on GitHub (new tab)" data-zh-aria-label="在 GitHub 阅读中文 README（新标签页）"
+         target="_blank" rel="noopener">GitHub <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <nav class="cases" aria-label="Challenges" data-zh-aria-label="挑战选题">
+      <a href="#x024"><b>01</b><span data-zh="积分映射">Parameter split</span></a>
+      <a href="#velocity"><b>02</b><span data-zh="速度合成">Velocity addition</span></a>
+      <a href="#threshold"><b>03</b><span data-zh="整数边界">Integer limits</span></a>
+    </nav>
+    <noscript>
+      <style>.challenge {display:none}</style>
+      <section class="study">
+        <h1 data-zh="三道反例挑战">Three counterexample challenges</h1>
+        <p data-zh="找出让两种算法给出不同结果的输入，或说明这样的输入不存在。启用 JavaScript 即可提交答案。">Find an input where two rules disagree, or explain why none exists. Enable JavaScript to check your answers.</p>
+        <h2 id="x024" data-zh="01 · 总和对了，分法就对吗？">01 · The sum is right. Is the split?</h2>
+        <p data-zh="把 1/2 按 q 和 1 − q 的比例拆分，q = k/256，k 是 0 到 256 之间的整数。旧程序始终返回两个 1/4。哪个输入能暴露错误？">Split 1/2 in the proportions q and 1 − q with q = k/256 for an integer k from 0 to 256. The old program returns two quarters. Which input exposes the error?</p>
+        <a class="jump" href="./x024.html" data-zh="查看 X024 拆分示例 →">Read the X024 example →</a>
+        <h2 id="velocity" data-zh="02 · 速度相加">02 · Adding velocities</h2>
+        <p data-zh="两速度分别为 p/256 和 q/256 倍光速，p 和 q 均为 0 到 255 的整数。检验条件是 1,000 × p × q ≤ 65,536。能否换成 p × q ≤ 66？">Take speeds p/256 and q/256 in units of light speed, with integer p and q from 0 to 255. Can you replace 1,000 × p × q ≤ 65,536 with p × q ≤ 66?</p>
+        <a class="jump" href="./domains.html" data-zh="查看速度合成公式 →">See the velocity laws →</a>
+        <h2 id="threshold" data-zh="03 · 阈值多放宽了 1">03 · One extra unit</h2>
+        <p data-zh="在同一个整数范围内，把 p × q ≤ 256 改为 p × q ≤ 257。是否有一组输入会改变判定结果？">On the same integer grid, replace p × q ≤ 256 with p × q ≤ 257. Is there any input that changes the decision?</p>
+        <a class="jump" href="https://github.com/Ephemeral6/OpenSciLang/blob/main/docs/lab.md" data-zh="用 Python 离线检查 →">Check offline in Python →</a>
+      </section>
+    </noscript>
+    <section class="challenge" aria-labelledby="question">
+      <div class="heading">
+        <p class="eyebrow"><span class="seal"></span><span id="case-label"></span></p>
+        <h1 id="question" tabindex="-1" data-zh="总和对了，分法就对吗？">The sum is right. Is the split?</h1>
+        <p id="description" data-zh="在 X024 参数分配中找出反例，再检验两种速度合成的简化规则。">Find a counterexample to a faulty parameter split in X024, then test two shortcuts for adding velocities.</p>
+      </div>
+      <div class="bench">
+        <section class="inputs">
+          <h2 data-zh="检验条件">Test conditions</h2>
+          <p class="formula" id="rule"></p>
+          <div id="split-input">
+            <label for="k"><span data-zh="分配比例">Proportion</span><output id="ratio" for="k"></output></label>
+            <input type="range" id="k" step="1" min="0" max="256" value="128">
+            <div class="marks">
+              <button data-k="0">0</button><button data-k="64">1/4</button>
+              <button data-k="128">1/2</button><button data-k="192">3/4</button><button data-k="256">1</button>
+            </div>
+          </div>
+          <div id="velocity-input" hidden>
+            <label for="p">p ∈ [0, 255]<input type="number" id="p" min="0" max="255" required step="1" value="5"></label>
+            <input type="range" aria-label="p" id="p-slider" step="1" min="0" max="255" value="5">
+            <label for="q">q ∈ [0, 255]<input type="number" id="q" min="0" max="255" required step="1" value="13"></label>
+            <input type="range" aria-label="q" id="q-slider" step="1" min="0" max="255" value="13">
+          </div>
+        </section>
+        <section class="lab" aria-live="polite" aria-atomic="true">
+          <div id="comparison"></div>
+          <p id="caption"></p>
+        </section>
+      </div>
+      <div class="actions" id="answers">
+        <button class="btn primary" id="submit" data-zh="提交这组反例">Submit counterexample</button>
+        <button class="btn" id="none" data-zh="不存在反例">No counterexample exists</button>
+        <button class="btn copy" id="agent"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span data-zh="复制题目给 Agent">Copy task for an agent</span></button>
+      </div>
+      <div id="feedback" role="status" hidden></div>
+      <div class="actions" id="progress" hidden>
+        <img id="card-preview" alt="" width="1200" height="630" hidden>
+        <div class="progress-controls">
+          <a id="download-card" class="btn primary" hidden>
+            <svg class="icon" aria-hidden="true"><path d="M10 2v11m-5-5 5 5 5-5M3 13v4h14v-4"/></svg>
+            <span data-zh="下载练习成绩卡 PNG">Download practice card (PNG)</span>
+          </a>
+          <button id="advance" class="btn primary"></button>
+          <button id="share" class="btn" data-zh="复制成绩和挑战链接">Copy score and challenge link</button>
+          <a class="btn" href="./research.html#pulse-lock" data-zh="进入 Agent 挑战 · L2–L5 →">Agent challenges · L2–L5 →</a>
+          <button id="restart" class="jump" data-zh="重新开始">Start over</button>
+        </div>
+      </div>
+      <details class="explain">
+        <summary data-zh="来源与推导">Source and derivation</summary>
+        <p id="explanation"></p>
+        <a class="jump" id="experiment"></a>
+        <a class="jump" id="paper" target="_blank" rel="noopener"></a>
+      </details>
+      <p class="scope" data-zh="在浏览器本地用整数判定。练习成绩仅供自测，不代表形式证明或模型评测。">Checked locally with integer arithmetic. Scores are for practice only. Formal proofs and model evaluation require separate evidence.</p>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="./"><svg aria-hidden="true"><use href="#mark"/></svg>OpenSciLang</a>
+    <a href="./#notes" data-zh="研究手记">Field notes</a>
+    <a href="https://github.com/Ephemeral6/OpenSciLang/issues" data-zh="议题">Issues</a>
+    <a href="#top" data-zh="回到顶部 ↑">Back to top ↑</a>
+  </footer>
+  <div id="notice" role="status"></div>
+  <dialog id="manual">
+    <form method="dialog">
+      <label for="prompt" data-zh="请复制下方内容。">Select and copy the text below.</label>
+      <textarea id="prompt" readonly rows="8"></textarea>
+      <button class="btn primary" data-zh="关闭">Close</button>
+    </form>
+  </dialog>
+</body>
+</html>

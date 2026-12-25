@@ -1,0 +1,8 @@
+        self.assertEqual(r.equal_stratum_pool.display_bounds, (-F(67, 120), -F(5, 24)))
+
+    def test_opposite_signed_changes_cancel_centers_but_not_uncertainty(self):
+        r = contrast_2x2(["-1.25"], ["+0.25"], ["+0.25"], ["-1.25"])
+        self.assertEqual((r.low.center, r.high.center), (F(3, 2), -F(3, 2)))
+        self.assertEqual(r.interaction.center, -3)
+        self.assertEqual(r.equal_stratum_pool.display_bounds, (-F(1, 100), F(1, 100)))
+        for invalid in (None, [], ["1", ""], ["NaN"], [8.0], ["1/2"], ["1e2"], "8"):

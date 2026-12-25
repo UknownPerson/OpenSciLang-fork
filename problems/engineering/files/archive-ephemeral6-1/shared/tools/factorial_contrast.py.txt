@@ -1,0 +1,2 @@
+For signed lists on the command line, put -- before the four cells.
+    if values is None or isinstance(values, str):

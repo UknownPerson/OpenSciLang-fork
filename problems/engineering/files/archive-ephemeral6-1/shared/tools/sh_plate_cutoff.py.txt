@@ -1,0 +1,9 @@
+    try:
+        return F(value)
+    except ZeroDivisionError as exc:
+        raise ValueError("numeric text must have a nonzero denominator") from exc
+    def __post_init__(self):
+        # Validate direct construction as well as classify_sh_mode results.
+        q = _exact(self.k_over_2pi_squared_per_m2)
+        object.__setattr__(self, "k_over_2pi_squared_per_m2", q)
+

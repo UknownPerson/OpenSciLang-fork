@@ -1,0 +1,3 @@
+    An in-plane maximum shear magnitude alone does not identify the signed
+    Cartesian shear component or either principal stress.
+    if type(kind) is not str or kind not in ("cartesian", "principal"):

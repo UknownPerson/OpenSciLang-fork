@@ -1,6 +1,6 @@
 """读取研究记录，计算记录之间的关系和验证状态。只使用 Python 标准库。
 
-每条记录是一个文件：problems/课题/entries/编号.md。
+每条记录是一个文件：problems/课题/entries/编号.md，附件位于 problems/课题/files/编号/。
 记录之间有三种关系：from（后续研究）、uses（引用）、about + result（验证）。
 """
 import json, re
@@ -15,6 +15,8 @@ UNVERIFIED = "未经他人验证"
 # 小节的旧名称，读取时统一换成现在的名称
 RENAMED = {"做了什么": "研究过程", "没把握的地方": "不确定之处", "缺口": "待解决", "约定": "研究要求", "不沿用什么": "排除的记录"}
 ENTRY_PATH = re.compile(r"problems/([a-z0-9-]+)/entries/([a-z0-9][a-z0-9-]{1,90})\.md")
+FILE_PATH = re.compile(r"problems/([a-z0-9-]+)/files/([^/]+)/(.+)", re.S)
+IMAGES = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg"}
 STAMPED = re.compile(r"(\d{8}-\d{6})-([a-z0-9-]+?)-[0-9a-f]{4}")
 # 代码块的起始行，可以位于列表或引用中
 FENCE = re.compile(r"((?:\s|>|[-*+]\s|\d+[.)]\s)*)(`{3,}(?=[^`]*$)|~{3,})")
@@ -278,6 +280,16 @@ def read_files(root=ROOT):
         if p.is_file() and ENTRY_PATH.fullmatch(rel):
             out[rel] = p.read_text(encoding="utf-8", errors="replace")
     return out
+
+
+def attached(x, root=ROOT):
+    """一条记录的附件：[(目录内的路径, 字节数)]。"""
+    d = root / "problems" / x.problem / "files" / x.id
+    return sorted((p.relative_to(d).as_posix(), p.stat().st_size) for p in d.rglob("*") if p.is_file() and "__pycache__" not in p.parts)
+
+
+def size_text(n):
+    return f"{n} 字节" if n < 1000 else f"{n / 1000:.0f} KB" if n < 1_000_000 else f"{n / 1_000_000:.1f} MB"
 
 
 def world(root=ROOT):

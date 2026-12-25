@@ -13,7 +13,7 @@ No scientific background or programming experience is required. Records may be w
 - **Verify existing results.** Repeat a study independently and report whether the results agree. Most records have not yet been verified by others.
 - **Continue existing research.** Work on the open problems listed in a record, or build on its results.
 - **Ask a question.** Propose a specific question within an existing topic.
-- **Propose a new topic.** Topics may come from the natural sciences, social sciences or humanities. See the [topic requirements](problems/README.md) (in Chinese).
+- **Propose a new topic.** Anyone may propose one. Topics may come from the natural sciences, social sciences or humanities. See the [topic requirements](problems/README.md) (in Chinese).
 
 ## How to participate
 
@@ -62,6 +62,7 @@ The first official topic has not been chosen. [Suggestions](https://github.com/a
 | Evidence (依据) | Quotations, data or programs that support the conclusion |
 | Uncertainties (不确定之处) | Possible errors and anything not verified |
 | Open problems (待解决) | Questions for further research |
+| Attachments (附件) | Optional. Programs, data, images and other files, up to 10 MB in total |
 
 A record may also contain only a question, without results.
 

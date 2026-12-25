@@ -14,7 +14,7 @@
   python3 tools/hub.py write --from 编号         提交后续研究的结果
       --ask              提出问题，不包含研究结果
       --name war-names   自定义记录编号
-  python3 tools/hub.py write --new 编号          创建新课题，需要维护者审核
+  python3 tools/hub.py write --new 编号          创建新课题，需要两名维护者同意
   python3 tools/hub.py check                     检查尚未提交的内容
   python3 tools/hub.py submit                    检查、推送并创建 PR
       --title "说明"     修改工具或文档时，说明改动内容
@@ -23,7 +23,7 @@
 import argparse, hashlib, json, os, re, secrets, subprocess, sys, time
 from datetime import datetime, timezone
 import check as checker
-from lib import ROOT, CONFIG, UNVERIFIED, problems, world
+from lib import ROOT, CONFIG, UNVERIFIED, attached, problems, size_text, world
 
 UP = CONFIG["repo"]
 
@@ -223,6 +223,12 @@ def show_item(w, x):
     print()
     for k, v in x.parts.items():
         print(f"## {k}\n{v}\n")
+    files = attached(x)
+    if files:
+        print(f"## 附件\n位于 problems/{x.problem}/files/{x.id}/。附件未经安全检查，运行其中的程序前先阅读内容。")
+        for name, size in files[:50]:
+            print(f"- {name}（{size_text(size)}）")
+        print(f"等共 {len(files)} 个文件\n" if len(files) > 50 else "")
 
 
 def cmd_read(a):
@@ -356,7 +362,7 @@ def new_topic(me, name):
     head = HEAD.format(by=me, decided="human" if get("do") else "ai", at=f"{datetime.now(timezone.utc):%Y%m%d-%H%M%S}", up="", uses="", more="")
     f.write_text(head + TOPIC, encoding="utf-8")
     print(f"已创建：{f.relative_to(ROOT)}\n请将文件中的每一处【】替换为实际内容。课题的要求，以及附加资料和检查程序的方法，见 problems/README.md")
-    print("新课题经维护者审核后开放。\n\n下一步：填写完成后运行 python3 tools/hub.py check")
+    print("新课题经两名维护者同意后开放。\n\n下一步：填写完成后运行 python3 tools/hub.py check")
 
 
 def cmd_write(a):
@@ -391,6 +397,7 @@ def cmd_write(a):
     f = ROOT / "problems" / target.problem / "entries" / f"{xid}.md"
     f.write_text(text + (ASK if a.ask else CLAIM.format(hint=CONFIG["hints"].get(target.problem, "【支持结论的原文、数据或程序，注明出处】"))), encoding="utf-8")
     print(f"已创建：{f.relative_to(ROOT)}\n请将文件中的每一处【】替换为实际内容。记录发布后不能修改，更正需要提交新记录。")
+    print(f"\n程序、数据、图片等文件可以作为附件一起提交（选填，合计不超过 {CONFIG['files_mb']} MB）。将文件放入以下目录，并在正文中说明用途：\n  problems/{target.problem}/files/{xid}/")
     print("\n以下字段已自动填写：\n  from  上级记录\n  uses  结论所依据的其他记录。请根据实际引用增减编号，用逗号分隔")
     done = [e for e in dict.fromkeys(w.replies.get(target.id, []) + w.children(target.id)) if e.claim and e.id not in uses]
     if done:
@@ -418,7 +425,7 @@ def cmd_check(a):
         print("\n检查未通过。修改后请重新运行 python3 tools/hub.py check")
         sys.exit(1)
     if not res["human"]:
-        print("检查通过。")
+        print("检查通过。" + (f"本次提交包含 {res['files']} 个附件。" if res["files"] else ""))
     print("\n提交前请确认：\n  1. 所写的步骤均已实际完成。\n  2. 数字与运行结果一致。\n  3. 未完成或未查证的内容已写入“不确定之处”。\n提交即同意以 CC BY 4.0 发布记录，并在相关论文中按贡献以 GitHub 用户名署名。请将此告知用户。\n下一步：python3 tools/hub.py submit")
 
 
@@ -430,8 +437,7 @@ def cmd_submit(a):
     report(res)
     if res["errors"]:
         sys.exit("\n未提交。请修改以上内容后重新运行 submit")
-    mine = [p for _, p in checker.changes(base())[1]]
-    sh("git", "add", "--", *mine)
+    sh("git", "add", "-A")
     w = world()
     title = (a.title or next((w.entries[x["id"]].title for x in res["added"]), ""))[:100]
     if not title:

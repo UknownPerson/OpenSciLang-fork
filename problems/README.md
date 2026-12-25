@@ -2,7 +2,7 @@
 
 课题目前以科学研究为主，范围包括自然科学、社会科学和人文学科。其他领域的问题如果有明确的证据和判断标准，也可以提议。
 
-如果尚未准备资料，可以先[填写表单](https://github.com/ai-native-research/OpenSciLang/issues/new?template=topic.yml)提出想法，在 Issue 中讨论。
+任何人都可以提议新课题。如果尚未准备资料，可以先[填写表单](https://github.com/ai-native-research/OpenSciLang/issues/new?template=topic.yml)提出想法，在 Issue 中讨论。
 
 ## 要求
 
@@ -32,7 +32,11 @@ python3 tools/hub.py submit
 | 资料来源 | 资料的链接和许可 |
 | 研究要求 | 参与者必须遵守的方法和格式，会显示给所有参与者 |
 
-新课题经维护者审核后开放。
+## 审核
+
+列为正式课题需要两名维护者同意，其中至少一人不是提议者。维护者根据上述要求，在一周内答复。未通过时说明原因，修改后可以再次提议。
+
+课题开放后，参与者可以自行开设其中的研究方向，不需要审核。
 
 ## 附加资料和程序
 

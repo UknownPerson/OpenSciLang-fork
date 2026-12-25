@@ -42,6 +42,7 @@ class Flow(unittest.TestCase):
     def setUp(self):
         shutil.rmtree(ROOT / ".git", ignore_errors=True)
         shutil.rmtree(ROOT / E, ignore_errors=True)
+        shutil.rmtree(ROOT / "problems/oracle-bones/files", ignore_errors=True)
         git("init", "-q", "-b", "main")
         ask(TOP, up="", more="check: evidence.py\n")
         ask("way")
@@ -282,6 +283,61 @@ class Flow(unittest.TestCase):
         page = (ROOT / f"problems/oracle-bones/pages/{x}.md").read_text(encoding="utf-8").split("<details>")[0]
         self.assertEqual(page.count("<!--"), 1)  # 页首的说明
 
+    def attach(self, xid, name="a.csv", data=b"1,2\r\n"):
+        f = ROOT / f"problems/oracle-bones/files/{xid}/{name}"
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_bytes(data)
+        return f
+
+    def test_attachments(self):
+        """附件随记录自动发布，内容不变，并显示在页面上。"""
+        x = claim(2, by="bob", extra="\n![图](../files/20260101-000002-bob-0002/图%201.png)")
+        self.attach(x); self.attach(x, "图 1.png", b"\x89PNG\0"); self.attach(x, "code/run.py", b"open('/home/bob/x')\n")
+        r = self.check()
+        self.assertEqual((r["errors"], r["human"], r["files"]), ([], [], 3))
+        self.assertIn("本机路径", "".join(r["warns"]))
+        self.assertEqual(subprocess.run(["git", "show", f"pr:problems/oracle-bones/files/{x}/a.csv"], cwd=ROOT, capture_output=True).stdout, b"1,2\r\n")
+        git("merge", "-q", "pr")
+        build.build()
+        page = (ROOT / f"problems/oracle-bones/pages/{x}.md").read_text(encoding="utf-8")
+        self.assertIn(f"- [a.csv](../files/{x}/a.csv)，5 字节", page)
+        self.assertEqual(page.split("<details>")[0].count(f"](../files/{x}/%E5%9B%BE%201.png)"), 2)
+        # 发布后不能修改、删除或补充
+        for change in (lambda: self.attach(x, data=b"3"), lambda: self.attach(x).unlink()):
+            change()
+            self.assertIn("已发布的附件不能修改或删除", "".join(check.run("main", None, "bob")["errors"]))
+            git("checkout", "-q", "--", "problems")
+        self.attach(x, "b.csv")
+        self.assertIn("一起提交", "".join(check.run("main", None, "bob")["errors"]))
+
+    def test_attachment_names(self):
+        x = claim(2, by="bob")
+        for name, why in [("a:b.csv", "Windows"), ("con.txt", "Windows"), (".gitattributes", "以点开头"), ("code/CLAUDE.md", "当作指令"), ("AGENTS.md", "当作指令"), ("a" * 150, "过长")]:
+            self.attach(x, name)
+            errs = "".join(check.run("main", None, "bob")["errors"])
+            self.assertIn(why, errs, name)
+            shutil.rmtree(ROOT / "problems/oracle-bones/files")
+        self.attach(x); self.attach(x, "A.csv"); self.attach(x, "x.pyc"); self.attach(x, "k.txt", b"ghp_" + b"a" * 30)
+        self.attach("way"); put("problems/oracle-bones/files/z.txt", "1")
+        errs = "".join(check.run("main", None, "bob")["errors"])
+        for why in ("仅大小写不同", "忽略规则", "疑似密钥", "files/way/：附件需要与所属的记录一起提交", "目录中"):
+            self.assertIn(why, errs)
+
+    def test_attachment_size(self):
+        x = claim(2, by="bob")
+        self.attach(x, "a.bin", bytes(6_000_000)); self.attach(x, "b.bin", bytes(6_000_000))
+        self.bad("附件合计 12.0 MB，上限为 10 MB")
+
+    def test_attachment_old_version(self):
+        """提交过程中的旧版本也会公开，需要合并为一个提交。"""
+        x = claim(2, by="bob")
+        git("checkout", "-q", "-b", "pr")
+        for data in (b"1", b"2"):
+            self.attach(x, data=data)
+            git("add", "-A"); git("commit", "-q", "-m", "y")
+        git("checkout", "-q", "main")
+        self.assertIn("有附件在提交过程中修改过", "".join(check.run("main", "pr", "bob")["errors"]))
+
 
 FORM = {"相关记录编号": "way", "提交类型": "后续研究的结果", "结论": "[7b9lf] 的用法统计", "研究过程": "统计了全部用例", "依据": GOOD, "不确定之处": "_No response_", "待解决": "_No response_", "使用的 AI": "_No response_"}
 QUESTION = {"相关记录编号": "way", "问题": "如何排除重复的卜辞", "问题说明": "列出重复的卜辞，并说明判断方法"}
@@ -334,6 +390,21 @@ class Web(unittest.TestCase):
         self.assertEqual((errors, x.parts["研究过程"]), ([], f"＃ 说明\n{code}"))
         x, errors = self.form(研究过程="统计如下\n```\nx = 1", 待解决="增加用例\n```\ny = 2")
         self.assertEqual((errors, list(x.parts)), ([], ["研究过程", "依据", "不确定之处", "待解决"]))
+
+    def test_form_files(self):
+        """表单中上传的文件保存为附件，正文中的链接改为仓库内的位置。"""
+        up = "https://github.com/user-attachments/"
+        img, csv, odd = up + "assets/" + "0" * 8 + "-0000-4000-8000-" + "0" * 12, up + "files/123/default.csv", up + "files/124/AGENTS.md"
+        text = f'---\nby: Eve\nai: {csv}\n---\n\n# 一\n\n<img width="5" alt="图" src="{img}" />\n![图]({img})\n[用例 表.csv]({csv})\n{odd}\nhttps://example.com/a.png'
+        store = {img: (b"p", "image/png"), csv: (b"c", "text/csv"), odd: (b"o", "text/plain")}
+        out, files, errors = webform.take_files(f"{E}/x-1.md", text, {}, store.get)
+        self.assertEqual((errors, files), ([], {f"problems/oracle-bones/files/x-1/{k}": v for k, v in [("file-1.png", b"p"), ("用例-表.csv", b"c"), ("file-3.md", b"o")]}))
+        self.assertEqual(out.split("\n")[2], f"ai: {csv}")
+        self.assertEqual(out.split("\n")[7:], ["![file-1.png](../files/x-1/file-1.png)"] * 2 + ["[用例-表.csv](../files/x-1/%E7%94%A8%E4%BE%8B-%E8%A1%A8.csv)", "[file-3.md](../files/x-1/file-3.md)", "https://example.com/a.png"])
+
+        def fail(url):
+            raise OSError
+        self.assertIn("下载失败", "".join(webform.take_files(f"{E}/x-1.md", text, {}, fail)[2]))
 
     def test_form_errors(self):
         self.assertIn("没有「王大勝」", "".join(self.form(依据=GOOD + "\n- H7008「王大勝」：不存在")[1]))

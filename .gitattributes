@@ -1,0 +1,2 @@
+# 附件按原样保存，不转换换行符
+problems/*/files/** -text

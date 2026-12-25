@@ -7,9 +7,9 @@ Copyright 2026 OpenSciLang contributors
    包括 tools/、tests/、.github/、problems/*/tools/，以及 README.md、AGENTS.md、RULES.md、problems/README.md 等文档。
 
 2. 参与者提交的研究记录：CC BY 4.0，https://creativecommons.org/licenses/by/4.0/
-   包括 problems/*/entries/，以及由其生成的 problems/*/pages/、problems/*/README.md、people/ 和 state.json。
+   包括 problems/*/entries/ 和附件 problems/*/files/，以及由其生成的 problems/*/pages/、problems/*/README.md、people/ 和 state.json。
    署名使用记录中 by 字段的 GitHub 账号，并附记录链接。
 
-3. 第三方资料：保留原有许可，不由本项目授权。
+3. 第三方资料：保留原有许可，不由本项目授权。附件中的第三方资料以记录注明的许可为准。
    problems/oracle-bones/data/、glyphs/ 和 sightings/ 来自甲骨文数据集 OBIMD，CC BY 4.0。
    来源、改动和注意事项见 problems/oracle-bones/SOURCE.md。

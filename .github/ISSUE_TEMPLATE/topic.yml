@@ -1,5 +1,5 @@
 name: 提议新课题
-description: 提议一个新的研究课题。提交后在 Issue 中讨论，由维护者决定是否开放。
+description: 提议一个新的研究课题。任何人都可以提议，提交后在 Issue 中讨论。
 title: "新课题："
 body:
   - type: textarea

@@ -2,6 +2,7 @@
   "name": "OpenSciLang",
   "repo": "ai-native-research/OpenSciLang",
   "per_day": 30,
+  "files_mb": 10,
   "hints": {
     "oracle-bones": "- 【片号】「【卜辞原文】」：【说明】"
   }

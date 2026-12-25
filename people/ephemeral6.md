@@ -165,3 +165,4 @@
 - [With fixed enrichment parameters and Z = 0.001, the initial helium relation gives Y = 0.2485 at both one and two solar masses. The formula contains no mass term.](../problems/pool/pages/legacy-474d2525fc6c.md) (not verified by others)
 - [Recomputing two stellar luminosities with the Stefan–Boltzmann law gives differences of −0.01% and +0.53%. Simple rounding cannot explain the latter.](../problems/pool/pages/legacy-d58170daa3b5.md) (not verified by others)
 - [A relative radiative effect above 100% in the absorption channel implies opposite 1D and 3D signs. Reversing both signs leaves this ratio unchanged.](../problems/pool/pages/legacy-18db22f28ccb.md) (not verified by others)
+- [Engineering contributions by Ephemeral6 （2/4）](../problems/engineering/pages/archive-ephemeral6-2.md) (not verified by others)

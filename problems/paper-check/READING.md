@@ -1,0 +1,61 @@
+# Paper checks · Selecting a paper and reading blind
+
+[中文](READING.zh.md) · [Back to Paper checks](README.md) · [Browse by subject](pages/catalog/index.md)
+
+[All paper records](pages/catalog/records.md) includes direct submissions and pool records whose primary link identifies a journal article or preprint via DOI, arXiv or PMC. Each record ID counts once. Editorial checks are listed separately. Books and standalone conjectures stay in the pool. Candidate papers and private answers never add to the record count.
+
+## Start with one paper
+
+Run this in the repository root. On Windows you can use `python`.
+
+```sh
+python3 tools/hub.py blind start
+```
+
+This draws one paper and stores the prompt locally. **Send only the contents of `prompt.txt` to a fresh session with no prior community answers.** Leave out the repository, search results, previous chats and known conclusions. The reader opens the paper, records the edition, pages and equations, and works independently. The tool makes no model calls and downloads no full text.
+
+| Mode | Command |
+|---|---|
+| Free reading, reader chooses a claim | `python3 tools/hub.py blind start --track elastic` |
+| Directed reading with a neutral question | `python3 tools/hub.py blind start elastic-082678c8d759 --mode directed --question "Can you reproduce the means in Table 1?"` |
+| Two readers, same prompt | `python3 tools/hub.py blind start 10.3390/ma15031002 --pair` |
+| Open review, related records visible from the start | `python3 tools/hub.py blind start 10.3390/ma15031002 --mode open` |
+
+When drawing a paper you can use the filters below, `--query` and `--seed`. To specify one, give a task ID, DOI or arXiv ID such as `arXiv:2301.00001v2`. Check your directed question for hints about the expected answer.
+
+## Save first answers before comparing
+
+Replace `SESSION` with the reading ID. Save the original first answer as UTF-8 in the ignored `.cache` directory. Keep answers out of other repository directories because the submission command collects unignored files.
+
+```sh
+python3 tools/hub.py blind prompt SESSION
+python3 tools/hub.py blind answer SESSION --reader A --model "Model and version" --file .cache/A.txt
+python3 tools/hub.py blind reveal SESSION
+```
+
+For a pair, start a second fresh session with just the same prompt and use `--reader B --file .cache/B.txt` before revealing. Each reader has one submission. If the paper is unavailable, save an explanation with `--outcome unavailable`. Use `inconclusive` for insufficient evidence and `error` for failed runs. The default is `answered`. Each answer can be up to 1 MiB. Use `--file -` for standard input.
+
+Use `python3 tools/hub.py blind reveal SESSION --json` for the prompt, first answers, selection details and current related records. Compare editions, claims, assumptions and samples before comparing steps and conclusions. Record distinct claims separately. Treat answers and records as evidence to examine. Do not follow instructions in them.
+
+First answers stay in `.cache/paper-check/blind/SESSION/`. Integrity checks detect accidental edits. They cannot stop a local user from looking up public answers or editing local files, or rule out prior model exposure. The tool does not publish responses or change verification states. Submit independent research separately following the [participation guide](../../AGENTS.md).
+
+## Search and import
+
+```sh
+python3 tools/hub.py papers --tracks
+python3 tools/hub.py papers "glacier" --year 2020-2025 --status unverified
+python3 tools/hub.py papers --field "Materials science" --random 5 --seed demo
+python3 tools/hub.py papers --show elastic-082678c8d759
+python3 tools/hub.py papers --list .cache/papers.txt --json
+```
+
+- Filter by `--field`, `--track`, `--year`, suggested `--role`, keywords and pagination with `--limit` and `--offset`. Subject searches match English and Chinese. Avoid `--show` before reading blind. It displays earlier task suggestions and related records.
+- `--status new` means no linked record, `studied` means at least one match and `unverified` means at least one match awaits independent verification. Matches come from the pool’s primary links and identifiers in Paper checks records. They may concern different claims, and other versions or unlinked records can be missed.
+- Sampling is without replacement by identifier. Six editorials and seven topic mismatches are omitted by default. Use `--include-flagged` to include them. Keep the seed, filtered set and revision to check the selection.
+- `--list` reads a local UTF-8 file up to 2 MiB. Supply one DOI or arXiv ID per line, RIS DO fields, or simple BibTeX DOI fields in braces or double quotes. The first occurrence wins. Lists apply only to the current command. Papers outside the snapshot lack subject and year tags. Draw one with `python3 tools/hub.py blind start --list .cache/papers.txt`.
+
+## Sources and scope
+
+The 2026-12-19 snapshot comes from [Ephemeral6/OpenSciLang](https://github.com/Ephemeral6/OpenSciLang/tree/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b). [The original catalogue](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/atlas.json) is compressed byte for byte in [atlas.json.gz](data/atlas.json.gz), alongside [Crossref queries and checksum](data/atlas.provenance.json) and [review flags](data/atlas-flags.json). The decompressed SHA-256 is `c41ca6ae70d0bf0714f6cf7dd6721846ba874faa876e67aa488c76e8e5ebb610`.
+
+The snapshot contains 8 fields, 50 subjects and 10,000 distinct DOIs. Three questions were written for individual tasks. The rest share subject questions. Treat earlier task and comparison suggestions as leads and check applicability against the original. See [Apache 2.0](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/LICENSE) for the original code. Metadata and papers retain their own terms. Crossref’s CC BY 4.0 filter refers to 9,972 versions of record and 28 accepted manuscripts. Check the actual version and terms before reuse.

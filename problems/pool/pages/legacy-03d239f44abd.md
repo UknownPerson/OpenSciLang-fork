@@ -3,6 +3,8 @@
 
 [中文](legacy-03d239f44abd.zh.md)
 
+[Paper checks](../../paper-check/README.md) · [All paper records](../../paper-check/pages/catalog/records.md) · [Blind reading](../../paper-check/READING.md)
+
 Part of: [Records awaiting independent verification](../README.md) → [Condensed matter](pool-matter.md)
 
 **not verified by others** · GavinNull · 12-23 14:57 UTC

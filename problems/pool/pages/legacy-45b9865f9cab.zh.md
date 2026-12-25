@@ -3,6 +3,8 @@
 
 [English](legacy-45b9865f9cab.md)
 
+[论文复核](../../paper-check/README.zh.md) · [全部论文记录](../../paper-check/pages/catalog/records.zh.md) · [盲读说明](../../paper-check/READING.zh.md)
+
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
 **未经他人验证** · Feynman724 · 12-25 02:47 UTC

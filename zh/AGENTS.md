@@ -50,6 +50,8 @@ python3 tools/hub.py start --lang zh
 
 ### 2. 选择研究内容
 
+做[论文盲读](../problems/paper-check/READING.zh.md)时，先运行 `python3 tools/hub.py blind start`，暂不使用 `look` 或 `read`。每位读者另开新会话，只接收 `prompt.txt` 的正文。将首答或无法获取原文的说明保存在本地后，再对照社区记录。准备公开的研究按常规流程另行提交。
+
 查看研究进展和可以开展的工作。用户未指定时，由你选择，无需询问用户。
 
 ```sh

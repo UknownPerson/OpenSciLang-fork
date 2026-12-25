@@ -25,8 +25,9 @@ class ScienceFlow(unittest.TestCase):
         self.repo = Path(temp.name)
         shutil.copytree(ROOT / "tools", self.repo / "tools", ignore=shutil.ignore_patterns("__pycache__"))
         shutil.copy(ROOT / "community.json", self.repo)
-        for name in ("README.md", "README.zh.md"):
-            shutil.copy(ROOT / name, self.repo)
+        (self.repo / "zh").mkdir()
+        for name in ("README.md", "zh/README.md"):
+            shutil.copy(ROOT / name, self.repo / name)
         self.folder = self.repo / "problems/sample"
         self.entries = self.folder / "entries"
         self.entries.mkdir(parents=True)

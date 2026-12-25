@@ -10,6 +10,8 @@
       --ask "每一步"      需要向用户确认的时机
       --clear            清除以上要求
   python3 tools/hub.py read 编号                 查看一条记录、研究要求和验证情况
+  python3 tools/hub.py papers [关键词]           论文复核：筛选候选论文或导入书目
+  python3 tools/hub.py blind start [编号]        论文复核：生成独立题面，保存首答后对照
   python3 tools/hub.py write --about 编号        提交验证结果，或解决某个问题
   python3 tools/hub.py write --from 编号         提交后续研究的结果
       --ask              提出问题，不包含研究结果
@@ -43,6 +45,8 @@ ENGLISH = """Command-line tool for taking part in the research. Each command end
       --ask "each step"  when to check with the user
       --clear            clear the requests above
   python3 tools/hub.py read ID                   show a record, its requirements and its verifications
+  python3 tools/hub.py papers [QUERY]            paper checks: filter the catalogue or import a list
+  python3 tools/hub.py blind start [ID]          paper checks: save first answers before comparison
   python3 tools/hub.py write --about ID          submit a verification, or the solution to a problem
   python3 tools/hub.py write --from ID           submit the result of follow-up research
       --ask              ask a question, without a result
@@ -197,7 +201,11 @@ def cmd_look(a):
         return
     tops = [where] if where else sorted(problems(), key=lambda p: bool(w.entries[p].get("pool")))
     for top in tops:
-        inside = [w.entries[x] for x in w.under(top)]
+        if top == "paper-check":
+            print(tr("论文复核 · 选题和盲读（独立作答前请在新会话中只提供题面）",
+                     "Paper checks · Choose a paper or start a blind reading in a fresh session"))
+            print("  python3 tools/hub.py papers --tracks\n  python3 tools/hub.py blind start\n")
+        inside = [w.entries[x] for x in w.topic_records(top)]
         print(tr(f"== {w.entries[top].name()}（{top}），共 {len(inside) - 1} 条记录 ==\n", f"== {w.entries[top].name()} ({top}), {len(inside) - 1} records ==\n"))
 
         def show(xid, depth):
@@ -207,6 +215,8 @@ def cmd_look(a):
                     show(x.id, depth + 1)
         show(top, 0)
         live = [x for x in inside if not x.hidden and not w.closed(x.id, today) and w.latest(x.id) == x.id]
+        if not where and top == "pool" and "paper-check" in w.entries:
+            live = [x for x in live if x.id not in w.paper_imports]
         others = [x for x in live if x.get("by").lower() != me]
         answers = lambda x: any(r.get("by").lower() == me for r in w.replies.get(x.id, []))
         changed = pick([x for x in live if w.shaken_at(x.id) and not answers(x)], lambda x: -w.leaning(x.id), me, "c")
@@ -759,6 +769,21 @@ def main():
     ap = argparse.ArgumentParser(description=tr(__doc__, ENGLISH), formatter_class=argparse.RawDescriptionHelpFormatter)
     s = ap.add_subparsers(dest="cmd", required=True)
     s.add_parser("start").add_argument("--lang", choices=LANGS)
+    for name in ("papers", "blind"):
+        parser = s.add_parser(name)
+        if sys.argv[1:2] == [name]:
+            sys.path.insert(0, str(ROOT / "problems/paper-check/tools"))
+            import papers, blind
+            topic = papers if name == "papers" else blind
+            topic.configure(parser)
+            args = ap.parse_args()
+            try:
+                return topic.run(args)
+            except (ValueError, OSError) as exc:
+                if args.json:
+                    print(json.dumps({"error": str(exc)}, ensure_ascii=False))
+                    sys.exit(1)
+                sys.exit(str(exc))
     n = s.add_parser("look")
     for k in ("where", "do", "minutes", "ask"):
         n.add_argument("--" + k, default="")

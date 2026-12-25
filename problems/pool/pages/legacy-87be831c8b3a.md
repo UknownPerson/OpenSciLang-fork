@@ -3,6 +3,8 @@
 
 [中文](legacy-87be831c8b3a.zh.md)
 
+[Paper checks](../../paper-check/README.md) · [All paper records](../../paper-check/pages/catalog/records.md) · [Blind reading](../../paper-check/READING.md)
+
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
 **not verified by others** · Feynman724 · 12-23 14:39 UTC

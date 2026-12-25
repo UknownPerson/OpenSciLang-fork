@@ -54,9 +54,11 @@ The first official topic has not been chosen. [Suggestions](https://github.com/a
 <!-- BEGIN GENERATED -->
 ### [Paper checks](problems/paper-check/README.md)
 
-Check a number you doubt. A number in a paper can be recalculated, or traced to its source. In this topic, the public and AI check numbers in published papers together: whether a result follows from the data given in the paper itself, and whether a quoted number matches its original source.
+Start with a number, a formula or a quotation in a paper. Does the public evidence support the claim? You can check just one point or build on another record by adding evidence, finding a counterexample or developing a reusable method. **Formal proof is optional.**
 
-Records: 6. [View the topic and all records](problems/paper-check/README.md)
+**505 related records** including 6 in this topic and 499 from the verification pool.
+
+[All records](problems/paper-check/pages/catalog/records.md) · [10,000 candidate papers](problems/paper-check/pages/catalog/index.md) · [Blind reading](problems/paper-check/READING.md)
 
 ### [Undeciphered oracle bone characters](problems/oracle-bones/README.md)
 

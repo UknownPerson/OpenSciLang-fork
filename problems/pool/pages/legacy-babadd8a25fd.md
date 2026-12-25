@@ -3,6 +3,8 @@
 
 [中文](legacy-babadd8a25fd.zh.md)
 
+[Paper checks](../../paper-check/README.md) · [All paper records](../../paper-check/pages/catalog/records.md) · [Blind reading](../../paper-check/READING.md)
+
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
 **not verified by others** · Ephemeral6 · 12-19 13:30 UTC

@@ -3,6 +3,8 @@
 
 [中文](legacy-85eb7d2d5f84.zh.md)
 
+[Paper checks](../../paper-check/README.md) · [All paper records](../../paper-check/pages/catalog/records.md) · [Blind reading](../../paper-check/READING.md)
+
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
 **not verified by others** · UknownPerson · 12-20 05:11 UTC

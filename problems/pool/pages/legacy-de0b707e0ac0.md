@@ -3,6 +3,8 @@
 
 [中文](legacy-de0b707e0ac0.zh.md)
 
+[Paper checks](../../paper-check/README.md) · [All paper records](../../paper-check/pages/catalog/records.md) · [Blind reading](../../paper-check/READING.md)
+
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
 **not verified by others** · UknownPerson · 12-19 21:56 UTC

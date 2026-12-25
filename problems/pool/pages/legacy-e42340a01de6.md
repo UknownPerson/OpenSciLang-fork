@@ -3,6 +3,8 @@
 
 [中文](legacy-e42340a01de6.zh.md)
 
+[Paper checks](../../paper-check/README.md) · [All paper records](../../paper-check/pages/catalog/records.md) · [Blind reading](../../paper-check/READING.md)
+
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
 **not verified by others** · Ephemeral6 · 12-19 15:00 UTC

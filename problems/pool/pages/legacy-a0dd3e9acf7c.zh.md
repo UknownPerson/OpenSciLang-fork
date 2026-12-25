@@ -3,6 +3,8 @@
 
 [English](legacy-a0dd3e9acf7c.md)
 
+[论文复核](../../paper-check/README.zh.md) · [全部论文记录](../../paper-check/pages/catalog/records.zh.md) · [盲读说明](../../paper-check/READING.zh.md)
+
 所属：[待验证题库](../README.zh.md) → [天体物理](pool-astro.zh.md)
 
 **未经他人验证** · Feynman724 · 12-25 08:34 UTC

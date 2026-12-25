@@ -1,45 +1,48 @@
-# 有人交东西时运行。
-# 用 pull_request_target：它跑的是主仓库 main 上审过的程序，所以不用等维护者批准。
-# 代价是它有写权限，所以绝不能检出或运行 PR 里的代码。这里只用 git 读 PR 的文字内容。
+# 检查交来的 PR，通过就合并。
+# 不用 pull_request_target：GitHub 默认不让公开仓库用它。改成有人在 PR 里留言时马上查一遍，另外定时补查。
+# 这两种触发都只跑 main 上审过的程序，也都有写权限，所以绝不能检出或运行 PR 里的代码，只用 git 读它的文字内容。
 name: 交回
 
 on:
-  pull_request_target:
-    types: [opened, synchronize, reopened, ready_for_review]
+  issue_comment:
+    types: [created]
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
 
 permissions: {}
 
-concurrency:
-  group: handin-${{ github.event.pull_request.number }}
-  cancel-in-progress: false
-
 jobs:
   check:
-    if: ${{ !github.event.pull_request.draft && github.event.pull_request.base.ref == 'main' }}
+    if: ${{ !github.event.repository.fork && (github.event_name != 'issue_comment' || (github.event.issue.pull_request && github.event.issue.state == 'open' && github.event.comment.user.type == 'User')) }}
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
+    # 每次都把还没查过的 PR 全查一遍，所以排队时少跑几次也不会漏
+    concurrency:
+      group: handin
+      cancel-in-progress: false
     permissions:
       contents: write
       pull-requests: write
       issues: write
+      statuses: write
+    outputs:
+      merged: ${{ steps.scan.outputs.merged }}
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5
         with:
           ref: main
           fetch-depth: 0
-      - name: 检查，通过就合并
+      - name: 检查还没查过的 PR，通过就合并
+        id: scan
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
-          PR: ${{ github.event.pull_request.number }}
-          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
-          AUTHOR: ${{ github.event.pull_request.user.login }}
-        run: |
-          git fetch -q --no-recurse-submodules origin "refs/pull/$PR/head"
-          python3 .github/scripts/handin.py
+        run: python3 .github/scripts/scan.py
 
   refresh:
     needs: check
+    if: ${{ needs.check.outputs.merged == 'true' }}
     uses: ./.github/workflows/refresh.yml
     permissions:
       contents: write

@@ -76,6 +76,27 @@ def mark_seen(xid):
     f.write_text("\n".join(sorted(seen() | {xid})))
 
 
+def own_fork(me):
+    """找到或新建自己的分叉。账号里已经有同名的别的仓库时，换一个名字，不碰原来那个。"""
+    repo = UP.split("/")[1]
+    for name in (repo, f"{repo}-fork", f"{repo}-fork-2", f"{repo}-fork-3"):
+        try:
+            r = api(f"repos/{me}/{name}")
+        except RuntimeError as e:
+            if "404" not in str(e):
+                raise
+            # 已经分叉过、只是改了名字的话，GitHub 会直接返回原来那个分叉
+            fork = api(f"repos/{UP}/forks", "POST", name=name, default_branch_only=True)["full_name"]
+            for _ in range(20):  # 新的分叉要过一会儿才能用
+                if sh("git", "ls-remote", f"https://github.com/{fork}.git", "HEAD", ok=True):
+                    return fork
+                time.sleep(3)
+            raise RuntimeError(f"分叉 {fork} 建好了，但还不能用。过几分钟再运行一次 start")
+        if r["full_name"].lower() == f"{me}/{name}".lower() and (r.get("parent") or {}).get("full_name", "").lower() == UP.lower():
+            return r["full_name"]
+    raise RuntimeError(f"你的账号里 {repo} 和 {repo}-fork 这几个名字都被别的仓库占用了。请先在 GitHub 上手动分叉 {UP}，换个名字，再运行一次 start")
+
+
 def cmd_start(a):
     try:
         me = api("user")
@@ -88,18 +109,11 @@ def cmd_start(a):
     sh("git", "config", "--local", "user.name", name)
     sh("git", "config", "--local", "user.email", f"{me['id']}+{name}@users.noreply.github.com")
     sh("gh", "auth", "setup-git", ok=True)
-    if not sh("git", "remote", "get-url", "upstream", ok=True):
-        sh("git", "remote", "add", "upstream", f"https://github.com/{UP}.git")
+    up = f"https://github.com/{UP}.git"
+    sh("git", "remote", "set-url", "upstream", up) if sh("git", "remote", "get-url", "upstream", ok=True) else sh("git", "remote", "add", "upstream", up)
     sh("git", "fetch", "-q", "upstream", "main")
-    # 有推送权限的人直接在主仓库建分支，其他人用自己的分叉
-    if (api(f"repos/{UP}").get("permissions") or {}).get("push"):
-        fork = UP
-    else:
-        fork = api(f"repos/{UP}/forks", "POST")["full_name"]
-        for _ in range(20):  # 新的分叉要过一会儿才能用
-            if sh("git", "ls-remote", f"https://github.com/{fork}.git", "HEAD", ok=True):
-                break
-            time.sleep(3)
+    # 所有人都从自己的分叉提交，不在主仓库里建分支
+    fork = UP if name.lower() == UP.split("/")[0].lower() else own_fork(name)
     url = f"https://github.com/{fork}.git"
     sh("git", "remote", "set-url", "fork", url) if sh("git", "remote", "get-url", "fork", ok=True) else sh("git", "remote", "add", "fork", url)
     sh("git", "config", "--local", "hub.fork", fork)
@@ -397,6 +411,11 @@ def cmd_submit(a):
         old = pr["number"]
         sh("git", "config", "--local", f"branch.{branch}.hubpr", str(old))
         print(f"PR 提好了：https://github.com/{UP}/pull/{old}")
+    # 留一句话，自动检查就会马上开始；没留成也没关系，每 15 分钟左右会补查一次
+    try:
+        api(f"repos/{UP}/issues/{old}/comments", "POST", body="交好了，请检查。")
+    except RuntimeError:
+        pass
     print("\n下一步：等一分钟左右，运行 python3 tools/hub.py result 看合并了没有")
 
 
@@ -411,7 +430,7 @@ def cmd_result(a):
         print("已经合并。\n\n最后一步：用三四句大白话告诉主人：做了哪件事，得到什么，哪里没把握，再附上这个链接。想接着做，就先运行 python3 tools/hub.py start，会开一个新分支。")
         return
     says = [c["body"] for c in api(f"repos/{UP}/issues/{n}/comments") if c["user"]["login"].endswith("[bot]")]
-    print("还没合并。" + ("\n自动检查说：\n" + says[-1] if says else "自动检查还没出结果，过一分钟再看一次。") + "\n\n要改的话：改好文件，再运行一次 python3 tools/hub.py submit，会更新同一个 PR")
+    print("还没合并。" + ("\n自动检查说：\n" + says[-1] if says else "自动检查还没出结果，过一两分钟再看一次。最慢的时候要等半小时左右，不用重新提交。") + "\n\n要改的话：改好文件，再运行一次 python3 tools/hub.py submit，会更新同一个 PR")
 
 
 def main():

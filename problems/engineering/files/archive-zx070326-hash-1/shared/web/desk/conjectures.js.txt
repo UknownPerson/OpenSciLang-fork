@@ -1,0 +1,5 @@
+    if (window.OSL.review) links.append(window.OSL.review.button(() => ({
+      target:window.OSL.trail.conjecture(row), title:row[lang], url:row.url, acceptDraft:true,
+      byline:c.name + " · " + c.accessed + "　" + t("Source · ","原站 · ") + data.statuses[row.status][lang] +
+        "　OpenSciLang · " + data.reviews[row.reviewStatus][lang]
+    })));

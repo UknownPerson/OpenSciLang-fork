@@ -168,3 +168,4 @@
 - [Engineering contributions by Ephemeral6 （1/4）](../problems/engineering/pages/archive-ephemeral6-1.md) (not verified by others)
 - [Engineering contributions by Ephemeral6 （2/4）](../problems/engineering/pages/archive-ephemeral6-2.md) (not verified by others)
 - [Engineering contributions by Ephemeral6 （3/4）](../problems/engineering/pages/archive-ephemeral6-3.md) (not verified by others)
+- [Engineering contributions by Ephemeral6 （4/4）](../problems/engineering/pages/archive-ephemeral6-4.md) (not verified by others)

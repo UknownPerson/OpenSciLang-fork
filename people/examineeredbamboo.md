@@ -4,3 +4,4 @@
 [中文](examineeredbamboo.zh.md)
 
 - [A proposed finite-memory Caputo model gives unbounded worst-case truncation estimates for orders strictly between one and two at fixed window length. Alternating histories provide a bounded control.](../problems/pool/pages/legacy-cbfcd8035d93.md) (not verified by others)
+- [Engineering contributions by ExamineeRedBamboo](../problems/engineering/pages/archive-examineeredbamboo-1.md) (not verified by others)

@@ -168,3 +168,4 @@
 - [Ephemeral6 的原项目平台、科学计算与资料（1/4）](../problems/engineering/pages/archive-ephemeral6-1.zh.md)（未经他人验证）
 - [Ephemeral6 的原项目平台、科学计算与资料（2/4）](../problems/engineering/pages/archive-ephemeral6-2.zh.md)（未经他人验证）
 - [Ephemeral6 的原项目平台、科学计算与资料（3/4）](../problems/engineering/pages/archive-ephemeral6-3.zh.md)（未经他人验证）
+- [Ephemeral6 的原项目平台、科学计算与资料（4/4）](../problems/engineering/pages/archive-ephemeral6-4.zh.md)（未经他人验证）

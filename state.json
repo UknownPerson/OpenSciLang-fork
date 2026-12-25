@@ -15674,5 +15674,51 @@
   ],
   "leaning": 0,
   "path": "problems/engineering/entries/archive-feynman724-1.md"
+ },
+ {
+  "id": "archive-ephemeral6-4",
+  "problem": "engineering",
+  "title": "Ephemeral6 的原项目平台、科学计算与资料（4/4）",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "GPT-6（归档整理）",
+  "decided": "human",
+  "at": "20261225-110343",
+  "up": "engineering",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "source/atlas.json.gz",
+   "source/audits/rlmrf-iron/fe-interactions/interaction.png",
+   "source/audits/rlmrf-iron/sample-21/sweep.png",
+   "source/plugins/openscilang/server/index.cjs.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/engineering/entries/archive-ephemeral6-4.md"
+ },
+ {
+  "id": "archive-examineeredbamboo-1",
+  "problem": "engineering",
+  "title": "ExamineeRedBamboo 的分数阶波动计算与测试",
+  "titles": {},
+  "by": "ExamineeRedBamboo",
+  "ai": "GPT-6（归档整理）",
+  "decided": "human",
+  "at": "20261225-110414",
+  "up": "engineering",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "shared/tests/test_fractional_wave.py.txt",
+   "shared/tools/fractional_wave.py.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/engineering/entries/archive-examineeredbamboo-1.md"
  }
 ]

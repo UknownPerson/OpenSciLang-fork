@@ -4,3 +4,4 @@
 [English](examineeredbamboo.md)
 
 - [在另设的有限记忆离散模型中，分数阶介于 1 和 2 时，固定窗口的最坏截断误差界随时间无界增长，交错振荡历史则给出有界对照](../problems/pool/pages/legacy-cbfcd8035d93.zh.md)（未经他人验证）
+- [ExamineeRedBamboo 的分数阶波动计算与测试](../problems/engineering/pages/archive-examineeredbamboo-1.zh.md)（未经他人验证）

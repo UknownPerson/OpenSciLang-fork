@@ -15646,5 +15646,33 @@
   ],
   "leaning": 0,
   "path": "problems/engineering/entries/archive-claude-1.md"
+ },
+ {
+  "id": "archive-feynman724-1",
+  "problem": "engineering",
+  "title": "Feynman724 的表格复算、知识图谱与测试",
+  "titles": {},
+  "by": "Feynman724",
+  "ai": "GPT-6（归档整理）",
+  "decided": "human",
+  "at": "20261225-110335",
+  "up": "engineering",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "shared/docs/README.md.txt",
+   "shared/docs/knowledge-graph.md.txt",
+   "shared/tests/test_knowledge_graph.py.txt",
+   "source/docs/table-arithmetic.md.txt",
+   "source/knowledge/graphs/kepler_orbits.json.txt",
+   "source/tests/test_kepler_orbits_graph.py.txt",
+   "source/tests/test_table_arithmetic.py.txt",
+   "source/tools/table_arithmetic.py.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/engineering/entries/archive-feynman724-1.md"
  }
 ]

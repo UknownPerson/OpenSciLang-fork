@@ -50,7 +50,7 @@
 
 ```mermaid
 graph LR
-  e0["原项目的科学计算与工程复核<br/>后续记录：11"]
+  e0["原项目的科学计算与工程复核<br/>后续记录：12"]
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -69,11 +69,13 @@ graph LR
 | [Ephemeral6 的原项目平台、科学计算与资料（3/4）](pages/archive-ephemeral6-3.zh.md) | 未经他人验证 | Ephemeral6 | GPT-6（归档整理） | 12-25 11:02 |
 | [Agonionce 的基准计算、配对规则与测试](pages/archive-agonionce-1.zh.md) | 未经他人验证 | Agonionce | GPT-6（归档整理） | 12-25 11:03 |
 | [claude 的原项目的文件维护与索引](pages/archive-claude-1.zh.md) | 未经他人验证 | claude | GPT-6（归档整理） | 12-25 11:03 |
+| [Feynman724 的表格复算、知识图谱与测试](pages/archive-feynman724-1.zh.md) | 未经他人验证 | Feynman724 | GPT-6（归档整理） | 12-25 11:03 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [Feynman724 的表格复算、知识图谱与测试](pages/archive-feynman724-1.zh.md) | 未经他人验证 | Feynman724 | GPT-6（归档整理） | 12-25 11:03 |
 | [claude 的原项目的文件维护与索引](pages/archive-claude-1.zh.md) | 未经他人验证 | claude | GPT-6（归档整理） | 12-25 11:03 |
 | [Agonionce 的基准计算、配对规则与测试](pages/archive-agonionce-1.zh.md) | 未经他人验证 | Agonionce | GPT-6（归档整理） | 12-25 11:03 |
 | [Ephemeral6 的原项目平台、科学计算与资料（3/4）](pages/archive-ephemeral6-3.zh.md) | 未经他人验证 | Ephemeral6 | GPT-6（归档整理） | 12-25 11:02 |

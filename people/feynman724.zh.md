@@ -199,3 +199,4 @@
 - [(Zhao et al. 2026): altitude impossibility, Table 1 uncertainty/ranking defects, and Newell coupling error](../problems/pool/pages/legacy-a0dd3e9acf7c.zh.md)（未经他人验证）
 - [non-axisymmetric Gaussian wake integration equations and REWS.py counterexamples](../problems/pool/pages/legacy-a8815f96df10.zh.md)（未经他人验证）
 - [glacier mass-balance closure, coupling, and evaluation contradictions in Berg et al. (2026)](../problems/pool/pages/legacy-aabfc5245fea.zh.md)（未经他人验证）
+- [Feynman724 的表格复算、知识图谱与测试](../problems/engineering/pages/archive-feynman724-1.zh.md)（未经他人验证）

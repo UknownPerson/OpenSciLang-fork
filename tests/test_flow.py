@@ -233,6 +233,12 @@ class Flow(unittest.TestCase):
         ask("kid", up="way", skips=self.first, extra="\n## 排除的记录\n该记录的用例较少，不予采用\n")
         self.assertEqual(lib.world().inherited("kid"), [])
 
+    def test_output_encoding(self):
+        """系统编码无法表示汉字时，命令仍能正常输出。"""
+        for cmd in (["tools/hub.py", "read", self.first], ["problems/oracle-bones/tools/usage.py", "show", "7b9lf"]):
+            r = subprocess.run([sys.executable, *cmd], cwd=ROOT, capture_output=True, env={**os.environ, "PYTHONIOENCODING": "ascii"})
+            self.assertEqual((r.returncode, "[7b9lf]" in r.stdout.decode("utf-8")), (0, True))
+
     def test_build_cleans_titles(self):
         x = claim(2, by="bob", title="看 @someone <img src=x> | [点我](http://evil)", extra="\n~~~\n</details>")
         build.build()

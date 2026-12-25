@@ -1,0 +1,39 @@
+  const {model, aluminium, plateScan} = window.RodModel;
+  const frequency = $("plate-frequency");
+  const assume = $("plate-assume");
+  const hzFormat = new Intl.NumberFormat(locale, {minimumFractionDigits:4, maximumFractionDigits:4});
+  const regimes = {
+    evanescent: t("Evanescent", "倏逝"),
+    cutoff: t("At cutoff", "恰好截止"),
+    propagating: t("Propagating", "传播")
+  };
+
+  function plate() {
+    const ticks = frequency.valueAsNumber;
+    const hz = hzFormat.format(ticks / 10000) + " Hz";
+    $("plate-hz").textContent = hz;
+    frequency.setAttribute("aria-valuetext", hz);
+    $("plate-marker").style.left = 100 * (ticks - frequency.min) / (frequency.max - frequency.min) + "%";
+    if (!assume.checked) {
+      $("plate-center").textContent = t("Confirm the assumptions first", "请先确认假设");
+      $("plate-possible").textContent = "—";
+      return;
+    }
+    const {nominal, possible} = plateScan(ticks);
+    $("plate-center").textContent = regimes[nominal];
+    $("plate-possible").textContent = possible.map(state => regimes[state]).join(t(", ", "、"));
+  }
+
+      plate();
+  frequency.oninput = plate;
+  assume.onchange = plate;
+  const cutoffs = plateScan(frequency.valueAsNumber);
+  for (const [id, ticks] of [["plate-low", cutoffs.low], ["plate-mid", cutoffs.center], ["plate-high", cutoffs.high]]) {
+    $(id).onclick = () => {
+      frequency.value = ticks;
+      plate();
+    };
+  }
+    frequency.value = frequency.defaultValue;
+    assume.checked = false;
+    plate();

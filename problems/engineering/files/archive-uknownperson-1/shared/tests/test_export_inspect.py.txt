@@ -1,0 +1,6 @@
+        # Use the same valid input on both paths so size cannot mask a missing link check.
+        with patch.object(Path, "is_symlink", lambda p: p == receipt), patch.object(
+            Path, "open", side_effect=AssertionError("linked receipt was opened")
+        ):
+            self.assertRaises(ValueError, ei.export, "en", receipt, output)
+        self.assertFalse(output.exists())

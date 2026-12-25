@@ -1,0 +1,4 @@
+See docs/heat-dissipation.md for the derivation. This script checks source
+snippets and replays four rounding examples in Python
+    "Some(rounded as u16)",
+        print("kernel/heat r=1/4 Python replay PASS (source snippets matched, no Rattle execution)")

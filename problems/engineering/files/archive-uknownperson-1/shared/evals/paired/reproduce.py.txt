@@ -1,0 +1,2 @@
+        # Reversing every sign preserves the scan but violates the RMS domain.
+        _check(a > 0 and b > 0 and c > 0, "RMS pressures must be positive")

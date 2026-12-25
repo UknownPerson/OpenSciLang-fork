@@ -1,0 +1,27 @@
+    if not residual(scalar) < 1e-15:
+        raise ValueError("Wave scalar residual outside tolerance")
+    if not abs(residual(vector) - 0.2312) < 1e-14:
+        raise ValueError("Wave radial vector residual outside tolerance")
+    if not 0 <= launch <= 2 * hi * rate(0, hi):
+        raise ValueError("Pendulum launch outside the bisection bracket")
+    if not abs(2 * c * rate(0, c) - launch) < 1e-15:
+        raise ValueError("Pendulum initial speed mismatch after bisection")
+    if not all(0 <= u <= 1 for pair in steps for u in pair):
+        raise ValueError("Heat S1 temperature outside [0, 1] K")
+    if a + b != Fraction(30841, 65536) or a - b != Fraction(1, 65536):
+        raise ValueError("Heat S1 final sum or difference mismatch")
+    if not max(x, y) < 0:
+        raise ValueError("Heat changed first stage must leave both cells below zero")
+def main():
+                if not trig == linear == 0:
+                    raise ValueError("Pendulum at rest must have zero errors")
+                if not abs(trig - 0.00095286) < 6e-8:
+                    raise ValueError(f"Pendulum Eq. 22 error outside tolerance at step {step} s")
+                if not abs(linear - 0.00210528) < 6e-8:
+                    raise ValueError(f"Pendulum Eq. 29 error outside tolerance at step {step} s")
+                if not trig > linear:
+                    raise ValueError("Pendulum expected smaller linear error at 0.01 rad/s")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,17 @@
+from unittest.mock import patch
+    def test_rejects_returning_center_instead_of_rounded_value(self):
+        source = (ROOT / "kernel/heat/src/lib.rt").read_text(encoding="utf-8")
+        returned = "Some(rounded as u16)"
+        self.assertEqual(source.count(returned), 1)
+        mutant = source.replace(returned, "Some(u_center)")
+        with patch.object(Path, "read_text", return_value=mutant):
+            with self.assertRaisesRegex(RuntimeError, "Missing expected"):
+                audit.verify_kernel_stencil_source(ROOT)
+
+        self.assertEqual(sum(par["half-to-even"]["step1"]), 80)
+        self.assertEqual(par["half-to-even"]["freeze_step"], 7)
+        self.assertEqual(par["half-to-even"]["final_state"], [0, 6, 10, 12, 12, 12, 10, 6, 0])
+    def test_half_even_keeps_odd_parabola_fixed(self):
+        profile = [0, 4, 6, 6, 4, 0]
+        self.assertEqual(audit.step_dirichlet(profile, rule="half-to-even"), profile)
+

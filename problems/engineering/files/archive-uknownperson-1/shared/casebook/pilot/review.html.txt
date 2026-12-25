@@ -1,0 +1,23 @@
+// File reads may finish out of order. Restoring notes and comparing reviews are independent.
+let draftRequest = 0, comparisonRequest = 0;
+  const request = ++draftRequest;
+  $("draft-note").textContent = "";
+    if (request !== draftRequest) return;
+    if (request !== draftRequest) return;
+function resetComparison() {
+  comparisonRequest++;
+  pair = null;
+  compare();
+}
+$("review-a").onchange = $("review-b").onchange = resetComparison;
+  resetComparison();
+  const request = comparisonRequest;
+  try {
+    const result = await Promise.all(files.map(file => load(file)));
+    if (request !== comparisonRequest) return;
+    pair = result;
+    compare();
+  } catch {
+    if (request !== comparisonRequest) return;
+    $("message").textContent = t("Choose two complete review files from this batch.","请选择本批次的两份完整评审文件。");
+  }

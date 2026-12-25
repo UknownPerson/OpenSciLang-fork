@@ -1,0 +1,2 @@
+      "statement": "A massless rigid rod enforces the length constraint. A light inextensible string is suitable only while taut. For a point mass released from rest above the horizontal, the required initial tension is negative.",
+          "note": "Ideal fixed-length support assumption."

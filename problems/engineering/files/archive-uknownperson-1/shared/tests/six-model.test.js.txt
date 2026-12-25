@@ -1,0 +1,32 @@
+const signed = (x,digits) => (x >= 0 ? "+" : "") + x.toFixed(digits);
+
+// Match one observation by its label, ignoring column padding and row order.
+function checkRow(name,label,expected) {
+  const rows = saved(name).split("\n").map(line => line.trim().replace(/\s+/g," "));
+  assert.deepEqual(rows.filter(line => line.startsWith(label+" ")),[label+" "+expected],name+" "+label);
+}
+
+  // Direct reaches half a period at 850 - 440 pm, via nitrogen at 850 pm.
+  // Classify by these physical thresholds independently of the returned tracks.
+  const counts = {"same-order":0, tie:0, different:0, "both-shifted":0};
+    const {via,last,direct,sameOrder,match} = calculate("frames",d);
+    const expected = d < 410 ? "same-order" : d === 410 ? "tie"
+      : d < 850 ? "different" : d === 850 ? "tie" : "both-shifted";
+    assert.equal(sameOrder,d - (-440),d+" pm reference");
+    assert.equal(match,expected,d+" pm order");
+    counts[match]++;
+  assert.deepEqual(counts,{"same-order":41, tie:2, different:43, "both-shifted":15});
+  for (const [d,reference,endpoint] of [[860,1300,-400],[900,1340,-360]]) {
+    const {sameOrder,via,direct,match} = calculate("frames",d);
+    assert.deepEqual([sameOrder,via,direct,match],[reference,[endpoint],[endpoint],"both-shifted"]);
+  }
+    if (i < 2) checkRow("axis",i === 0 ? "ESI21 L" : "ESI50 L",
+      `mean ${row.axis.toFixed(2)}°, pair ${pair.toFixed(2)}°, radius ${row.radius.toFixed(2)}°`);
+      checkRow("drag",signed(bend,2),
+        [low.toFixed(2),high.toFixed(2),full.toFixed(4),increment.toFixed(4)].join(" "));
+      const label = "HP real "+real.toFixed(1)+" loss × ";
+      checkRow("soil",label+"1","HP − OECP "+signed(lossy,6));
+      checkRow("soil",label+"0","HP − OECP "+signed(lossless,6));
+    if (start === 7 || start === 10) checkRow("ocean",`months ${start}–${start+2}`,
+      `margin ${signed(gap,4)} °C separable ${gap > 0 ? "True" : "False"}`);
+  checkRow("ocean","changes of sign / 变号","["+changed.join(", ")+"]");

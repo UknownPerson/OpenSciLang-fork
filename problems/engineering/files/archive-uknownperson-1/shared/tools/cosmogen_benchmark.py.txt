@@ -1,0 +1,11 @@
+import sys
+        # The log of the largest float rounds to the same value as log(2^1024).
+        # Resolve only that narrow neighborhood from the original inputs.
+        if abs(exp_arg - math.log(sys.float_info.max)) < 1e-11:
+            with localcontext() as ctx:
+                ctx.prec = 80
+                exponent = int(exp_m) * (1 - Decimal.from_float(a))
+                res = float(ctx.power(Decimal.from_float(D), exponent))
+            if math.isfinite(res):
+                return res
+            raise OverflowError(f"overflow evaluating rho_norm at rank={rank}, a={a}, D={D}")

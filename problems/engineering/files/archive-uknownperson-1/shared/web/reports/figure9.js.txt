@@ -1,0 +1,8 @@
+    // Keep the standalone URL shareable without firing hashchange and resetting initial.
+      const hash = new URL(get("replay").href).hash;
+      try {
+        history.replaceState(history.state, "", hash);
+      } catch {
+        // The quiz still works when the browser blocks history updates.
+      }
+    }

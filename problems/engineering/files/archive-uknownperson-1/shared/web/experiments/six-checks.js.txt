@@ -1,0 +1,6 @@
+      presets:[[410,"410 pm"],[780,"780 pm"],[850,"850 pm"],[900,"900 pm"]],
+      report:({via,direct,sameOrder,match})=>{
+        const reference = signed(sameOrder)+" pm";
+          match==="tie" ? t("A half-spacing step has two equally close matches.","这一步正好跨过半个间距，有两个同样近的谷。")
+          : match==="different" ? t("The two tracks differ by one valley. Their signs are opposite.","两条路径相差一个谷间距，位移符号相反。")
+          : t("Both paths follow the original valley.","两条路径都跟住了原来那条谷。"),

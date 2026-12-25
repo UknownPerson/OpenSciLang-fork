@@ -18,7 +18,7 @@ def main():
         say(N, f"{MARK}\n**检查没有发现错误，但这些改动要等人看过才能合并：**\n\n{bullets(res['human'])}")
         sys.exit(HUMAN)
     title = api(f"repos/{REPO}/pulls/{N}")["title"]
-    # 不用 squash：GitHub 会在压成一条的提交里写上本人资料里的名字和真邮箱
+    # 用普通合并，保留作者原来的提交
     # 带上 sha：检查之后又推了新内容的话，GitHub 会拒绝合并
     try:
         api(f"repos/{REPO}/pulls/{N}/merge", "PUT", sha=SHA, merge_method="merge", commit_title=f"{safe(title, 100)} (#{N})", commit_message="")

@@ -50,7 +50,7 @@ class Scan(unittest.TestCase):
             self.assertEqual(got and got[0], want)
 
     def test_never_runs_pr_code(self):
-        """工作流只能取 main，也不能用被 GitHub 默认拦住的触发方式。"""
+        """工作流只运行 main 上的程序，不检出 PR。"""
         text = (ROOT / ".github/workflows/handin.yml").read_text(encoding="utf-8")
         code = "\n".join(line.split("#")[0] for line in text.splitlines())
         self.assertNotIn("pull_request_target", code)

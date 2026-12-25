@@ -112,7 +112,7 @@ def cmd_start(a):
     up = f"https://github.com/{UP}.git"
     sh("git", "remote", "set-url", "upstream", up) if sh("git", "remote", "get-url", "upstream", ok=True) else sh("git", "remote", "add", "upstream", up)
     sh("git", "fetch", "-q", "upstream", "main")
-    # 所有人都从自己的分叉提交，不在主仓库里建分支
+    # 从自己的分叉提交
     fork = UP if name.lower() == UP.split("/")[0].lower() else own_fork(name)
     url = f"https://github.com/{fork}.git"
     sh("git", "remote", "set-url", "fork", url) if sh("git", "remote", "get-url", "fork", ok=True) else sh("git", "remote", "add", "fork", url)
@@ -411,7 +411,7 @@ def cmd_submit(a):
         old = pr["number"]
         sh("git", "config", "--local", f"branch.{branch}.hubpr", str(old))
         print(f"PR 提好了：https://github.com/{UP}/pull/{old}")
-    # 留一句话，自动检查就会马上开始；没留成也没关系，每 15 分钟左右会补查一次
+    # 留言会让自动检查马上开始；没留成的话，定时检查也会查到
     try:
         api(f"repos/{UP}/issues/{old}/comments", "POST", body="交好了，请检查。")
     except RuntimeError:

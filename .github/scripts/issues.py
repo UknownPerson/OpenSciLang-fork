@@ -5,19 +5,17 @@ from common import REPO, api, pages, safe, say, url
 from lib import world
 
 LABEL = "招人"
-OLD_LABEL = "路线"
 
 
 def main():
     w, known = world(), {}
-    for label in (OLD_LABEL, LABEL):
-        for i in pages(f"repos/{REPO}/issues?state=all&labels={quote(label)}&creator={quote('github-actions[bot]')}"):
-            m = re.search(r"<!-- (?:路线 [a-z0-9-]+/|条目 )(\S+) -->", i.get("body") or "")
-            if m:
-                known[m[1]] = i
+    for i in pages(f"repos/{REPO}/issues?state=all&labels={quote(LABEL)}&creator={quote('github-actions[bot]')}"):
+        m = re.search(r"<!-- 条目 (\S+) -->", i.get("body") or "")
+        if m:
+            known[m[1]] = i
     for xid, i in known.items():
         if xid not in w.entries and i["state"] == "open":  # 条目已经被维护者删除
-            say(i["number"], "这一条已经从仓库里删除，所以关掉。原因见[更正记录](https://github.com/" + REPO + "/blob/main/RULES.md#更正记录)。")
+            say(i["number"], "这一条已经从仓库里删除，所以关掉。")
             api(f"repos/{REPO}/issues/{i['number']}", "PATCH", state="closed")
     calls = sorted((x for x in w.entries.values() if x.get("call") == "yes"), key=lambda x: (len(w.chain(x.id)), x.at))
     for x in calls:

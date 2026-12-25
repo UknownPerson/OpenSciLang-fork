@@ -12,4 +12,4 @@ Copyright 2026 OpenSciLang contributors
 
 3. 第三方资料：按原来的许可，不归本项目授权。
    problems/oracle-bones/data/、glyphs/、sightings/ 来自甲骨文数据集 OBIMD，CC BY 4.0。
-   来源、改动和一处没说清的地方，见 problems/oracle-bones/SOURCE.md。
+   来源、改动和使用注意，见 problems/oracle-bones/SOURCE.md。

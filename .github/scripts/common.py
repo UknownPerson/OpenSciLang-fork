@@ -40,7 +40,7 @@ def url(x):
 
 
 def origin(x):
-    """一条当初是从哪个 PR 或 Issue 来的：搬过家的写在开头，其余看提交标题末尾的编号。"""
+    """一条当初是从哪个 PR 或 Issue 来的：开头写了 pr 或 issue 的以它为准，其余看提交标题末尾的编号。"""
     if x.get("pr") or x.get("issue"):
         return int(x.get("pr") or x.get("issue"))
     title = subprocess.run(["git", "log", "--first-parent", "-m", "--diff-filter=A", "--format=%s", "-1", "--", x.path], cwd=ROOT, capture_output=True, text=True).stdout

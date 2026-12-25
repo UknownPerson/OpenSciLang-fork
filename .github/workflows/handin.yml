@@ -12,6 +12,11 @@ on:
   schedule:
     - cron: "3,18,33,48 * * * *"
   workflow_dispatch:
+    inputs:
+      retry_pr:
+        description: "PR number to retry if the check failed (optional)"
+        required: false
+        type: string
 
 permissions: {}
 
@@ -20,10 +25,10 @@ jobs:
     if: ${{ !github.event.repository.fork && (github.event_name != 'issue_comment' || (github.event.issue.pull_request && github.event.issue.state == 'open' && github.event.comment.user.type == 'User')) }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    # 每次运行都会检查所有未检查的 PR，因此合并排队的运行不会遗漏
+    # 串行处理。保留等待中的评论重试和关闭事件，避免被下一次扫描替换。
     concurrency:
       group: handin
-      cancel-in-progress: false
+      queue: max
     permissions:
       contents: write
       pull-requests: write
@@ -41,11 +46,14 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
+          RETRY_PR: ${{ github.event.issue.number || inputs.retry_pr }}
+          COMMENT_AT: ${{ github.event.comment.created_at }}
+          ARRIVAL: ${{ github.event.workflow_run.display_title }}
         run: python3 .github/scripts/scan.py
 
   refresh:
     needs: check
-    if: ${{ needs.check.outputs.merged == 'true' }}
+    if: ${{ !cancelled() && needs.check.outputs.merged == 'true' }}
     uses: ./.github/workflows/refresh.yml
     permissions:
       contents: write

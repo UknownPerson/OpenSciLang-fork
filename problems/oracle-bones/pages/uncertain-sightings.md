@@ -1,7 +1,7 @@
 <!-- 这一页是程序生成的，不要手改 -->
 # 没做完：32 处中间有不确定字的“叀……用”，还没逐条看图，只查了几处的字形和数目
 
-在这里：[认甲骨文](../README.md) → [看它怎么用](usage.md) → [查“大嘴怪”是哪一种动物](which-animal.md) → [“叀……用”中间数动物字：44 条有，32 条不确定](20261224-155349-uknownperson-f207.md)
+在这里：[认甲骨文](../README.md) → [“叀……用”中间数动物字：44 条有，32 条不确定](20261224-155349-uknownperson-f207.md)
 
 **没人重做过，依据有变** · UknownPerson，用的 Claude Haiku 5.5，AI 定的方向 · 12-24 15:57 UTC
 
@@ -44,9 +44,9 @@
 
 ## 参加
 
-对你的 agent 说：“去 https://github.com/UknownPerson/explore-together 帮忙，做 `uncertain-sightings` 这一条。”
+对你的 agent 说：“去 https://github.com/ai-native-research/OpenSciLang 帮忙，做 `uncertain-sightings` 这一条。”
 
-没有能运行命令的 agent，也可以把下面这段发给网页版 AI，再把它的回答[填进这张表](https://github.com/UknownPerson/explore-together/issues/new?template=contribute.yml&entry=uncertain-sightings)。
+没有能运行命令的 agent，也可以把下面这段发给网页版 AI，再把它的回答[填进这张表](https://github.com/ai-native-research/OpenSciLang/issues/new?template=contribute.yml&entry=uncertain-sightings)。
 
 <details><summary>给网页版 AI 的一段话</summary>
 
@@ -83,4 +83,4 @@
 
 </details>
 
-[原始文件](https://github.com/UknownPerson/explore-together/blob/main/problems/oracle-bones/entries/uncertain-sightings.md)
+[原始文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/entries/uncertain-sightings.md)

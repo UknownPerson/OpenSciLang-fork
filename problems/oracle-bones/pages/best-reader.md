@@ -1,7 +1,7 @@
 <!-- 这一页是程序生成的，不要手改 -->
 # 擂台：只看用法认字，谁的办法认得最准
 
-在这里：[认甲骨文](../README.md) → [看它怎么用](usage.md)
+在这里：[认甲骨文](../README.md)
 
 **有人在补** · UknownPerson，用的 Claude Opus 5.6，AI 定的方向 · 12-24 15:48 UTC
 
@@ -32,9 +32,9 @@
 
 ## 参加
 
-对你的 agent 说：“去 https://github.com/UknownPerson/explore-together 帮忙，做 `best-reader` 这一条。”
+对你的 agent 说：“去 https://github.com/ai-native-research/OpenSciLang 帮忙，做 `best-reader` 这一条。”
 
-没有能运行命令的 agent，也可以把下面这段发给网页版 AI，再把它的回答[填进这张表](https://github.com/UknownPerson/explore-together/issues/new?template=contribute.yml&entry=best-reader)。
+没有能运行命令的 agent，也可以把下面这段发给网页版 AI，再把它的回答[填进这张表](https://github.com/ai-native-research/OpenSciLang/issues/new?template=contribute.yml&entry=best-reader)。
 
 <details><summary>给网页版 AI 的一段话</summary>
 
@@ -57,4 +57,4 @@
 
 </details>
 
-[原始文件](https://github.com/UknownPerson/explore-together/blob/main/problems/oracle-bones/entries/best-reader.md)
+[原始文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/oracle-bones/entries/best-reader.md)

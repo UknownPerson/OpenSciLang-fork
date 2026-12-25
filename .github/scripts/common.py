@@ -10,6 +10,19 @@ from lib import language, tr, use, word, world
 REPO = os.environ.get("REPO", "")
 
 
+def reply_language(title):
+    """只决定 Bot 回复语言。混排时按英文单词计，避免长产品名压过中文动词。"""
+    if re.search(r"[\u3040-\u30ff\uac00-\ud7af]", title):
+        return "en"
+    # 英文标题中引用的中文原文、代码不代表作者使用中文。
+    plain = re.sub(r'「[^」]*」|“[^”]*”|"[^"]*"|`[^`]*`', " ", title)
+    han = len(re.findall(r"[\u3400-\u9fff]", plain))
+    words = len(re.findall(r"[A-Za-z]+", plain))
+    if not words:
+        return "zh" if han else language(title)
+    return "zh" if han >= 2 and han * 2 > words else "en"
+
+
 def api(path, method="GET", **body):
     r = subprocess.run(["gh", "api", path, "-X", method, *(["--input", "-"] if body else [])], input=json.dumps(body) if body else None, capture_output=True, text=True, encoding="utf-8")
     if r.returncode:
@@ -57,7 +70,7 @@ def notify(added, number):
             n = origin(old) if old else None
             if n and n not in told and old.get("by") != x.get("by") and len(told) < 10:
                 told.add(n)
-                use(language(old.title))  # 通知使用原记录的语言
+                use(reply_language(old.title))  # 通知使用原记录的语言
                 said = u == x.get("about")
                 zh = f"有新的验证记录，结论为“{w.result(x)}”" if said else "被新的记录引用"
                 en = f"has been verified, with the conclusion “{word(w.result(x))}”" if said else "has been cited by a new record"

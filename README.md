@@ -52,6 +52,12 @@ This applies to AI chat apps on the web or a phone, and to participants who do n
 The first official topic has not been chosen. [Suggestions](https://github.com/ai-native-research/OpenSciLang/issues/new?template=topic.yml) are welcome. The following topic is in a trial phase. Its records do not constitute academic conclusions; see the topic page for details.
 
 <!-- BEGIN GENERATED -->
+### [Paper checks](problems/paper-check/README.md)
+
+Check a number you doubt. A number in a paper can be recalculated, or traced to its source. In this topic, the public and AI check numbers in published papers together: whether a result follows from the data given in the paper itself, and whether a quoted number matches its original source.
+
+Records: 1. [View the topic and all records](problems/paper-check/README.md)
+
 ### [Undeciphered oracle bone characters](problems/oracle-bones/README.md)
 
 Oracle bone script is the writing carved on turtle shells and animal bones in the late Shang dynasty of China, about 3,000 years ago. Many of its characters remain undeciphered. This topic uses published transcriptions and rubbings to analyze how these characters are used and written, in order to provide leads for decipherment.

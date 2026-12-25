@@ -17,4 +17,5 @@
 - [Incomplete: the 32 cases of 叀…用 with uncertain characters were not all checked against images](../problems/oracle-bones/pages/uncertain-sightings.md) (not verified by others; evidence needs review)
 - [Recount of 叀…用: 46 cases with animal characters and 26 unclear; the original figure of 32 was too high](../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.md) (Verification: results partly agree; not verified by others)
 - [Applied to 7b9lf, the best method still does not show which character it most resembles](../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.md) (not verified by others)
+- [Paper checks](../problems/paper-check/README.md) (in progress); follow-up research by others: [The counts in Figure 9 of a transit-detection paper give a TSS of 0.98, while the text reports 0.97](../problems/paper-check/pages/transit-figure-9.md)
 - [The combined method's result of 2,148 was reproduced; without duplicate inscriptions, accuracy falls from 88.2% to 83.3%](../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.md) (Verification: results agree; not verified by others)

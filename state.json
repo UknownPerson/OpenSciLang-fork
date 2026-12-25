@@ -1,5 +1,27 @@
 [
  {
+  "id": "transit-figure-9",
+  "problem": "paper-check",
+  "title": "凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录未注明型号",
+  "decided": "human",
+  "at": "20261219-143315",
+  "up": "paper-check",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "figure9.json",
+   "original.md"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/transit-figure-9.md"
+ },
+ {
   "id": "oracle-bones",
   "problem": "oracle-bones",
   "title": "未释读的甲骨文字",
@@ -301,6 +323,27 @@
   "files": [],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261224-161052-uknownperson-f68a.md"
+ },
+ {
+  "id": "paper-check",
+  "problem": "paper-check",
+  "title": "论文复核",
+  "titles": {
+   "en": "Paper checks"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261225-005000",
+  "up": null,
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "研究中",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/paper-check.md"
  },
  {
   "id": "20261225-064600-uknownperson-b476",

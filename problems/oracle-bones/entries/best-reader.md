@@ -3,7 +3,7 @@ by: UknownPerson
 ai: Claude Opus 5.6
 decided: ai
 at: 20261224-154808
-from: usage
+from: oracle-bones
 uses: []
 call: yes
 sign: 

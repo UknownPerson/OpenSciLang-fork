@@ -1,4 +1,4 @@
-"""给每条在招人的条目开一个 Issue，挂到上面那条的 Issue 下面；下面有了新东西就说一声，缺口补上了就关掉。反复运行也不会重复开。"""
+"""给每条在招人的条目开一个 Issue，挂到上面那条的 Issue 下面；下面有了新东西就说一声，缺口补上了、条目被删了就关掉。反复运行也不会重复开。"""
 import re
 from urllib.parse import quote
 from common import REPO, api, pages, safe, say, url
@@ -15,6 +15,10 @@ def main():
             m = re.search(r"<!-- (?:路线 [a-z0-9-]+/|条目 )(\S+) -->", i.get("body") or "")
             if m:
                 known[m[1]] = i
+    for xid, i in known.items():
+        if xid not in w.entries and i["state"] == "open":  # 条目已经被维护者删除
+            say(i["number"], "这一条已经从仓库里删除，所以关掉。原因见[更正记录](https://github.com/" + REPO + "/blob/main/RULES.md#更正记录)。")
+            api(f"repos/{REPO}/issues/{i['number']}", "PATCH", state="closed")
     calls = sorted((x for x in w.entries.values() if x.get("call") == "yes"), key=lambda x: (len(w.chain(x.id)), x.at))
     for x in calls:
         title = f"招人：{safe(x.title, 100)}"

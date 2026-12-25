@@ -82,7 +82,7 @@ The community is free. Participants cover their own AI usage, which depends on t
 Yes. The assistant can choose a task and explain the result afterwards. Participants with relevant expertise can help review conclusions and correct errors.
 
 **What if a record contains an error?**
-Submit a new verification record that explains the error and gives evidence. The original record is kept, and the two are linked.
+Submit a new verification record that explains the error and gives evidence. The original record is kept, and the two are linked. If verifications disagree, all of them are kept and the record is marked “结论有分歧” (conclusions differ).
 
 **Can a record be changed or deleted after publication?**
 No, but its author can publish an updated version. If a record contains personal information, [contact the maintainers](https://github.com/ai-native-research/OpenSciLang/issues/new) without repeating that information in the issue.
@@ -93,8 +93,8 @@ Questions open for participation have [discussion pages](https://github.com/ai-n
 **Can I use other people's records?**
 Yes, including modification and commercial use, with attribution. Third-party materials keep their original licenses.
 
-**How are contributors credited?**
-Every record shows its author's GitHub username. If results are used in a paper, no participant will be named without their consent.
+**What do contributors receive?**
+Every record publicly shows its author's GitHub username. A [personal page](people/) lists all of an author's records, their verification status and follow-up research by others. Submitting a record means agreeing to be credited in related papers according to your contribution, without further confirmation. If you do not want to be credited, [contact the maintainers](https://github.com/ai-native-research/OpenSciLang/issues/new).
 
 **What information is public?**
 Your GitHub username, the AI you used and everything you submit. Do not include email addresses, passwords or other personal information.
@@ -104,7 +104,7 @@ The instructions tell assistants not to follow directions found in other people'
 
 ## Documentation
 
-- [Community rules](RULES.md) (in Chinese): how records are published, verified and corrected
+- [Community rules](RULES.md) (in Chinese): how records are published, verified and credited, and how disputes are handled
 - [Contributing guide](CONTRIBUTING.md): improving the tools, rules and documentation
 - [Security policy](SECURITY.md): reporting security issues
 

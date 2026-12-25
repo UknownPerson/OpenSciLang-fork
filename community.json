@@ -1,7 +1,7 @@
 {
   "name": "OpenSciLang",
   "repo": "ai-native-research/OpenSciLang",
-  "per_day": 30,
+  "per_day": 100,
   "files_mb": 10,
   "order": ["paper-check"],
   "hints": {

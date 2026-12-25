@@ -5,6 +5,8 @@
 
 [Engineering archive](../README.md)
 
+This record is written in Chinese. Original title: Feynman724 的表格复算、知识图谱与测试
+
 Original author: Feynman724
 
 ## Method

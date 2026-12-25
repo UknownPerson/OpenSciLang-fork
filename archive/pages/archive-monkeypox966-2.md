@@ -5,6 +5,8 @@
 
 [Engineering archive](../README.md)
 
+This record is written in Chinese. Original title: Monkeypox966 的形式化模型、验证材料与测试（2/2）
+
 Original author: Monkeypox966
 
 ## Method

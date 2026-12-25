@@ -5,6 +5,8 @@
 
 [Engineering archive](../README.md)
 
+This record is written in Chinese. Original title: Silhouette-my 的双语首页、网页样式和实验导航
+
 Original author: Silhouette-my
 
 ## Method

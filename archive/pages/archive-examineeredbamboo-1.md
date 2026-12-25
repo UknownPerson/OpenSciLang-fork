@@ -5,6 +5,8 @@
 
 [Engineering archive](../README.md)
 
+This record is written in Chinese. Original title: ExamineeRedBamboo 的分数阶波动计算与测试
+
 Original author: ExamineeRedBamboo
 
 ## Method

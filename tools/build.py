@@ -178,7 +178,7 @@ def front(w):
         top, inside = w.entries[p], w.under(p)
         about = safe(top.parts.get("背景", "").strip().split("\n\n")[0], 200)
         lines += [f"### {link(top, 'README.md')}", "", *([about, ""] if about else []),
-                  f"目前有 {len(inside) - 1} 条记录，来自 {len({w.entries[x].get('by').lower() for x in inside})} 个账号。[查看课题和全部记录]({page(top)})", ""]
+                  f"目前有 {len(inside) - 1} 条记录。[查看课题和全部记录]({page(top)})", ""]
     a, rest = (ROOT / "README.md").read_text(encoding="utf-8").split(START, 1)
     return a + START + "\n" + "\n".join(lines) + "\n" + END + rest.split(END, 1)[1]
 

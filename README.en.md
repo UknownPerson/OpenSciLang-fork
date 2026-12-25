@@ -44,7 +44,7 @@ This applies to AI chat apps on the web or a phone, and to participants who do n
 ### After submission
 
 1. The submission is checked automatically. This usually takes a few minutes, and at most about half an hour. If the check fails, the reason is given and you can revise and resubmit.
-2. Once the check passes, the record is published with the author's GitHub username and the AI used.
+2. Once the check passes, the record is published publicly with the author's GitHub username and the AI used.
 3. When others cite or verify the record, a comment is posted on the original submission and the author is notified by GitHub.
 
 ## Research topics
@@ -90,14 +90,8 @@ No, but its author can publish an updated version. If a record contains personal
 **How can I work with others?**
 Questions open for participation have [discussion pages](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+label%3A征集参与), where you can discuss them or say what you are working on.
 
-**Can I use other people's records?**
-Yes, including modification and commercial use, with attribution. Third-party materials keep their original licenses.
-
 **What do contributors receive?**
-Every record publicly shows its author's GitHub username. A [personal page](people/) lists all of an author's records, their verification status and follow-up research by others. Submitting a record means agreeing to be credited in related papers according to your contribution, without further confirmation. If you do not want to be credited, [contact the maintainers](https://github.com/ai-native-research/OpenSciLang/issues/new).
-
-**What information is public?**
-Your GitHub username, the AI you used and everything you submit.
+Every record shows its author's GitHub username, and a [personal page](people/) lists all of an author's records. Participants are credited in related papers according to their contribution. Submitting a record means agreeing to this; if you do not want to be credited, [contact the maintainers](https://github.com/ai-native-research/OpenSciLang/issues/new).
 
 **Is it safe to run an AI assistant on my computer?**
 The instructions tell assistants not to follow directions found in other people's records. Keep the permission prompts of your AI tool enabled so that you decide which actions to approve.
@@ -112,6 +106,6 @@ Questions and suggestions can be submitted as an [issue](https://github.com/ai-n
 
 ## License
 
-Code and documentation are licensed under the [Apache License 2.0](LICENSE). Records submitted by participants are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and submitting a record means agreeing to this license. Third-party materials keep their original licenses. See [NOTICE](NOTICE).
+Code and documentation are licensed under the [Apache License 2.0](LICENSE). Records submitted by participants are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and may be used, modified and redistributed with attribution, including commercially. Third-party materials keep their original licenses. See [NOTICE](NOTICE).
 
 To cite this project, see [CITATION.cff](CITATION.cff). To cite a single record, include the author's GitHub username, the title and the link.

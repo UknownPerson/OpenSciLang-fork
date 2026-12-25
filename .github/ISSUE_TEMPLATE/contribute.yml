@@ -54,10 +54,10 @@ body:
   - type: textarea
     id: gap
     attributes:
-      label: 后续工作
+      label: 待解决
       description: 选填。尚未完成、可供他人继续研究的内容。
   - type: input
     id: ai
     attributes:
       label: 使用的 AI
-      description: 选填。模型名称和版本。
+      description: 选填。模型名称和版本；未使用 AI 时填写“未使用”。

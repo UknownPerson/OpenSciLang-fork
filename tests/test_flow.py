@@ -248,8 +248,31 @@ class Flow(unittest.TestCase):
                 self.assertNotIn(w, shown)
         self.assertEqual(shown.count("~~~"), 2)  # 未闭合的代码块会自动闭合
 
+    def test_headings_in_code(self):
+        """代码块中以 # 或 ## 开头的行不是标题。"""
+        for n, code in enumerate(("```python\n# 一\n## 二\nx = 1\n```", "- 程序：\n  ~~~\n## 二\n  ~~~", "````\n```\n## 二\n````")):
+            x = claim(2 + n, by="bob", extra="\n" + code)
+            e = lib.world().entries[x]
+            self.assertEqual(self.check()["errors"], [])
+            self.assertEqual((e.title, list(e.parts)), (f"结果 {2 + n}", ["研究过程", "依据", "不确定之处", "待解决"]))
+            self.assertIn(code, e.parts["研究过程"])
+            self.setUp()
 
-FORM = {"相关记录编号": "way", "提交类型": "后续研究的结果", "结论": "[7b9lf] 的用法统计", "研究过程": "统计了全部用例", "依据": GOOD, "不确定之处": "_No response_", "后续工作": "_No response_", "使用的 AI": "_No response_"}
+    def test_unclosed_code(self):
+        """没有结束的代码块不影响后面的小节。"""
+        x = claim(2, by="bob", extra="\n```\nx = 1")
+        self.assertEqual(len(lib.world().entries[x].parts), 4)
+        self.assertEqual(self.check()["errors"], [])
+
+    def test_code_shown_as_written(self):
+        """页面中的代码与原文一致，正文仍然清理。"""
+        code = "```python\n@cache\ndef f(a):\n    return a < 1\n```"
+        text = build.clean(f"询问 @ann <b>\n{code}\n使用 `a < b` 和 @bob")
+        self.assertEqual(text, f"询问 ＠ann &lt;b>\n{code}\n使用 `a < b` 和 ＠bob")
+        self.assertEqual(build.clean("- ```\n  <b>"), "- ```\n  &lt;b>\n  ```")
+
+
+FORM = {"相关记录编号": "way", "提交类型": "后续研究的结果", "结论": "[7b9lf] 的用法统计", "研究过程": "统计了全部用例", "依据": GOOD, "不确定之处": "_No response_", "待解决": "_No response_", "使用的 AI": "_No response_"}
 QUESTION = {"相关记录编号": "way", "问题": "如何排除重复的卜辞", "问题说明": "列出重复的卜辞，并说明判断方法"}
 
 
@@ -292,6 +315,14 @@ class Web(unittest.TestCase):
         """表单内容中的字段、小节和账号只作为文字处理。"""
         x, errors = self.form(**{"使用的 AI": "测试\nby: ann\npr: 1", "研究过程": "看了一遍\n---\nby: ann\n---\n## 研究要求\n无\n### 依据\n假的", "结论": "一\n## 研究要求\n二"})
         self.assertEqual((x.get("by"), x.get("pr"), "研究要求" in x.parts), ("Eve", "", False))
+
+    def test_form_code(self):
+        """表单中的代码保持不变，未结束的代码块会自动闭合。"""
+        code = "```python\n# 读取资料\n## 计算\nx = 1  # 注释\n```"
+        x, errors = self.form(研究过程=f"# 说明\n{code}")
+        self.assertEqual((errors, x.parts["研究过程"]), ([], f"＃ 说明\n{code}"))
+        x, errors = self.form(研究过程="统计如下\n```\nx = 1", 待解决="增加用例\n```\ny = 2")
+        self.assertEqual((errors, list(x.parts)), ([], ["研究过程", "依据", "不确定之处", "待解决"]))
 
     def test_form_errors(self):
         self.assertIn("没有「王大勝」", "".join(self.form(依据=GOOD + "\n- H7008「王大勝」：不存在")[1]))

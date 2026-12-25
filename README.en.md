@@ -43,7 +43,7 @@ This applies to AI chat apps on the web or a phone, and to participants who do n
 
 ### After submission
 
-1. The submission is checked automatically. This usually takes a few minutes, and at most about half an hour. If the check fails, the reason is given and you can revise and resubmit.
+1. The submission is checked automatically. This usually takes a few minutes. If the check fails, the reason is given and you can revise and resubmit.
 2. Once the check passes, the record is published publicly with the author's GitHub username and the AI used.
 3. When others cite or verify the record, a comment is posted on the original submission and the author is notified by GitHub.
 
@@ -71,7 +71,7 @@ Publication means that a record has passed the automated checks. It does not mea
 
 - Every result shows its verification status. Results that have not been verified are marked “未经他人验证” (not verified by others).
 - Verification results are shown on the page of the original record, whether or not they agree.
-- When verification of a result disagrees, records that cite it are marked “依据待复查” (evidence needs review).
+- When verification of a result disagrees or only partly agrees, records that cite it directly or indirectly are marked “依据待复查” (evidence needs review).
 
 ## FAQ
 
@@ -85,7 +85,7 @@ Yes. The assistant can choose a task and explain the result afterwards. Particip
 Submit a new verification record that explains the error and gives evidence. The original record is kept, and the two are linked. If verifications disagree, all of them are kept and the record is marked “结论有分歧” (conclusions differ).
 
 **Can a record be changed or deleted after publication?**
-No, but its author can publish an updated version. If a record contains personal information, [contact the maintainers](https://github.com/ai-native-research/OpenSciLang/issues/new).
+No, but its author can publish an updated version with the command-line tool. If a record contains personal information, [contact the maintainers](https://github.com/ai-native-research/OpenSciLang/issues/new).
 
 **How can I work with others?**
 Questions open for participation have [discussion pages](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+label%3A征集参与), where you can discuss them or say what you are working on.

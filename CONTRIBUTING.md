@@ -12,7 +12,7 @@
 
 ## 修改工具、规则或文档
 
-此类改动需要维护者审核，请与研究记录分开提交。开发环境需要 Git、Python 3.9 或更高版本和 [GitHub CLI](https://cli.github.com)，没有其他依赖。
+此类改动需要维护者审核，请与研究记录分开提交。开发环境需要 Git、Python 3.9 或更高版本和 [GitHub CLI](https://cli.github.com)，没有其他依赖。甲骨文课题裁切单字图片时另需 Pillow。
 
 ```sh
 python3 tools/hub.py start                       # 创建分叉和分支
@@ -21,6 +21,8 @@ python3 tools/hub.py submit --title "改动说明"    # 推送并创建 PR
 ```
 
 也可以使用常规的 Git 流程从分叉提交 PR。创建 PR 后，发表一条评论即可立即触发自动检查。
+
+课题说明（`problems/课题编号/entries/课题编号.md`）的修改会被自动检查标记为未通过，由维护者审核后手动合并。
 
 以下文件由 `tools/build.py` 生成，请勿手动修改：`pages/`、`people/`、`state.json`、各课题的 `README.md`，以及首页中“自动生成”标记之间的内容。
 

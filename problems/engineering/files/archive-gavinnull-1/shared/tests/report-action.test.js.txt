@@ -1,0 +1,1 @@
+  for(const file of ["","../outside.txt","shortcut/outside.txt","/private","C:\\private",".","missing","input report.txt/","input report.txt\\"]) {

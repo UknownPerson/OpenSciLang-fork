@@ -1,0 +1,24 @@
+def _is_int(value):
+    return isinstance(value, (int, np.integer)) and not isinstance(value, (bool, np.bool_))
+
+
+def _samples(raw):
+    arr = np.asarray(raw)
+
+
+    if not isinstance(bridge, (bool, np.bool_)):
+        raise TypeError("bridge must be a bool")
+    if isinstance(power, (bool, np.bool_)) or not isinstance(power, (int, float, np.integer, np.floating)) or power not in (0, 2, 4):
+        raise ValueError("Window power must be 0, 2, or 4")
+    x = _samples(x)
+    if not (np.isfinite(p).all() and (p > 0).all()):
+        raise ValueError("All window band powers must be finite and positive")
+    ratio = p[3] / np.delete(p, 3).max()
+    if not np.isfinite(ratio):
+        raise ValueError("Band power ratio must be finite")
+    return p, ratio
+    if (not isinstance(data.get("offsets"), list)
+            or not all(_is_int(v) for v in data["offsets"]) or data["offsets"] != OFFSETS
+            or any(not _is_int(data.get(k)) or data[k] != v
+                   for k, v in (("rate", RATE), ("gpsSecond", GPS), ("firstSample", NEAREST - 512)))):
+        a, b = (_samples(data[site][v]["samples"]) for v in ("v1", "v2"))

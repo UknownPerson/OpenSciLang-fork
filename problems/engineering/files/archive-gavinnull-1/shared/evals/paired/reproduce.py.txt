@@ -1,0 +1,17 @@
+def _check(ok, message):
+    if not ok:
+        raise ValueError(message)
+
+
+def scan(states=((3, 7, 2), (2, 7, 3), (6, 5, 1), (1, 5, 6))):
+        _check((a*a + b*b + c*c, 2*b*(a+c), 2*a*c) == (62, 70, 12), f"Bad harmonics: {(a, b, c)}")
+        _check((a-c)**2 + b*b == 50, f"Phase-flip control failed: {(a, b, c)}")
+    _check(readings[True] and readings[False], "Scan needs witnesses for both verdicts")
+    _check(gap == 36 and 0 + F(gap, 2) == 36 - F(gap, 2), f"Unexpected verdict gap: {gap}")
+            _check(sum(wb) == 18, "Unexpected B partition weight sum")
+            _check(F(sum(wc), 36) == F(3+k, 4), "Unexpected C/A partition ratio")
+            _check(F(sum(wb[i] for i in second), sum(wb)) == F(1+k, 6), "Unexpected reset negative-work probability")
+    _check(counts == [comb(9, 3)*comb(3, k)*comb(6, 3-k) for k in range(4)], "Unexpected overlap counts")
+    _check(one[:5] == [512, 192, 80, 36, 17], "Two-rate moments do not match observed readings")
+    _check(sum(x*y for x, y in zip(one, [1, -12, 52, -96, 64])) == 0, "Polynomial witness integral is nonzero")
+    _check(one[:4] == two[:4] and one[5] != two[5], "Four-reading controls failed to match and diverge")

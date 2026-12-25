@@ -1,0 +1,16 @@
+import subprocess
+import sys
+
+    def test_witnesses_enforced_under_optimization(self):
+        probe = "\n".join([
+            "from fractions import Fraction; from unittest.mock import patch",
+            "import sys, unittest; sys.path.insert(0, sys.argv[1])",
+            "from evals.paired import reproduce as r; tc = unittest.TestCase()",
+            "r.scan(); r.switches(); r.decay()",
+            "with patch.object(r, 'comb', lambda n, k: 0): tc.assertRaises(ValueError, r.switches)",
+            "with patch.object(r, 'F', lambda a, b=1: Fraction(a + 1, b)): tc.assertRaises(ValueError, r.decay)",
+        ])
+        for flag in ("-O", "-OO"):
+            res = subprocess.run([sys.executable, "-IB", flag, "-c", probe, str(ROOT)],
+                                 cwd=ROOT, capture_output=True, encoding="utf-8")
+            self.assertEqual(res.returncode, 0, f"{flag}: {res.stderr}")

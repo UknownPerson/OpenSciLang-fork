@@ -1,0 +1,2 @@
+    get("manual").hidden = true;
+      get("feedback").textContent = t("Copy the selected link below.","请手动复制下方选中的链接。");

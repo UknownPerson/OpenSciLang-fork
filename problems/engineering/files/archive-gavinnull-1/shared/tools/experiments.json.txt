@@ -1,0 +1,79 @@
+  {
+    "path": "cosmogen.html",
+    "updated": "2026-12-22T06:00:00Z",
+    "source": "https://github.com/Ephemeral6/OpenSciLang/blob/main/contributions/cosmogen-1/cosmogen-twenty-model-benchmark.json",
+    "en": {
+      "topic": "Cosmology",
+      "title": "Twenty dark-energy formulas fit the past. Which ones break later?",
+      "question": "Table 2 of arXiv:2509.15453v2 lists 20 fitted formulas for the density of dark energy. As the universe expands beyond today, which of them hit a pole or turn negative?",
+      "check": "Put the printed constant into each denominator and look for a zero at a scale factor above 1. Then compare ranks 2 and 20, which share one shape.",
+      "credit": "@GavinNull · #555"
+    },
+    "zh": {
+      "topic": "宇宙学",
+      "title": "二十个暗能量公式拟合了过去，哪些会在未来失效？",
+      "question": "arXiv:2509.15453v2 的表 2 列出 20 个拟合得到的暗能量密度公式。宇宙从今天继续膨胀，哪些公式会遇到极点或变为负值？",
+      "check": "把刊印的常数代入各个分母，查找尺度因子大于 1 时的零点。再对比形状相同的第 2 名和第 20 名。",
+      "credit": "@GavinNull · #555"
+    }
+  },
+  {
+    "path": "sparc-rar.html",
+    "updated": "2026-12-21T12:00:00Z",
+    "source": "https://github.com/Ephemeral6/OpenSciLang/pull/311",
+    "en": {
+      "topic": "Galaxy dynamics",
+      "title": "Ten formulas fit the same galaxies. Which behave at both ends?",
+      "question": "Symbolic regression ranked formulas for how observed acceleration follows visible matter in 147 galaxies. Which of the top ten still make sense above and below the data?",
+      "check": "Tick the formulas you trust at each end, then extend all ten published fits beyond the observed range and compare their limiting slopes.",
+      "credit": "Rank 1 audit by @Monkeypox966 · #311"
+    },
+    "zh": {
+      "topic": "星系动力学",
+      "title": "十条公式拟合同一批星系，哪几条两端都合理？",
+      "question": "符号回归用 147 个星系的数据，为观测加速度与可见物质的关系排出公式名次。前十名里，哪些在数据范围之外依然合理？",
+      "check": "先勾选你认为低端、高端合理的公式，再把论文给出的十条拟合延伸到观测范围之外，对比极限斜率。",
+      "credit": "@Monkeypox966 的排名 1 审计 · #311"
+    }
+  },
+  {
+    "path": "bns-disk-cusp.html",
+    "updated": "2026-12-20T11:30:00Z",
+    "en": {
+      "topic": "Relativistic astrophysics",
+      "title": "Where do BNS disk-mass formulas go negative, and how do calibration splits shift?",
+      "question": "Ten post-merger disk-mass models are benchmarked across 119 Nedora21 simulations. Where does Eq. (11)’s compactness V-cusp turn negative, and how do scores shift across the 56/63 vs 48/71 calibration-proxy splits?",
+      "check": "Compare all six printed symbolic-regression equations, the sign-flipped Eq. (15)+ diagnostic, and three literature fits across equal-mass, unequal-mass, 56/63, and 48/71 splits, then probe Eq. (11)’s C₁ V-cusp at 1126/6026.",
+    },
+    "zh": {
+      "topic": "相对论天体物理",
+      "title": "双中子星盘质量公式在何处变负？校准拆分如何改变误差？",
+      "question": "十个并合后吸积盘质量模型在 119 组 Nedora21 模拟上对照评测。式（11）的致密度 V 形尖点在何处产生负质量？在 56/63 与 48/71 校准代理拆分下误差如何跃升？",
+      "check": "对照全部 6 条刊印符号回归公式、式 (15)+ 符号翻转诊断与 3 条文献基线，切换等质量、不等质量、56/63 与 48/71 拆分，并探测式 (11) 在 1126/6026 处的 C₁ 致密度 V 形尖点。",
+    }
+  },
+  {
+    "path": "heat-dissipation.html",
+    "en": {
+      "topic": "Heat diffusion",
+    },
+    "zh": {
+      "topic": "热扩散",
+  {
+    "path": "cooling-identifiability.html",
+    "updated": "2026-12-20T09:05:00Z",
+    "en": {
+      "topic": "Thermodynamics",
+      "title": "Three cooling readings beat exponential decay. Does that prove radiation?",
+      "question": "Three equal-interval readings (5, 3, 2) satisfy 3² < 5 × 2, the radiative signature. Does that prove radiation — or just an unknown room temperature?",
+      "check": "Subtract s* = 1 to recover exact geometric decay (4, 2, 1) — the minimal integer-offset Radiative witness (note (5, 2, 1) is also Radiative with rational offset s* = 1/2). Then test the constant-property, lumped-capacitance 1000 °C iron-slab ODE with a 4th reading (+38.52 K unrounded RK4 gap refuting the constant-rate shifted single-exponential model), compare three zero-radiation Radiative mimics (natural convection, a finite reservoir, and a Bi = 2 slab surface whose center is SubGeometric), and inspect oscillatory aliasing hiding sign flips as exact Geometric even steps.",
+    },
+    "zh": {
+      "topic": "热力学",
+      "title": "三次冷却读数偏离指数衰减，就能证明存在辐射吗？",
+      "question": "三个等间隔读数 (5, 3, 2) 满足 3² < 5 × 2，符合辐射超线性判据。这能证明存在辐射，还是只是未知的室温零点？",
+      "check": "扣除假想环境偏移 s* = 1 即可还原精确等比衰减 (4, 2, 1)——最小整数偏移辐射超线性见证（注：(5, 2, 1) 亦为辐射超线性，对应有理偏移 s* = 1/2）。再用第四次读数的平移不变相邻温降检验常物性集总热容 1000 °C 铁板 ODE（未舍入 RK4 高估 +38.52 K，证伪常速率平移单指数模型），对照三类零辐射超线性伪装（自然对流、有限热容槽与表面辐射超线性、中心亚几何的 Bi = 2 平板），以及把符号振荡伪装成偶步精确等比的振荡混叠。",
+    }
+  },
+    }
+  },

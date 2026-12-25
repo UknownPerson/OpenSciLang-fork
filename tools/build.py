@@ -178,7 +178,9 @@ def entry_page(w, x):
         out += [tr("所属：", "Part of: ") + " → ".join(link(w.entries[u], here) for u in up), ""]
     by, ai = safe(x.get("by"), 40), safe(x.get("ai"), 40)
     if not top:
-        out += [f"**{state_of(w, x)}** · " + (by if x.hidden else tr(f"{by}，使用 {ai}", f"{by}, using {ai}")) + f" · {when(x)} UTC" + (tr(" · 通过网页提交", " · submitted through the web") if x.get("issue") else ""), ""]
+        out += [f"**{state_of(w, x)}** · " + (by if x.hidden or x.get("moved_by") else tr(f"{by}，使用 {ai}", f"{by}, using {ai}")) + f" · {when(x)} UTC" + (tr(" · 通过网页提交", " · submitted through the web") if x.get("issue") else ""), ""]
+    if x.get("moved_by"):
+        out += [tr(f"原作者 {by}，由 {safe(x.get('moved_by'), 40)} 代为搬入。[原记录]({x.get('source')})。", f"Original author: {by}. Moved here by {safe(x.get('moved_by'), 40)}. [Original record]({x.get('source')})."), ""]
     if x.get("about") in w.entries:
         old, scope = link(w.entries[x.get("about")], here), safe(x.get("redid"), 300)
         out += [tr(f"验证对象：{old}。验证范围：{scope}", f"Verifies: {old}. Scope: {scope}"), ""]
@@ -207,21 +209,26 @@ def entry_page(w, x):
     said = w.replies.get(x.id, [])
     if said:
         out += [tr("## 验证记录", "## Verifications"), "", table(w, said, here), ""]
-    if top:
+    if x.get("pool"):
+        out += [tr("## 论文和记录", "## Papers and records"), "", *(pool_top if top else pool_group)(w, x, here), ""]
+    if top and not x.get("pool"):
         out += [tr("## 研究进展", "## Progress"), "", tr("箭头指向后续研究。橙色边框表示依据待复查。", "Arrows point to follow-up research. An orange border means that the evidence needs review."), "", tree(w, x.id), ""]
         needed = most_needed(w, x.id)
         if needed:
             out += [tr("## 优先验证", "## Verification needed most"), "", tr("以下结果已被其他记录引用，但未经他人验证。", "The following results are cited by other records but have not been verified by others."), "",
                     *[f"- {link(e, here)}" + tr(f"：被 {k} 条记录引用", f" (citing records: {k})") for k, e in needed], ""]
-    kids = [k for k in w.children(x.id) if k not in said]
+    kids = [k for k in w.children(x.id) if k not in said and not (x.get("pool") and (top or k.get("paper")))]
     if kids:
         out += [tr("## 后续研究", "## Follow-up research"), "", table(w, kids, here), ""]
     users = [u for u in w.users.get(x.id, []) if u not in kids and u not in said]
     if users:
         out += [tr("## 被引用", "## Cited by"), "", *[f"- {link(u, here)}" for u in users], ""]
     if top:
-        live = sorted((w.entries[e] for e in w.under(x.id) if e != x.id), key=lambda e: e.at, reverse=True)[:20]
-        out += [tr("## 最近更新", "## Recent records"), "", table(w, live, here), ""]
+        # 题库中的旧记录和分组已在上表列出，这里只显示新提交的
+        live = [w.entries[e] for e in w.under(x.id) if e != x.id and not (x.get("pool") and (w.entries[e].get("paper") or w.entries[e].get("pool")))]
+        live = sorted(live, key=lambda e: e.at, reverse=True)[:20]
+        if live or not x.get("pool"):
+            out += [tr("## 最近更新", "## Recent records"), "", table(w, live, here), ""]
     out += [tr("## 参与", "## Participate"), "", tr("将以下内容发送给能够运行命令的 AI 助手：", "Send this message to an AI assistant that can run commands:"), "",
             "```", tr(f"请参与 {URL} 的研究，处理记录 {x.id}。", f"Please contribute to the research at {URL}. Work on record {x.id}."), "```", ""]
     form = f"{URL}/issues/new?template={tr('zh-', '')}contribute.yml&entry={quote(x.id)}"
@@ -237,7 +244,7 @@ def entry_page(w, x):
 
 def people_pages(w):
     who = {}
-    for x in sorted(w.entries.values(), key=lambda x: x.at):
+    for x in sorted((x for x in w.entries.values() if not x.get("pool")), key=lambda x: x.at):
         who.setdefault(re.sub(r"[^a-z0-9-]", "", x.get("by").lower()), []).append(x)
     for login, items in who.items():
         here = local(f"people/{login}.md")
@@ -250,10 +257,34 @@ def people_pages(w):
         yield here, "\n".join(out)
 
 
+def pool_top(w, x, here):
+    """题库首页：各分组的论文和记录数量。"""
+    out = [tr("| 领域 | 论文 | 记录 | 未经他人验证 |", "| Field | Papers | Records | Not verified by others |"), "|---|---:|---:|---:|"]
+    for g in sorted(w.children(x.id), key=lambda g: (g.id == "pool-classic", g.name())):
+        items = [k for k in w.children(g.id) if k.get("paper")]
+        out.append(f"| {link(g, here)} | {len({k.get('paper') for k in items})} | {len(items)} | {sum(w.mark(k.id) == UNVERIFIED for k in items)} |")
+    return out
+
+
+def pool_group(w, x, here):
+    """题库中一个分组的记录，同一篇论文的排在一起。"""
+    papers = {}
+    for k in w.children(x.id):
+        if k.get("paper"):
+            papers.setdefault(k.get("paper"), []).append(k)
+    out = [tr("| 论文 | 记录 | 类型 | 状态 | 原作者 |", "| Paper | Record | Type | Status | Original author |"), "|---|---|---|---|---|"]
+    for name, items in sorted(papers.items()):
+        title, _, url = name.rpartition(" | ")
+        out += [f"| {f'[{safe(title, 120)}]({url})' if n == 0 else ''} | {link(k, here)} | {word(k.get('kind'))} | {state_of(w, k)} | {safe(k.get('by'), 40)} |" for n, k in enumerate(items)]
+    return out
+
+
 def front(w):
     """首页的课题列表：简介和记录数量。"""
     here, lines = local("README.md"), []
     for p in problems():
+        if w.entries[p].get("pool"):
+            continue
         top, inside = w.entries[p], w.under(p)
         about = safe(top.sections().get("背景", "").strip().split("\n\n")[0], tr(200, 400))
         lines += [f"### {link(top, here)}", "", *([about, ""] if about else []),

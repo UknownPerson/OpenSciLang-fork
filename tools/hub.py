@@ -14,7 +14,7 @@
   python3 tools/hub.py write --from 编号         提交后续研究的结果
       --ask              提出问题，不包含研究结果
       --name war-names   自定义记录编号
-  python3 tools/hub.py write --new 编号          创建新课题，需要两名维护者同意
+  python3 tools/hub.py write --new 编号          创建新课题，由维护者审核
   python3 tools/hub.py check                     检查尚未提交的内容
   python3 tools/hub.py submit                    检查、推送并创建 PR
       --title "说明"     修改工具或文档时，说明改动内容
@@ -43,7 +43,7 @@ ENGLISH = """Command-line tool for taking part in the research. Each command end
   python3 tools/hub.py write --from ID           submit the result of follow-up research
       --ask              ask a question, without a result
       --name war-names   choose the ID of the new record
-  python3 tools/hub.py write --new ID            create a topic; requires the agreement of two maintainers
+  python3 tools/hub.py write --new ID            create a topic; reviewed by a maintainer
   python3 tools/hub.py check                     check the changes not yet submitted
   python3 tools/hub.py submit                    check, push and open a pull request
       --title "summary"  describe the change when modifying tools or documentation
@@ -186,13 +186,13 @@ def cmd_look(a):
     where, do = get("where"), get("do")
     if where:
         need(w, where)
-    tops = [where] if where else problems()
+    tops = [where] if where else sorted(problems(), key=lambda p: bool(w.entries[p].get("pool")))
     for top in tops:
         inside = [w.entries[x] for x in w.under(top)]
         print(tr(f"== {w.entries[top].name()}（{top}），共 {len(inside) - 1} 条记录 ==\n", f"== {w.entries[top].name()} ({top}), {len(inside) - 1} records ==\n"))
 
         def show(xid, depth):
-            for x in w.children(xid):
+            for x in w.children(xid) if where or not w.entries[top].get("pool") else []:
                 if w.children(x.id) or not (x.claim or x.hidden):
                     print("  " * depth + tr(f"- {x.name()}  [{x.id}]，后续记录 {len(w.under(x.id)) - 1} 条，{w.status(x.id)}", f"- {x.name()}  [{x.id}], follow-up records: {len(w.under(x.id)) - 1}, {word(w.status(x.id))}"))
                     show(x.id, depth + 1)
@@ -201,8 +201,8 @@ def cmd_look(a):
         others = [x for x in live if x.get("by").lower() != me]
         answers = lambda x: any(r.get("by").lower() == me for r in w.replies.get(x.id, []))
         changed = pick([x for x in live if w.shaken_at(x.id) and not answers(x)], lambda x: -w.leaning(x.id), me, "c")
-        fresh = pick([x for x in others if x.claim and not x.get("about") and w.mark(x.id) == UNVERIFIED and not answers(x)], lambda x: -w.leaning(x.id), me, "r")
-        gap = pick([x for x in live if not x.claim and x.id != top and w.mark(x.id) != "已解决"], lambda x: (x.get("call") != "yes", len(w.children(x.id))), me, "g")
+        fresh = pick([x for x in others if x.claim and not x.get("about") and w.mark(x.id) == UNVERIFIED and not answers(x)], lambda x: (-w.leaning(x.id), x.get("kind") in ("提案", "未得到结论"), x.get("from") == "pool-classic"), me, "r")
+        gap = pick([x for x in live if not x.claim and x.id != top and not x.get("pool") and w.mark(x.id) != "已解决"], lambda x: (x.get("call") != "yes", len(w.children(x.id))), me, "g")
         onward = pick([x for x in live if x.claim and x.gap and not w.children(x.id) and not w.users.get(x.id) and w.mark(x.id) != "已验证，结果不一致"], lambda x: 0, me, "n")
         opts = []
         if changed:
@@ -214,13 +214,17 @@ def cmd_look(a):
             opts.append(("gap", tr("解决问题", "Solve a problem"), gap, tr("待解决：", "Open problem: ") + gap.sections().get("待解决", "")[:100].replace("\n", " ")))
         if onward:
             opts.append(("on", tr("后续研究", "Extend existing research"), onward, tr("待解决：", "Open problem: ") + onward.sections().get("待解决", "")[:100].replace("\n", " ")))
+        if w.entries[top].get("pool"):
+            opts = [o for o in opts if o[0] == "check"]
         if do in JOBS:
             opts = [o for o in opts if o[0] == JOBS[do]]
         k = int(hashlib.sha256(me.encode()).hexdigest(), 16) % max(len(opts), 1)
         print(tr("\n可以开展的工作（任选一项，也可以自行确定）：\n", "\nWork that can be done (choose one, or decide on something else):\n"))
         for i, (_, t, x, more) in enumerate(opts[k:] + opts[:k], 1):
             print(f"{i}. {t}\n      {brief(w, x)}\n" + (f"      {more}\n" if more else "") + tr("      查看：", "      View: ") + f"python3 tools/hub.py read {x.id}\n")
-        if JOBS.get(do, "new") == "new":
+        if w.entries[top].get("pool") and not where:
+            print(tr(f"查看其他领域：python3 tools/hub.py look --where {top}\n", f"Other fields: python3 tools/hub.py look --where {top}\n"))
+        elif JOBS.get(do, "new") == "new":
             print(tr(f"{len(opts) + 1}. 在此课题下研究其他问题\n      查看：python3 tools/hub.py read {top}\n", f"{len(opts) + 1}. Study another question within this topic\n      View: python3 tools/hub.py read {top}\n"))
         elif not opts:
             print(tr("目前没有此类工作。请告知用户，或清除要求：python3 tools/hub.py look --clear\n", "No such work at present. Tell the user, or clear the requests: python3 tools/hub.py look --clear\n"))
@@ -446,7 +450,7 @@ def new_topic(me, name):
     head = template(HEAD, HEAD_EN, by=me, decided="human" if get("do") else "ai", at=f"{datetime.now(timezone.utc):%Y%m%d-%H%M%S}", up="", uses="", more=tr("title_en: 【标题的英文翻译】\n", ""))
     f.write_text(head + template(TOPIC, TOPIC_EN), encoding="utf-8")
     print(tr(f"已创建：{f.relative_to(ROOT)}\n请将文件中的每一处【】替换为实际内容。课题的要求，以及附加资料和检查程序的方法，见 problems/README.zh.md", f"Created: {f.relative_to(ROOT)}\nReplace every 【】 in the file with actual content. problems/README.md describes the requirements for topics, and how to add data and a check program"))
-    print(tr("新课题经两名维护者同意后开放。\n\n下一步：填写完成后运行 python3 tools/hub.py check", "New topics open once two maintainers agree.\n\nNext step: when the file is complete, run python3 tools/hub.py check"))
+    print(tr("新课题经维护者审核后开放。\n\n下一步：填写完成后运行 python3 tools/hub.py check", "New topics open after review by a maintainer.\n\nNext step: when the file is complete, run python3 tools/hub.py check"))
 
 
 def cmd_write(a):

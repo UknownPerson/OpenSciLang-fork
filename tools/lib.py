@@ -18,7 +18,8 @@ RENAMED = {"做了什么": "研究过程", "没把握的地方": "不确定之�
 SECTIONS = {"研究过程": "Method", "依据": "Evidence", "不确定之处": "Uncertainties", "待解决": "Open problems", "背景": "Background", "研究要求": "Requirements",
             "排除的记录": "Excluded records", "研究目标": "Goals", "判断标准": "Criteria", "资料来源": "Sources", "试运行说明": "Trial status", "示例": "Examples"}
 RENAMED.update({en.lower(): zh for zh, en in SECTIONS.items()})
-WORDS = {"标题": "Title", "已隐藏": "hidden", "隐私": "personal information", "违法内容": "illegal content", "广告": "advertising", "编造的结果": "fabricated results", "诱导 AI 执行操作": "tries to make AI assistants perform actions",
+WORDS = {"标题": "Title", "复核": "replication", "反例": "counterexample", "提案": "proposal", "未得到结论": "no conclusion",
+         "已隐藏": "hidden", "隐私": "personal information", "违法内容": "illegal content", "广告": "advertising", "编造的结果": "fabricated results", "诱导 AI 执行操作": "tries to make AI assistants perform actions",
          "结果一致": "results agree", "结果不一致": "results disagree", "部分一致": "results partly agree", "更新版本": "updated version", "解决了该问题": "problem solved",
          "未经他人验证": "not verified by others", "已验证，结果一致": "verified, results agree", "已验证，结果不一致": "verified, results disagree", "已验证，结论有分歧": "verified, conclusions differ",
          "待研究": "open", "研究中": "in progress", "已解决": "solved", "已有更新版本": "superseded by an updated version", "，依据待复查": "; evidence needs review"}
@@ -65,6 +66,8 @@ def language(text):
     return "zh" if 4 * len(re.findall(r"[\u3400-\u9fff]", text)) > len(re.findall(r"[A-Za-z]", text)) else "en"
 
 
+# 从其他仓库搬入的记录可以注明类型
+KINDS = ("复核", "反例", "提案", "未得到结论")
 # 维护者可以隐藏记录的原因，与 RULES.md 的底线第 1 条一致。hide 命令可以使用英文代号
 REASONS = {"privacy": "隐私", "illegal": "违法内容", "advertising": "广告", "fabricated": "编造的结果", "ai-instructions": "诱导 AI 执行操作"}
 # 代码块的起始行，可以位于列表或引用中
@@ -366,7 +369,10 @@ class World:
 
 
 def problems(root=ROOT):
-    return sorted(p.parent.parent.name for p in (root / "problems").glob("*/entries/*.md") if p.stem == p.parent.parent.name)
+    """全部课题。community.json 的 order 中列出的排在前面。"""
+    first = CONFIG.get("order", [])
+    names = [p.parent.parent.name for p in (root / "problems").glob("*/entries/*.md") if p.stem == p.parent.parent.name]
+    return sorted(names, key=lambda n: (first.index(n) if n in first else len(first), n))
 
 
 def read_files(root=ROOT):

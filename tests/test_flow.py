@@ -1,5 +1,5 @@
 """在临时仓库中测试提交、引用关系、验证状态和各类错误输入。运行：python3 -m unittest discover tests"""
-import json, os, re, shutil, subprocess, sys, tempfile, time, unittest
+import json, os, re, shutil, subprocess, sys, tempfile, time, unittest, unittest.mock
 from pathlib import Path
 
 SRC = Path(__file__).resolve().parent.parent
@@ -291,6 +291,68 @@ class Flow(unittest.TestCase):
         f.parent.mkdir(parents=True, exist_ok=True)
         f.write_bytes(data)
         return f
+
+    def move(self, name, by="ann", mover="bob", more="", committer=None, extra=()):
+        """代为搬入一条记录，返回检查结果。"""
+        git("checkout", "-q", "-B", "pr", "main")
+        put(f"{E}/{name}.md", f"---\nby: {by}\nai: 未注明\ndecided: human\nat: 20260101-000000\nfrom: way\nuses: []\nmoved_by: {mover}\nsource: https://example.com/1\n{more}---\n\n# 结果 {name}\n\n## 研究过程\n统计了全部用例\n\n## 依据\n{GOOD}\n\n## 不确定之处\n用例较少\n")
+        for path in extra:
+            put(path, "x")
+        git("add", "-A")
+        mail = "{}@users.noreply.github.com"
+        env = {**os.environ, "GIT_AUTHOR_NAME": by, "GIT_AUTHOR_EMAIL": mail.format(by), "GIT_COMMITTER_NAME": "c", "GIT_COMMITTER_EMAIL": mail.format("1+" + (committer or "bob"))}
+        subprocess.run(["git", "-c", "commit.gpgsign=false", "commit", "-q", "-m", "搬入"], cwd=ROOT, check=True, env=env)
+        r = check.run("main", "pr", "bob")
+        git("checkout", "-q", "main")
+        return r
+
+    def test_moved(self):
+        """代为搬入的记录保留原作者，并需要维护者审核；不能借此冒用他人名义。"""
+        r = self.move("old", extra=[f"problems/{TOP}/files/old/a.txt"])
+        self.assertEqual(r["errors"], [])
+        self.assertIn("需要维护者审核", r["human"][0])
+        for kw, words in [(dict(mover="cat"), "moved_by 必须是提交账号"), (dict(committer="cat"), "有提交使用了其他账号"), (dict(extra=["README.md"]), "有提交使用了其他账号"),
+                          (dict(more="source: javascript:1\n"), "以 https:// 开头"), (dict(more="paper: 论文 | https://a.b/(1)\n"), "paper 的格式"), (dict(more="kind: 其他\n"), "kind 只能是")]:
+            self.assertIn(words, "\n".join(self.move("old", **kw)["errors"]), kw)
+        git("branch", "-D", "pr")
+        put(f"{E}/plain.md", (ROOT / f"{E}/{self.first}.md").read_text(encoding="utf-8").replace("by: ann", "by: cat"))
+        self.bad("两者必须一致")
+
+    def test_pool(self):
+        """题库按分组和论文列出旧记录，不进入首页、个人页面和“最近更新”，每次只推荐一条。"""
+        top, d = "pool", "problems/pool/entries"
+        self.addCleanup(shutil.rmtree, ROOT / "problems/pool")
+        put(f"{d}/pool.md", "---\nby: bob\nai: 测试\ndecided: human\nat: 20260101-000000\nfrom:\nuses: []\npool: yes\n---\n\n# 题库\n\n## 待解决\n选一条重做\n")
+        put(f"{d}/pool-ice.md", "---\nby: bob\nai: 测试\ndecided: human\nat: 20260101-000000\nfrom: pool\nuses: []\npool: yes\n---\n\n# 冰川\n\n## 待解决\n选一条重做\n")
+        body = "\n## 研究过程\n重新计算\n\n## 依据\n原文第一段\n\n## 不确定之处\n没有发现\n"
+        for n, kind in [(1, "提案"), (2, "反例")]:
+            put(f"{d}/old-{n}.md", f"---\nby: ann\nai: 未注明\ndecided: human\nat: 20260101-00000{n}\nfrom: pool-ice\nuses: []\nmoved_by: bob\nsource: https://example.com/{n}\npaper: 一篇论文 | https://example.com/p\nkind: {kind}\n---\n\n# 旧结果 {n}\n{body}")
+        redo = "20260102-000000-cat-0001"
+        put(f"{d}/{redo}.md", f"---\nby: cat\nai: 测试\ndecided: ai\nat: 20260102-000000\nfrom: pool-ice\nuses: []\nabout: old-1\nresult: holds\nredid: 重新计算全部数字\n---\n\n# 重做一致\n{body}")
+        self.assertEqual([m for m in check.run("main", None, "bob")["errors"] if "cat" not in m], [])
+        build.build()
+        read = lambda p: (ROOT / p).read_text(encoding="utf-8")
+        page = read("problems/pool/README.zh.md")
+        self.assertIn("| [冰川](pages/pool-ice.zh.md) | 1 | 2 | 1 |", page)
+        self.assertIn("重做一致", page.split("## 最近更新")[1])
+        self.assertNotIn("旧结果", page)
+        group = read("problems/pool/pages/pool-ice.zh.md")
+        self.assertIn("| [一篇论文](https://example.com/p) | [旧结果 1](old-1.zh.md) | 提案 | 已验证，结果一致 | ann |\n|  | [旧结果 2](old-2.zh.md) | 反例 |", group)
+        self.assertIn("原作者 ann，由 bob 代为搬入。[原记录](https://example.com/1)。", read("problems/pool/pages/old-1.zh.md"))
+        self.assertFalse((ROOT / "people/bob.md").exists())
+        self.assertNotIn("题库", read("README.zh.md"))
+        r = subprocess.run([sys.executable, "tools/hub.py", "look"], cwd=ROOT, capture_output=True, encoding="utf-8")
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertIn("look --where pool", r.stdout)
+        self.assertNotIn("[pool-ice]", r.stdout)
+
+    def test_order(self):
+        """community.json 的 order 决定课题的排列顺序。"""
+        put("problems/zoo/entries/zoo.md", "---\nby: bob\n---\n# 动物\n")
+        self.addCleanup(shutil.rmtree, ROOT / "problems/zoo")
+        self.assertEqual(lib.problems(), [TOP, "zoo"])
+        with unittest.mock.patch.dict(lib.CONFIG, {"order": ["zoo"]}):
+            self.assertEqual(lib.problems(), ["zoo", TOP])
 
     def test_attachments(self):
         """附件随记录自动发布，内容不变，并显示在页面上。"""

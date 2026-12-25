@@ -1,0 +1,3 @@
+    if (examples.includes(row)) links.append(button(t("Try exercise ↓","进入交互练习 ↓"),() => {
+      $("workbench").open = true;
+  $("advanced-filters").open = ["collection", "topic", "kind", "mode"].some(k => params.get(k));

@@ -1,0 +1,18 @@
+    <section class="opening archive-intro">
+    <section id="library" class="archive-library" aria-labelledby="browse">
+        <div class="criteria-row archive-search">
+          <select id="status" aria-label="原站状态"><option value="">全部原站状态</option></select>
+          <select id="review" aria-label="项目复核"><option value="">全部项目复核状态</option></select>
+          <button type="button" id="clear">清除筛选</button>
+        </div>
+        <details class="archive-advanced" id="advanced-filters">
+          <summary>更多筛选</summary>
+          <div class="criteria-row">
+          </div>
+        </details>
+        <div id="disciplines" class="archive-field-tabs" role="group" aria-label="按学科浏览">
+    <details id="workbench" class="lab archive-workbench" hidden>
+      <summary>证据复核练习</summary>
+      <div id="exercises"></div>
+      <div id="experiment"></div>
+    </details>

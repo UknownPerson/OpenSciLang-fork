@@ -1,0 +1,6 @@
+    <nav class="mode-index" aria-label="On this page" data-zh-aria-label="本页内容">
+      <a href="#heading" data-zh="弹簧对照">Spring experiment</a>
+      <a href="#pair" data-zh="双模型盲评">Blind comparison</a>
+      <a href="#run" data-zh="六份首答">Six first responses</a>
+    </nav>
+        <h1 id="heading"><span data-zh="两份推导，">Can you find </span><span data-zh="哪一步出错了？">the flaw?</span></h1>

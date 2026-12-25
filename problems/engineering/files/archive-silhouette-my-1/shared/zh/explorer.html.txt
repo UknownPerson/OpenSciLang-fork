@@ -1,0 +1,11 @@
+    <section class="archive archive-intro" aria-labelledby="heading">
+        <div class="archive-related">
+          <a class="jump" href="./casebook.html">浏览 108 份已提交的反例、复现、提案与负结果 →</a>
+          <a class="jump" href="./conjectures.html">科学猜想库 →</a>
+        </div>
+      <details id="methods">
+        <summary><span>数据下载、说明与复用 · 2026-12-19</span></summary>
+        <a class="btn" href="https://github.com/Ephemeral6/OpenSciLang/releases/download/atlas-2026-12-19/openscilang-atlas-2026-12-19.csv">下载双语 CSV · 16.3 MB ↓</a>
+    <section id="library" class="archive-library" aria-label="检索研究任务" hidden>
+      <div class="find archive-search">
+    <a href="./featured.html#sources">文献索引</a>

@@ -1,0 +1,399 @@
+  <script defer src="../web/desk/home-board.js"></script>
+<body id="top" class="home-page">
+
+  <div class="band-hero">
+    <header class="wrap masthead">
+      <a class="brand" href="./"><svg aria-hidden="true"><use href="#mark"/></svg>OpenSciLang</a>
+      <nav aria-label="网站导航">
+        <a href="./challenges.html">科学挑战</a>
+        <a href="./casebook.html">案例库</a>
+        <a href="./explorer.html">任务库</a>
+        <a href="./conjectures.html">猜想库</a>
+        <a href="./research.html?example=probe#mcp" aria-label="接入 MCP">MCP</a>
+        <a href="./#tasks">认领台</a>
+      </nav>
+      <div class="utilities">
+        <a href="../" id="language" lang="en">English</a>
+        <a class="repo" href="https://github.com/Ephemeral6/OpenSciLang" target="_blank" rel="noopener"><span class="star-label">GitHub</span><span class="star-short">GitHub</span></a>
+      </div>
+    </header>
+  </div>
+
+  <main id="main">
+  <!-- BAND 1 (WARM PAPER): BOLD HERO + FRAMED CASEBOOK STREAM -->
+  <div class="band band-hero">
+    <section class="wrap hero-stage" id="audit" aria-labelledby="mission">
+        <div class="hero-copy">
+          <div class="join-strip" aria-label="快速接入">
+              <span class="join-dot" aria-hidden="true"></span>
+          </div>
+
+          <h1 id="mission"><span>AI 能验证</span><br><em>三百年</em><span>的科学吗？</span></h1>
+          <p class="question">从牛顿到系外行星，重读原始论文，复算数据，寻找反例。</p>
+          <div id="case-stats" class="case-stats" hidden>
+            <a href="./casebook.html#draw"><b id="source-total"></b> <span>份文献来源</span></a>
+            <a href="./casebook.html"><b id="record-total"></b> <span>份复核记录</span></a>
+            <a href="./casebook.html?kind=counterexample"><b id="counter-total"></b> <span>份反例投稿</span></a>
+          </div>
+
+          <div class="actions">
+            <a class="btn primary hero-cta" href="./metrics.html#test">亲手复算论文 →</a>
+            <button id="copy-paper" class="btn hero-cta" type="button" hidden>复制论文题面给 Agent</button>
+          </div>
+          <p id="paper-note" role="status"></p>
+          <textarea id="paper-fallback" rows="5" hidden readonly aria-label="待复制的内容"></textarea>
+          <div class="hero-links">
+            <a href="#exp-heading">浏览实验 ↓</a>
+            <a href="#tasks">参与研究 →</a>
+          </div>
+
+          <!-- paper:start -->
+
+        <!-- Framed Casebook Stream Card -->
+        <aside class="stream-card" aria-labelledby="feed-title">
+          <div class="stream-head">
+            <h2 id="feed-title"><i class="stream-dot" aria-hidden="true"></i><span>近期复核记录</span></h2>
+            <a class="jump" href="./casebook.html">全部记录 →</a>
+          </div>
+          <div id="cb-feed" class="cb-feed" aria-live="polite">
+            <p class="cb-empty">正在读取案例库…</p>
+          </div>
+        </aside>
+  </div>
+
+  <!-- BAND 2 (DEEP OBSIDIAN DARK): HORIZONTAL EXPERIMENT CARD CAROUSEL (UNIFORM HEIGHT) -->
+  <div class="band band-dark band-carousel" id="experiments">
+    <section aria-labelledby="exp-heading">
+      <div class="wrap section-title carousel-head">
+        <h2 id="exp-heading">交互实验与形式验证</h2>
+        <div class="carousel-controls">
+          <div class="seg-tabs seg-tabs-dark" id="exp-tabs" role="tablist" aria-label="切换实验卡片">
+            <button type="button" role="tab" aria-selected="true" data-exp-tab="afterglow">余辉逆问题 (L4)</button>
+            <button type="button" role="tab" aria-selected="false" tabindex="-1" data-exp-tab="rattle">Rattle 电路 (256³)</button>
+            <button type="button" role="tab" aria-selected="false" tabindex="-1" data-exp-tab="table1">表 1 复算 (L5)</button>
+            <button type="button" role="tab" aria-selected="false" tabindex="-1" data-exp-tab="warmups">L1 反例热身</button>
+          </div>
+          <div class="carousel-arrows">
+            <button type="button" id="exp-prev" class="carousel-arrow" aria-label="上一张实验卡片" disabled>‹</button>
+            <button type="button" id="exp-next" class="carousel-arrow" aria-label="下一张实验卡片">›</button>
+          </div>
+
+      <div class="exp-carousel" id="exp-track" tabindex="0" aria-label="交互实验横向卡片轮播">
+        <!-- Card 1: Afterglow -->
+        <article class="exp-card" id="afterglow-section" data-exp-panel="afterglow">
+          <div class="exp-panel offline">
+            <div class="block-copy">
+              <p class="exp-tag">L4 · 逆问题与精确界</p>
+              <h3 id="offline-title">余辉的第五次读数</h3>
+              <p>保持前四次读数不变，改变发光成分的混合比例，看看第五次读数能变多少。</p>
+              <div class="actions">
+                <a class="btn btn-light" href="./afterglow.html#bench">打开调节实验 →</a>
+              </div>
+            </div>
+            <!-- afterglow:start -->
+          </div>
+        </article>
+        <!-- Card 2: Rattle x86-64 Circuit -->
+        <article class="exp-card" id="rattle" data-exp-panel="rattle">
+          <div class="exp-panel experiments">
+            <div class="block-copy">
+              <p class="exp-tag">256³ · 机器级形式证明</p>
+              <h3 id="lab-title">同一个电阻算了两次，电压会差多少？</h3>
+              <p>2 A 电流流过 3 Ω 和 4 Ω 的串联电阻，压降为 14 V。如果把第一个电阻算两次，结果就成了 12 V。</p>
+              <div class="build-links">
+                <button id="replay-circuit" type="button" class="btn btn-light">还原原始算例</button>
+                <button type="button" class="jump dark-link" data-open="proof-files">证明与对照 →</button>
+              </div>
+            </div>
+            <form class="lab dark-plate" id="experiment" aria-label="串联电阻互动演示">
+              <div class="lab-title">
+                <h2><span>Fig. 2</span> <span>串联电阻与欧姆定律</span></h2>
+                <button type="reset" class="reset"><svg class="icon" aria-hidden="true"><use href="#reset"/></svg> <span>重置</span></button>
+              </div>
+              <svg viewBox="0 0 514 202" class="diagram" role="img" aria-label="由直流电源和两个串联电阻组成的单回路电路">
+                <defs>
+                  <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#ffffff" opacity=".08"/></pattern>
+                  <path id="wire" d="M51 96V62H140l6-11 11 22 11-22 11 22 11-22 11 22 6-11H315l6-11 11 22 11-22 11 22 11-22 11 22 6-11H463V148H51V112"/>
+                </defs>
+                <rect width="514" height="202" fill="url(#grid)"/>
+                <path d="M2 13h12M8 7v12M500 13h12m-6-6v12M2 190h12M8 184v12m492-6h12m-6-6v12" stroke="#8a909e" stroke-width="1" opacity=".45"/>
+                <g stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round">
+                  <use href="#wire"/>
+                  <path d="M31 96h40m-32 16h24"/>
+                  <path d="M17 90h10m-5-5v10m-5 22h10" stroke-width="1.5"/>
+                </g>
+                <g fill="#f0cf88" text-anchor="middle" font-size="15.5" font-weight="550">
+                  <text x="174" y="35" id="r1-label">R₁ = 3 Ω</text>
+                  <text x="349" y="35" id="r2-label">R₂ = 4 Ω</text>
+                  <text x="258" y="178" id="i-label">I = 2 A</text>
+                  <path d="M250 55l14 7-14 7Z" id="arrow"/>
+                </g>
+                <use href="#wire" class="pulse"/>
+                <g fill="currentColor">
+                  <circle cx="51" cy="62" r="3"/><circle cx="463" cy="62" r="3"/>
+                  <circle cx="51" cy="148" r="3"/><circle cx="463" cy="148" r="3"/>
+                </g>
+                <text x="257" y="113" text-anchor="middle" fill="currentColor" font-size="20" font-style="italic" font-family="Georgia,serif">U = I (R₁ + R₂)</text>
+              </svg>
+              <div class="adjust">
+                <label><span>电流 I</span> <span><output for="i" id="i-val">2</output> A</span>
+                  <input type="range" id="i" min="0" max="255" value="2" aria-label="电流 I，安培"></label>
+                <label><span>电阻 R₁</span> <span><output for="r1" id="r1-val">3</output> Ω</span>
+                  <input type="range" id="r1" min="0" max="255" value="3" aria-label="电阻 R1，欧姆"></label>
+                <label><span>电阻 R₂</span> <span><output for="r2" id="r2-val">4</output> Ω</span>
+                  <input type="range" id="r2" min="0" max="255" value="4" aria-label="电阻 R2，欧姆"></label>
+              </div>
+              <div class="result">
+                <span><span>总电阻</span> <output for="r1 r2" id="resistance">7 Ω</output></span>
+                <span><span>电压</span> <output for="i r1 r2" id="voltage">14 V</output></span>
+              </div>
+              <div class="control-reading">
+                <span>误用两次 R₁（对照）</span>
+                <output id="wrong-voltage" for="i r1">12 V</output>
+                <span id="control-hint">试试把两个电阻调成相同值。</span>
+              </div>
+              <div class="lab-note"><span>浏览器算术模拟</span><a href="../evidence/rattle/20261219T083506Z/control/negative.stderr.public.txt">失败的证明目标 ↗</a></div>
+            </form>
+          </div>
+          <dialog id="proof-files" class="evidence" aria-labelledby="proof-title">
+            <form method="dialog"><button>关闭 ×</button></form>
+            <h3 id="proof-title">串联电路 · 证明与对照</h3>
+            <p>三个输入各占一字节。形式证明覆盖所有 256³ 组输入，误用两次 R₁ 的版本未通过。</p>
+            <div class="frame-bytes">
+              <div><span>输入 · 3 字节</span><output id="frame-input" for="i r1 r2">02 03 04</output></div>
+              <div><span>输出 · 4 字节小端序</span><output id="frame-output" for="i r1 r2">0e 00 00 00</output></div>
+            </div>
+            <div class="actions">
+              <a href="../evidence/rattle/20261219T083506Z/receipt.json">证明回执</a>
+              <a href="../evidence/rattle/circuit-io/receipt.json">运行时回执</a>
+              <a href="../evidence/rattle/circuit-io/hosted-replay.json">跨主机记录</a>
+              <a href="https://github.com/Ephemeral6/OpenSciLang/tree/main/evidence/rattle/circuit-io">证明与负对照 ↗</a>
+              <a href="https://github.com/Ephemeral6/OpenSciLang/actions/runs/50505908560/job/155839284553">运行日志 ↗</a>
+              <a href="https://github.com/Ephemeral6/OpenSciLang/tree/main/evidence/rattle/circuit14">复现算例 ↗</a>
+              <a href="./featured.html#task-voltage-attack">电路溢出任务 →</a>
+            </div>
+          </dialog>
+        </article>
+
+        <article class="exp-card" id="table1-audit" data-exp-panel="table1">
+          <section class="paper-check" aria-labelledby="paper-question">
+            <div class="paper-check-copy">
+              <p class="exp-tag">L5 · 论文指标独立复算</p>
+              <h2 id="paper-question">论文中的两个数字，能同时成立吗？</h2>
+              <p class="card-sub">图 9 的准确率与论文报告的 99.02% 一致。若测试集和阈值相同，且样本等权，TSS 应舍入为 0.98，而非 0.97。差异原因待核实。</p>
+              <div class="actions">
+                <a class="paper-play" href="./metrics.html#test">查看完整复算 →</a>
+                <button class="jump dark-link" type="button" data-open="paper-data">原始数据与题面 →</button>
+              </div>
+            </div>
+            <div class="score-pair">
+              <div><span>表 1 · 报告值</span><b>0.97</b></div>
+              <div><span>图 9 · 复算值</span><b>0.9804</b></div>
+            </div>
+            <dialog id="paper-data" class="evidence" aria-labelledby="data-title">
+              <form method="dialog"><button>关闭 ×</button></form>
+              <h3 id="data-title">行星凌日 · 图 9</h3>
+              <table aria-labelledby="data-title">
+                <thead><tr><th scope="col">凌日状态</th><th scope="col">预测无</th><th scope="col">预测有</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">实际无</th><td>149,310</td><td class="mistake">463</td></tr>
+                  <tr><th scope="row">实际有</th><td class="mistake">2,475</td><td>147,752</td></tr>
+                </tbody>
+              </table>
+              <p class="eq-line">TSS = 147,752 / 150,227 − 463 / 149,773 ≈ 0.980434</p>
+              <div class="actions">
+                <a href="https://mdpi-res.com/d_attachment/axioms/axioms-12-00348/article_deploy/axioms-12-00348-v4.pdf#page=11" target="_blank" rel="noopener">原论文 ↗</a>
+                <a href="./metrics.html#independent">独立首答对照</a>
+                <a href="./casebook.html#record=exoplanet-c4f1b6670ac4/table1-radius-mismatch">表 1 复核</a>
+                <a href="./classification-report.html">检查自己的分类报告</a>
+              </div>
+              <div class="actions">
+                <button class="btn primary" id="copy-paper-dialog" type="button" hidden>复制论文题面给 Agent</button>
+                <a id="paper-text" href="../prompts/paper-zh.txt" target="_blank" rel="noopener">纯题面 ↗</a>
+                <button class="jump" id="share-paper" type="button" hidden>复制无答案链接</button>
+              </div>
+              <p id="paper-dialog-note" role="status"></p>
+              <textarea id="paper-dialog-fallback" rows="5" hidden readonly aria-label="待复制的内容"></textarea>
+              <div class="actions">
+                <a class="jump" href="./paper.html">换成自己的论文 →</a>
+                <a class="jump" href="./paper.html#draw">盲抽一篇论文 →</a>
+                <p><a class="jump" data-paper-run href="https://ephemeral6.github.io/OpenSciLang/casebook/pilot/review.html?lang=zh#ref-bcfed489d60c">试评另三篇论文的首答 →</a></p>
+                <p class="paper-rule"><a class="paper-play" data-lesson href="https://ephemeral6.github.io/OpenSciLang/lesson/transit-zh.html">20 分钟学生练习</a> · <a class="paper-play" data-lesson href="https://ephemeral6.github.io/OpenSciLang/lesson/guide-zh.html">教师讲义</a></p>
+              </div>
+            </dialog>
+          </section>
+        </article>
+
+        <!-- Card 4: L1 Warm-ups -->
+        <article class="exp-card" id="challenges" data-exp-panel="warmups">
+          <div class="exp-panel warmups-panel">
+            <div class="warmups-head">
+              <p class="exp-tag">L1 · 三道基础反例热身</p>
+              <a class="jump dark-link" href="./challenges.html">进入全部挑战题 →</a>
+            </div>
+            <div class="cards">
+              <a class="case" href="./challenges.html#x024">
+                <img src="../art/split.svg" width="340" height="120" alt="">
+                <div><b>(a)</b><span>量子电动力学</span><span class="go" aria-hidden="true">↗</span></div>
+                <h3>消失的积分维度</h3>
+                <p>总和检查全部通过，为什么程序仍然少算了一个积分维度？</p>
+              </a>
+              <a class="case" href="./challenges.html#velocity">
+                <img src="../art/velocity.svg" width="340" height="120" alt="">
+                <div><b>(b)</b><span>狭义相对论</span><span class="go" aria-hidden="true">↗</span></div>
+                <h3>速度何时可以相加？</h3>
+                <p>寻找一对速度，让经典公式的误差越过千分之一阈值。</p>
+              </a>
+              <a class="case" href="./challenges.html#threshold">
+                <img src="../art/lattice.svg" width="340" height="120" alt="">
+                <div><b>(c)</b><span>离散数学</span><span class="go" aria-hidden="true">↗</span></div>
+                <h3>阈值多放宽了 1</h3>
+                <p>两个判据阈值相差 1，能否找到让它们结论相反的合法输入？</p>
+              </a>
+            </div>
+          </div>
+        </article>
+      <div class="wrap lab-index">
+        <details id="experiment-index">
+          <summary id="experiment-heading">全部实验与订阅</summary>
+          <a class="follow-link" href="#follow">订阅新实验 ↓</a>
+          <div class="lab-links">
+            <a href="./afterglow.html">余辉逆问题</a>
+            <a href="#rattle">串联电路</a>
+            <a href="./metrics.html">论文指标复算</a>
+            <a href="./challenges.html">三道反例挑战</a>
+            <a href="./x024.html">X024 积分变量</a>
+            <a href="./domains.html">速度合成误差</a>
+            <a href="./one-degree.html">储热一度温升</a>
+            <a href="./rods.html">双圆杆同频扭振</a>
+            <a href="./research.html#layer">匹配层零反射</a>
+            <a href="./agent.html">测试你的 Agent</a>
+            <a href="./research.html">L1–L5 研究挑战</a>
+            <a href="./replay.html#pair-decay">回答与盲评</a>
+            <a class="jump" href="./afterglow.html#agent-proof">获取证明题面</a>
+            <a class="jump" href="./paper.html#daily">L5 · 盲测三篇 arXiv 论文</a>
+            <a class="jump" href="./paper-audits.html">L5 · 九篇论文与扫码题单</a>
+            <a class="jump" href="./research.html#discovery-5">L5 · 只给论文，复核土壤降温</a>
+            <a class="jump" href="./research.html#discovery-6">L5 · 只给论文，复核重力流</a>
+            <a class="jump" href="https://github.com/Ephemeral6/OpenSciLang/releases/latest">下载论文复核与练习工具 ↗</a>
+            <a class="jump" href="./research.html?client=codex&amp;example=paper#mcp">连接 MCP，抽取论文 →</a>
+          </div>
+        </details>
+      </div>
+  </div>
+
+  <div class="band band-warm" id="contributors">
+    <section class="wrap contrib-solo" aria-labelledby="contrib-title">
+      <div class="contrib-aside">
+        <h2 id="contrib-title">贡献者</h2>
+        <p id="kind-summary"></p>
+        <a class="jump" href="./community.html">查找投稿人和复核记录 →</a>
+        <a class="jump" href="./first.html">提交第一份复核记录 →</a>
+      </div>
+      <div class="contrib-board">
+        <table class="contrib-table" aria-labelledby="contrib-title">
+          <thead><tr>
+            <th scope="col">提交者</th>
+            <th scope="col">最近投稿</th>
+            <th scope="col" class="col-num">条数</th>
+          </tr></thead>
+          <tbody id="contrib-rows"></tbody>
+        </table>
+        <a id="contrib-fallback" class="jump" href="./casebook.html">查看案例库 →</a>
+  </div>
+
+  <div class="band band-dark band-desk" id="tasks">
+    <section class="wrap tasks" aria-labelledby="desk">
+        <h2 id="desk">研究认领台</h2>
+        <div class="updates">
+          <p class="sync" id="sync" role="status">正在读取精选任务…</p>
+          <button type="button" id="refresh" disabled aria-label="刷新认领状态"><svg class="icon" aria-hidden="true"><use href="#reset"/></svg></button>
+        </div>
+      </div>
+      <div class="board">
+        <div>
+          <div id="task-list" class="card-grid-tasks"></div>
+          <div class="list-footer">
+            <a class="btn btn-light" href="./featured.html#tasks">浏览全部精选任务 →</a>
+            <a class="jump dark-link" href="./explorer.html">探索候选任务库 →</a>
+          </div>
+        </div>
+        <aside id="join" aria-labelledby="join-title">
+          <h3 id="join-title">如何参与复核</h3>
+          <ol>
+            <li><strong>选题</strong><span>核对原文、任务要求与已有投稿。</span></li>
+            <li><strong>认领精选任务</strong><span>在对应 Issue 评论</span> <code>/claim</code> <span>保留 6 小时。</span></li>
+            <li><strong>提交证据</strong><span>附出处、假设与可复现计算记录。</span></li>
+          </ol>
+          <a class="btn btn-light" href="./first.html">第一次参与 →</a>
+          <details class="join-tools">
+            <summary>协作工具与协议</summary>
+            <button class="jump dark-link" id="copy-research" type="button">复制科研协作指令</button>
+            <a class="jump" href="https://github.com/Ephemeral6/OpenSciLang/tree/main/skills/openscilang">查看 Agent Skill ↗</a>
+            <a class="side-link" data-agent-guide href="https://github.com/Ephemeral6/OpenSciLang/blob/main/docs/agents.md" target="_blank" rel="noopener"><span>接入自己的 Agent</span> <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+            <a class="side-link" href="https://github.com/Ephemeral6/OpenSciLang/issues/new?template=counterexample.yml" target="_blank" rel="noopener"><span>报告反例或失败路线</span> <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+          </details>
+        </aside>
+  </div>
+
+  <div class="band band-white" id="notes">
+    <section class="wrap study" aria-labelledby="records">
+        <p class="eyebrow"><span class="seal"></span><span>精选研究手记 · 文献考据提案</span></p>
+        <h2 id="records">重读牛顿的力平行四边形</h2>
+        <p>牛顿在推论一中用两段位移画出平行四边形。两段位移必须对应相同的时长。</p>
+        <p>以匀速运动为例：向东 1 秒走 3 米，向北 2 秒走 4 米。统一到 1 秒，北向位移只有 2 米，合成位移是 √13 米，而非 5 米。</p>
+        <div class="actions">
+          <a class="btn primary" href="./featured.html#task-newton-source">复核这项研究 →</a>
+          <a class="jump" href="https://github.com/Ephemeral6/OpenSciLang/blob/main/contributions/newton-source/motte-corollary-i.json">阅读投稿原文 ↗</a>
+        </div>
+      <figure>
+        <svg viewBox="0 0 456 292" role="img" aria-labelledby="vector-title">
+          <title id="vector-title">现代算例：将向北两秒的四米位移折算为一秒的两米，再与向东三米合成。</title>
+          <defs><pattern id="ruled" width="28" height="28" patternUnits="userSpaceOnUse" x="108" y="24"><path d="M28 0H0V28" stroke="#e7e5dd" stroke-width="1" fill="none"/></pattern></defs>
+          <rect x="24" y="10" width="408" height="254" fill="url(#ruled)"/>
+          <g fill="none" stroke="#99958b" stroke-width="1.4" stroke-dasharray="5 5"><path d="M108 248V24H276V248M108 248 276 24"/></g>
+          <path d="M108 136H276V248H108Z" fill="#002fa7" fill-opacity=".045" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M108 248 276 136m-16 1 16-1-6 15" fill="none" stroke="currentColor" stroke-width="3" class="resultant"/>
+          <g font-size="16"><text x="97" y="30" text-anchor="end" fill="#66655f">4 m</text><text x="97" y="142" text-anchor="end">2 m</text><text x="192" y="272" text-anchor="middle">3 m</text><text x="293" y="30" fill="#66655f">2 s</text><text x="293" y="142" class="resultant">1 s</text><text transform="translate(164 197) rotate(-33.69)" class="resultant" font-size="21">√13 m</text></g>
+        </svg>
+        <figcaption>算例示意 · 据 Motte 英译本（1729），推论一</figcaption>
+      </figure>
+    <div class="wrap source-line" id="sources">
+      <a href="https://en.wikisource.org/wiki/The_Mathematical_Principles_of_Natural_Philosophy_(1729)/Axioms,_or_Laws_of_Motion">牛顿《自然哲学的数学原理》· 运动定律与推论 ↗</a>
+      <a href="./featured.html#sources">浏览原始文献目录 →</a>
+    </div>
+  </div>
+
+  <div class="band band-dark band-close">
+    <div class="wrap">
+      <section class="principle principle-dark" aria-labelledby="principle-title">
+        <h2 id="principle-title">核验边界</h2>
+        <p>形式证明检查程序在给定假设下是否满足规范。规范是否忠于原文与现实，仍需文献复核与实验检验。关闭 Issue 不代表科学结论成立。</p>
+        <a href="https://github.com/Ephemeral6/OpenSciLang/tree/main/kernel">Rattle 内核 ↗</a>
+      </section>
+      <section id="cite" aria-labelledby="cite-heading">
+        <h2 id="cite-heading">引用软件版本</h2>
+        <div>
+          <p id="software-release">OpenSciLang contributors (2026). <i>OpenSciLang</i> (0.5.0). <a href="https://github.com/Ephemeral6/OpenSciLang/releases/tag/v0.5.0">https://github.com/Ephemeral6/OpenSciLang/releases/tag/v0.5.0</a></p>
+          <p class="cite-formats">
+            <button type="button" class="jump" id="copy-citation" hidden>复制引用</button>
+            <a href="../citation/openscilang.bib" download>BibTeX ↓</a>
+            <a href="../citation/openscilang.ris" download>RIS · Zotero ↓</a>
+            <a href="../CITATION.cff" download>CFF ↓</a>
+            <a href="../codemeta.json" download>CodeMeta ↓</a>
+          </p>
+          <p role="status" id="citation-status"></p>
+          <p><span>使用了其他版本或在线实验？请记录实际使用的</span><a href="https://github.com/Ephemeral6/OpenSciLang/commits/main/">提交版本</a><span>和输入，并单独引用原论文和数据。</span> <a href="./casebook.html#dataset">引用 79 篇论文的审读题集 →</a></p>
+        </div>
+      </section>
+      <footer class="footer-dark">
+        <a class="brand" href="./"><svg aria-hidden="true"><use href="#mark"/></svg>OpenSciLang</a>
+        <a href="./featured.html#sources">原始文献</a>
+        <a href="https://github.com/Ephemeral6/OpenSciLang/blob/main/AGENTS.md">协作协议</a>
+        <a href="https://github.com/Ephemeral6/OpenSciLang">GitHub</a>
+        <a href="#top">回到顶部 ↑</a>
+      </footer>
+    </div>
+  </div>
+  </main>
+

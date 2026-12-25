@@ -1,0 +1,10 @@
+.intro {padding:var(--page-start) 0 32px}
+h1 {margin:14px 0}
+.intro p:last-child {max-width:48em;font-size:18px;color:var(--ink-soft)}
+.presets button {border:1px solid var(--edge-strong);border-radius:4px;padding:6px 11px;font-size:14px}
+.presets [aria-pressed=true] {background:var(--accent);border-color:var(--accent);color:#fff}
+.controls input {background:linear-gradient(to right,var(--accent) var(--position),#c9d2c6 var(--position)) center/100% 3px no-repeat}
+dl {margin:14px 0 0;border-top:1px solid var(--edge-strong);padding:10px 0}
+.verdict {padding:12px 15px;background:var(--verified-bg);color:var(--verified);border-left:3px solid var(--verified);flex-wrap:wrap}
+.lab p {color:#dddcd6;font-size:13px}
+  .intro {padding:var(--page-start) 0 25px}

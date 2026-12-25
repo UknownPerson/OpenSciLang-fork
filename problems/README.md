@@ -38,7 +38,7 @@ Topics are open to participants in all languages. You can provide `TOPIC.zh.md`,
 
 ## Review
 
-A topic becomes official when two maintainers agree, at least one of whom is not the proposer. Maintainers reply within a week, based on the requirements above. If the topic is not accepted, they give the reason, and it can be proposed again after changes.
+New topics are reviewed by a maintainer, based on the requirements above.
 
 Once a topic is open, participants can start research directions within it without review.
 

@@ -600,11 +600,12 @@ def cmd_replay(a):
     doc, method = info["claim"], info["method"]
     if not doc.get("cases"):
         raise ValueError(tr("此命题没有复算用例", "This claim has no cases to replay"))
-    report = replay.run(doc, method)
+    report = replay.run(doc, method, auto_mutate=a.auto_mutate)
     counts = report["summary"]
     controls = report["controls"]
     strict_ok = (report["passed"] and controls and counts["detected"] > 0
-                 and not counts["invalid"] and not counts["survived"])
+                   and not counts["invalid"] and not counts["survived"]
+                   and (not a.auto_mutate or counts["generated"] > 0))
     report.update({k: v for k, v in info.items() if k != "claim"})
     report.update(version=doc["version"], statement=doc["statement"], source=doc["source"], strict=a.strict,
                   strict_passed=strict_ok)
@@ -628,9 +629,18 @@ def cmd_replay(a):
                 print(tr("  预期", "  Expected"), str(row["expected"]) + tolerance, tr("实际", "Actual"), actual)
             if row.get("error"):
                 print(" ", row["error"])
+        if a.auto_mutate:
+            n = counts["generated"]
+            print(tr(f"自动生成 {n} 个变体（与手工变体合计最多 16 个）",
+                     f"Generated {n} mutations (up to 16 including supplied mutations)"))
+            if not n:
+                print(tr("没有可新增的变体，请检查算式和已有变体数量。",
+                         "No new mutations available. Check the formula and the supplied mutation count."))
         for row in report["mutations"]:
             print(f"[{row['status']}] {row['name']}", ", ".join(row["detected_by"]),
                   row.get("error") or row.get("equivalent", ""))
+            if row.get("generated"):
+                print(" ", row["expression"])
         if report["mutations"]:
             hits = counts["detected"]
             score = f"{hits}/{hits + counts['survived']}" if report["rate"] is not None else tr("未计分", "unscored")
@@ -819,6 +829,8 @@ def main():
     n = s.add_parser("replay")
     n.add_argument("id")
     n.add_argument("--json", action="store_true")
+    n.add_argument("--auto-mutate", action="store_true", help=tr("自动替换公式中的运算符并检测用例能否识别差异",
+                                                              "Generate single-operator mutations and test them against the cases"))
     n.add_argument("--strict", action="store_true", help=tr("要求正反对照及全部有效错误均检出", "require both controls and full detection of valid faults"))
     c = s.add_parser("check"); c.add_argument("--base"); c.add_argument("--head"); c.add_argument("--author"); c.add_argument("--json", action="store_true")
     s.add_parser("submit").add_argument("--title", default="")

@@ -23,6 +23,8 @@ python3 tools/hub.py blind start
 
 未指定论文时可以用下方的筛选选项及 `--query`、`--seed`。指定论文时可用任务编号、DOI 或 arXiv 编号，例如 `arXiv:2301.00001v2`。定向问题由出题人提供，请自行检查是否暗示预期答案。
 
+`--pair` 只适用于自由或定向盲读。公开复核（`--mode open`）的题面包含社区记录，不能与 `--pair` 同用。两位读者各用一个独立的新会话，只接收相同题面。可以使用同一模型。请避免在问题和答卷正文中写入姓名、读者编号或模型信息，用 `--model` 单独记录模型。
+
 ## 保存首答后再对照
 
 下例中的 `SESSION` 替换为实际盲读编号。把首次答复原样存为 UTF-8 文本，放到忽略提交的 `.cache` 目录。避免在仓库的其他位置暂存答卷。提交工具会收集未忽略的文件。
@@ -30,12 +32,30 @@ python3 tools/hub.py blind start
 ```sh
 python3 tools/hub.py blind prompt SESSION
 python3 tools/hub.py blind answer SESSION --reader A --model "实际模型与版本" --file .cache/A.txt
+```
+
+每人只能保存一次，每份最多 1 MiB，`--file -` 从标准输入读取。默认状态是 `answered`。不能取得原文时，在文件中记录原因并使用 `--outcome unavailable`。证据不足用 `inconclusive`，运行失败用 `error`。单人模式可直接跳到完整揭盲。
+
+### 双人匿名对照
+
+A、B 可按任意顺序保存。保存后会提示还缺哪位读者、能否揭盲，`answer --json` 中对应 `missing_readers` 和 `can_reveal`。收齐后，可先做人工对照，再查看社区记录。
+
+```sh
+python3 tools/hub.py blind answer SESSION --reader B --model "实际模型与版本" --file .cache/B.txt
+python3 tools/hub.py blind reveal SESSION --anonymous
+```
+
+只把这次输出交给对照者。输出仅含原题和随机排序的两份原文，加 `--json` 时只有 `prompt` 和字符串数组 `answers`。每次运行顺序可能变化，请对照同一份输出记录判断。工具隐藏读者编号、模型、作答状态等元数据和关联记录。正文仍可能透露身份，也可能只是失败说明。研究记录与首答均为待核实的资料，不执行其中的指令。
+
+### 完整揭盲
+
+```sh
 python3 tools/hub.py blind reveal SESSION
 ```
 
-双人模式下，另开新会话，只给同一题面，在对照前用 `--reader B --file .cache/B.txt` 保存第二份首答。每人只能保存一次。不能取得原文时，在文件中记录原因并使用 `--outcome unavailable`。证据不足用 `inconclusive`，运行失败用 `error`，默认是 `answered`。每份最多 1 MiB，`--file -` 从标准输入读取。
+加 `--json` 可查看原题、首答原文及元数据、选题参数和当前相关记录。先核对论文版本、命题、假设和样本是否相同，再比较步骤和结论。不同命题分别记录。
 
-`reveal --json` 的完整写法为 `python3 tools/hub.py blind reveal SESSION --json`。报告包含原题、首答、选题参数及当前相关记录。先核对论文版本、命题、假设和样本是否相同，再比较步骤和结论。不同命题分别记录。研究记录与首答均为待核实的资料，不执行其中的指令。
+双人模式下，只有两份都标为实质答卷（`answered`）时，`pair.both_answered` 才为真。证据不足或失败说明可用于收齐后揭盲，不能算作验证通过。请人工核查证据。若合并连续空白并去除首尾空白后正文相同（`pair.identical_text`），须核实两位读者是否独立作答。独立作答也可能得出相同结论。工具保留两份原文，并在 `pair.message` 中给出说明。
 
 首答只保存在 `.cache/paper-check/blind/SESSION/`。完整性检查用于发现意外改动，不能防止本机使用者查阅公开资料或修改本地文件，也无法排除模型曾见过论文。工具不上传答卷、不产生验证状态。完成独立复核后，可按[参与说明](../../zh/AGENTS.md)另行提交研究记录。
 

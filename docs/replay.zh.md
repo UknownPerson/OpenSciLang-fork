@@ -53,11 +53,21 @@ python tools/hub.py replay transit-figure-9 --strict
 ## 重跑并判断
 
 ```sh
-python tools/hub.py replay ID [--json] [--strict]
+python tools/hub.py replay ID [--auto-mutate] [--json] [--strict]
 python tools/hub.py check
 ```
 
 可先试跑 `python tools/hub.py replay five-specimen-average`。加 `--json` 可输出便于程序读取的结果。修改后再次执行以上两条命令。没有用例时只运行 `check`。
+
+### 自动注入错误
+
+```sh
+python tools/hub.py replay five-specimen-average --auto-mutate --json
+```
+
+给出正、反对照后，即使没有手写 `mutations`，也可以加 `--auto-mutate`。程序每次替换公式中的一个运算符，保留原始输入、定义域和精度。它先保留手写变体，去重后按顺序补到最多 16 个，仅在本次运行中使用。原始命题文件和社区验证状态保持不变。
+
+在 JSON 中查看 `summary.generated` 及标有 `generated: true` 的变体。每个变体列出算式和检出它的用例。`survived` 表示现有用例未区分两种算式。请检查是否等价，或补充能区分它们的边界用例。`invalid` 表示计算失败，不能算作检出。自动生成的变体用于检验用例，不能据此断言论文有误。与 `--strict` 同用时还要求至少生成一个新变体。
 
 原公式须通过全部用例，且等价声明与实测结果无冲突。`--strict` 还要求正反对照使用不同的输入、布尔输出覆盖两种真值、至少检出一个变异，且没有未检出或无效的变异。检出率只统计能完成计算且未声明等价的变异，分母为零时不计分。提交检查只校验结构和方法引用。投稿时注明实际运行的命令、结果与未检出的错误。
 

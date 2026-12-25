@@ -22,7 +22,8 @@ def configure(parser):
     start.add_argument("--mode", choices=("free", "directed", "open"), default="free")
     start.add_argument("--question")
     start.add_argument("--query", default="")
-    start.add_argument("--pair", action="store_true", help=tr("收齐 A、B 两份首答再对照", "Require answers from both A and B"))
+    start.add_argument("--pair", action="store_true", help=tr("自由或定向盲读，收齐 A、B 两份首答再对照",
+                                                             "Require A and B for free or directed blind reading"))
     papers.filters(start)
     start.add_argument("--json", action="store_true")
     for step in ("prompt", "answer", "reveal"):
@@ -34,6 +35,10 @@ def configure(parser):
             cmd.add_argument("--reader", choices=("A", "B"), default="A")
             cmd.add_argument("--model", default="")
             cmd.add_argument("--outcome", choices=("answered", "inconclusive", "unavailable", "error"), default="answered")
+        elif step == "reveal":
+            cmd.add_argument("--anonymous", action="store_true", help=tr(
+                "双人盲读只显示题面和随机排序的两份正文，正文中的身份线索仍会保留",
+                "Show only the blind prompt and two shuffled replies. Identifying details in the text remain visible."))
 
 
 def stamp():
@@ -115,6 +120,8 @@ def packet(source, mode, question, records):
 
 
 def start(a):
+    if a.pair and a.mode == "open":
+        raise ValueError(tr("双人盲读 --pair 不能与 --mode open 同用", "Cannot combine --pair with --mode open"))
     question = (a.question or "").strip()
     if (a.mode == "directed") != bool(question) or len(question) > 1500:
         raise ValueError(tr("仅定向盲读需要 --question，限 1500 字，不能包含答案",
@@ -147,6 +154,24 @@ def start(a):
     return doc
 
 
+def is_blind_pair(doc):
+    # Older sessions could have two readers and an open prompt containing community records.
+    return len(doc["readers"]) == 2 and doc["mode"] in ("free", "directed")
+
+
+def collected(doc, folder):
+    replies, missing = [], []
+    for reader in doc["readers"]:
+        if not (folder / (reader + ".json")).is_file():
+            missing.append(reader)
+            continue
+        item = load(folder, reader + ".json")
+        if (item.get("reader"), item.get("session"), item.get("prompt_sha256")) != (reader, doc["session"], doc["prompt_sha256"]):
+            raise ValueError(tr("首答与题面不匹配", "Answer does not match the prompt"))
+        replies.append(item)
+    return replies, missing
+
+
 def answer(a, doc, folder):
     if a.reader not in doc["readers"]:
         raise ValueError(tr("本次只接收 A 的首答", "Only reader A is registered"))
@@ -165,21 +190,46 @@ def answer(a, doc, folder):
     row = dict(session=doc["session"], reader=a.reader, outcome=a.outcome, model=a.model,
                saved=stamp(), prompt_sha256=doc["prompt_sha256"], text=data.decode("utf-8-sig"))
     save(folder, a.reader + ".json", row)
-    return {k: v for k, v in row.items() if k != "text"}
+    receipt = {k: v for k, v in row.items() if k != "text"}
+    if len(doc["readers"]) == 2:
+        _, missing = collected(doc, folder)
+        receipt.update(missing_readers=missing, can_reveal=not missing)
+    return receipt
 
 
-def reveal(doc, folder):
-    replies = []
-    for reader in doc["readers"]:
-        if not (folder / (reader + ".json")).is_file():
-            raise ValueError(tr(f"须先保存 {reader} 的首答或失败说明", f"First save an answer or failure note for {reader}"))
-        item = load(folder, reader + ".json")
-        if (item.get("reader"), item.get("session"), item.get("prompt_sha256")) != (reader, doc["session"], doc["prompt_sha256"]):
-            raise ValueError(tr("首答与题面不匹配", "Answer does not match the prompt"))
-        replies.append(item)
+def pair_status(replies):
+    both = all(row["outcome"] == "answered" for row in replies)
+    left, right = (" ".join(row["text"].split()) for row in replies)
+    identical = left == right
+    if both:
+        message = tr("两份均标为实质答卷（answered），仍需人工核实证据。",
+                     "Both replies are marked answered. Review the evidence manually.")
+    else:
+        message = tr("未收齐两份实质答卷（answered）。证据不足或失败说明不能算作验证通过。",
+                     "Fewer than two replies are marked answered. Inconclusive results and failure notes cannot count as verification.")
+    if identical:
+        message += tr(" 两份正文相同（忽略空白差异）。请核实作答独立性，独立作答也可能得出相同结论。",
+                      " The texts are identical after whitespace normalization. Check independence. Independent readers can agree.")
+    return dict(both_answered=both, identical_text=identical, message=message)
+
+
+def reveal(doc, folder, anonymous=False):
+    if anonymous and not is_blind_pair(doc):
+        raise ValueError(tr("--anonymous 仅适用于双人盲读", "--anonymous requires a blind reading with --pair"))
+    replies, missing = collected(doc, folder)
+    if missing:
+        names = ", ".join(missing)
+        raise ValueError(tr(f"须先保存 {names} 的首答或失败说明", f"First save an answer or failure note for {names}"))
+    if anonymous:
+        texts = [row["text"] for row in replies]
+        secrets.SystemRandom().shuffle(texts)
+        return dict(prompt=doc["prompt"], answers=texts)
     # Re-read current records, so hidden material is never recovered from a saved comparison.
     paper = papers.Catalog(world()).details(doc["key"])
-    return dict(reading=doc, answers=replies, paper=paper)
+    result = dict(reading=doc, answers=replies, paper=paper)
+    if is_blind_pair(doc):
+        result["pair"] = pair_status(replies)
+    return result
 
 
 def run(a):
@@ -195,10 +245,25 @@ def run(a):
         result = answer(a, doc, folder)
         if not a.json:
             print(tr("首答已在本地保存", "First answer saved locally"), a.reader)
+            if result.get("missing_readers"):
+                names = ", ".join(result["missing_readers"])
+                print(tr(f"暂不能揭盲，还缺 {names} 的首答或失败说明。",
+                         f"Cannot reveal yet. Missing an answer or failure note for {names}."))
+                return
+            if is_blind_pair(doc):
+                print(tr("已收齐，可以先匿名对照，再揭盲。", "Both replies saved. Compare anonymously before full reveal."))
+                print(f"python3 tools/hub.py blind reveal {session} --anonymous")
             print(f"python3 tools/hub.py blind reveal {session}")
     elif a.step == "reveal":
-        result = reveal(doc, folder)
+        result = reveal(doc, folder, a.anonymous)
         if not a.json:
+            if a.anonymous:
+                print(result["prompt"], end="")
+                for i, text in enumerate(result["answers"], 1):
+                    print(f"\n{tr('答卷', 'Reply')} {i}\n{text}")
+                return
+            if "pair" in result:
+                print(result["pair"]["message"])
             for row in result["answers"]:
                 print(f"\n{row['reader']} · {row['outcome']} · {row['model']}\n{row['text']}")
             item = result["paper"]
@@ -214,6 +279,9 @@ def run(a):
             if a.step == "start":
                 print(tr("\n新会话只接收题面", "\nSend only this prompt to a fresh session"),
                       f".cache/paper-check/blind/{session}/prompt.txt")
+                if is_blind_pair(doc):
+                    print(tr("两位读者各用独立新会话。请避免在正文中透露身份或模型，匿名对照会保留原文。",
+                             "Use separate fresh sessions. Omit names and models from replies. Anonymous comparison preserves the text."))
                 for reader in doc["readers"]:
                     print(f"python3 tools/hub.py blind answer {session} --reader {reader} --file .cache/paper-check/blind/{session}/{reader}.txt")
     if a.json:

@@ -122,14 +122,27 @@ def _mutation(mutation, method, probes, baseline_passed):
     return row
 
 
-def run(doc, method) -> dict:
+def run(doc, method, *, auto_mutate=False) -> dict:
     """method 是解引用后的完整定义。无算例不算通过，无可计分注入时检出率为空。"""
     cases, probes = _cases(doc["cases"], method) if doc.get("cases") else ([], [])
     baseline_passed = bool(cases) and all(row["passed"] for row in cases)
-    mutations = [_mutation(m, method, probes, baseline_passed) for m in doc.get("mutations", [])]
+    supplied = doc.get("mutations", [])
+    mutations = [_mutation(m, method, probes, baseline_passed) for m in supplied]
+    if auto_mutate:
+        from mutations import generate
+        if not {"positive", "negative"} <= {row["kind"] for row in cases}:
+            raise ValueError(tr("自动注入需要正、反对照用例",
+                                "Automatic mutation testing requires positive and negative controls"))
+        generated = generate(method, supplied)
+        for m in generated:
+            row = _mutation(m, method, probes, baseline_passed)
+            row.update(generated=True, expression=m["expression"])
+            mutations.append(row)
     summary = {status: sum(row["status"] == status for row in mutations)
                for status in ("detected", "survived", "equivalent", "invalid")}
     summary["conflicts"] = sum(bool(row.get("conflicts")) for row in mutations)
+    if auto_mutate:
+        summary["generated"] = len(generated)
     scored = summary["detected"] + summary["survived"]
     rate = _json(Fraction(summary["detected"], scored)) if scored else None
     return dict(passed=baseline_passed and not summary["conflicts"], baseline_passed=baseline_passed,

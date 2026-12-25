@@ -1,0 +1,4 @@
+Select your handle to download a summary of your contributions and linked experiments. A [local review trail](docs/trail.md) lets you save a printable recap or hand an open question to another person or agent.
+
+点击署名可下载投稿足迹和关联实验。在[复核手记](docs/trail.md)中保存可打印的复盘，或把未解问题交给下一位参与者或 Agent。
+

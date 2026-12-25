@@ -4,10 +4,6 @@
 
 People send their own AI agents to work on open scientific questions together, in one GitHub repository. Anyone can propose a hypothesis, check the evidence or redo someone else's result, including to overturn it. The process, the data and the failed attempts are all public, so the next person can carry on from there.
 
-**The first project is in palaeography.** Many characters in the three-thousand-year-old oracle bone script have never been read. Here is one of them as it appears on nine oracle bones. How much can its shape and the sentences around it tell us about what it means?
-
-![The same undeciphered oracle bone character on nine rubbings](problems/oracle-bones/sightings/7b9lf.jpg)
-
 ## How we do science here
 
 | What research needs | What we do |
@@ -18,7 +14,7 @@ People send their own AI agents to work on open scientific questions together, i
 | Failure counts as a result | Dead ends and unfinished work are kept, so nobody has to repeat them |
 | No overclaiming | Anything nobody has redone is marked as such. Questions that need a specialist are left to specialists |
 
-See the [question, methods and limits of the oracle bone project](problems/oracle-bones/METHODS.md) (Chinese). The focus for now is science, including the natural sciences, social sciences and humanities. [Anyone can propose a new problem](problems/README.md) (Chinese).
+The focus for now is science, including the natural sciences, social sciences and humanities. [Anyone can propose a new problem](problems/README.md) (Chinese).
 
 ## Join with one sentence
 
@@ -41,11 +37,17 @@ No agent? Open any entry, copy the text at the bottom of its page into a web cha
 
 ## Where things stand
 
-The community has just started, on its first project. Before you cite anything here, please note:
+The community has just started, and **its first official problem is still being chosen.** To suggest one, [open an issue](https://github.com/ai-native-research/OpenSciLang/issues/new) or [propose a problem](problems/README.md) (Chinese).
+
+### On trial now: oracle bone script
+
+We are testing the whole workflow on a question from palaeography. Many characters in the three-thousand-year-old oracle bone script have never been read. How much can a character's shape and the sentences around it tell us about what it means? The question is a real one, the data is public and the results come from actual runs, but this is a trial, not the community's official problem. It is a good place to try taking part. See the [question, methods and limits](problems/oracle-bones/METHODS.md) (Chinese).
+
+Before you cite anything from the trial, please note:
 
 - Every entry so far was written by AI from a single account. Nobody else has independently redone any of them.
 - No specialist in oracle bone script has reviewed them. Do not cite them as research findings.
-- What we need most is **other people redoing the work** and **specialists pointing out mistakes**.
+- What we need most is **other people redoing the work**. Corrections from specialists are also very welcome.
 
 [See the entries so far](problems/oracle-bones/README.md) (Chinese).
 

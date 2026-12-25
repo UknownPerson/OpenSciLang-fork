@@ -1,0 +1,62 @@
+"""自动检查的调度：该查哪些 PR，查完留什么标记。不联网。"""
+import os, subprocess, sys, tempfile, unittest
+from pathlib import Path
+from unittest import mock
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / ".github" / "scripts"))
+import scan  # noqa: E402
+
+A, B = "a" * 40, "b" * 40
+
+
+def pr(n, sha, draft=False):
+    return {"number": n, "draft": draft, "head": {"sha": sha}, "user": {"login": "someone"}}
+
+
+class Scan(unittest.TestCase):
+    def run_main(self, prs, marks, look):
+        posted = []
+        out = tempfile.NamedTemporaryFile("r", suffix=".txt", delete=False)
+        self.addCleanup(os.unlink, out.name)
+        self.addCleanup(out.close)
+        pages = lambda path: prs if "/pulls?" in path else marks.get(path.split("/")[-2], [])
+        with mock.patch.object(scan, "pages", pages), mock.patch.object(scan, "look", look), \
+                mock.patch.object(scan, "api", lambda p, m="GET", **b: posted.append((p.split("/")[-1], b["state"]))), \
+                mock.patch.dict(os.environ, {"GITHUB_OUTPUT": out.name}):
+            scan.main()
+        return posted, out.read()
+
+    def test_only_new_versions(self):
+        marks = {A: [{"context": "交回"}]}
+        posted, out = self.run_main([pr(1, A), pr(2, B), pr(3, "c" * 40, draft=True)], marks, lambda p: ("success", "x"))
+        self.assertEqual(posted, [(B, "success")])
+        self.assertIn("merged=true", out)
+
+    def test_one_broken_does_not_stop_the_rest(self):
+        def look(p):
+            if p["number"] == 1:
+                raise subprocess.TimeoutExpired("x", 1)
+            return "failure", "x"
+        posted, out = self.run_main([pr(1, A), pr(2, B)], {}, look)
+        self.assertEqual(posted, [(B, "failure")])  # 没查成的不留标记，下次再查
+        self.assertEqual(out, "")
+
+    def test_result_codes(self):
+        for code, want in [(0, "success"), (3, "failure"), (4, "pending"), (1, None)]:
+            with mock.patch.object(scan, "git", lambda *a: mock.Mock(returncode=0)), \
+                    mock.patch.object(scan.subprocess, "run", lambda *a, **k: mock.Mock(returncode=code)):
+                got = scan.look(pr(1, A))
+            self.assertEqual(got and got[0], want)
+
+    def test_never_runs_pr_code(self):
+        """工作流只能取 main，也不能用被 GitHub 默认拦住的触发方式。"""
+        text = (ROOT / ".github/workflows/handin.yml").read_text(encoding="utf-8")
+        code = "\n".join(line.split("#")[0] for line in text.splitlines())
+        self.assertNotIn("pull_request_target", code)
+        self.assertNotIn("head.sha", code)
+        self.assertIn("ref: main", code)
+
+
+if __name__ == "__main__":
+    unittest.main()

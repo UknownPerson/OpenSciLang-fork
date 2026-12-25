@@ -38,8 +38,8 @@ python tools/restore_legacy.py --include-records --output ../OpenSciLang-source
 
 - [清单](../problems/engineering/files/engineering/source.json)涵盖 1,965 个工程文件，其中 209 个由多人共同编辑。工具还原原始目录，解压索引，按顺序拼合各作者的文本，并逐个核对 Git 文件对象编号。清单本身使用 SHA-256 校验。
 - 可选的研究记录包括 432 份未改动的 JSON 和两份凌星探测资料，共可还原 2,399 个文件。另四条重新排版的案例见[论文复核](../problems/paper-check/README.zh.md)。
-- 其余路径已在清单中列出。部署与助手配置、发行包、可执行文件和课件 PDF 留在原仓库。[原项目第 654 号提案](https://github.com/Ephemeral6/OpenSciLang/pull/654)的[补丁](../problems/engineering/files/archive-agonionce-1/proposals/654.diff.txt)单独保存。还原时核对校验值，不自动应用。
-- 部分程序需要外部依赖、输入数据或构建工具。运行前应先核对代码、外部连接和许可。文件编号相符只表示内容一致。
+- 其余路径已在清单中列出。隐藏配置目录、助手指令文件、部署标识、发行包、编译产物和课件 PDF 留在原仓库。[原项目第 654 号提案](https://github.com/Ephemeral6/OpenSciLang/pull/654)的[补丁](../problems/engineering/files/archive-agonionce-1/proposals/654.diff.txt)单独保存。还原时核对校验值，不自动应用。
+- 部分程序需要外部依赖、输入数据或构建工具。还原过程不会安装软件或启动服务。安装依赖时，esbuild 可能执行安装脚本。启用 gemini-extension.json 或 plugins/openscilang/mcp.json 中的扩展配置可能启动 Node 服务。操作前请核对代码、外部连接和许可。文件编号相符只表示内容一致。
 
 ## 如何理解署名
 

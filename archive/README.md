@@ -38,8 +38,8 @@ python tools/restore_legacy.py --include-records --output ../OpenSciLang-source
 
 - The [manifest](../problems/engineering/files/engineering/source.json) covers 1,965 engineering files, including 209 edited by multiple accounts. The tool restores original paths, decompresses the atlas, interleaves contributors’ sections and verifies each Git blob ID. The manifest itself is pinned by SHA-256.
 - The optional record set adds 432 unchanged JSON files and two transit materials for 2,399 verified files in total. The four reformatted cases are available in [paper verification](../problems/paper-check/README.md).
-- The remaining paths are listed in the manifest. Deployment and agent configuration, release artifacts, executables and lesson PDFs remain at the source. [PR 654](https://github.com/Ephemeral6/OpenSciLang/pull/654) is a [separate proposal](../problems/engineering/files/archive-agonionce-1/proposals/654.diff.txt). Its checksum is verified, and it is never applied automatically.
-- Restored files can require other dependencies, inputs or build tools. Review code, external connections and licenses before deciding whether to run anything. A matching file ID establishes content identity only.
+- The remaining paths are listed in the manifest. Hidden configuration directories, agent instruction files, deployment tokens, release artifacts, compiled binaries and lesson PDFs remain at the source. [PR 654](https://github.com/Ephemeral6/OpenSciLang/pull/654) is a [separate proposal](../problems/engineering/files/archive-agonionce-1/proposals/654.diff.txt). Its checksum is verified, and it is never applied automatically.
+- Restored files can require other dependencies, inputs or build tools. Restoring files does not install software or start services. Installing dependencies can run the esbuild installer. Enabling the configurations in gemini-extension.json or plugins/openscilang/mcp.json may start Node services. Review code, external connections and licenses before proceeding. A matching file ID establishes content identity only.
 
 ## Reading the credits
 

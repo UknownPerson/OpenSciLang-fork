@@ -39,6 +39,15 @@ class ArchiveTests(unittest.TestCase):
                     count += len(lines)
         self.assertEqual(count, 377)
 
+    def test_all_joint_references(self):
+        groups = [commits for r in credits.CREDITS["records"].values()
+                  for commits in r.get("joint", {}).values()]
+        self.assertEqual(sum(map(len, groups)), 275)
+        self.assertEqual(sum(len(group) > 1 for group in groups), 57)
+        for group in groups:
+            self.assertEqual(len(group), len(set(group)))
+            self.assertEqual(credits.references(group).count("/commit/"), len(group))
+
     def test_wrong_source_or_hidden(self):
         key, data = next((k, v) for k, v in credits.CREDITS["records"].items() if v.get("edits"))
         fields = {"moved_by": "UknownPerson", "source": "https://example.org", "by": data["author"]}

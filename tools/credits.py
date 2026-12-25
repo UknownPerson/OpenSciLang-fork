@@ -22,6 +22,10 @@ def reference(sha):
     return f"[{sha[:8]}]({SOURCE}/commit/{sha})"
 
 
+def references(shas):
+    return " · ".join(reference(s) for s in shas)
+
+
 def record_credit(x):
     item = provenance(x)
     lines = []
@@ -32,8 +36,8 @@ def record_credit(x):
             refs.append(f"{reference(sha)} · [L{loc}]({x.get('source')}#L{rows[0]})")
         count = sum(map(len, edits.values()))
         lines.append(tr(f"原稿修订：{who}，原文件保留 {count} 行。", f"Source edits by {who}, {count} lines retained. ") + " · ".join(refs))
-    for who, sha in item.get("joint", {}).items():
-        lines.append(tr(f"原提交联合署名：{who}。", f"Original commit co-author: {who}. ") + reference(sha))
+    for who, shas in item.get("joint", {}).items():
+        lines.append(tr(f"原提交联合署名：{who}。", f"Original commit co-author: {who}. ") + references(shas))
     if item.get("adapted"):
         lines.append(tr("迁入整理或修订由 UknownPerson 完成。", "Edited for migration by UknownPerson. "))
     return [f"- {line.rstrip()}" for line in lines] + [""] if lines else []
@@ -69,7 +73,7 @@ def profile_credit(w, login, here, link, local):
             retained = sum(map(len, changes.values()))
             edits.append(f"- {link(x, here)} · " + tr(f"修订 {retained} 行", f"{retained} lines edited"))
         if name in data.get("joint", {}):
-            jointly.append(f"- {link(x, here)} · " + reference(data["joint"][name]))
+            jointly.append(f"- {link(x, here)} · " + references(data["joint"][name]))
         if name == "UknownPerson" and data.get("adapted"):
             adapted.append(f"- {link(x, here)} · PR #{data['adapted']}")
     for heading, refs in [(tr("原稿修订", "Source edits"), edits),

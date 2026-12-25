@@ -24,6 +24,7 @@
 """
 import argparse, hashlib, json, os, re, secrets, shutil, subprocess, sys, time
 from datetime import datetime, timezone
+import submission
 import check as checker
 from lib import ROOT, CONFIG, REASONS, UNVERIFIED, LANGS, attached, hide, problems, saved, size_text, tr, use, word, world
 
@@ -595,6 +596,15 @@ def cmd_submit(a):
         print(tr("\n下一步：约一分钟后运行 python3 tools/hub.py result 查看结果", "\nNext step: after about a minute, run python3 tools/hub.py result to see the result"))
 
 
+def all_pages(path):
+    out = []
+    while True:
+        batch = api(f"{path}?per_page=100&page={len(out) // 100 + 1}")
+        out.extend(batch)
+        if len(batch) < 100:
+            return out
+
+
 def cmd_result(a):
     branch = sh("git", "branch", "--show-current")
     n = a.id or sh("git", "config", "--local", f"branch.{branch}.hubpr", ok=True)
@@ -607,14 +617,21 @@ def cmd_result(a):
         return
     if pr.get("state") == "closed":
         sys.exit(tr("PR 已关闭，未合并。原因见 PR 中的评论", "The pull request was closed without being merged. See its comments for the reason"))
-    says = [c["body"].replace("<!-- 自动检查 -->", "").strip() for c in api(f"repos/{UP}/issues/{n}/comments") if c["user"]["login"].endswith("[bot]")]
-    if says and re.search("需要维护者审核后合并|reviewed by a maintainer before merging", says[-1]):
-        print(tr("尚未合并。自动检查的结果：\n" + says[-1] + "\n\n无需其他操作，请等待维护者审核。", "Not merged yet. Result of the automated check:\n" + says[-1] + "\n\nNo further action is needed until a maintainer has reviewed it."))
-        return
-    if not says:
+    sha = pr["head"]["sha"]
+    checks = submission.checks(all_pages(f"repos/{UP}/commits/{sha}/statuses"))
+    if not checks or checks[0].get("description") == submission.CLOSED:
         print(tr("尚未合并。自动检查尚未完成，通常需要几分钟，请勿重复提交。半小时后仍无结果时，在 PR 中发表一条评论，可以重新触发检查。", "Not merged yet. The automated check has not finished; it usually takes a few minutes. Do not submit again. If there is no result after half an hour, comment on the pull request to trigger the check again."))
         return
-    print(tr("尚未合并。自动检查的结果：\n" + says[-1] + "\n\n修改后重新运行 python3 tools/hub.py submit，会更新同一个 PR。", "Not merged yet. Result of the automated check:\n" + says[-1] + "\n\nFix the problems and run python3 tools/hub.py submit again. It updates the same pull request."))
+    state = checks[0]["state"]
+    comments = all_pages(f"repos/{UP}/issues/{n}/comments")
+    detail = submission.latest_message(comments, sha, state) or checks[0].get("description") or state
+    print(tr("尚未合并。自动检查的结果", "Not merged yet. Check result") + f" ({sha[:10]})\n{detail}")
+    if state == "pending":
+        print(tr("无需其他操作，请等待维护者审核。", "No further action is needed until a maintainer has reviewed it."))
+    elif state == "failure":
+        print(tr("修改后重新运行 python3 tools/hub.py submit，会更新同一个 PR。", "Fix the problems and run python3 tools/hub.py submit again. It updates the same pull request."))
+    elif state == "error":
+        print(tr("在 PR 中发表评论可以重新检查当前版本。", "Comment on the pull request to retry this version."))
 
 
 def main():

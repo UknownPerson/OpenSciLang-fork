@@ -1,9 +1,10 @@
 # PR 有新的推送时运行，结束后由 handin.yml 检查。此工作流没有任何权限，也不使用 PR 中的代码。
 name: Pull request received
+run-name: "PR #${{ github.event.number }} ${{ github.event.action }}"
 
 on:
   pull_request:
-    types: [opened, reopened, synchronize, ready_for_review]
+    types: [opened, reopened, synchronize, ready_for_review, closed]
 
 permissions: {}
 

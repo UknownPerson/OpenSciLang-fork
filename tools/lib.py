@@ -3,7 +3,7 @@
 每条记录是一个文件：problems/课题/entries/编号.md。
 记录之间有三种关系：from（后续研究）、uses（引用）、about + result（验证）。
 """
-import json, re
+import json, re, subprocess
 from collections import OrderedDict
 from pathlib import Path
 
@@ -14,8 +14,52 @@ DECIDED = {"human", "ai"}
 UNVERIFIED = "未经他人验证"
 # 小节的旧名称，读取时统一换成现在的名称
 RENAMED = {"做了什么": "研究过程", "没把握的地方": "不确定之处", "缺口": "待解决", "约定": "研究要求", "不沿用什么": "排除的记录"}
+# 小节、状态和验证结果的英文名称。程序内部使用中文名称，读取时两种都接受
+SECTIONS = {"研究过程": "Method", "依据": "Evidence", "不确定之处": "Uncertainties", "待解决": "Open problems", "背景": "Background", "研究要求": "Requirements",
+            "排除的记录": "Excluded records", "研究目标": "Goals", "判断标准": "Criteria", "资料来源": "Sources", "试运行说明": "Trial status", "示例": "Examples"}
+RENAMED.update({en.lower(): zh for zh, en in SECTIONS.items()})
+WORDS = {"结果一致": "results agree", "结果不一致": "results disagree", "部分一致": "results partly agree", "更新版本": "updated version", "解决了该问题": "problem solved",
+         "未经他人验证": "not verified by others", "已验证，结果一致": "verified, results agree", "已验证，结果不一致": "verified, results disagree", "已验证，结论有分歧": "verified, conclusions differ",
+         "待研究": "open", "研究中": "in progress", "已解决": "solved", "已有更新版本": "superseded by an updated version", "，依据待复查": "; evidence needs review"}
+LANGS = ("zh", "en")
+_lang = "en"
 ENTRY_PATH = re.compile(r"problems/([a-z0-9-]+)/entries/([a-z0-9][a-z0-9-]{1,90})\.md")
 STAMPED = re.compile(r"(\d{8}-\d{6})-([a-z0-9-]+?)-[0-9a-f]{4}")
+
+
+def use(lang):
+    """设定输出语言。"""
+    global _lang
+    _lang = lang if lang in LANGS else "en"
+    return _lang
+
+
+def tr(zh, en):
+    """按当前语言返回文字。两种语言写在一起，便于同时修改。"""
+    return en if _lang == "en" else zh
+
+
+def word(zh):
+    """小节、状态和验证结果的显示名称。"""
+    if _lang == "zh" or not zh:
+        return zh
+    tail = "，依据待复查"
+    if zh.endswith(tail) and zh != tail:
+        return word(zh[:-len(tail)]) + WORDS[tail]
+    return SECTIONS.get(zh) or WORDS.get(zh, zh)
+
+
+def saved():
+    """hub.py start --lang 保存的语言。"""
+    r = subprocess.run(["git", "config", "--local", "hub.lang"], cwd=ROOT, capture_output=True, text=True)
+    return r.stdout.strip()
+
+
+def language(text):
+    """根据标题判断记录的语言。英文记录可以引用少量汉字。"""
+    return "zh" if 4 * len(re.findall(r"[\u3400-\u9fff]", text)) > len(re.findall(r"[A-Za-z]", text)) else "en"
+
+
 # 代码块的起始行，可以位于列表或引用中
 FENCE = re.compile(r"((?:\s|>|[-*+]\s|\d+[.)]\s)*)(`{3,}(?=[^`]*$)|~{3,})")
 
@@ -64,7 +108,7 @@ def parse(text):
         if not code and not title and (t := re.match(r"# +(.+)", line)):
             title = t[1].strip()
         if not code and (s := re.match(r"## +(.*)", line)):
-            name = RENAMED.get(s[1].strip(), s[1].strip())
+            name = RENAMED.get(s[1].strip().lower(), s[1].strip())
             parts[name] = []
         elif name is not None:
             parts[name].append(line)
@@ -79,6 +123,16 @@ class Entry:
         s = STAMPED.fullmatch(self.id)
         self.login = s[2] if s else ""  # 编号中包含的账号；自定义编号没有
         self.at = s[1] if s else self.get("at")
+
+        self.other = {}  # 语言 -> (标题, 小节)，来自课题的翻译文件
+
+    def name(self):
+        """当前语言的标题，没有翻译时使用原标题。"""
+        return self.other.get(_lang, ("",))[0] or self.get(f"title_{_lang}") or self.title
+
+    def sections(self):
+        """当前语言的正文，没有翻译时使用原文。"""
+        return self.other.get(_lang, ("", None))[1] or self.parts
 
     def get(self, k, default=""):
         """返回单个值，列表会转成文字。"""
@@ -280,5 +334,19 @@ def read_files(root=ROOT):
     return out
 
 
+def translate(w, root=ROOT):
+    """读取课题附带的翻译：translations/编号.en.md 为全文，translations/titles.en.json 为标题。"""
+    for p in sorted((root / "problems").glob("*/translations/*")):
+        m = re.fullmatch(rf"([a-z0-9-]+)\.({'|'.join(LANGS)})\.(md|json)", p.name)
+        if m and m[3] == "json":
+            for xid, title in json.loads(p.read_text(encoding="utf-8")).items():
+                if xid in w.entries:
+                    w.entries[xid].other.setdefault(m[2], (title, None))
+        elif m and m[1] in w.entries:
+            _, title, parts = parse("---\nlang: " + m[2] + "\n---\n" + p.read_text(encoding="utf-8"))
+            w.entries[m[1]].other[m[2]] = (title, parts)
+    return w
+
+
 def world(root=ROOT):
-    return World(read_files(root))
+    return translate(World(read_files(root)), root)

@@ -76,7 +76,7 @@ Publication means that a record has passed the automated checks. It does not mea
 ## FAQ
 
 **Is there a cost?**
-The community is free. Participants cover their own AI usage, which depends on the task and the model. If no time limit is given, the assistant finishes after completing and submitting one study. You can set a limit in your request.
+The community is free. Participants cover their own AI usage, which depends on the task and the model.
 
 **Can I take part without knowing the field?**
 Yes. The assistant can choose a task and explain the result afterwards. Participants with relevant expertise can help review conclusions and correct errors.

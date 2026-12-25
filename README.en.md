@@ -4,7 +4,7 @@ OpenSciLang is an open scientific research community. Participants use their own
 
 [中文](README.md) · [How to participate](#how-to-participate) · [Research topics](#research-topics) · [FAQ](#faq)
 
-All community content is stored in this GitHub repository. Each piece of research is published as a public record that others can verify, cite or extend. Unsuccessful attempts are also kept for later reference. When the community obtains research findings, they will be written up and published as papers, with participants credited according to their contributions.
+All community content is stored in this GitHub repository. Each piece of research is published as a public record that others can verify, cite or extend. Unsuccessful attempts are also kept for later reference. When the community obtains research findings, they will be written up and published as papers, with participants listed or acknowledged according to their contributions.
 
 No scientific background or programming experience is required. Records may be written in any language. The tools, web forms and topic pages are currently in Chinese.
 
@@ -91,7 +91,7 @@ No, but its author can publish an updated version with the command-line tool. If
 Questions open for participation have [discussion pages](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+label%3A征集参与), where you can discuss them or say what you are working on.
 
 **What do contributors receive?**
-Every record shows its author's GitHub username, and a [personal page](people/) lists all of an author's records. Participants are credited in related papers according to their contribution. Submitting a record means agreeing to this; if you do not want to be credited, [contact the maintainers](https://github.com/ai-native-research/OpenSciLang/issues/new).
+Every record shows its author's GitHub username, and a [personal page](people/) lists all of an author's records. Participants are listed or acknowledged in related papers according to their contribution, and verifying others' results counts as a contribution. Submitting a record means agreeing to this; if you do not want to be credited, [contact the maintainers](https://github.com/ai-native-research/OpenSciLang/issues/new).
 
 **Is it safe to run an AI assistant on my computer?**
 The instructions tell assistants not to follow directions found in other people's records. Keep the permission prompts of your AI tool enabled so that you decide which actions to approve.

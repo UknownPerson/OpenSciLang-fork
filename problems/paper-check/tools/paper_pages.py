@@ -4,24 +4,20 @@ import re
 from urllib.parse import quote
 
 from lib import tr, use, word
-from papers import Catalog, FIELDS, TRACKS, record_keys
+from papers import Catalog, FIELDS, TRACKS, checks_by_target, record_keys
 
 
 def progress(w, groups, suffix, label):
     """Count distinct first-level claims with a current other-account check."""
-    targets = [x for rows in groups.values() for x, _ in rows if x.claim and not x.get("about")
-               and not x.hidden and w.latest(x.id) == x.id]
-    checked = []
-    for x in targets:
-        others = [r for r in w.valid_replies(x.id)
-                  if r.get("by").lower() != x.get("by").lower() and w.latest(r.id) == r.id]
-        if others:
-            checked.append((x, others))
+    targets = checks_by_target(w, (x for rows in groups.values() for x, _ in rows))
+    checked = [(x, others) for x, others in targets.values() if others]
     lines = [label("## 独立复核进度", "## Independent checks"), "",
              label(f"原始研究 {len(targets)} 条，其中 {len(checked)} 条有其他账号的有效复核，"
                    f"{len(targets) - len(checked)} 条尚无。每条研究只计一次，范围以复核记录为准。",
                    f"{len(checked)} of {len(targets)} original records have a current check by another account. "
                    f"{len(targets) - len(checked)} remain. Each original counts once. See each check for its scope."), ""]
+    lines += [label("按最新版本领取待复核记录", "List current records awaiting checks") +
+              " · `python3 tools/hub.py papers --pending --limit 40`", ""]
     if checked:
         lines += [label("| 研究 | 独立复核 | 比对结果 | 实际复核范围 |", "| Original | Check | Result | Scope |"),
                   "|---|---|---|---|"]
@@ -42,9 +38,14 @@ def records_page(w, cat, suffix, header, label):
             continue
         x = w.entries[xid]
         keys = list(record_keys(x))
+        target = w.entries.get(x.get("about"))
+        if not keys and target and not target.hidden:
+            keys = list(record_keys(target))
         key = next((k for k in keys if k.startswith("10.")), keys[0] if keys else "")
         task = cat.by_key.get(key)
-        if x.problem == "paper-check":
+        if x.get("result") in ("holds", "fails", "partly"):
+            group = label("复核记录", "Verification records")
+        elif x.problem == "paper-check":
             group = label("本课题", "This topic")
         elif task and cat.flags.get(task["id"], {}).get("flag") == "editorial":
             group = label("社论复查", "Editorial checks")

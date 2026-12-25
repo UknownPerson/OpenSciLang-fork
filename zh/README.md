@@ -58,7 +58,7 @@ AI 助手会阅读[参与说明](AGENTS.md)，选择研究内容，提交结果�
 
 共 **505 条相关记录**，其中本课题 6 条，另有 499 条来自待验证题库。
 
-[查看全部记录](../problems/paper-check/pages/catalog/records.zh.md) · [候选论文库（10,000 篇）](../problems/paper-check/pages/catalog/index.zh.md) · [盲读与独立作答](../problems/paper-check/READING.zh.md) · [命题复算与错误注入](../docs/replay.zh.md)
+[查看全部记录](../problems/paper-check/pages/catalog/records.zh.md) · [候选论文库（10,000 篇）](../problems/paper-check/pages/catalog/index.zh.md) · [盲读与独立作答](../problems/paper-check/READING.zh.md) · [科学计算工具](../docs/science.zh.md) · [命题复算与错误注入](../docs/replay.zh.md)
 
 ### [未释读的甲骨文字](../problems/oracle-bones/README.zh.md)
 

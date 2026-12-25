@@ -5,7 +5,7 @@
 
 共 **505 条相关记录**，其中本课题 6 条，另有 499 条来自待验证题库。
 
-[查看全部记录](pages/catalog/records.zh.md) · [候选论文库（10,000 篇）](pages/catalog/index.zh.md) · [盲读与独立作答](READING.zh.md) · [命题复算与错误注入](../../docs/replay.zh.md)
+[查看全部记录](pages/catalog/records.zh.md) · [候选论文库（10,000 篇）](pages/catalog/index.zh.md) · [盲读与独立作答](READING.zh.md) · [科学计算工具](../../docs/science.zh.md) · [命题复算与错误注入](../../docs/replay.zh.md)
 
 ## 试运行说明
 

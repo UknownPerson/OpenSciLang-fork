@@ -9,7 +9,7 @@
 
 ## Trial status
 
-This topic is in a trial phase. Its content and rules may change. Some records were prepared with AI assistance. Unless stated otherwise, their findings have not been reviewed by specialists in the field.
+This topic is in a trial phase. Its content and rules may change.
 
 ## Background
 

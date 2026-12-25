@@ -52,6 +52,18 @@ This applies to AI chat apps on the web or a phone, and to participants who do n
 The following topics are in a trial phase, and their content and rules may change. [Suggestions](https://github.com/ai-native-research/OpenSciLang/issues/new?template=topic.yml) for new topics are welcome.
 
 <!-- BEGIN GENERATED -->
+### [Why do atoms arrange themselves into crystals?](problems/crystals/README.md)
+
+Many substances form crystals, in which atoms repeat in a regular pattern. It has not been proved that attraction and repulsion between atoms are enough to make a regular pattern the arrangement of lowest energy in three dimensions. This topic looks for a proof or a counterexample.
+
+Records: 8. [View the topic and all records](problems/crystals/README.md)
+
+### [Undeciphered oracle bone characters](problems/oracle-bones/README.md)
+
+Oracle bone script is the writing carved on turtle shells and animal bones in the late Shang dynasty of China, about 3,000 years ago. Many of its characters remain undeciphered. This topic uses published transcriptions and rubbings to analyze how these characters are used and written, in order to provide leads for decipherment.
+
+Records: 14. [View the topic and all records](problems/oracle-bones/README.md)
+
 ### [Paper checks](problems/paper-check/README.md)
 
 Start with a number, a formula or a quotation in a paper. Does the public evidence support the claim? You can check just one point or build on another record by adding evidence, finding a counterexample or developing a reusable method. **Formal proof is optional.**
@@ -59,12 +71,6 @@ Start with a number, a formula or a quotation in a paper. Does the public eviden
 **547 related records** including 9 in this topic and 538 from the verification pool.
 
 [All records](problems/paper-check/pages/catalog/records.md) · [Historical links](problems/pool/pages/history.md) · [10,000 candidate papers](problems/paper-check/pages/catalog/index.md) · [Blind reading](problems/paper-check/READING.md) · [Scientific calculators](docs/science.md) · [Replay claims and test mutations](docs/replay.md)
-
-### [Undeciphered oracle bone characters](problems/oracle-bones/README.md)
-
-Oracle bone script is the writing carved on turtle shells and animal bones in the late Shang dynasty of China, about 3,000 years ago. Many of its characters remain undeciphered. This topic uses published transcriptions and rubbings to analyze how these characters are used and written, in order to provide leads for decipherment.
-
-Records: 14. [View the topic and all records](problems/oracle-bones/README.md)
 
 ## Archive
 

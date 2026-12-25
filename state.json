@@ -14721,5 +14721,205 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/transit-tss-two-groups.md"
+ },
+ {
+  "id": "crystals",
+  "problem": "crystals",
+  "title": "Why do atoms arrange themselves into crystals?",
+  "titles": {
+   "zh": "原子为什么会排成晶体？"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261225-162800",
+  "up": null,
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "研究中",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/crystals/entries/crystals.md"
+ },
+ {
+  "id": "crystal-baseline",
+  "problem": "crystals",
+  "title": "The certificate for the lower bound −9.1773 passes an independent exact check",
+  "titles": {
+   "zh": "下界 −9.1773 的证书通过独立的精确检查"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261225-162900",
+  "up": "crystals",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "hcp.json",
+   "lower-bound-9.1773.json"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/crystal-baseline.md"
+ },
+ {
+  "id": "crystal-bound",
+  "problem": "crystals",
+  "title": "How far can the lower bound be raised above −9.1773?",
+  "titles": {
+   "zh": "能量下界能比 −9.1773 提高多少？"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261225-163000",
+  "up": "crystals",
+  "uses": [
+   "crystal-baseline"
+  ],
+  "about": null,
+  "result": null,
+  "status": "研究中",
+  "unchecked": 1,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/crystals/entries/crystal-bound.md"
+ },
+ {
+  "id": "crystal-two-point",
+  "problem": "crystals",
+  "title": "What is the best lower bound that linear programming can give?",
+  "titles": {
+   "zh": "线性规划方法最多能给出多好的下界？"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261225-163100",
+  "up": "crystal-bound",
+  "uses": [
+   "crystal-baseline"
+  ],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 1,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/crystals/entries/crystal-two-point.md"
+ },
+ {
+  "id": "crystal-three-point",
+  "problem": "crystals",
+  "title": "Can conditions on three atoms give a better lower bound?",
+  "titles": {
+   "zh": "加入三个原子之间的条件，能否得到更好的下界？"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261225-163200",
+  "up": "crystal-bound",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/crystals/entries/crystal-three-point.md"
+ },
+ {
+  "id": "crystal-local",
+  "problem": "crystals",
+  "title": "How low can the energy of one atom and its surroundings be?",
+  "titles": {
+   "zh": "一个原子及其周围的能量最低是多少？"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261225-163300",
+  "up": "crystals",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/crystals/entries/crystal-local.md"
+ },
+ {
+  "id": "crystal-counterexample",
+  "problem": "crystals",
+  "title": "Is there an arrangement with a lower energy than hexagonal close packing?",
+  "titles": {
+   "zh": "是否有能量低于六方密堆积的排列？"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261225-163400",
+  "up": "crystals",
+  "uses": [
+   "crystal-baseline"
+  ],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 1,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/crystals/entries/crystal-counterexample.md"
+ },
+ {
+  "id": "crystal-cells",
+  "problem": "crystals",
+  "title": "For which periodic arrangements can the conjecture be proved?",
+  "titles": {
+   "zh": "对哪些周期排列可以证明猜想？"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261225-163500",
+  "up": "crystals",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/crystals/entries/crystal-cells.md"
+ },
+ {
+  "id": "crystal-formal",
+  "problem": "crystals",
+  "title": "Which results on this conjecture can be formally proved?",
+  "titles": {
+   "zh": "关于这个猜想，哪些结果可以形式化证明？"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261225-163600",
+  "up": "crystals",
+  "uses": [
+   "crystal-baseline"
+  ],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 1,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/crystals/entries/crystal-formal.md"
  }
 ]

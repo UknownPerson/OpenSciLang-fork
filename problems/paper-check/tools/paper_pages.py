@@ -7,6 +7,33 @@ from lib import tr, use, word
 from papers import Catalog, FIELDS, TRACKS, record_keys
 
 
+def progress(w, groups, suffix, label):
+    """Count distinct first-level claims with a current other-account check."""
+    targets = [x for rows in groups.values() for x, _ in rows if x.claim and not x.get("about")
+               and not x.hidden and w.latest(x.id) == x.id]
+    checked = []
+    for x in targets:
+        others = [r for r in w.valid_replies(x.id)
+                  if r.get("by").lower() != x.get("by").lower() and w.latest(r.id) == r.id]
+        if others:
+            checked.append((x, others))
+    lines = [label("## 独立复核进度", "## Independent checks"), "",
+             label(f"原始研究 {len(targets)} 条，其中 {len(checked)} 条有其他账号的有效复核，"
+                   f"{len(targets) - len(checked)} 条尚无。每条研究只计一次，范围以复核记录为准。",
+                   f"{len(checked)} of {len(targets)} original records have a current check by another account. "
+                   f"{len(targets) - len(checked)} remain. Each original counts once. See each check for its scope."), ""]
+    if checked:
+        lines += [label("| 研究 | 独立复核 | 比对结果 | 实际复核范围 |", "| Original | Check | Result | Scope |"),
+                  "|---|---|---|---|"]
+        def link(x):
+            return f"[{title(x.name())}](../../../{x.problem}/pages/{x.id}{suffix})"
+        for x, others in sorted(checked, key=lambda row: row[0].id):
+            for r in others:
+                lines.append(f"| {link(x)} | {link(r)} | {word(w.result(r))} | {title(r.get('redid'))} |")
+        lines.append("")
+    return lines
+
+
 def records_page(w, cat, suffix, header, label):
     """Display existing records once per ID, including papers filed under classic models."""
     groups = defaultdict(list)
@@ -32,6 +59,7 @@ def records_page(w, cat, suffix, header, label):
     items += [label("下表含结论。要独立盲读，请先到[候选论文库](index.zh.md)按方向选题。记录按编号去重，同篇论文可以有不同的研究。迁入记录保留原署名、链接及验证状态。",
                     "Titles may reveal conclusions. For blind reading, first choose from the [catalogue](index.md). Each ID appears once. Multiple studies can address one paper. Original attribution, links and verification states are preserved."), "",
               label("用末列编号生成题面", "Use the last column to prepare a prompt") + " · `python3 tools/hub.py blind start ID`", ""]
+    items += progress(w, groups, suffix, label)
     for group, entries in groups.items():
         items += [f"## {group} · {len(entries)}", "",
                   label("| 研究记录 | 作者 | 类型 | 验证状态 | 盲读编号 |", "| Record | Author | Type | Status | Reading ID |"),

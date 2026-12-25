@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """参与研究的命令行工具。每条命令结束时会提示下一步。
 
+  python3 tools/hub.py demo --lang zh            离线复算凌星论文图 9 和分组实验
   python3 tools/hub.py start --lang zh           配置账号，创建分叉和分支
   python3 tools/hub.py look                      查看研究进展和可以开展的工作
       以下选项用于记录用户的要求，未指定的不需要填写：
@@ -38,6 +39,7 @@ from lib import archived, ROOT, CONFIG, REASONS, UNVERIFIED, LANGS, attached, hi
 UP = CONFIG["repo"]
 ENGLISH = """Command-line tool for taking part in the research. Each command ends by stating the next step.
 
+  python3 tools/hub.py demo                      replay the transit paper and follow-up offline
   python3 tools/hub.py start                     set up the account, create a fork and a branch
   python3 tools/hub.py look                      show progress and work that can be done
       The following options record the user's requests. Leave out anything not specified:
@@ -615,6 +617,14 @@ def cmd_methods(a):
               f"  python3 tools/hub.py claim {found[0]['id']} --show")
 
 
+def cmd_demo(a):
+    import transit_demo
+    if a.lang:
+        use(a.lang)
+    data = transit_demo.run(world())
+    print(json.dumps(data, ensure_ascii=False, indent=2) if a.json else transit_demo.describe(data))
+
+
 def cmd_replay(a):
     w = world()
     if a.id not in w.entries:
@@ -626,10 +636,7 @@ def cmd_replay(a):
         raise ValueError(tr("此命题没有复算用例", "This claim has no cases to replay"))
     report = replay.run(doc, method, auto_mutate=a.auto_mutate)
     counts = report["summary"]
-    controls = report["controls"]
-    strict_ok = (report["passed"] and controls and counts["detected"] > 0
-                   and not counts["invalid"] and not counts["survived"]
-                   and (not a.auto_mutate or counts["generated"] > 0))
+    strict_ok = replay.strict_passed(report, auto_mutate=a.auto_mutate)
     report.update({k: v for k, v in info.items() if k != "claim"})
     report.update(version=doc["version"], statement=doc["statement"], source=doc["source"], strict=a.strict,
                   strict_passed=strict_ok)
@@ -819,6 +826,9 @@ def main():
     use(saved())
     ap = argparse.ArgumentParser(description=tr(__doc__, ENGLISH), formatter_class=argparse.RawDescriptionHelpFormatter)
     s = ap.add_subparsers(dest="cmd", required=True)
+    n = s.add_parser("demo")
+    n.add_argument("--lang", choices=LANGS, help=tr("仅本次使用", "For this run only"))
+    n.add_argument("--json", action="store_true")
     s.add_parser("start").add_argument("--lang", choices=LANGS)
     for name in ("papers", "blind"):
         parser = s.add_parser(name)
@@ -869,7 +879,7 @@ def main():
     try:
         globals()["cmd_" + a.cmd](a)
     except (ValueError, OSError) as e:
-        if a.cmd in ("claim", "methods", "replay") and getattr(a, "json", False):
+        if a.cmd in ("demo", "claim", "methods", "replay") and getattr(a, "json", False):
             print(json.dumps({"error": str(e)}, ensure_ascii=False))
             sys.exit(1)
         sys.exit(tr(f"操作失败：{e}", f"Failed: {e}"))

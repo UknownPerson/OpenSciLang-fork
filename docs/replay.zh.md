@@ -6,6 +6,8 @@
 
 ## 先试一次
 
+运行 `python3 tools/hub.py demo --lang zh` 可体验[完整的凌星案例](transit.zh.md)，查看已有复核和复用同一方法的后续研究。只看原始计算可用下面三条命令。
+
 ```sh
 python tools/hub.py methods
 python tools/hub.py claim transit-figure-9 --show

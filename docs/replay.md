@@ -6,6 +6,8 @@ The optional attachment `problems/TOPIC/files/ID/claim.json` describes one claim
 
 ## Try it
 
+Run `python3 tools/hub.py demo` for the [transit case](transit.md), including the published check and a second study reusing the method. To inspect just the original calculation, run the commands below.
+
 ```sh
 python tools/hub.py methods
 python tools/hub.py claim transit-figure-9 --show

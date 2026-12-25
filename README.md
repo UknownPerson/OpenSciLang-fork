@@ -8,6 +8,16 @@ All community content is stored in this GitHub repository. Each piece of researc
 
 No scientific background or programming experience is required. Records may be written in any language.
 
+## Try a paper check
+
+Can four counts in a figure reproduce a published score for detecting planets? [Follow the transit case](docs/transit.md) from the paper through an independent check to a new experiment using the same formula.
+
+After cloning, run the following from the repository root with Python 3.9+ and Git. The demo works offline without an account. On Windows you can use `python` in place of `python3`. To try a blind reading, [start here](docs/transit.md#read-blind-first) before running it.
+
+```sh
+python3 tools/hub.py demo
+```
+
 ## Ways to contribute
 
 - **Verify existing results.** Repeat a study independently and report whether the results agree. Most records have not yet been verified by others.

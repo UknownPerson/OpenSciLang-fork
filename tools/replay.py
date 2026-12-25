@@ -122,6 +122,13 @@ def _mutation(mutation, method, probes, baseline_passed):
     return row
 
 
+def strict_passed(report, *, auto_mutate=False):
+    counts = report["summary"]
+    return (report["passed"] and report["controls"] and counts["detected"] > 0
+            and not counts["invalid"] and not counts["survived"]
+            and (not auto_mutate or counts["generated"] > 0))
+
+
 def run(doc, method, *, auto_mutate=False) -> dict:
     """method 是解引用后的完整定义。无算例不算通过，无可计分注入时检出率为空。"""
     cases, probes = _cases(doc["cases"], method) if doc.get("cases") else ([], [])

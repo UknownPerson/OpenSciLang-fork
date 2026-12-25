@@ -3,4 +3,14 @@
 
 [中文](silhouette-my.zh.md)
 
-- [Engineering contributions by Silhouette-my](../problems/engineering/pages/archive-silhouette-my-1.md) (not verified by others)
+## Original project contributions
+
+Original repository: 1 credited commits, 3,511 additions and 1,755 deletions. Includes co-authors and excludes merges.
+
+The archive includes this account’s work in 58 files, with 3,485 retained text lines. Last-edit counts do not measure scientific merit.
+
+[File history](../problems/engineering/files/engineering/history.tsv) · [Archive and restoration](../archive/README.md)
+
+## Engineering archive
+
+- [Engineering contributions by Silhouette-my](../archive/pages/archive-silhouette-my-1.md)

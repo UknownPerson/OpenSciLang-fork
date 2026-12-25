@@ -3,6 +3,56 @@
 
 [English](uknownperson.md)
 
+## 原项目贡献
+
+原仓库共 185 次署名提交，新增 8,654 行，删除 418 行。含联合署名，不计合并提交。
+
+工程归档中有 138 个文件包含该账号的工作，保留文本 6,428 行。行数按最后一次修改归属，不能衡量研究贡献大小。
+
+[历史明细](../problems/engineering/files/engineering/history.tsv) · [归档与还原](../archive/README.zh.md)
+
+## 原稿修订 (13)
+
+- [双指数模型的极限行为与单位变换](../problems/pool/pages/legacy-10c91ee38754.zh.md) · 修订 7 行
+- [Milne 模型的单位和曲率反演](../problems/pool/pages/legacy-139c6beb950f.zh.md) · 修订 6 行
+- [伸缩指数模型的运动学公式与单位](../problems/pool/pages/legacy-371691a0ded6.zh.md) · 修订 7 行
+- [暗物质晕模型的截断尺度与等温极限](../problems/pool/pages/legacy-673c1dd8ffb7.zh.md) · 修订 9 行
+- [弹簧串联模型的 Rattle 表述](../problems/pool/pages/legacy-7bbeb94b8e72.zh.md) · 修订 2 行
+- [核对添加剂分类与脱氟结论](../problems/pool/pages/legacy-889e8db8b88b.zh.md) · 修订 7 行
+- [超 Plummer 模型的总质量与截距](../problems/pool/pages/legacy-8aa4436c4dc5.zh.md) · 修订 8 行
+- [指数模型的视界、能量条件与描述长度](../problems/pool/pages/legacy-8f158ebb18fd.zh.md) · 修订 6 行
+- [核对甲苯认定与多环芳烃分类](../problems/pool/pages/legacy-9757e14b8b1e.zh.md) · 修订 10 行
+- [多方模型的次维里状态与截断](../problems/pool/pages/legacy-aee8a4d00d5d.zh.md) · 修订 6 行
+- [比较十五种电解液添加剂的模型判断](../problems/pool/pages/legacy-b600f5120f99.zh.md) · 修订 1 行
+- [费舍尔信息与参数解耦假说的复核](../problems/pool/pages/legacy-df9d5da1d40a.zh.md) · 修订 5 行
+- [核对反应路径与实验覆盖范围](../problems/pool/pages/legacy-f94a0f9eb8ed.zh.md) · 修订 9 行
+
+## 迁入整理与修订 (17)
+
+- [蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换](../problems/paper-check/pages/crab-pulses-swapped-columns.zh.md) · PR #38
+- [五个试件的平均失效载荷应为 1308.61 N，表中为 1228.79 N](../problems/paper-check/pages/five-specimen-average.zh.md) · PR #38
+- [冰川测厚数据库两个版本的测线长度相差 1000 倍，原因是单位由米改为千米](../problems/paper-check/pages/glacier-length-units.zh.md) · PR #38
+- [航迹云辐射强迫查找表与卫星短波通量统计核查](../problems/pool/pages/legacy-08fb11ace353.zh.md) · PR #60
+- [独立红噪声算例中的 10.62 万是一次谱统计量的取值](../problems/pool/pages/legacy-192b6a21f413.zh.md) · PR #60
+- [南极跨半球权重的检查只覆盖三种月份与分辨率组合](../problems/pool/pages/legacy-19e06a14e214.zh.md) · PR #60
+- [风机转子缩尺核查：表6所示T型弯曲刚度约为目标的3.24万倍](../problems/pool/pages/legacy-4be4fbd73cf6.zh.md) · PR #60
+- [中国土壤湿度降尺度公式、栅格与验证统计核查](../problems/pool/pages/legacy-74ab8ce7c8cf.zh.md) · PR #60
+- [GlaUnTI 验证损失、检查点选择与降水不确定性核查](../problems/pool/pages/legacy-89778815aa59.zh.md) · PR #60
+- [太阳风排列熵的窗口跨度与实际采样点重叠程度不同](../problems/pool/pages/legacy-98d0077434fc.zh.md) · PR #60
+- [龙卷风补表所列 1967 年 10 月 15 日与目录记录相差一年](../problems/pool/pages/legacy-a3b23f76e499.zh.md) · PR #60
+- [冰芯 I10 的七点拟合与图 11 的回归系数仍有差异](../problems/pool/pages/legacy-b504d77a344b.zh.md) · PR #60
+- [磁场三个分量都反向，法向投影仍可保持正值](../problems/pool/pages/legacy-e90406c6ee87.zh.md) · PR #60
+- [近饱和衬层的碳收支能否约束局部浓度峰值？](../problems/pool/pages/legacy-f3aadea2e60e.zh.md) · PR #60
+- [云层重叠假设会改变模型与相机年均云量差的符号](../problems/pool/pages/legacy-f94ebe7d162a.zh.md) · PR #60
+- [VISEA 辐射偏差的站点覆盖与表 3 类别均值核查](../problems/pool/pages/legacy-fa3ccb95e01c.zh.md) · PR #60
+- [行星温度“相差 6–37%”只在用摄氏度计算时成立，改用开尔文为 0.4–30.2%](../problems/paper-check/pages/planet-temperature-percent.zh.md) · PR #38
+
+## 工程档案
+
+- [UknownPerson 的论文计算、数据核对与测试](../archive/pages/archive-uknownperson-1.zh.md)
+
+## 署名记录
+
 - [两根自由端圆杆可以具有相同的一阶扭转频率和不同的动态弹性模量](../problems/pool/pages/legacy-a9bbd89dd563.zh.md)（未经他人验证）
 - [两条正值单调曲线在已测预应变范围内完全吻合，范围外却可给出不同的弦模量](../problems/pool/pages/legacy-cb66ed848f85.zh.md)（未经他人验证）
 - [两组煤矸石混凝土的抗压强度仅差 0.1 MPa](../problems/pool/pages/legacy-19aafdc4dd24.zh.md)（未经他人验证）
@@ -136,5 +186,3 @@
 - [论文复核](../problems/paper-check/README.zh.md)（研究中）；他人的后续研究：[凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97](../problems/paper-check/pages/transit-figure-9.zh.md)、[行星温度“相差 6–37%”只在用摄氏度计算时成立，改用开尔文为 0.4–30.2%](../problems/paper-check/pages/planet-temperature-percent.zh.md)
 - [组合方法的 2148 题结果重复一致；去除重复卜辞后正确率由 88.2% 降至 83.3%](../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.zh.md)（验证：结果一致；未经他人验证）
 - [“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例](../problems/paper-check/pages/breast-cancer-deaths-1308.zh.md)（未经他人验证）
-- [原项目的科学计算与工程复核](../problems/engineering/README.zh.md)（研究中）；他人的后续研究：[Ephemeral6 的原项目平台、科学计算与资料（1/4）](../problems/engineering/pages/archive-ephemeral6-1.zh.md)、[Ephemeral6 的原项目平台、科学计算与资料（2/4）](../problems/engineering/pages/archive-ephemeral6-2.zh.md)、[Monkeypox966 的形式化模型、验证材料与测试（1/2）](../problems/engineering/pages/archive-monkeypox966-1.zh.md)、[Silhouette-my 的双语首页、网页样式和实验导航](../problems/engineering/pages/archive-silhouette-my-1.zh.md)、[zx070326-hash 的贡献追踪、复核路径与配对灵敏度检查](../problems/engineering/pages/archive-zx070326-hash-1.zh.md)
-- [UknownPerson 的论文计算、数据核对与测试](../problems/engineering/pages/archive-uknownperson-1.zh.md)（未经他人验证）

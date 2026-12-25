@@ -3,6 +3,20 @@
 
 [English](gavinnull.md)
 
+## 原项目贡献
+
+原仓库共 125 次署名提交，新增 52,831 行，删除 5,393 行。含联合署名，不计合并提交。
+
+工程归档中有 114 个文件包含该账号的工作，保留文本 31,215 行。行数按最后一次修改归属，不能衡量研究贡献大小。
+
+[历史明细](../problems/engineering/files/engineering/history.tsv) · [归档与还原](../archive/README.zh.md)
+
+## 工程档案
+
+- [GavinNull 的科学算例、交互实验与测试](../archive/pages/archive-gavinnull-1.zh.md)
+
+## 署名记录
+
 - [哺乳动物内耳基因共同缺失的分类与取样](../problems/pool/pages/legacy-9cd8ea733116.zh.md)（未经他人验证）
 - [文献中 RNA 识别结论的证据范围](../problems/pool/pages/legacy-458b84b21272.zh.md)（未经他人验证）
 - [珊瑚中酶同源关系的出处核查](../problems/pool/pages/legacy-4da07f5d7443.zh.md)（未经他人验证）
@@ -68,4 +82,3 @@
 - [裂纹模型中 ω 展开式的误差能否满足给定上界](../problems/pool/pages/legacy-273ae7260f43.zh.md)（未经他人验证）
 - [气水混合腔容抗公式中体积模量的平方是否量纲相容](../problems/pool/pages/legacy-101a4667bb92.zh.md)（未经他人验证）
 - [行星温度“相差 6–37%”只在用摄氏度计算时成立，改用开尔文为 0.4–30.2%](../problems/paper-check/pages/planet-temperature-percent.zh.md)（未经他人验证）
-- [GavinNull 的科学算例、交互实验与测试](../problems/engineering/pages/archive-gavinnull-1.zh.md)（未经他人验证）

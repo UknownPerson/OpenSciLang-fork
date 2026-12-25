@@ -3,4 +3,14 @@
 
 [English](silhouette-my.md)
 
-- [Silhouette-my 的双语首页、网页样式和实验导航](../problems/engineering/pages/archive-silhouette-my-1.zh.md)（未经他人验证）
+## 原项目贡献
+
+原仓库共 1 次署名提交，新增 3,511 行，删除 1,755 行。含联合署名，不计合并提交。
+
+工程归档中有 58 个文件包含该账号的工作，保留文本 3,485 行。行数按最后一次修改归属，不能衡量研究贡献大小。
+
+[历史明细](../problems/engineering/files/engineering/history.tsv) · [归档与还原](../archive/README.zh.md)
+
+## 工程档案
+
+- [Silhouette-my 的双语首页、网页样式和实验导航](../archive/pages/archive-silhouette-my-1.zh.md)

@@ -58,17 +58,15 @@ Check a number you doubt. A number in a paper can be recalculated, or traced to 
 
 Records: 6. [View the topic and all records](problems/paper-check/README.md)
 
-### [Reproducing the original OpenSciLang software](problems/engineering/README.md)
-
-The [original project］(https://github.com/Ephemeral6/OpenSciLang/tree/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b) includes scientific software, formal models, tests and web interfaces. The archive preserves individual contributions and records the sources of jointly edited files. Choose one example to reproduce.
-
-Records: 14. [View the topic and all records](problems/engineering/README.md)
-
 ### [Undeciphered oracle bone characters](problems/oracle-bones/README.md)
 
 Oracle bone script is the writing carved on turtle shells and animal bones in the late Shang dynasty of China, about 3,000 years ago. Many of its characters remain undeciphered. This topic uses published transcriptions and rubbings to analyze how these characters are used and written, in order to provide leads for decipherment.
 
 Records: 14. [View the topic and all records](problems/oracle-bones/README.md)
+
+## Archive
+
+[Engineering archive and contributor credits](archive/README.md)
 
 <!-- END GENERATED -->
 

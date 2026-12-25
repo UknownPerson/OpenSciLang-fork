@@ -3,6 +3,21 @@
 
 [中文](monkeypox966.zh.md)
 
+## Original project contributions
+
+Original repository: 78 credited commits, 209,211 additions and 6 deletions. Includes co-authors and excludes merges.
+
+The archive includes this account’s work in 935 files, with 207,630 retained text lines. Last-edit counts do not measure scientific merit.
+
+[File history](../problems/engineering/files/engineering/history.tsv) · [Archive and restoration](../archive/README.md)
+
+## Engineering archive
+
+- [Engineering contributions by Monkeypox966 （1/2）](../archive/pages/archive-monkeypox966-1.md)
+- [Engineering contributions by Monkeypox966 （2/2）](../archive/pages/archive-monkeypox966-2.md)
+
+## Authored records
+
 - [Three smooth channel flows have positive velocity at an interior point where its Laplacian vanishes. These counterexamples address the local singularity test and leave general three-dimensional regularity open.](../problems/pool/pages/legacy-2c5d9c28a528.md) (not verified by others)
 - [Figure 9 gives TSS 0.980434. With 300,000 cases, truncating accuracy and TSS to 99.02% and 0.97 permits at most 146,999 minority cases. The figure shows 149,773.](../problems/pool/pages/legacy-9e2e0258ddaf.md) (not verified by others)
 - [Under the lemma’s positive derivative convention, two of six plotted solutions coincide up to sign. The other four give nonzero residuals even away from singularities.](../problems/pool/pages/legacy-1941897bb0a7.md) (not verified by others)
@@ -60,5 +75,3 @@
 - [双指数模型的极限行为与单位变换](../problems/pool/pages/legacy-10c91ee38754.md) (not verified by others)
 - [伸缩指数模型的运动学公式与单位](../problems/pool/pages/legacy-371691a0ded6.md) (not verified by others)
 - [指数模型的视界、能量条件与描述长度](../problems/pool/pages/legacy-8f158ebb18fd.md) (not verified by others)
-- [Engineering contributions by Monkeypox966 （1/2）](../problems/engineering/pages/archive-monkeypox966-1.md) (not verified by others)
-- [Engineering contributions by Monkeypox966 （2/2）](../problems/engineering/pages/archive-monkeypox966-2.md) (not verified by others)

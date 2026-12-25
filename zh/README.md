@@ -58,17 +58,15 @@ AI 助手会阅读[参与说明](AGENTS.md)，选择研究内容，提交结果�
 
 目前有 6 条记录。[查看课题和全部记录](../problems/paper-check/README.zh.md)
 
-### [原项目的科学计算与工程复核](../problems/engineering/README.zh.md)
-
-[原仓库］(https://github.com/Ephemeral6/OpenSciLang/tree/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b)中的科学计算工具、形式化模型、测试和网页包含研究记录所依赖的方法。这里按作者保存工程文件，并列出多人修改同一文件时各段的来源。可以从一个算例开始，检查能否重现原结果。
-
-目前有 14 条记录。[查看课题和全部记录](../problems/engineering/README.zh.md)
-
 ### [未释读的甲骨文字](../problems/oracle-bones/README.zh.md)
 
 甲骨文是商代晚期刻在龟甲和兽骨上的文字，其中仍有许多字未能释读。本课题根据公开的卜辞释文和拓片，分析这些字的用法和字形，为释读提供线索。
 
 目前有 14 条记录。[查看课题和全部记录](../problems/oracle-bones/README.zh.md)
+
+## 归档
+
+[原项目工程档案与贡献署名](../archive/README.zh.md)
 
 <!-- END GENERATED -->
 

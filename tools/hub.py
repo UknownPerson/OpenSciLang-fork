@@ -381,7 +381,7 @@ def cmd_write(a):
     xid = a.name or f"{now}-{me.lower()}-{secrets.token_hex(2)}"
     more = ""
     if a.about:
-        more += f"about: {target.id}\nresult: 【选填一项：holds 一致或已解决 / fails 不一致 / partly 部分一致】\nredid: 【实际验证的范围】\n"
+        more += f"about: {target.id}\nresult: 【选填一项：holds 一致或已解决 / fails 不一致 / partly 部分一致 / replaces 更新自己的记录】\nredid: 【实际验证的范围】\n"
     if a.ask:
         more += "call: yes\n"
     if target.get("sign"):
@@ -485,7 +485,7 @@ def cmd_result(a):
         print("尚未合并。自动检查的结果：\n" + says[-1] + "\n\n无需其他操作，请等待维护者审核。")
         return
     if not says:
-        print("尚未合并。自动检查尚未完成，通常需要几分钟，最长约半小时，请勿重复提交。")
+        print("尚未合并。自动检查尚未完成，通常需要几分钟，请勿重复提交。半小时后仍无结果时，在 PR 中发表一条评论，可以重新触发检查。")
         return
     print("尚未合并。自动检查的结果：\n" + says[-1] + "\n\n修改后重新运行 python3 tools/hub.py submit，会更新同一个 PR。")
 

@@ -6,9 +6,9 @@ import json, os, re, subprocess, sys
 from common import REPO, ROOT, api, bullets, notify, say, url
 import check as checker
 from build import safe
-from lib import World, read_files, world
+from lib import World, code_lines, read_files, world
 
-FIELDS = {"相关记录编号": "target", "提交类型": "how", "结论": "title", "研究过程": "did", "依据": "proof", "不确定之处": "unsure", "后续工作": "gap", "使用的 AI": "ai",
+FIELDS = {"相关记录编号": "target", "提交类型": "how", "结论": "title", "研究过程": "did", "依据": "proof", "不确定之处": "unsure", "待解决": "gap", "使用的 AI": "ai",
           "问题": "title", "问题说明": "gap"}
 HOW = {"后续研究的结果": "", "验证：结果一致": "holds", "验证：结果不一致": "fails", "验证：部分一致": "partly", "解决了该问题": "holds"}
 
@@ -32,9 +32,10 @@ def one(text, n=200):
 
 
 def para(text):
-    """用于正文的内容：转义小标题，去掉注释。"""
-    text = re.sub(r"<!--|-->", "", text)
-    return re.sub(r"^(\s{0,3})(#+)", lambda m: m[1] + "＃" * len(m[2]), text, flags=re.M).strip()
+    """用于正文的内容：转义小标题，去掉注释，闭合未结束的代码块。代码中的 # 保持不变。"""
+    lines, end = code_lines(re.sub(r"<!--|-->", "", text))
+    lines = [line if code else re.sub(r"^(\s{0,3})(#+)", lambda m: m[1] + "＃" * len(m[2]), line) for line, code in lines]
+    return "\n".join(lines + ([end] if end else [])).strip()
 
 
 def to_entry(form, issue, w):

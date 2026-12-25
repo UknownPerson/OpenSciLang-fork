@@ -16,6 +16,27 @@ UNVERIFIED = "未经他人验证"
 RENAMED = {"做了什么": "研究过程", "没把握的地方": "不确定之处", "缺口": "待解决", "约定": "研究要求", "不沿用什么": "排除的记录"}
 ENTRY_PATH = re.compile(r"problems/([a-z0-9-]+)/entries/([a-z0-9][a-z0-9-]{1,90})\.md")
 STAMPED = re.compile(r"(\d{8}-\d{6})-([a-z0-9-]+?)-[0-9a-f]{4}")
+# 代码块的起始行，可以位于列表或引用中
+FENCE = re.compile(r"((?:\s|>|[-*+]\s|\d+[.)]\s)*)(`{3,}(?=[^`]*$)|~{3,})")
+
+
+def code_lines(text):
+    """逐行标明是否属于代码块（含首尾的标记行）。返回 ([(行, 是否代码)], 补上的结束行)。
+    没有结束的代码块按普通文字处理，并给出结束行；其他情况结束行为空。"""
+    lines, out, i, end = text.split("\n"), [], 0, ""
+    while i < len(lines):
+        m = FENCE.match(lines[i])
+        stop = m and next((j for j in range(i + 1, len(lines))
+                           if re.fullmatch(rf"[\s>]*{re.escape(m[2][0])}{{{len(m[2])},}}[ \t]*", lines[j])), None)
+        if stop:
+            out += [(x, True) for x in lines[i:stop + 1]]
+            i = stop + 1
+            continue
+        if m and not end:
+            end = re.sub(r"[^\s>]", " ", m[1]) + m[2]
+        out.append((lines[i], False))
+        i += 1
+    return out, end
 
 
 def parse(text):
@@ -38,12 +59,16 @@ def parse(text):
             v = [x.strip().strip("\"'") for x in v[1:-1].split(",") if x.strip()]
         head[k.strip()] = v
     body = re.sub(r"<!--.*?-->", "", m[2], flags=re.S).replace("\r\n", "\n").strip()
-    t = re.search(r"^# +(.+)$", body, re.M)
-    parts = OrderedDict()
-    for sec in re.split(r"^## +", body, flags=re.M)[1:]:
-        name, _, rest = sec.partition("\n")
-        parts[RENAMED.get(name.strip(), name.strip())] = rest.strip()
-    return head, (t[1].strip() if t else ""), parts
+    title, name, parts = "", None, OrderedDict()
+    for line, code in code_lines(body)[0]:
+        if not code and not title and (t := re.match(r"# +(.+)", line)):
+            title = t[1].strip()
+        if not code and (s := re.match(r"## +(.*)", line)):
+            name = RENAMED.get(s[1].strip(), s[1].strip())
+            parts[name] = []
+        elif name is not None:
+            parts[name].append(line)
+    return head, title, OrderedDict((k, "\n".join(v).strip()) for k, v in parts.items())
 
 
 class Entry:

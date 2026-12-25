@@ -2,4 +2,4 @@ blank_issues_enabled: true
 contact_links:
   - name: 报告安全问题
     url: https://github.com/ai-native-research/OpenSciLang/blob/main/SECURITY.md
-    about: 请先阅读安全政策，不要在公开的 Issue 中披露细节。
+    about: 报告方式见安全政策。

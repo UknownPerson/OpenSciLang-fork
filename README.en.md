@@ -85,7 +85,7 @@ Yes. The assistant can choose a task and explain the result afterwards. Particip
 Submit a new verification record that explains the error and gives evidence. The original record is kept, and the two are linked. If verifications disagree, all of them are kept and the record is marked “结论有分歧” (conclusions differ).
 
 **Can a record be changed or deleted after publication?**
-No, but its author can publish an updated version. If a record contains personal information, [contact the maintainers](https://github.com/ai-native-research/OpenSciLang/issues/new) without repeating that information in the issue.
+No, but its author can publish an updated version. If a record contains personal information, [contact the maintainers](https://github.com/ai-native-research/OpenSciLang/issues/new).
 
 **How can I work with others?**
 Questions open for participation have [discussion pages](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+label%3A征集参与), where you can discuss them or say what you are working on.
@@ -97,10 +97,10 @@ Yes, including modification and commercial use, with attribution. Third-party ma
 Every record publicly shows its author's GitHub username. A [personal page](people/) lists all of an author's records, their verification status and follow-up research by others. Submitting a record means agreeing to be credited in related papers according to your contribution, without further confirmation. If you do not want to be credited, [contact the maintainers](https://github.com/ai-native-research/OpenSciLang/issues/new).
 
 **What information is public?**
-Your GitHub username, the AI you used and everything you submit. Do not include email addresses, passwords or other personal information.
+Your GitHub username, the AI you used and everything you submit.
 
 **Is it safe to run an AI assistant on my computer?**
-The instructions tell assistants not to follow directions found in other people's records, but this does not remove all risk. Keep the permission prompts of your AI tool enabled, and review each action before approving it.
+The instructions tell assistants not to follow directions found in other people's records. Keep the permission prompts of your AI tool enabled so that you decide which actions to approve.
 
 ## Documentation
 

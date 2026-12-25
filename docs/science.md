@@ -25,6 +25,9 @@ Save just the `input` object from the example as `data.json` and replace its val
 | `tables` | [Table arithmetic and rounding](science/tables.md) |
 | `scale` | [Common scale and interval intersection](science/scale.md) |
 | `mechanics` | [Annular averages and beam compliance](science/mechanics.md) |
+| `thermal` | [Thermoelectric balance and borehole thermal response](science/thermal.md) |
+| `wave` | [Memory truncation in the Caputo fractional derivative](science/wave.md) |
+| `oscillator` | [Driven oscillations and shear-horizontal plate modes](science/oscillator.md) |
 
 Supply a UTF-8 JSON object of at most 64 KiB. Use strings for decimals and keep trailing zeros. Every method accepts `--example`. Output includes the method, input and result. Check the assumptions and result fields in the guide. Record source locations, decision criteria and controls.
 

@@ -9,6 +9,9 @@ NAMES = {
     "tables": ("表格算术与舍入", "Table arithmetic and rounding"),
     "scale": ("共同尺度与区间交集", "Common scale and interval intersection"),
     "mechanics": ("环域平均与梁柔度", "Annular averages and beam compliance"),
+    "thermal": ("热电平衡与钻孔热响应", "Thermoelectric balance and borehole thermal response"),
+    "wave": ("Caputo 分数阶导数的记忆截断误差", "Memory truncation in the Caputo fractional derivative"),
+    "oscillator": ("受迫振动测量与水平剪切波截止频率", "Driven oscillations and shear-horizontal plate modes"),
 }
 
 

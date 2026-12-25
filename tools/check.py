@@ -2,11 +2,11 @@
 import importlib.util, re, subprocess, unicodedata
 from datetime import datetime, timedelta, timezone
 from pathlib import PurePosixPath
-from lib import CONFIG, ROOT, RESULTS, REASONS, DECIDED, KINDS, ENTRY_PATH, FILE_PATH, STAMPED, World, hidden_file, hide, language, parse, read_files, tr, word
+from lib import archived, CONFIG, ROOT, RESULTS, REASONS, DECIDED, KINDS, ENTRY_PATH, FILE_PATH, STAMPED, World, hidden_file, hide, language, parse, read_files, tr, word
 
 MAX_FILES, MAX_BYTES = 40, 100_000
 MAX_ATTACHED, ATTACHED_BYTES = 1000, CONFIG["files_mb"] * 1_000_000  # 每次提交的附件数量和总大小
-GENERATED = re.compile(r"state\.json|people/.+|problems/[a-z0-9-]+/README(\.zh)?\.md|problems/[a-z0-9-]+/pages/.+")
+GENERATED = re.compile(r"state\.json|people/.+|archive/pages/.+|problems/[a-z0-9-]+/README(\.zh)?\.md|problems/[a-z0-9-]+/pages/.+")
 FIELDS = {"by", "ai", "decided", "at", "from", "uses", "skips", "about", "result", "redid", "call", "until", "handover", "check", "sign", "title_en", "title_zh", "moved_by", "source", "paper", "kind", "pool"}
 LINK = re.compile(r"https://[^\s<>()\[\]|\"'`]+")  # 会直接写入页面的链接
 SECRETS = [
@@ -261,6 +261,9 @@ def entries(files, new, author, system=()):
             say(tr("编号已存在，请更换", "this ID already exists; choose another one"))
             continue
         x = w.entries[ENTRY_PATH.fullmatch(path)[2]]
+        if archived(x.problem):
+            say(tr("归档资料不接受研究投稿。请在活跃课题下引用原文。", "This archive is read-only. Cite it in an active topic."))
+            continue
         check_entry(w, x, say, lambda m: human.append(at(path, m)), lambda m: warns.append(at(path, m)), author, system)
         for problem, name in w.checks(x.id):
             for m in run_check(problem, name, x):

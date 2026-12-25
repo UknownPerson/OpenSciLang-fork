@@ -5,7 +5,7 @@ from pathlib import Path
 SRC = Path(__file__).resolve().parent.parent
 TMP = Path(tempfile.mkdtemp())
 ROOT = TMP / "repo"
-shutil.copytree(SRC, ROOT, ignore=shutil.ignore_patterns(".git", ".cache", "__pycache__", "entries", "pages", "people", "translations"), symlinks=True)
+shutil.copytree(SRC, ROOT, ignore=shutil.ignore_patterns(".git", ".cache", "__pycache__", "entries", "pages", "people", "translations", "files"), symlinks=True)
 sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(ROOT / ".github/scripts"))
 import build, check, lib, webform  # noqa: E402

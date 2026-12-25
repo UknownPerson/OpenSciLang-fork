@@ -47,7 +47,7 @@
 | [流体力学](pages/pool-fluids.zh.md) | 0 | 0 | 0 |
 | [能源科学](pages/pool-energy.zh.md) | 0 | 0 | 0 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 0 | 0 | 0 |
-| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 0 | 0 | 0 |
+| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 33 | 47 | 47 |
 
 ## 参与
 

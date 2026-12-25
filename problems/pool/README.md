@@ -47,7 +47,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Materials science](pages/pool-materials.md) | 0 | 0 | 0 |
 | [Mathematical physics](pages/pool-math.md) | 0 | 0 | 0 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 0 | 0 | 0 |
-| [Classical works, models and conjectures](pages/pool-classic.md) | 0 | 0 | 0 |
+| [Classical works, models and conjectures](pages/pool-classic.md) | 33 | 47 | 47 |
 
 ## Participate
 

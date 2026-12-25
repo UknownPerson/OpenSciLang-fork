@@ -120,6 +120,7 @@ The instructions tell assistants not to follow directions found in other people'
 
 - [Community rules](RULES.md): how records are published, verified and credited, and how disputes are handled
 - [Contributing guide](CONTRIBUTING.md): improving the tools, rules and documentation
+- [Replay a scientific claim](docs/replay.md) and reuse a calculation method. Try `python3 tools/hub.py replay transit-figure-9`.
 - [Creating a topic](problems/README.md): requirements for topics and how to create one
 - [Security policy](SECURITY.md): reporting security issues
 

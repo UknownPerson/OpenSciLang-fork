@@ -9,6 +9,7 @@ from urllib.parse import quote, unquote
 from urllib.request import Request, urlopen
 from common import REPO, ROOT, api, bullets, notify, say, url
 import check as checker
+import claims
 from build import safe
 from lib import IMAGES, World, code_lines, read_files, tr, use, word, world
 
@@ -93,6 +94,22 @@ def download(url):
         return r.read(checker.ATTACHED_BYTES + 1), r.headers.get_content_type()
 
 
+def cite_method(head, data):
+    """只补入格式有效的方法引用。解析错误、方法是否可用和算例签名由附件检查处理。"""
+    try:
+        ref = claims.loads(data).get("method", {}).get("ref")
+    except ValueError:
+        return head
+    if not ref:
+        return head
+
+    def merge(m):
+        uses = [x.strip() for x in m[1].split(",") if x.strip()]
+        return f"uses: [{', '.join(dict.fromkeys([*uses, ref]))}]"
+
+    return re.sub(r"(?m)^uses: \[([^\]\n]*)\]$", merge, head, count=1)
+
+
 def take_files(path, text, got, fetch=download):
     """将表单中上传的文件保存为记录的附件，并把链接改为仓库内的位置。got 保存已下载的内容。返回 (正文, {路径: 内容}, 错误)。"""
     xid, folder = PurePosixPath(path).stem, path.replace("/entries/", "/files/")[:-3]
@@ -124,12 +141,26 @@ def take_files(path, text, got, fetch=download):
         names[url] = name
         files[f"{folder}/{name}"] = data
 
+    claim = f"{folder}/claim.json"
+    if claim in files:
+        head = cite_method(head, files[claim])
+
     def swap(m):
         name = names.get(m["a"] or m["b"] or m["c"])
         if not name:
             return m[0]
         return f"{'!' if PurePosixPath(name).suffix.lower() in IMAGES else ''}[{name}](../files/{xid}/{quote(name)})"
     return head + UPLOADED.sub(swap, text), files, []
+
+
+def check_form(files, path, text, uploads, login):
+    """记录和附件使用同一份表单内容，共同收集需要人工审核的事项。"""
+    records = {path: text}
+    errors, human, _, added = checker.entries(files, records, login, ("issue",))
+    errors += checker.attachments({p: len(d) for p, d in uploads.items()}, uploads.get, records, human=human)[0]
+    errors = [e.replace(checker.at(path, ""), "") for e in errors]
+    human = [e.replace(checker.at(path, ""), "") for e in human]
+    return errors, human, added
 
 
 def git(*a):
@@ -157,10 +188,7 @@ def main():
         if not errors:
             text, uploads, errors = take_files(path, text, got)
         if not errors:
-            errors, human, _, added = checker.entries(files, {path: text}, issue["user"]["login"], ("issue",))
-            errors += checker.attachments({p: len(d) for p, d in uploads.items()}, uploads.get, [path])[0]
-            errors = [e.replace(checker.at(path, ""), "") for e in errors]
-            human = [e.replace(checker.at(path, ""), "") for e in human]
+            errors, human, added = check_form(files, path, text, uploads, issue["user"]["login"])
         if errors:
             say(n, tr(f"**检查未通过。请编辑此 Issue 并修改以下内容，保存后会自动重新检查：**\n\n{bullets(errors)}", f"**The check failed. Edit this issue to fix the following. It is checked again when you save:**\n\n{bullets(errors)}"))
             sys.exit(1)

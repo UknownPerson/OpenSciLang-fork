@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "statement": "The counts in Figure 9 give a true skill statistic (TSS) of 0.98 to two decimal places. The text after Eq. (12) reports 0.97.",
+  "source": {
+    "url": "https://doi.org/10.3390/axioms12040348",
+    "locator": "pp. 10-12, Figure 9, the 99.02% accuracy below it and the TSS following Eq. (12)",
+    "version": "Axioms 12 (2023), 348, publisher PDF v4"
+  },
+  "assumptions": [
+    "Rows are true labels, columns are predictions and transit is positive.",
+    "The counts and score refer to one unweighted test set at one threshold. Only the final score is rounded or truncated."
+  ],
+  "falsifier": "A corrected reading of Figure 9 that yields 0.97 by nearest rounding or truncation to two decimals would overturn the discrepancy.",
+  "limitations": [
+    "The counts come from the transit-figure-9 transcription. The calculation cannot resolve differences in weighting, thresholds or averaging across runs.",
+    "The score concerns simulated light curves and does not measure performance on real observations."
+  ],
+  "method": {
+    "name": "True skill statistic",
+    "description": "Subtract the false positive rate from the hit rate using the actual class totals. Return the exact score before formatting.",
+    "variables": {
+      "tn": {"type": "integer", "unit": "1", "description": "True negatives"},
+      "fp": {"type": "integer", "unit": "1", "description": "False positives"},
+      "fn": {"type": "integer", "unit": "1", "description": "False negatives"},
+      "tp": {"type": "integer", "unit": "1", "description": "True positives"}
+    },
+    "domain": "tn >= 0 and fp >= 0 and fn >= 0 and tp >= 0 and tn + fp > 0 and tp + fn > 0",
+    "expression": "tp / (tp + fn) - fp / (tn + fp)",
+    "output": {"type": "rational", "unit": "1"}
+  },
+  "cases": [
+    {"name": "figure-9", "kind": "example", "inputs": {"tn": 149310, "fp": 463, "fn": 2475, "tp": 147752}, "expected": "2005427745/2045449861", "tolerance": "0"},
+    {"name": "same-accuracy-matches-0.97", "kind": "positive", "inputs": {"tn": 202000, "fp": 0, "fn": 2940, "tp": 95060}, "expected": "0.97"},
+    {"name": "same-accuracy-misses-0.97", "kind": "negative", "inputs": {"tn": 150000, "fp": 0, "fn": 2940, "tp": 147060}, "expected": "0.9804"},
+    {"name": "below-chance", "kind": "negative", "inputs": {"tn": 1, "fp": 3, "fn": 3, "tp": 1}, "expected": "-1/2"},
+    {"name": "perfect", "kind": "boundary", "inputs": {"tn": 1, "fp": 0, "fn": 0, "tp": 1}, "expected": 1},
+    {"name": "inverted", "kind": "boundary", "inputs": {"tn": 0, "fp": 1, "fn": 1, "tp": 0}, "expected": -1},
+    {"name": "no-positives", "kind": "invalid", "inputs": {"tn": 1, "fp": 1, "fn": 0, "tp": 0}},
+    {"name": "no-negatives", "kind": "invalid", "inputs": {"tn": 0, "fp": 0, "fn": 1, "tp": 1}},
+    {"name": "negative-count", "kind": "invalid", "inputs": {"tn": 2, "fp": -1, "fn": 1, "tp": 1}}
+  ],
+  "mutations": [
+    {"name": "add-false-positive-rate", "expression": "tp / (tp + fn) + fp / (tn + fp)"},
+    {"name": "substitute-accuracy", "expression": "(tp + tn) / (tp + tn + fp + fn)"}
+  ],
+  "formal": {
+    "goal": "Determine whether the exact TSS of Figure 9 belongs to either display interval for 0.97.",
+    "assumptions": [
+      "The two actual classes are nonempty and the four counts are nonnegative integers.",
+      "Nearest rounding allows both ties in [0.965, 0.975]. Truncation uses [0.97, 0.98)."
+    ]
+  }
+}

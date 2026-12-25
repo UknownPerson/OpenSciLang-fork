@@ -114,6 +114,9 @@ class Catalogue(unittest.TestCase):
             home = "\n".join(build.paper_links(w, here))
             self.assertIn("**5", home)
             self.assertIn("(" + ("../" if lang == "zh" else "") + index + ")", home)
+            self.assertIn("(" + ("../" if lang == "zh" else "") + "docs/replay" + suffix + ")", home)
+            topic = "\n".join(build.paper_links(w, "problems/paper-check/README" + suffix))
+            self.assertIn("(../../docs/replay" + suffix + ")", topic)
 
     def test_import(self):
         with tempfile.TemporaryDirectory() as tmp:

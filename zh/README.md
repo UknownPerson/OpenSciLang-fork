@@ -120,6 +120,7 @@ AI 助手会阅读[参与说明](AGENTS.md)，选择研究内容，提交结果�
 
 - [社区规则](RULES.md)：记录的发布、验证、署名和争议处理
 - [贡献指南](CONTRIBUTING.md)：改进工具、规则和文档
+- [复算科学命题与复用计算方法](../docs/replay.zh.md)。试运行 `python3 tools/hub.py replay transit-figure-9`。
 - [新课题说明](../problems/README.zh.md)：课题的要求和创建方法
 - [安全政策](SECURITY.md)：报告安全问题
 

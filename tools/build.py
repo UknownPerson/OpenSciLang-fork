@@ -4,6 +4,7 @@
 标题和正文有翻译时显示翻译，没有时显示原文。
 """
 import json, os, re, shutil, sys
+import methods
 from urllib.parse import quote
 from credits import profile_credit, record_credit
 from lib import archived, ROOT, CONFIG, FENCE, IMAGES, LANGS, UNVERIFIED, attached, code_blocks, hidden_file, language, problems, size_text, tr, use, word, world
@@ -174,29 +175,64 @@ def original(x):
     return [note + (tr("原标题：", " Original title: ") + safe(x.title) if x.name() != x.title else ""), ""]
 
 
+def claim_links(w, x, here, index):
+    """列出命题、方法和复用关系。生成网页时不计算任何公式。"""
+    out = []
+    if x.id == x.problem:
+        defs = [d for d in index.values() if d["problem"] == x.id and (d["method"] or {}).get("name")]
+        if defs:
+            out += [tr("## 可复用的计算方法", "## Reusable methods"), ""]
+            for item in defs:
+                out.append(f"- {safe(item['method']['name'])} · " + link(w.entries[item["id"]], here))
+            out.append("")
+    item = index.get(x.id)
+    if not item:
+        return out
+    path = os.path.relpath(item["path"], os.path.dirname(here)).replace(os.sep, "/")
+    label = tr("配套示例", "Worked example") if item["example"] else tr("命题附件", "Claim file")
+    guide = local("docs/replay.md")
+    out += [tr("## 科学命题", "## Scientific claim"), "", safe(item["statement"], 500), "",
+            f"[{label}]({path}) · " + tr(f"[复算指南]({URL}/blob/main/{guide})",
+                                      f"[Replay guide]({URL}/blob/main/{guide})"), ""]
+    if item["cases"]:
+        out += [tr(f"用例 {item['cases']} 个，错误注入 {item['mutations']} 项。仅检查给定用例，不改变验证状态。",
+                   f"{item['cases']} cases and {item['mutations']} mutations. Replay checks only these cases and does not change verification status."),
+                "", f"`python3 tools/hub.py replay {x.id}`", ""]
+    if item["formal_goal"]:
+        out += [tr("待证明的命题", "Proposed proof goal") + " · " + safe(item["formal_goal"], 500), ""]
+    ref = (item["method"] or {}).get("ref")
+    if ref:
+        out += [tr("计算方法来自", "Method from") + " " + link(w.entries[ref], here), ""]
+    if item["reused_by"]:
+        out += [tr("复用此方法的记录", "Records reusing this method"), "",
+                *["- " + link(w.entries[r], here) for r in item["reused_by"]], ""]
+    return out
+
+
 def paper_links(w, here):
     """首页与课题页共用同一份统计，文献条目不充当研究记录。"""
     total = len(w.topic_records("paper-check")) - 1
     migrated = len(w.paper_imports)
     direct = total - migrated
-    base = os.path.relpath("problems/paper-check", os.path.dirname(here) or ".").replace(os.sep, "/")
-    def nav(path, zh, en):
-        return f"[{tr(zh, en)}]({base}/{local(path)})"
+    def nav(path, zh, en, base="problems/paper-check"):
+        target = os.path.relpath(os.path.join(base, local(path)), os.path.dirname(here) or ".")
+        return f"[{tr(zh, en)}]({target.replace(os.sep, '/')})"
     return [tr(f"共 **{total} 条相关记录**，其中本课题 {direct} 条，另有 {migrated} 条来自待验证题库。",
                f"**{total} related records** including {direct} in this topic and {migrated} from the verification pool."), "",
             " · ".join([nav("pages/catalog/records.md", "查看全部记录", "All records"),
                         nav("pages/catalog/index.md", "候选论文库（10,000 篇）", "10,000 candidate papers"),
-                        nav("READING.md", "盲读与独立作答", "Blind reading")]), ""]
+                        nav("READING.md", "盲读与独立作答", "Blind reading"),
+                        nav("replay.md", "命题复算与错误注入", "Replay claims and test mutations", "docs")]), ""]
 
 
-def entry_page(w, x):
+def entry_page(w, x, index=None, unavailable=()):
     here = page(x)
     top = x.id == x.problem
     out = [NOTE + f"# {safe(x.name(), 240)}", "", switch("README.md" if top else f"{x.id}.md"), ""]
     if archived(x.problem):
-        index = ("../../archive/" if top else "../") + local("README.md")
+        archive_index = ("../../archive/" if top else "../") + local("README.md")
         label = tr("工程档案", "Engineering archive")
-        out += [f"[{label}]({index})", ""]
+        out += [f"[{label}]({archive_index})", ""]
         if top:
             out += [tr("以下按资料包列出归档来源。", "Archived source packages."), ""]
             out += ["- " + link(e, here) for e in sorted(w.children(x.id), key=lambda e: e.id)]
@@ -242,6 +278,11 @@ def entry_page(w, x):
         text = clean(text).replace("](../", "](" if top else "](../")
         out += [f"## {safe(word(name))}", "", text, ""]
     out += attachments(x)
+    if index:
+        out += claim_links(w, x, here, index)
+    if x.id in unavailable:
+        out += [tr("> 命题文件或引用的方法已不可用，请核对附件及原方法版本。",
+                   "> The claim or its method is unavailable. Check the attachment and the original method version."), ""]
     uses = [w.entries[u] for u in x.list("uses") if u in w.entries]
     if uses:
         out += [tr("## 引用的记录", "## Cited records"), "", *[f"- {link(u, here)}" for u in uses], ""]
@@ -349,10 +390,11 @@ def front(w):
 
 def build():
     w = world()
+    index, unavailable = methods.catalog(w)
     out, before = {}, tr(*LANGS)
     for lang in LANGS:
         use(lang)
-        out.update(entry_page(w, x) for x in w.entries.values())
+        out.update(entry_page(w, x, index, unavailable) for x in w.entries.values())
         for x in w.entries.values():
             if archived(x.problem) and x.id != x.problem:
                 old = local(f"problems/{x.problem}/pages/{x.id}.md")

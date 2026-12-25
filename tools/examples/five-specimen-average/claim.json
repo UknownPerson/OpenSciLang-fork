@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "statement": "The five printed failure loads average 1308.608 N. The reported mean of 1228.79 N is incompatible with equal weighting of all five specimens even allowing for display rounding.",
+  "source": {
+    "url": "https://doi.org/10.3390/ma15031002",
+    "locator": "Section 3, Table 1, specimens 1-5 and Average values, failure load, thickness and width columns",
+    "version": "Materials 15 (2022), 1002, published 2022-01-27"
+  },
+  "assumptions": [
+    "Use distinct rows of one column with equal weights. One tick is 0.01 N for load or 0.01 mm for dimensions.",
+    "The five-specimen-average record gives loads of 130912, 191930, 96843, 120940 and 113679 ticks and a printed mean of 122879 ticks.",
+    "Each input and the reported mean may independently differ from its printed value by up to half a tick."
+  ],
+  "falsifier": "The discrepancy would disappear if verified Table 1 values gave overlapping intervals for the five-row mean and the reported mean.",
+  "limitations": [
+    "The caller must select the rows and sum the printed values. Using specimens 1 and 5 checks the closest nonempty subset separately.",
+    "An endpoint contact can depend on the tie rule. The test covers display precision only and cannot identify excluded specimens, measurement errors or the cause of the discrepancy."
+  ],
+  "method": {
+    "name": "Compatibility of a rounded arithmetic mean",
+    "description": "Compare the mean of the printed values with the printed mean. Each allows half a tick, so the two intervals intersect when the absolute sum residual is at most n ticks.",
+    "variables": {
+      "s": {"type": "integer", "unit": "tick", "description": "Sum of the selected printed values in ticks"},
+      "n": {"type": "integer", "unit": "1", "description": "Number of selected rows"},
+      "m": {"type": "integer", "unit": "tick", "description": "Reported mean in the same ticks"}
+    },
+    "domain": "n > 0 and s >= 0 and m >= 0",
+    "expression": "abs(s - n * m) <= n",
+    "output": {"type": "boolean", "unit": "1"}
+  },
+  "cases": [
+    {"name": "load-all-five", "kind": "example", "inputs": {"s": 654304, "n": 5, "m": 122879}, "expected": false},
+    {"name": "load-1-and-5", "kind": "example", "inputs": {"s": 244591, "n": 2, "m": 122879}, "expected": false},
+    {"name": "thickness-first-four", "kind": "example", "inputs": {"s": 4421, "n": 4, "m": 1105}, "expected": true},
+    {"name": "width-2-3", "kind": "example", "inputs": {"s": 3262, "n": 2, "m": 1632}, "expected": true},
+    {"name": "overlap", "kind": "positive", "inputs": {"s": 302, "n": 3, "m": 100}, "expected": true},
+    {"name": "one-tick-beyond-contact", "kind": "negative", "inputs": {"s": 296, "n": 3, "m": 100}, "expected": false},
+    {"name": "lower-contact", "kind": "boundary", "inputs": {"s": 297, "n": 3, "m": 100}, "expected": true},
+    {"name": "upper-contact", "kind": "boundary", "inputs": {"s": 303, "n": 3, "m": 100}, "expected": true},
+    {"name": "empty-selection", "kind": "invalid", "inputs": {"s": 0, "n": 0, "m": 100}}
+  ],
+  "mutations": [
+    {"name": "round-mean-only", "expression": "2 * abs(s - n * m) <= n"},
+    {"name": "drop-lower-bound", "expression": "s - n * m <= n"},
+    {"name": "exclude-ties", "expression": "abs(s - n * m) < n"}
+  ],
+  "formal": {
+    "goal": "Determine whether abs(s - n * m) <= n is necessary and sufficient for the possible equal-weight means to intersect the rounding interval of the reported mean.",
+    "assumptions": [
+      "The row count n is a positive integer. The printed values sum to s ticks and the printed mean is m ticks, with s and m nonnegative integers.",
+      "The underlying values vary independently in closed half-tick intervals. The underlying mean uses the same rows."
+    ]
+  }
+}

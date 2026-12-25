@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "statement": "For the eight sampled rows of Table A2, reading the two MHz columns as bandwidth then centre frequency reproduces all eight printed ratios with both edges in band. The printed order passes both checks only for pulse 1804.",
+  "source": {
+    "url": "https://doi.org/10.3390/universe12070209",
+    "locator": "Section 3.1, Eqs. (7)-(9), Appendix A, Table A1 and Table A2, pulses 19, 1804, 26265, 4777, 5483, 552, 13863 and 14956",
+    "version": "Universe 12 (2026), 209, publisher HTML dated 2026-07-11"
+  },
+  "assumptions": [
+    "The printed order is centre frequency c then bandwidth b. Swapping the two leaves the reported ratio r unchanged.",
+    "Use the printed MHz values as candidate values. The ratio is rounded to the nearest 0.01 with both ties allowed.",
+    "The 5% and 95% energy frequencies must lie in the nominal 704 to 4032 MHz receiver band, including its endpoints."
+  ],
+  "falsifier": "A sampled row that fails after swapping, or a different set of passing rows under the printed headings, would contradict this comparison.",
+  "limitations": [
+    "The examples use the eight transcriptions in crab-pulses-swapped-columns, without checking all 372 rows or the PDF.",
+    "A failed check at the printed values alone need not exclude all unrounded values. In-band edges are necessary but cannot establish the original labels or recover the spectra."
+  ],
+  "method": {
+    "name": "Fractional bandwidth and band edges",
+    "description": "Check b/c against the two-decimal ratio and reconstruct the lower and upper edges from the centre and half the bandwidth.",
+    "variables": {
+      "c": {"type": "rational", "unit": "MHz", "description": "Candidate centre frequency"},
+      "b": {"type": "rational", "unit": "MHz", "description": "Candidate bandwidth"},
+      "r": {"type": "rational", "unit": "1", "description": "Printed bandwidth to centre frequency ratio"},
+      "low": {"type": "rational", "unit": "MHz", "description": "Lower receiver limit"},
+      "high": {"type": "rational", "unit": "MHz", "description": "Upper receiver limit"}
+    },
+    "domain": "c > 0 and b > 0 and r >= 0 and 0 <= low < high",
+    "expression": "abs(b / c - r) <= 1 / 200 and low <= c - b / 2 and c + b / 2 <= high",
+    "output": {"type": "boolean", "unit": "1"}
+  },
+  "cases": [
+    {"name": "mp-asc-19-printed", "kind": "example", "inputs": {"c": "1003.30", "b": "1406.71", "r": "0.71", "low": 704, "high": 4032}, "expected": false},
+    {"name": "mp-asc-19-swapped", "kind": "example", "inputs": {"c": "1406.71", "b": "1003.30", "r": "0.71", "low": 704, "high": 4032}, "expected": true},
+    {"name": "mp-asc-1804-printed", "kind": "example", "inputs": {"c": "1827.55", "b": "1825.84", "r": "1.00", "low": 704, "high": 4032}, "expected": true},
+    {"name": "mp-asc-1804-swapped", "kind": "example", "inputs": {"c": "1825.84", "b": "1827.55", "r": "1.00", "low": 704, "high": 4032}, "expected": true},
+    {"name": "mp-asc-26265-printed", "kind": "example", "inputs": {"c": "2877.86", "b": "2338.99", "r": "1.23", "low": 704, "high": 4032}, "expected": false},
+    {"name": "mp-asc-26265-swapped", "kind": "example", "inputs": {"c": "2338.99", "b": "2877.86", "r": "1.23", "low": 704, "high": 4032}, "expected": true},
+    {"name": "mp-broadband-4777-printed", "kind": "example", "inputs": {"c": "2540.76", "b": "2251.46", "r": "1.13", "low": 704, "high": 4032}, "expected": false},
+    {"name": "mp-broadband-4777-swapped", "kind": "example", "inputs": {"c": "2251.46", "b": "2540.76", "r": "1.13", "low": 704, "high": 4032}, "expected": true},
+    {"name": "mp-broadband-5483-printed", "kind": "example", "inputs": {"c": "2193.66", "b": "2084.91", "r": "1.05", "low": 704, "high": 4032}, "expected": false},
+    {"name": "mp-broadband-5483-swapped", "kind": "example", "inputs": {"c": "2084.91", "b": "2193.66", "r": "1.05", "low": 704, "high": 4032}, "expected": true},
+    {"name": "ip-asc-552-printed", "kind": "example", "inputs": {"c": "1730.52", "b": "1761.32", "r": "0.98", "low": 704, "high": 4032}, "expected": false},
+    {"name": "ip-asc-552-swapped", "kind": "example", "inputs": {"c": "1761.32", "b": "1730.52", "r": "0.98", "low": 704, "high": 4032}, "expected": true},
+    {"name": "ip-asc-13863-printed", "kind": "example", "inputs": {"c": "2753.83", "b": "2304.98", "r": "1.19", "low": 704, "high": 4032}, "expected": false},
+    {"name": "ip-asc-13863-swapped", "kind": "example", "inputs": {"c": "2304.98", "b": "2753.83", "r": "1.19", "low": 704, "high": 4032}, "expected": true},
+    {"name": "ip-broadband-14956-printed", "kind": "example", "inputs": {"c": "2560.77", "b": "2188.45", "r": "1.17", "low": 704, "high": 4032}, "expected": false},
+    {"name": "ip-broadband-14956-swapped", "kind": "example", "inputs": {"c": "2188.45", "b": "2560.77", "r": "1.17", "low": 704, "high": 4032}, "expected": true},
+    {"name": "in-band-match", "kind": "positive", "inputs": {"c": 1500, "b": 900, "r": "0.60", "low": 1000, "high": 2000}, "expected": true},
+    {"name": "ratio-mismatch", "kind": "negative", "inputs": {"c": 1500, "b": 900, "r": "0.61", "low": 1000, "high": 2000}, "expected": false},
+    {"name": "below-band", "kind": "negative", "inputs": {"c": 1400, "b": 840, "r": "0.60", "low": 1000, "high": 2000}, "expected": false},
+    {"name": "above-band", "kind": "negative", "inputs": {"c": 1600, "b": 960, "r": "0.60", "low": 1000, "high": 2000}, "expected": false},
+    {"name": "both-edges", "kind": "boundary", "inputs": {"c": 2000, "b": 2000, "r": "1.00", "low": 1000, "high": 3000}, "expected": true},
+    {"name": "ratio-tie", "kind": "boundary", "inputs": {"c": 2000, "b": 1010, "r": "0.50", "low": 1000, "high": 3000}, "expected": true},
+    {"name": "zero-centre", "kind": "invalid", "inputs": {"c": 0, "b": 900, "r": "0.60", "low": 1000, "high": 2000}},
+    {"name": "reversed-limits", "kind": "invalid", "inputs": {"c": 1500, "b": 900, "r": "0.60", "low": 2000, "high": 1000}}
+  ],
+  "mutations": [
+    {"name": "ignore-band", "expression": "abs(b / c - r) <= 1 / 200"},
+    {"name": "ignore-ratio", "expression": "low <= c - b / 2 and c + b / 2 <= high"},
+    {"name": "invert-ratio", "expression": "abs(c / b - r) <= 1 / 200 and low <= c - b / 2 and c + b / 2 <= high"}
+  ],
+  "formal": {
+    "goal": "Determine which column orders admit a simultaneous ratio and band-edge witness for each sampled row when all three printed quantities may vary within their rounding intervals.",
+    "assumptions": [
+      "The positive centre frequency and bandwidth each allow a closed half-step of 0.005 MHz. The ratio allows a closed half-step of 0.005.",
+      "The same underlying c and b must satisfy both constraints with exact receiver limits."
+    ]
+  }
+}

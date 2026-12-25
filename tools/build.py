@@ -3,6 +3,7 @@
 每个页面有英文和中文两个版本：X.md 为英文，X.zh.md 为中文。标题和正文有翻译时显示翻译，没有时显示原文。
 """
 import json, os, re, shutil, sys
+import methods
 from urllib.parse import quote
 from lib import ROOT, CONFIG, FENCE, IMAGES, LANGS, UNVERIFIED, attached, code_blocks, hidden_file, language, problems, size_text, tr, use, word, world
 
@@ -169,7 +170,41 @@ def original(x):
     return [note + (tr("原标题：", " Original title: ") + safe(x.title) if x.name() != x.title else ""), ""]
 
 
-def entry_page(w, x):
+def claim_links(w, x, here, index):
+    """列出命题、方法和复用关系。生成网页时不计算任何公式。"""
+    out = []
+    if x.id == x.problem:
+        defs = [d for d in index.values() if d["problem"] == x.id and (d["method"] or {}).get("name")]
+        if defs:
+            out += [tr("## 可复用的计算方法", "## Reusable methods"), ""]
+            for item in defs:
+                out.append(f"- {safe(item['method']['name'])} · " + link(w.entries[item["id"]], here))
+            out.append("")
+    item = index.get(x.id)
+    if not item:
+        return out
+    path = os.path.relpath(item["path"], os.path.dirname(here)).replace(os.sep, "/")
+    label = tr("配套示例", "Worked example") if item["example"] else tr("命题附件", "Claim file")
+    guide = local("docs/replay.md")
+    out += [tr("## 科学命题", "## Scientific claim"), "", safe(item["statement"], 500), "",
+            f"[{label}]({path}) · " + tr(f"[复算指南]({URL}/blob/main/{guide})",
+                                      f"[Replay guide]({URL}/blob/main/{guide})"), ""]
+    if item["cases"]:
+        out += [tr(f"用例 {item['cases']} 个，错误注入 {item['mutations']} 项。仅检查给定用例，不改变验证状态。",
+                   f"{item['cases']} cases and {item['mutations']} mutations. Replay checks only these cases and does not change verification status."),
+                "", f"`python3 tools/hub.py replay {x.id}`", ""]
+    if item["formal_goal"]:
+        out += [tr("待证明的命题", "Proposed proof goal") + " · " + safe(item["formal_goal"], 500), ""]
+    ref = (item["method"] or {}).get("ref")
+    if ref:
+        out += [tr("计算方法来自", "Method from") + " " + link(w.entries[ref], here), ""]
+    if item["reused_by"]:
+        out += [tr("复用此方法的记录", "Records reusing this method"), "",
+                *["- " + link(w.entries[r], here) for r in item["reused_by"]], ""]
+    return out
+
+
+def entry_page(w, x, index=None, unavailable=()):
     here = page(x)
     top = x.id == x.problem
     out = [NOTE + f"# {safe(x.name(), 240)}", "", switch("README.md" if top else f"{x.id}.md"), ""]
@@ -200,6 +235,11 @@ def entry_page(w, x):
         text = clean(text).replace("](../", "](" if top else "](../")
         out += [f"## {safe(word(name))}", "", text, ""]
     out += attachments(x)
+    if index:
+        out += claim_links(w, x, here, index)
+    if x.id in unavailable:
+        out += [tr("> 命题文件或引用的方法已不可用，请核对附件及原方法版本。",
+                   "> The claim or its method is unavailable. Check the attachment and the original method version."), ""]
     uses = [w.entries[u] for u in x.list("uses") if u in w.entries]
     if uses:
         out += [tr("## 引用的记录", "## Cited records"), "", *[f"- {link(u, here)}" for u in uses], ""]
@@ -295,10 +335,11 @@ def front(w):
 
 def build():
     w = world()
+    index, unavailable = methods.catalog(w)
     out, before = {}, tr(*LANGS)
     for lang in LANGS:
         use(lang)
-        out.update(entry_page(w, x) for x in w.entries.values())
+        out.update(entry_page(w, x, index, unavailable) for x in w.entries.values())
         out.update([*people_pages(w), front(w)])
     use(before)
     out["state.json"] = json.dumps([dict(id=x.id, problem=x.problem, title=x.title, titles={} if x.hidden else {k: v[0] for k, v in x.other.items()}, by=x.get("by"), ai=x.get("ai"), decided=x.get("decided"), at=x.at, up=x.get("from") or None, uses=x.list("uses"), about=x.get("about") or None, result=x.get("result") or None,

@@ -1,5 +1,5 @@
-# 有人在网页上填了表时运行。表里的字只由程序当文字读，不放进任何命令里。
-name: 收表
+# 处理通过表单提交的研究记录。表单内容只作为文字读取，不会用于命令。
+name: 网页提交
 
 on:
   issues:
@@ -13,7 +13,7 @@ concurrency:
 
 jobs:
   take:
-    if: ${{ github.event.issue.user.type == 'User' && github.event.issue.state == 'open' && contains(github.event.issue.body, '### 你看的是哪一条') }}
+    if: ${{ github.event.issue.user.type == 'User' && github.event.issue.state == 'open' && contains(github.event.issue.body, '### 相关记录编号') }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -25,7 +25,7 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-      - name: 检查，通过就收下
+      - name: 检查并发布
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}

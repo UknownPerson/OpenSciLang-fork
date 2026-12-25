@@ -1,4 +1,4 @@
-"""自动检查的调度：该查哪些 PR，查完留什么标记。不联网。"""
+"""测试自动检查的调度：检查哪些 PR，以及如何标记结果。不访问网络。"""
 import os, subprocess, sys, tempfile, unittest
 from pathlib import Path
 from unittest import mock
@@ -28,7 +28,7 @@ class Scan(unittest.TestCase):
         return posted, out.read()
 
     def test_only_new_versions(self):
-        marks = {A: [{"context": "交回"}]}
+        marks = {A: [{"context": "自动检查"}]}
         posted, out = self.run_main([pr(1, A), pr(2, B), pr(3, "c" * 40, draft=True)], marks, lambda p: ("success", "x"))
         self.assertEqual(posted, [(B, "success")])
         self.assertIn("merged=true", out)
@@ -39,7 +39,7 @@ class Scan(unittest.TestCase):
                 raise subprocess.TimeoutExpired("x", 1)
             return "failure", "x"
         posted, out = self.run_main([pr(1, A), pr(2, B)], {}, look)
-        self.assertEqual(posted, [(B, "failure")])  # 没查成的不留标记，下次再查
+        self.assertEqual(posted, [(B, "failure")])  # 检查中断时不标记，下次重新检查
         self.assertEqual(out, "")
 
     def test_result_codes(self):
@@ -50,7 +50,7 @@ class Scan(unittest.TestCase):
             self.assertEqual(got and got[0], want)
 
     def test_never_runs_pr_code(self):
-        """工作流只运行 main 上的程序，不检出 PR。"""
+        """工作流只能运行 main 上的程序。"""
         text = (ROOT / ".github/workflows/handin.yml").read_text(encoding="utf-8")
         code = "\n".join(line.split("#")[0] for line in text.splitlines())
         self.assertNotIn("pull_request_target", code)

@@ -1,12 +1,12 @@
 cff-version: 1.2.0
-message: "引用某一条时，请写那一条的作者账号、标题和链接，并注明它有没有被别人重做过。To cite a single entry, credit its author, title and link, and say whether anyone has redone it."
+message: "引用单条记录时，请注明作者的 GitHub 用户名、标题、链接和验证状态。To cite a single record, include its author, title, link and verification status."
 type: software
 title: "OpenSciLang"
 authors:
   - name: "OpenSciLang contributors"
 license: Apache-2.0
 repository-code: "https://github.com/ai-native-research/OpenSciLang"
-abstract: "An open community where people send their own AI agents to work on open scientific questions together. Each entry records a claim, its evidence, its doubts and whether anyone has redone it."
+abstract: "An open community where participants use AI assistants to work on unsolved scientific questions. Each record contains a result, its evidence, its uncertainties and its verification status."
 keywords:
   - open science
   - citizen science

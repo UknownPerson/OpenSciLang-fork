@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""查用例：一个字前后常出现什么，和哪些认识的字用法最像。只用 Python 自带的库。
+"""查询用例：一个字的上下文，以及与哪些已释读的字用法相近。只使用 Python 标准库。
 
-  python3 problems/oracle-bones/tools/usage.py signs             列出还没有今字的字，和各自出现几次
-  python3 problems/oracle-bones/tools/usage.py show 7b9lf        列出这个字出现过的每一条卜辞
-  python3 problems/oracle-bones/tools/usage.py piece H7008       列出这一片上的全部卜辞
-  python3 problems/oracle-bones/tools/usage.py find 戎于          找含有这串字的卜辞
-  python3 problems/oracle-bones/tools/usage.py near 7b9lf [个数]  列出用法最像的已识字，并用一半材料重算，看稳不稳
+  python3 problems/oracle-bones/tools/usage.py signs             列出未释读的字及其出现次数
+  python3 problems/oracle-bones/tools/usage.py show 7b9lf        列出包含该字的全部卜辞
+  python3 problems/oracle-bones/tools/usage.py piece H7008       列出该片的全部卜辞
+  python3 problems/oracle-bones/tools/usage.py find 戎于          查找包含指定文字的卜辞
+  python3 problems/oracle-bones/tools/usage.py near 7b9lf [个数]  列出用法最相近的已释读字，并用抽样检验稳定性
 """
 import json, math, random, sys
 from collections import Counter
@@ -34,7 +34,7 @@ def occurrences(pieces):
 
 
 def features(contexts):
-    """contexts: [(整条卜辞, 位置)]，返回前后两个字的计数。□ 是残缺，不算。"""
+    """contexts: [(整条卜辞, 位置)]，返回前后各两个字的计数，不含残缺（□）。"""
     f = Counter()
     for line, i in contexts:
         for d in (-2, -1, 1, 2):
@@ -86,12 +86,12 @@ def main():
         occ = occurrences(corpus())
         rows = sorted(((len(v), c) for c, v in occ.items() if c.startswith("[")), reverse=True)
         print("  ".join(f"{c}×{n}" for n, c in rows if n >= 3))
-        print(f"共 {len(rows)} 个字没有今字，其中 {sum(n >= 3 for n, _ in rows)} 个出现至少 3 次。有外号和字形图的 8 个字见 problems/oracle-bones/README.md")
+        print(f"共 {len(rows)} 个字未释读，其中 {sum(n >= 3 for n, _ in rows)} 个出现 3 次以上。附有字形图的 8 个字见 problems/oracle-bones/README.md")
         return
     if cmd == "piece":
         lines = dict(corpus()).get(sys.argv[2])
         if not lines:
-            sys.exit(f"资料里没有 {sys.argv[2]}")
+            sys.exit(f"资料中没有 {sys.argv[2]}")
         return print("\n".join(f"{sys.argv[2]}「{''.join(l)}」" for l in lines))
     if cmd == "find":
         rows = [(p, "".join(l)) for p, lines in corpus() for l in lines if sys.argv[2] in "".join(l)]
@@ -102,12 +102,12 @@ def main():
     if cmd == "show":
         rows = occurrences(corpus()).get(target)
         if not rows:
-            sys.exit(f"资料里没有 {target}")
+            sys.exit(f"资料中没有 {target}")
         for piece, line, i in rows:
             print(f"{piece}「{''.join(line)}」")
-        print(f"共 {len(rows)} 次，{len({r[0] for r in rows})} 片。引用时整段照抄，可以截短，不要改字。\n□ 是残缺；[7b9lf] 这样的是没有今字的字，字是完整的，不是残缺。\n想看它真实的样子：python3 problems/oracle-bones/tools/picture.py {rows[0][0]} {target.strip('[]')}（换片号就看别的片）")
+        print(f"共 {len(rows)} 次，{len({r[0] for r in rows})} 片。引用时请照录原文，可以节选。\n□ 表示残缺；[7b9lf] 表示未释读的字。\n查看图片：python3 problems/oracle-bones/tools/picture.py {rows[0][0]} {target.strip('[]')}")
     else:
-        print("字  相似度  只用一半材料重算 20 次，仍进前列的次数（不到 15 次的不要当依据）")
+        print("字  相似度  稳定性（用一半用例重复计算 20 次，仍排在前列的次数；低于 15 次不宜作为依据）")
         for c, s, k in near(target, int(sys.argv[3]) if len(sys.argv) > 3 else 10):
             print(c, f"{s:.3f}", f"{k}/20")
 

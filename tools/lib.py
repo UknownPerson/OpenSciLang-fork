@@ -1,7 +1,7 @@
-"""读条目，算出上下级、谁用到谁、有没有被别人重做过。只用 Python 自带的库。
+"""读取研究记录，计算记录之间的关系和验证状态。只使用 Python 标准库。
 
-社区里只有一种东西：条目，每条一个文件 problems/题目/entries/编号.md。
-条目之间只有三种关系：from（往下分）、uses（用到）、about + result（回应）。
+每条记录是一个文件：problems/课题/entries/编号.md。
+记录之间有三种关系：from（后续研究）、uses（引用）、about + result（验证）。
 """
 import json, re
 from collections import OrderedDict
@@ -9,29 +9,32 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((ROOT / "community.json").read_text(encoding="utf-8"))
-RESULTS = {"holds": "对得上", "fails": "对不上", "partly": "部分对得上", "replaces": "改为这条"}
-DECIDED = {"human": "人定的方向", "ai": "AI 定的方向"}
+RESULTS = {"holds": "结果一致", "fails": "结果不一致", "partly": "部分一致", "replaces": "更新版本"}
+DECIDED = {"human", "ai"}
+UNVERIFIED = "未经他人验证"
+# 小节的旧名称，读取时统一换成现在的名称
+RENAMED = {"做了什么": "研究过程", "没把握的地方": "不确定之处", "缺口": "待解决", "约定": "研究要求", "不沿用什么": "排除的记录"}
 ENTRY_PATH = re.compile(r"problems/([a-z0-9-]+)/entries/([a-z0-9][a-z0-9-]{1,90})\.md")
 STAMPED = re.compile(r"(\d{8}-\d{6})-([a-z0-9-]+?)-[0-9a-f]{4}")
 
 
 def parse(text):
-    """开头两行 --- 之间是“名字: 值”，方括号是列表；后面是正文。"""
+    """两行 --- 之间是“字段: 值”，方括号表示列表；其后是正文。"""
     m = re.match(r"---\r?\n(.*?)\r?\n---\r?\n(.*)", text, re.S)
     if not m:
-        raise ValueError("开头要有两行 --- 夹着的信息")
+        raise ValueError("文件开头缺少由两行 --- 包围的字段")
     head = OrderedDict()
     for line in m[1].splitlines():
         line = re.sub(r"(^|\s)#.*$", "", line).rstrip()
         if not line.strip():
             continue
         if ":" not in line:
-            raise ValueError(f"这一行看不懂：{line}")
+            raise ValueError(f"无法识别这一行：{line}")
         k, v = line.split(":", 1)
         v = v.strip()
         if v.startswith("["):
             if not v.endswith("]"):
-                raise ValueError(f"{k.strip()} 的方括号没有合上")
+                raise ValueError(f"{k.strip()} 的方括号没有闭合")
             v = [x.strip().strip("\"'") for x in v[1:-1].split(",") if x.strip()]
         head[k.strip()] = v
     body = re.sub(r"<!--.*?-->", "", m[2], flags=re.S).replace("\r\n", "\n").strip()
@@ -39,7 +42,7 @@ def parse(text):
     parts = OrderedDict()
     for sec in re.split(r"^## +", body, flags=re.M)[1:]:
         name, _, rest = sec.partition("\n")
-        parts[name.strip()] = rest.strip()
+        parts[RENAMED.get(name.strip(), name.strip())] = rest.strip()
     return head, (t[1].strip() if t else ""), parts
 
 
@@ -49,11 +52,11 @@ class Entry:
         self.path, self.problem, self.id = path, m[1], m[2]
         self.head, self.title, self.parts = parse(text)
         s = STAMPED.fullmatch(self.id)
-        self.login = s[2] if s else ""  # 编号里带的账号；自己起名的编号没有
+        self.login = s[2] if s else ""  # 编号中包含的账号；自定义编号没有
         self.at = s[1] if s else self.get("at")
 
     def get(self, k, default=""):
-        """单个值。写成列表也只当文字，免得别处出错。"""
+        """返回单个值，列表会转成文字。"""
         v = self.head.get(k, default)
         return ",".join(v) if isinstance(v, list) else v
 
@@ -63,16 +66,16 @@ class Entry:
 
     @property
     def claim(self):
-        """有依据的是说法；没有依据、只写了缺口的是问题。"""
+        """有依据的是研究结果，没有依据的是问题。"""
         return bool(self.parts.get("依据"))
 
     @property
     def gap(self):
-        return self.parts.get("缺口", "")
+        return self.parts.get("待解决", "")
 
 
 class World:
-    """全部条目。编号在整个社区里不重复，所以可以跨题目引用。"""
+    """全部记录。编号在整个项目中唯一，因此可以跨课题引用。"""
 
     def __init__(self, files):
         self.entries, self.bad, self.twice = {}, {}, []
@@ -96,9 +99,9 @@ class World:
             for u in self.deps(e.id):
                 self.users.setdefault(u, []).append(e)
 
-    # ---- 往下分：像类一样继承 ----
+    # ---- 后续研究 ----
     def chain(self, xid):
-        """从最上面到自己。"""
+        """从课题到这条记录的路径。"""
         out = []
         while xid in self.entries and xid not in out:
             out.append(xid)
@@ -109,7 +112,7 @@ class World:
         return self.kids.get(xid, [])
 
     def under(self, xid):
-        """自己和下面的全部。"""
+        """这条记录和它的全部后续记录。"""
         out, todo = [], [xid]
         while todo:
             x = todo.pop()
@@ -122,27 +125,27 @@ class World:
         return {s for u in self.chain(xid) for s in self.entries[u].list("skips")}
 
     def inherited(self, xid):
-        """上面每一层已有的说法，去掉写明不沿用的。"""
+        """上级记录中已有的研究结果，不含声明排除的。"""
         chain, skip = self.chain(xid), self.skipped(xid)
         got = [self.entries[u] for u in chain[:-1] if self.entries[u].claim]
         got += [k for u in chain[:-1] for k in self.children(u) if k.claim and k.id not in chain]
         return [e for e in got if e.id not in skip]
 
     def rules(self, xid):
-        """从上到下每一层的约定，都要照着做。"""
-        return [(u, self.entries[u].parts["约定"]) for u in self.chain(xid) if self.entries[u].parts.get("约定")]
+        """各级记录的研究要求。"""
+        return [(u, self.entries[u].parts["研究要求"]) for u in self.chain(xid) if self.entries[u].parts.get("研究要求")]
 
     def checks(self, xid):
-        """上面每一层指定的检查程序。"""
+        """各级记录指定的检查程序。"""
         return list(dict.fromkeys((self.entries[u].problem, self.entries[u].get("check")) for u in self.chain(xid) if self.entries[u].get("check")))
 
-    # ---- 回应 ----
+    # ---- 验证 ----
     def may_replace(self, xid, login):
         e = self.entries.get(xid)
         return bool(e) and login.lower() in [x.lower() for x in [e.get("by"), *e.list("handover")]]
 
     def latest(self, xid):
-        """原作者改过的话，现在算数的是哪一条。"""
+        """返回原作者更新后的最新版本。"""
         seen = set()
         while xid not in seen:
             seen.add(xid)
@@ -153,13 +156,13 @@ class World:
         return xid
 
     def valid_replies(self, xid):
-        """算数的回应：回应本身没有被推翻。自己说自己对得上不算，自己承认不对、补上自己提的问题都算。"""
+        """有效的验证：验证本身没有被推翻。作者验证自己的结果为一致时不计入；作者更正自己的结果、解决自己提出的问题时计入。"""
         e = self.entries.get(xid)
         return [r for r in self.replies.get(xid, []) if r.get("result") in ("holds", "fails", "partly")
                 and (r.get("by").lower() != (e.get("by").lower() if e else "") or r.get("result") != "holds" or e and not e.claim) and not self.broken_at(r.id)]
 
     def broken_at(self, xid):
-        """被对不上的回应动摇的时间；没有就是空。"""
+        """最近一次被验证为不一致的时间，没有则为空。"""
         if xid not in self.entries or not self.entries[xid].claim:
             return ""
         return max([r.at for r in self.valid_replies(xid) if r.get("result") in ("fails", "partly")], default="")
@@ -169,25 +172,25 @@ class World:
         got = {r.get("result") for r in self.valid_replies(xid)}
         if not e.claim:
             if "holds" in got:
-                return "补上了"
-            return "有人在补" if self.children(xid) or got else "没人补"
+                return "已解决"
+            return "研究中" if self.children(xid) or got else "待研究"
         if not got:
-            return "没人重做过"
+            return UNVERIFIED
         if got == {"holds"}:
-            return "重做过，对得上"
-        return "重做过，对不上" if got == {"fails"} else "重做过，说法不一"
+            return "已验证，结果一致"
+        return "已验证，结果不一致" if got == {"fails"} else "已验证，结论有分歧"
 
-    # ---- 用到：出了问题往下传 ----
+    # ---- 引用 ----
     def deps(self, xid):
         e = self.entries.get(xid)
-        # 回应别人的条目，本来就在谈那一条，不算靠它成立
+        # 被验证的记录是讨论对象，不算依据
         return [u for u in e.list("uses") if u != e.get("about")] if e else []
 
     def shaken_at(self, xid, seen=()):
-        """它用到的东西出了问题，而且之后还没有人重看过。"""
+        """引用的记录被验证为不一致，且此后尚未复查时，返回发生的时间。"""
         if xid in seen:
             return ""
-        # 回应的那一条出了问题正是它指出来的，不能反过来动摇它
+        # 这条记录验证的对象不影响它自己
         seen = (*seen, xid, self.entries[xid].get("about") if xid in self.entries else "")
         when = max([t for u in self.deps(xid) if u not in seen for t in (self.broken_at(u), self.shaken_at(u, seen)) if t], default="")
         looked = [r for r in self.replies.get(xid, []) if r.at > when and r.get("result") in ("holds", "fails", "partly") and not self.broken_at(r.id)]
@@ -198,17 +201,17 @@ class World:
         return [u for u in self.deps(xid) if self.broken_at(u) or self.shaken_at(u, seen)]
 
     def unchecked(self, xid):
-        """它靠的说法里（一层层往下找），还没人重做过的有哪些。"""
+        """直接和间接引用的结果中，未经他人验证的有哪些。"""
         out, todo = [], self.deps(xid)
         while todo:
             u = todo.pop(0)
             if u in self.entries and u not in out and u != xid:
                 out.append(u)
                 todo += self.deps(u)
-        return [u for u in out if self.entries[u].claim and self.mark(u) == "没人重做过"]
+        return [u for u in out if self.entries[u].claim and self.mark(u) == UNVERIFIED]
 
     def leaning(self, xid):
-        """直接或间接靠着它的别人的条目，有多少条。"""
+        """直接或间接引用它的其他作者的记录数。"""
         out, todo = set(), [xid]
         while todo:
             for e in self.users.get(todo.pop(), []):
@@ -219,15 +222,20 @@ class World:
 
     def status(self, xid):
         if self.latest(xid) != xid:
-            return "作者有新版"
-        return self.mark(xid) + ("，依据有变" if self.shaken_at(xid) else "")
+            return "已有更新版本"
+        return self.mark(xid) + ("，依据待复查" if self.shaken_at(xid) else "")
+
+    def result(self, e):
+        """验证结论的显示文字。"""
+        old = self.entries.get(e.get("about"))
+        return "解决了该问题" if e.get("result") == "holds" and old and not old.claim else RESULTS.get(e.get("result"), "")
 
     def closed(self, xid, today):
-        """自己或上面哪一层截止了。"""
+        """这条记录或上级记录已过的截止日期。"""
         return next((self.entries[u].get("until") for u in self.chain(xid) if self.entries[u].get("until") and self.entries[u].get("until") < today), "")
 
     def place(self, target, how):
-        """新条目挂在哪里：how 是 from（接着往下）或 about（回应）。返回 (from, uses)。"""
+        """确定新记录的位置：how 为 from（后续研究）或 about（验证）。返回 (from, uses)。"""
         t = self.entries[target]
         if how == "about":
             return (t.id if not t.claim or not t.get("from") else t.get("from")), []

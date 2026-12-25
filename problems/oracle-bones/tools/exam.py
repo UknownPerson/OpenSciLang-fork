@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""考一考“看用法”的办法灵不灵：遮住一个认识的字，看能不能从五组例子里认出是同一个字的那组。
+"""测试根据用法识字的方法：隐去一个已释读的字，从五组用例中选出属于同一个字的一组。
 
-  python3 problems/oracle-bones/tools/exam.py                  考自带的办法
-  python3 problems/oracle-bones/tools/exam.py 你的程序.py       考你自己写的办法
+  python3 problems/oracle-bones/tools/exam.py                  测试内置方法
+  python3 problems/oracle-bones/tools/exam.py 程序.py           测试自定义方法
 
-你的程序从标准输入读题目（JSON 列表），往标准输出写答案（每题一个 0 到 4 的编号，JSON 列表）。
-每题：{"given": [[整条卜辞, 位置], ...], "choices": [五组同样格式的例子]}，要找的字写成 ◎。乱猜约对两成。
+程序从标准输入读取题目（JSON 列表），向标准输出写入答案（JSON 列表，每题为 0 到 4 的编号）。
+每题的格式：{"given": [[整条卜辞, 位置], ...], "choices": [五组同样格式的例子]}，被隐去的字写作 ◎。随机选择的正确率约为 20%。
 """
 import json, random, subprocess, sys
 from usage import corpus, features, similarity, weights
@@ -51,4 +51,4 @@ if __name__ == "__main__":
     else:
         got = [builtin(q) for q in qs]
     right = sum(a == b for a, b in zip(got, ans))
-    print(f"60 题对了 {right} 题（{right / 60:.0%}），乱猜约 20%。这次的考卷编号 {seed}")
+    print(f"60 题中答对 {right} 题（{right / 60:.0%}），随机选择约为 20%。试卷编号：{seed}")

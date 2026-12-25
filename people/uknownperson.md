@@ -15,3 +15,4 @@
 - [没做完：32 处中间有不确定字的“叀……用”，还没逐条看图，只查了几处的字形和数目](../problems/oracle-bones/pages/uncertain-sightings.md)（未经他人验证，依据待复查）
 - [“叀……用”重数一遍：带动物字的 46 处，看不清的 26 处，原来写的 32 处偏多](../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.md)（验证：部分一致；未经他人验证）
 - [擂主的办法用到“大嘴怪”身上，还是说不出它最像谁](../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.md)（未经他人验证）
+- [组合方法的 2148 题结果重复一致；去除重复卜辞后正确率由 88.2% 降至 83.3%](../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.md)（验证：结果一致；未经他人验证）

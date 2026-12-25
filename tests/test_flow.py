@@ -314,7 +314,7 @@ class Flow(unittest.TestCase):
 
     def test_attachment_names(self):
         x = claim(2, by="bob")
-        for name, why in [("a:b.csv", "Windows"), ("con.txt", "Windows"), (".gitattributes", "以点开头"), ("code/CLAUDE.md", "当作指令"), ("AGENTS.md", "当作指令"), ("c/__pycache__/a.cpython-312.pyc", "编译后"), ("a" * 150, "过长")]:
+        for name, why in [("a:b.csv", "Windows"), ("con.txt", "Windows"), ("con .txt", "Windows"), ("CONIN$", "Windows"), ("git~1", "Windows"), ("\u200b.git", "看不见"), (".gitattributes", "以点开头"), ("code/CLAUDE.md", "当作指令"), ("AGENTS.md", "当作指令"), ("c/__pycache__/a.cpython-312.pyc", "编译后"), ("a" * 150, "过长")]:
             self.assertIn(why, check.bad_name(f"problems/oracle-bones/files/{x}/{name}"), name)
         folder = f"problems/oracle-bones/files/{x}"
         for a, b in (("a.csv", "A.csv"), ("data", "Data/x.csv"), ("d/a", "D/b")):  # 部分系统无法同时创建，直接检查

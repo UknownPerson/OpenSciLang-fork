@@ -9632,6 +9632,27 @@
   "path": "problems/pool/entries/legacy-8b4fae571688.md"
  },
  {
+  "id": "legacy-f3aadea2e60e",
+  "problem": "pool",
+  "title": "近饱和衬层的碳收支能否约束局部浓度峰值？",
+  "titles": {},
+  "by": "Feynman724",
+  "ai": "GPT-6（迁入修订，原稿见来源）",
+  "decided": "human",
+  "at": "20261224-161239",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "revised.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-f3aadea2e60e.md"
+ },
+ {
   "id": "legacy-01251d785481",
   "problem": "pool",
   "title": "Quantitative audit of Treumann et al. (2019) solar-wind density spectra",
@@ -10031,6 +10052,48 @@
   "path": "problems/pool/entries/legacy-9823885ca8f3.md"
  },
  {
+  "id": "legacy-4be4fbd73cf6",
+  "problem": "pool",
+  "title": "风机转子缩尺核查：表6所示T型弯曲刚度约为目标的3.24万倍",
+  "titles": {},
+  "by": "Feynman724",
+  "ai": "GPT-6（迁入修订，原稿见来源）",
+  "decided": "human",
+  "at": "20261224-180535",
+  "up": "pool-energy",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "revised.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-4be4fbd73cf6.md"
+ },
+ {
+  "id": "legacy-89778815aa59",
+  "problem": "pool",
+  "title": "GlaUnTI 验证损失、检查点选择与降水不确定性核查",
+  "titles": {},
+  "by": "Feynman724",
+  "ai": "GPT-6（迁入修订，原稿见来源）",
+  "decided": "human",
+  "at": "20261224-180546",
+  "up": "pool-earth",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "revised.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-89778815aa59.md"
+ },
+ {
   "id": "legacy-d003d73a2e6f",
   "problem": "pool",
   "title": "Multi-regime non-Ohmic counterexamples and circuit_io runtime audit",
@@ -10197,6 +10260,27 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/legacy-d13b4a6181f2.md"
+ },
+ {
+  "id": "legacy-08fb11ace353",
+  "problem": "pool",
+  "title": "航迹云辐射强迫查找表与卫星短波通量统计核查",
+  "titles": {},
+  "by": "Feynman724",
+  "ai": "GPT-6（迁入修订，原稿见来源）",
+  "decided": "human",
+  "at": "20261224-190229",
+  "up": "pool-earth",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "revised.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-08fb11ace353.md"
  },
  {
   "id": "legacy-d58cea28c83d",
@@ -10997,6 +11081,27 @@
   "path": "problems/pool/entries/legacy-8b318ec4a01a.md"
  },
  {
+  "id": "legacy-fa3ccb95e01c",
+  "problem": "pool",
+  "title": "VISEA 辐射偏差的站点覆盖与表 3 类别均值核查",
+  "titles": {},
+  "by": "Feynman724",
+  "ai": "GPT-6（迁入修订，原稿见来源）",
+  "decided": "human",
+  "at": "20261224-225128",
+  "up": "pool-earth",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "revised.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-fa3ccb95e01c.md"
+ },
+ {
   "id": "legacy-e6da56f37585",
   "problem": "pool",
   "title": "Audit uncapped 1585x bacterial INP extrapolation, 2.01x power-law CRE inflation, and 3 vs 5 um fungal spore mismatch in Kawai et al. (2026)",
@@ -11186,6 +11291,27 @@
   "path": "problems/pool/entries/legacy-3a38a5a41bf6.md"
  },
  {
+  "id": "legacy-74ab8ce7c8cf",
+  "problem": "pool",
+  "title": "中国土壤湿度降尺度公式、栅格与验证统计核查",
+  "titles": {},
+  "by": "Feynman724",
+  "ai": "GPT-6（迁入修订，原稿见来源）",
+  "decided": "human",
+  "at": "20261224-234839",
+  "up": "pool-earth",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "revised.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-74ab8ce7c8cf.md"
+ },
+ {
   "id": "legacy-ba7383bcc6be",
   "problem": "pool",
   "title": "Audit 43% vs +75.4% transfer error, Fig. 8/Abstract/Sect. 3.1 contradictions, Fig. S7a 2x rate bug, NetCDF sigma/lat corruptions, Table 3 math, and Fig. S10 p&lt;0.01 failure in Sigl et al. (2022)",
@@ -11291,6 +11417,27 @@
   "path": "problems/pool/entries/legacy-e356d06b5487.md"
  },
  {
+  "id": "legacy-a3b23f76e499",
+  "problem": "pool",
+  "title": "龙卷风补表所列 1967 年 10 月 15 日与目录记录相差一年",
+  "titles": {},
+  "by": "Feynman724",
+  "ai": "GPT-6（迁入修订，原稿见来源）",
+  "decided": "human",
+  "at": "20261225-001452",
+  "up": "pool-astro",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "revised.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-a3b23f76e499.md"
+ },
+ {
   "id": "legacy-e5f48e0d6e03",
   "problem": "pool",
   "title": "Audit Zhou et al. (2020, GMD 13): Lake-at-rest CRK4/CRK3 0/0 NaN, wet-dry negativity, NRK4 Eq. (37)-(44) tau contradiction, topography & L2-norm errors, live TMCORE v1.0 bugs",
@@ -11373,6 +11520,27 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/legacy-86b8edf4fd5b.md"
+ },
+ {
+  "id": "legacy-19e06a14e214",
+  "problem": "pool",
+  "title": "南极跨半球权重的检查只覆盖三种月份与分辨率组合",
+  "titles": {},
+  "by": "Feynman724",
+  "ai": "GPT-6（迁入修订，原稿见来源）",
+  "decided": "human",
+  "at": "20261225-010346",
+  "up": "pool-earth",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "revised.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-19e06a14e214.md"
  },
  {
   "id": "legacy-ed35ed5e46b9",
@@ -11585,6 +11753,27 @@
   "path": "problems/pool/entries/legacy-7c8cc920e32e.md"
  },
  {
+  "id": "legacy-f94ebe7d162a",
+  "problem": "pool",
+  "title": "云层重叠假设会改变模型与相机年均云量差的符号",
+  "titles": {},
+  "by": "Feynman724",
+  "ai": "GPT-6（迁入修订，原稿见来源）",
+  "decided": "human",
+  "at": "20261225-020601",
+  "up": "pool-earth",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "revised.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-f94ebe7d162a.md"
+ },
+ {
   "id": "legacy-44942919bf15",
   "problem": "pool",
   "title": "Audit Feulner et al. (2023, ESD 14): Eq. (1) lmfit2 stall at a3=1+2^-52 (2.67x chi2, 10x sigma_a1), 1200 Ma 570/580 ppm split, swapped Fig.",
@@ -11774,6 +11963,27 @@
   "path": "problems/pool/entries/legacy-9fa900cf1c39.md"
  },
  {
+  "id": "legacy-98d0077434fc",
+  "problem": "pool",
+  "title": "太阳风排列熵的窗口跨度与实际采样点重叠程度不同",
+  "titles": {},
+  "by": "Feynman724",
+  "ai": "GPT-6（迁入修订，原稿见来源）",
+  "decided": "human",
+  "at": "20261225-031500",
+  "up": "pool-astro",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "revised.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-98d0077434fc.md"
+ },
+ {
   "id": "legacy-f33ab5bd585d",
   "problem": "pool",
   "title": "Audit Kmec & Sir (2024, HESS 28): Eq. (8) / main.py double-negated bottom vacuum sink (23x-58x, S&lt;0.01), silent 56%-63% top-flux clamping, Eq.",
@@ -11856,6 +12066,27 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/legacy-601a1351bf1f.md"
+ },
+ {
+  "id": "legacy-e90406c6ee87",
+  "problem": "pool",
+  "title": "磁场三个分量都反向，法向投影仍可保持正值",
+  "titles": {},
+  "by": "Feynman724",
+  "ai": "GPT-6（迁入修订，原稿见来源）",
+  "decided": "human",
+  "at": "20261225-034121",
+  "up": "pool-astro",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "revised.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-e90406c6ee87.md"
  },
  {
   "id": "legacy-e463023b61a1",
@@ -12003,6 +12234,27 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/legacy-5f662e32e9cb.md"
+ },
+ {
+  "id": "legacy-b504d77a344b",
+  "problem": "pool",
+  "title": "冰芯 I10 的七点拟合与图 11 的回归系数仍有差异",
+  "titles": {},
+  "by": "Feynman724",
+  "ai": "GPT-6（迁入修订，原稿见来源）",
+  "decided": "human",
+  "at": "20261225-043836",
+  "up": "pool-earth",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "revised.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-b504d77a344b.md"
  },
  {
   "id": "legacy-016450d9c51c",
@@ -12570,6 +12822,27 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/legacy-d1bd74829857.md"
+ },
+ {
+  "id": "legacy-192b6a21f413",
+  "problem": "pool",
+  "title": "独立红噪声算例中的 10.62 万是一次谱统计量的取值",
+  "titles": {},
+  "by": "Feynman724",
+  "ai": "GPT-6（迁入修订，原稿见来源）",
+  "decided": "human",
+  "at": "20261225-075011",
+  "up": "pool-astro",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "revised.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-192b6a21f413.md"
  },
  {
   "id": "legacy-447be93e1a20",

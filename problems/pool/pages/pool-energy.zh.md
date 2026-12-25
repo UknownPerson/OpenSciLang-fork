@@ -48,6 +48,7 @@
 | [Numerical Modelling of a Floating Wind Turbine Semi-Submersible Platform](https://doi.org/10.3390/app112311270) | [浮式平台实验中，末次升沉峰比前一次高约五个像素](legacy-36c413df6958.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Numerical Simulation of 30% Efficient Lead-Free Perovskite CsSnGeI3-Based Solar Cells](https://doi.org/10.3390/ma15093229) | [按 100 mW/cm² 辐照度和所报电压、填充因子，两种电流密度即使计入舍入也算不出 30.98% 效率](legacy-cb9962fcd82e.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Offshore wind profile characteristics and their impact on floating wind turbine power production](https://doi.org/10.5194/wes-11-3745-2026) | [audit(turbine-197a4dffb103): lidar induction sign inversion, Eq. (4) reversal, pre-tilt & FOWT confounding](legacy-101ef731f430.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [On the scaling of wind turbine rotors](https://doi.org/10.5194/wes-6-601-2021) | [风机转子缩尺核查：表6所示T型弯曲刚度约为目标的3.24万倍](legacy-4be4fbd73cf6.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Optimization Criteria and Efficiency of a Thermoelectric Generator](https://doi.org/10.3390/e24121812) | [在热接触理想的假设下，热电发电器模型草案给出热端、冷端和电负载之间的精确能量平衡关系](legacy-cdcfbd5f3c12.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Organic Inorganic Hybrid Perovskite Solar Cells](https://doi.org/10.3390/cryst11101171) | [光伏对照论文四组效率中两组与假定辐照度下的复算相符](legacy-61ac00803816.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
 | [Photovoltaic Power Output Prediction Based on TabNet for Regional Distributed Photovoltaic Stations Group](https://doi.org/10.3390/en16155649) | [两条光伏预测的归一化功率平均绝对误差相同，日电量误差却可分别为零和 −20%](legacy-e42340a01de6.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |

@@ -46,10 +46,12 @@
 | [Menura : a code for simulating the interaction between a turbulent solar wind and solar system bodies](https://doi.org/10.5194/angeo-40-281-2022) | [Menura (Behar et al. 2022) Ohm/Faraday/CAM/spectra equations & Zenodo v1.0 code](legacy-e7fca8ea86d5.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Multimessenger Exoplanets: Combining Infrared Excess and Astrometry with Gravitational-wave Detections of Double White …](https://doi.org/10.3847/1538-4357/aea07d) | [假定双白矮星距离为 150 秒差距并固定引力波频率，其中一颗星的质量增大 5% 时，模型的行星探测质量下限约降 2.4%](legacy-c4569d21f24b.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Noise and solar-wind/magnetosphere coupling studies: Data](https://doi.org/10.3389/fspas.2022.990789) | [在 721 个完整小时中，先平均横向磁场再算 sin(θ/2)，均值只差 0.00275，因子不超过 0.10 的小时数却从 7 增至 25](legacy-51d2522b4256.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [Occurrence of tornado outbreaks influenced by solar wind–magnetosphere–ionosphere–atmosphere coupling](https://doi.org/10.5194/asr-22-19-2025) | [龙卷风补表所列 1967 年 10 月 15 日与目录记录相差一年](legacy-a3b23f76e499.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [On the ion-inertial-range density-power spectra in solar wind turbulence](https://doi.org/10.5194/angeo-37-183-2019) | [Quantitative audit of Treumann et al. (2019) solar-wind density spectra](legacy-01251d785481.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [One-Dimensional Convolutional Neural Networks for Detecting Transiting Exoplanets](https://doi.org/10.3390/axioms12040348) | [把表列恒星半径换成式（9）的估值，中心凌星时长从 2.649 小时变为 6.743 小时](legacy-99e16f9ce75f.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 |  | [图 9 的 TSS 为 0.980434](legacy-9e2e0258ddaf.zh.md) | 复核 | 未经他人验证 | Monkeypox966 |
 | [PSR J1947−1120: A New Huntsman Millisecond Pulsar Binary](https://doi.org/10.3847/1538-4357/ada897) | [PSR J1947−1120 的光度是否都按 5.4 kpc 距离换算](legacy-c2b674968557.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [Permutation entropy and complexity analysis of large-scale solar wind structures and streams](https://doi.org/10.5194/angeo-42-163-2024) | [太阳风排列熵的窗口跨度与实际采样点重叠程度不同](legacy-98d0077434fc.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Polarized Multiwavelength Emission from Pulsar Wind—Accretion Disk Interaction in a Transitional Millisecond Pulsar](https://doi.org/10.3847/2041-8213/add7d2) | [同历元且误差独立时，J1023+0038 实测自转频率与 J16、B20 预测分别相差 1.777σ 和 0.089σ，均在 3σ 内](legacy-f0af94331486.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Recent Observations of Gravitational Waves by LIGO and Virgo Detectors](https://doi.org/10.3390/universe7050137) | [复核 GW190425 源参考系中的啁啾质量](legacy-f29af32afa5e.zh.md) | 复核 | 未经他人验证 | GavinNull |
 | [Revisiting wideband pulsar timing measurements](https://doi.org/10.1093/mnras/stag444) | [预印本第 3 版中，按式（2）对色散量求脉冲相位的导数，所得符号与式（26b）相反](legacy-a65ae5aa799c.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
@@ -57,6 +59,7 @@
 | [Search for Invisible Axion Dark Matter with the Axion Dark Matter Experiment](https://doi.org/10.1103/physrevlett.120.151301) | [轴子暗物质排除区间对两种晕模型的依赖](legacy-d02caa95deff.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [Solar Alfvénic Pulses and Mesoscale Solar Wind](https://doi.org/10.3847/2041-8213/adeb54) | [均匀磁场近似下，反转极性会使两个带符号因子同时变号，估算能量不变](legacy-928c6660a80a.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Solar wind driving of the auroral outflow during the 23–26 September 1998 storm](https://doi.org/10.5194/angeo-44-47-2026) | [(Zhao et al. 2026): altitude impossibility, Table 1 uncertainty/ranking defects, and Newell coupling error](legacy-a0dd3e9acf7c.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Solar wind magnetic holes can cross the bow shock and enter the magnetosheath](https://doi.org/10.5194/angeo-40-687-2022) | [磁场三个分量都反向，法向投影仍可保持正值](legacy-e90406c6ee87.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Strong Gravitational Lensing of Gravitational Waves: A Review](https://doi.org/10.3390/universe9050200) | [点质量透镜的源偏移 y = 3/2 时，综述的几何光学放大率常数项为 17/30，对读公式给出 17/15，两者相差两倍](legacy-441bb5e458f7.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 | [Strong cosmic censorship in the BTZ black hole](https://doi.org/10.1007/jhep06%282020%29038) | [从量子修正的旋转 BTZ 黑洞度规重算应力张量，非对角项的混合指标与式 (3.3) 印刷次序相反](legacy-21c664200896.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Study of the fractality in a magnetohydrodynamic shell model forced by solar wind fluctuations](https://doi.org/10.5194/npg-27-175-2020) | [stride-j box-counting artifact, phase decorrelation, GSE/GSM error, and figure defects](legacy-0c7cc53ccd58.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -69,6 +72,7 @@
 | [Transition between Schwarzschild black hole and string black hole](https://doi.org/10.1103/mxdb-2j39) | [将长度倒数直接代入式 (3.38) 的指数会使结果依赖长度单位](legacy-babadd8a25fd.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 | [Velocity of magnetic holes in the solar wind from Cluster multipoint measurements](https://doi.org/10.5194/angeo-41-327-2023) | [复算 69 个磁洞事件，法向速度与表值的偏差均小于各自所列误差的 5%](legacy-8b599f6b6cc9.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Venus's induced magnetosphere during active solar wind conditions at BepiColombo's Venus 1 flyby](https://doi.org/10.5194/angeo-39-811-2021) | [假设全天方向等权且基线稳定，金星在最近点最多遮挡宇宙线代理计数的 3.3684%](legacy-2f3a44ffb7b4.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [Wavelet analysis of the magnetotail response to solar wind fluctuations during HILDCAA events](https://doi.org/10.5194/angeo-37-919-2019) | [独立红噪声算例中的 10.62 万是一次谱统计量的取值](legacy-192b6a21f413.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 
 ## 参与
 

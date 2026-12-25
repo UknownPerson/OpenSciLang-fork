@@ -39,11 +39,11 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Field | Papers | Records | Not verified by others |
 |---|---:|---:|---:|
-| [Astrophysics](pages/pool-astro.md) | 51 | 52 | 52 |
+| [Astrophysics](pages/pool-astro.md) | 55 | 56 | 56 |
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 30 |
-| [Earth and climate](pages/pool-earth.md) | 167 | 167 | 167 |
-| [Energy science](pages/pool-energy.md) | 43 | 43 | 43 |
-| [Fluid mechanics](pages/pool-fluids.md) | 65 | 65 | 65 |
+| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 174 |
+| [Energy science](pages/pool-energy.md) | 44 | 44 | 44 |
+| [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 66 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 34 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 42 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 22 |

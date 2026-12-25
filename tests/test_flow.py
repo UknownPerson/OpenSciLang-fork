@@ -91,21 +91,20 @@ class Flow(unittest.TestCase):
         claim(2, by="ann")
         self.bad("两者必须一致")
 
-    def test_secret_mail_path(self):
-        claim(2, by="bob", extra="，密钥 ghp_" + "a" * 30 + "，邮箱 a@b.com，文件在 /home/bob/x.txt")
+    def test_secret_and_path(self):
+        claim(2, by="bob", extra="，密钥 ghp_" + "a" * 30 + "，文件在 /home/bob/x.txt")
         errs = "\n".join(self.check()["errors"])
-        for w in ("疑似密钥", "疑似邮箱", "路径"):
+        for w in ("疑似密钥", "路径"):
             self.assertIn(w, errs)
 
-    def test_real_mail_in_commit(self):
-        claim(2, by="bob")
+    def test_mail_is_allowed(self):
+        """不检查邮箱，由提交者自行决定。"""
+        claim(2, by="bob", extra="，联系邮箱 a@b.com")
         git("checkout", "-q", "-b", "pr")
         git("add", "-A")
         git("commit", "-q", "-m", "y", "--author", "Bob <bob@example.com>")
         git("checkout", "-q", "main")
-        errs = "\n".join(check.run("main", "pr", "bob")["errors"])
-        self.assertIn("真实邮箱", errs)
-        self.assertNotIn("bob@example.com", errs)
+        self.assertEqual(check.run("main", "pr", "bob")["errors"], [])
 
     def test_hidden_in_history(self):
         """提交历史中已删除的文件和其他账号的提交也应被拒绝。"""
@@ -298,7 +297,7 @@ class Web(unittest.TestCase):
         self.assertIn("没有「王大勝」", "".join(self.form(依据=GOOD + "\n- H7008「王大勝」：不存在")[1]))
         self.assertIn("不存在", "".join(self.form(相关记录编号="$(rm -rf /)")[1]))
         self.assertIn("未填写", "".join(self.form(依据="_No response_")[1]))
-        self.assertIn("疑似邮箱", "".join(self.form(研究过程="询问 a@b.com 了")[1]))
+        self.assertIn("疑似密钥", "".join(self.form(研究过程="使用了 ghp_" + "a" * 30)[1]))
 
 
 if __name__ == "__main__":

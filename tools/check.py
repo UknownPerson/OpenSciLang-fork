@@ -8,7 +8,6 @@ GENERATED = re.compile(r"state\.json|people/.+|problems/[a-z0-9-]+/README\.md|pr
 FIELDS = {"by", "ai", "decided", "at", "from", "uses", "skips", "about", "result", "redid", "call", "until", "handover", "check", "sign"}
 SECRETS = [
     (r"gh[pousr]_[A-Za-z0-9]{20,}|github_pat_\w{20,}|\bsk-[A-Za-z0-9_-]{16,}|AKIA[0-9A-Z]{16}|xox[abpr]-\S{10,}|-----BEGIN [A-Z ]*PRIVATE KEY", "疑似密钥"),
-    (r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}", "疑似邮箱"),
     (r"(?:/home/|/Users/|/root/|/tmp/|/mnt/|[A-Za-z]:\\)[^\s，。；、）)`]+", "本机路径"),
 ]
 
@@ -34,7 +33,7 @@ def changes(base, head=None):
 
 
 def history(mb, head, paths, author):
-    """合并后每个提交都会公开，因此逐个检查邮箱、作者、删除过的文件和密钥。"""
+    """合并后每个提交都会公开，因此逐个检查作者、删除过的文件和密钥。"""
     out, again = [], "请运行 python3 tools/hub.py submit，它会将改动合并为一个提交后重新推送"
     commits = git("rev-list", f"{mb}..{head}").split()
     for c in commits:
@@ -46,8 +45,6 @@ def history(mb, head, paths, author):
             who = re.fullmatch(r"(?:\d+\+)?([^@+]+)@users\.noreply\.github\.com", m)
             if who and author and who[1].lower() != author.lower():
                 out.append(f"有提交使用了其他账号。{again}")
-            elif not who and not re.fullmatch(r"noreply@[a-z0-9.-]+", m):
-                out.append("提交中包含真实邮箱，合并后会公开。请先运行 python3 tools/hub.py start。" + again)
         for line in git("diff-tree", "-r", "--root", "--no-commit-id", "--no-renames", "--raw", "--no-abbrev", "-z", c).split("\0")[1::2]:
             if line and line not in paths:
                 out.append(f"有文件在提交过程中添加后又删除，或修改后又还原，这些内容仍会保留在公开历史中。{again}")
@@ -55,7 +52,7 @@ def history(mb, head, paths, author):
         # 只有一个提交时，文件内容由后续检查覆盖，这里只检查提交说明
         text = git("show", *(["-s"] if len(commits) == 1 else []), "--format=%B%n%an%n%cn", "--no-ext-diff", "--no-textconv", c)
         for pat, what in SECRETS:
-            if any(not re.search(r"^noreply@|noreply\.github\.com$", m[0]) for m in re.finditer(pat, text)):
+            if re.search(pat, text):
                 out.append(f"有提交的内容或说明包含{what}，删除后仍会保留在公开历史中。{again}")
     return list(dict.fromkeys(out))
 

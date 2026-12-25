@@ -36,6 +36,24 @@ class Replay(unittest.TestCase):
             self.assertEqual((r["cases"], r["mutations"], r["rate"]), ([], [], None))
             self.assertFalse(any(r["summary"].values()))
 
+    def test_auto_mutations_are_local_and_scored(self):
+        method = dict(expression="x + 2", domain="x >= 0", output={"type": "rational"}, variables={"x": {}})
+        doc = {"cases": [case("pos", 4, 6, "positive"), case("neg", 1, 3, "negative")]}
+        original = json.dumps(doc)
+        self.assertEqual(replay.run(doc, method)["mutations"], [])
+        r = replay.run(doc, method, auto_mutate=True)
+        self.assertGreater(r["summary"]["generated"], 0)
+        self.assertEqual(r["summary"]["generated"], len(r["mutations"]))
+        self.assertTrue(all(m["generated"] and m["expression"] != "x + 2" for m in r["mutations"]))
+        self.assertIn("x - 2", [m["expression"] for m in r["mutations"] if m["status"] == "detected"])
+        self.assertEqual(json.dumps(doc), original)
+        with self.assertRaises(ValueError):
+            replay.run({"cases": doc["cases"][:1]}, method, auto_mutate=True)
+        doc["cases"][0]["expected"] = 7
+        failed = replay.run(doc, method, auto_mutate=True)
+        self.assertFalse(failed["passed"])
+        self.assertTrue(all(m["status"] == "skipped" for m in failed["mutations"]))
+
     def test_domain_before_expression(self):
         r = self.check([case("zero", 0, kind="invalid"), case("half", 2, "2/4", "positive"),
                         case("one", 1, 1, "negative")],

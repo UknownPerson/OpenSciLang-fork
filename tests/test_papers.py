@@ -149,6 +149,7 @@ class Catalogue(unittest.TestCase):
 
 class BlindReading(unittest.TestCase):
     def setUp(self):
+        self.addCleanup(lib.use, lib.tr("zh", "en"))
         d = tempfile.TemporaryDirectory()
         self.addCleanup(d.cleanup)
         self.base = Path(d.name).resolve()
@@ -159,10 +160,13 @@ class BlindReading(unittest.TestCase):
         self.file = self.base / "answer.txt"
         self.file.write_text("RAW first answer.\n", encoding="utf-8")
 
-    def command(self, *args):
+    def output(self, *args):
         with contextlib.redirect_stdout(io.StringIO()) as out:
-            blind.run(arguments(blind, *args, "--json"))
-        return json.loads(out.getvalue())
+            blind.run(arguments(blind, *args))
+        return out.getvalue()
+
+    def command(self, *args):
+        return json.loads(self.output(*args, "--json"))
 
     def test_free_and_pair(self):
         doc = self.command("start", TASK, "--pair")
@@ -174,18 +178,132 @@ class BlindReading(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.command("reveal", session)
         args = ("answer", session, "--file", str(self.file))
-        self.command(*args, "--model", "demo")
+        receipt = self.command(*args, "--model", "demo")
+        self.assertEqual(receipt["missing_readers"], ["B"])
+        self.assertFalse(receipt["can_reveal"])
+        self.assertNotIn("text", receipt)
         with self.assertRaises(ValueError):
             self.command(*args)
         self.assertNotIn("RAW", json.dumps(self.command("prompt", session)))
         with self.assertRaises(ValueError):
             self.command("reveal", session)
-        self.command(*args, "--reader", "B", "--outcome", "unavailable")
+        receipt = self.command(*args, "--reader", "B", "--outcome", "unavailable")
+        self.assertEqual(receipt["missing_readers"], [])
+        self.assertTrue(receipt["can_reveal"])
         result = self.command("reveal", session)
+        self.assertFalse(result["pair"]["both_answered"])
+        self.assertTrue(result["pair"]["identical_text"])
+        for lang, phrase in (("zh", "不能算作验证通过"), ("en", "cannot count as verification")):
+            lib.use(lang)
+            message = self.command("reveal", session)["pair"]["message"]
+            self.assertIn(phrase, message)
+            self.assertIn(message, self.output("reveal", session))
         self.assertEqual(result["answers"][0]["text"].encode(), self.file.read_bytes())
         self.assertEqual(result["answers"][1]["outcome"], "unavailable")
         self.assertEqual(result["paper"]["related"][0]["title"], "SPOILER-1308.608")
         self.assertEqual(result["answers"][0]["prompt_sha256"], result["answers"][1]["prompt_sha256"])
+
+    def test_pair_reverse_order_and_same_model(self):
+        self.addCleanup(lib.use, lib.tr("zh", "en"))
+        lib.use("zh")
+        session = self.command("start", DOI, "--pair")["session"]
+        args = ("answer", session, "--file", str(self.file), "--model", "same-model")
+        first = self.output(*args, "--reader", "B")
+        self.assertIn("还缺 A", first)
+        self.assertNotIn("blind reveal", first)
+        self.file.write_bytes(b"  RAW   first answer.\r\n")
+        last = self.output(*args, "--reader", "A")
+        self.assertIn(f"blind reveal {session} --anonymous", last)
+        result = self.command("reveal", session)
+        self.assertTrue(result["pair"]["both_answered"])
+        self.assertTrue(result["pair"]["identical_text"])
+        self.assertIn("核实作答独立性", result["pair"]["message"])
+        self.assertIn(result["pair"]["message"], self.output("reveal", session))
+        self.assertEqual(result["answers"][0]["text"].encode(), self.file.read_bytes())
+
+    def test_anonymous_comparison(self):
+        doc = self.command("start", TASK, "--mode", "directed", "--question", "Check Table 1.", "--pair")
+        session = doc["session"]
+        args = ("answer", session, "--file", str(self.file))
+        first, second = "Same conclusion by method one.\n", "Same conclusion by method two.\n"
+        self.file.write_bytes(first.encode())
+        self.command(*args, "--reader", "A", "--model", "private-model-1")
+        with self.assertRaises(ValueError):
+            self.command("reveal", session, "--anonymous")
+        self.file.write_bytes(second.encode())
+        self.command(*args, "--reader", "B", "--model", "private-model-2")
+        folder = self.base / session
+        original = {p.name: p.read_bytes() for p in folder.iterdir()}
+        with patch.object(blind, "world", side_effect=AssertionError("read community records")), \
+                patch.object(papers, "Catalog", side_effect=AssertionError("read catalogue")), \
+                patch.object(blind.secrets.SystemRandom, "shuffle", side_effect=list.reverse):
+            anon = self.command("reveal", session, "--anonymous")
+            self.assertEqual(anon, {"prompt": doc["prompt"], "answers": [second, first]})
+            for lang, label in (("zh", "答卷"), ("en", "Reply")):
+                lib.use(lang)
+                text = self.output("reveal", session, "--anonymous")
+                self.assertEqual(text, f"{doc['prompt']}\n{label} 1\n{second}\n\n{label} 2\n{first}\n")
+        self.assertEqual(original, {p.name: p.read_bytes() for p in folder.iterdir()})
+        full = self.command("reveal", session)
+        self.assertEqual([row["text"] for row in full["answers"]], [first, second])
+        self.assertTrue(full["pair"]["both_answered"])
+        self.assertFalse(full["pair"]["identical_text"])
+        self.assertIn("SPOILER", json.dumps(full["paper"]))
+        (folder / "B.json").write_bytes(original["A.json"])
+        with self.assertRaises(ValueError):
+            self.command("reveal", session, "--anonymous")
+
+    def test_pair_with_failure_or_insufficient_evidence(self):
+        for outcome in ("error", "inconclusive"):
+            with self.subTest(outcome=outcome):
+                session = self.command("start", DOI, "--pair")["session"]
+                args = ("answer", session, "--file", str(self.file))
+                self.file.write_bytes(b"Could not finish")
+                receipt = self.command(*args, "--reader", "B", "--outcome", outcome)
+                self.assertEqual(receipt["missing_readers"], ["A"])
+                self.assertFalse(receipt["can_reveal"])
+                self.file.write_bytes(b"First answer")
+                self.assertTrue(self.command(*args)["can_reveal"])
+                pair = self.command("reveal", session)["pair"]
+                self.assertFalse(pair["both_answered"])
+                self.assertFalse(pair["identical_text"])
+                self.assertNotIn("independence", pair["message"])
+
+    def test_pair_and_open_are_incompatible(self):
+        with patch.object(blind, "world", side_effect=AssertionError("read community records")):
+            with self.assertRaisesRegex(ValueError, "--pair.*--mode open"):
+                self.command("start", TASK, "--mode", "open", "--pair")
+        self.assertFalse(any(p.is_dir() for p in self.base.iterdir()))
+        for mode in ("free", "open"):
+            with self.subTest(mode=mode):
+                session = self.command("start", TASK, "--mode", mode)["session"]
+                saved = self.output("answer", session, "--file", str(self.file))
+                self.assertNotIn("--anonymous", saved)
+                self.assertIn(f"blind reveal {session}", saved)
+                with self.assertRaises(ValueError):
+                    self.command("reveal", session, "--anonymous")
+                full = self.command("reveal", session)
+                self.assertNotIn("pair", full)
+                self.assertEqual(full["reading"]["mode"], mode)
+                self.assertEqual(full["paper"]["related"][0]["title"], "SPOILER-1308.608")
+
+    def test_legacy_open_pair_keeps_full_reveal_only(self):
+        session = "0123456789abcdef"
+        folder = self.base / session
+        folder.mkdir()
+        prompt = "Open review with SPOILER\n"
+        (folder / "prompt.txt").write_bytes(prompt.encode())
+        blind.save(folder, "session.json", dict(session=session, mode="open", key=DOI, readers=["A", "B"],
+                                                prompt=prompt, prompt_sha256=blind.digest(prompt.encode())))
+        for reader in ("A", "B"):
+            saved = self.output("answer", session, "--reader", reader, "--file", str(self.file))
+            self.assertNotIn("--anonymous", saved)
+        with self.assertRaisesRegex(ValueError, "--anonymous"):
+            self.command("reveal", session, "--anonymous")
+        full = self.command("reveal", session)
+        self.assertEqual(full["reading"]["prompt"], prompt)
+        self.assertEqual([row["reader"] for row in full["answers"]], ["A", "B"])
+        self.assertNotIn("pair", full)
 
     def test_directed_and_open(self):
         question = "Can you reconstruct Table 1?"

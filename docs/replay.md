@@ -53,11 +53,21 @@ In cases, use JSON integers or quoted decimals and fractions such as `"0.25"` an
 ## Replay and draw a conclusion
 
 ```sh
-python tools/hub.py replay ID [--json] [--strict]
+python tools/hub.py replay ID [--auto-mutate] [--json] [--strict]
 python tools/hub.py check
 ```
 
 Try `python tools/hub.py replay five-specimen-average`. Add `--json` for machine-readable results. After edits, rerun both commands. Without cases, run only `check`.
+
+### Generate and test mutations
+
+```sh
+python tools/hub.py replay five-specimen-average --auto-mutate --json
+```
+
+With positive and negative controls, use `--auto-mutate` even if you supplied no `mutations`. Each variant replaces a single operator while preserving the inputs, domain and precision. The tool keeps supplied mutations first and adds distinct variants in order, up to 16 in total. Variants exist only for this run. The claim file and community verification status stay unchanged.
+
+Look for `summary.generated` and rows marked `generated: true` in JSON. Each includes its expression and the cases that detected it. If a variant `survived`, check for equivalence or add a boundary case that distinguishes the formulas. An `invalid` calculation does not count as a detection. These variants test your cases and cannot establish an error in the paper. Combining this option with `--strict` also requires at least one newly generated variant.
 
 All original cases must pass and no declared equivalent may conflict with the original. `--strict` also requires distinct positive and negative inputs, both truth values for boolean results, at least one detected mutation and no undetected or invalid mutations. Only valid mutations without equivalence declarations enter the detection rate. An empty denominator yields no score. Submission checks validate structure and references only. Report the commands you ran, results and undetected faults.
 

@@ -1,0 +1,2 @@
+        output = subprocess.check_output([*command, "--json"], encoding="utf-8")
+        self.assertEqual(subprocess.check_output(command, encoding="utf-8"), cb.format_text(self.report) + "\n")

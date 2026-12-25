@@ -161,12 +161,13 @@ def people_pages(w):
 
 
 def front(w):
+    """首页给第一次来的人看：每道题只说是什么、有多少条记录，细节留在题目自己的页面。"""
     lines = []
     for p in problems():
         top, inside = w.entries[p], w.under(p)
-        changed = sum(bool(w.shaken_at(x)) for x in inside)
-        lines += [f"### {link(top, 'README.md')}", "", f"{len(inside) - 1} 条，{len({w.entries[x].get('by').lower() for x in inside})} 个账号参加" + (f"，{changed} 处依据有变等人重看" if changed else "") + "。", "", tree(w, p), "", "最近：", ""]
-        lines += [f"- {safe(x.get('by'), 40)}：{link(x, 'README.md')}" for x in sorted((w.entries[i] for i in inside), key=lambda x: x.at, reverse=True)[:5]] + [""]
+        about = safe(top.parts.get("背景", "").strip().split("\n\n")[0], 200)
+        lines += [f"### {link(top, 'README.md')}", "", *([about, ""] if about else []),
+                  f"已有 {len(inside) - 1} 条记录，来自 {len({w.entries[x].get('by').lower() for x in inside})} 个账号。[看看大家做了什么，挑一条参加]({page(top)})", ""]
     a, rest = (ROOT / "README.md").read_text(encoding="utf-8").split(START, 1)
     return a + START + "\n" + "\n".join(lines) + "\n" + END + rest.split(END, 1)[1]
 

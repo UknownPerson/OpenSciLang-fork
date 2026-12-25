@@ -1,0 +1,13 @@
+test("a Python below the project minimum does not mask a supported candidate", () => {
+  const chosen = resolvePython({
+    platform: "linux", env: {},
+    spawn(command, args) {
+      assert.ok(args.at(-1).includes("sys.version_info >= (3, 11)"));
+      return {status: 0, stdout: command === "python3" ? "0" : "3"};
+    },
+  });
+  assert.deepEqual(chosen, {command: "python", args: []});
+});
+
+  const result = runPython(["-B", "-c", "import sys; print(sys.version_info >= (3, 11))"], {encoding: "utf8"});
+  assert.equal(result.stdout.trim(), "True");

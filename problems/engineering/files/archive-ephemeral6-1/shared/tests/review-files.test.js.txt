@@ -1,0 +1,3 @@
+    get selectedOptions() { return this.children.slice(this.selectedIndex, this.selectedIndex + 1); },
+    URL, TextDecoder, confirm, location: {href: "file:///review.html", hash: ""},
+    Option: class { constructor(text, value) { this.text = text; this.value = value; } },

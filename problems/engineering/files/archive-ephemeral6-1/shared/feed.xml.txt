@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>OpenSciLang experiments</title>
+  <id>https://ephemeral6.github.io/OpenSciLang/feed.xml</id>
+  <link rel="self" href="https://ephemeral6.github.io/OpenSciLang/feed.xml" type="application/atom+xml" />
+  <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/?lang=en#experiments" type="text/html" />
+  <author>
+    <name>OpenSciLang contributors</name>
+  </author>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/bns-disk.html</id>
+    <title>Can one set of predictions match both MSE and R² in Table 1?</title>
+    <updated>2026-12-20T10:28:37Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/bns-disk.html?lang=en" type="text/html" />
+    <category term="Neutron star mergers" />
+    <summary>Equation (11) predicts the disk mass after two neutron stars merge. Can the same predictions reproduce both reported scores for 119 equally weighted simulations?</summary>
+    <content type="html">&lt;p&gt;Equation (11) predicts the disk mass after two neutron stars merge. Can the same predictions reproduce both reported scores for 119 equally weighted simulations?&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/bns-disk.html?lang=en"&gt;Run the experiment&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Compare the raw predictions with two ways of handling negative masses. Then check how much rounding could change each score.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/tree/main/audits/bns-disk"&gt;@Monkeypox966 · #318 and @GavinNull · #519&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+    <title>Can a cooling rod gain 50% in one step?</title>
+    <updated>2026-12-20T09:24:43Z</updated>
+    <summary>Both ends stay at zero. The hottest point never gets hotter. Can rounding still raise the sum of the readings by half?</summary>
+    <content type="html">&lt;p&gt;Both ends stay at zero. The hottest point never gets hotter. Can rounding still raise the sum of the readings by half?&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/heat-dissipation.html?lang=en"&gt;Run the experiment&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Compare three rounding rules, then find the first step where a frozen parabolic profile falls strictly below its error bound.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/pull/521"&gt;@GavinNull · #521&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/dublin.html</id>
+    <title>Did the tide rise by 199 mm?</title>
+    <updated>2026-12-20T08:36:00Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/dublin.html?lang=en" type="text/html" />
+    <category term="Sea level" />
+    <summary>Four annual readings from Dublin Port seem to tell one story. Do the middle two years and the fitted line always agree?</summary>
+    <content type="html">&lt;p&gt;Four annual readings from Dublin Port seem to tell one story. Do the middle two years and the fitted line always agree?&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/dublin.html?lang=en"&gt;Run the experiment&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Move the gauge zero, compare two archives and prove the exact interval where the signs disagree.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/pull/511"&gt;Based on @UknownPerson’s proposal · #511&lt;/a&gt;&lt;/p&gt;</content>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/six-checks.html</id>
+    <title>Two paths agree. Did they track the right valley?</title>
+    <updated>2026-12-20T07:01:00Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/six-checks.html?lang=en#frames/900" type="text/html" />
+    <category term="Optical sensing" />
+    <summary>Set the helium offset to 900 pm in a synthetic spectrum. Both tracks report −360 pm. Which valley did they follow?</summary>
+    <content type="html">&lt;p&gt;Set the helium offset to 900 pm in a synthetic spectrum. Both tracks report −360 pm. Which valley did they follow?&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/six-checks.html?lang=en#frames/900"&gt;Run the experiment&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Start at −440 pm and mark the original valley. Compare its displacement with both estimates. Try 780 pm to see what changes when the middle frame is missing.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/pull/479"&gt;A counterexample by @UknownPerson · #479&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/bsm.html</id>
+    <title>Same fields, fewer coefficients?</title>
+    <updated>2026-12-20T06:19:00Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/bsm.html?lang=en" type="text/html" />
+    <category term="Particle physics" />
+    <summary>A second Higgs doublet takes the count from 61 to 127. Does it still more than double if only the second doublet changes sign under an extra symmetry?</summary>
+    <content type="html">&lt;p&gt;A second Higgs doublet takes the count from 61 to 127. Does it still more than double if only the second doublet changes sign under an extra symmetry?&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/bsm.html?lang=en"&gt;Run the experiment&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Count the allowed interactions, then vary the number of matter generations. Compare two agents’ first readings of BSM Atlas with a separate Python calculation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/tree/main/casebook/bsm"&gt;Two readings of BSM Atlas · v1&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/orbit.html</id>
+    <title>Could the orbit be circular?</title>
+    <updated>2026-12-20T03:42:00Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/orbit.html?lang=en" type="text/html" />
+    <category term="Exoplanets" />
+    <summary>Can one curve fit seven velocity measurements of the star HD 80606?</summary>
+    <content type="html">&lt;p&gt;Can one curve fit seven velocity measurements of the star HD 80606?&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/orbit.html?lang=en"&gt;Run the experiment&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Add the fifth reading. Give the orbit any amplitude and phase. Use four weights to prove the smallest possible error, then let the period vary.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/pull/435"&gt;Amplitude comparison by @UknownPerson · #435&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/gw170817.html</id>
+    <title>Can a window hide a glitch?</title>
+    <updated>2026-12-19T22:14:00Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/gw170817.html?lang=en" type="text/html" />
+    <category term="Gravitational waves" />
+    <summary>Which quarter-second of GW170817 changed most between two LIGO releases?</summary>
+    <content type="html">&lt;p&gt;Which quarter-second of GW170817 changed most between two LIGO releases?&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/gw170817.html?lang=en"&gt;Run the experiment&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Change only the weight at the edges of seven slices. At Livingston the center loses to a control with flat weights and wins with a taper. Try the same test at Hanford.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/pull/406"&gt;Detector comparison by @UknownPerson · #406&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/precision-recall.html</id>
+    <title>Can you recover accuracy from precision and recall?</title>
+    <updated>2026-12-19T20:37:00Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/precision-recall.html?lang=en" type="text/html" />
+    <category term="Machine learning" />
+    <summary>100 examples. Precision and recall both read 0.80. Could accuracy be 67%? What about 69%?</summary>
+    <content type="html">&lt;p&gt;100 examples. Precision and recall both read 0.80. Could accuracy be 67%? What about 69%?&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/precision-recall.html?lang=en"&gt;Run the experiment&lt;/a&gt;&lt;/p&gt;&lt;p&gt;In this synthetic test, 37 confusion matrices fit. Accuracy can reach 67% but skips 69%. Knowing the actual number of positives can narrow the answer.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/blob/main/docs/precision-recall.md"&gt;Proof and worked examples&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/tides.html</id>
+    <title>Half a day or half a month?</title>
+    <updated>2026-12-19T20:21:00Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/tides.html?lang=en" type="text/html" />
+    <category term="Ocean temperature" />
+    <summary>Two models agree every midnight. How many extra measurements would you book before seeing the data?</summary>
+    <content type="html">&lt;p&gt;Two models agree every midnight. How many extra measurements would you book before seeing the data?&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/tides.html?lang=en"&gt;Run the experiment&lt;/a&gt;&lt;/p&gt;&lt;p&gt;One fixed time admits a phase that hides the difference. In the synthetic experiment, readings at 03:00 and 09:00 distinguish the waves for every phase. Compare the schedule with a separate test of current direction.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/pull/353"&gt;Sampling proposal by @UknownPerson · #353&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/rounding.html</id>
+    <title>Can exact scores still hide every mistake’s direction?</title>
+    <updated>2026-12-19T18:11:00Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/rounding.html?lang=en" type="text/html" />
+    <category term="Model evaluation" />
+    <summary>Three classes, four examples per class. At what error count can two different matrices first give identical precision, recall, F1 and accuracy, even before rounding?</summary>
+    <content type="html">&lt;p&gt;Three classes, four examples per class. At what error count can two different matrices first give identical precision, recall, F1 and accuracy, even before rounding?&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/rounding.html?lang=en"&gt;Run the experiment&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Among the 56 possible tables with three mistakes, two have identical exact reports. Reverse the three mistakes around the cycle. With two mistakes or fewer, every table in this finite design has a unique exact report.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/tree/main/rounding"&gt;Dataset and reproduction code&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/three-classes.html</id>
+    <title>Where did the 30 mistakes go?</title>
+    <updated>2026-12-19T17:08:14Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/three-classes.html?lang=en" type="text/html" />
+    <category term="Machine learning" />
+    <summary>Three classes have 100 examples each. Every precision, recall and F1 score is exactly 0.9. How many A examples could the model have called B? Can you reverse every mistake without changing the report?</summary>
+    <content type="html">&lt;p&gt;Three classes have 100 examples each. Every precision, recall and F1 score is exactly 0.9. How many A examples could the model have called B? Can you reverse every mistake without changing the report?&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/three-classes.html?lang=en"&gt;Run the experiment&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Each class sends and receives ten mistakes. If A sends x to B, then B sends x to C and C sends x to A. Each reverse direction has 10 − x mistakes. Every integer from 0 through 10 works, giving 11 matrices with identical scores.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/blob/main/docs/three-classes.md"&gt;Proof and Python example&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/metrics.html#one-sample</id>
+    <title>Can a planet detector report both 99.02% and 0.97?</title>
+    <updated>2026-12-19T16:00:26Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/metrics.html?lang=en#one-sample" type="text/html" />
+    <category term="Astronomy" />
+    <summary>Consider two hypothetical tests of a planet detector, each with 300,000 examples. One has 146,999 positives, the other 147,000. Which can give 99.02% accuracy and a true skill statistic of 0.97 when both scores are truncated to two decimal places?</summary>
+    <content type="html">&lt;p&gt;Consider two hypothetical tests of a planet detector, each with 300,000 examples. One has 146,999 positives, the other 147,000. Which can give 99.02% accuracy and a true skill statistic of 0.97 when both scores are truncated to two decimal places?&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/metrics.html?lang=en#one-sample"&gt;Run the experiment&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Use one threshold and equal weights. At most 2,940 errors are possible. Putting all of them in the smaller class minimizes the skill score. It falls just below 0.98 in the first test and reaches exactly 0.98 in the second. These are hypothetical class counts. The paper’s Figure 9 has a different split.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/pull/246"&gt;Replication by @Monkeypox966 · #246&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/classification-report.html</id>
+    <title>How many errors can a perfect-looking report hide?</title>
+    <updated>2026-12-19T14:51:44Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/classification-report.html?lang=en" type="text/html" />
+    <category term="Machine learning" />
+    <summary>Every score in a synthetic binary classification report reads 1.00. Each class has 9,999 examples. How many predictions could be wrong?</summary>
+    <content type="html">&lt;p&gt;Every score in a synthetic binary classification report reads 1.00. Each class has 9,999 examples. How many predictions could be wrong?&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/classification-report.html?lang=en"&gt;Run the experiment&lt;/a&gt;&lt;/p&gt;&lt;p&gt;With rounding to the nearest hundredth, 9,950 correct predictions in a class suffice for recall to display as 1.00. One fewer fails. Make 49 errors in each direction and all scores still display as 1.00. That gives 98 mistakes on a single unweighted test set. Averaging across folds changes the problem.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/blob/main/docs/classification-report.md"&gt;Derivation and tests&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/one-degree.html</id>
+    <title>Where should a one-degree heating test begin?</title>
+    <updated>2026-12-19T14:15:23Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/one-degree.html?lang=en" type="text/html" />
+    <category term="Thermodynamics" />
+    <summary>Two models put the melting interval at 45–47 °C and 46–48 °C. You can heat a 2 kg sample by just 1 °C. How should you choose the starting temperature if the thermometer can be off by 0.2 °C?</summary>
+    <content type="html">&lt;p&gt;Two models put the melting interval at 45–47 °C and 46–48 °C. You can heat a 2 kg sample by just 1 °C. How should you choose the starting temperature if the thermometer can be off by 0.2 °C?&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/one-degree.html?lang=en"&gt;Run the experiment&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Compare the full ranges of possible readings, allowing each model its own explanation of the unknown bias. With latent heat between 210 and 213 kJ/kg, starting at 44.8 °C guarantees a 126.06 kJ gap in this model. Increase the bias bound to 0.5 °C and no starting point guarantees separation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/pull/193"&gt;Original comparison by @UknownPerson · #193&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/afterglow.html</id>
+    <title>Do four brightness readings fix the fifth?</title>
+    <updated>2026-12-19T12:59:20Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/afterglow.html?lang=en" type="text/html" />
+    <category term="Inverse problems" />
+    <summary>The detector reads 512, 192, 80 and 36 at one-second intervals. Each component keeps a fixed fraction of its brightness every second. Can the next reading be both 17 and 18 in different mixtures?</summary>
+    <content type="html">&lt;p&gt;The detector reads 512, 192, 80 and 36 at one-second intervals. Each component keeps a fixed fraction of its brightness every second. Can the next reading be both 17 and 18 in different mixtures?&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/afterglow.html?lang=en"&gt;Run the experiment&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Both fit the exact data. For nonnegative mixtures with retention factors in (0, 1], every value from 17 up to, but excluding, 131/7 is possible. Allow a component to vanish after one second and the upper endpoint becomes attainable. The proof also covers continuous mixtures.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/blob/main/web/experiments/afterglow-model.js"&gt;Exact arithmetic model&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/rods.html</id>
+    <title>Two rods vibrate at 1,000 Hz. Which has the higher Young’s modulus?</title>
+    <updated>2026-12-19T09:53:47Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/rods.html?lang=en" type="text/html" />
+    <category term="Mechanics" />
+    <summary>Two uniform, isotropic circular rods are each a metre long and have Poisson’s ratio 0.25. Their first free–free torsional frequencies agree. Must their Young’s moduli agree too?</summary>
+    <content type="html">&lt;p&gt;Two uniform, isotropic circular rods are each a metre long and have Poisson’s ratio 0.25. Their first free–free torsional frequencies agree. Must their Young’s moduli agree too?&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/rods.html?lang=en"&gt;Run the experiment&lt;/a&gt;&lt;/p&gt;&lt;p&gt;The measurement fixes the ratio of Young’s modulus to density. In this model, doubling the density from 2,500 to 5,000 kg/m³ while doubling the modulus from 25 to 50 GPa leaves the frequency unchanged. Try the synthetic pair before checking the aluminium example in Leon and Chen’s paper.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/pull/82"&gt;Proposal by @UknownPerson · #82&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

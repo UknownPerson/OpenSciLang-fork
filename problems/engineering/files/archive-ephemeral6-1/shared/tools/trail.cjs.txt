@@ -1,0 +1,5 @@
+    byline:"@UknownPerson · PR #511", url:"https://github.com/Ephemeral6/OpenSciLang/pull/511"
+    const url = "https://github.com/Ephemeral6/OpenSciLang/blob/" + community.revision + "/" + key;
+    return {target:trail.submission(id,row.sha256), url, title:row.title, description:row[lang],
+    return {target:{id,version:source.url}, url:source.url, title:source.title, byline:"Issue #" + task.issue};
+  return {target:trail.conjecture(row),url:row.url,acceptDraft:true,title:row[lang],byline:row.source.name +

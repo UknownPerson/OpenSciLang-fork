@@ -1,0 +1,12 @@
+    def __post_init__(self):
+        for field in ("center_depth_m", "wet_radius_squared_m2",
+                      "volume_over_pi_m3", "omega_squared_rad2_s2"):
+            value = _fraction(getattr(self, field))
+            if value <= 0:
+                raise ValueError(f"{field} must be positive")
+            object.__setattr__(self, field, value)
+        if self.center_depth_m * self.wet_radius_squared_m2 != 2 * self.volume_over_pi_m3:
+            raise ValueError("inconsistent depth, wet radius and volume")
+
+    if r2 < 0:
+        raise ValueError("squared radius must be nonnegative")

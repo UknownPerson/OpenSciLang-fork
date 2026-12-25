@@ -1,0 +1,51 @@
+
+The original submission records results from a 50-digit Decimal implementation.
+The maintained reference brackets the scaled prefactor before rounding. The
+floating-point history and quadrature comparisons remain numerical checks.
+from functools import lru_cache
+    return _power_gap(k + 1, k, 2.0 - nu)
+
+
+def _power_gap(hi, lo, alpha):
+    """Compute hi**alpha - lo**alpha without subtracting nearly equal powers."""
+    if hi == lo:
+        return 0.0
+    if lo == 0:
+        return hi ** alpha
+    return lo ** alpha * math.expm1(alpha * math.log1p((hi - lo) / lo))
+@lru_cache(maxsize=4)
+def _pi_interval(terms):
+    """Bracket pi using Machin's identity and even alternating partial sums."""
+    def atan_bounds(q):
+        # For even terms, the first omitted term bounds the positive remainder.
+        low = sum(Fraction((-1)**j, (2*j + 1) * q**(2*j + 1)) for j in range(terms))
+        return low, low + Fraction(1, (2*terms + 1) * q**(2*terms + 1))
+
+    a, b = atan_bounds(5)
+    c, d = atan_bounds(239)
+    return 16*a - 4*d, 16*b - 4*c
+
+
+def _scaled_prefactor_half(h, scale):
+    """Return floor and ceiling of 2 * scale * sqrt(h / pi), or fail closed."""
+    # Fraction(h) preserves the exact input, including binary64 subnormals.
+    squared_numerator = 4 * Fraction(h) * scale**2
+    for terms in (12, 48, 128, 256):
+        pi_lo, pi_hi = _pi_interval(terms)
+        low = math.isqrt(squared_numerator // pi_hi)
+        high = math.isqrt(squared_numerator // pi_lo)
+        if high == low:
+            # Strict bounds place the true value strictly inside [low, low+1].
+            return low, low + 1
+    raise ArithmeticError("unable to separate the scaled prefactor from an integer")
+    Uses rational enclosures for c_hi/c_hat and integers for weights/tail_hi.
+    The returned "sound" flag is a floating-point diagnostic with relative
+    tolerance, not a proof. scale_d cancels identically in scaled units.
+    _require_int(window, "window", 1, min(n, U16_MAX))
+    _require_int(scale_w, "scale_w", 1, U16_MAX)  # The lag-zero weight alone is scale_w.
+    c_lo, c_hi = _scaled_prefactor_half(h, scale_c)
+    c_hat = c_hi if c_round == "ceil" else c_lo
+    if continuous_exact == 0.0:
+        raise ArithmeticError("continuous cubic reference underflowed in binary64")
+    if not math.isfinite(continuous_exact):
+        raise OverflowError("continuous cubic reference overflowed in binary64")

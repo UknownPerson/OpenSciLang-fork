@@ -1,0 +1,2 @@
+const PROBE = ["-B", "-c", "import sys; print(sys.version_info[0] if sys.version_info >= (3, 11) else 0)"];
+  throw new Error("No working Python 3.11+ executable found (tried: " +

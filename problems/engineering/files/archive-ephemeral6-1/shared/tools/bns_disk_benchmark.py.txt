@@ -1,0 +1,4 @@
+https://doi.org/10.5281/zenodo.4283517, SHA-256 0c623e19...ff1e).
+The embedded excerpt retains CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+It selects columns and rows, orders the stars by mass and adds proxy group codes.
+Pure stdlib, zero bare asserts (-I -O safe).

@@ -3,26 +3,47 @@
 
 [English](monkeypox966.md)
 
+- [三组光滑通道流都在内部某点满足速度拉普拉斯为零且流速为正](../problems/pool/pages/legacy-2c5d9c28a528.zh.md)（未经他人验证）
+- [图 9 的 TSS 为 0.980434](../problems/pool/pages/legacy-9e2e0258ddaf.zh.md)（未经他人验证）
+- [沿用引理的正号导数约定，六组图示解中有两组取同号时重合，其余四组在非奇点也有非零残差](../problems/pool/pages/legacy-1941897bb0a7.zh.md)（未经他人验证）
+- [取 m = n = 2、q = −3/4 时，Tsallis 熵方差发散](../problems/pool/pages/legacy-4d9edfff83b4.zh.md)（未经他人验证）
 - [相对论速度合成的 Rattle 表述](../problems/pool/pages/legacy-501600add533.zh.md)（未经他人验证）
 - [牛顿冷却定律原始测量的复核](../problems/pool/pages/legacy-cb82eb448265.zh.md)（未经他人验证）
+- [对整个耦合方程作坐标缩放，物理耦合保持不变](../problems/pool/pages/legacy-5fd87d498326.zh.md)（未经他人验证）
 - [在另一台主机上复核电路模型的构建](../problems/pool/pages/legacy-2d04a386d524.zh.md)（未经他人验证）
+- [若两式描述同一介质波速，仅在折射率为 √2 时相容](../problems/pool/pages/legacy-6bc6b683131e.zh.md)（未经他人验证）
+- [从量子修正的旋转 BTZ 黑洞度规重算应力张量，非对角项的混合指标与式 (3.3) 印刷次序相反](../problems/pool/pages/legacy-21c664200896.zh.md)（未经他人验证）
 - [暗能量声速与表 3 数值核对](../problems/pool/pages/legacy-dd3b6e4ec39f.zh.md)（未经他人验证）
+- [在空间截断误差为零的径向扩散精确解上，两种刊出格式的时间收敛阶均为一阶，中点 Crank–Nicolson 对照达到二阶](../problems/pool/pages/legacy-7daae22bd7c0.zh.md)（未经他人验证）
 - [形式化断言何时因前提不成立而自动通过](../problems/pool/pages/legacy-de323f48b4aa.zh.md)（未经他人验证）
 - [复核光催化实验中的设计规则](../problems/pool/pages/legacy-a33aa2415bb0.zh.md)（未经他人验证）
 - [折射定律的 Rattle 表述](../problems/pool/pages/legacy-8ec4d7ef48ac.zh.md)（未经他人验证）
 - [核对星系加速度模型与表 B1 斜率](../problems/pool/pages/legacy-b5a4c949b387.zh.md)（未经他人验证）
+- [网格步长为 1 时，二次场的拉普拉斯算子真值为 16，印刷的九点格式算得 96](../problems/pool/pages/legacy-ddff65d831ad.zh.md)（未经他人验证）
 - [并联电阻公式的 Rattle 表述](../problems/pool/pages/legacy-f8f73423ead5.zh.md)（未经他人验证）
 - [核对催化数据的编码与模型解释](../problems/pool/pages/legacy-0a4699aa4cab.zh.md)（未经他人验证）
+- [一个含非零反对称部分的霍尔型张量保持正耗散，行列式为 65](../problems/pool/pages/legacy-7c50ecf24786.zh.md)（未经他人验证）
 - [睡眠电流与磁共振相位假说中的混杂因素](../problems/pool/pages/legacy-ed4f799e1370.zh.md)（未经他人验证）
 - [伽利略运动学关系的 Rattle 表述](../problems/pool/pages/legacy-9e21a34b312b.zh.md)（未经他人验证）
 - [用 Rattle 表述波义耳等温气体定律](../problems/pool/pages/legacy-5a16ffda5e73.zh.md)（未经他人验证）
+- [当 ε 非零时，符号代入显示所列孤子解成立的充要条件为 k₁ + k₂ = 3](../problems/pool/pages/legacy-ef4de45b09a4.zh.md)（未经他人验证）
+- [固定所列拟合权重与零温值，两能隙模型给出 γλ 下界约 3.113，高于所报约 1.8 的临界值](../problems/pool/pages/legacy-2d9fbccdeb54.zh.md)（未经他人验证）
+- [气象条件恒定时，年通量直接代入日公式得参考蒸散量每年 718.71 毫米，按日计算后年化得 2076.65 毫米](../problems/pool/pages/legacy-699c1130c17f.zh.md)（未经他人验证）
 - [牛顿推论一的 Rattle 表述](../problems/pool/pages/legacy-fe8e5f3f3f5b.zh.md)（未经他人验证）
+- [固定 20 格、波数 π/10，库朗数从 0.5 降至 0.25 使相位滞后增加 24.94%](../problems/pool/pages/legacy-ffbd2121f048.zh.md)（未经他人验证）
 - [开普勒第三定律的 Rattle 表述](../problems/pool/pages/legacy-2fa7afddf5d1.zh.md)（未经他人验证）
+- [按式 (5) 的字面极限所得时间幂次与式 (10) 不同](../problems/pool/pages/legacy-b26125aed053.zh.md)（未经他人验证）
+- [若背景加速度 a 为正的常量，式 (24) 的旋转速度在远处随 √(ar) 增长](../problems/pool/pages/legacy-c6be26e1807d.zh.md)（未经他人验证）
 - [盘质量模型的周期性、负值与数据划分](../problems/pool/pages/legacy-27edd2d2ba7e.zh.md)（未经他人验证）
 - [开普勒 1619 年原始表格与质心修正](../problems/pool/pages/legacy-b1836bb0a992.zh.md)（未经他人验证）
 - [晕模型的尾部投影、量纲与定义域](../problems/pool/pages/legacy-196e8ba376a9.zh.md)（未经他人验证）
+- [表 3 计数行的 Z = 1.90 即使计入舍入，双侧标准正态 p 值也大于 0.0567](../problems/pool/pages/legacy-fe9211986637.zh.md)（未经他人验证）
 - [库仑扭秤反平方关系的 Rattle 表述](../problems/pool/pages/legacy-6bdb1ee8edbb.zh.md)（未经他人验证）
+- [代入式（14）后，平均 g 前比式（15）多一个因子 2](../problems/pool/pages/legacy-d76ec0ac0cc9.zh.md)（未经他人验证）
+- [按投稿者对式 (15) 的解读，各段内时间倒行](../problems/pool/pages/legacy-73c0abc84b98.zh.md)（未经他人验证）
+- [按 100 mW/cm² 辐照度和所报电压、填充因子，两种电流密度即使计入舍入也算不出 30.98% 效率](../problems/pool/pages/legacy-cb9962fcd82e.zh.md)（未经他人验证）
 - [基尔霍夫电路定律的 Rattle 表述](../problems/pool/pages/legacy-c553fa3de69c.zh.md)（未经他人验证）
+- [单位圆极限环上，核 G₃ 在空间上均匀](../problems/pool/pages/legacy-a7e934c2609f.zh.md)（未经他人验证）
 - [牛顿冷却定律的 Rattle 表述](../problems/pool/pages/legacy-acffad3fd08d.zh.md)（未经他人验证）
 - [胡克弹性定律的 Rattle 表述](../problems/pool/pages/legacy-a37a6dd73d2f.zh.md)（未经他人验证）
 - [高红移发散与描述长度的单位依赖](../problems/pool/pages/legacy-0cc8f1ae4f1a.zh.md)（未经他人验证）

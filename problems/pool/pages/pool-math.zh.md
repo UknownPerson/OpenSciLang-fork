@@ -17,15 +17,39 @@
 
 | 论文 | 记录 | 类型 | 状态 | 原作者 |
 |---|---|---|---|---|
+| [A Generalized Diffusion Equation: Solutions and Anomalous Diffusion](https://doi.org/10.3390/fluids8020034) | [η 大于 −1 且 χt 为正时，式 (24) 的核非负](legacy-1d46be014109.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 | [A solution for the neutron diffusion equation in the spherical and hemispherical reactors using the residual power seri…](https://doi.org/10.3389/fphy.2023.1229142) | [球形扩散模型的外推边界与表 5 的数值核对](legacy-f3f16658bb67.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [Acoustic Waves in Piezoelectric Layered Structure for Selective Detection of Liquid Viscosity](https://doi.org/10.3390/s23177329) | [20 °C 时甘油相对水的插损增量以模式 4 最大，按接触长度折算则模式 9 最高](legacy-6a6e2e92988d.zh.md) | 复核 | 未经他人验证 | UknownPerson |
+| [Analytical Benchmark Verification of Central Difference Time Integration and Explicit FEM Models for the One-Dimensiona…](https://doi.org/10.3390/math14173124) | [固定 20 格、波数 π/10，库朗数从 0.5 降至 0.25 使相位滞后增加 24.94%](legacy-ffbd2121f048.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Approximate Closed-Form Solutions for the Maxwell-Bloch Equations via the Optimal Homotopy Asymptotic Method](https://doi.org/10.3390/math10214118) | [Maxwell–Bloch 方程的 26 项奇次谐波近似解及其周期性](legacy-d6cc05efe486.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [Asymptotic Behavior for the Discrete in Time Heat Equation](https://doi.org/10.3390/math10173128) | [全直线上的一维离散时间热方程经精确核算，热核积分为 1，体热源逐步累加](legacy-c2f48679db86.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Automated Rediscovery of the Maxwell Equations](https://doi.org/10.3390/app9142899) | [在重建的判定器中，交替使用频率 100 和 137 后，四条单频下入选的关系被拒绝](legacy-55ee959f5d24.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Boundary Stabilization of Heat Equation with Multi-Point Heat Source](https://doi.org/10.3390/math9080834) | [一个热源的位置从 0.8 移至 0.74 后，S1 变号](legacy-02908cb50b6c.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+| [Discrete Symmetry Group Approach for Numerical Solution of the Heat Equation](https://doi.org/10.3390/sym12030359) | [同一根杆做一步 Crank–Nicolson 更新，指定端温时归一化热量增加 1/4，端点零通量时守恒](legacy-cef2298627fa.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Dynamics of Soliton Solutions in Nonlocal Maxwell–Bloch Equations](https://doi.org/10.3390/math14214081) | [式（2）中固定实数 λ，同时反演时空且不取共轭，双端衰减要求 η 为奇函数](legacy-935976677abe.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Elastic Properties Measurement Using Guided Acoustic Waves](https://doi.org/10.3390/s21196675) | [自由、无耗、各向同性板的两种体波速度和厚度同比缩放后，兰姆波群速度比不变](legacy-f205647a7c32.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+| [Energy Transfer from Magnetohydrodynamic-scale Slow-mode Waves to Kinetic-scale Ion Acoustic Waves](https://doi.org/10.3847/2041-8213/ae2ac7) | [忽略等离子体系本征频率，观测推得波长 17.20 dᵢ](legacy-da1192296918.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+| [Exact Solutions for a Modified Schrödinger Equation](https://doi.org/10.3390/math7100908) | [当 ε 非零时，符号代入显示所列孤子解成立的充要条件为 k₁ + k₂ = 3](legacy-ef4de45b09a4.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
+| [Exact Solutions to Fractional Schrödinger–Hirota Equation Using Auxiliary Equation Method](https://doi.org/10.3390/axioms13100663) | [沿用引理的正号导数约定，六组图示解中有两组取同号时重合，其余四组在非奇点也有非零残差](legacy-1941897bb0a7.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [FDTD for Hydrodynamic Electron Fluid Maxwell Equations](https://doi.org/10.3390/photonics2020459) | [周期网格上使用同源电流时，精确运算保持跨半步的高斯残差](legacy-5a0c37c5e919.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Hadron spectroscopy using the light-front holographic Schrödinger equation and the ’t Hooft equation](https://doi.org/10.1103/physrevd.104.074013) | [用纵向势与横向方程复核表 V 至 VII](legacy-7daa7fbe2201.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [Homotopy Perturbation ρ-Laplace Transform Method and Its Application to the Fractional Diffusion Equation and the Fract…](https://doi.org/10.3390/fractalfract3020014) | [全直线上取正振幅 A 的高斯脉冲，一阶摄动后恰在 κ 大于 1/2 时出现负值](legacy-b85e435c9f43.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Inverse Boundary Conditions Interface Problems for the Heat Equation with Cylindrical Symmetry](https://doi.org/10.3390/sym16081065) | [双层圆柱解满足界面温度与通量连续](legacy-876e200079df.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [Long-Term Residual Stress Monitoring via Surface Acoustic Waves Using Piezoelectric Patch Transducers](https://doi.org/10.3390/app152011132) | [钢材载荷与应力对应 100 mm²](legacy-b139045a4671.zh.md) | 复核 | 未经他人验证 | UknownPerson |
+| [Lorentz Transformation in Maxwell Equations for Slowly Moving Media](https://doi.org/10.3390/sym14081641) | [先将场变换到介质共动系，应用本构关系再变回实验室系](legacy-eb0363e24647.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [Low-Complexity Numerical Approach for the Diffusion Equation with Variable Diffusion Coefficient](https://doi.org/10.3390/math14020285) | [在空间截断误差为零的径向扩散精确解上，两种刊出格式的时间收敛阶均为一阶，中点 Crank–Nicolson 对照达到二阶](legacy-7daae22bd7c0.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
+| [Maximizing the symmetry of Maxwell’s equations](https://doi.org/10.3389/fphy.2024.1388397) | [若两式描述同一介质波速，仅在折射率为 √2 时相容](legacy-6bc6b683131e.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
+| [Modulation of Surface Elastic Waves and Surface Acoustic Waves by Acoustic–Elastic Metamaterials](https://doi.org/10.3390/cryst14110997) | [归一化测点信号不足以检验能流守恒](legacy-b7313845244b.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [New Stable, Explicit, Shifted-Hopscotch Algorithms for the Heat Equation](https://doi.org/10.3390/mca26030061) | [精确的双节点反例表明，五阶段 S3 的局部凸更新仍可改变绝热无源链的热容加权能量](legacy-088c445a756d.zh.md) | 反例 | 未经他人验证 | UknownPerson |
+| [Nondestructive Evaluation of Thermal Aging in Al6061 Alloy by Measuring Acoustic Nonlinearity of Laser-Generated Surfac…](https://doi.org/10.3390/met10010038) | [三种收发方式都在 20 分钟、2 小时和 100 小时出现局部谷值](legacy-6ac615011cf3.zh.md) | 复核 | 未经他人验证 | UknownPerson |
+| [Numerical Simulation of Feller’s Diffusion Equation](https://doi.org/10.3390/math7111067) | [按印刷显式格式取 γ = 0，固定累计概率仍允许节点加权和改变](legacy-3d665f36b6ef.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [On the Directivity of Acoustic Waves Generated by the Angle Beam Wedge Actuator in Thin-Walled Structures](https://doi.org/10.3390/act8030064) | [取表 1 中心值与 4 mm 自由板厚度，水平剪切波一阶截止频率约为 187.989 kHz](legacy-d41a0ab43953.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [On the Fractional Wave Equation](https://doi.org/10.3390/math8060874) | [在另设的有限记忆离散模型中，分数阶介于 1 和 2 时，固定窗口的最坏截断误差界随时间无界增长，交错振荡历史则给出有界对照](legacy-cbfcd8035d93.zh.md) | 提案 | 未经他人验证 | ExamineeRedBamboo |
+| [Relative Humidity Measurement of Air in Low-Temperature Ranges Using Low-Frequency Acoustic Waves and Correlation Signa…](https://doi.org/10.3390/s22166238) | [显示温度同为 37.8 °C 的两条记录相差 5.20 微秒](legacy-7881d1c4c9aa.zh.md) | 复核 | 未经他人验证 | UknownPerson |
+| [Sixth-Order Combined Compact Finite Difference Scheme for the Numerical Solution of One-Dimensional Advection-Diffusion…](https://doi.org/10.3390/math9091027) | [四点周期扩散算例中，紧致空间算子接入四阶龙格库塔法后，同一步保持总量且没有放大任何傅里叶模态，非负脉冲仍出现负值](legacy-046f9274568e.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [The Secular Dressed Diffusion Equation](https://doi.org/10.3390/universe9020068) | [在另设的零通量离散模型中，取 DΔt/Δv² = 3/4，中心单位脉冲一步后的最小值为 −1/2，质量和能量恒等式仍精确成立](legacy-b807995432ec.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Transmission of Low-Frequency Acoustic Waves in Seawater Piping Systems with Periodical and Adjustable Helmholtz Resona…](https://doi.org/10.3390/jmse5040056) | [气水混合腔容抗公式中体积模量的平方是否量纲相容](legacy-101a4667bb92.zh.md) | 复核 | 未经他人验证 | GavinNull |
+| [Traveling Wave Solutions for Time-Fractional mKdV-ZK Equation of Weakly Nonlinear Ion-Acoustic Waves in Magnetized Elec…](https://doi.org/10.3390/sym15020361) | [按式 (5) 的字面极限所得时间幂次与式 (10) 不同](legacy-b26125aed053.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Tychonoff Solutions of the Time-Fractional Heat Equation](https://doi.org/10.3390/fractalfract6060292) | [无源、零初值的分数阶热方程例子在 t = 0.6 时，有限区间内热量约为 0.201389](legacy-fa2c55c522bc.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
 
 ## 参与

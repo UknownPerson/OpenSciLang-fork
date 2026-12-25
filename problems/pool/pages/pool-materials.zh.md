@@ -17,14 +17,38 @@
 
 | 论文 | 记录 | 类型 | 状态 | 原作者 |
 |---|---|---|---|---|
+| [An Investigation of the Indentation Elastic Modulus for Metal Films on Flexible Substrates Considering the Substrate Ef…](https://doi.org/10.3390/ma18010154) | [已知基底权重时，式 (6) 可反推薄膜柔量](legacy-15dfbcacd6dc.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [Application of Generalized S-Transform in the Measurement of Dynamic Elastic Modulus](https://doi.org/10.3390/app14145995) | [九件试样中，GST 的共振频率重复测量标准差有七件低于 FFT，其中五件的均值却离扫频参考读数更远](legacy-6c6bf4b81143.zh.md) | 复核 | 未经他人验证 | UknownPerson |
+| [Application of Pipe Ring Notched Tensile (PRNT) Specimens to Fracture Mechanics Testing of Ductile Metallic Materials](https://doi.org/10.3390/met15040410) | [P235TR1 管环缺口拉伸模型中，裂宽比相同不足以沿用塑性 J 的几何标定](legacy-1f37cbf94217.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [Benchmarking the Elastic Modulus of Conjugated Polymers with Nanoindentation](https://doi.org/10.1021/acs.macromol.4c03081) | [取约化模量 1173 MPa、泊松比 0.35，式 (4) 算得 1029.3 MPa，原文报告 938 MPa](legacy-a776cc3ba140.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Comparison of Elastic Modulus Calculations in ASTM D7205 and CSA S806 for CFRP Rebar Under Elevated Temperature](https://doi.org/10.3390/polym17152143) | [固定碳纤维复合材料试样或合成曲线，只改弦模量的计算区间，检查舍入后的差异是否仍超过指定阈值](legacy-be06ff7cb6a8.zh.md) | 反例 | 未经他人验证 | UknownPerson |
+| [Degradation of Elastic Modulus of Ordinary Concrete Under Flexural Fatigue Loading](https://doi.org/10.3390/infrastructures11030099) | [由六组弯曲疲劳数据复核模量衰减速率与应力范围的关系](legacy-d300c91e308a.zh.md) | 复核 | 未经他人验证 | UknownPerson |
+| [Densification: A Route towards Enhanced Thermal Conductivity of Epoxy Composites](https://doi.org/10.3390/polym13020286) | [同一试样复热后损失的热导率恢复了约 93%](legacy-09c6683c66eb.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [Direct Determination of Dynamic Elastic Modulus and Poisson’s Ratio of Timoshenko Rods](https://doi.org/10.3390/vibration2010010) | [两根自由端圆杆可以具有相同的一阶扭转频率和不同的动态弹性模量](legacy-a9bbd89dd563.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [Effect of Rod-like Structure on Fatigue Life, Short Surface Crack Initiation and Growth Characteristics of Extruded Alu…](https://doi.org/10.3390/ma14247538) | [核对图 10 中挤压 A2024-T3 试件的疲劳数据](legacy-48f7a42c5454.zh.md) | 反例 | 未经他人验证 | UknownPerson |
+| [Effective Thermal Conductivity and Borehole Thermal Resistance in Selected Borehole Heat Exchangers for the Same Geology](https://doi.org/10.3390/en15031152) | [把热响应试验分为流体功率、自然对数拟合斜率和有效导热率三步，利用原表条件明确的一行区分额定热功率和实测均值](legacy-a79afc9cf9e2.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [Effects of Hardening Model and Variation of Elastic Modulus on Springback Prediction in Roll Forming](https://doi.org/10.3390/met9091005) | [两条正值单调曲线在已测预应变范围内完全吻合，范围外却可给出不同的弦模量](legacy-cb66ed848f85.zh.md) | 反例 | 未经他人验证 | UknownPerson |
+| [Elastic Modulus Measurement at High Temperatures for Miniature Ceramic Samples Using Laser Micro-Machining and Thermal …](https://doi.org/10.3390/ma17184636) | [从探针边缘位移推算中心挠度和模量时，只改加载几何即可复现所报模量比](legacy-f6dd6df8ab8f.zh.md) | 复核 | 未经他人验证 | UknownPerson |
 | [Equibiaxial Strained Oxygen Adsorption on Pristine Graphene, Nitrogen/Boron Doped Graphene, and Defected Graphene](https://doi.org/10.3390/ma13214945) | [若氧分子吸附总结合能相同，单空位与完整石墨烯体系分别按 33 和 34 个原子归一化，前者的每原子结合能就会高约 3%](legacy-37fdecdbe3c1.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Estimating the Thermal Conductivity of Unsaturated Sand](https://doi.org/10.3390/app14093673) | [由孔隙率和干态颗粒导热率复核图 8 的砂样模型](legacy-1a3be4525251.zh.md) | 提案 | 未经他人验证 | GavinNull |
+| [Experimental study on flexural strength and effective elastic modulus of granular ice in the Bohai Sea, China](https://doi.org/10.3389/fenrg.2022.970051) | [固定应变率时，冰梁强度与模量的拟合比在孔隙率 39.48‰ 处最低](legacy-eb1bc260bf81.zh.md) | 复核 | 未经他人验证 | UknownPerson |
 | [Fracture Mechanics Solutions for Interfacial Cracks between Compressible Thin Layers and Substrates](https://doi.org/10.3390/coatings9030152) | [裂纹模型中 ω 展开式的误差能否满足给定上界](legacy-273ae7260f43.zh.md) | 复核 | 未经他人验证 | GavinNull |
 | [Fracture Mechanics of Tetragraphene: Effects of Structural Variations and Loading Conditions](https://doi.org/10.3390/c11030040) | [300 K 下的 I 型钝裂尖，固定泊松比并用不同模量重标定同一位移场，临界应力强度因子之比随之改变](legacy-6136c6293146.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Fracture Mechanics—Theory, Modeling and Applications](https://doi.org/10.3390/app11167371) | [四页断裂力学社论只在行文中两次出现应力记号，无法据此重建计算](legacy-266c57125e2d.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
+| [High-Sensitivity Pressure Sensors Based on a Low Elastic Modulus Adhesive](https://doi.org/10.3390/s22093425) | [应变绝对值相同，双面应变差输出仍可能不同](legacy-c9e2570824e7.zh.md) | 反例 | 未经他人验证 | UknownPerson |
+| [Influence of coplanar double fissures on failure characteristics of sandstone and fracture mechanics analysis](https://doi.org/10.3389/feart.2023.1180636) | [人工类岩试件的裂隙角同为 45°，岩桥从 14 毫米增至 21 毫米时，裂隙由间接连接变为未连接](legacy-69f15e28354d.zh.md) | 反例 | 未经他人验证 | UknownPerson |
+| [Influence of the Number of Parallel-Joints on Size Effect of Elastic Modulus and Characteristic Elastic Modulus](https://doi.org/10.3389/feart.2022.862850) | [试样尺寸固定时，模量随平行节理数增加而下降](legacy-d295b7432616.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+| [Mechanical Properties and Elastic Modulus Prediction of Mixed Coal Gangue Concrete](https://doi.org/10.3390/ma18061240) | [两组煤矸石混凝土的抗压强度仅差 0.1 MPa](legacy-19aafdc4dd24.zh.md) | 反例 | 未经他人验证 | UknownPerson |
+| [Modelling Thermal Conductivity of Porous Thermal Barrier Coatings](https://doi.org/10.3390/coatings9020101) | [按 24 种加入顺序迭代并平均，五相热导率模型复算 13 项表值的偏差均不超过 0.52%](legacy-282f4b716f1b.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Multilayer Graphene as an Endoreversible Otto Engine](https://doi.org/10.3390/nano13091548) | [单层石墨烯热机的最大功率效率是否恰等于 CA 效率](legacy-61737a0ab294.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [On the Symmetric Character of the Thermal Conductivity Tensor via Tensor Analysis](https://doi.org/10.3390/sym17101744) | [一个含非零反对称部分的霍尔型张量保持正耗散，行列式为 65](legacy-7c50ecf24786.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Perspective of graphene-based electronic devices: Graphene synthesis and diverse applications](https://doi.org/10.1063/1.5054823) | [两篇石墨烯综述缺乏可对齐的层数与归一化信息](legacy-b42e1175eb23.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
 | [Review of Experimental, Theoretical and Numerical Advances in Multi-Crack Fracture Mechanics](https://doi.org/10.3390/math12243881) | [拟议裂纹能量模型中，几何相似且材料阈值固定时，名义破坏应力随尺度 λ 按 λ^(−1/2) 变化](legacy-fd01db3d8533.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Simultaneous Measurement of Thermal Conductivity and Volumetric Heat Capacity of Thermal Interface Materials Using Ther…](https://doi.org/10.1021/acsaelm.4c00691) | [计入热导率与体积热容的相关性，样品 2 热扩散率的一阶相对标准不确定度为 7.91%](legacy-bf3218bc7638.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [Steel Catenary Riser Fatigue Assessment: Fracture Mechanics Approach Versus S–N Curve Method](https://doi.org/10.3390/ma17225677) | [裂纹路径都在同一 Paris 区段时，长度放大四倍、应力范围不变，扩展周次约为原来的 0.54337 倍](legacy-7c2bfa431e94.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [The Effect of Hybridized Carbon Nanotubes, Silica Nanoparticles, and Core-Shell Rubber on Tensile, Fracture Mechanics a…](https://doi.org/10.3390/nano9071057) | [橡胶与二氧化硅混合配方的断裂韧度高于两种单填料配方](legacy-2eab008ab010.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [The Effects of Graphene Oxide and Reduced Graphene Oxide Conductive Additives on Activated Carbon Supercapacitors](https://doi.org/10.3390/pr10112190) | [四组电容器循环数据能否同时满足斜率、标准差与决定系数](legacy-95602faa389d.zh.md) | 反例 | 未经他人验证 | UknownPerson |
+| [Thermal Flow Meter with Integrated Thermal Conductivity Sensor](https://doi.org/10.3390/mi14071280) | [合成传感器算例中，固定温差时气隙加倍使单位长度热流减半](legacy-1e6d6120e980.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 
 ## 参与
 

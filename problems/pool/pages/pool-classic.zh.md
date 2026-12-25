@@ -18,10 +18,15 @@
 | 论文 | 记录 | 类型 | 状态 | 原作者 |
 |---|---|---|---|---|
 | [A collagen derivative as a candidate substrate for E. coli Ebg](https://conjectures.claude.com/genome-gazing/32) | [候选底物假说的出处与解释范围](legacy-dc594828bef7.zh.md) | 提案 | 未经他人验证 | GavinNull |
-| [A. Einstein · On the Electrodynamics of Moving Bodies](https://en.wikisource.org/wiki/On_the_Electrodynamics_of_Moving_Bodies) | [相对论速度合成的 Rattle 表述](legacy-501600add533.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
+| [A. Einstein · On the Electrodynamics of Moving Bodies](https://en.wikisource.org/wiki/On_the_Electrodynamics_of_Moving_Bodies) | [两个同为 3c/5 的速度在不同惯性系中如何合成](legacy-ef80c2367068.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+|  | [爱因斯坦第 5 节的十个速度合成算例](legacy-b375f2f67f3f.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+|  | [扩展共线速度合成的数值检验](legacy-277711e6b5e0.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+|  | [用乘法表示共线速度合成](legacy-53fa449cd8ce.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+|  | [相对论速度合成的 Rattle 表述](legacy-501600add533.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
 | [Animal inteins and mobile polymerase genes](https://conjectures.claude.com/genome-gazing/34) | [动物内含肽起源假说的证据核查](legacy-357922b9f835.zh.md) | 提案 | 未经他人验证 | GavinNull |
 | [Bacterial enzyme relatives in reef-building corals](https://conjectures.claude.com/genome-gazing/33) | [珊瑚中酶同源关系的出处核查](legacy-4da07f5d7443.zh.md) | 提案 | 未经他人验证 | GavinNull |
-| [C.-A. Coulomb · Premier Mémoire sur l'Électricité et le Magnétisme](https://archive.org/details/mmoiressurllectr00coul) | [库仑扭秤反平方关系的 Rattle 表述](legacy-6bdb1ee8edbb.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
+| [C.-A. Coulomb · Premier Mémoire sur l'Électricité et le Magnétisme](https://archive.org/details/mmoiressurllectr00coul) | [库仑 1785 年三组扭秤读数的复算](legacy-aa901273198d.zh.md) | 复核 | 未经他人验证 | Ephemeral6 |
+|  | [库仑扭秤反平方关系的 Rattle 表述](legacy-6bdb1ee8edbb.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
 |  | [由原版扫描件检查库仑定律与模型假设](legacy-9f8a40efb840.zh.md) | 反例 | 未经他人验证 | GavinNull |
 |  | [多种条件下库仑定律的适用边界](legacy-9e8d3602bf9c.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Can a CO–CH₂ pathway through ketene explain acetate selectivity?](https://arxiv.org/abs/2607.08003) | [核对反应路径与实验覆盖范围](legacy-f94a0f9eb8ed.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
@@ -48,10 +53,16 @@
 | [Expansion history · H(z)² = ｜θ₀｜^(｜θ₁｜^x)](https://arxiv.org/pdf/2211.11461v2#page=9) | [双指数模型的极限行为与单位变换](legacy-10c91ee38754.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [F027 · Can ring opening and fluorine uptake jointly stabilize the interphase?](https://arxiv.org/pdf/2611.40689v2#page=7) | [核对添加剂分类与脱氟结论](legacy-889e8db8b88b.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [F062 · Can a fluoromethyl carbonate promote LiF and carbonate in the SEI?](https://arxiv.org/pdf/2611.40689v2#page=7) | [比较十五种电解液添加剂的模型判断](legacy-b600f5120f99.zh.md) | 复核 | 未经他人验证 | GavinNull |
-| [G. Galilei · Dialogues Concerning Two New Sciences](https://en.wikisource.org/wiki/Dialogues_Concerning_Two_New_Sciences/Third_Day) | [伽利略运动学关系的 Rattle 表述](legacy-9e21a34b312b.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
+| [G. Galilei · Dialogues Concerning Two New Sciences](https://en.wikisource.org/wiki/Dialogues_Concerning_Two_New_Sciences/Third_Day) | [伽利略奇数律成立所需的三个前提](legacy-18313c622f38.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+|  | [伽利略运动学关系的 Rattle 表述](legacy-9e21a34b312b.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
 |  | [阻力、滚动与径向重力对落体模型的影响](legacy-b23435ea19d8.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [G. Kirchhoff · Ueber den Durchgang eines elektrischen Stromes durch eine Ebene](https://zenodo.org/records/2422851) | [基尔霍夫电路定律的 Rattle 表述](legacy-c553fa3de69c.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
+| [G. Kirchhoff · Ueber den Durchgang eines elektrischen Stromes durch eine Ebene](https://zenodo.org/records/2422851) | [基尔霍夫 1845 年原文中的电路定律](legacy-af77ff534802.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+|  | [基尔霍夫电路定律的 Rattle 表述](legacy-c553fa3de69c.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
 |  | [从麦克斯韦方程到集总电路的适用范围](legacy-bdaf1ce6967d.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [G. S. Ohm · Die galvanische Kette](https://textgridrep.de/browse/4bpj1.0) | [欧姆第 24 节讨论的稳态回路范围](legacy-1eb6c4e0628e.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+|  | [由德文版页图复核欧姆公式及符号](legacy-0565884b247e.zh.md) | 复核 | 未经他人验证 | Ephemeral6 |
+|  | [欧姆原文中的局部规律与符号方向](legacy-a643f79eb26a.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+|  | [核对欧姆原式的德文与英文页码](legacy-d1500b2a7e39.zh.md) | 复核 | 未经他人验证 | Ephemeral6 |
 | [G. S. Ohm · The Galvanic Circuit](https://en.wikisource.org/wiki/Page:Scientific_Memoirs,_Vol._2_%281841%29.djvu/490) | [欧姆德文版的单段关系](legacy-fda95f8a38c8.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 |  | [欧姆第 20 节的分压式与现代模型](legacy-39a561253512.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 |  | [欧姆英译本第 416 页的单段关系](legacy-7ede1a428765.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
@@ -62,27 +73,56 @@
 |  | [多方模型的次维里状态与截断](legacy-aee8a4d00d5d.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Halo distribution · Free exponent in the energy power law](https://arxiv.org/abs/2611.35205) | [超 Plummer 模型的总质量与截距](legacy-8aa4436c4dc5.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Halo distribution · Power law in the energy ratio](https://arxiv.org/abs/2611.35205) | [晕模型中的分界曲线、对数底与一一对应](legacy-8c9f9decab29.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
-| [I. Newton · Principia](https://en.wikisource.org/wiki/The_Mathematical_Principles_of_Natural_Philosophy_%281729%29/Axioms,_or_Laws_of_Motion) | [牛顿推论一的 Rattle 表述](legacy-fe8e5f3f3f5b.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
-| [I. Newton · Scala graduum caloris](https://archive.org/details/philtrans07084697) | [牛顿冷却定律原始测量的复核](legacy-cb82eb448265.zh.md) | 复核 | 未经他人验证 | Monkeypox966 |
+| [I. Newton · Principia](https://en.wikisource.org/wiki/The_Mathematical_Principles_of_Natural_Philosophy_%281729%29/Axioms,_or_Laws_of_Motion) | [从有向位移重建平行四边形](legacy-4cf93f335fa9.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+|  | [复核牛顿推论一的几何构造](legacy-b84be24a69df.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+|  | [牛顿力的平行四边形原文与译文比较](legacy-7371c281723c.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+|  | [Motte 英译本推论一的页码与证明前提](legacy-7a764e1d68cc.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+|  | [牛顿推论一的 Rattle 表述](legacy-fe8e5f3f3f5b.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
+| [I. Newton · Scala graduum caloris](https://archive.org/details/philtrans07084697) | [三点等间隔样本能否区分不同冷却模型](legacy-200c5c91c2ac.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+|  | [牛顿冷却定律原始测量的复核](legacy-cb82eb448265.zh.md) | 复核 | 未经他人验证 | Monkeypox966 |
 |  | [牛顿冷却定律的 Rattle 表述](legacy-acffad3fd08d.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
 |  | [冷却定律参数的可辨识性与量化误差](legacy-1b17f207c82d.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [Independent origins of heavy-chain antibodies in hippos](https://conjectures.claude.com/genome-gazing/111) | [哺乳动物重链抗体来源的证据核对](legacy-22d5f49e9a0f.zh.md) | 提案 | 未经他人验证 | GavinNull |
 | [Inheritance of fragmented viral DNA in bread molds](https://conjectures.claude.com/genome-gazing/39) | [真菌中 DNA 片段遗传假说的证据核查](legacy-e03dfeea2b53.zh.md) | 提案 | 未经他人验证 | GavinNull |
-| [J. Kepler · Harmonices Mundi](https://archive.org/details/ioanniskepplerih00kepl/page/n280/mode/2up) | [开普勒第三定律的 Rattle 表述](legacy-2fa7afddf5d1.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
+| [J. Kepler · Harmonices Mundi](https://archive.org/details/ioanniskepplerih00kepl/page/n280/mode/2up) | [开普勒第三定律中中心天体与伴星质量的条件](legacy-311a2b51e9e1.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+|  | [开普勒第三定律的 Rattle 表述](legacy-2fa7afddf5d1.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
 |  | [开普勒 1619 年原始表格与质心修正](legacy-b1836bb0a992.zh.md) | 复核 | 未经他人验证 | Monkeypox966 |
 |  | [舍入何时改变开普勒定律的检验结论](legacy-c4c0f9ed1532.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [Maternal allele silencing in mature peanut leaves](https://conjectures.claude.com/genome-gazing/232) | [植物亲本效应的混杂因素与证据来源](legacy-778067b9a264.zh.md) | 提案 | 未经他人验证 | GavinNull |
 | [Mirror symmetry and long beta hairpins in copepod proteins](https://conjectures.claude.com/genome-gazing/294) | [桡足类蛋白结构对称性的文献核对](legacy-cce2849f009b.zh.md) | 提案 | 未经他人验证 | GavinNull |
-| [OpenStax · University Physics II](https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel) | [在另一台主机上复核电路模型的构建](legacy-2d04a386d524.zh.md) | 复核 | 未经他人验证 | Monkeypox966 |
+| [OpenStax · University Physics II](https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel) | [稳态直流支路中电阻相加的适用范围](legacy-f76d64e22988.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+|  | [串联电阻函数的输入输出位宽与约束](legacy-d74638244016.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+|  | [串联规则的单一路径前提](legacy-9e1247d50017.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+|  | [何时允许零欧姆元件进入串联规则](legacy-fdf70b6d7759.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+|  | [电压驱动的两种电路模型如何接入串联计算](legacy-30c240d976fb.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+|  | [串联计算的静态检查与未完成的构建](legacy-4ebd57b9ede2.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+|  | [串联电阻与电压降的组合顺序](legacy-59d7efa1248c.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+|  | [从上游源码核对串联模型的证明条件](legacy-7069c9e29926.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+|  | [复查电路基线库的构建与验证记录](legacy-87bdd825fbf0.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+|  | [基线电路库中契约的覆盖范围](legacy-94cd85bb17d0.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+|  | [两正电阻并联的节点条件](legacy-03fb08fc368b.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+|  | [三条自然数等式的约束范围](legacy-f61afbac5e96.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+|  | [从串联电阻计算电压降时的位宽约束](legacy-18978483edf1.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+|  | [电路组合后的契约能否覆盖各项前提](legacy-b2df096e9c48.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+|  | [在另一台主机上复核电路模型的构建](legacy-2d04a386d524.zh.md) | 复核 | 未经他人验证 | Monkeypox966 |
 |  | [形式化断言何时因前提不成立而自动通过](legacy-de323f48b4aa.zh.md) | 复核 | 未经他人验证 | Monkeypox966 |
 |  | [并联电阻公式的 Rattle 表述](legacy-f8f73423ead5.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
 |  | [六个计算模型中形式化约束与原始定义的对应](legacy-67967fb4e32c.zh.md) | 未得到结论 | 未经他人验证 | GavinNull |
 |  | [母线馈电方式与量化对并联模型的影响](legacy-5612322f2b80.zh.md) | 反例 | 未经他人验证 | Agonionce |
-| [R. Boyle · A Defence of the Doctrine touching the Spring and Weight of the Air](https://quod.lib.umich.edu/e/eebo/A28956.0001.001/1:4.2.5?rgn=div3;view=fulltext) | [用 Rattle 表述波义耳等温气体定律](legacy-5a16ffda5e73.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
+| [OpenStax · University Physics II](https://openstax.org/books/university-physics-volume-2/pages/9-4-ohms-law) | [八位加法回绕导致电压降丢失](legacy-6af9a1304bda.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+|  | [电压降计算中另外四组边界输入](legacy-65bb571b30a1.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+|  | [电压降乘法在十六位整数中首次回绕的输入](legacy-0451dc201f71.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+|  | [自热条件下恒定电阻假设的限制](legacy-a50e6de5a43f.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+|  | [电压模型的两类物理前提失效](legacy-bf91c0143051.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+| [R. Boyle · A Defence of the Doctrine touching the Spring and Weight of the Air](https://quod.lib.umich.edu/e/eebo/A28956.0001.001/1:4.2.5?rgn=div3;view=fulltext) | [复算波义耳 1662 年压缩表的 25 行乘积](legacy-b3a7665a5b4c.zh.md) | 复核 | 未经他人验证 | Ephemeral6 |
+|  | [用 Rattle 表述波义耳等温气体定律](legacy-5a16ffda5e73.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
 |  | [真实气体与绝热条件下波义耳定律的适用范围](legacy-d95d17f63efd.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [R. Descartes · La Dioptrique](https://fr.wikisource.org/wiki/Page:%C5%92uvres_de_Descartes,_%C3%A9d._Cousin,_tome_V.djvu/29) | [折射定律的 Rattle 表述](legacy-8ec4d7ef48ac.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
+| [R. Descartes · La Dioptrique](https://fr.wikisource.org/wiki/Page:%C5%92uvres_de_Descartes,_%C3%A9d._Cousin,_tome_V.djvu/29) | [用半弦重读笛卡尔的折射定律](legacy-84e9de13c0df.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+|  | [折射定律的 Rattle 表述](legacy-8ec4d7ef48ac.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
 |  | [临界角附近的量化与色散](legacy-cd116c321af1.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [R. Hooke · Lectures de Potentia Restitutiva](https://archive.org/details/bim_early-english-books-1641-1700_lectures-de-potentia-res_hooke-robert_1678/page/n2/mode/1up) | [胡克弹性定律的 Rattle 表述](legacy-a37a6dd73d2f.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
+| [R. Hooke · Lectures de Potentia Restitutiva](https://archive.org/details/bim_early-english-books-1641-1700_lectures-de-potentia-res_hooke-robert_1678/page/n2/mode/1up) | [胡克 1678 年原文的比例关系](legacy-4d95a82bd302.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+|  | [两根线性弹簧静态串联时柔度相加](legacy-661a1daccca2.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+|  | [胡克弹性定律的 Rattle 表述](legacy-a37a6dd73d2f.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
 |  | [弹簧串联模型的 Rattle 表述](legacy-7bbeb94b8e72.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
 |  | [弹簧自重、预载与量化的影响](legacy-a3ac7fb28f0f.zh.md) | 反例 | 未经他人验证 | Agonionce |
 |  | [弹性限度与离散模型的误差](legacy-91cb09db5fd7.zh.md) | 反例 | 未经他人验证 | Feynman724 |

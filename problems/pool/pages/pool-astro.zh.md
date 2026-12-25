@@ -17,18 +17,45 @@
 
 | 论文 | 记录 | 类型 | 状态 | 原作者 |
 |---|---|---|---|---|
+| [A Massive and Eccentric Binary Millisecond Pulsar in the Globular Cluster M10](https://doi.org/10.3847/1538-4357/aea6af) | [M10A 和 M92B 的最低伴星质量是否同为 0.20 个太阳质量](legacy-59448e00469e.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [Chemistry does general relativity: reaction-diffusion waves can model gravitational lensing](https://doi.org/10.3389/fphy.2023.1315966) | [网格步长为 1 时，二次场的拉普拉斯算子真值为 16，印刷的九点格式算得 96](legacy-ddff65d831ad.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
+| [Complex Riemannian Spacetime: Removal of Black Hole Singularities and Black Hole Paradoxes](https://doi.org/10.3390/axioms14060440) | [当 Rᵣ = rₛ 且 ξ 为正，由 α 的模定义的实标量满足 (1 + z)⁴ = 1 + (rₛ/ξ)²，通常与复总红移的模不同](legacy-66dbe6f7ce80.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Coupling light waves to gravitational waves](https://doi.org/10.1103/g96h-6dg6) | [式（9）与图 2 都给出 −1 边带的相互作用长度较短，+1 边带约为其三倍](legacy-310b135b43fd.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Dark matter and dark energy denote the gravitation of the expanding universe](https://doi.org/10.3389/fphy.2022.995977) | [若背景加速度 a 为正的常量，式 (24) 的旋转速度在远处随 √(ar) 增长](legacy-c6be26e1807d.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
+| [Dark matter from dark photons: A taxonomy of dark matter production](https://doi.org/10.1103/physrevd.100.095018) | [暗物质质量取 3 GeV、两种有效自由度均不低于 10.75 时，估算毫电荷至少为 10⁻¹²](legacy-ab40143be8c2.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Dark-Matter–Electron Detectors for Dark-Matter–Nucleon Interactions](https://doi.org/10.1103/6qqv-rl7q) | [观测到四个事件时，背景假设从零改为四，95% 置信区间由 [1.37, 9.76] 变为 [0, 5.76]](legacy-a8a41e81832c.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Exoplanets Catalogue Analysis: The Distribution of Exoplanets at FGK Stars by Mass and Orbital Period Accounting for th…](https://doi.org/10.3390/atmos14020353) | [调整投影质量后，两种轨道都能给出 HD 80606 b 的径向速度半振幅](legacy-90b9d1af61bb.zh.md) | 复核 | 未经他人验证 | UknownPerson |
 | [Explaining JWST Counts with Galaxy Formation Models](https://doi.org/10.3847/1538-4357/ade700) | [固定光度函数并统一星等阈值后，仅由观测体积差异，红移 1 至 2 区间的每平方度星系数可达 0 至 1 区间的约 2.81 倍](legacy-4306d4331ac1.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Exploring complexity measures for analysis of solar wind structures and streams](https://doi.org/10.5194/npg-32-309-2025) | [太阳活动序列的水平可视图指数和复杂度复核](legacy-594ae19f61b6.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [GW170817: Observation of Gravitational Waves from a Binary Neutron Star Inspiral](https://doi.org/10.1103/physrevlett.119.161101) | [GW170817 前利文斯顿应变数据的版本差异](legacy-ac16c72610cb.zh.md) | 复核 | 未经他人验证 | UknownPerson |
+| [Gravitational Lens Time Delays Using Polarization Monitoring](https://doi.org/10.3390/galaxies5040076) | [图 2 已将 A 像平移 40 天，偏振曲线对齐无法独立测出这一时延](legacy-c6023eb6c782.zh.md) | 复核 | 未经他人验证 | UknownPerson |
 | [Gravitational Lensing of Continuous Gravitational Waves](https://doi.org/10.3390/universe7120502) | [观测者系的时延和放大率绝对值之比只能确定透镜质量与（1＋红移）的乘积](legacy-23dd8e0ca17d.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Gravitational lensing by rotating wormholes](https://doi.org/10.1103/physrevd.97.024042) | [取 b₀ = 4m、a_T = ma_K 时，Teo 与 Kerr 的弱偏折截断式重合](legacy-41667c019caa.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Gravity-darkening Exponents for MESA Stellar Evolution Models](https://doi.org/10.3847/2515-5172/ae244d) | [机读表 1 能否按年龄还原恒星参数 β](legacy-6968db49bd6a.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [Identifying Companions in Pulsar Binary Systems via Gaia Data](https://doi.org/10.3390/universe11110358) | [假设误差独立，仅换用 Gaia DR3 自行标准误，J0437−4715 的赤纬方向偏差就从 8.951σ 降至 1.181σ，不能据此否定伴星身份](legacy-dc7f1bb922b0.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [Impact of black hole spin on low-mass black hole–neutron star mergers](https://doi.org/10.1093/mnras/stag652) | [在 DD2 模拟中，去掉零自旋点后，快速抛射质量与自旋的线性拟合 R² 从 0.1588 升至 0.6387](legacy-8100ad84c01e.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+| [Is Earendel a Star? Investigating the Sunrise Arc Using JWST Strong and Weak Gravitational Lensing Analyses](https://doi.org/10.3847/1538-4357/ae07da) | [Earendel 的两种候选配对给出相同的三角形朝向序列](legacy-32b469a35645.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [Looking for timing variations in the transits of 16 exoplanets](https://doi.org/10.1093/mnras/stae854) | [GJ 1214 b 的三次凌星相对旧星历都偏晚](legacy-a7cd8d38fa0e.zh.md) | 反例 | 未经他人验证 | UknownPerson |
 | [Mass density structuring around galaxy formation sites: impact on galaxy basic properties](https://doi.org/10.1093/mnras/stag147) | [在没有演化的合成星系样本中，只改旋转分组阈值，轴比中位数之差就从 11/25 增至 12/25](legacy-87ea9cb034be.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 | [Measuring Supermassive Black Hole Masses with H2O Megamasers: Observations, Methods, and Implications for Black Hole De…](https://doi.org/10.3390/universe11120415) | [由总光度和爱丁顿光度复算表 3 的光度比](legacy-880f4bd93f8f.zh.md) | 复核 | 未经他人验证 | GavinNull |
+| [Multimessenger Exoplanets: Combining Infrared Excess and Astrometry with Gravitational-wave Detections of Double White …](https://doi.org/10.3847/1538-4357/aea07d) | [假定双白矮星距离为 150 秒差距并固定引力波频率，其中一颗星的质量增大 5% 时，模型的行星探测质量下限约降 2.4%](legacy-c4569d21f24b.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Noise and solar-wind/magnetosphere coupling studies: Data](https://doi.org/10.3389/fspas.2022.990789) | [在 721 个完整小时中，先平均横向磁场再算 sin(θ/2)，均值只差 0.00275，因子不超过 0.10 的小时数却从 7 增至 25](legacy-51d2522b4256.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [One-Dimensional Convolutional Neural Networks for Detecting Transiting Exoplanets](https://doi.org/10.3390/axioms12040348) | [把表列恒星半径换成式（9）的估值，中心凌星时长从 2.649 小时变为 6.743 小时](legacy-99e16f9ce75f.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+|  | [图 9 的 TSS 为 0.980434](legacy-9e2e0258ddaf.zh.md) | 复核 | 未经他人验证 | Monkeypox966 |
 | [PSR J1947−1120: A New Huntsman Millisecond Pulsar Binary](https://doi.org/10.3847/1538-4357/ada897) | [PSR J1947−1120 的光度是否都按 5.4 kpc 距离换算](legacy-c2b674968557.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [Recent Observations of Gravitational Waves by LIGO and Virgo Detectors](https://doi.org/10.3390/universe7050137) | [复核 GW190425 源参考系中的啁啾质量](legacy-f29af32afa5e.zh.md) | 复核 | 未经他人验证 | GavinNull |
+| [Rotational Shearing Interferometer in Detection of the Super-Earth Exoplanets](https://doi.org/10.3390/app12062840) | [旋转剪切干涉条纹的方向与最短周期](legacy-56bdba7b9c75.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Search for Invisible Axion Dark Matter with the Axion Dark Matter Experiment](https://doi.org/10.1103/physrevlett.120.151301) | [轴子暗物质排除区间对两种晕模型的依赖](legacy-d02caa95deff.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [Strong Gravitational Lensing of Gravitational Waves: A Review](https://doi.org/10.3390/universe9050200) | [点质量透镜的源偏移 y = 3/2 时，综述的几何光学放大率常数项为 17/30，对读公式给出 17/15，两者相差两倍](legacy-441bb5e458f7.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+| [Strong cosmic censorship in the BTZ black hole](https://doi.org/10.1007/jhep06%282020%29038) | [从量子修正的旋转 BTZ 黑洞度规重算应力张量，非对角项的混合指标与式 (3.3) 印刷次序相反](legacy-21c664200896.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
+| [The Census of Exoplanets in Visual Binaries: Population Trends from a Volume-Limited Gaia DR2 and Literature Search](https://doi.org/10.3389/fspas.2021.625250) | [用 Gaia DR2 复核宽双星表 1](legacy-85eb7d2d5f84.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [The Grand Challenges of Exoplanets](https://doi.org/10.3389/fspas.2020.00010) | [固定凌星深度、宿主和稀释比，恒星半径高估 10% 会让行星半径也高估 10%](legacy-600e61b35ea5.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [The Impact of Molecular Hydrogen Cooling on the Galaxy Formation Threshold](https://doi.org/10.3847/2041-8213/adbc6e) | [两种阈值与两个红移下星系占据比例曲线的比较](legacy-2c31f20ddfca.zh.md) | 复核 | 未经他人验证 | GavinNull |
+| [The NASA High-Resolution Speckle Interferometric Imaging Program: Validation and Characterization of Exoplanets and The…](https://doi.org/10.3389/fspas.2021.635864) | [两种宿主假设都能拟合整条未分辨的凌星光变曲线](legacy-309e9903273f.zh.md) | 反例 | 未经他人验证 | UknownPerson |
+| [Three-dimensional density and compressible magnetic structure in solar wind turbulence](https://doi.org/10.5194/angeo-36-527-2018) | [各向异性指数与截断尺度的计算](legacy-6b2385b56a30.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Transition between Schwarzschild black hole and string black hole](https://doi.org/10.1103/mxdb-2j39) | [将长度倒数直接代入式 (3.38) 的指数会使结果依赖长度单位](legacy-babadd8a25fd.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+| [Velocity of magnetic holes in the solar wind from Cluster multipoint measurements](https://doi.org/10.5194/angeo-41-327-2023) | [复算 69 个磁洞事件，法向速度与表值的偏差均小于各自所列误差的 5%](legacy-8b599f6b6cc9.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [Venus's induced magnetosphere during active solar wind conditions at BepiColombo's Venus 1 flyby](https://doi.org/10.5194/angeo-39-811-2021) | [假设全天方向等权且基线稳定，金星在最近点最多遮挡宇宙线代理计数的 3.3684%](legacy-2f3a44ffb7b4.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 
 ## 参与
 

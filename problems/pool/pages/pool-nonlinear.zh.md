@@ -19,8 +19,23 @@
 |---|---|---|---|---|
 | [A Giga-Stable Oscillator with Hidden and Self-Excited Attractors: A Megastable Oscillator Forced by His Twin](https://doi.org/10.3390/e21050535) | [沿同一非平凡驱动轨道，将周期 24.00861 除以 2.77 得约 8.66737](legacy-214a55b2adf8.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [A New Simple Chaotic System with One Nonlinear Term](https://doi.org/10.3390/math10224374) | [四维混沌系统的李雅普诺夫指数与方程是否相容](legacy-201c741d93f3.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [Approximate Analytic Frequency of Strong Nonlinear Oscillator](https://doi.org/10.3390/math12193040) | [核对五个非线性阶数的等周期幅值，式（12）仅在 α = 3 时与表值相容](legacy-02e6ececd765.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [Asymptotically Periodic and Bifurcation Points in Fractional Difference Maps](https://doi.org/10.3390/fractalfract9040231) | [取 h = 2、K = 9/4，分数阶逻辑斯蒂映射的倍周期方程给出 1/3 和 2/3](legacy-6bd8b8ec7dec.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Closed-Form Solutions to a Forced Damped Rotational Pendulum Oscillator](https://doi.org/10.3390/math10214000) | [保留非零旋转项与有限振幅，重建保守旋摆的 Jacobi cn 特例](legacy-ad25293dd0c8.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Conservative dynamics in phase oscillator networks](https://doi.org/10.1088/2632-072x/ae669b) | [200 个振子的算例复得理论集体角频率 17/16](legacy-b8ab4a9460c8.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Dominant Attractor in Coupled Non-Identical Chaotic Systems](https://doi.org/10.3390/e24121807) | [将整个自治向量场乘以正数，存在的渐近最大李雅普诺夫指数会同比缩放](legacy-da7c4cdd94ab.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+|  | [对整个耦合方程作坐标缩放，物理耦合保持不变](legacy-5fd87d498326.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
+| [Experimental Characterization of Friction in a Negative Stiffness Nonlinear Oscillator](https://doi.org/10.3390/vibration3020011) | [台架强迫频率 9 Hz 与两势阱小振动频率的比较](legacy-133c870bfa49.zh.md) | 复核 | 未经他人验证 | UknownPerson |
+| [H-Theorem in an Isolated Quantum Harmonic Oscillator](https://doi.org/10.3390/e24081163) | [谐振子第 0 态与第 3 态等权同相叠加时，动量香农熵先降后恢复](legacy-5d0d6f04461e.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [On the Double-Zero Bifurcation of Jerk Systems](https://doi.org/10.3390/math11214468) | [当 c = −1、d = 2、μ₁ 为负时，根在 μ₂ 过零时横穿虚轴](legacy-984b3196d945.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [Prediction of Surface Roughness in Turning Applying the Model of Nonlinear Oscillator with Complex Deflection](https://doi.org/10.3390/math10173214) | [车削进给量固定时，正的常系数预示振幅与粗糙度排序一致](legacy-801a2edfa8f1.zh.md) | 反例 | 未经他人验证 | UknownPerson |
+| [Singular attractors of chaotic systems with line equilibrium](https://doi.org/10.1088/1742-6596/3027/1/012015) | [取 b = 0.2，变分计算得到单一方向的有限时间增长率 0.06574](legacy-49885d34faa8.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Spatial Effects of Phase Dynamics on Oscillators Close to Bifurcation](https://doi.org/10.3390/math11112573) | [保持独立均匀相位，α 从 1/4 降至 1/100 时，空间序参量从 0.5 升至约 0.868](legacy-2c4eb5dd58f5.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+|  | [单位圆极限环上，核 G₃ 在空间上均匀](legacy-a7e934c2609f.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Stability and Neimark–Sacker Bifurcation of a Delay Difference Equation](https://doi.org/10.3390/math11081942) | [正不动点稳定区间与吸引闭曲线的出现条件是否相容](legacy-725a2eb20753.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [Subharmonic bifurcation in an asymmetric multi-stable impact oscillator](https://doi.org/10.1088/1742-6596/3370/1/012009) | [每周期左右各碰撞一次且 ρ 为正时，按转录碰撞律，仅当边界等势，右侧碰撞损失的两倍才等于一阶总碰撞损失](legacy-4423be796255.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+|  | [按投稿者对式 (15) 的解读，各段内时间倒行](legacy-73c0abc84b98.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
+| [The Characterization of the Mechanical Harmonic Oscillator Extremum Envelope Shape According to Different Friction Types](https://doi.org/10.3390/axioms14080554) | [自由摩擦振子的合成反例区分了平均振幅包络与初始左滑时速度首次为零的位移](legacy-2d3bcc4930e8.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [The time-dependent harmonic oscillator revisited](https://doi.org/10.1088/1751-8121/adaab5) | [调制参数为 20 的算例中，到时刻 2000 相位误差累积至约 33.53 弧度](legacy-3d926482574d.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 
 ## 参与

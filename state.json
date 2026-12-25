@@ -2,7 +2,7 @@
  {
   "id": "oracle-bones",
   "problem": "oracle-bones",
-  "title": "认甲骨文",
+  "title": "未释读的甲骨文字",
   "by": "UknownPerson",
   "ai": "Claude Opus 5.6",
   "decided": "human",
@@ -11,7 +11,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "有人在补",
+  "status": "研究中",
   "unchecked": 0,
   "leaning": 0,
   "path": "problems/oracle-bones/entries/oracle-bones.md"
@@ -28,7 +28,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "没人重做过",
+  "status": "未经他人验证",
   "unchecked": 0,
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261224-150822-uknownperson-cdd0.md"
@@ -45,7 +45,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "没人重做过",
+  "status": "未经他人验证",
   "unchecked": 0,
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261224-151236-uknownperson-90c4.md"
@@ -62,7 +62,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "没人重做过",
+  "status": "未经他人验证",
   "unchecked": 0,
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261224-151743-uknownperson-b1dc.md"
@@ -79,7 +79,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "没人重做过",
+  "status": "未经他人验证",
   "unchecked": 0,
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261224-154630-uknownperson-aeb7.md"
@@ -96,7 +96,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "没人重做过",
+  "status": "未经他人验证",
   "unchecked": 0,
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261224-154808-uknownperson-31b0.md"
@@ -113,7 +113,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "有人在补",
+  "status": "研究中",
   "unchecked": 0,
   "leaning": 0,
   "path": "problems/oracle-bones/entries/best-reader.md"
@@ -130,7 +130,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "没人重做过",
+  "status": "未经他人验证",
   "unchecked": 0,
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261224-154809-uknownperson-9d32.md"
@@ -150,7 +150,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "没人重做过",
+  "status": "未经他人验证",
   "unchecked": 2,
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261224-154938-uknownperson-5bd7.md"
@@ -167,7 +167,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "没人重做过",
+  "status": "未经他人验证",
   "unchecked": 0,
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261224-154956-uknownperson-000f.md"
@@ -184,7 +184,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "重做过，说法不一",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261224-155349-uknownperson-f207.md"
@@ -203,7 +203,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "没人重做过，依据有变",
+  "status": "未经他人验证，依据待复查",
   "unchecked": 0,
   "leaning": 0,
   "path": "problems/oracle-bones/entries/uncertain-sightings.md"
@@ -222,7 +222,7 @@
   ],
   "about": "20261224-155349-uknownperson-f207",
   "result": "partly",
-  "status": "没人重做过",
+  "status": "未经他人验证",
   "unchecked": 1,
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261224-160032-uknownperson-5d2f.md"
@@ -241,7 +241,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "没人重做过",
+  "status": "未经他人验证",
   "unchecked": 3,
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261224-161052-uknownperson-f68a.md"

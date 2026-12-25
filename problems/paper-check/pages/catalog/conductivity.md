@@ -18,7 +18,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2025 | [On the Symmetric Character of the Thermal Conductivity Tensor via Tensor Analysis](https://doi.org/10.3390/sym17101744)  | `conductivity-a1f5d35a2c88` | [1](../../../pool/pages/legacy-7c50ecf24786.md) |
 | 2024 | [Estimating the Thermal Conductivity of Unsaturated Sand](https://doi.org/10.3390/app14093673)  | `conductivity-f1e400c3a910` | [1](../../../pool/pages/legacy-1a3be4525251.md) |
 | 2024 | [Simultaneous Measurement of Thermal Conductivity and Volumetric Heat Capacity of Thermal Interface Materials Using Thermoreflectance](https://doi.org/10.1021/acsaelm.4c00691)  | `conductivity-bf6779cee717` | [1](../../../pool/pages/legacy-bf3218bc7638.md) |
-| 2023 | [Thermal Flow Meter with Integrated Thermal Conductivity Sensor](https://doi.org/10.3390/mi14071280)  | `conductivity-deed1c4559cd` | [1](../../../pool/pages/legacy-1e6d6120e980.md) |
 | 2022 | [Effective Thermal Conductivity and Borehole Thermal Resistance in Selected Borehole Heat Exchangers for the Same Geology](https://doi.org/10.3390/en15031152)  | `conductivity-512cf6e67c89` | [1](../../../pool/pages/legacy-a79afc9cf9e2.md) |
 | 2021 | [Densification: A Route towards Enhanced Thermal Conductivity of Epoxy Composites](https://doi.org/10.3390/polym13020286)  | `conductivity-adae9d56b16b` | [1](../../../pool/pages/legacy-09c6683c66eb.md) |
 | 2019 | [Modelling Thermal Conductivity of Porous Thermal Barrier Coatings](https://doi.org/10.3390/coatings9020101)  | `conductivity-10fd672745ca` | [1](../../../pool/pages/legacy-282f4b716f1b.md) |
@@ -174,6 +173,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2023 | [Thermal Conductivity of Polyvinylidene Fluoride Films with a Multi-Scale Framework](https://doi.org/10.3390/polym15102331)  | `conductivity-f16eccce8a0d` | — |
 | 2023 | [Thermal Conductivity of Water at Extreme Conditions](https://doi.org/10.1021/acs.jpcb.3c02972)  | `conductivity-6719e45cbe42` | — |
 | 2023 | [Thermal Expansion and Thermal Conductivity of Ni/Graphene Composite: Molecular Dynamics Simulation](https://doi.org/10.3390/ma16103747)  | `conductivity-d1e5ce72415c` | — |
+| 2023 | [Thermal Flow Meter with Integrated Thermal Conductivity Sensor](https://doi.org/10.3390/mi14071280)  | `conductivity-deed1c4559cd` | [1](../../../pool/pages/legacy-1e6d6120e980.md) |
 | 2022 | [A Fractal Model for Effective Thermal Conductivity in Complex Geothermal Media](https://doi.org/10.3389/feart.2022.786290)  | `conductivity-13c5da5095ea` | — |
 | 2022 | [A Fractal Model of Effective Thermal Conductivity of Porous Materials Considering Tortuosity](https://doi.org/10.3390/en16010271)  | `conductivity-3db7ea181431` | — |
 | 2022 | [An Efficient Method to Determine the Thermal Behavior of Composite Material with Loading High Thermal Conductivity Fillers](https://doi.org/10.3390/jcs6070214)  | `conductivity-fb4dc8cbad6d` | — |

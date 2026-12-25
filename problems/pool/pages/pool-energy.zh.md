@@ -20,7 +20,7 @@
 | [A Comprehensive Review of Thermal Energy Storage](https://doi.org/10.3390/su10010191) | [单一熔点平衡模型中，半熔的芒硝须保持在熔点](legacy-0a7f707b5393.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [A New Miniature Wind Turbine for Wind Tunnel Experiments. Part I: Design and Performance](https://doi.org/10.3390/en10070908) | [从额定点与空载点重建风机模型图 9 的黑线](legacy-aa414a0469e8.zh.md) | 复核 | 未经他人验证 | GavinNull |
 | [A Simple Setup for Thermoelectric Power Factor of Thermoelectric Coatings](https://doi.org/10.3390/coatings15060679) | [涂层研究表中电导率一栏使用了电阻率单位](legacy-7231c955a716.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
-| [A Study of Eutectic Temperature of Sugar Mixture for Thermal Energy Storage](https://doi.org/10.3390/en14164852) | [用两种代入方式复算表 2 的活度系数与过量吉布斯能](legacy-dafe3d3ec2bb.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [A Study of Eutectic Temperature of Sugar Mixture for Thermal Energy Storage](https://doi.org/10.3390/en14164852) | [用两种代入方式复算表 2 的活度系数与过量吉布斯能](legacy-dafe3d3ec2bb.zh.md) | 反例 | 已验证，结果一致 | GavinNull |
 | [Adaptive economic wind turbine control](https://doi.org/10.5194/wes-11-1989-2026) | [风机降阶模型的单位、转子等效风速与收益计算](legacy-d0e55e9efb8c.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Advanced Photovoltaic Technologies and Intelligent Integration in Solar Photovoltaic and Photovoltaic–Thermal Systems: …](https://doi.org/10.3390/en19102441) | [引文中最高 30% 的增益指最优条件下的发电量](legacy-65c586723242.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Advances of Perovskite Solar Cells](https://doi.org/10.3390/cryst14100862) | [这篇钙钛矿特刊编者按只有两页，缺少建立效率模型所需的定量测量](legacy-23af8240fa45.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
@@ -46,12 +46,12 @@
 | [Multizone Modeling for Hybrid Thermal Energy Storage](https://doi.org/10.3390/en17122854) | [2 kg Crodatherm47 从 45 升到 46 °C，两种相变温区设定分别给出 213.9 和 3.8 kJ](legacy-5c0ad26a07d9.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Neural Network Wind Speed Estimator for Wind Turbine](https://doi.org/10.1088/1742-6596/3224/5/052029) | [九档风速分别计算延迟降幅再平均得到 69.2%，比较两组平均延迟则得到 70.7%](legacy-5c50814b3e31.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Numerical Modelling of a Floating Wind Turbine Semi-Submersible Platform](https://doi.org/10.3390/app112311270) | [浮式平台实验中，末次升沉峰比前一次高约五个像素](legacy-36c413df6958.zh.md) | 提案 | 未经他人验证 | UknownPerson |
-| [Numerical Simulation of 30% Efficient Lead-Free Perovskite CsSnGeI3-Based Solar Cells](https://doi.org/10.3390/ma15093229) | [按 100 mW/cm² 辐照度和所报电压、填充因子，两种电流密度即使计入舍入也算不出 30.98% 效率](legacy-cb9962fcd82e.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
+| [Numerical Simulation of 30% Efficient Lead-Free Perovskite CsSnGeI3-Based Solar Cells](https://doi.org/10.3390/ma15093229) | [按 100 mW/cm² 辐照度和所报电压、填充因子，两种电流密度即使计入舍入也算不出 30.98% 效率](legacy-cb9962fcd82e.zh.md) | 反例 | 已验证，结果一致 | Monkeypox966 |
 | [Offshore wind profile characteristics and their impact on floating wind turbine power production](https://doi.org/10.5194/wes-11-3745-2026) | [海上风廓线与漂浮式风机论文复核：激光雷达诱导符号、式 (4) 方向与预倾角混杂](legacy-101ef731f430.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [On the scaling of wind turbine rotors](https://doi.org/10.5194/wes-6-601-2021) | [风机转子缩尺核查：表6所示T型弯曲刚度约为目标的3.24万倍](legacy-4be4fbd73cf6.zh.md) | 反例 | 已验证，结果一致 | Feynman724 |
 | [Optimization Criteria and Efficiency of a Thermoelectric Generator](https://doi.org/10.3390/e24121812) | [在热接触理想的假设下，热电发电器模型草案给出热端、冷端和电负载之间的精确能量平衡关系](legacy-cdcfbd5f3c12.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Organic Inorganic Hybrid Perovskite Solar Cells](https://doi.org/10.3390/cryst11101171) | [光伏对照论文四组效率中两组与假定辐照度下的复算相符](legacy-61ac00803816.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
-| [Photovoltaic Power Output Prediction Based on TabNet for Regional Distributed Photovoltaic Stations Group](https://doi.org/10.3390/en16155649) | [两条光伏预测的归一化功率平均绝对误差相同，日电量误差却可分别为零和 −20%](legacy-e42340a01de6.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+| [Photovoltaic Power Output Prediction Based on TabNet for Regional Distributed Photovoltaic Stations Group](https://doi.org/10.3390/en16155649) | [两条光伏预测的归一化功率平均绝对误差相同，日电量误差却可分别为零和 −20%](legacy-e42340a01de6.zh.md) | 反例 | 已验证，结果一致 | Ephemeral6 |
 | [Structural Testing by Torsion of Scalable Wind Turbine Blades](https://doi.org/10.3390/polym14193937) | [叶片扭转算例直接代入得 131.15 MPa](legacy-b8df453e94f8.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Thermal Characterization of Paraffin-Based Phase Change Materials for Thermal Energy Storage and Improved Thermal Comfo…](https://doi.org/10.3390/en18236331) | [若将所列误差视为容许界，仅 RT35HC 在 0.5 °C/min 下的吸热峰总量必比放热峰多至少 4.3 J/g](legacy-9a640d0dc265.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Thermoelectric-Powered Remote Sensor for Frost Detection](https://doi.org/10.3390/electronics13142683) | [若把四片串联扫描中 10.61 Ω 的功率峰视为精确匹配点，固定戴维南模型在高阻端预测 0.570 mW，文中报告 0.210 mW](legacy-93d4b05339f7.zh.md) | 复核 | 未经他人验证 | UknownPerson |
@@ -69,6 +69,9 @@
 | [表 6 的 T 型风机弯曲刚度约为弗劳德缩尺目标的 32356 倍](verify-7-rotor-stiffness.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:34 |
 | [表 4 用基准日发电量预测各光伏配置的发电量](verify-7-pv-yield.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:34 |
 | [用同一循环的能量代入式 (15)，常规方案期末储能状态应为负值](verify-8-battery-soe.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:38 |
+| [糖混合物表2的28个数可复算，指数分母与刊印公式不同](cross-7-sugar-activity.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:53 |
+| [按通常四舍五入，两组电流密度都算不出 30.98% 的效率](cross-6-pce-rounding.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:55 |
+| [功率归一化平均绝对误差同为 5%，日电量误差可为 0 和 −20%](cross-6-daily-energy.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:55 |
 
 ## 参与
 

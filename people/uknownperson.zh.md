@@ -204,3 +204,25 @@
 - [式 (4) 将 P3HT 的约化模量换算为 1029.3 MPa，文中给出 938 MPa](../problems/pool/pages/verify-8-p3ht-modulus.zh.md)（验证：结果一致；未经他人验证）
 - [用同一循环的能量代入式 (15)，常规方案期末储能状态应为负值](../problems/pool/pages/verify-8-battery-soe.zh.md)（验证：结果一致；未经他人验证）
 - [表 4 六行反推的面积都与期末净冰面积相符，全期的两种变化率却无法用文中密度互换](../problems/pool/pages/verify-4-tapado.zh.md)（验证：结果一致；未经他人验证）
+- [图 1 两种配置的最大边缘场强换算后均约为正文的十分之一](../problems/pool/pages/cross-3-fringing-field.zh.md)（验证：结果一致；未经他人验证）
+- [表 1 四个磁各向异性能量均与指定分项之和相等](../problems/pool/pages/cross-3-mae-sums.zh.md)（验证：结果一致；未经他人验证）
+- [吸附氧分子的总结合能相同且为正时，单空位石墨烯每原子结合能高约 3%](../problems/pool/pages/cross-3-oxygen-normalization.zh.md)（验证：结果一致；未经他人验证）
+- [两组卫星海温同幅平移，筛选后的偏差不变](../problems/pool/pages/cross-4-sst-shift.zh.md)（验证：结果一致；未经他人验证）
+- [年降水同为 100 毫米，湿日平均强度可相差 100 倍](../problems/pool/pages/cross-8-wet-days.zh.md)（验证：结果一致；未经他人验证）
+- [综述用前一夜的基础温度计算白天逐小时海温异常](../problems/pool/pages/cross-8-sst-reference.zh.md)（验证：结果一致；未经他人验证）
+- [固定凌星深度、宿主和稀释比时，恒星半径高估一成，行星半径也高估一成](../problems/pool/pages/cross-5-transit-radius.zh.md)（验证：结果一致；未经他人验证）
+- [点质量透镜在源偏移为 3/2 时，式（31）的常数项少了一半](../problems/pool/pages/cross-5-lens-constant.zh.md)（验证：结果一致；未经他人验证）
+- [糖混合物表2的28个数可复算，指数分母与刊印公式不同](../problems/pool/pages/cross-7-sugar-activity.zh.md)（验证：结果一致；未经他人验证）
+- [温差和槽宽固定时，有效气隙加倍使气体单位长度热流减半](../problems/pool/pages/cross-7-gas-gap.zh.md)（验证：结果一致；未经他人验证）
+- [气水混合腔声容的分母应为体积模量的一次幂](../problems/pool/pages/cross-1-hybrid-compliance.zh.md)（验证：结果一致；未经他人验证）
+- [铒氢化物五组临界温度中仅一组可由输入舍入解释](../problems/pool/pages/cross-0-er-hydrides.zh.md)（验证：结果一致；未经他人验证）
+- [ZrRuAs 常压转变温度两处取值相差 0.30 K](../problems/pool/pages/cross-0-zrruas.zh.md)（验证：结果一致；未经他人验证）
+- [球面波阻抗在一倍波长处与两幅图注的近似值相符](../problems/pool/pages/cross-1-spherical-impedance.zh.md)（验证：结果一致；未经他人验证）
+- [库珀对间距增大 10% 时，线性近似高估能量降幅 10%](../problems/pool/pages/cross-0-coulomb.zh.md)（验证：结果一致；未经他人验证）
+- [沿用同一有符号波速，非零振幅和频率的行波不满足式（10）](../problems/pool/pages/cross-1-wave-residual.zh.md)（验证：结果一致；未经他人验证）
+- [按通常四舍五入，两组电流密度都算不出 30.98% 的效率](../problems/pool/pages/cross-6-pce-rounding.zh.md)（验证：结果一致；未经他人验证）
+- [功率归一化平均绝对误差同为 5%，日电量误差可为 0 和 −20%](../problems/pool/pages/cross-6-daily-energy.zh.md)（验证：结果一致；未经他人验证）
+- [表 2 两列五月植被指数与表 4 的全深度相关系数不相容](../problems/pool/pages/cross-2-ndvi-dates.zh.md)（验证：结果一致；未经他人验证）
+- [拉达克冰川表内三种计数不同，归档清单另有 2251 条](../problems/pool/pages/cross-2-ladakh-totals.zh.md)（验证：结果一致；未经他人验证）
+- [平均标定系数乘平均静态参考计数率约为每分钟 450 次](../problems/pool/pages/cross-2-rover-rate.zh.md)（验证：结果一致；未经他人验证）
+- [Bivachny 冰川下游 13 千米增冰 0.72 立方千米，原文可核](../problems/pool/pages/cross-4-bivachny.zh.md)（验证：结果一致；未经他人验证）

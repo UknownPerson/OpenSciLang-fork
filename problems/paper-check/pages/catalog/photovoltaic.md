@@ -18,7 +18,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2026 | [Advanced Photovoltaic Technologies and Intelligent Integration in Solar Photovoltaic and Photovoltaic–Thermal Systems: A Materials Innovation Perspective](https://doi.org/10.3390/en19102441)  | `photovoltaic-88d57e9c1b70` | [1](../../../pool/pages/legacy-65c586723242.md) |
 | 2024 | [Wall Shading Losses of Photovoltaic Systems](https://doi.org/10.3390/en17205089)  | `photovoltaic-14958c63016d` | [1](../../../pool/pages/legacy-b5d7f18ea6b2.md) |
 | 2023 | [Irradiance and cloud optical properties from solar photovoltaic systems](https://doi.org/10.5194/amt-16-4975-2023)  | `photovoltaic-3420dc37af8f` | [1](../../../pool/pages/legacy-03fc4294fe54.md) |
-| 2023 | [Photovoltaic Power Output Prediction Based on TabNet for Regional Distributed Photovoltaic Stations Group](https://doi.org/10.3390/en16155649)  | `photovoltaic-b051c16dde38` | [1](../../../pool/pages/legacy-e42340a01de6.md) |
 | 2019 | [Control Strategy of a Hybrid Energy Storage System to Smooth Photovoltaic Power Fluctuations Considering Photovoltaic Output Power Curtailment](https://doi.org/10.3390/su11051324)  | `photovoltaic-ed494dff8cb7` | [1](../../../pool/pages/legacy-92abf21355eb.md) |
 
 ## Other candidates
@@ -164,6 +163,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2023 | [Paper Review of External Integrated Systems as Photovoltaic Shading Devices](https://doi.org/10.3390/en16145542)  | `photovoltaic-17a49859d5a1` | — |
 | 2023 | [Parameter Estimation Techniques for Photovoltaic System Modeling](https://doi.org/10.3390/en16176280)  | `photovoltaic-b04d67669854` | — |
 | 2023 | [Performance Potential of a Concentrated Photovoltaic-Electrochemical Hybrid System](https://doi.org/10.3390/en17010163)  | `photovoltaic-a0925761a20c` | — |
+| 2023 | [Photovoltaic Power Output Prediction Based on TabNet for Regional Distributed Photovoltaic Stations Group](https://doi.org/10.3390/en16155649)  | `photovoltaic-b051c16dde38` | [1](../../../pool/pages/legacy-e42340a01de6.md) |
 | 2023 | [Photovoltaic Power Prediction Based on VMD-BRNN-TSP](https://doi.org/10.3390/math11041033)  | `photovoltaic-4360e75c9583` | — |
 | 2023 | [Photovoltaic Spectral Responsivity and Efficiency under Different Aerosol Conditions](https://doi.org/10.3390/en16186644)  | `photovoltaic-55974314f033` | — |
 | 2023 | [Photovoltaic Systems through the Lens of Material-Energy-Water Nexus](https://doi.org/10.3390/en16073174)  | `photovoltaic-38224ff642cd` | — |

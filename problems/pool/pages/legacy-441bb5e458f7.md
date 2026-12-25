@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**not verified by others** · Ephemeral6 · 12-19 14:03 UTC
+**verified, results agree** · Ephemeral6 · 12-19 14:03 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/lensing-4015463013cc/pml-go-factor-two.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese. Original title: 点质量透镜的源偏移 y
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-441bb5e458f7/original.json), 30 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [At y = 3/2 the two point-lens images give a constant magnification term of 17/15, twice the value in Equation (31)](cross-5-lens-constant.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:53 |
 
 ## Participate
 

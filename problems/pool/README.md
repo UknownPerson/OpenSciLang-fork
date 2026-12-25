@@ -44,13 +44,13 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Field | Papers | Records | Not verified by others |
 |---|---:|---:|---:|
-| [Astrophysics](pages/pool-astro.md) | 55 | 56 | 54 |
-| [Condensed matter](pages/pool-matter.md) | 30 | 30 | 28 |
-| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 168 |
-| [Energy science](pages/pool-energy.md) | 44 | 44 | 41 |
+| [Astrophysics](pages/pool-astro.md) | 55 | 56 | 52 |
+| [Condensed matter](pages/pool-matter.md) | 30 | 30 | 23 |
+| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 161 |
+| [Energy science](pages/pool-energy.md) | 44 | 44 | 38 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 64 |
-| [Materials science](pages/pool-materials.md) | 34 | 34 | 33 |
-| [Mathematical physics](pages/pool-math.md) | 41 | 42 | 42 |
+| [Materials science](pages/pool-materials.md) | 34 | 34 | 31 |
+| [Mathematical physics](pages/pool-math.md) | 41 | 42 | 39 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 22 |
 | [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 131 |
 
@@ -58,22 +58,26 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [All six Tapado area ratios match end-date clean ice but the full-period rates imply an incompatible density](pages/verify-4-tapado.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:39 |
-| [Equation (15) implies a negative final state of energy for the conventional method at both temperatures](pages/verify-8-battery-soe.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:38 |
-| [Equation (4) gives a P3HT modulus of 1029.3 MPa versus the reported 938 MPa](pages/verify-8-p3ht-modulus.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:38 |
-| [Reclassifying Table 5 gives 5 mismatches under mixed thresholds, 4 under UNESCO and 7 under UNEP](pages/verify-4-aridity.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
-| [Omitting 2π changes the Bose occupation at 290 K and 100 cm⁻¹ from 1.557 to 12.17](pages/verify-6-raman-occupation.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
-| [A 4.28 GHz operating frequency implies a lattice constant of 37.4334 mm](pages/verify-6-lattice-scale.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
-| [Equation (24) predicts a rotation speed growing as the square root of radius for constant positive background acceleration](pages/verify-5-rotation-limit.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
-| [Seven Eddington ratios in Table 3 remain inconsistent after allowing for rounding](pages/verify-5-maser-ratios.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
-| [Table 4 uses the reference yield to predict daily output for each PV configuration](pages/verify-7-pv-yield.md) | Verification: results partly agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:34 |
-| [The T-model bending stiffness in Table 6 is about 32,356 times the Froude target](pages/verify-7-rotor-stiffness.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:34 |
-| [Rounding cannot explain the PAY and DAV Sen percentages for cloud-free longwave discrepancies in Table 6](pages/recheck-swiss-clear-sky.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:33 |
-| [The two-sided normal p-value for the Counts row in Table 3 stays above 0.0567 after rounding](pages/recheck-cirrus-counts.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:33 |
-| [With Table 4 properties, seven of 70 in-range Nusselt numbers fall outside the 15% error band](pages/recheck-fin-tube-nusselt.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:33 |
-| [The stated units require a pump power density 100 times that given by Equation (14)](pages/recheck-pump-power-units.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:33 |
-| [Table 1 and Section 5 disagree on the central estimate and upper limit of expert sea level sensitivity](pages/verify-2-expert-tsls.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:27 |
-| [At a solar zenith angle of 70°, the ozone air mass factor is 1.92% below the Rayleigh factor](pages/verify-2-brewer-airmass.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:27 |
+| [Wendt et al. report a gain of 0.72 cubic kilometres in the lower 13 km of Bivachny Glacier](pages/cross-4-bivachny.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:59 |
+| [Multiplying the mean scale factor by the mean static reference rate gives about 450 counts per minute](pages/cross-2-rover-rate.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:59 |
+| [Ladakh glacier counts differ across Table 2 and the 2019 GeoPackage](pages/cross-2-ladakh-totals.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:59 |
+| [The May NDVI columns in Table 2 are incompatible with the pooled correlations in Table 4](pages/cross-2-ndvi-dates.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:59 |
+| [Equal normalized power MAE can give daily energy errors of zero and −20%](pages/cross-6-daily-energy.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:55 |
+| [Neither reported current density yields 30.98% efficiency under nearest rounding at 100 mW/cm²](pages/cross-6-pce-rounding.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:55 |
+| [With the same signed wave speed, the stated traveling wave leaves a nonzero first-order residual](pages/cross-1-wave-residual.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
+| [A 10% increase in Cooper pair spacing makes the linear estimate of the Coulomb energy drop 10% too large](pages/cross-0-coulomb.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
+| [Ambient-pressure transition temperatures reported for ZrRuAs differ by 0.30 K](pages/cross-0-zrruas.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
+| [Spherical impedance matches both captions at one wavelength but slightly exceeds their bounds just beyond three](pages/cross-1-spherical-impedance.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
+| [Only one of five reported critical temperatures for erbium hydrides is consistent with rounding in the modified McMillan equation](pages/cross-0-er-hydrides.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
+| [Hybrid chamber compliance requires the first power of each bulk modulus](pages/cross-1-hybrid-compliance.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
+| [Doubling the effective gas gap halves heat flow per unit length at a fixed temperature difference](pages/cross-7-gas-gap.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:53 |
+| [Reproducing all 28 values in Table 2 requires a different temperature denominator among the cases tested](pages/cross-7-sugar-activity.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:53 |
+| [At y = 3/2 the two point-lens images give a constant magnification term of 17/15, twice the value in Equation (31)](pages/cross-5-lens-constant.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:53 |
+| [A 10% overestimate of stellar radius raises the inferred planet radius by 10% at fixed transit depth, host and dilution](pages/cross-5-transit-radius.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:53 |
+| [The review defines daytime SST anomalies relative to the previous night’s foundation temperature](pages/cross-8-sst-reference.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:52 |
+| [The same 100 mm of rainfall gives 100 or 1 mm per wet day over one or 100 wet days](pages/cross-8-wet-days.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:52 |
+| [A common temperature shift preserves the satellite SST bias after daily screening](pages/cross-4-sst-shift.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:51 |
+| [At equal positive total oxygen binding energy, graphene with one vacancy has about 3% higher binding energy per atom](pages/cross-3-oxygen-normalization.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:50 |
 
 ## Participate
 

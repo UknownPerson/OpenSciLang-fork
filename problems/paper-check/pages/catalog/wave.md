@@ -17,9 +17,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 |---|---|---|---|
 | 2026 | [Analytical Benchmark Verification of Central Difference Time Integration and Explicit FEM Models for the One-Dimensional Wave Equation](https://doi.org/10.3390/math14173124)  | `wave-5000d702a817` | [1](../../../pool/pages/legacy-ffbd2121f048.md) |
 | 2022 | [Existence and Uniqueness Theorem for Uncertain Wave Equation](https://doi.org/10.3390/sym14020191)  | `wave-80d07db4aaf1` | [1](../../../pool/pages/legacy-20c01e9c2f1d.md) |
-| 2021 | [Spherical One-Way Wave Equation](https://doi.org/10.3390/acoustics3020021)  | `wave-06b1e978e6c8` | [1](../../../pool/pages/legacy-2c70e51114c6.md) |
 | 2020 | [On the Fractional Wave Equation](https://doi.org/10.3390/math8060874)  | `wave-6fda25e2f20d` | [1](../../../pool/pages/legacy-cbfcd8035d93.md) |
-| 2020 | [One-Way Wave Equation Derived from Impedance Theorem](https://doi.org/10.3390/acoustics2010012)  | `wave-9ee2f9b9a2bb` | [1](../../../pool/pages/legacy-50854689ef78.md) |
 
 ## Other candidates
 
@@ -172,6 +170,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2021 | [Rapid Exponential Stabilization of Nonlinear Wave Equation Derived from Brain Activity via Event-Triggered Impulsive Control](https://doi.org/10.3390/math9050516)  | `wave-5b6b00c498cb` | — |
 | 2021 | [Reverse Time Migration Based on the Pseudo-Space-Domain First-Order Velocity-Stress Acoustic Wave Equation](https://doi.org/10.3389/feart.2021.690513)  | `wave-c756c3c2eb6a` | — |
 | 2021 | [Solving the frequency-domain acoustic VTI wave equation using physics-informed neural networks](https://doi.org/10.1093/gji/ggab010)  | `wave-3e961ca666d1` | — |
+| 2021 | [Spherical One-Way Wave Equation](https://doi.org/10.3390/acoustics3020021)  | `wave-06b1e978e6c8` | [1](../../../pool/pages/legacy-2c70e51114c6.md) |
 | 2021 | [Symmetry Breaking of a Time-2D Space Fractional Wave Equation in a Complex Domain](https://doi.org/10.3390/axioms10030141)  | `wave-ebff821a434c` | — |
 | 2021 | [The Approximate and Analytic Solutions of the Time-Fractional Intermediate Diffusion Wave Equation Associated with the Fokker–Planck Operator and Applications](https://doi.org/10.3390/axioms10030230)  | `wave-884f10f64da6` | — |
 | 2020 | [Existence of a Unique Weak Solution to a Nonlinear Non-Autonomous Time-Fractional Wave Equation (of Distributed-Order)](https://doi.org/10.3390/math8081283)  | `wave-210bb9639a4a` | — |
@@ -181,6 +180,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2020 | [Logarithmic Decay of Wave Equation with Kelvin-Voigt Damping](https://doi.org/10.3390/math8050715)  | `wave-fe54733acd06` | — |
 | 2020 | [Modeling of Strength Characteristics of Polymer Concrete Via the Wave Equation with a Fractional Derivative](https://doi.org/10.3390/math8101843)  | `wave-ff4a0633b85d` | — |
 | 2020 | [Nonchiral intermediate long-wave equation and interedge effects in narrow quantum Hall systems](https://doi.org/10.1103/physrevb.102.155308)  | `wave-29c088320cd8` | — |
+| 2020 | [One-Way Wave Equation Derived from Impedance Theorem](https://doi.org/10.3390/acoustics2010012)  | `wave-9ee2f9b9a2bb` | [1](../../../pool/pages/legacy-50854689ef78.md) |
 | 2020 | [Stable Symmetric Matrix Form Framework for the Elastic Wave Equation Combined with Perfectly Matched Layer and Discretized in the Curve Domain](https://doi.org/10.3390/sym12020202)  | `wave-f5acd94c3e24` | — |
 | 2019 | [A Deformed Wave Equation and Huygens’ Principle](https://doi.org/10.3390/math8010010)  | `wave-cee84739f57d` | — |
 | 2019 | [A Modified PML Acoustic Wave Equation](https://doi.org/10.3390/sym11020177)  | `wave-3dcae7e66781` | — |

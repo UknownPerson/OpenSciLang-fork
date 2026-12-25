@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Condensed matter](pool-matter.md)
 
-**not verified by others** · Ephemeral6 · 12-19 09:01 UTC
+**verified, results agree** · Ephemeral6 · 12-19 09:01 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/superconductivity-875fc9f561ab/criterion-gl-special-case.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese. Original title: ZrRuAs 的常压转变温度�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-1b62db3376a6/original.json), 13 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Ambient-pressure transition temperatures reported for ZrRuAs differ by 0.30 K](cross-0-zrruas.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
 
 ## Participate
 

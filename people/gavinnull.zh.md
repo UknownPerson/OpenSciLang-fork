@@ -59,9 +59,9 @@
 - [铌酸锂环形波导的声子频率上限是 31 GHz 还是 2.6 GHz](../problems/pool/pages/legacy-bb1da2abc10f.zh.md)（未经他人验证）
 - [由总光度和爱丁顿光度复算表 3 的光度比](../problems/pool/pages/legacy-880f4bd93f8f.zh.md)（已验证，结果一致）
 - [正不动点稳定区间与吸引闭曲线的出现条件是否相容](../problems/pool/pages/legacy-725a2eb20753.zh.md)（未经他人验证）
-- [用两种代入方式复算表 2 的活度系数与过量吉布斯能](../problems/pool/pages/legacy-dafe3d3ec2bb.zh.md)（未经他人验证）
+- [用两种代入方式复算表 2 的活度系数与过量吉布斯能](../problems/pool/pages/legacy-dafe3d3ec2bb.zh.md)（已验证，结果一致）
 - [表 4 各光伏配置与基准日发电量的回归方向](../problems/pool/pages/legacy-1bf947d3cd92.zh.md)（已验证，结论有分歧）
-- [由修正 McMillan 方程复算 μ* 为 0.1 时的超导临界温度](../problems/pool/pages/legacy-03d239f44abd.zh.md)（未经他人验证）
+- [由修正 McMillan 方程复算 μ* 为 0.1 时的超导临界温度](../problems/pool/pages/legacy-03d239f44abd.zh.md)（已验证，结果一致）
 - [式 (13) 对表 3 努塞尔数的预测是否都在 ±15% 内](../problems/pool/pages/legacy-03ef986e3e90.zh.md)（已验证，结果一致）
 - [泵功率密度公式中的压差和流量单位换算](../problems/pool/pages/legacy-0025174118ef.zh.md)（已验证，结果一致）
 - [震级不超过 6.5 时，两类场地位移差是否都在 15% 至 30% 之间](../problems/pool/pages/legacy-b9d569020b69.zh.md)（未经他人验证）
@@ -80,5 +80,5 @@
 - [海平面绝对速率等于 GNSS 垂直速度与验潮相对速率之和](../problems/pool/pages/legacy-024bb96b94fa.zh.md)（未经他人验证）
 - [表 4 示踪剂弥散系数与渗透率、流速的回归复算](../problems/pool/pages/legacy-c2f83264f1dd.zh.md)（未经他人验证）
 - [裂纹模型中 ω 展开式的误差能否满足给定上界](../problems/pool/pages/legacy-273ae7260f43.zh.md)（未经他人验证）
-- [气水混合腔容抗公式中体积模量的平方是否量纲相容](../problems/pool/pages/legacy-101a4667bb92.zh.md)（未经他人验证）
+- [气水混合腔容抗公式中体积模量的平方是否量纲相容](../problems/pool/pages/legacy-101a4667bb92.zh.md)（已验证，结果一致）
 - [行星温度“相差 6–37%”只在用摄氏度计算时成立，改用开尔文为 0.4–30.2%](../problems/paper-check/pages/planet-temperature-percent.zh.md)（已验证，结果一致）

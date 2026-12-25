@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Ephemeral6 · 12-19 14:31 UTC
+**verified, results agree** · Ephemeral6 · 12-19 14:31 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/rain-a33374363f62/sdii-duration-contract.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese. Original title: 同样年降水 100 mm，分�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-fcd9eda19e53/original.json), 23 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [The same 100 mm of rainfall gives 100 or 1 mm per wet day over one or 100 wet days](cross-8-wet-days.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:52 |
 
 ## Participate
 

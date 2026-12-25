@@ -17,7 +17,6 @@
 |---|---|---|---|
 | 2025 | [Is Earendel a Star? Investigating the Sunrise Arc Using JWST Strong and Weak Gravitational Lensing Analyses](https://doi.org/10.3847/1538-4357/ae07da)  | `lensing-47aa8bfd8b93` | [1](../../../pool/pages/legacy-32b469a35645.zh.md) |
 | 2024 | [Chemistry does general relativity: reaction-diffusion waves can model gravitational lensing](https://doi.org/10.3389/fphy.2023.1315966)  | `lensing-a7aa97c73eec` | [1](../../../pool/pages/legacy-ddff65d831ad.zh.md) |
-| 2023 | [Strong Gravitational Lensing of Gravitational Waves: A Review](https://doi.org/10.3390/universe9050200)  | `lensing-4015463013cc` | [1](../../../pool/pages/legacy-441bb5e458f7.zh.md) |
 | 2018 | [Gravitational lensing by rotating wormholes](https://doi.org/10.1103/physrevd.97.024042)  | `lensing-165762f5a9a2` | [1](../../../pool/pages/legacy-41667c019caa.zh.md) |
 | 2017 | [Gravitational Lens Time Delays Using Polarization Monitoring](https://doi.org/10.3390/galaxies5040076)  | `lensing-6618ef0e91e9` | [1](../../../pool/pages/legacy-c6023eb6c782.zh.md) |
 
@@ -82,6 +81,7 @@
 | 2023 | [Point spread function modelling for astronomical telescopes: a review focused on weak gravitational lensing studies](https://doi.org/10.3389/fspas.2023.1158213)  | `lensing-bba8748e9bd1` | — |
 | 2023 | [Probing the Lorentz Invariance Violation via Gravitational Lensing and Analytical Eigenmodes of Perturbed Slowly Rotating Bumblebee Black Holes](https://doi.org/10.3390/universe9050225)  | `lensing-13a8f307fc07` | — |
 | 2023 | [Strong Deflection Gravitational Lensing for the Photons Coupled to the Weyl Tensor in a Conformal Gravity Black Hole](https://doi.org/10.3390/universe9030130)  | `lensing-ff8841922fae` | — |
+| 2023 | [Strong Gravitational Lensing of Gravitational Waves: A Review](https://doi.org/10.3390/universe9050200)  | `lensing-4015463013cc` | [1](../../../pool/pages/legacy-441bb5e458f7.zh.md) |
 | 2023 | [Weak Gravitational Lensing around Bardeen Black Hole with a String Cloud in the Presence of Plasma](https://doi.org/10.3390/sym15040848)  | `lensing-e1fda0ce95c6` | — |
 | 2022 | [Cosmological Parameter Estimation Using Current and Future Observations of Strong Gravitational Lensing](https://doi.org/10.3390/universe8050254)  | `lensing-013497d5e700` | — |
 | 2021 | [Gravitational Lensing of Supernova Neutrino Bursts](https://doi.org/10.3390/universe7090335)  | `lensing-cb249724d226` | — |

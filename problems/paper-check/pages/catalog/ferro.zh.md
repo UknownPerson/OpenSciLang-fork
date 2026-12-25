@@ -16,7 +16,6 @@
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
 | 2025 | [Direct Imaging of Nanoscale Ferroelectric Domains and Polarization Reversal in Ferroelectric Capacitors](https://doi.org/10.1021/acs.nanolett.5c05032)  | `ferro-e425fe618ff7` | [1](../../../pool/pages/legacy-2d8bccab471a.zh.md) |
-| 2024 | [Polarization Coupling between Ferroelectric Liquids and Ferroelectric Solids: Effects of the Fringing Field Profile](https://doi.org/10.3390/cryst14050425)  | `ferro-a71373741ebd` | [1](../../../pool/pages/legacy-15d8acbd7378.zh.md) |
 | 2022 | [Polarization Switching Kinetics in Thin Ferroelectric HZO Films](https://doi.org/10.3390/nano12234126)  | `ferro-65c0749c1367` | [1](../../../pool/pages/legacy-b224ee15004c.zh.md) |
 | 2017 | [Phase Transition Behavior of the Layered Perovskite CsBi0.6La0.4Nb2O7: A Hybrid Improper Ferroelectric](https://doi.org/10.3390/cryst7050135)  | `ferro-8dec1e932152` | [1](../../../pool/pages/legacy-3496ce4d25a0.zh.md) |
 
@@ -105,6 +104,7 @@
 | 2024 | [Large electrocaloric effect near room temperature induced by domain switching in ferroelectric nanocomposites](https://doi.org/10.1063/5.0205338)  | `ferro-f1635ed296d2` | — |
 | 2024 | [Mapping Ferroelectric Fields Reveals the Origins of the Coercivity Distribution](https://doi.org/10.1021/acsnano.4c04526)  | `ferro-204004988d49` | — |
 | 2024 | [Photo-Aligned Ferroelectric Liquid Crystal Fork Grating-Mediated Fast Switchable Spiral Phase Contrast Imaging](https://doi.org/10.3390/photonics11010085)  | `ferro-27141722991a` | — |
+| 2024 | [Polarization Coupling between Ferroelectric Liquids and Ferroelectric Solids: Effects of the Fringing Field Profile](https://doi.org/10.3390/cryst14050425)  | `ferro-a71373741ebd` | [1](../../../pool/pages/legacy-15d8acbd7378.zh.md) |
 | 2024 | [Pressure-dependent phase transitions in hybrid improper ferroelectric Ruddlesden-Popper oxides](https://doi.org/10.1103/physrevb.109.094107)  | `ferro-325cd367b279` | — |
 | 2024 | [The Domain and Structural Characteristics of Ferroelectric Copolymers Based on Vinylidene Fluoride Copolymer with Tetrafluoroethylene Composition (94/6)](https://doi.org/10.3390/polym16020233)  | `ferro-2a4c58355c99` | — |
 | 2024 | [Understanding Quasi-Static and Dynamic Characteristics of Organic Ferroelectric Field Effect Transistors](https://doi.org/10.3390/mi15040467)  | `ferro-85274559f58e` | — |

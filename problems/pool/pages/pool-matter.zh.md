@@ -17,11 +17,11 @@
 
 | 论文 | 记录 | 类型 | 状态 | 原作者 |
 |---|---|---|---|---|
-| [Anatomy of Magnetic Anisotropy and Voltage-Controlled Magnetic Anisotropy in Metal Oxide Heterostructure from First Pri…](https://doi.org/10.3390/cryst10121118) | [表中四个磁各向异性能量值均与分项之和吻合](legacy-22b65df61e03.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Anatomy of Magnetic Anisotropy and Voltage-Controlled Magnetic Anisotropy in Metal Oxide Heterostructure from First Pri…](https://doi.org/10.3390/cryst10121118) | [表中四个磁各向异性能量值均与分项之和吻合](legacy-22b65df61e03.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
 | [Competition between Electron–Phonon and Spin–Phonon Interaction on the Band Gap and Phonon Spectrum in Magnetic Semicon…](https://doi.org/10.3390/app14051686) | [式（10）严格取 i = j 且 ω₀ &gt; 0 时，电子项分子为零](legacy-f9c8b4e1cffe.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Diffusive scaling of Rényi entanglement entropy](https://doi.org/10.1103/physrevresearch.2.033020) | [长时扩散下，阶数大于 1 的算符熵及乘积初态退火 Rényi 熵上界首项按 √(Dt) 增长](legacy-292c5d306045.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Direct Imaging of Nanoscale Ferroelectric Domains and Polarization Reversal in Ferroelectric Capacitors](https://doi.org/10.1021/acs.nanolett.5c05032) | [相反极化区域的应变相差 0.12 个百分点](legacy-2d8bccab471a.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
-| [Electron Correlation and High-Temperature Superconductivity](https://doi.org/10.3390/condmat11010004) | [库珀对间距增加 10% 时，库仑能变化的精算值为 −11.86 meV，线性近似为 −13 meV](legacy-d29da9063c3f.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Electron Correlation and High-Temperature Superconductivity](https://doi.org/10.3390/condmat11010004) | [库珀对间距增加 10% 时，库仑能变化的精算值为 −11.86 meV，线性近似为 −13 meV](legacy-d29da9063c3f.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
 | [Helicity Enhanced Torsion Sensor Based on Liquid Filled Twisted Photonic Crystal Fibers](https://doi.org/10.3390/s20051490) | [两种单调模型都符合八个已测设置，在未测组合 (3.925, 1.488) 分别预测 254 和 307 nm·mm/rad](legacy-591fa01ab7c2.zh.md) | 反例 | 未经他人验证 | UknownPerson |
 | [High-gain lithium niobate brillouin laser with tunable phonon frequency of 1∼31 GHz](https://doi.org/10.3389/fphy.2024.1402002) | [铌酸锂环形波导的声子频率上限是 31 GHz 还是 2.6 GHz](legacy-bb1da2abc10f.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [Hollow-Core Photonic Crystal Fiber Mach–Zehnder Interferometer for Gas Sensing](https://doi.org/10.3390/s20102807) | [在等间距的合成光谱中，删掉回到氮气的那一帧，按最近波谷追踪会把 +1,220 pm 的红移读成 −480 pm 的蓝移](legacy-ef16115206c0.zh.md) | 提案 | 未经他人验证 | UknownPerson |
@@ -36,11 +36,11 @@
 | [Phonon–Phonon Interactions in the Polarization Dependence of Raman Scattering](https://doi.org/10.1021/acs.jpcc.3c03850) | [在 290 K、100 cm⁻¹ 下，把拉曼位移换算为角频率时漏乘 2π，热占据数会从 1.557 变为 12.17](legacy-ec71e390ed7b.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
 | [Photonic Band Gaps and Resonance Modes in 2D Twisted Moiré Photonic Crystal](https://doi.org/10.3390/photonics8100408) | [简化两流体模型除保持无量纲几何外，还需保持 a²(1−T/Tc)](legacy-abb0a1c924eb.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Photonic Topological States in a Two-Dimensional Gyrotropic Photonic Crystal](https://doi.org/10.3390/cryst9030137) | [若归一化工作频率对应 4.28 GHz，可推得晶格常数约 37.4334 mm](legacy-5fff9744ec2c.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
-| [Polarization Coupling between Ferroelectric Liquids and Ferroelectric Solids: Effects of the Fringing Field Profile](https://doi.org/10.3390/cryst14050425) | [将图 1 两个边缘场强从伏每厘米换算为伏每米，所得值约为正文的十分之一](legacy-15d8acbd7378.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Polarization Coupling between Ferroelectric Liquids and Ferroelectric Solids: Effects of the Fringing Field Profile](https://doi.org/10.3390/cryst14050425) | [将图 1 两个边缘场强从伏每厘米换算为伏每米，所得值约为正文的十分之一](legacy-15d8acbd7378.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
 | [Polarization Switching Kinetics in Thin Ferroelectric HZO Films](https://doi.org/10.3390/nano12234126) | [铁电翻转时间公式中电压增大对指数项的影响](legacy-b224ee15004c.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [Position Dependence of Emission Wavelength of a SiO2 Colloidal Photonic-Crystal Laser](https://doi.org/10.3390/polym12040802) | [由五处晶格常数复核晶体中的空间变化](legacy-bdbcf12dc24e.zh.md) | 反例 | 未经他人验证 | GavinNull |
-| [Prediction of Superconductivity in Clathrate Er Hydrides under High Pressure](https://doi.org/10.3390/cryst13050792) | [由修正 McMillan 方程复算 μ* 为 0.1 时的超导临界温度](legacy-03d239f44abd.zh.md) | 反例 | 未经他人验证 | GavinNull |
-| [Pressure-Tuning Superconductivity in Noncentrosymmetric Topological Materials ZrRuAs](https://doi.org/10.3390/ma15217694) | [ZrRuAs 的常压转变温度有 7.74 和 7.44 K 两个数值](legacy-1b62db3376a6.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Prediction of Superconductivity in Clathrate Er Hydrides under High Pressure](https://doi.org/10.3390/cryst13050792) | [由修正 McMillan 方程复算 μ* 为 0.1 时的超导临界温度](legacy-03d239f44abd.zh.md) | 反例 | 已验证，结果一致 | GavinNull |
+| [Pressure-Tuning Superconductivity in Noncentrosymmetric Topological Materials ZrRuAs](https://doi.org/10.3390/ma15217694) | [ZrRuAs 的常压转变温度有 7.74 和 7.44 K 两个数值](legacy-1b62db3376a6.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
 | [Sagnac Interferometric Temperature Sensor Based on Boron-Doped Polarization-Maintaining Photonic Crystal Fibers](https://doi.org/10.3390/opt3040034) | [同一波长出现的第 30 阶谷，能否唯一确定相邻谷距](legacy-fbdf9c5a10a8.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Self-Consistent Two-Gap Approach in Studying Multi-Band Superconductivity of NdFeAsO0.65F0.35](https://doi.org/10.3389/fphy.2020.00002) | [固定所列拟合权重与零温值，两能隙模型给出 γλ 下界约 3.113，高于所报约 1.8 的临界值](legacy-2d9fbccdeb54.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Temperature-Compensated Solution Concentration Measurements Using Photonic Crystal Fiber-Tip Sensors](https://doi.org/10.3390/s23187703) | [由稳态散布与 3 秒 Allan 偏差分别复算乙醇检出限](legacy-cd53afb87836.zh.md) | 复核 | 未经他人验证 | UknownPerson |
@@ -54,6 +54,11 @@
 |---|---|---|---|---|
 | [若图 2 的光源工作在 4.28 GHz，晶格常数约为 37.4334 mm](verify-6-lattice-scale.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |
 | [漏乘 2π 会使这个拉曼算例的热占据数从 1.557 变为 12.17](verify-6-raman-occupation.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |
+| [图 1 两种配置的最大边缘场强换算后均约为正文的十分之一](cross-3-fringing-field.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:50 |
+| [表 1 四个磁各向异性能量均与指定分项之和相等](cross-3-mae-sums.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:50 |
+| [铒氢化物五组临界温度中仅一组可由输入舍入解释](cross-0-er-hydrides.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
+| [ZrRuAs 常压转变温度两处取值相差 0.30 K](cross-0-zrruas.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
+| [库珀对间距增大 10% 时，线性近似高估能量降幅 10%](cross-0-coulomb.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
 
 ## 参与
 

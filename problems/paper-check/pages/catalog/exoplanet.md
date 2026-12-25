@@ -24,7 +24,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Rotational Shearing Interferometer in Detection of the Super-Earth Exoplanets](https://doi.org/10.3390/app12062840)  | `exoplanet-7fd1f91c2a4b` | [1](../../../pool/pages/legacy-56bdba7b9c75.md) |
 | 2021 | [The Census of Exoplanets in Visual Binaries: Population Trends from a Volume-Limited Gaia DR2 and Literature Search](https://doi.org/10.3389/fspas.2021.625250)  | `exoplanet-69b1b1f76ab0` | [1](../../../pool/pages/legacy-85eb7d2d5f84.md) |
 | 2021 | [The NASA High-Resolution Speckle Interferometric Imaging Program: Validation and Characterization of Exoplanets and Their Stellar Hosts](https://doi.org/10.3389/fspas.2021.635864)  | `exoplanet-8053e54cdcff` | [1](../../../pool/pages/legacy-309e9903273f.md) |
-| 2020 | [The Grand Challenges of Exoplanets](https://doi.org/10.3389/fspas.2020.00010)  | `exoplanet-4f1f70f537d1` | [1](../../../pool/pages/legacy-600e61b35ea5.md) |
 
 ## Other candidates
 
@@ -176,6 +175,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2020 | [Indexing Exoplanets with Physical Conditions Potentially Suitable for Rock-Dependent Extremophiles](https://doi.org/10.3390/life10020010)  | `exoplanet-b916d515e2f9` | — |
 | 2020 | [Shaping of Planetary Nebulae by Exoplanets](https://doi.org/10.3390/galaxies8020041)  | `exoplanet-5917946e4944` | — |
 | 2020 | [Symmetries of Magnetic Fields Driven by Spherical Dynamos of Exoplanets and Their Host Stars](https://doi.org/10.3390/sym12122085)  | `exoplanet-f4a053524b74` | — |
+| 2020 | [The Grand Challenges of Exoplanets](https://doi.org/10.3389/fspas.2020.00010)  | `exoplanet-4f1f70f537d1` | [1](../../../pool/pages/legacy-600e61b35ea5.md) |
 | 2019 | [The Effect of Clouds as an Additional Opacity Source on the Inferred Metallicity of Giant Exoplanets](https://doi.org/10.3390/atmos10110664)  | `exoplanet-4ece2fe66b12` | — |
 | 2019 | [Viroids-First—A Model for Life on Earth, Mars and Exoplanets](https://doi.org/10.3390/geosciences9050241)  | `exoplanet-547bcf547002` | — |
 | 2018 | [Exoplanets: Past, Present, and Future](https://doi.org/10.3390/galaxies6020051)  | `exoplanet-26dec00083aa` | — |

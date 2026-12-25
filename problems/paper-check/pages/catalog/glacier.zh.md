@@ -43,14 +43,12 @@
 | 2023 | [Universal differential equations for glacier ice flow modelling](https://doi.org/10.5194/gmd-16-6671-2023)  | `glacier-6dc4bbd5d3e1` | [1](../../../pool/pages/legacy-df2d089f15d6.zh.md) |
 | 2022 | [Coupling a global glacier model to a global hydrological model prevents underestimation of glacier runoff](https://doi.org/10.5194/hess-26-5971-2022)  | `glacier-33a4cc9b1fd2` | [1](../../../pool/pages/legacy-950b492fb018.zh.md) |
 | 2022 | [Halving of Swiss glacier volume since 1931 observed from terrestrial image photogrammetry](https://doi.org/10.5194/tc-16-3249-2022)  | `glacier-6ed51cf83303` | [1](../../../pool/pages/legacy-1e8edd650e40.zh.md) |
-| 2022 | [Multitemporal glacier inventory revealing four decades of glacier changes in the Ladakh region](https://doi.org/10.5194/essd-14-4171-2022)  | `glacier-bcd9e9e43645` | [1](../../../pool/pages/legacy-37321c295189.zh.md) |
 | 2022 | [Rescue and homogenization of 140 years of glacier mass balance data in Switzerland](https://doi.org/10.5194/essd-14-3293-2022)  | `glacier-405051a65d3e` | [1](../../../pool/pages/legacy-71e3eaaafc0d.zh.md) |
 | 2021 | [First ice thickness measurements in Tierra del Fuego at Schiaparelli Glacier, Chile](https://doi.org/10.5194/essd-13-231-2021)  | `glacier-bebf2c4d5914` | [1](../../../pool/pages/legacy-3f377687a2b2.zh.md) |
 | 2021 | [icepack: a new glacier flow modeling package in Python, version 1.0](https://doi.org/10.5194/gmd-14-4593-2021)  | `glacier-5abb138de878` | [1](../../../pool/pages/legacy-8b318ec4a01a.zh.md) |
 | 2020 | [Worldwide version-controlled database of glacier thickness observations](https://doi.org/10.5194/essd-12-3039-2020)  | `glacier-8ba27e0e5ad0` | [1](../../../paper-check/pages/glacier-length-units.zh.md) |
 | 2019 | [Glacier thickness estimations of alpine glaciers using data and modeling constraints](https://doi.org/10.5194/tc-13-2189-2019)  | `glacier-a15762390f7b` | [1](../../../pool/pages/legacy-a4345350f1ed.zh.md) |
 | 2018 | [Recent glacier mass balance and area changes in the Kangri Karpo Mountains from DEMs and glacier inventories](https://doi.org/10.5194/tc-12-103-2018)  | `glacier-f44ca2647209` | [1](../../../pool/pages/legacy-eb49c8599c9f.zh.md) |
-| 2017 | [A Glacier Surge of Bivachny Glacier, Pamir Mountains, Observed by a Time Series of High-Resolution Digital Elevation Models and Glacier Velocities](https://doi.org/10.3390/rs9040388)  | `glacier-d1ff7e50cc81` | [1](../../../pool/pages/legacy-c01f6ea0ecb8.zh.md) |
 
 ## 其他候选论文
 
@@ -193,6 +191,7 @@
 | 2022 | [Modelling the effect of submarine iceberg melting on glacier-adjacent water properties](https://doi.org/10.5194/tc-16-1181-2022)  | `glacier-54b05bf4e116` | — |
 | 2022 | [Multi-Decadal Glacier Area and Mass Balance Change in the Southern Peruvian Andes](https://doi.org/10.3389/feart.2022.863933)  | `glacier-f7d51ddf8f8a` | — |
 | 2022 | [Multi-Polarisation C-Band SAR Imagery to Estimate the Recent Dynamics of the d’Iberville Glacier](https://doi.org/10.3390/rs14225758)  | `glacier-abe67ee92677` | — |
+| 2022 | [Multitemporal glacier inventory revealing four decades of glacier changes in the Ladakh region](https://doi.org/10.5194/essd-14-4171-2022)  | `glacier-bcd9e9e43645` | [1](../../../pool/pages/legacy-37321c295189.zh.md) |
 | 2022 | [Observed mechanism for sustained glacier retreat and acceleration in response to ocean warming around Greenland](https://doi.org/10.5194/tc-16-4305-2022)  | `glacier-44304b755f6f` | — |
 | 2022 | [Operational Processing of Big Satellite Data for Monitoring Glacier Dynamics: Case Study of Muldrow Glacier](https://doi.org/10.3390/rs14112679)  | `glacier-407f7b18bee9` | — |
 | 2022 | [Quantifying the Artificial Reduction of Glacial Ice Melt in a Mountain Glacier (Urumqi Glacier No. 1, Tien Shan, China)](https://doi.org/10.3390/rs14122802)  | `glacier-57d845fe5053` | — |
@@ -297,6 +296,7 @@
 | 2018 | [SPATIOTEMPORAL CHANGES IN VELOCITY OF MELLOR GLACIER, EAST ANTARCTICA USING LANDSAT-8 DATA](https://doi.org/10.5194/isprs-archives-xlii-5-787-2018)  | `glacier-7bca91a3623f` | — |
 | 2018 | [TEMPORAL MONITORING OF GLACIER CHANGE IN DHAULIGANGA BASIN, KUMAUN HIMALAYA USING GEO-SPATIAL TECHNIQUES](https://doi.org/10.5194/isprs-annals-iv-5-203-2018)  | `glacier-503b1f684ef4` | — |
 | 2018 | [Three-Dimensional Glacier Changes in Geladandong Peak Region in the Central Tibetan Plateau](https://doi.org/10.3390/w10121749)  | `glacier-25750048d6c4` | — |
+| 2017 | [A Glacier Surge of Bivachny Glacier, Pamir Mountains, Observed by a Time Series of High-Resolution Digital Elevation Models and Glacier Velocities](https://doi.org/10.3390/rs9040388)  | `glacier-d1ff7e50cc81` | [1](../../../pool/pages/legacy-c01f6ea0ecb8.zh.md) |
 | 2017 | [Annual and Seasonal Glacier-Wide Surface Mass Balance Quantified from Changes in Glacier Surface State: A Review on Existing Methods Using Optical Satellite Imagery](https://doi.org/10.3390/rs9050507)  | `glacier-a45d1b1d4da8` | — |
 | 2017 | [Climate–Glacier Dynamics and Topographic Forcing in the Karakoram Himalaya: Concepts, Issues and Research Directions](https://doi.org/10.3390/w9060405)  | `glacier-62fb95eba5ba` | — |
 | 2017 | [Late Holocene Glacier Dynamics in the Miyar Basin, Lahaul Himalaya, India](https://doi.org/10.3390/geosciences7030064)  | `glacier-1b95eca61b92` | — |

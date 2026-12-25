@@ -15,12 +15,12 @@
 
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
-| [波动方程](wave.zh.md) | 180 | 5 | [5](wave.zh.md#pending) |
+| [波动方程](wave.zh.md) | 180 | 5 | [3](wave.zh.md#pending) |
 | [热方程](heat.zh.md) | 53 | 6 | [6](heat.zh.md#pending) |
 | [薛定谔方程](schrodinger.zh.md) | 41 | 5 | [5](schrodinger.zh.md#pending) |
 | [麦克斯韦方程](maxwell.zh.md) | 39 | 6 | [6](maxwell.zh.md#pending) |
 | [扩散方程](diffusion.zh.md) | 192 | 8 | [8](diffusion.zh.md#pending) |
-| [声波](acoustic.zh.md) | 160 | 11 | [11](acoustic.zh.md#pending) |
+| [声波](acoustic.zh.md) | 160 | 11 | [10](acoustic.zh.md#pending) |
 
 ## 流体力学
 
@@ -42,9 +42,9 @@
 | [引力波](gravity.zh.md) | 286 | 4 | [4](gravity.zh.md#pending) |
 | [暗物质](dark.zh.md) | 286 | 4 | [3](dark.zh.md#pending) |
 | [星系形成](galaxy.zh.md) | 63 | 3 | [3](galaxy.zh.md#pending) |
-| [系外行星](exoplanet.zh.md) | 164 | 10 | [10](exoplanet.zh.md#pending) |
+| [系外行星](exoplanet.zh.md) | 164 | 10 | [9](exoplanet.zh.md#pending) |
 | [脉冲星](pulsar.zh.md) | 227 | 6 | [6](pulsar.zh.md#pending) |
-| [引力透镜](lensing.zh.md) | 79 | 5 | [5](lensing.zh.md#pending) |
+| [引力透镜](lensing.zh.md) | 79 | 5 | [4](lensing.zh.md#pending) |
 | [太阳风](solar.zh.md) | 286 | 17 | [17](solar.zh.md#pending) |
 | [恒星演化](stellar.zh.md) | 35 | 3 | [3](stellar.zh.md#pending) |
 
@@ -52,12 +52,12 @@
 
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
-| [超导](superconductivity.zh.md) | 210 | 5 | [5](superconductivity.zh.md#pending) |
-| [铁电性](ferro.zh.md) | 181 | 4 | [4](ferro.zh.md#pending) |
+| [超导](superconductivity.zh.md) | 210 | 5 | [2](superconductivity.zh.md#pending) |
+| [铁电性](ferro.zh.md) | 181 | 4 | [3](ferro.zh.md#pending) |
 | [声子](phonon.zh.md) | 286 | 6 | [5](phonon.zh.md#pending) |
 | [纠缠熵](entropy.zh.md) | 141 | 4 | [4](entropy.zh.md#pending) |
 | [光子晶体](crystal.zh.md) | 285 | 8 | [7](crystal.zh.md#pending) |
-| [磁各向异性](magnetic.zh.md) | 195 | 3 | [3](magnetic.zh.md#pending) |
+| [磁各向异性](magnetic.zh.md) | 195 | 3 | [2](magnetic.zh.md#pending) |
 
 ## 材料科学
 
@@ -65,32 +65,32 @@
 |---|---:|---:|---:|
 | [断裂力学](fracture.zh.md) | 66 | 11 | [11](fracture.zh.md#pending) |
 | [弹性模量](elastic.zh.md) | 180 | 13 | [12](elastic.zh.md#pending) |
-| [热导率](conductivity.zh.md) | 286 | 7 | [7](conductivity.zh.md#pending) |
-| [石墨烯](graphene.zh.md) | 148 | 4 | [4](graphene.zh.md#pending) |
+| [热导率](conductivity.zh.md) | 286 | 7 | [6](conductivity.zh.md#pending) |
+| [石墨烯](graphene.zh.md) | 148 | 4 | [3](graphene.zh.md#pending) |
 
 ## 能源科学
 
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
-| [钙钛矿光伏](perovskite.zh.md) | 286 | 4 | [4](perovskite.zh.md#pending) |
+| [钙钛矿光伏](perovskite.zh.md) | 286 | 4 | [3](perovskite.zh.md#pending) |
 | [热电输运](thermoelectric.zh.md) | 286 | 7 | [7](thermoelectric.zh.md#pending) |
 | [风力机](turbine.zh.md) | 285 | 18 | [17](turbine.zh.md#pending) |
-| [光伏系统](photovoltaic.zh.md) | 285 | 6 | [5](photovoltaic.zh.md#pending) |
+| [光伏系统](photovoltaic.zh.md) | 285 | 6 | [4](photovoltaic.zh.md#pending) |
 | [锂离子电池](battery.zh.md) | 268 | 4 | [3](battery.zh.md#pending) |
-| [储热](storage.zh.md) | 285 | 5 | [5](storage.zh.md#pending) |
+| [储热](storage.zh.md) | 285 | 5 | [4](storage.zh.md#pending) |
 
 ## 地球与气候
 
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
 | [海平面变化](sea.zh.md) | 286 | 17 | [16](sea.zh.md#pending) |
-| [冰川](glacier.zh.md) | 286 | 37 | [36](glacier.zh.md#pending) |
-| [土壤水分](moisture.zh.md) | 286 | 15 | [15](moisture.zh.md#pending) |
-| [降水](rain.zh.md) | 238 | 17 | [17](rain.zh.md#pending) |
+| [冰川](glacier.zh.md) | 286 | 37 | [34](glacier.zh.md#pending) |
+| [土壤水分](moisture.zh.md) | 286 | 15 | [13](moisture.zh.md#pending) |
+| [降水](rain.zh.md) | 238 | 17 | [16](rain.zh.md#pending) |
 | [蒸散发](evap.zh.md) | 286 | 23 | [22](evap.zh.md#pending) |
 | [气溶胶光学厚度](aerosol.zh.md) | 285 | 22 | [21](aerosol.zh.md#pending) |
 | [地震动](quake.zh.md) | 131 | 8 | [8](quake.zh.md#pending) |
-| [海面温度](ocean.zh.md) | 285 | 14 | [14](ocean.zh.md#pending) |
+| [海面温度](ocean.zh.md) | 285 | 14 | [12](ocean.zh.md#pending) |
 | [云辐射](cloud.zh.md) | 45 | 22 | [20](cloud.zh.md#pending) |
 
 ## 非线性系统

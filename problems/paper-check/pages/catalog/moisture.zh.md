@@ -22,14 +22,12 @@
 | 2026 | [Soil moisture monitoring with cosmogenic neutrons: an asset for the development and assessment of soil moisture products in the state of Brandenburg (Germany)](https://doi.org/10.5194/nhess-26-465-2026)  | `moisture-4ed1761818b8` | [1](../../../pool/pages/legacy-601a1351bf1f.zh.md) |
 | 2025 | [Quantifying the potential of using Soil Moisture Active Passive (SMAP) soil moisture variability to predict subsurface water dynamics](https://doi.org/10.5194/hess-29-215-2025)  | `moisture-6b1889c9bd4d` | [1](../../../pool/pages/legacy-86ba988d2f86.zh.md) |
 | 2025 | [Soil moisture product consistency for operational drought monitoring in Europe](https://doi.org/10.5194/hess-29-3865-2025)  | `moisture-4073bcc9d9a5` | [1](../../../pool/pages/legacy-862ef80c6dfc.zh.md) |
-| 2024 | [Differentiating between crop and soil effects on soil moisture dynamics](https://doi.org/10.5194/hess-28-2401-2024)  | `moisture-c7f324802ccb` | [1](../../../pool/pages/legacy-0e6fbf93707a.zh.md) |
 | 2021 | [A fine-resolution soil moisture dataset for China in 2002–2018](https://doi.org/10.5194/essd-13-3239-2021)  | `moisture-90cce4a394ac` | [1](../../../pool/pages/legacy-74ab8ce7c8cf.zh.md) |
 | 2021 | [Effect of Biomimetic Surface Geometry, Soil Texture, and Soil Moisture Content on the Drag Force of Soil-Touching Parts](https://doi.org/10.3390/app11198927)  | `moisture-34b20fc30d2c` | [1](../../../pool/pages/legacy-145fd3efeb5e.zh.md) |
 | 2021 | [Soil dielectric characterization during freeze–thaw transitions using L-band coaxial and soil moisture probes](https://doi.org/10.5194/hess-25-1117-2021)  | `moisture-5081c4410865` | [1](../../../pool/pages/legacy-b5945ef6238a.zh.md) |
 | 2020 | [Estimation of subsurface soil moisture from surface soil moisture in cold mountainous areas](https://doi.org/10.5194/hess-24-4659-2020)  | `moisture-5499d9c53fb4` | [1](../../../pool/pages/legacy-1fc986f87dd5.zh.md) |
 | 2019 | [Identification of soil-cooling rains in southern France from soil temperature and soil moisture observations](https://doi.org/10.5194/acp-19-5005-2019)  | `moisture-e6a32f623305` | [1](../../../pool/pages/legacy-9442deddb987.zh.md) |
 | 2018 | [The Raam regional soil moisture monitoring network in the Netherlands](https://doi.org/10.5194/essd-10-61-2018)  | `moisture-8bb2e2cd4a85` | [1](../../../pool/pages/legacy-03fb69e19352.zh.md) |
-| 2017 | [Multiscale soil moisture estimates using static and roving cosmic-ray soil moisture sensors](https://doi.org/10.5194/hess-21-6049-2017)  | `moisture-cf2ee7898327` | [1](../../../pool/pages/legacy-dfc65d888467.zh.md) |
 
 ## 其他候选论文
 
@@ -104,6 +102,7 @@
 | 2024 | [Assessment of Low-Cost and Higher-End Soil Moisture Sensors across Various Moisture Ranges and Soil Textures](https://doi.org/10.3390/s24185886)  | `moisture-26c500582f14` | — |
 | 2024 | [Deducing land–atmosphere coupling regimes from SMAP soil moisture](https://doi.org/10.5194/hess-28-5087-2024)  | `moisture-48e87c04e8e0` | — |
 | 2024 | [Depth extrapolation of field-scale soil moisture time series derived with cosmic-ray neutron sensing (CRNS) using the soil moisture analytical relationship (SMAR) model](https://doi.org/10.5194/soil-10-655-2024)  | `moisture-38a025ca4a4e` | — |
+| 2024 | [Differentiating between crop and soil effects on soil moisture dynamics](https://doi.org/10.5194/hess-28-2401-2024)  | `moisture-c7f324802ccb` | [1](../../../pool/pages/legacy-0e6fbf93707a.zh.md) |
 | 2024 | [Dual-Frequency Soil Moisture Meter Method for Simultaneous Estimation of Soil Moisture and Conductivity](https://doi.org/10.3390/s24102969)  | `moisture-ec4e2df723aa` | — |
 | 2024 | [Effect of Soil Moisture Content on Condensation Water in Typical Loess and Sandy Soil](https://doi.org/10.3390/land13070934)  | `moisture-f4e6016f52fd` | — |
 | 2024 | [Effect of Soil Moisture Content on the Shear Strength of Dicranopteris Linearis-Rooted Soil in Different Soil Layers of Collapsing Wall](https://doi.org/10.3390/f15030460)  | `moisture-88bc4511b216` | — |
@@ -291,6 +290,7 @@
 | 2017 | [Fiber Optic Thermo-Hygrometers for Soil Moisture Monitoring](https://doi.org/10.3390/s17061451)  | `moisture-d8ff24adfaef` | — |
 | 2017 | [Integrating Topography and Soil Properties for Spatial Soil Moisture Storage Modeling](https://doi.org/10.3390/w9090647)  | `moisture-cf3c327e44de` | — |
 | 2017 | [Monitoring Citrus Soil Moisture and Nutrients Using an IoT Based System](https://doi.org/10.3390/s17030447)  | `moisture-d9cb03237f05` | — |
+| 2017 | [Multiscale soil moisture estimates using static and roving cosmic-ray soil moisture sensors](https://doi.org/10.5194/hess-21-6049-2017)  | `moisture-cf2ee7898327` | [1](../../../pool/pages/legacy-dfc65d888467.zh.md) |
 | 2017 | [Prediction of Soil Organic Matter by VIS–NIR Spectroscopy Using Normalized Soil Moisture Index as a Proxy of Soil Moisture](https://doi.org/10.3390/rs10010028)  | `moisture-bbdcfd824e47` | — |
 | 2017 | [Recent Advances in Soil Moisture Estimation from Remote Sensing](https://doi.org/10.3390/w9070530)  | `moisture-504079f19714` | — |
 | 2017 | [Soil Moisture for Hydrological Applications: Open Questions and New Opportunities](https://doi.org/10.3390/w9020140)  | `moisture-5e1c92e0218d` | — |

@@ -56,7 +56,7 @@
 - [库仑扭秤反平方关系的 Rattle 表述](../problems/pool/pages/legacy-6bdb1ee8edbb.zh.md)（未经他人验证）
 - [代入式（14）后，平均 g 前比式（15）多一个因子 2](../problems/pool/pages/legacy-d76ec0ac0cc9.zh.md)（未经他人验证）
 - [按投稿者对式 (15) 的解读，各段内时间倒行](../problems/pool/pages/legacy-73c0abc84b98.zh.md)（未经他人验证）
-- [按 100 mW/cm² 辐照度和所报电压、填充因子，两种电流密度即使计入舍入也算不出 30.98% 效率](../problems/pool/pages/legacy-cb9962fcd82e.zh.md)（未经他人验证）
+- [按 100 mW/cm² 辐照度和所报电压、填充因子，两种电流密度即使计入舍入也算不出 30.98% 效率](../problems/pool/pages/legacy-cb9962fcd82e.zh.md)（已验证，结果一致）
 - [基尔霍夫电路定律的 Rattle 表述](../problems/pool/pages/legacy-c553fa3de69c.zh.md)（未经他人验证）
 - [单位圆极限环上，核 G₃ 在空间上均匀](../problems/pool/pages/legacy-a7e934c2609f.zh.md)（未经他人验证）
 - [牛顿冷却定律的 Rattle 表述](../problems/pool/pages/legacy-acffad3fd08d.zh.md)（未经他人验证）

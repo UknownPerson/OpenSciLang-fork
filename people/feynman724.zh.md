@@ -18,12 +18,12 @@
 ## 署名记录
 
 - [冰川表 4 中面积和密度的复算](../problems/pool/pages/legacy-16e5fa11fd36.zh.md)（已验证，结果一致）
-- [表 2 的植被指数列是否互换](../problems/pool/pages/legacy-0e6fbf93707a.zh.md)（未经他人验证）
+- [表 2 的植被指数列是否互换](../problems/pool/pages/legacy-0e6fbf93707a.zh.md)（已验证，结果一致）
 - [湍流模型高斯指数和能量关系的核对](../problems/pool/pages/legacy-87be831c8b3a.zh.md)（未经他人验证）
 - [表 4 中偏差的稀释效应与附录 A 的计算](../problems/pool/pages/legacy-bd2ed6ba47e8.zh.md)（未经他人验证）
 - [海平面收支、垂直地表运动与质量控制计数](../problems/pool/pages/legacy-77e96c1c5afc.zh.md)（未经他人验证）
 - [临界角附近的量化与色散](../problems/pool/pages/legacy-cd116c321af1.zh.md)（未经他人验证）
-- [拉达克冰川清单中的数量和面积核算](../problems/pool/pages/legacy-37321c295189.zh.md)（未经他人验证）
+- [拉达克冰川清单中的数量和面积核算](../problems/pool/pages/legacy-37321c295189.zh.md)（已验证，结果一致）
 - [风机降阶模型的单位、转子等效风速与收益计算](../problems/pool/pages/legacy-d0e55e9efb8c.zh.md)（未经他人验证）
 - [CAELIS 气溶胶光学厚度、水汽含量和矩阵运算的核对](../problems/pool/pages/legacy-d8df68f2ccc5.zh.md)（未经他人验证）
 - [太阳活动序列的水平可视图指数和复杂度复核](../problems/pool/pages/legacy-594ae19f61b6.zh.md)（未经他人验证）

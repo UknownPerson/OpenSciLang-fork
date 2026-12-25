@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Condensed matter](pool-matter.md)
 
-**not verified by others** · Ephemeral6 · 12-19 13:01 UTC
+**verified, results agree** · Ephemeral6 · 12-19 13:01 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/ferro-a71373741ebd/pyro-fringe-compose.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese. Original title: 将图 1 两个边缘场强�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-15d8acbd7378/original.json), 13 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Both peak fringing fields in Figure 1 convert to about one tenth of the values in the text](cross-3-fringing-field.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:50 |
 
 ## Participate
 

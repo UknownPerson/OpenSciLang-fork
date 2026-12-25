@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Condensed matter](pool-matter.md)
 
-**not verified by others** · Ephemeral6 · 12-19 12:25 UTC
+**verified, results agree** · Ephemeral6 · 12-19 12:25 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/superconductivity-9896ea659ee9/coulomb-bec-energy-map.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese. Original title: 库珀对间距增加 10% 时
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-d29da9063c3f/original.json), 14 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [A 10% increase in Cooper pair spacing makes the linear estimate of the Coulomb energy drop 10% too large](cross-0-coulomb.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
 
 ## Participate
 

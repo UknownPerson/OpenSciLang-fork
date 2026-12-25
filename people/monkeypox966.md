@@ -56,7 +56,7 @@ The archive includes this account’s work in 935 files, with 207,630 retained t
 - [A Rattle formulation of the inverse-square relation in Coulomb's torsion balance](../problems/pool/pages/legacy-6bdb1ee8edbb.md) (not verified by others)
 - [Substitution into Eq. (14) yields a factor of two on mean g missing from Eq. (15). In a synthetic forward-flow case, this changes 4/25 to 1/4 while preserving quadratic scaling.](../problems/pool/pages/legacy-d76ec0ac0cc9.md) (not verified by others)
 - [The contributor’s reading of equation (15) reverses time within each segment. In a deeper left well at n = 2, it changes the calculated threshold from about 2,256 to 558.](../problems/pool/pages/legacy-73c0abc84b98.md) (not verified by others)
-- [At 100 mW/cm², neither printed current density yields 30.98% efficiency with the reported voltage and fill factor, even allowing for rounding. The comparison paper passes both checks.](../problems/pool/pages/legacy-cb9962fcd82e.md) (not verified by others)
+- [At 100 mW/cm², neither printed current density yields 30.98% efficiency with the reported voltage and fill factor, even allowing for rounding. The comparison paper passes both checks.](../problems/pool/pages/legacy-cb9962fcd82e.md) (verified, results agree)
 - [A Rattle formulation of Kirchhoff's circuit laws](../problems/pool/pages/legacy-c553fa3de69c.md) (not verified by others)
 - [On the unit-circle limit cycle, kernel G₃ is spatially uniform. Matching common-noise power makes its reduced phase prediction identical to G₁, isolating the effect of attenuation.](../problems/pool/pages/legacy-a7e934c2609f.md) (not verified by others)
 - [A Rattle formulation of Newton's law of cooling](../problems/pool/pages/legacy-acffad3fd08d.md) (not verified by others)

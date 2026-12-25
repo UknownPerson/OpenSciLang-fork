@@ -17,7 +17,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 |---|---|---|---|
 | 2026 | [A multidimensional daily precipitation dataset (1998–2024) over the Third Pole with uncertainty estimates and precipitation phase information](https://doi.org/10.5194/essd-18-9095-2026)  | `rain-2b8b5185d1f2` | [1](../../../pool/pages/legacy-d13b4a6181f2.md) |
 | 2026 | [Constraining the projections of tropical extreme precipitation with radiation–precipitation relationship](https://doi.org/10.1088/1748-9326/ae4117)  | `rain-a09638e696c5` | [1](../../../pool/pages/legacy-c979727c2344.md) |
-| 2026 | [Evaluation of Satellite-Based Precipitation Datasets to Reproduce Extreme Precipitation Indices and Regionalization of Extreme Precipitation Regimes: The Case of Ecuador](https://doi.org/10.3390/cli14120259)  | `rain-a33374363f62` | [1](../../../pool/pages/legacy-fcd9eda19e53.md) |
 | 2026 | [Large impact of extreme precipitation on projected blue–green water partitioning](https://doi.org/10.5194/esd-17-811-2026)  | `rain-8969dcf14cf8` | [1](../../../pool/pages/legacy-9c49150a7345.md) |
 | 2026 | [The OpenSat4Weather dataset: Ku-band satellite link data for precipitation monitoring](https://doi.org/10.5194/essd-18-7455-2026)  | `rain-e79cd4737107` | [1](../../../pool/pages/legacy-55f06d2b898b.md) |
 | 2025 | [Constraining uncertainty in projected precipitation over land with causal discovery](https://doi.org/10.5194/esd-16-607-2025)  | `rain-47ae436d6c51` | [1](../../../pool/pages/legacy-f0a483106e3d.md) |
@@ -49,6 +48,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2026 | [Detection and attribution of extreme precipitation changes over India](https://doi.org/10.1088/1748-9326/ae5c23)  | `rain-b7d799e17765` | — |
 | 2026 | [Evaluating Rainfall Timing and Volume of Gridded Precipitation Products](https://doi.org/10.3390/w18182298)  | `rain-843f5136326e` | — |
 | 2026 | [Evaluation of Extreme Precipitation over East China in CMIP6 Models](https://doi.org/10.3390/atmos17020136)  | `rain-a75c1b4a371e` | — |
+| 2026 | [Evaluation of Satellite-Based Precipitation Datasets to Reproduce Extreme Precipitation Indices and Regionalization of Extreme Precipitation Regimes: The Case of Ecuador](https://doi.org/10.3390/cli14120259)  | `rain-a33374363f62` | [1](../../../pool/pages/legacy-fcd9eda19e53.md) |
 | 2026 | [Extreme Precipitation Variability and Soil Texture Controls on Water-Table Response](https://doi.org/10.3390/w18050587)  | `rain-de3688b8531e` | — |
 | 2026 | [Framework for global emulation of extreme precipitation along global warming trajectories](https://doi.org/10.1088/1748-9326/ae5fad)  | `rain-f673ad65e5c3` | — |
 | 2026 | [Hydro–Meteorological Coupled Runoff Forecasting Using Multi-Model Precipitation Forecasts](https://doi.org/10.3390/w18050638)  | `rain-3ec7baac307c` | — |

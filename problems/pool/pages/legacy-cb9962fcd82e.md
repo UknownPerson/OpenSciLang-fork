@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**not verified by others** · Monkeypox966 · 12-19 18:37 UTC
+**verified, results agree** · Monkeypox966 · 12-19 18:37 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/perovskite-7109734d66f0/continuity-pce-doping-and-units-audit.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese. Original title: 按 100 mW/cm² 辐照度和�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-cb9962fcd82e/original.json), 41 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Neither reported current density yields 30.98% efficiency under nearest rounding at 100 mW/cm²](cross-6-pce-rounding.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:55 |
 
 ## Participate
 

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Condensed matter](pool-matter.md)
 
-**not verified by others** · GavinNull · 12-23 14:57 UTC
+**verified, results agree** · GavinNull · 12-23 14:57 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/superconductivity-54fc242bc299/allen-dynes-recompute.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese. Original title: 由修正 McMillan 方程复�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-03d239f44abd/original.json), 6 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Only one of five reported critical temperatures for erbium hydrides is consistent with rounding in the modified McMillan equation](cross-0-er-hydrides.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
 
 ## Participate
 

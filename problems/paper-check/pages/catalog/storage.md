@@ -17,7 +17,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 |---|---|---|---|
 | 2025 | [Thermal Characterization of Paraffin-Based Phase Change Materials for Thermal Energy Storage and Improved Thermal Comfort](https://doi.org/10.3390/en18236331)  | `storage-26968e26d0f6` | [1](../../../pool/pages/legacy-9a640d0dc265.md) |
 | 2024 | [Multizone Modeling for Hybrid Thermal Energy Storage](https://doi.org/10.3390/en17122854)  | `storage-cb502398f253` | [1](../../../pool/pages/legacy-5c0ad26a07d9.md) |
-| 2021 | [A Study of Eutectic Temperature of Sugar Mixture for Thermal Energy Storage](https://doi.org/10.3390/en14164852)  | `storage-17ce6bceed59` | [1](../../../pool/pages/legacy-dafe3d3ec2bb.md) |
 | 2021 | [Effectiveness of Thermal Properties in Thermal Energy Storage Modeling](https://doi.org/10.3389/fmech.2021.690793)  | `storage-b52fc6b7ce85` | [1](../../../pool/pages/legacy-7b04ae243188.md) |
 | 2018 | [A Comprehensive Review of Thermal Energy Storage](https://doi.org/10.3390/su10010191)  | `storage-a04ba10b4fc7` | [1](../../../pool/pages/legacy-0a7f707b5393.md) |
 
@@ -216,6 +215,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Study on Thermal Performance of Single-Tank Thermal Energy Storage System with Thermocline in Solar Thermal Utilization](https://doi.org/10.3390/app12083908)  | `storage-447a7f731bf5` | — |
 | 2022 | [Thermal Energy Storage (TES) Prototype Based on Geopolymer Concrete for High-Temperature Applications](https://doi.org/10.3390/ma15207086)  | `storage-628e4fa1461c` | — |
 | 2022 | [Thermally Insulating, Thermal Shock Resistant Calcium Aluminate Phosphate Cement Composites for Reservoir Thermal Energy Storage](https://doi.org/10.3390/ma15186328)  | `storage-713cd5dc06e5` | — |
+| 2021 | [A Study of Eutectic Temperature of Sugar Mixture for Thermal Energy Storage](https://doi.org/10.3390/en14164852)  | `storage-17ce6bceed59` | [1](../../../pool/pages/legacy-dafe3d3ec2bb.md) |
 | 2021 | [Applications of Thermal Energy Storage in Solar Organic Rankine Cycles: A Comprehensive Review](https://doi.org/10.3389/fenrg.2021.766292)  | `storage-22bcc54bd3f7` | — |
 | 2021 | [Artificial Neural Network Simulation of Energetic Performance for Sorption Thermal Energy Storage Reactors](https://doi.org/10.3390/en14113294)  | `storage-1f8a5211d113` | — |
 | 2021 | [Demonstration of Phase Change Thermal Energy Storage in Zinc Oxide Microencapsulated Sodium Nitrate](https://doi.org/10.3390/app11136234)  | `storage-e8ad107bdcbe` | — |

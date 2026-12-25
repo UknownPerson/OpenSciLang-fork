@@ -17,7 +17,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 |---|---|---|---|
 | 2023 | [Multilayer Graphene as an Endoreversible Otto Engine](https://doi.org/10.3390/nano13091548)  | `graphene-5c8b4aff90ba` | [1](../../../pool/pages/legacy-61737a0ab294.md) |
 | 2022 | [The Effects of Graphene Oxide and Reduced Graphene Oxide Conductive Additives on Activated Carbon Supercapacitors](https://doi.org/10.3390/pr10112190)  | `graphene-57b405128a1e` | [1](../../../pool/pages/legacy-95602faa389d.md) |
-| 2020 | [Equibiaxial Strained Oxygen Adsorption on Pristine Graphene, Nitrogen/Boron Doped Graphene, and Defected Graphene](https://doi.org/10.3390/ma13214945)  | `graphene-0047118e41fc` | [1](../../../pool/pages/legacy-37fdecdbe3c1.md) |
 | 2019 | [Perspective of graphene-based electronic devices: Graphene synthesis and diverse applications](https://doi.org/10.1063/1.5054823)  | `graphene-ecc31f93e6bf` | [1](../../../pool/pages/legacy-b42e1175eb23.md) |
 
 ## Other candidates
@@ -124,6 +123,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2020 | [Disorder in twisted bilayer graphene](https://doi.org/10.1103/physrevresearch.2.023325)  | `graphene-f6e06be3e658` | — |
 | 2020 | [Electronic and Thermal Properties of Graphene](https://doi.org/10.3390/nano10050926)  | `graphene-bb0ea4509b97` | — |
 | 2020 | [Electronic Raman Scattering in Twistronic Few-Layer Graphene](https://doi.org/10.1103/physrevlett.125.197401)  | `graphene-44b51e1b7db8` | — |
+| 2020 | [Equibiaxial Strained Oxygen Adsorption on Pristine Graphene, Nitrogen/Boron Doped Graphene, and Defected Graphene](https://doi.org/10.3390/ma13214945)  | `graphene-0047118e41fc` | [1](../../../pool/pages/legacy-37fdecdbe3c1.md) |
 | 2020 | [Floquet engineering of twisted double bilayer graphene](https://doi.org/10.1103/physrevresearch.2.033494)  | `graphene-6b70a92dec84` | — |
 | 2020 | [Graphene-Based Contacts for Optoelectronic Devices](https://doi.org/10.3390/mi11100919)  | `graphene-88541b9afe8f` | — |
 | 2020 | [Improving the Sensory Properties of Layered Phospholipid-Graphene Films Due to the Curvature of Graphene Layers](https://doi.org/10.3390/polym12081710)  | `graphene-ef7842fbb0f7` | — |

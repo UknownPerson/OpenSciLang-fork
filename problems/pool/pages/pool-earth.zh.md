@@ -17,7 +17,7 @@
 
 | 论文 | 记录 | 类型 | 状态 | 原作者 |
 |---|---|---|---|---|
-| [A Glacier Surge of Bivachny Glacier, Pamir Mountains, Observed by a Time Series of High-Resolution Digital Elevation Mo…](https://doi.org/10.3390/rs9040388) | [Bivachny 冰川跃动期间，下游 13 千米的体积增加 0.72 立方千米](legacy-c01f6ea0ecb8.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [A Glacier Surge of Bivachny Glacier, Pamir Mountains, Observed by a Time Series of High-Resolution Digital Elevation Mo…](https://doi.org/10.3390/rs9040388) | [Bivachny 冰川跃动期间，下游 13 千米的体积增加 0.72 立方千米](legacy-c01f6ea0ecb8.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
 | [A Lagrangian perspective on the lifecycle and cloud radiative effect of deep convective clouds over Africa](https://doi.org/10.5194/acp-24-5165-2024) | [对流云生命周期与辐射效应（Jones 等，2024）复核：图 10 偏差符号、图 5b 广播错误、图 3 坐标轴、误差棒与冷却率](legacy-4b52474ee4a5.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [A climate data record of atmospheric moisture and sea surface temperature from satellite observations](https://doi.org/10.5194/essd-17-4651-2025) | [大气水汽与海表温度气候数据集（Fu 等，2025）复核：NetCDF 单位、哨兵值合并、表 4 与误差协方差](legacy-16d86ac46e95.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [A fine-resolution soil moisture dataset for China in 2002–2018](https://doi.org/10.5194/essd-13-3239-2021) | [中国土壤湿度降尺度公式、栅格与验证统计核查](legacy-74ab8ce7c8cf.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -56,7 +56,7 @@
 | [DSCIM-Coastal v1.1: an open-source modeling platform for global impacts of sea level rise](https://doi.org/10.5194/gmd-16-4331-2023) | [DSCIM-Coastal v1.1（Depsky 等，2023）与 Guaraglia 等（2026）复核：海堤地租相差 1000 倍、GDP 与迁移系数、查找表和基准面](legacy-fbc70d004797.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Daytime and nighttime aerosol optical depth implementation in CÆLIS](https://doi.org/10.5194/gi-9-417-2020) | [CAELIS 气溶胶光学厚度、水汽含量和矩阵运算的核对](legacy-d8df68f2ccc5.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Deep Neural Networks for Aerosol Optical Depth Retrieval](https://doi.org/10.3390/atmos13010101) | [气溶胶光学厚度研究未明确目标波长和随机留出的分组单位](legacy-88e7ad42f9a7.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
-| [Differentiating between crop and soil effects on soil moisture dynamics](https://doi.org/10.5194/hess-28-2401-2024) | [表 2 的植被指数列是否互换](legacy-0e6fbf93707a.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Differentiating between crop and soil effects on soil moisture dynamics](https://doi.org/10.5194/hess-28-2401-2024) | [表 2 的植被指数列是否互换](legacy-0e6fbf93707a.zh.md) | 反例 | 已验证，结果一致 | Feynman724 |
 | [Directional amplification and ground motion polarization in Casamicciola area (Ischia volcanic island) after the 21 Aug…](https://doi.org/10.3389/feart.2022.999222) | [伊斯基亚岛 ESI21 站三条低频主轴的两两最大夹角为 37°，各轴与等权平均轴的最大夹角约为 25.55°](legacy-18a28fa03094.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [ENSO Influence on Rainy Season Precipitation over the Yangtze River Basin](https://doi.org/10.3390/w9070469) | [14 个暖事件年中两片海区的温度距平差随季节改变](legacy-de0b707e0ac0.zh.md) | 反例 | 未经他人验证 | UknownPerson |
 | [EURO-SUPREME: sub-daily precipitation extremes in the EURO-CORDEX ensemble](https://doi.org/10.5194/essd-17-6747-2025) | [EURO-SUPREME 次日降水极值复核：方差分解、图 7 的平均符号与英国 ARF 重复计入](legacy-1d31852d6324.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -67,7 +67,7 @@
 | [Estimation of aerosol and cloud radiative heating rate in the tropical stratosphere using a radiative kernel method](https://doi.org/10.5194/gmd-18-2569-2025) | [热带气溶胶和云的辐射加热率复核：平流层核函数的气压差、单次散射反照率、太阳天顶角与图 9](legacy-d439d36c7cf4.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Estimation of long-term gridded cloud radiative kernel and radiative effects based on cloud fraction](https://doi.org/10.5194/essd-17-2405-2025) | [固定晴空与全阴下行通量，若把 0.5 的云量分数误填成 0.5%，示例中的地表短波效应就从 −75 变为 −0.75 W m⁻²](legacy-85f36498ad14.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Estimation of subsurface soil moisture from surface soil moisture in cold mountainous areas](https://doi.org/10.5194/hess-24-4659-2020) | [对整段输入做正斜率仿射变换，重新计算极值且不裁剪，土壤水分指数保持不变](legacy-1fc986f87dd5.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
-| [Evaluation of Satellite-Based Precipitation Datasets to Reproduce Extreme Precipitation Indices and Regionalization of …](https://doi.org/10.3390/cli14120259) | [同样年降水 100 mm，分布在 1 到 100 个湿日时，湿日平均强度从每天 100 mm 降至 1 mm](legacy-fcd9eda19e53.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Evaluation of Satellite-Based Precipitation Datasets to Reproduce Extreme Precipitation Indices and Regionalization of …](https://doi.org/10.3390/cli14120259) | [同样年降水 100 mm，分布在 1 到 100 个湿日时，湿日平均强度从每天 100 mm 降至 1 mm](legacy-fcd9eda19e53.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
 | [Evapotranspiration over agroforestry sites in Germany](https://doi.org/10.5194/bg-17-5183-2020) | [表 4 中偏差的稀释效应与附录 A 的计算](legacy-bd2ed6ba47e8.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Exploring Thwaites Glacier over the 20th century using a coupled ice-ocean model](https://doi.org/10.5194/tc-20-7209-2026) | [Thwaites 冰川 WAVI-MITgcm 耦合模拟复核：接地线守恒、日历与漂浮条件的反例](legacy-21ea86e28c83.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Feedback-based sea level rise impact modelling for integrated assessment models with FRISIAv1.0](https://doi.org/10.5194/gmd-18-10017-2025) | [FRISIA v1.0 与 FRIDA v2.1 海平面影响模型（Ramme 等，2025）复核：随机化未生效、生产率颠倒、公式与表 B2 错误](legacy-b3f1d256ff41.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -99,7 +99,7 @@
 | [Identification of soil-cooling rains in southern France from soil temperature and soil moisture observations](https://doi.org/10.5194/acp-19-5005-2019) | [把 5 厘米深处测得的增湿量均匀套用到表层 10 厘米，两个案例的 12 分钟储水增量均比整场降水多 3.5 毫米](legacy-9442deddb987.zh.md) | 复核 | 未经他人验证 | UknownPerson |
 | [Impact of the Indian Ocean sea surface temperature on the Southern Hemisphere middle atmosphere](https://doi.org/10.5194/acp-26-1021-2026) | [印度洋海温对南半球影响（Yang 等，2026）复核：TEM、RI 与 O3 方程、重力波拖曳不一致及 2002 年混杂因素](legacy-5e0c06afb17f.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Impact of weather systems on observed precipitation at Ny-Ålesund (Svalbard)](https://doi.org/10.5194/acp-25-7315-2025) | [新奥勒松天气系统与降水复核：表 6 的矛盾与 3.1 节的月极值](legacy-84e89c0f1180.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [Improving sea surface temperature in a regional ocean model through refined sea surface temperature assimilation](https://doi.org/10.5194/os-19-729-2023) | [两组温度同幅平移时卫星偏差不变](legacy-f08598874b88.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Improving sea surface temperature in a regional ocean model through refined sea surface temperature assimilation](https://doi.org/10.5194/os-19-729-2023) | [两组温度同幅平移时卫星偏差不变](legacy-f08598874b88.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
 | [Increasing glacier runoff in northwestern Greenland simulated from 1950 to 2023](https://doi.org/10.5194/hess-30-1849-2026) | [格陵兰西北部冰川径流复核：流域面积、新雪反照率、物质收支与大地测量时段的矛盾](legacy-6e175fa0fef7.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Inferring the ice sheet sliding law from seismic observations: A Pine Island Glacier case study](https://doi.org/10.5194/tc-20-495-2026) | [Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转](legacy-914daa779fb4.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Influence of cloud retrieval errors due to three-dimensional radiative effects on calculations of broadband shortwave c…](https://doi.org/10.5194/acp-24-3093-2024) | [两种云辐射效应同时换号，相对效应不变](legacy-18db22f28ccb.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
@@ -124,12 +124,12 @@
 | [Multi-layer retrieval of aerosol optical depth in the troposphere using SEVIRI data: a case study of the European conti…](https://doi.org/10.5194/amt-18-1415-2025) | [SEVIRI 多层气溶胶光学厚度反演（Pashayi 等，2025）的反例与定量复核](legacy-1bf9b0b8eb71.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Multi-satellite U-Net for high-resolution sea surface temperature reconstruction](https://doi.org/10.5194/os-22-4033-2026) | [多卫星 U-Net 海表温度重建（Zhao 等，2026）复核：损失函数单位、球面梯度、陆地填充值、表 3 与表 4 及数据泄漏](legacy-47b4a255eb46.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Multi-spatial scale assessment and multi-dataset fusion of global terrestrial evapotranspiration datasets](https://doi.org/10.5194/essd-17-6445-2025) | [全球陆地蒸散多数据集融合（Wu 等，2025）复核：Zenodo 数据、补充材料中的 TCH/BTCH 推导与表 2、表 3](legacy-1936f44365ff.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [Multiscale soil moisture estimates using static and roving cosmic-ray soil moisture sensors](https://doi.org/10.5194/hess-21-6049-2017) | [将平均标定系数乘以平均静态参考计数，得到移动仪器参考计数率约每分钟 450 次](legacy-dfc65d888467.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
-| [Multitemporal glacier inventory revealing four decades of glacier changes in the Ladakh region](https://doi.org/10.5194/essd-14-4171-2022) | [拉达克冰川清单中的数量和面积核算](legacy-37321c295189.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Multiscale soil moisture estimates using static and roving cosmic-ray soil moisture sensors](https://doi.org/10.5194/hess-21-6049-2017) | [将平均标定系数乘以平均静态参考计数，得到移动仪器参考计数率约每分钟 450 次](legacy-dfc65d888467.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
+| [Multitemporal glacier inventory revealing four decades of glacier changes in the Ladakh region](https://doi.org/10.5194/essd-14-4171-2022) | [拉达克冰川清单中的数量和面积核算](legacy-37321c295189.zh.md) | 反例 | 已验证，结果一致 | Feynman724 |
 | [Next-generation Metop ASCAT surface soil moisture datasets from EUMETSAT H SAF](https://doi.org/10.5194/essd-18-4393-2026) | [H SAF ASCAT 土壤水分产品（Hahn 等，2026）复核：误差传播、Hamming 滤波、滑动窗口、斐波那契网格与元数据](legacy-052c59774930.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Nocturnal aerosol optical depth measurements with modified sky radiometer POM-02 using the moon as a light source](https://doi.org/10.5194/amt-12-6465-2019) | [若 532 nm 等权合并行只剔除了五对重复记录，即使容许舍入，至少一对重复记录的绝对差也须超过 0.328](legacy-cf34ad119d61.zh.md) | 复核 | 未经他人验证 | UknownPerson |
 | [Numerical modeling of ice detachment tipping processes: insights from the Sedongpu Glacier, southeastern Tibetan Plateau](https://doi.org/10.5194/tc-19-4487-2025) | [色东普冰体崩离模拟复核：滑脱流变、屈服弱化的单位与 Iken 界限的结论](legacy-1b1afc9850d8.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [Observational Needs of Sea Surface Temperature](https://doi.org/10.3389/fmars.2019.00420) | [综述用前一夜的基础温度定义白天海温异常](legacy-f7559f30ae6a.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
+| [Observational Needs of Sea Surface Temperature](https://doi.org/10.3389/fmars.2019.00420) | [综述用前一夜的基础温度定义白天海温异常](legacy-f7559f30ae6a.zh.md) | 未得到结论 | 已验证，结果一致 | Ephemeral6 |
 | [On the Sensitivity of Standardized-Precipitation-Evapotranspiration and Aridity Indexes Using Alternative Potential Eva…](https://doi.org/10.3390/hydrology10030064) | [用混合、UNESCO 和 UNEP 三套阈值重分同一组干燥指数，表 5 的 18 个标签分别有 5、4、7 个不符](legacy-e1295cec073b.zh.md) | 反例 | 已验证，结果一致 | Ephemeral6 |
 | [On thin glacial ice: New Austrian Glacier Inventory shows accelerating glacier shrinkage and 31 % area loss within two …](https://doi.org/10.5194/tc-20-5157-2026) | [奥地利冰川清单 AGI5（Hartl 等，2026）复核：表 S4 分组遗漏、缓冲区不确定度、表 S3 均值与中位数和 PANGAEA 连接](legacy-dfb272cc4a6f.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Physics-aware machine learning for glacier ice thickness estimation: a case study for Svalbard](https://doi.org/10.5194/tc-19-645-2025) | [冰川神经网络模型的速度导数与质量守恒检查](legacy-406113f254d9.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -202,6 +202,13 @@
 | [表 6 的晴空长波差异趋势占比中，PAY 和 DAV 两站的 Sen 结果无法用舍入解释](recheck-swiss-clear-sky.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:33 |
 | [表 5 的 18 个气候区标签按三套标准分别有 5、4、7 个不符](verify-4-aridity.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |
 | [表 4 六行反推的面积都与期末净冰面积相符，全期的两种变化率却无法用文中密度互换](verify-4-tapado.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:39 |
+| [两组卫星海温同幅平移，筛选后的偏差不变](cross-4-sst-shift.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:51 |
+| [年降水同为 100 毫米，湿日平均强度可相差 100 倍](cross-8-wet-days.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:52 |
+| [综述用前一夜的基础温度计算白天逐小时海温异常](cross-8-sst-reference.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:52 |
+| [表 2 两列五月植被指数与表 4 的全深度相关系数不相容](cross-2-ndvi-dates.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:59 |
+| [拉达克冰川表内三种计数不同，归档清单另有 2251 条](cross-2-ladakh-totals.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:59 |
+| [平均标定系数乘平均静态参考计数率约为每分钟 450 次](cross-2-rover-rate.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:59 |
+| [Bivachny 冰川下游 13 千米增冰 0.72 立方千米，原文可核](cross-4-bivachny.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:59 |
 
 ## 参与
 

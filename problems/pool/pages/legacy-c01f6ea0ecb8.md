@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Ephemeral6 · 12-19 14:05 UTC
+**verified, results agree** · Ephemeral6 · 12-19 14:05 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/glacier-d1ff7e50cc81/surge-volume-not-mass.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese. Original title: Bivachny 冰川跃动期间�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-c01f6ea0ecb8/original.json), 20 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Wendt et al. report a gain of 0.72 cubic kilometres in the lower 13 km of Bivachny Glacier](cross-4-bivachny.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:59 |
 
 ## Participate
 

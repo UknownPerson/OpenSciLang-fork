@@ -29,7 +29,7 @@
 | [Effective Thermal Conductivity and Borehole Thermal Resistance in Selected Borehole Heat Exchangers for the Same Geology](https://doi.org/10.3390/en15031152) | [把热响应试验分为流体功率、自然对数拟合斜率和有效导热率三步，利用原表条件明确的一行区分额定热功率和实测均值](legacy-a79afc9cf9e2.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Effects of Hardening Model and Variation of Elastic Modulus on Springback Prediction in Roll Forming](https://doi.org/10.3390/met9091005) | [两条正值单调曲线在已测预应变范围内完全吻合，范围外却可给出不同的弦模量](legacy-cb66ed848f85.zh.md) | 反例 | 未经他人验证 | UknownPerson |
 | [Elastic Modulus Measurement at High Temperatures for Miniature Ceramic Samples Using Laser Micro-Machining and Thermal …](https://doi.org/10.3390/ma17184636) | [从探针边缘位移推算中心挠度和模量时，只改加载几何即可复现所报模量比](legacy-f6dd6df8ab8f.zh.md) | 复核 | 未经他人验证 | UknownPerson |
-| [Equibiaxial Strained Oxygen Adsorption on Pristine Graphene, Nitrogen/Boron Doped Graphene, and Defected Graphene](https://doi.org/10.3390/ma13214945) | [若氧分子吸附总结合能相同，单空位与完整石墨烯体系分别按 33 和 34 个原子归一化，前者的每原子结合能就会高约 3%](legacy-37fdecdbe3c1.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Equibiaxial Strained Oxygen Adsorption on Pristine Graphene, Nitrogen/Boron Doped Graphene, and Defected Graphene](https://doi.org/10.3390/ma13214945) | [若氧分子吸附总结合能相同，单空位与完整石墨烯体系分别按 33 和 34 个原子归一化，前者的每原子结合能就会高约 3%](legacy-37fdecdbe3c1.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
 | [Estimating the Thermal Conductivity of Unsaturated Sand](https://doi.org/10.3390/app14093673) | [由孔隙率和干态颗粒导热率复核图 8 的砂样模型](legacy-1a3be4525251.zh.md) | 提案 | 未经他人验证 | GavinNull |
 | [Experimental study on flexural strength and effective elastic modulus of granular ice in the Bohai Sea, China](https://doi.org/10.3389/fenrg.2022.970051) | [固定应变率时，冰梁强度与模量的拟合比在孔隙率 39.48‰ 处最低](legacy-eb1bc260bf81.zh.md) | 复核 | 未经他人验证 | UknownPerson |
 | [Fracture Mechanics Solutions for Interfacial Cracks between Compressible Thin Layers and Substrates](https://doi.org/10.3390/coatings9030152) | [裂纹模型中 ω 展开式的误差能否满足给定上界](legacy-273ae7260f43.zh.md) | 复核 | 未经他人验证 | GavinNull |
@@ -50,13 +50,15 @@
 | [Steel Catenary Riser Fatigue Assessment: Fracture Mechanics Approach Versus S–N Curve Method](https://doi.org/10.3390/ma17225677) | [裂纹路径都在同一 Paris 区段时，长度放大四倍、应力范围不变，扩展周次约为原来的 0.54337 倍](legacy-7c2bfa431e94.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [The Effect of Hybridized Carbon Nanotubes, Silica Nanoparticles, and Core-Shell Rubber on Tensile, Fracture Mechanics a…](https://doi.org/10.3390/nano9071057) | [橡胶与二氧化硅混合配方的断裂韧度高于两种单填料配方](legacy-2eab008ab010.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [The Effects of Graphene Oxide and Reduced Graphene Oxide Conductive Additives on Activated Carbon Supercapacitors](https://doi.org/10.3390/pr10112190) | [四组电容器循环数据能否同时满足斜率、标准差与决定系数](legacy-95602faa389d.zh.md) | 反例 | 未经他人验证 | UknownPerson |
-| [Thermal Flow Meter with Integrated Thermal Conductivity Sensor](https://doi.org/10.3390/mi14071280) | [合成传感器算例中，固定温差时气隙加倍使单位长度热流减半](legacy-1e6d6120e980.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Thermal Flow Meter with Integrated Thermal Conductivity Sensor](https://doi.org/10.3390/mi14071280) | [合成传感器算例中，固定温差时气隙加倍使单位长度热流减半](legacy-1e6d6120e980.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
 
 ## 后续研究
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [式 (4) 将 P3HT 的约化模量换算为 1029.3 MPa，文中给出 938 MPa](verify-8-p3ht-modulus.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:38 |
+| [吸附氧分子的总结合能相同且为正时，单空位石墨烯每原子结合能高约 3%](cross-3-oxygen-normalization.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:50 |
+| [温差和槽宽固定时，有效气隙加倍使气体单位长度热流减半](cross-7-gas-gap.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:53 |
 
 ## 参与
 

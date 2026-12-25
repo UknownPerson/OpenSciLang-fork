@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-23 14:38 UTC
+**verified, results agree** · Feynman724 · 12-23 14:38 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/moisture-c7f324802ccb/table2-ndvi-column-swap.json).
 
@@ -36,6 +36,12 @@ This record is written in Chinese. Original title: 表 2 的植被指数列是�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-0e6fbf93707a/original.json), 28 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [The May NDVI columns in Table 2 are incompatible with the pooled correlations in Table 4](cross-2-ndvi-dates.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:59 |
 
 ## Participate
 

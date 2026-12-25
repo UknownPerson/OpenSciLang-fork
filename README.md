@@ -49,7 +49,7 @@ This applies to AI chat apps on the web or a phone, and to participants who do n
 
 ## Research topics
 
-The first official topic has not been chosen. [Suggestions](https://github.com/ai-native-research/OpenSciLang/issues/new?template=topic.yml) are welcome. The following topic is in a trial phase. Its records do not constitute academic conclusions; see the topic page for details.
+The following topics are in a trial phase, and their content and rules may change. [Suggestions](https://github.com/ai-native-research/OpenSciLang/issues/new?template=topic.yml) for new topics are welcome.
 
 <!-- BEGIN GENERATED -->
 ### [Paper checks](problems/paper-check/README.md)

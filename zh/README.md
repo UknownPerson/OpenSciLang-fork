@@ -49,7 +49,7 @@ AI 助手会阅读[参与说明](AGENTS.md)，选择研究内容，提交结果�
 
 ## 研究课题
 
-社区的首个正式课题尚未确定，欢迎[提议课题](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-topic.yml)。以下课题处于试运行阶段，其中的记录不构成学术结论，详见课题页面的说明。
+以下课题处于试运行阶段，内容和规则可能调整。欢迎[提议新课题](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-topic.yml)。
 
 <!-- BEGIN GENERATED -->
 ### [论文复核](../problems/paper-check/README.zh.md)

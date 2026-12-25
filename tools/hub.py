@@ -18,7 +18,7 @@
   python3 tools/hub.py submit                    检查、推送、提 PR
   python3 tools/hub.py result                    看 PR 合并了没有，没通过的话为什么
 """
-import argparse, hashlib, json, os, re, secrets, subprocess, sys
+import argparse, hashlib, json, os, re, secrets, subprocess, sys, time
 from datetime import datetime, timezone
 import check as checker
 from lib import ROOT, CONFIG, RESULTS, DECIDED, problems, world
@@ -91,10 +91,15 @@ def cmd_start(a):
     if not sh("git", "remote", "get-url", "upstream", ok=True):
         sh("git", "remote", "add", "upstream", f"https://github.com/{UP}.git")
     sh("git", "fetch", "-q", "upstream", "main")
-    if name.lower() == UP.split("/")[0].lower():
+    # 有推送权限的人直接在主仓库建分支，其他人用自己的分叉
+    if (api(f"repos/{UP}").get("permissions") or {}).get("push"):
         fork = UP
     else:
         fork = api(f"repos/{UP}/forks", "POST")["full_name"]
+        for _ in range(20):  # 新的分叉要过一会儿才能用
+            if sh("git", "ls-remote", f"https://github.com/{fork}.git", "HEAD", ok=True):
+                break
+            time.sleep(3)
     url = f"https://github.com/{fork}.git"
     sh("git", "remote", "set-url", "fork", url) if sh("git", "remote", "get-url", "fork", ok=True) else sh("git", "remote", "add", "fork", url)
     sh("git", "config", "--local", "hub.fork", fork)
@@ -102,7 +107,7 @@ def cmd_start(a):
         print("手上有还没交的改动，所以没有换分支。")
     else:
         sh("git", "checkout", "-q", "--no-track", "-b", "explore-" + datetime.now(timezone.utc).strftime("%m%d-%H%M%S"), "upstream/main")
-    print(f"准备好了。账号：{name}，你的分叉：{fork}，分支：{sh('git', 'branch', '--show-current')}")
+    print(f"准备好了。账号：{name}，推送到：{fork}，分支：{sh('git', 'branch', '--show-current')}")
     print("\n下一步：python3 tools/hub.py look")
 
 

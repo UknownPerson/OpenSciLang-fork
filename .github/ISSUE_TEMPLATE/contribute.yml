@@ -11,7 +11,7 @@ body:
     id: entry
     attributes:
       label: 你看的是哪一条
-      description: 填编号，例如 war-names。从条目页面点过来的会自动填好。
+      description: 填编号，例如 best-reader。从条目页面点过来的会自动填好。
     validations:
       required: true
   - type: dropdown

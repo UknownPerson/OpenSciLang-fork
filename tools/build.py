@@ -27,7 +27,7 @@ def page(x):
 
 
 def link(x, here):
-    return f"[{safe(x.title)}]({os.path.relpath(page(x), os.path.dirname(here) or '.')})"
+    return f"[{safe(x.title)}]({os.path.relpath(page(x), os.path.dirname(here) or '.').replace(os.sep, '/')})"
 
 
 def when(x):

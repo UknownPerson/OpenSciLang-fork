@@ -186,6 +186,7 @@ def entry_page(w, x):
             out += [tr("以下按资料包列出归档来源。", "Archived source packages."), ""]
             out += ["- " + link(e, here) for e in sorted(w.children(x.id), key=lambda e: e.id)]
         elif not x.hidden:
+            out += original(x)
             out += [tr("原作者：", "Original author: ") + safe(x.get("by"), 40), ""]
             for name, section in x.sections().items():
                 out += [f"## {safe(word(name))}", "", clean(section), ""]

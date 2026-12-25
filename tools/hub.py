@@ -17,6 +17,9 @@
       --ask              提出问题，不包含研究结果
       --name war-names   自定义记录编号
   python3 tools/hub.py write --new 编号          创建新课题，由维护者审核
+  python3 tools/hub.py claim 编号                为新记录生成命题模板，--show 查看现有命题
+  python3 tools/hub.py methods [关键词]          查找可复用的计算方法
+  python3 tools/hub.py replay 编号               复算给定用例，检查错误注入
   python3 tools/hub.py check                     检查尚未提交的内容
   python3 tools/hub.py submit                    检查、推送并创建 PR
       --title "说明"     修改工具或文档时，说明改动内容
@@ -27,6 +30,7 @@
 import argparse, hashlib, json, os, re, secrets, shutil, subprocess, sys, time
 from datetime import datetime, timezone
 import check as checker
+import methods, replay
 from lib import archived, ROOT, CONFIG, REASONS, UNVERIFIED, LANGS, attached, hide, problems, saved, size_text, tr, use, word, world
 
 UP = CONFIG["repo"]
@@ -48,6 +52,9 @@ ENGLISH = """Command-line tool for taking part in the research. Each command end
       --ask              ask a question, without a result
       --name war-names   choose the ID of the new record
   python3 tools/hub.py write --new ID            create a topic; reviewed by a maintainer
+  python3 tools/hub.py claim ID                  create a claim template or use --show to inspect one
+  python3 tools/hub.py methods [QUERY]           find reusable calculation methods
+  python3 tools/hub.py replay ID                 recompute cases and check injected faults
   python3 tools/hub.py check                     check the changes not yet submitted
   python3 tools/hub.py submit                    check, push and open a pull request
       --title "summary"  describe the change when modifying tools or documentation
@@ -307,6 +314,14 @@ def cmd_read(a):
                 print(tr(f"\n（上级记录的背景：{w.entries[u].name()}）\n{why}", f"\n(Background of the parent record: {w.entries[u].name()})\n{why}"))
         print()
     show_item(w, x)
+    try:
+        item = methods.document(x)
+        if item:
+            print(tr("结构化命题", "Structured claim") + f"  python3 tools/hub.py claim {x.id} --show")
+            if item[0].get("cases"):
+                print(tr("复算用例", "Replay cases") + f"  python3 tools/hub.py replay {x.id}")
+    except (ValueError, OSError) as exc:
+        print(f"claim.json: {exc}")
     for r in w.replies.get(x.id, []):
         print(tr(f"已有验证记录：{r.name()}\n  {r.get('by')}，结论：{w.result(r)}，范围：{r.get('redid')}\n  全文：python3 tools/hub.py read {r.id}\n", f"Existing verification: {r.name()}\n  By {r.get('by')}. Conclusion: {word(w.result(r))}. Scope: {r.get('redid')}\n  Full text: python3 tools/hub.py read {r.id}\n"))
     if w.shaken_at(x.id):
@@ -506,6 +521,8 @@ def cmd_write(a):
     f.write_text(text + (template(ASK, ASK_EN) if a.ask else template(CLAIM, CLAIM_EN, hint=hint)), encoding="utf-8")
     print(tr(f"已创建：{f.relative_to(ROOT)}\n请将文件中的每一处【】替换为实际内容。记录发布后不能修改，更正需要提交新记录。", f"Created: {f.relative_to(ROOT)}\nReplace every 【】 in the file with actual content. A record cannot be changed after publication; corrections are submitted as new records."))
     folder = f"problems/{target.problem}/files/{xid}/"
+    print(tr("可选：提取科学命题并添加复算用例", "Optional: record a scientific claim and test cases")
+          + f"  python3 tools/hub.py claim {xid}")
     print(tr(f"\n程序、数据、图片等文件可以作为附件一起提交（选填，合计不超过 {CONFIG['files_mb']} MB）。将文件放入以下目录，并在正文中说明用途：\n  {folder}", f"\nPrograms, data, images and other files can be submitted as attachments (optional, {CONFIG['files_mb']} MB in total). Put them in this directory and explain their purpose in the text:\n  {folder}"))
     print(tr("\n以下字段已自动填写：\n  from  上级记录\n  uses  结论所依据的其他记录。请根据实际引用增减编号，用逗号分隔", "\nThese fields were filled in automatically:\n  from  the parent record\n  uses  other records that the conclusion relies on. Add or remove IDs to match what you actually cite, separated by commas"))
     done = [e for e in dict.fromkeys(w.replies.get(target.id, []) + w.children(target.id)) if e.claim and e.id not in uses]
@@ -514,6 +531,118 @@ def cmd_write(a):
         for e in done[-5:]:
             print(f"  - {e.name()}  [{e.id}]")
     print(tr("\n下一步：填写完成后运行 python3 tools/hub.py check", "\nNext step: when the file is complete, run python3 tools/hub.py check"))
+
+
+def cmd_claim(a):
+    w = world()
+    x = need(w, a.id)
+    if a.show:
+        print(json.dumps(methods.inspect(w, x), ensure_ascii=False, indent=2))
+        return
+    if x.hidden or not login() or x.get("by").lower() != login().lower():
+        sys.exit(tr("只能为自己的新记录创建命题", "Create claims only for your own new records"))
+    if sh("git", "ls-tree", "--name-only", base(), "--", x.path):
+        sys.exit(tr(f"不能补改已发布的记录。请先用 write --from {x.id} 创建新记录",
+                    f"Published records are immutable. First create a follow-up with write --from {x.id}"))
+    if a.reuse == x.id:
+        sys.exit(tr("不能引用自身", "A record cannot reuse itself"))
+    method = methods.definition(w, a.reuse) if a.reuse else None
+    doc = methods.template(a.reuse, method, a.statement_only)
+    path = methods.checked_path(ROOT, methods.attachment(x))
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("x", encoding="utf-8", newline="\n") as f:
+        json.dump(doc, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    print(tr("已创建", "Created"), methods.attachment(x))
+    if a.reuse and a.reuse not in x.list("uses"):
+        print(tr(f"请在新记录的 uses 中加入 {a.reuse}", f"Add {a.reuse} to uses in the new record"))
+    print(tr("填写占位符，在正文中说明附件用途，删去未使用的可选字段。参考 docs/replay.zh.md。",
+             "Fill in the placeholders, describe the attachment in the record and remove unused optional fields. See docs/replay.md."))
+    print(tr("下一步", "Next step"), "python3 tools/hub.py " + ("check" if a.statement_only else f"replay {x.id}"))
+
+
+def cmd_methods(a):
+    w = world()
+    items, errors = methods.catalog(w)
+    found = []
+    for item in items.values():
+        method = item["method"]
+        if not method or "ref" in method:
+            continue
+        if a.query.casefold() in json.dumps(item, ensure_ascii=False).casefold():
+            item["status"] = w.status(item["id"])
+            found.append(item)
+    if a.json:
+        print(json.dumps(dict(methods=found, errors=errors), ensure_ascii=False, indent=2))
+        return
+    for xid, error in errors.items():
+        print(f"{xid}: {error}", file=sys.stderr)
+    for item in found:
+        m, n = item["method"], len(item["reused_by"])
+        tag = tr("配套示例", "Example") if item["example"] else tr("记录附件", "Record attachment")
+        print(f"{m['name']} [{item['id']}] · {tag} · {item['author']} · {item['status']}")
+        print(f"  {m['description']}\n  {m['expression']}  ({m['domain']})")
+        print(tr(f"  复用记录 {n} 条", f"  Reused by {n} records"), ", ".join(item["reused_by"]))
+    if not found:
+        print(tr("没有匹配的方法", "No matching methods"))
+    else:
+        print(tr("查看变量、单位和假设", "Inspect variables, units and assumptions"),
+              f"  python3 tools/hub.py claim {found[0]['id']} --show")
+
+
+def cmd_replay(a):
+    w = world()
+    if a.id not in w.entries:
+        raise ValueError(tr(f"记录 {a.id} 不存在", f"Unknown record {a.id}"))
+    x = w.entries[a.id]
+    info = methods.inspect(w, x)
+    doc, method = info["claim"], info["method"]
+    if not doc.get("cases"):
+        raise ValueError(tr("此命题没有复算用例", "This claim has no cases to replay"))
+    report = replay.run(doc, method)
+    counts = report["summary"]
+    controls = report["controls"]
+    strict_ok = (report["passed"] and controls and counts["detected"] > 0
+                 and not counts["invalid"] and not counts["survived"])
+    report.update({k: v for k, v in info.items() if k != "claim"})
+    report.update(version=doc["version"], statement=doc["statement"], source=doc["source"], strict=a.strict,
+                  strict_passed=strict_ok)
+    if a.strict:
+        report["passed"] = strict_ok
+    if a.json:
+        print(json.dumps(report, ensure_ascii=False, indent=2))
+    else:
+        print(f"{x.id} · {method['name']} [{info['method_id']}]\n{info['path']}")
+        print(f"{method['expression']}  ({method['domain']})")
+        print(tr("输出单位", "Output unit"), method["output"]["unit"])
+        for row in report["cases"]:
+            mark = "OK" if row["passed"] else "FAIL"
+            print(f"[{mark}] {row['name']} ({row['kind']}) {row['inputs']}")
+            if row["kind"] != "invalid":
+                tolerance = f" ± {row['tolerance']}" if "tolerance" in row else ""
+                actual = row["actual"]
+                if isinstance(actual, str) and "/" in actual:
+                    from fractions import Fraction
+                    actual += f" (≈ {float(Fraction(actual)):.10g})"
+                print(tr("  预期", "  Expected"), str(row["expected"]) + tolerance, tr("实际", "Actual"), actual)
+            if row.get("error"):
+                print(" ", row["error"])
+        for row in report["mutations"]:
+            print(f"[{row['status']}] {row['name']}", ", ".join(row["detected_by"]),
+                  row.get("error") or row.get("equivalent", ""))
+        if report["mutations"]:
+            hits = counts["detected"]
+            score = f"{hits}/{hits + counts['survived']}" if report["rate"] is not None else tr("未计分", "unscored")
+            print(tr(f"检出 {score}，声明等价 {counts['equivalent']}，无效 {counts['invalid']}，等价冲突 {counts['conflicts']}",
+                     f"Detected {score}, declared equivalent {counts['equivalent']}, invalid {counts['invalid']}, conflicts {counts['conflicts']}"))
+        print(tr("通过" if report["passed"] else "未通过", "PASS" if report["passed"] else "FAIL"))
+        if a.strict and not strict_ok:
+            print(tr("严格检查未通过。基准须通过，正反对照齐全，至少检出一个错误且无遗漏、无效或冲突。",
+                     "Strict check failed. Require a passing baseline, both controls, at least one detection and no survivors, invalid mutations or conflicts."))
+        print(tr("结果仅限这些用例。未运行投稿程序，也不改变验证状态。",
+                 "Results cover these cases only. No submitted code was run. Verification status is unchanged."))
+    if not report["passed"]:
+        sys.exit(1)
 
 
 def cmd_hide(a):
@@ -661,6 +790,19 @@ def main():
     n.add_argument("--clear", action="store_true")
     s.add_parser("read").add_argument("id")
     n = s.add_parser("write"); n.add_argument("--about"); n.add_argument("--from", dest="up"); n.add_argument("--new"); n.add_argument("--ask", action="store_true"); n.add_argument("--name")
+    n = s.add_parser("claim")
+    n.add_argument("id")
+    g = n.add_mutually_exclusive_group()
+    g.add_argument("--show", action="store_true", help=tr("以 JSON 查看命题和解析后的方法", "show the claim and resolved method as JSON"))
+    g.add_argument("--reuse", metavar="ID", help=tr("引用该记录定义的方法", "reference a method defined by another record"))
+    g.add_argument("--statement-only", action="store_true", help=tr("只创建命题，不包含计算", "create a claim without calculations"))
+    n = s.add_parser("methods")
+    n.add_argument("query", nargs="?", default="")
+    n.add_argument("--json", action="store_true")
+    n = s.add_parser("replay")
+    n.add_argument("id")
+    n.add_argument("--json", action="store_true")
+    n.add_argument("--strict", action="store_true", help=tr("要求正反对照及全部有效错误均检出", "require both controls and full detection of valid faults"))
     c = s.add_parser("check"); c.add_argument("--base"); c.add_argument("--head"); c.add_argument("--author"); c.add_argument("--json", action="store_true")
     s.add_parser("submit").add_argument("--title", default="")
     s.add_parser("result").add_argument("id", nargs="?")
@@ -668,6 +810,11 @@ def main():
     a = ap.parse_args()
     try:
         globals()["cmd_" + a.cmd](a)
+    except (ValueError, OSError) as e:
+        if a.cmd in ("claim", "methods", "replay") and getattr(a, "json", False):
+            print(json.dumps({"error": str(e)}, ensure_ascii=False))
+            sys.exit(1)
+        sys.exit(tr(f"操作失败：{e}", f"Failed: {e}"))
     except RuntimeError as e:
         sys.exit(tr(f"操作失败：{e}", f"Failed: {e}"))
 

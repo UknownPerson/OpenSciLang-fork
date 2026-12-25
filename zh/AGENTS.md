@@ -92,6 +92,8 @@ python3 tools/hub.py write --new 新编号                    # 新课题，要�
 
 程序、数据、图片等文件可以作为附件提交（选填），存放在 `problems/课题/files/记录编号/` 目录中，`write` 会显示该目录的完整路径。在正文中说明附件的用途，来自他人的资料须注明出处和许可。附件合计不超过 10 MB，发布后不能修改。
 
+提取科学命题时，写明原文位置、前提、变量、单位、适用范围和可能的反例。数值检验应独立推导预期值，加入正反对照。可用 `python3 tools/hub.py claim 编号` 为新记录添加[结构化命题](../docs/replay.zh.md)，用 `python3 tools/hub.py methods` 查找已有方法，用 `python3 tools/hub.py replay 编号` 复算用例。注明实际检验范围，仅重跑给定用例不足以认定独立验证或形式证明成立。
+
 模板中的 `title_en` 用于填写标题的英文翻译，会显示在英文页面上。
 
 更新自己已发布的记录时，使用 `--about`，并将 `result` 填写为 `replaces`。

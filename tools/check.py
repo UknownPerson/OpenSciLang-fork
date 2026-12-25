@@ -1,5 +1,6 @@
 """提交前和提交后使用的检查程序。提交的内容只作为文字读取，不会运行。"""
 import importlib.util, re, subprocess, unicodedata
+import claims, methods
 from datetime import datetime, timedelta, timezone
 from pathlib import PurePosixPath
 from lib import archived, CONFIG, ROOT, RESULTS, REASONS, DECIDED, KINDS, ENTRY_PATH, FILE_PATH, STAMPED, World, hidden_file, hide, language, parse, read_files, tr, word
@@ -116,9 +117,25 @@ def hidden_attachments(mb, head, diff):
     return done, says
 
 
-def attachments(sizes, read, records):
+def committed_claim(x, base):
+    """PR 引用的旧方法只读受信任的基线。工作区草稿不能补全远端缺失的文件。"""
+    path = methods.attachment(x)
+    paths = (path, methods.example(x))
+    listing = git("ls-tree", "-z", base, "--", *paths, path + ".hidden")
+    blobs = {s.split("\t")[1]: s.split("\t")[0] for s in listing.split("\0") if s}
+    if path + ".hidden" in blobs:
+        return None
+    for name in paths:
+        if name in blobs and blobs[name].startswith("100"):
+            if int(git("cat-file", "-s", f"{base}:{name}")) > claims.MAX_BYTES:
+                raise ValueError(tr("方法定义超过 64 KiB", "Method definition exceeds 64 KiB"))
+            return claims.loads(git("cat-file", "blob", f"{base}:{name}", binary=True)), name
+    return None
+
+
+def attachments(sizes, read, records, human=None, base=None):
     """检查附件。sizes 为 {路径: 字节数}，read 按路径读取内容，records 为本次新增记录的路径。返回 (errors, warns)。"""
-    errors, warns, names = [], [], {}
+    errors, warns, names, docs = [], [], {}, {}
     for problem, xid in dict.fromkeys(FILE_PATH.fullmatch(p).groups()[:2] for p in sizes):
         if f"problems/{problem}/entries/{xid}.md" not in records:
             errors.append(tr(f"problems/{problem}/files/{xid}/：附件需要与所属的记录一起提交，目录名称为该记录的编号。为已发布的记录补充文件时，请提交新记录", f"problems/{problem}/files/{xid}/: attachments must be submitted together with their record, in a directory named after the record ID. To add files to a published record, submit a new record"))
@@ -138,14 +155,46 @@ def attachments(sizes, read, records):
             if same != part:
                 errors.append(at(path, tr(f"{part} 与 {same} 仅大小写不同，部分系统无法同时保存，请改名", f"{part} and {same} differ only in letter case, which some systems cannot store; rename one of them")))
                 break
+        data = read(path)
+        m = FILE_PATH.fullmatch(path)
+        if m[3].casefold() == "claim.json":
+            if m[3] != "claim.json":
+                errors.append(at(path, tr("请使用小写文件名 claim.json", "Use the lowercase filename claim.json")))
+            else:
+                try:
+                    docs[m[2]] = claims.loads(data), path
+                except ValueError as exc:
+                    errors.append(at(path, str(exc)))
         try:
-            text = read(path).decode("utf-8")
+            text = data.decode("utf-8")
         except UnicodeDecodeError:
             continue
         for (pat, what), out in zip(SECRETS, (errors, warns)):  # 程序和数据中可能正常使用路径，因此只提示
             m = re.search(pat, text)
             if m:
                 out.append(at(path, tr(f"包含{tr(*what)}（{m[0][:4]}…），请" + ("删除" if out is errors else "确认是否可以公开"), f"contains {tr(*what)} ({m[0][:4]}…); " + ("delete it" if out is errors else "confirm that it can be made public"))))
+    # PR 文件来自提交对象，不能从当前工作目录读取。允许在同一批中定义并引用方法。
+    if docs and not errors:
+        w = World({**read_files(), **records})
+
+        def load(x):
+            if x.path in records:
+                return docs.get(x.id)
+            return committed_claim(x, base) if base else methods.document(x)
+
+        for xid, (doc, path) in docs.items():
+            if xid in w.entries:
+                try:
+                    x = w.entries[xid]
+                    method = methods.resolve(w, x, doc, load)
+                    target = x.get("about")
+                    if human is not None and method and target in w.entries and x.get("result") != "replaces":
+                        previous = load(w.entries[target])
+                        if doc["method"].get("ref") == target or (previous and previous[0].get("method") == doc["method"]):
+                            human.append(at(path, tr("沿用验证对象的计算方法，请维护者核对独立证据及验证范围",
+                                                     "Reuses the method under review. A maintainer must check independent evidence and scope")))
+                except (ValueError, OSError) as exc:
+                    errors.append(at(path, str(exc)))
     return errors, warns
 
 
@@ -235,7 +284,8 @@ def run(base, head=None, author=None, mine=False):
             moved.setdefault(str(h.get("by")).lower(), set()).add(ENTRY_PATH.fullmatch(path)[2])
     for m in [] if mine else history(mb, head or "HEAD", paths, author, moved):
         errors.append(m)
-    e, warned = attachments(sizes, lambda p: git("cat-file", "blob", f"{head}:{p}", binary=True) if head else (ROOT / p).read_bytes(), new)
+    e, warned = attachments(sizes, lambda p: git("cat-file", "blob", f"{head}:{p}", binary=True) if head else (ROOT / p).read_bytes(),
+                            new, human=human, base=base if head else None)
     errors += e
     if not head:
         for path in git("ls-files", "--others", "--ignored", "--exclude-standard", "-z", "--", "problems/*/files/*").split("\0"):

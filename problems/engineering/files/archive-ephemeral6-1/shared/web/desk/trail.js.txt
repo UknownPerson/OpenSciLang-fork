@@ -1,0 +1,40 @@
+  const noteID = /^note\/[a-z0-9][a-z0-9_-]{0,79}\/[a-z0-9][a-z0-9-]{0,63}$/;
+  // Unrelated changes to the community index must not invalidate a handoff.
+  function submission(id, digest) {
+    requireField(typeof id === "string" && noteID.test(id) &&
+      typeof digest === "string" && /^[a-f0-9]{64}$/.test(digest), "target");
+    return {id, version:"sha256:" + digest};
+  }
+
+  // Use only a validated public target. The current page, source URL and notes stay out of the link.
+  function returnLink(id, lang) {
+    requireField(typeof id === "string", "target");
+    let page;
+    if (id === "dublin") page = "dublin";
+    else if (noteID.test(id)) page = "community";
+    else if (["galileo-attack","spring-compose","parallel-model"].includes(id)) page = "first";
+    else {
+      requireField(/^[a-z0-9][a-z0-9_-]{0,75}$/.test(id) && id.includes("-"), "target");
+      page = "conjectures";
+    }
+    const url = "https://ephemeral6.github.io/OpenSciLang/" + (lang === "zh" ? "zh/" : "") +
+      page + ".html" + (lang === "zh" ? "" : "?lang=en") + (page === "dublin" ? "" : "#" + id);
+    return '<a class="tr-link" href="' + escape(url) + '">' +
+      (lang === "zh" ? "回到这道题 ↗" : "Back to this question ↗") + '</a>';
+  }
+
+  function handoffHint(lang) {
+    return '<p class="tr-fine">' + (lang === "zh" ?
+      "回到题目的链接只定位条目，不传输手记。要继续复核，请导入同一版本的手记 JSON。" :
+      "Question links open the item without sending your notes. To continue a review, import the trail JSON for the same edition.") +
+      '</p>';
+  }
+
+      ' ' + returnLink(row.id,lang) +
+      '</h1><p>' + escape(intro) + '</p>' + handoffHint(lang) + '<p class="tr-kicker">' + escape(totals.join("　")) +
+    const source = /^https:\/\//.test(context.url) ?
+      '<a class="tr-link" href="' + escape(context.url) + '">' +
+      (lang === "zh" ? "查看来源 ↗" : "View source ↗") + '</a>' : "";
+      '<p class="tr-meta">' + returnLink(context.target.id,lang) + ' ' + source + '</p>' + handoffHint(lang) +
+      '<p class="tr-fine">' + escape(log.target.id) + ' · ' + escape(log.target.version) +
+  return {limit, actors, kinds, conjecture, submission, empty, append, resume, check, decode, parse, fromDraft,

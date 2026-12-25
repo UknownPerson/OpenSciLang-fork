@@ -10,6 +10,16 @@ def checks(statuses):
     return [s for s in statuses if s["context"] in NAMES and (s.get("creator") or {}).get("login") == BOT]
 
 
+def for_pr(statuses, pr):
+    """同一 SHA 可用于多个 PR。没有链接的旧状态只在 PR 的存续时间内有效。"""
+    def belongs(s):
+        if s.get("target_url"):
+            return s["target_url"] == pr.get("html_url")
+        at = s.get("created_at")
+        return not at or (pr.get("created_at", "") <= at and (not pr.get("closed_at") or at <= pr["closed_at"]))
+    return [s for s in statuses if belongs(s)]
+
+
 def message(sha, state, text):
     return f"<!-- 自动检查 {sha} {state} -->\n**`{sha[:10]}`** {text}"
 

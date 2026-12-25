@@ -1,0 +1,4 @@
+    if (location.hash === "#mcp" || location.hash === "#skill") {
+      $(location.hash.slice(1)).scrollIntoView({behavior:"instant", block:"start"});
+      return;
+    }

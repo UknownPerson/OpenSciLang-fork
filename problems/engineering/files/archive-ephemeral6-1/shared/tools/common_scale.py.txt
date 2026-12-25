@@ -1,0 +1,2 @@
+        if not isinstance(label, str) or not label.isprintable() or not label.strip() or label in seen:
+            raise ValueError("row labels must be printable, nonblank and unique")

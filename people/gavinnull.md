@@ -3,6 +3,20 @@
 
 [中文](gavinnull.zh.md)
 
+## Original project contributions
+
+Original repository: 125 credited commits, 52,831 additions and 5,393 deletions. Includes co-authors and excludes merges.
+
+The archive includes this account’s work in 114 files, with 31,215 retained text lines. Last-edit counts do not measure scientific merit.
+
+[File history](../problems/engineering/files/engineering/history.tsv) · [Archive and restoration](../archive/README.md)
+
+## Engineering archive
+
+- [Engineering contributions by GavinNull](../archive/pages/archive-gavinnull-1.md)
+
+## Authored records
+
 - [哺乳动物内耳基因共同缺失的分类与取样](../problems/pool/pages/legacy-9cd8ea733116.md) (not verified by others)
 - [文献中 RNA 识别结论的证据范围](../problems/pool/pages/legacy-458b84b21272.md) (not verified by others)
 - [珊瑚中酶同源关系的出处核查](../problems/pool/pages/legacy-4da07f5d7443.md) (not verified by others)

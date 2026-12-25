@@ -96,7 +96,7 @@ class Scan(unittest.TestCase):
         with mock.patch.object(scan.os, "environ", {"GITHUB_EVENT_NAME": "schedule"}), \
                 mock.patch.object(scan, "api", return_value=[closed]), mock.patch.object(scan, "record") as record, \
                 mock.patch.object(scan, "history", return_value=[status("pending", "自动检查")]):
-            scan.reconcile()
+            scan.reconcile(set())
             self.assertEqual(record.call_args.args[:2], (A, "success"))
 
     def test_close_and_reopen(self):
@@ -105,16 +105,47 @@ class Scan(unittest.TestCase):
                 mock.patch.object(scan, "record") as record:
             scan.sync_closed(pr(1, A))
             record.assert_not_called()
-            scan.sync_closed(closed)
+            scan.sync_closed(closed, set())
             self.assertEqual(record.call_args.args[:2], (A, "success"))
             prior.return_value = [status("success"), status("pending")]
-            scan.sync_closed(closed)
+            scan.sync_closed(closed, set())
             record.assert_called_once()
             prior.return_value = [status("pending")]
-            scan.sync_closed(dict(closed, merged_at=None))
-            record.assert_called_with(A, "failure", scan.CLOSED)
+            scan.sync_closed(dict(closed, merged_at=None), set())
+            record.assert_called_with(A, "failure", scan.CLOSED, number=1)
         posted, _ = self.run_main([pr(1, A)], {A: [status("failure", description=scan.CLOSED)]}, lambda p: scan.HUMAN)
         self.assertEqual(posted, [(A, "pending")])
+
+    def test_same_head_on_different_pulls(self):
+        url = f"https://github.com/{scan.REPO}/pull/"
+        old = dict(pr(1, A), state="closed", html_url=url + "1", closed_at="2026-01-01T00:00:00Z")
+        new = dict(pr(2, A), html_url=url + "2", created_at="2026-01-02T00:00:00Z")
+        one = dict(status("pending"), target_url=old["html_url"])
+        two = dict(status("pending"), target_url=new["html_url"])
+        legacy = dict(status("pending"), created_at="2026-01-03T00:00:00Z")
+        with mock.patch.object(scan, "history", return_value=[two, one]) as history, \
+                mock.patch.object(scan, "record") as record:
+            scan.sync_closed(old)
+            # 较新的 PR 关闭，另一条相同 SHA 的 PR 仍开放。事件和定时补偿均不能写失败。
+            later = dict(new, state="closed")
+            scan.sync_closed(later, {A})
+            with mock.patch.object(scan, "pages", return_value=[pr(3, A)]):
+                scan.sync_closed(later)
+            history.return_value = [legacy]
+            scan.sync_closed(old)
+            record.assert_not_called()
+        self.assertEqual(self.run_main([new], {A: [one]}, lambda p: scan.HUMAN)[0], [(A, "pending")])
+        self.assertEqual(self.run_main([new], {A: [two, one]}, lambda p: scan.HUMAN)[0], [])
+        with mock.patch.object(scan, "api") as api:
+            scan.record(A, *scan.HUMAN, number=2)
+            self.assertEqual(api.call_args.kwargs["target_url"], new["html_url"])
+
+    def test_stale_main_never_reaches_checker(self):
+        with mock.patch.object(scan, "git", return_value=mock.Mock(returncode=1)) as git, \
+                mock.patch.object(scan.subprocess, "run") as run:
+            self.assertIsNone(scan.look(pr(2, B)))
+            git.assert_called_once_with("pull", "-q", "--ff-only", "origin", "main")
+            run.assert_not_called()
 
     def test_interruption_after_merge(self):
         with mock.patch.object(scan, "api", return_value=dict(pr(1, A), merged=True)) as api:

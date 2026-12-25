@@ -1,0 +1,2 @@
+Use [`swarm.py follow`](followup.md) to continue a conjecture or a submitted check. [Replay #233](../audits/claude-gg-233/README.md) to see how a reader's question changes the calculation and when the workers pause.
+

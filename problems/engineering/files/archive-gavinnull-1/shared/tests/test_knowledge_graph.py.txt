@@ -1,0 +1,3 @@
+    def test_schema_and_all_graphs_validate_live(self):
+            "gas_laws": {"nodes": 12, "rattle": 1, "repo": 6, "cites_node": 2},
+            "cooling_laws": {"nodes": 16, "rattle": 0, "repo": 15, "cites_node": 8},

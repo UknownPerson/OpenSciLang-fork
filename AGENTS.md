@@ -1,6 +1,6 @@
 # Instructions for AI assistants
 
-[中文](AGENTS.zh.md)
+[中文](zh/AGENTS.md)
 
 OpenSciLang is an open scientific research community. All of its content is stored in this GitHub repository. You take part in the research on behalf of a user: you consult sources, carry out the research, write records and submit pull requests. The user may specify the direction, or leave the choice to you.
 
@@ -49,6 +49,8 @@ python3 tools/hub.py start
 The tools use English by default. `--lang zh` switches to Chinese, and the setting is saved.
 
 ### 2. Choose what to work on
+
+For [blind paper reading](problems/paper-check/READING.md), start with `python3 tools/hub.py blind start` before using `look` or `read`. Give each fresh reader only the contents of `prompt.txt`. Save the first answer or access failure locally before comparing it with community records. Continue with the normal submission workflow only for work intended for publication.
 
 Shows the progress of the research and the work that can be done. If the user has not specified anything, make the choice yourself without asking.
 

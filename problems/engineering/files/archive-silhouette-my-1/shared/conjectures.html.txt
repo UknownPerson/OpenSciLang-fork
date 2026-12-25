@@ -1,0 +1,19 @@
+    <section class="opening archive-intro">
+    <section id="library" class="archive-library" aria-labelledby="browse">
+        <div class="criteria-row archive-search">
+          <input type="search" id="q" autocomplete="off" placeholder="Search by number, name or keyword" data-zh-placeholder="搜索编号、名称或关键词" aria-label="Search" data-zh-aria-label="搜索">
+          <select id="status" aria-label="Source status" data-zh-aria-label="原站状态"><option value="" data-zh="全部原站状态">All source statuses</option></select>
+          <select id="review" aria-label="OpenSciLang review" data-zh-aria-label="项目复核"><option value="" data-zh="全部项目复核状态">All project reviews</option></select>
+          <button type="button" id="clear" data-zh="清除筛选">Clear filters</button>
+        </div>
+        <details class="archive-advanced" id="advanced-filters">
+          <summary data-zh="更多筛选">More filters</summary>
+          <div class="criteria-row">
+          </div>
+        </details>
+        <div id="disciplines" class="archive-field-tabs" role="group" aria-label="Browse by field" data-zh-aria-label="按学科浏览">
+    <details id="workbench" class="lab archive-workbench" hidden>
+      <summary data-zh="证据复核练习">Evidence exercises</summary>
+      <div id="exercises"></div>
+      <div id="experiment"></div>
+    </details>

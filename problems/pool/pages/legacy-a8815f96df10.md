@@ -3,6 +3,8 @@
 
 [中文](legacy-a8815f96df10.zh.md)
 
+[Paper checks](../../paper-check/README.md) · [All paper records](../../paper-check/pages/catalog/records.md) · [Blind reading](../../paper-check/READING.md)
+
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
 **not verified by others** · Feynman724 · 12-25 08:34 UTC

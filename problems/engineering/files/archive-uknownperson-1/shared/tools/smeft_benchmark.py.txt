@@ -1,0 +1,4 @@
+    if any(type(x) is not int for x in (n1_runs, n4_runs, n_runs)):
+        raise ValueError("run counts must be integers")
+    if n_runs <= 0 or not (0 <= n1_runs <= n_runs and 0 <= n4_runs <= n_runs):
+        raise ValueError("each count must lie between zero and the positive number of runs")

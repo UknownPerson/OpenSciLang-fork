@@ -5,6 +5,7 @@
 """
 import json, re, subprocess
 from collections import OrderedDict
+from functools import cached_property
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -231,6 +232,25 @@ class World:
     def children(self, xid):
         return self.kids.get(xid, [])
 
+    @cached_property
+    def paper_imports(self):
+        """题库按主文献识别论文，保留原编号、原上级和验证关系。"""
+        out = {}
+        for x in self.entries.values():
+            if x.problem != "pool" or x.hidden or not x.claim or x.get("pool"):
+                continue
+            url = x.get("paper").rpartition(" | ")[2]
+            if re.match(r"https?://(?:(?:dx\.)?doi\.org/10\.|arxiv\.org/(?:abs|pdf)/|pmc\.ncbi\.nlm\.nih\.gov/articles/PMC)", url, re.I):
+                out[x.id] = x
+        return out
+
+    def topic_records(self, top):
+        """展示范围和研究继承关系分开。候选文献不属于研究记录。"""
+        if top != "paper-check":
+            return self.under(top)
+        direct = (k for k in self.under(top) if not self.entries[k].hidden)
+        return list(dict.fromkeys([*direct, *self.paper_imports]))
+
     def under(self, xid):
         """这条记录和它的全部后续记录。"""
         out, todo = [], [xid]
@@ -368,10 +388,15 @@ class World:
         return t.id, ([t.id] if t.claim else [])
 
 
+def archived(problem):
+    """Archive IDs remain readable but are not active research topics."""
+    return problem in CONFIG.get("archives", [])
+
+
 def problems(root=ROOT):
-    """全部课题。community.json 的 order 中列出的排在前面。"""
+    """活跃课题。community.json 的 order 中列出的排在前面。"""
     first = CONFIG.get("order", [])
-    names = [p.parent.parent.name for p in (root / "problems").glob("*/entries/*.md") if p.stem == p.parent.parent.name]
+    names = [p.parent.parent.name for p in (root / "problems").glob("*/entries/*.md") if p.stem == p.parent.parent.name and not archived(p.stem)]
     return sorted(names, key=lambda n: (first.index(n) if n in first else len(first), n))
 
 

@@ -1,0 +1,43 @@
+"use strict";
+// Evaluate only the 20 positive-frequency bins used in this experiment.
+// Independent of the NumPy FFT in audits/gw170817/replay.py.
+const GW170817 = (() => {
+  const N=1024, offsets=[-16,-8,-4,0,4,8,16];
+  const bins=Array.from({length:20},(_,j)=>{
+    const a=2*Math.PI*(20+j)/N;
+    return {cos:Float64Array.from({length:N},(_,i)=>Math.cos(a*i)),
+            sin:Float64Array.from({length:N},(_,i)=>Math.sin(a*i))};
+  });
+  function measure(x, power, bridge=false) {
+    if (bridge) {
+    }
+    const mean=y.reduce((a,b)=>a+b,0)/N;
+    let norm=0, sum=0;
+    for (let i=0;i<N;i++) {
+      const w=power===0?1:Math.sin(Math.PI*i/N)**power;
+      y[i]=(y[i]-mean)*w;
+      norm+=w*w;
+    }
+    for (const {cos,sin} of bins) {
+      let re=0, im=0;
+      for (let i=0;i<N;i++) {
+        re+=cos[i]*y[i];
+        im-=sin[i]*y[i];
+      }
+      sum+=re*re+im*im;
+    }
+    return 2*sum/(N*norm);
+  }
+  function examine(data,site,power,bridge=false) {
+    const values=offsets.map((_,j)=>{
+      if (!(p>0 && Number.isFinite(p))) throw RangeError("Invalid power");
+      return p;
+    });
+    const control=Math.max(...values.filter((_,j)=>j!==3));
+    return {offsets:[...offsets],values,control,ratio:values[3]/control};
+  }
+  function gate(data) {
+  }
+  return {measure,examine,gate};
+})();
+if (typeof module!=="undefined") module.exports=GW170817;

@@ -1,0 +1,1 @@
+    <a href="./featured.html#sources" data-zh="文献索引">Sources</a>

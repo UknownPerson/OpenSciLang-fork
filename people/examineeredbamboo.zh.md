@@ -3,4 +3,18 @@
 
 [English](examineeredbamboo.md)
 
+## 原项目贡献
+
+原仓库共 1 次署名提交，新增 591 行，删除 0 行。含联合署名，不计合并提交。
+
+工程归档中有 2 个文件包含该账号的工作，保留文本 535 行。行数按最后一次修改归属，不能衡量研究贡献大小。
+
+[历史明细](../problems/engineering/files/engineering/history.tsv) · [归档与还原](../archive/README.zh.md)
+
+## 工程档案
+
+- [ExamineeRedBamboo 的分数阶波动计算与测试](../archive/pages/archive-examineeredbamboo-1.zh.md)
+
+## 署名记录
+
 - [在另设的有限记忆离散模型中，分数阶介于 1 和 2 时，固定窗口的最坏截断误差界随时间无界增长，交错振荡历史则给出有界对照](../problems/pool/pages/legacy-cbfcd8035d93.zh.md)（未经他人验证）

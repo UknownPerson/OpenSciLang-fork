@@ -1,0 +1,1 @@
+| Galilean Moons of Jupiter (`0.01 d, 10^3 km`) | `6` pairs (`Io..Callisto`) | `6/6` ≤ `0.50%` (`6/6` ≤ `1.00%`) | All `3` Callisto (`a = 1883`) pairs set the cube-overflow bit `0x40`. Ganymede–Callisto gives `0x6d` since `715² × 1883³ = 3413210269544075` exceeds `1669² × 1070³ = 3412432004123000` |

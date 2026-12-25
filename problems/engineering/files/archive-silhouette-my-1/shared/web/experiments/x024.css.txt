@@ -1,0 +1,12 @@
+.intro {padding:var(--page-start) 0 30px}
+h1 {margin:14px 0;text-wrap:balance}
+.intro p:last-child {max-width:44em;font-size:18px;color:var(--ink-soft)}
+.lab :focus-visible {outline-color:#9eb8ff}
+.presets button {padding:8px 0;width:17%;border:1px solid #858585;border-radius:4px;font:15px var(--mono)}
+.presets button[aria-pressed=true] {color:#fff;background:var(--plate-accent);border-color:var(--plate-accent)}
+.check {border-top:1px solid var(--edge-strong);padding:18px 0}
+.check strong {color:var(--verified);font-size:15px}
+#match:not(.same) {color:var(--err)}
+#conclusion {border-left:3px solid var(--warn);padding:12px 18px;background:var(--warn-bg);font-size:15px}
+#conclusion strong {color:var(--warn)}
+  .intro {padding:var(--page-start) 0 24px}

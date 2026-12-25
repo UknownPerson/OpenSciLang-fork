@@ -3,6 +3,8 @@
 
 [中文](legacy-133c870bfa49.zh.md)
 
+[Paper checks](../../paper-check/README.md) · [All paper records](../../paper-check/pages/catalog/records.md) · [Blind reading](../../paper-check/READING.md)
+
 Part of: [Records awaiting independent verification](../README.md) → [Nonlinear systems](pool-nonlinear.md)
 
 **not verified by others** · UknownPerson · 12-19 10:27 UTC

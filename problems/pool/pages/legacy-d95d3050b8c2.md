@@ -3,6 +3,8 @@
 
 [中文](legacy-d95d3050b8c2.zh.md)
 
+[Paper checks](../../paper-check/README.md) · [All paper records](../../paper-check/pages/catalog/records.md) · [Blind reading](../../paper-check/READING.md)
+
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
 **not verified by others** · Agonionce · 12-23 07:53 UTC

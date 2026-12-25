@@ -1,0 +1,2 @@
+const {runPython} = require("./python.cjs");
+      const r = runPython(["-B", "-m", "openscilang", ...args, ...flags],

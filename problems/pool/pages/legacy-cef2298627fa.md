@@ -3,6 +3,8 @@
 
 [中文](legacy-cef2298627fa.zh.md)
 
+[Paper checks](../../paper-check/README.md) · [All paper records](../../paper-check/pages/catalog/records.md) · [Blind reading](../../paper-check/READING.md)
+
 Part of: [Records awaiting independent verification](../README.md) → [Mathematical physics](pool-math.md)
 
 **not verified by others** · UknownPerson · 12-19 13:47 UTC

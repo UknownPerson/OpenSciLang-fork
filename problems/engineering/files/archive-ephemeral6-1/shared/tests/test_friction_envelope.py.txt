@@ -1,0 +1,9 @@
+    def test_pure_coulomb_one_float_before_zero(self):
+        model=FreeOscillator(1,1,0,.0037,.3)
+        zero=envelope_zero_s(model)
+        before=nextafter(zero,0.)
+        self.assertGreater(envelope_m(model,before),0.)
+        self.assertEqual(envelope_m(model,zero),0.)
+        with self.assertRaises(ValueError):
+            envelope_m(model,nextafter(zero,float("inf")))
+

@@ -1,0 +1,8 @@
+    const ordered = [];
+    for (const ev of events) {
+      const time = Date.parse(ev?.created_at);
+      if (!Number.isFinite(time) || !(time <= now) || !ev.user?.login || ev.updated_at !== ev.created_at) continue;
+      ordered.push({ev, time, id: Number.isFinite(ev.id) ? ev.id : Infinity});
+    }
+    ordered.sort((a,b) => a.time - b.time || (a.id === b.id ? 0 : a.id - b.id));
+    for (const {ev, time} of ordered) {

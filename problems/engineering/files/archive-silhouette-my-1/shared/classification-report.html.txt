@@ -1,0 +1,1 @@
+        <p id="axis" data-zh="行是真实类别，列是预测类别。红色格表示错误。">Rows are actual classes. Columns are predictions. Red cells count errors.</p>

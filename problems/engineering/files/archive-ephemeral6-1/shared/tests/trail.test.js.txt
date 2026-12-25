@@ -1,0 +1,70 @@
+test("community trails follow the individual file across index revisions", () => {
+  const id = "note/coulomb-source/primary-scan-and-kernel-audit";
+  const key = "contributions/" + id.slice(5) + ".json";
+  const digest = require("../community.json").records[key].sha256;
+  const here = context(id,"en");
+  const json = JSON.stringify(trail.append(trail.empty(here.target),reading));
+  const unchanged = trail.submission(id,digest);
+  assert.deepEqual(trail.parse(json,unchanged).steps,[reading]);
+  assert.throws(()=>trail.parse(json,trail.submission(id,"0".repeat(64))),/target/);
+  assert.throws(()=>trail.parse(json,trail.submission("note/coulomb-source/other",digest)),/target/);
+  assert.throws(()=>trail.submission(id,"unknown"),/target/);
+  assert.ok(trail.report(JSON.parse(json),here,"en","").includes(here.url));
+});
+
+test("every bilingual recap reopens just its public target and preserves the source", () => {
+  const index = require("../community.json");
+  const notes = Object.keys(index.records).map(file => "note/" + file.slice("contributions/".length,-5));
+  const routes = [
+    ["dublin","dublin"],
+    ...["galileo-attack","spring-compose","parallel-model"].map(id => [id,"first"]),
+    ...notes.map(id => [id,"community"]),
+    ...catalogRows(require("../conjectures.json")).map(row => [row.id,"conjectures"])
+  ];
+  const site = "https://ephemeral6.github.io/OpenSciLang/";
+  const links = html => [...html.matchAll(/href="([^"]+)"/g)].map(m => m[1].replaceAll("&amp;","&"));
+  const seen = new Set();
+  for (const lang of ["en","zh"]) {
+    const entries = [], expectedLinks = [];
+    const hint = lang === "zh" ? "不传输手记" : "without sending your notes";
+    for (const [id,page] of routes) {
+      const info = context(id,lang);
+      const review = trail.append(trail.empty(info.target),{...reading,finding:"private notes ?q=unshared"});
+      const html = trail.report(review,info,lang,"");
+      const destination = site + (lang === "zh" ? "zh/" + page + ".html" : page + ".html?lang=en") +
+        (page === "dublin" ? "" : "#" + id);
+      assert.deepEqual(links(html),[destination,info.url],id);
+      assert.ok(html.includes(hint) && html.includes(lang === "zh" ? "回到这道题" : "Back to this question"));
+      seen.add(destination);
+      if (page === "community") {
+        const original = "https://github.com/Ephemeral6/OpenSciLang/blob/" + index.revision +
+          "/contributions/" + id.slice(5) + ".json";
+        entries.push({id,url:info.url,credit:info.byline,title:info.title,summary:info.description});
+        expectedLinks.push(original,destination);
+      }
+    }
+    const portfolio = trail.portfolio("Portfolio","",[],entries,lang,"");
+    assert.ok(portfolio.includes(hint));
+    assert.deepEqual(links(portfolio),expectedLinks);
+  }
+  assert.equal(seen.size,routes.length * 2);
+  assert.ok(routes.length >= 707);
+});
+
+test("question links reject non-catalog paths and extra parameters", () => {
+  for (const id of ["file:///tmp/notes","https://example.org/item","../paper","pysr-cutoff?q=notes",
+    "dublin#lab/238","note/a/b/c","note/a/../b","note/x/y#other","note/a/b%3Fq"]) {
+    const target = {id,version:"1"};
+    assert.throws(() => trail.report({...log,target},{target},"en",""),/target/);
+  }
+});
+
+  const author = trail.portfolio(attack,attack,[attack],[{id:"note/test/title",title:attack,credit:attack,summary:attack,
+  const index = require("../community.json");
+  const fileKey = "contributions/" + note.slice(5) + ".json";
+  assert.equal(version,"sha256:" + index.records[fileKey].sha256);
+  assert.ok(context(note,"zh").url.endsWith(index.revision + "/" + fileKey));
+  const zh = run(["html","zh"],second);
+  assert.match(zh,/下一步/);
+  assert.ok(zh.includes('href="https://ephemeral6.github.io/OpenSciLang/zh/conjectures.html#pysr-cutoff"'));
+  assert.ok(run(["html","en"],second).includes('href="https://ephemeral6.github.io/OpenSciLang/conjectures.html?lang=en#pysr-cutoff"'));

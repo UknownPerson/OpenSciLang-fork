@@ -1,0 +1,47 @@
+  let prediction = "", settings = [];
+
+    const expected = Dublin.experiment(238).step;
+    const initial = [];
+    if (prediction) initial.push({
+      actor:"person",kind:"reading",finding:t("First guess · ","初判 · ") + prediction,
+      evidence:t("1977 and 1978 practice readings, 2,137 and 2,336 mm.",
+        "1977 和 1978 年练习读数分别为 2,137 和 2,336 毫米。"),
+      remaining:t("Did both readings use the same zero?","两次读数用的是同一个零点吗？")
+    });
+    for (const shift of settings) {
+      const {heights,step,slope} = Dublin.experiment(shift);
+      initial.push({
+        actor:"person",kind:"comparison",
+        finding:t("Correction ","改正量 ") + shift + " mm · " + t("one year ","一年变化 ") +
+          signed(step,0) + " mm · " + t("four-year slope ","四年斜率 ") + signed(slope,1) + unit,
+        values:{expected:String(expected),observed:String(step),unit:"mm",tolerance:"0"},
+        evidence:heights[2] + " − " + heights[1] + " = " + step + " mm" +
+          t(". Reference from station 432, annual MTL, 6913 − 6952.","。参照值来自 432 站潮位年表，6913 − 6952。"),
+        remaining:step === expected
+          ? t("Why can a falling pair coexist with a rising four-year fit?","相邻两年下降，为什么四年拟合线仍上升？")
+          : t("Which offset reconciles the pair with the annual table?","哪个零点差能让两年之差与年表吻合？")
+      });
+    }
+      title:t("Dublin · Did the tide rise by 199 mm?","都柏林 · 潮位真的涨了 199 毫米吗？"),
+      byline:t("Practice · @UknownPerson, PR #511","练习 · 原始投稿 @UknownPerson，PR #511"),
+      description:t("Each replay adds up to six recent settings. Repeated readings appear once.",
+        "每次复盘加入最近六个设置，已记录的读数只显示一次。"),
+      url:"https://github.com/Ephemeral6/OpenSciLang/pull/511"};
+  }
+  if (window.OSL.review) {
+    $("share-view").before(window.OSL.review.button(recap,t("Replay my checks →","复盘我的判断 →")));
+  }
+  function update(shift, sync = true, record = true) {
+    if (shift === null) {
+      prediction = "";
+      settings = [];
+    } else if (record) {
+      settings = settings.filter(s => s !== shift).slice(-5).concat(shift);
+    }
+    prediction = "";
+    settings = [];
+    if (!prediction) prediction = btn.textContent;
+  // Do not record every intermediate pixel of one slider drag.
+  $("shift").oninput = () => update(Number($("shift").value),true,false);
+  $("shift").onchange = () => update(Number($("shift").value));
+    window.OSL.review?.forget("dublin");

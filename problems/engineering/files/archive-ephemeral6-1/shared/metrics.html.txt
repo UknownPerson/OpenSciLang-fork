@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Recalculate accuracy and TSS from Figure 9 of Iglesias Álvarez et al. (2023). Test whether rounding can explain the two scores for 300,000 simulated light curves." data-zh-content="复算 Iglesias Álvarez 等人（2023）系外行星论文图 9 的准确率和真技能统计量（TSS）。用 30 万条模拟光变曲线的计数检验舍入能否解释两项指标。">
+  <title data-zh="99.02% 与 0.97 能同时成立吗？ · OpenSciLang">Can 99.02% and 0.97 both be right? · OpenSciLang</title>
+  <link rel="canonical" href="https://ephemeral6.github.io/OpenSciLang/metrics.html">
+  <link rel="alternate" hreflang="en" href="https://ephemeral6.github.io/OpenSciLang/metrics.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://ephemeral6.github.io/OpenSciLang/zh/metrics.html">
+  <link rel="alternate" hreflang="x-default" href="https://ephemeral6.github.io/OpenSciLang/metrics.html">
+  <link rel="alternate" type="application/atom+xml" title="OpenSciLang experiments" href="https://ephemeral6.github.io/OpenSciLang/feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OpenSciLang">
+  <meta property="og:title" content="Can 99.02% and 0.97 both be right? · OpenSciLang">
+  <meta property="og:description" content="Recalculate accuracy and TSS from Figure 9 of Iglesias Álvarez et al. (2023). Test whether rounding can explain the two scores for 300,000 simulated light curves.">
+  <meta property="og:url" content="https://ephemeral6.github.io/OpenSciLang/metrics.html">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:image" content="https://ephemeral6.github.io/OpenSciLang/art/social/metrics-en.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="Two scores and 300,000 simulated light curves. Can the numbers agree?">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./art/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./web/shared/site.css">
+  <link rel="stylesheet" href="./web/reports/metrics.css">
+  <script defer src="./web/shared/lang.js"></script>
+  <script defer src="./web/reports/transit-image.js"></script>
+  <script defer src="./web/reports/metrics.js"></script>
+  <script defer src="./web/reports/paper-checks.js"></script>
+</head>
+<body id="top">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="mark" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.3">
+      <path d="M22 38C20 25 14 21 3 21v11c8 0 13 2 19 6 6-4 11-6 19-6V21c-11 0-17 4-19 17Z"/>
+      <path d="M22 37C22 23 16 16 7 12v6m30 0v-6c-9 4-15 11-15 25M22 6v10m-9-9 4 6m14-6-4 6"/>
+    </symbol>
+    <symbol id="out" viewBox="0 0 20 20"><path d="M4 16 16 4M5 4h11v11"/></symbol>
+    <symbol id="copy-icon" viewBox="0 0 20 20"><rect x="7" y="7" width="10" height="11" rx="1.5"/><path d="M13 4V2H3v11h1"/></symbol>
+  </svg>
+  <a class="skip" href="#main" data-zh="跳到主要内容">Skip to content</a>
+  <header class="wrap masthead">
+    <a class="brand" href="./"><svg aria-hidden="true"><use href="#mark"/></svg>OpenSciLang</a>
+    <nav aria-label="Main navigation" data-zh-aria-label="网站导航">
+      <a href="./challenges.html" data-zh="科学挑战">Challenges</a>
+      <a href="./explorer.html" data-zh="研究任务库">Research atlas</a>
+      <a href="./#join" data-zh="参与研究">Contribute</a>
+    </nav>
+    <div class="utilities">
+      <a href="./zh/metrics.html" id="language" lang="zh-CN">中文</a>
+      <a class="repo" href="https://github.com/Ephemeral6/OpenSciLang#openscilang" data-zh-href="https://github.com/Ephemeral6/OpenSciLang/blob/main/README.zh-CN.md"
+         title="View the README on GitHub (new tab)" data-zh-title="在 GitHub 阅读中文 README（新标签页）"
+         aria-label="View the README on GitHub (new tab)" data-zh-aria-label="在 GitHub 阅读中文 README（新标签页）"
+         target="_blank" rel="noopener">GitHub <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+    </div>
+  </header>
+  <main class="wrap" id="main" itemscope itemtype="https://schema.org/WebPage">
+    <section class="matrix-lead">
+      <div>
+        <p class="eyebrow"><span class="seal"></span><span data-zh="论文复核　/　系外行星">PAPER AUDIT　/　EXOPLANETS</span></p>
+        <h1><span>99.02% <i data-zh="与">and</i> 0.97</span><br><b data-zh="能同时成立吗？">Can both be right?</b></h1>
+        <p class="intro-text" data-zh="研究者用 30 万条模拟光变曲线测试行星凌日识别模型。论文报告准确率 99.02%，真技能统计量（TSS）为 0.97。两个数字能来自同一张表吗？">A planet detector was tested on 300,000 simulated light curves. The paper reports 99.02% accuracy and a true skill statistic (TSS) of 0.97. Could one table produce both?</p>
+        <div class="actions">
+          <a class="btn primary" href="#test" data-zh="动手验算 ↓">Test the numbers ↓</a>
+          <a class="btn" href="./casebook.html#source=ref-c4f1b6670ac4" data-zh="只给 Agent 原文 →">Give an agent just the paper →</a>
+        </div>
+        <a class="matrix-source" href="https://mdpi-res.com/d_attachment/axioms/axioms-12-00348/article_deploy/axioms-12-00348-v4.pdf#page=11" data-zh="查看原文 · 第 11–12 页，图 9 与式（12） ↗">Read pp. 11–12 · Figure 9 and Eq. (12) ↗</a>
+        <div class="lesson-links">
+          <a class="matrix-source" data-lesson href="https://ephemeral6.github.io/OpenSciLang/lesson/transit-en.html" data-zh-href="https://ephemeral6.github.io/OpenSciLang/lesson/transit-zh.html" data-zh="20 分钟学生练习">20-minute worksheet</a> ·
+          <a class="matrix-source" data-lesson href="https://ephemeral6.github.io/OpenSciLang/lesson/guide-en.html" data-zh-href="https://ephemeral6.github.io/OpenSciLang/lesson/guide-zh.html" data-zh="教师讲义与评分标准">Teacher guide and rubric</a>
+        </div>
+      </div>
+      <div class="matrix-board">
+        <div class="topline"><strong id="kind" data-zh="图 9 · 原始计数">FIG. 9 · PUBLISHED</strong><span>n = 300,000</span></div>
+        <table>
+          <caption data-zh="模型预测到凌日了吗？">Did the model detect a transit?</caption>
+          <thead><tr><td></td><th scope="col" data-zh="预测无">Predict no</th><th scope="col" data-zh="预测有">Predict yes</th></tr></thead>
+          <tbody>
+            <tr><th scope="row" data-zh="实际无">Absent</th><td><small>TN</small><span id="tn">149,310</span></td><td class="error"><small>FP</small><span id="fp">463</span></td></tr>
+            <tr><th scope="row" data-zh="实际有">Present</th><td class="error"><small>FN</small><span id="fn">2,475</span></td><td><small>TP</small><span id="tp">147,752</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section id="test" aria-labelledby="try-title">
+      <div class="controls">
+        <div class="trial-intro">
+          <div class="replay-cite">
+            <a href="./">OpenSciLang</a><span aria-hidden="true">/</span>
+            <a href="https://mdpi-res.com/d_attachment/axioms/axioms-12-00348/article_deploy/axioms-12-00348-v4.pdf#page=11"><span data-zh="图 9">Fig. 9</span><span class="eq-ref" data-zh=" 与式（12）"> &amp; Eq. (12)</span> ↗</a>
+            <a class="trial-repo" href="https://github.com/Ephemeral6/OpenSciLang" target="_blank" rel="noopener noreferrer" aria-label="OpenSciLang on GitHub (new tab)" data-zh-aria-label="在 GitHub 打开 OpenSciLang 仓库（新标签页）">GitHub <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+          </div>
+          <h2 id="try-title" data-zh="能同时复现两个数吗？">Can both scores match?</h2>
+          <p data-zh="用同一阈值检验 30 万条模拟光变曲线，每条等权。试着改变错误数或样本比例。">Test 300,000 simulated light curves at one threshold with equal weights. Change the errors or class balance.</p>
+          <details id="trial-compare">
+            <summary data-zh="对照论文图 9">Compare with Figure 9</summary>
+            <table>
+              <caption data-zh="行星凌日识别 · 计数对照">Transit detection · event counts</caption>
+              <thead><tr><th scope="col" data-zh="预测结果">Outcome</th><th scope="col" data-zh="原表">Paper</th><th scope="col" data-zh="当前">Current</th></tr></thead>
+              <tbody>
+                <tr><th scope="row" data-zh="正确排除 (TN)">Correct rejection (TN)</th><td>149,310</td><td id="now-tn">149,310</td></tr>
+                <tr><th scope="row" data-zh="误报 (FP)">False alarm (FP)</th><td>463</td><td id="now-fp">463</td></tr>
+                <tr><th scope="row" data-zh="漏报 (FN)">Miss (FN)</th><td>2,475</td><td id="now-fn">2,475</td></tr>
+                <tr><th scope="row" data-zh="命中 (TP)">Hit (TP)</th><td>147,752</td><td id="now-tp">147,752</td></tr>
+              </tbody>
+            </table>
+            <a href="https://doi.org/10.3390/axioms12040348">Iglesias Álvarez et al. · Axioms 12, 348 (2023) ↗</a>
+          </details>
+        </div>
+        <div class="matrix-adjust">
+          <label for="total"><span data-zh="错误总数">Total errors</span><output id="num-total" for="total">2,938</output></label>
+          <input id="total" type="range" min="2900" max="2970" value="2938">
+          <label for="miss"><span data-zh="其中漏报数（FN）">Missed transits (FN)</span><output id="num-miss" for="miss">2,475</output></label>
+          <input id="miss" type="range" min="0" max="2970" value="2475">
+          <label for="positives"><span data-zh="有凌日的曲线数">Actual transits</span><output id="num-positives" for="positives">150,227</output></label>
+          <div class="positive-steps">
+            <button type="button" id="one-less" hidden aria-label="One fewer actual transit" data-zh-aria-label="阳性数减少 1">−1</button>
+            <input id="positives" type="range" min="80000" max="220000" value="150227">
+            <button type="button" id="one-more" hidden aria-label="One more actual transit" data-zh-aria-label="阳性数增加 1">+1</button>
+          </div>
+        </div>
+        <div class="round-choice" hidden id="rule-wrap">
+          <label for="rule" data-zh="两项指标的显示规则">Display rule for both scores</label>
+          <select id="rule">
+            <option value="nearest" data-zh="最近舍入 · 两个中点均允许">Nearest · either midpoint allowed</option>
+            <option value="half-up" data-zh="四舍五入 · 中点向上">Nearest · ties up</option>
+            <option value="half-even" data-zh="最近舍入 · 中点取偶">Nearest · ties to even</option>
+            <option value="truncate" data-zh="直接截断到两位小数">Truncate to two decimal places</option>
+          </select>
+        </div>
+        <div class="trial-cases" id="trial-cases" hidden role="group" aria-label="Compare three tables" data-zh-aria-label="对比三张计数表">
+          <button type="button" id="reset" data-zh="图 9 原表">Figure 9</button>
+          <button type="button" id="minimum" data-zh="固定原样本比例，取最低 TSS">Lowest TSS at the original split</button>
+          <button type="button" id="control" data-zh="合成对照">Synthetic control</button>
+        </div>
+        <a class="matrix-source" href="#one-sample" data-zh="阳性数只差 1，结论会变吗？ ↓">Try the one-sample challenge ↓</a>
+      </div>
+      <div class="scores">
+        <div class="trial-live" aria-live="polite" aria-atomic="true">
+          <p class="eyebrow" id="status" data-zh="图 9 · 原始计数">FIG. 9 · PUBLISHED</p>
+          <div class="reading">
+            <div class="metric"><h3 data-zh="准确率">Accuracy</h3><span data-zh="目标 99.02%">Target 99.02%</span></div>
+            <strong id="accuracy">99.020667%</strong><b id="acc-check"></b>
+          </div>
+          <div class="reading">
+            <div class="metric"><h3>TSS</h3><span data-zh="目标 0.97">Target 0.97</span></div>
+            <strong id="score">0.980434</strong><b id="tss-check"></b>
+          </div>
+        </div>
+        <div class="replay-actions">
+          <button class="btn primary" type="button" hidden id="share-trial" data-zh="复制链接">Copy link</button>
+          <button class="btn" type="button" hidden id="trial-evidence" data-zh="复制证据">Copy evidence</button>
+          <button class="btn" type="button" hidden id="trial-png" data-zh="保存图片">Save PNG</button>
+        </div>
+        <p id="trial-notice" role="status"></p>
+        <textarea id="trial-fallback" readonly hidden rows="6" aria-label="Replay text to copy" data-zh-aria-label="待复制的复算内容"></textarea>
+        <details id="embed" hidden>
+          <summary data-zh="把这张表做成互动题">Share this table as a quiz</summary>
+          <p data-zh="先作答，再看计算。题卡保留当前计数和舍入规则。网页与 Jupyter 需联网加载嵌入页。若平台不允许嵌入，请用题卡链接。">Readers predict before seeing the math. The quiz keeps these counts and rounding rule. Web and Jupyter embeds load online. Use the link if frames are blocked.</p>
+          <label for="card-format" data-zh="分享方式">Share via</label>
+          <select id="card-format">
+            <option value="link" data-zh="题卡链接">Quiz link</option>
+            <option value="html" data-zh="网页嵌入代码（HTML）">Web page (HTML)</option>
+            <option value="jupyter" data-zh="Jupyter 代码单元格">Jupyter code cell</option>
+            <option value="markdown" data-zh="Markdown 链接">Markdown link</option>
+          </select>
+          <div class="trial-snippet">
+            <code id="card-code"></code>
+            <button type="button" id="copy-card" aria-label="Copy quiz link or embed code" data-zh-aria-label="复制题卡链接或嵌入代码"><svg class="icon" aria-hidden="true"><use href="#copy-icon"/></svg></button>
+          </div>
+          <p id="card-notice" role="status"></p>
+          <textarea id="card-fallback" readonly hidden rows="4" aria-label="Quiz text to copy" data-zh-aria-label="待复制的题卡内容"></textarea>
+          <a id="card-preview" class="matrix-source" target="_blank" rel="noopener noreferrer" data-zh="预览互动题 ↗">Preview quiz ↗</a>
+        </details>
+        <details id="trial-python" hidden>
+          <summary data-zh="用 Python 复算当前表格">Run this table in Python</summary>
+          <p data-zh="在 Python 3.11 及以上版本的虚拟环境中，从项目索引安装一次。">Install once from the project index in a Python 3.11+ virtual environment.</p>
+          <div class="trial-snippet">
+            <code id="pip-install">python -m pip install -i https://ephemeral6.github.io/OpenSciLang/simple openscilang==0.5.0</code>
+            <button type="button" aria-label="Copy install command" data-zh-aria-label="复制安装命令" data-copy="pip-install"><svg class="icon" aria-hidden="true"><use href="#copy-icon"/></svg></button>
+          </div>
+          <p data-zh="在 PowerShell、Bash 或 Zsh 中运行。每次调整计数或舍入规则后，请重新复制这条命令。">Run in PowerShell, Bash or Zsh. Copy again after changing the counts or rounding rule.</p>
+          <div class="trial-snippet">
+            <code id="pip-replay"></code>
+            <button type="button" aria-label="Copy current audit command" data-zh-aria-label="复制当前复算命令" data-copy="pip-replay"><svg class="icon" aria-hidden="true"><use href="#copy-icon"/></svg></button>
+          </div>
+          <p id="pip-notice" role="status"></p>
+          <textarea id="pip-fallback" readonly hidden rows="4" aria-label="Command to copy" data-zh-aria-label="待复制的命令"></textarea>
+          <a class="matrix-source" href="https://github.com/Ephemeral6/OpenSciLang/blob/main/docs/lab.md#paper" data-zh="换成自己的表格 ↗">Use your own table ↗</a>
+        </details>
+        <div class="trial-math">
+          <p class="equation"><span data-zh="准确率">Accuracy</span> = <span id="acc-eq">100 × (149310 + 147752) / 300000</span></p>
+          <p class="equation">TSS = <span id="tss-eq">147752 / 150227 − 463 / 149773</span></p>
+          <p class="fine" data-zh="真技能统计量（TSS）等于命中率减去误报率。这里假定两项指标使用同一阈值，所有样本等权。">True skill statistic (TSS) is the hit rate minus the false alarm rate. Both scores assume a single threshold and equal sample weights.</p>
+        </div>
+        <p class="fine" id="bound" hidden></p>
+        <p class="fine" data-zh="用精确的整数比值判断，屏幕上的小数仅供参考。复算链接会保留计数与显示规则。">The check uses exact ratios before formatting. Replay links preserve the counts and rule.</p>
+        <div class="trial-files">
+          <a class="matrix-source" id="save-evidence" hidden download data-zh="复算记录 Markdown ↓">Audit Markdown ↓</a>
+          <a class="matrix-source" href="#replay" id="save" hidden download="counts.json" data-zh="计数 JSON ↓">Counts JSON ↓</a>
+        </div>
+        <noscript><p data-zh="请启用 JavaScript 调整计数，或直接阅读下方证明。">Enable JavaScript for the sliders or read the proof below.</p></noscript>
+      </div>
+    </section>
+    <section class="text-block" id="proof">
+      <p class="eyebrow" data-zh="02　/　覆盖所有分配">02　/　COVER EVERY ALLOCATION</p>
+      <h2 data-zh="舍入能解释差异吗？">Can rounding close the gap?</h2>
+      <p class="paper-credit" itemprop="citation" itemscope itemtype="https://schema.org/ScholarlyArticle">
+        <cite lang="en" itemprop="name">One-Dimensional Convolutional Neural Networks for Detecting Transiting Exoplanets</cite>
+        Iglesias Álvarez et al. · Axioms 12, 348 (2023) · <span data-zh="第 11–12 页，图 9 与式（12）">pp. 11–12, Fig. 9 and Eq. (12)</span><br>
+        <a itemprop="url" href="https://doi.org/10.3390/axioms12040348">DOI <span itemprop="identifier">10.3390/axioms12040348</span> ↗</a>
+      </p>
+      <p data-zh="先看原图。实际有凌日的曲线有 150,227 条，无凌日的有 149,773 条。式（12）中的 TSS 等于命中率减去误报率。假设两项指标基于同一阈值、同一批样本，每条样本权重相同。">Return to the paper. There are 150,227 positive and 149,773 negative examples. Equation (12) defines TSS as the hit rate minus the false alarm rate. Assume both metrics use the same threshold and test set with equal weight per example.</p>
+      <div class="formula">TSS = 1 − FN / 150227 − FP / 149773</div>
+      <p data-zh="即使允许两个中点，准确率显示为 99.02% 也只允许 2,925 至 2,955 个错误。把 2,955 个错误全部放在较小的类别中，TSS 达到最小。">Even including both rounding ties, a display of 99.02% permits 2,925 to 2,955 errors. The lowest TSS puts all 2,955 in the smaller class.</p>
+      <div class="formula">TSS ≥ 1 − 2955 / 149773 ≈ 0.980270 &gt; 0.975</div>
+      <p data-zh="因此在原图类别计数下，两项报告值无法同时成立。直接截断也无法解释。合成对照则把阳性改成 98,000 条，其中漏报 2,940 条且没有误报，恰好得到 99.02% 和 0.97。">With the published class counts, the two reports cannot both hold. Truncation also fails. The synthetic control changes the positive class to 98,000. Missing 2,940 with zero false alarms gives exactly 99.02% and 0.97.</p>
+      <p data-zh="这个检验只涉及两项数值的一致性。图 9 无法说明差异的成因，也无法确定模型在真实天空观测中的表现。">This checks the consistency of two reported values. Figure 9 alone cannot explain the discrepancy or establish performance on real observations.</p>
+      <a class="matrix-source" href="https://github.com/Ephemeral6/OpenSciLang/tree/main/audits/transit-metrics" data-zh="查看原文定位、截断界限与整数算法 ↗">Source locations, truncation bounds and integer algorithm ↗</a>
+    </section>
+    <section class="one-sample" id="one-sample" aria-labelledby="sample-title">
+      <div class="sample-intro">
+        <p class="eyebrow" data-zh="社区复核　/　合成挑战">COMMUNITY REPLICATION　/　SYNTHETIC CHALLENGE</p>
+        <h2 id="sample-title" data-zh="阳性数只差 1，结论会变吗？">Can one more positive change the verdict?</h2>
+        <p data-zh="两次测试各有 30 万条样本。A 有 146,999 个阳性，B 有 147,000 个。可以任意分配误报与漏报。两项指标都从精确值直接截断到小数点后两位。">Each test has 300,000 examples. A has 146,999 positives and B has 147,000. You can choose any split of false positives and false negatives. Truncate each exact metric directly to two decimal places.</p>
+        <p data-zh="哪组能同时报出准确率 99.02% 和 TSS 0.97？需要给出一组可行计数，或排除所有错误分配。">Which test could report both 99.02% accuracy and 0.97 TSS? Give counts that work or rule out every allocation.</p>
+        <p class="sample-definition" data-zh="两组均为单一阈值、样本等权。TSS = 命中率 − 误报率。">Use one threshold and equal weights. TSS = hit rate − false alarm rate.</p>
+        <p class="sample-credit"><span data-zh="改编自">Adapted from </span><a href="https://github.com/Ephemeral6/OpenSciLang/pull/246" target="_blank" rel="noopener" data-zh="@Monkeypox966 的独立复核 #246 ↗">@Monkeypox966’s replication #246 ↗</a></p>
+        <div class="sample-links">
+          <button type="button" hidden class="matrix-source" id="copy-question" data-zh="复制无答案题面">Copy the question</button>
+          <a class="matrix-source" id="challenge-image" href="./art/one-sample-en.png" data-zh-href="../art/one-sample-zh.png" download data-zh="下载题卡 PNG ↓">Download puzzle PNG ↓</a>
+        </div>
+        <p id="puzzle-note" role="status"></p>
+        <textarea id="puzzle-text" readonly hidden rows="7" aria-label="Question to copy" data-zh-aria-label="待复制的题面"></textarea>
+      </div>
+      <div class="sample-play">
+        <div class="sample-board">
+          <p data-zh="阳性数　/　总数 300,000">POSITIVES　/　300,000 TOTAL</p>
+          <div class="sample-pair"><div>A <strong>146,999</strong></div><div>B <strong>147,000</strong></div></div>
+          <p data-zh="目标　/　截断到小数点后 2 位">TARGETS　/　TRUNCATE TO 2 PLACES</p>
+          <div class="sample-pair"><div><small data-zh="准确率">Accuracy</small><strong>99.02%</strong></div><div><small>TSS</small><strong>0.97</strong></div></div>
+          <div id="sample-vote" hidden role="group" aria-labelledby="sample-title">
+            <button type="button" value="a" data-zh="只有 A">A only</button>
+            <button type="button" value="b" data-zh="只有 B">B only</button>
+            <button type="button" value="both" data-zh="都能">Both</button>
+            <button type="button" value="neither" data-zh="都不能">Neither</button>
+          </div>
+          <p id="sample-response" role="status"></p>
+        </div>
+      </div>
+      <details id="sample-proof">
+        <summary data-zh="查看精确分界与四种显示规则">Reveal the proof and compare four display rules</summary>
+        <div class="sample-detail">
+          <p data-zh="只有 A 可行。设 E 为错误总数，m 为较小类别的样本数。准确率截断后为 99.02%，要求 E 在 2,911 到 2,940 之间。把全部 2,940 个错误放在较小类，达到最低 TSS。">Only A works. Let E be the number of errors and m the smaller class size. Truncating accuracy to 99.02% permits 2,911 to 2,940 errors. Putting all 2,940 errors in the smaller class attains the minimum TSS here.</p>
+          <div class="formula">TSS = 1 − FN/P − FP/Q ≥ 1 − E/m ≥ 1 − 2940/m</div>
+          <p data-zh="截断得到 0.97 必须满足 0.97 ≤ TSS &lt; 0.98，所以 m 必须小于 147,000。下面两例都取 FN = 2,940、FP = 0，准确率恰好为 99.02%。">Truncating to 0.97 requires 0.97 ≤ TSS &lt; 0.98. Hence m must be below 147,000. Both examples use FN = 2,940 and FP = 0, giving exactly 99.02% accuracy.</p>
+          <div class="sample-proof-pair">
+            <div><b>A · 144059 / 146999</b><strong>≈ 0.979999864</strong><a class="matrix-source" href="#m1/truncate/2940/2940/146999" data-zh="复算 A · 截断为 0.97 →">Replay A · truncates to 0.97 →</a></div>
+            <div><b>B · 144060 / 147000</b><strong>= 0.980000000</strong><a class="matrix-source" href="#m1/truncate/2940/2940/147000" data-zh="复算 B · 截断为 0.98 →">Replay B · truncates to 0.98 →</a></div>
+          </div>
+          <p data-zh="两者若先舍入到六位都会显示为 0.980000。B 的最低值刚好碰到不包含的上端点。重新分配错误也救不了 B。">Both values round to 0.980000 at six places. B reaches the excluded upper endpoint even at its minimum, so no redistribution can rescue it.</p>
+          <h3 data-zh="换一种显示规则，分界点在哪里？">Where does the boundary move?</h3>
+          <p data-zh="每行给出同时满足两个目标的最大较小类规模。点击行内的数字复算临界例，再把阳性数加一。这里仅证明最大值。">For each rule, the last column gives the largest feasible smaller class. Open a witness and increase the positive count by one. These are maxima only.</p>
+          <p data-zh="记最大错误数为 Eₘₐₓ，TSS 上端点为 u。由 1 − Eₘₐₓ/m ≤ u，得到 m ≤ Eₘₐₓ/(1 − u)。若不含上端点，两个不等式都改为严格小于。">For upper endpoint u, we need 1 − Eₘₐₓ/m ≤ u, so m ≤ Eₘₐₓ/(1 − u). If u is excluded, both inequalities are strict.</p>
+          <table>
+            <thead><tr><th scope="col" data-zh="规则">Rule</th><th scope="col" data-zh="最大 E">Max E</th><th scope="col" data-zh="TSS 上界">TSS limit</th><th scope="col" data-zh="最大 m">Max m</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" data-zh="两端都含">Either tie</th><td>2,955</td><td>≤ 0.975</td><td><a href="#m1/nearest/2955/2955/118200">118,200</a></td></tr>
+              <tr><th scope="row" data-zh="四舍五入">Half up</th><td>2,955</td><td>&lt; 0.975</td><td><a href="#m1/half-up/2955/2955/118199">118,199</a></td></tr>
+              <tr><th scope="row" data-zh="中点取偶">Half even</th><td>2,955</td><td>&lt; 0.975</td><td><a href="#m1/half-even/2955/2955/118199">118,199</a></td></tr>
+              <tr><th scope="row" data-zh="直接截断">Truncate</th><td>2,940</td><td>&lt; 0.98</td><td><a href="#m1/truncate/2940/2940/146999">146,999</a></td></tr>
+            </tbody>
+          </table>
+          <noscript><p data-zh="启用 JavaScript 可载入交互对照。">Enable JavaScript to load the interactive examples.</p></noscript>
+          <p data-zh="图 9 较小类有 149,773 条，比表中最大的界还多 2,774 条。在同一批样本、同一阈值且样本等权的条件下，四种规则都无法同时解释两个指标。这里只比较显示规则，论文实际采用的规则仍待核实。">Figure 9 has 149,773 in the smaller class, 2,774 above even the largest bound. With equal weights, the same test set and one threshold, none of the four rules can recover both scores. The paper’s actual display procedure is unknown.</p>
+        </div>
+      </details>
+    </section>
+    <section class="paper-trials" id="independent" aria-labelledby="independent-title">
+      <p class="eyebrow" data-zh="独立选题　/　同一篇论文">INDEPENDENT AUDITS　/　SAME PAPER</p>
+      <h2 id="independent-title" data-zh="只给原文，两次首答查了什么？">What did two agents choose to check?</h2>
+      <p data-zh="同一模型的两次独立会话，分别收到中、英文纯题面。两次选取的公式不同，且都不在图 9 中。以下为复算实验，不能用来比较语言或评估模型能力。">Two fresh sessions of the same model got the source-only task, one in each language. Each chose a different equation outside Figure 9. These reconstructions illustrate the choices. Two runs cannot measure ability or a language effect.</p>
+      <div class="trial-grid">
+        <article>
+          <b data-zh="英文首答 · 式（11）">ENGLISH RUN · EQ. (11)</b>
+          <h3 data-zh="损失值能是正的 0.03 吗？">Can the loss be positive 0.03?</h3>
+          <p data-zh="令 y 为 0 或 1，p 为介于 0 和 1 之间的凌日概率。印出的两项合在一起必为负。">Let y be 0 or 1 and p the transit probability strictly between 0 and 1. The printed terms sum to a negative number.</p>
+          <div class="trial-eq">y ln p + (1 + y) ln(1 − p) &lt; 0</div>
+          <p data-zh="换用标准二元交叉熵。合成 30 万次预测，准确率固定为 99.02%。预测错误时，给真实类别赋予 0.4 的概率。调节正确时的概率 q，使损失显示为 0.03。">Try conventional binary cross-entropy on 300,000 synthetic predictions at 99.02% accuracy. Give the true class probability 0.4 on errors. Change q on correct predictions to make the loss round to 0.03.</p>
+          <div class="trial-eq">−0.9902 ln q − 0.0098 ln 0.4</div>
+          <div class="trial-knob" hidden>
+            <label for="probability"><span data-zh="正确时的概率 q">True class on correct predictions · q</span> <output id="probability-display" for="probability">0.950</output></label>
+            <input type="range" id="probability" min="900" max="999" step="1" value="950">
+            <p><span data-zh="平均损失">Mean loss</span> <strong id="trial-loss" aria-live="polite"></strong></p>
+          </div>
+          <noscript>q = 0.979 → 0.0299953</noscript>
+          <p data-zh="这组对照只能说明数值可行。论文没有在这里提供逐条概率，实际损失函数的配置仍待核实。">A match shows numerical compatibility. The original probabilities and loss configuration remain unverified.</p>
+          <a class="matrix-source" href="https://github.com/Ephemeral6/OpenSciLang/blob/main/audits/transit-metrics/first-answers/en.md" data-zh="读英文首答和符号检验 ↗">Read the first answer and sign check ↗</a>
+        </article>
+        <article>
+          <b data-zh="中文首答 · 式（8）">CHINESE RUN · EQ. (8)</b>
+          <h3 data-zh="哪种读法能复现 27.09？">Which reading can recover 27.09?</h3>
+          <p data-zh="表 1 采用 9.12 天周期，恒星半径为一个太阳半径。假定圆轨道，忽略行星质量。式（8）写的是比例关系。若把印出的 4π 当作精确系数，会怎样？">Table 1 gives a 9.12-day period and a radius of one solar radius. Assume a circular orbit and negligible planet mass. Equation (8) uses a proportionality sign. What if we take its 4π coefficient literally?</p>
+          <div class="trial-eq">a/R★ = ∛(GM★ P² / C) / R★</div>
+          <p data-zh="用秒作周期单位，对比印出的系数与圆轨道公式的 4π²。调节合成质量，同时让质量显示为 3.21、轨道半径比显示为 27.09。">Use seconds for P. Compare the printed coefficient with 4π² from circular motion. Find a synthetic mass that rounds to 3.21 while the orbital scale rounds to 27.09.</p>
+          <div class="trial-knob" hidden>
+            <label for="solar-mass"><span data-zh="质量（太阳质量）">Mass in solar units</span> <output id="solar-display" for="solar-mass">3.210</output></label>
+            <input type="range" id="solar-mass" min="3206" max="3214" step="1" value="3210">
+            <p>C = 4π　<span id="printed-scale"></span></p>
+            <p>C = 4π²　<strong id="orbit-scale" aria-live="polite"></strong></p>
+          </div>
+          <noscript>3.207 M☉ · C = 4π² → 27.08948</noscript>
+          <p data-zh="只读成比例关系时，式（8）没有定出系数。仅靠表 1 无法判断模拟器实际用了哪条公式。">Read as a proportionality, Eq. (8) leaves the normalization open. Table 1 cannot tell us which formula the simulator used.</p>
+          <a class="matrix-source" href="https://github.com/Ephemeral6/OpenSciLang/blob/main/audits/transit-metrics/first-answers/zh.md" data-zh="读中文首答和时长推导 ↗">Read the first answer in Chinese ↗</a>
+        </article>
+      </div>
+      <p><a class="matrix-source" href="https://github.com/Ephemeral6/OpenSciLang/blob/main/audits/transit-metrics/first-answers/README.md" data-zh="核对运行条件、原文出处与复算方法 ↗">Run conditions, sources and independent checks ↗</a></p>
+    </section>
+    <section class="text-block" id="replay">
+      <p class="eyebrow" data-zh="03　/　自己复核">03　/　RUN YOUR OWN CHECK</p>
+      <h2 data-zh="换成你手上的论文">Try a paper of your own</h2>
+      <p><a class="matrix-source" href="./classification-report.html" data-zh="只有 scikit-learn 分类报告？在浏览器里反推混淆矩阵 →">Only have a scikit-learn report? Reconstruct confusion matrices in the browser →</a></p>
+      <p data-zh="下载离线工具和上面的 JSON，填入自己的四个计数和两项报告值。请保留报告值的小数位。Python 3.11 及以上版本即可运行。">Download the offline lab and the JSON above. Substitute your four counts and two reported scores, preserving trailing zeros. Run with Python 3.11 or later.</p>
+      <pre id="trial-command" data-zh="python openscilang.pyz audit counts.json --round nearest --lang zh">python openscilang.pyz audit counts.json --round nearest</pre>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/Ephemeral6/OpenSciLang/releases/latest/download/openscilang.pyz" data-zh="下载离线工具 ↓">Download lab ↓</a>
+        <a class="btn" href="https://github.com/Ephemeral6/OpenSciLang/blob/main/docs/lab.md" data-zh="安装 Agent Skill ↗">Install the agent skill ↗</a>
+        <a class="matrix-source" href="./casebook.html#draw" data-zh="从 79 份原文中再抽一份 →">Draw another of 79 sources →</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><a href="./">OpenSciLang</a><a href="./research.html" data-zh="Agent 挑战 · L1–L5 →">Agent challenges · L1–L5 →</a><a href="./#experiments" data-zh="选读与订阅">Follow experiments</a></footer>
+</body>
+</html>

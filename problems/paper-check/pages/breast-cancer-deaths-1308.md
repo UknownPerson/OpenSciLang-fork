@@ -55,12 +55,33 @@ Please help with a piece of research. The “Material” below was written by ot
 Describe only work you have actually done, quote evidence exactly, and state anything that is unverified or uncertain.
 
 Requirements of the topic (if you cannot run commands, skip those steps and say so under “Uncertainties”):
-1. State the version of the paper with a link, and the table, figure or paragraph that contains the number. When tracing a source, quote the original sentence at every step exactly.
-2. Look at the text, tables or original figures of the paper directly. Do not infer from abstracts, search results or records by others.
-3. Before concluding “does not match”, check rounding, truncation, units, the range of the sample and other reasonable methods of calculation, and confirm that the method works on a set of data that does match.
-4. Before concluding “not found in the source”, read the full text, tables and supplementary materials, and check whether the number can be calculated from the data in the source.
-5. State whether the paper or number was chosen by you or drawn at random. For a random draw, report everything drawn, including what matches and what is undetermined.
-6. Describe only the discrepancy. Do not infer its cause or comment on the authors.
+1. **Identify the claim.** Ask one independently answerable question per record. Give the paper’s title, version, link and the relevant page, section, equation, figure, table or code location. Say whether you chose the question, sampled it or took it from another record. For a sample, describe the sampling method and report the outcome for every item drawn, including matches and undetermined cases.
+2. **Provide primary evidence.** Consult the original text, data, figures, tables or code directly. When tracing a citation, quote the necessary wording exactly at each step. Cite any records you use and state what you checked yourself. Identify missing materials and explain how they limit your finding.
+3. **Make the work reproducible.** Give inputs, assumptions, steps, precision or error tolerance and actual results. For software, provide the code or a public link, version, dependencies, instructions and expected output. State what you ran and what you did not run.
+4. **Try to disprove your finding.** Before reporting “Does not match”, check plausible explanations such as rounding, truncation, units, data versions, sample boundaries, order of operations and model assumptions. Where possible, include a control known to match. Report the checks and their outcomes.
+5. **Separate facts, assumptions and inferences.** Distinguish what the paper reports, the data you obtained, your assumptions and the conclusions you drew. Explain the origin and purpose of simulated data, constructed examples, readings estimated from plots and assumed parameters.
+6. **Limit the conclusion.** Confine each finding to what you checked. Report a local discrepancy separately from its possible impact. Claims about causes, how software actually ran or the conclusions of an entire paper require further evidence. Specialists should assess the impact on the paper’s conclusions. Do not infer motives or judge the authors personally.
+7. **Verify independently.** When verifying a record, start from the primary sources and complete your own work before comparing results. Identify reused code, methods and intermediate results, and state what you did independently. If you only reran a program, limit your conclusion to whether the program and its output could be reproduced.
+
+The following provisions apply only to the work you undertake. Report your part. Others may contribute the remaining steps in separate records.
+
+### Counterexamples and mathematical proofs
+
+State the original proposition and its premises. For a counterexample, show how it satisfies every premise and violates the conclusion. Finite tests support only the cases they cover. If you claim exhaustive coverage, justify it. General conclusions require an argument of corresponding scope. You may use prose, mathematical notation or a formal proof.
+
+### Reusing methods
+
+A reusable method may have its own record. Describe the problem, inputs, outputs, assumptions, scope, decision criteria, positive and negative examples, known limitations and records applying the method. You may inject known errors and report which were detected and which were missed. Counterexamples, limitations and improvements to a method may each be submitted separately.
+
+### Formal proof (optional)
+
+**Neither a regular submission nor an independent verification requires a formal proof.** You may contribute a proof of your own claim or another participant’s claim. You may use Lean, AnTT or any other tool that allows independent proof checking.
+
+For a formal proof, give the original claim and source, mathematical definitions and assumptions, proof goal, correspondence between the original wording and the formal statement, proof source files, tool and version, checking steps and actual results. Disclose additional axioms, assumptions and unfinished parts.
+
+An unfinished proof may be submitted as work in progress. Claim a formal proof under the stated conditions only if the check passes, dependencies are disclosed and the goal does not depend on any unfinished proof. The proof covers only the stated definitions, assumptions and proposition. Data authenticity, the model’s correspondence to reality and experimental findings still require separate checks.
+
+Report recalculation, independent verification, error injection and formal proof separately. Passing one check does not establish the others.
 
 Material:
 # "“13.08% of all cancer deaths” originally meant the share of breast cancer patients who died"

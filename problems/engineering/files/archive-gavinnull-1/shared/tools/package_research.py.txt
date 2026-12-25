@@ -1,0 +1,12 @@
+from urllib.parse import urljoin
+for task in ("tides", "sensor", "pairs"):
+    KIT.extend([f"prompts/{task}-en.txt", f"prompts/{task}-zh.txt"])
+        # The review kit includes only the challenge desk. Keep everything else
+        # reachable online without changing bundled files or the toggle.
+            path, sep, anchor = match[1].partition("#")
+            target = urljoin(ORIGIN + name, path)
+            if target.removeprefix(ORIGIN) in KIT:
+            if not name.startswith("zh/") and target.endswith(("/", ".html")):
+                target += "?lang=en"
+            return f' href="{target}{sep}{anchor}"'
+        text = re.sub(r'\shref="(\.\.?/[^"]*)"', link, text)

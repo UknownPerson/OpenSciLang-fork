@@ -2,7 +2,7 @@
 import os, re, subprocess, sys
 from common import REPO, ROOT, api, pages, reply_language, say
 from lib import tr, use
-from submission import CLOSED, NAME, checks, message
+from submission import CLOSED, NAME, checks, for_pr, message
 
 MAX, ATTEMPTS = 30, 3
 RETRY_PR = os.environ.get("RETRY_PR", "")
@@ -17,8 +17,9 @@ def history(sha):
     return checks(pages(f"repos/{REPO}/commits/{sha}/statuses"))
 
 
-def record(sha, state, description):
-    api(f"repos/{REPO}/statuses/{sha}", "POST", state=state, context=NAME, description=description)
+def record(sha, state, description, *, number):
+    api(f"repos/{REPO}/statuses/{sha}", "POST", state=state, context=NAME, description=description,
+        target_url=f"https://github.com/{REPO}/pull/{number}")
 
 
 def pull(number):
@@ -49,6 +50,10 @@ def git(*a):
 def look(pr):
     """每个 PR 在独立进程中检查，不检出 PR 的代码。"""
     n, sha = pr["number"], pr["head"]["sha"]
+    # 上一个 PR 可能已经在远端合并，但响应超时或本地同步中断。
+    # 未能更新主分支时，不允许用旧的记录集合检查下一个 PR。
+    if git("pull", "-q", "--ff-only", "origin", "main").returncode:
+        return None
     if git("fetch", "-q", "--no-recurse-submodules", "origin", f"refs/pull/{int(n)}/head").returncode:
         return None
     fetched = git("rev-parse", "FETCH_HEAD")
@@ -89,32 +94,38 @@ def interrupted(pr, count):
     return "error", desc
 
 
-def sync_closed(pr):
+def sync_closed(pr, open_heads=None):
     """只更新已关闭 PR 的原提交。批准但尚未合并的 PR 仍需维护者处理。"""
     if pr["state"] != "closed" or pr["base"]["ref"] != "main":
         return
     sha = pr["head"]["sha"]
-    prior = history(sha)
+    # GitHub 状态属于提交。关闭旧 PR 不能覆盖同一提交在新 PR 中的最新状态。
+    prior = for_pr(history(sha)[:1], pr)
     if not prior or prior[0]["state"] not in ("pending", "error"):
         return
+    # 即便最后一条状态来自这个 PR，同一 SHA 仍可能有另一条投稿在等待审核。
+    if open_heads is None:
+        open_heads = {p["head"]["sha"] for p in pages(f"repos/{REPO}/pulls?state=open&base=main")}
+    if sha in open_heads:
+        return
     if pr.get("merged_at"):
-        record(sha, "success", "Merged after review / 已审核合并")
+        record(sha, "success", "Merged after review / 已审核合并", number=pr["number"])
     else:
-        record(sha, "failure", CLOSED)
+        record(sha, "failure", CLOSED, number=pr["number"])
 
 
-def reconcile():
+def reconcile(open_heads):
     if os.environ.get("GITHUB_EVENT_NAME") in ("schedule", "workflow_dispatch"):
         # 补偿漏掉的关闭事件，限制每轮的 API 开销。
         for pr in api(f"repos/{REPO}/pulls?state=closed&base=main&sort=updated&direction=desc&per_page=30"):
-            sync_closed(pr)
+            sync_closed(pr, open_heads)
 
 
 def scan(pr):
     n, sha = pr["number"], pr["head"]["sha"]
     if pr["draft"] or not re.fullmatch(r"[0-9a-f]{40}", sha):
         return False
-    prior = history(sha)
+    prior = for_pr(history(sha), pr)
     # 投稿工具在推送后立即发评论。检查完成前的评论不应导致同一错误被重复报告。
     requested = str(n) == RETRY_PR
     if COMMENT_AT and prior and COMMENT_AT <= prior[0].get("created_at", ""):
@@ -134,7 +145,7 @@ def scan(pr):
         with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
             f.write("merged=true\n")
     if got != STALE:
-        record(sha, *got)
+        record(sha, *got, number=n)
     return True
 
 
@@ -156,7 +167,7 @@ def main():
         except (RuntimeError, OSError, ValueError, subprocess.TimeoutExpired) as e:
             print(f"::error::PR #{n} 未能完成检查或写入结果：{type(e).__name__}")
             broken.append(n)
-    reconcile()
+    reconcile({p["head"]["sha"] for p in prs})
     if broken:
         sys.exit(f"以下 PR 未能完成检查：{broken}")
 

@@ -1,0 +1,33 @@
+Integration by parts gives ∫ z df + ∫ f dz = [zf]. At drive-phase
+boundaries f = 0, so the endpoint term vanishes even if z has changed.
+def _finite(value):
+    if not isfinite(value):
+        raise ValueError("non-finite intermediate value")
+    return value
+
+
+def _trapezoids(points):
+    """Signed ∫ z df on consecutive (z, f) points, without closing the path."""
+    try:
+        total = fsum(_finite((z1/2 + z2/2) * _finite(f2-f1))
+                     for (z1, f1), (z2, f2) in zip(points, points[1:]))
+    except OverflowError as exc:
+        raise ValueError("integral exceeds floating-point range") from exc
+    return _finite(total)
+
+
+    # The outer two samples bracket the interval. Each open cycle needs a
+    # distinct interior sample. Check the count before allocating the edges.
+    if windows > len(data) - 2:
+        raise ValueError("each drive cycle needs an interior sample")
+        proportion = (t - ts[i-1]) / _finite(ts[i] - ts[i-1])
+        return _finite((1 - proportion) * zs[i-1] + proportion * zs[i])
+
+    def force(t):
+        phase = _finite(2*pi * (drive_hz * (t-phase_zero)))
+        return amplitude_n * sin(phase)
+        points += [(zs[i], force(ts[i])) for i in range(start, stop)]
+        values.append(_trapezoids(points))
+    return _finite(pi * (amplitude_n * cosine_m))
+    return max((_finite(abs(a-b)) for a,b in zip(values,values[1:])), default=None)
+        wrong = _trapezoids([(z, f0*sin(2*pi*hz*(t-t0))) for t, z in sub])

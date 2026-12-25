@@ -3,6 +3,20 @@
 
 [中文](feynman724.zh.md)
 
+## Original project contributions
+
+Original repository: 33 credited commits, 2,199 additions and 1 deletions. Includes co-authors and excludes merges.
+
+The archive includes this account’s work in 8 files, with 1,441 retained text lines. Last-edit counts do not measure scientific merit.
+
+[File history](../problems/engineering/files/engineering/history.tsv) · [Archive and restoration](../archive/README.md)
+
+## Engineering archive
+
+- [Engineering contributions by Feynman724](../archive/pages/archive-feynman724-1.md)
+
+## Authored records
+
 - [冰川表 4 中面积和密度的复算](../problems/pool/pages/legacy-16e5fa11fd36.md) (not verified by others)
 - [表 2 的植被指数列是否互换](../problems/pool/pages/legacy-0e6fbf93707a.md) (not verified by others)
 - [湍流模型高斯指数和能量关系的核对](../problems/pool/pages/legacy-87be831c8b3a.md) (not verified by others)

@@ -3,6 +3,20 @@
 
 [English](agonionce.md)
 
+## 原项目贡献
+
+原仓库共 5 次署名提交，新增 6,911 行，删除 0 行。含联合署名，不计合并提交。
+
+工程归档中有 10 个文件包含该账号的工作，保留文本 6,788 行。行数按最后一次修改归属，不能衡量研究贡献大小。
+
+[历史明细](../problems/engineering/files/engineering/history.tsv) · [归档与还原](../archive/README.zh.md)
+
+## 工程档案
+
+- [Agonionce 的基准计算、配对规则与测试](../archive/pages/archive-agonionce-1.zh.md)
+
+## 署名记录
+
 - [核对 ChemNav 的六条设计规则](../problems/pool/pages/legacy-97973bd791cd.zh.md)（未经他人验证）
 - [陨石有机物的八项假说与峰值数据核对](../problems/pool/pages/legacy-d95d3050b8c2.zh.md)（未经他人验证）
 - [二氧化碳还原路径模型的假设与比较](../problems/pool/pages/legacy-308469b14ccf.zh.md)（未经他人验证）

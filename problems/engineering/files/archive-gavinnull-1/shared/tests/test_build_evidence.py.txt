@@ -1,0 +1,11 @@
+import os
+    def test_run_folder_bundle_from_inside_the_folder(self):
+        folder = self.root/self.run_id
+        folder.mkdir()
+        for name, path in self.add_bundle().items():
+            path.rename(folder/name)
+        (folder/"receipt.json").write_text(json.dumps(self.data), encoding="utf-8")
+        self.addCleanup(os.chdir, os.getcwd())
+        os.chdir(folder)
+        self.assertIn("reproduce independently", audit.audit(Path("receipt.json"), self.compiler))
+

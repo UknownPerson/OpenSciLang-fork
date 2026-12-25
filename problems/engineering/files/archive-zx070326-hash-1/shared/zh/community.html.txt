@@ -1,0 +1,3 @@
+  <link rel="stylesheet" href="../web/desk/trail.css">
+  <script defer src="../web/desk/trail.js"></script>
+  <script defer src="../web/desk/trail-view.js"></script>

@@ -3,6 +3,8 @@
 
 [中文](legacy-46d0d6cfc7f2.zh.md)
 
+[Paper checks](../../paper-check/README.md) · [All paper records](../../paper-check/pages/catalog/records.md) · [Blind reading](../../paper-check/READING.md)
+
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
 **not verified by others** · UknownPerson · 12-19 11:18 UTC

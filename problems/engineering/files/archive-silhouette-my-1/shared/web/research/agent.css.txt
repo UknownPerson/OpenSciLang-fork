@@ -1,0 +1,11 @@
+.lead {padding:var(--page-start,64px) 0 32px}
+.lead p:not(.eyebrow) {font-size:clamp(17px,1.5vw,20px);color:var(--ink-soft);text-wrap:pretty}
+#seed,#generate {border:1px solid var(--edge-strong);border-radius:4px;padding:6px 10px;font-size:14px;line-height:1.5}
+#seed-error:not(:empty),#error:not(:empty) {color:var(--err);margin-bottom:12px;font-weight:600;font-size:15px}
+.bench section {display:flex;flex-direction:column;padding:clamp(18px,2.3vw,32px);border-radius:6px}
+.reply {border:1px solid var(--edge);background:var(--paper)}
+textarea {resize:vertical;line-height:1.55;font-family:var(--mono);border:1px solid var(--edge-strong);border-radius:4px;padding:14px}
+#questions {background:#202020;color:#f3f2ed;border-color:#555;scrollbar-color:#888 transparent}
+.lab .btn {background:var(--paper);color:var(--ink);border-color:transparent}
+.lab .btn:hover {background:#e0dfdb}
+  .lead {padding-bottom:26px}

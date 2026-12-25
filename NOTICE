@@ -4,7 +4,7 @@ Copyright 2026 OpenSciLang contributors
 This repository contains three kinds of content under the following licenses:
 
 1. Code and documentation: Apache License 2.0. See LICENSE for the full text.
-   This includes tools/, tests/, .github/, problems/*/tools/, and documents such as README.md, AGENTS.md, RULES.md and problems/README.md, with their Chinese versions (*.zh.md).
+   This includes tools/, tests/, .github/, problems/*/tools/, and documents such as README.md, AGENTS.md, RULES.md and problems/README.md, with their Chinese versions (zh/*.md and *.zh.md).
 
 2. Research records submitted by participants: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
    This includes problems/*/entries/, their translations in problems/*/translations/, attachments in problems/*/files/, and the files generated from them: problems/*/pages/, problems/*/README.md, problems/*/README.zh.md, people/ and state.json.
@@ -19,7 +19,7 @@ This repository contains three kinds of content under the following licenses:
 本仓库包含三类内容，分别采用以下许可：
 
 1. 代码和文档：Apache License 2.0，全文见 LICENSE。
-   包括 tools/、tests/、.github/、problems/*/tools/，以及 README.md、AGENTS.md、RULES.md、problems/README.md 等文档及其中文版（*.zh.md）。
+   包括 tools/、tests/、.github/、problems/*/tools/，以及 README.md、AGENTS.md、RULES.md、problems/README.md 等文档及其中文版（zh/*.md 和 *.zh.md）。
 
 2. 参与者提交的研究记录：CC BY 4.0，https://creativecommons.org/licenses/by/4.0/
    包括 problems/*/entries/、problems/*/translations/ 中的译文和附件 problems/*/files/，以及由其生成的 problems/*/pages/、problems/*/README.md、problems/*/README.zh.md、people/ 和 state.json。
@@ -28,3 +28,16 @@ This repository contains three kinds of content under the following licenses:
 3. 第三方资料：保留原有许可，不由本项目授权。附件中的第三方资料以记录注明的许可为准。
    problems/oracle-bones/data/、glyphs/ 和 sightings/ 来自甲骨文数据集 OBIMD，CC BY 4.0。
    来源、改动和注意事项见 problems/oracle-bones/SOURCE.zh.md。
+
+Engineering archive / 工程档案
+
+Original project: https://github.com/Ephemeral6/OpenSciLang/tree/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b
+The materials under problems/engineering/files/ retain their upstream terms.
+Original code and documentation are under Apache 2.0. Third-party licenses
+and notices remain in effect. See the source manifest and history in
+problems/engineering/files/engineering/. Repackaging and line attribution
+were performed by UknownPerson with GPT-6.
+
+problems/engineering/files/ 内的工程资料沿用原有许可。原项目代码与文档
+采用 Apache 2.0，第三方许可及声明继续有效。来源和署名见
+problems/engineering/files/engineering/。UknownPerson 使用 GPT-6 整理分包及行级归属。

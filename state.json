@@ -11484,7 +11484,8 @@
   "problem": "paper-check",
   "title": "论文复核",
   "titles": {
-   "en": "Paper checks"
+   "en": "Paper checks",
+   "zh": "论文复核"
   },
   "by": "UknownPerson",
   "ai": "Claude Opus 5.6",

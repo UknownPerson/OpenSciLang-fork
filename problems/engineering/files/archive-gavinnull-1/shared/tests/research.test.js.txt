@@ -1,0 +1,14 @@
+  for (const args of [
+    [NaN,0,0,0,0,0,0], [1,0,1,0,Infinity,0,0], ["1",0,1,0,0,0,0],
+    [1e308,0,-1e308,0,0,0,0], [1,1.5e308,1,1.5e308,0,0,0],
+  ]) assert.equal(sheets.opera.run(...args),undefined);
+  assert.equal(sheets.opera.run(1,0,1,0,73.2,1e306,0)["Δδt (ns)"],-73.2);
+  for (const args of [
+    [1.4,1.4,0.3,0.6,NaN,0], [1.4,1.4,0.3,0.6,-2.4,Infinity],
+    [1.4,1.4,0.3,0.6,1e308,-1e308], [1,1,1e100,0,-1e200,0], ["1.4",1.4,0.3,0.6,-2.4,0],
+  ]) assert.equal(sheets.pulsar.run(...args),undefined);
+  for (const args of [[NaN,1,0.1,10,90], [1,1,0.1,Infinity,90], ["1",1,0.1,10,90]])
+    assert.equal(sheets.transit.run(...args),undefined);
+  write("starter", {x024:[0], velocity:[1,66], threshold:null});
+  assert.equal(cli("check","starter","en","starter","").status, 2);
+  assert.equal(cli("pack","transit","en","answer","").status, 2);

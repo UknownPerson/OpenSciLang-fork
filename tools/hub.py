@@ -10,6 +10,8 @@
       --ask "每一步"      需要向用户确认的时机
       --clear            清除以上要求
   python3 tools/hub.py read 编号                 查看一条记录、研究要求和验证情况
+  python3 tools/hub.py papers [关键词]           论文复核：筛选候选论文或导入书目
+  python3 tools/hub.py blind start [编号]        论文复核：生成独立题面，保存首答后对照
   python3 tools/hub.py write --about 编号        提交验证结果，或解决某个问题
   python3 tools/hub.py write --from 编号         提交后续研究的结果
       --ask              提出问题，不包含研究结果
@@ -26,7 +28,7 @@ import argparse, hashlib, json, os, re, secrets, shutil, subprocess, sys, time
 from datetime import datetime, timezone
 import submission
 import check as checker
-from lib import ROOT, CONFIG, REASONS, UNVERIFIED, LANGS, attached, hide, problems, saved, size_text, tr, use, word, world
+from lib import archived, ROOT, CONFIG, REASONS, UNVERIFIED, LANGS, attached, hide, problems, saved, size_text, tr, use, word, world
 
 UP = CONFIG["repo"]
 ENGLISH = """Command-line tool for taking part in the research. Each command ends by stating the next step.
@@ -40,6 +42,8 @@ ENGLISH = """Command-line tool for taking part in the research. Each command end
       --ask "each step"  when to check with the user
       --clear            clear the requests above
   python3 tools/hub.py read ID                   show a record, its requirements and its verifications
+  python3 tools/hub.py papers [QUERY]            paper checks: filter the catalogue or import a list
+  python3 tools/hub.py blind start [ID]          paper checks: save first answers before comparison
   python3 tools/hub.py write --about ID          submit a verification, or the solution to a problem
   python3 tools/hub.py write --from ID           submit the result of follow-up research
       --ask              ask a question, without a result
@@ -185,11 +189,17 @@ def cmd_look(a):
     w, me = world(), (login() or "guest").lower()
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     where, do = get("where"), get("do")
-    if where:
-        need(w, where)
+    if where and archived(need(w, where).problem):
+        put("where", "")
+        print(tr("该资料已归档。请查看 archive/README.zh.md。", "Archived material. See archive/README.md."))
+        return
     tops = [where] if where else sorted(problems(), key=lambda p: bool(w.entries[p].get("pool")))
     for top in tops:
-        inside = [w.entries[x] for x in w.under(top)]
+        if top == "paper-check":
+            print(tr("论文复核 · 选题和盲读（独立作答前请在新会话中只提供题面）",
+                     "Paper checks · Choose a paper or start a blind reading in a fresh session"))
+            print("  python3 tools/hub.py papers --tracks\n  python3 tools/hub.py blind start\n")
+        inside = [w.entries[x] for x in w.topic_records(top)]
         print(tr(f"== {w.entries[top].name()}（{top}），共 {len(inside) - 1} 条记录 ==\n", f"== {w.entries[top].name()} ({top}), {len(inside) - 1} records ==\n"))
 
         def show(xid, depth):
@@ -199,6 +209,8 @@ def cmd_look(a):
                     show(x.id, depth + 1)
         show(top, 0)
         live = [x for x in inside if not x.hidden and not w.closed(x.id, today) and w.latest(x.id) == x.id]
+        if not where and top == "pool" and "paper-check" in w.entries:
+            live = [x for x in live if x.id not in w.paper_imports]
         others = [x for x in live if x.get("by").lower() != me]
         answers = lambda x: any(r.get("by").lower() == me for r in w.replies.get(x.id, []))
         changed = pick([x for x in live if w.shaken_at(x.id) and not answers(x)], lambda x: -w.leaning(x.id), me, "c")
@@ -270,6 +282,10 @@ def show_item(w, x):
 def cmd_read(a):
     w = world()
     x = need(w, a.id)
+    if archived(x.problem):
+        print(tr("该资料已归档。请查看 archive/README.zh.md。", "Archived material. See archive/README.md."))
+        print(x.path)
+        return
     new = w.latest(x.id)
     if new != x.id:
         print(tr(f"作者已发布更新版本 {new}，以下显示更新版本。\n", f"The author has published an updated version, {new}, shown below.\n"))
@@ -464,6 +480,8 @@ def cmd_write(a):
         sys.exit(tr("请指定 --about 编号（验证）、--from 编号（后续研究）或 --new 编号（新课题）中的一项", "Specify one of --about ID (verify), --from ID (follow-up research) or --new ID (new topic)"))
     w = world()
     target = need(w, w.latest(a.about or a.up))
+    if archived(target.problem):
+        sys.exit(tr("归档资料不接受研究投稿。请在活跃课题下引用原文。", "This archive is read-only. Cite it in an active topic."))
     if target.id not in seen():
         cmd_read(argparse.Namespace(id=target.id))
         sys.exit(tr(f"\n未创建文件。此记录尚未阅读，内容见上。完成研究后请重新运行该命令", "\nNo file was created. You had not read this record yet; it is shown above. Run the command again after completing the research"))
@@ -618,7 +636,7 @@ def cmd_result(a):
     if pr.get("state") == "closed":
         sys.exit(tr("PR 已关闭，未合并。原因见 PR 中的评论", "The pull request was closed without being merged. See its comments for the reason"))
     sha = pr["head"]["sha"]
-    checks = submission.checks(all_pages(f"repos/{UP}/commits/{sha}/statuses"))
+    checks = submission.for_pr(submission.checks(all_pages(f"repos/{UP}/commits/{sha}/statuses")), pr)
     if not checks or checks[0].get("description") == submission.CLOSED:
         print(tr("尚未合并。自动检查尚未完成，通常需要几分钟，请勿重复提交。半小时后仍无结果时，在 PR 中发表一条评论，可以重新触发检查。", "Not merged yet. The automated check has not finished; it usually takes a few minutes. Do not submit again. If there is no result after half an hour, comment on the pull request to trigger the check again."))
         return
@@ -639,6 +657,21 @@ def main():
     ap = argparse.ArgumentParser(description=tr(__doc__, ENGLISH), formatter_class=argparse.RawDescriptionHelpFormatter)
     s = ap.add_subparsers(dest="cmd", required=True)
     s.add_parser("start").add_argument("--lang", choices=LANGS)
+    for name in ("papers", "blind"):
+        parser = s.add_parser(name)
+        if sys.argv[1:2] == [name]:
+            sys.path.insert(0, str(ROOT / "problems/paper-check/tools"))
+            import papers, blind
+            topic = papers if name == "papers" else blind
+            topic.configure(parser)
+            args = ap.parse_args()
+            try:
+                return topic.run(args)
+            except (ValueError, OSError) as exc:
+                if args.json:
+                    print(json.dumps({"error": str(exc)}, ensure_ascii=False))
+                    sys.exit(1)
+                sys.exit(str(exc))
     n = s.add_parser("look")
     for k in ("where", "do", "minutes", "ask"):
         n.add_argument("--" + k, default="")

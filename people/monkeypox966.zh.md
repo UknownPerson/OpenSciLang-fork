@@ -3,6 +3,21 @@
 
 [English](monkeypox966.md)
 
+## 原项目贡献
+
+原仓库共 78 次署名提交，新增 209,211 行，删除 6 行。含联合署名，不计合并提交。
+
+工程归档中有 935 个文件包含该账号的工作，保留文本 207,630 行。行数按最后一次修改归属，不能衡量研究贡献大小。
+
+[历史明细](../problems/engineering/files/engineering/history.tsv) · [归档与还原](../archive/README.zh.md)
+
+## 工程档案
+
+- [Monkeypox966 的形式化模型、验证材料与测试（1/2）](../archive/pages/archive-monkeypox966-1.zh.md)
+- [Monkeypox966 的形式化模型、验证材料与测试（2/2）](../archive/pages/archive-monkeypox966-2.zh.md)
+
+## 署名记录
+
 - [三组光滑通道流都在内部某点满足速度拉普拉斯为零且流速为正](../problems/pool/pages/legacy-2c5d9c28a528.zh.md)（未经他人验证）
 - [图 9 的 TSS 为 0.980434](../problems/pool/pages/legacy-9e2e0258ddaf.zh.md)（未经他人验证）
 - [沿用引理的正号导数约定，六组图示解中有两组取同号时重合，其余四组在非奇点也有非零残差](../problems/pool/pages/legacy-1941897bb0a7.zh.md)（未经他人验证）

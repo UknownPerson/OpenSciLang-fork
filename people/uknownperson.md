@@ -3,6 +3,56 @@
 
 [中文](uknownperson.zh.md)
 
+## Original project contributions
+
+Original repository: 185 credited commits, 8,654 additions and 418 deletions. Includes co-authors and excludes merges.
+
+The archive includes this account’s work in 138 files, with 6,428 retained text lines. Last-edit counts do not measure scientific merit.
+
+[File history](../problems/engineering/files/engineering/history.tsv) · [Archive and restoration](../archive/README.md)
+
+## Source edits (13)
+
+- [双指数模型的极限行为与单位变换](../problems/pool/pages/legacy-10c91ee38754.md) · 7 lines edited
+- [Milne 模型的单位和曲率反演](../problems/pool/pages/legacy-139c6beb950f.md) · 6 lines edited
+- [伸缩指数模型的运动学公式与单位](../problems/pool/pages/legacy-371691a0ded6.md) · 7 lines edited
+- [暗物质晕模型的截断尺度与等温极限](../problems/pool/pages/legacy-673c1dd8ffb7.md) · 9 lines edited
+- [弹簧串联模型的 Rattle 表述](../problems/pool/pages/legacy-7bbeb94b8e72.md) · 2 lines edited
+- [核对添加剂分类与脱氟结论](../problems/pool/pages/legacy-889e8db8b88b.md) · 7 lines edited
+- [超 Plummer 模型的总质量与截距](../problems/pool/pages/legacy-8aa4436c4dc5.md) · 8 lines edited
+- [指数模型的视界、能量条件与描述长度](../problems/pool/pages/legacy-8f158ebb18fd.md) · 6 lines edited
+- [核对甲苯认定与多环芳烃分类](../problems/pool/pages/legacy-9757e14b8b1e.md) · 10 lines edited
+- [多方模型的次维里状态与截断](../problems/pool/pages/legacy-aee8a4d00d5d.md) · 6 lines edited
+- [比较十五种电解液添加剂的模型判断](../problems/pool/pages/legacy-b600f5120f99.md) · 1 lines edited
+- [费舍尔信息与参数解耦假说的复核](../problems/pool/pages/legacy-df9d5da1d40a.md) · 5 lines edited
+- [核对反应路径与实验覆盖范围](../problems/pool/pages/legacy-f94a0f9eb8ed.md) · 9 lines edited
+
+## Migration edits (17)
+
+- ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab giant pulses may be swapped"](../problems/paper-check/pages/crab-pulses-swapped-columns.md) · PR #38
+- ["The average failure load of five specimens should be 1308.61 N, while the table gives 1228.79 N"](../problems/paper-check/pages/five-specimen-average.md) · PR #38
+- ["Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres"](../problems/paper-check/pages/glacier-length-units.md) · PR #38
+- [Contrail radiative forcing, cloud height and what CERES shortwave summaries reveal about paired zeros](../problems/pool/pages/legacy-08fb11ace353.md) · PR #60
+- [The value 106,200 is a single spectral statistic in the independent red-noise example](../problems/pool/pages/legacy-192b6a21f413.md) · PR #60
+- [Antarctic cross-hemisphere weights were checked in three month and grid combinations](../problems/pool/pages/legacy-19e06a14e214.md) · PR #60
+- [Wind rotor scaling in Canet et al. (2021): Table 6 overstates T-model bending stiffness by a factor of 32,356](../problems/pool/pages/legacy-4be4fbd73cf6.md) · PR #60
+- [Checks on rescaling, downscaling and validation statistics for the 2002–2018 China soil moisture dataset](../problems/pool/pages/legacy-74ab8ce7c8cf.md) · PR #60
+- [GlaUnTI validation loss, checkpoint selection and precipitation uncertainty](../problems/pool/pages/legacy-89778815aa59.md) · PR #60
+- [Time spans and sampled indices differ in solar wind permutation entropy estimates](../problems/pool/pages/legacy-98d0077434fc.md) · PR #60
+- [Reconciling the year of the 15 October entry in tornado outbreak Table S1](../problems/pool/pages/legacy-a3b23f76e499.md) · PR #60
+- [A seven-point fit for ice core I10 differs from the regression coefficients in Figure 11](../problems/pool/pages/legacy-b504d77a344b.md) · PR #60
+- [Reversing all three magnetic field components need not reverse the normal projection](../problems/pool/pages/legacy-e90406c6ee87.md) · PR #60
+- [Can the carbon budget of a near-saturated liner constrain local concentration peaks?](../problems/pool/pages/legacy-f3aadea2e60e.md) · PR #60
+- [Cloud overlap assumptions can change the sign of the annual cloud fraction contrast](../problems/pool/pages/legacy-f94ebe7d162a.md) · PR #60
+- [VISEA radiation biases and Table 3 means under different site and land-cover selections](../problems/pool/pages/legacy-fa3ccb95e01c.md) · PR #60
+- ["A “6–37% difference” in planetary temperatures holds only in degrees Celsius; in kelvins it is 0.4–30.2%"](../problems/paper-check/pages/planet-temperature-percent.md) · PR #38
+
+## Engineering archive
+
+- [Engineering contributions by UknownPerson](../archive/pages/archive-uknownperson-1.md)
+
+## Authored records
+
 - [Two circular rods with free ends can share a first torsional frequency yet have different dynamic elastic moduli. Without density, that frequency cannot uniquely determine the modulus.](../problems/pool/pages/legacy-a9bbd89dd563.md) (not verified by others)
 - [Two positive monotone curves can agree throughout the measured prestrain range and yield different chord moduli outside it. The fit alone cannot validate extrapolation for springback.](../problems/pool/pages/legacy-cb66ed848f85.md) (not verified by others)
 - [Two coal gangue concrete mixtures differ in compressive strength by just 0.1 MPa. Equation (13) predicts a modulus gap of 0.048 GPa, far below the measured 4.0 GPa.](../problems/pool/pages/legacy-19aafdc4dd24.md) (not verified by others)

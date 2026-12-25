@@ -1,0 +1,29 @@
+_END = object()
+
+
+def _require(ok, message):
+    if not ok:
+        raise ValueError(message)
+    _require(len(rows) == 5, f"expected 5 binary report rows, got {len(rows)}")
+    _require(all(s.denominator == 1 for s in supports), "expected integral support counts")
+    _require(1 <= a <= 20 and 1 <= b <= 20 and totals == [a + b] * 3, "inconsistent supports")
+    _require(len(bounds) == 13, f"expected 13 score entries, got {len(bounds)}")
+        _require(isinstance(source, tuple) and len(source) == 2 and all(type(v) is int for v in source)
+                 and source in valid, f"invalid or inconsistent source {source!r}")
+    from sklearn.metrics import classification_report
+
+                value = next(scores, _END)
+                _require(value is not _END, "too few replacement scores")
+                _require(isinstance(value, str) and value and not any(c.isspace() for c in value), "invalid score")
+                _require(start >= 0 and line[start:m.start()].strip() == ""
+                         and (start == 0 or line[start - 1].isspace()), "replacement score overflows column")
+    _require(next(scores, _END) is _END, "unused replacement scores")
+    import sklearn
+
+            a_tok, b_tok = changed.split(), samples[4].split()
+            _require(len(a_tok) == len(b_tok) and sum(x != y for x, y in zip(a_tok, b_tok)) == 1,
+                     "expected single-token corruption")
+            _require(known[changed]["count"] == 0, "corrupted report remained consistent")
+    _require(len(data) == sum(kinds.values()) >= 100, "unexpected generated report count")
+        _require((result.count, result.min_errors, result.max_errors) == (row["count"], row["min"], row["max"]),
+                 "reconstruction mismatch")

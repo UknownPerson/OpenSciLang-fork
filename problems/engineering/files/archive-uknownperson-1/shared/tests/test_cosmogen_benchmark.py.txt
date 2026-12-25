@@ -1,0 +1,8 @@
+    def test_density_overflow_equality_and_neighbors(self) -> None:
+        # D^(2(1-a)) at D=1/2 and a=513 is 2^1024, outside binary64.
+        below = math.nextafter(513., 0.)
+        self.assertEqual(cb.rho_norm(12, below, 0.5), math.exp2(2 * (below - 1)))
+        for a in (513., math.nextafter(513., math.inf)):
+            with self.assertRaises(OverflowError):
+                cb.rho_norm(12, a, 0.5)
+

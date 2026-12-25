@@ -137,3 +137,4 @@
 - [The combined method's result of 2,148 was reproduced; without duplicate inscriptions, accuracy falls from 88.2% to 83.3%](../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.md) (Verification: results agree; not verified by others)
 - ["“13.08% of all cancer deaths” originally meant the share of breast cancer patients who died"](../problems/paper-check/pages/breast-cancer-deaths-1308.md) (not verified by others)
 - [Reproducing the original OpenSciLang software](../problems/engineering/README.md) (in progress); follow-up research by others: [Engineering contributions by Silhouette-my](../problems/engineering/pages/archive-silhouette-my-1.md), [Engineering contributions by zx070326-hash](../problems/engineering/pages/archive-zx070326-hash-1.md)
+- [Engineering contributions by UknownPerson](../problems/engineering/pages/archive-uknownperson-1.md) (not verified by others)

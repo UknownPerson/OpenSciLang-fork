@@ -27,7 +27,7 @@ def code_lines(text):
     while i < len(lines):
         m = FENCE.match(lines[i])
         stop = m and next((j for j in range(i + 1, len(lines))
-                           if re.fullmatch(rf"[\s>]*{re.escape(m[2][0])}{{{len(m[2])},}}\s*", lines[j])), None)
+                           if re.fullmatch(rf"[\s>]*{re.escape(m[2][0])}{{{len(m[2])},}}[ \t]*", lines[j])), None)
         if stop:
             out += [(x, True) for x in lines[i:stop + 1]]
             i = stop + 1

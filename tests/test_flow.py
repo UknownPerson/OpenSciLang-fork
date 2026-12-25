@@ -270,6 +270,17 @@ class Flow(unittest.TestCase):
         text = build.clean(f"询问 @ann <b>\n{code}\n使用 `a < b` 和 @bob")
         self.assertEqual(text, f"询问 ＠ann &lt;b>\n{code}\n使用 `a < b` 和 ＠bob")
         self.assertEqual(build.clean("- ```\n  <b>"), "- ```\n  &lt;b>\n  ```")
+        # 代码块或行内代码的边界不能确定时，类似 HTML 标签的内容需要转义
+        for t in ("- ```\n<!--\n```", "> ```\n<!--\n```", "    ```\n<!--\n```", "```\n    ```\n```\n<!--\n```", "```\nx\n```\u3000\n```\n<!--\n```",
+                  "一 `\n二 ` <!-- `三` -->", "a | b\n--|--\n`c | <!-- `", "```\rx\r```\r<!--", "```a |```<!--> ```"):
+            self.assertNotIn("<!--", build.clean(t), t)
+
+    def test_unclear_code_in_page(self):
+        """一节中的写法不能确定时，整条记录的代码都需要转义。"""
+        x = claim(2, by="bob", extra="\n- ```\n<!--\n```", proof=GOOD + "\n```\n<!--\n```")
+        build.build()
+        page = (ROOT / f"problems/oracle-bones/pages/{x}.md").read_text(encoding="utf-8").split("<details>")[0]
+        self.assertEqual(page.count("<!--"), 1)  # 页首的说明
 
 
 FORM = {"相关记录编号": "way", "提交类型": "后续研究的结果", "结论": "[7b9lf] 的用法统计", "研究过程": "统计了全部用例", "依据": GOOD, "不确定之处": "_No response_", "待解决": "_No response_", "使用的 AI": "_No response_"}

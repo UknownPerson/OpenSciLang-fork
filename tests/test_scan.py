@@ -1,5 +1,5 @@
 """测试自动检查的调度：检查哪些 PR，以及如何标记结果。不访问网络。"""
-import os, subprocess, sys, tempfile, unittest
+import os, re, subprocess, sys, tempfile, unittest
 from pathlib import Path
 from unittest import mock
 
@@ -56,6 +56,8 @@ class Scan(unittest.TestCase):
         self.assertNotIn("pull_request_target", code)
         self.assertNotIn("head.sha", code)
         self.assertIn("ref: main", code)
+        name = re.search("^name: (.+)$", (ROOT / ".github/workflows/arrive.yml").read_text(encoding="utf-8"), re.M)[1]
+        self.assertIn(f"workflows: [{name}]", code)
 
 
 if __name__ == "__main__":

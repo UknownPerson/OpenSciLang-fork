@@ -32,7 +32,7 @@ check: evidence.py
 
 ## 判断标准
 
-程序核对引用的片号和原文是否存在。关于用法的结论由其他参与者验证。一个字最终如何释读，需要由甲骨文学者判断，本课题的结果不构成释读结论。方法和局限见[研究方法](../METHODS.md)。
+程序核对引用的片号和原文是否存在。关于用法的结论由其他参与者验证。一个字最终如何释读，需要由甲骨文学者判断，本课题的结果不构成释读结论。方法和局限见[研究方法](../METHODS.zh.md)。
 
 ## 待解决
 
@@ -57,7 +57,7 @@ check: evidence.py
 
 ## 资料来源
 
-资料来自 [OBIMD](https://huggingface.co/datasets/KLOBIP/OBIMD)，作者为 Bang Li、Donghao Luo、Yujie Liang 等（[论文](https://arxiv.org/abs/2407.03900)），许可为 CC BY 4.0。使用的内容、改动和注意事项见[资料说明](../SOURCE.md)。
+资料来自 [OBIMD](https://huggingface.co/datasets/KLOBIP/OBIMD)，作者为 Bang Li、Donghao Luo、Yujie Liang 等（[论文](https://arxiv.org/abs/2407.03900)），许可为 CC BY 4.0。使用的内容、改动和注意事项见[资料说明](../SOURCE.zh.md)。
 
 ## 研究要求
 

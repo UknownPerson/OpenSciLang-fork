@@ -1,0 +1,15 @@
+# PR 有新的推送时运行，结束后由 handin.yml 检查。此工作流没有任何权限，也不使用 PR 中的代码。
+name: Pull request received
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, ready_for_review]
+
+permissions: {}
+
+jobs:
+  arrive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: echo "The submission check will start shortly."

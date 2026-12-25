@@ -48,6 +48,10 @@ print((100000-99025)*(n+p)//100000, (100000-99015)*(n+p)//100000)
 
 结论限于图示计数、式（12）及最终舍入。没有重训模型或取得逐条预测，无法判断正文是否另用阈值、分组平均或中间舍入，也未验证损失值和真实观测表现。
 
+## Cited by
+
+- [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](transit-tss-two-groups.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

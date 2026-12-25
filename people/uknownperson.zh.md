@@ -226,3 +226,4 @@
 - [拉达克冰川表内三种计数不同，归档清单另有 2251 条](../problems/pool/pages/cross-2-ladakh-totals.zh.md)（验证：结果一致；未经他人验证）
 - [平均标定系数乘平均静态参考计数率约为每分钟 450 次](../problems/pool/pages/cross-2-rover-rate.zh.md)（验证：结果一致；未经他人验证）
 - [Bivachny 冰川下游 13 千米增冰 0.72 立方千米，原文可核](../problems/pool/pages/cross-4-bivachny.zh.md)（验证：结果一致；未经他人验证）
+- [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../problems/paper-check/pages/transit-tss-two-groups.zh.md)（未经他人验证）

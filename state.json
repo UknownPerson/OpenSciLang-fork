@@ -3716,7 +3716,7 @@
    "figure9.json",
    "original.md"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/paper-check/entries/transit-figure-9.md"
  },
  {
@@ -14696,5 +14696,30 @@
   "files": [],
   "leaning": 0,
   "path": "problems/pool/entries/cross-4-bivachny.md"
+ },
+ {
+  "id": "transit-tss-two-groups",
+  "problem": "paper-check",
+  "title": "凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "GPT-6",
+  "decided": "ai",
+  "at": "20261225-132919",
+  "up": "transit-figure-9",
+  "uses": [
+   "transit-figure-9",
+   "verify-0-transit-tss"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "bounds.py",
+   "claim.json"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/transit-tss-two-groups.md"
  }
 ]

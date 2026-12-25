@@ -226,3 +226,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Ladakh glacier counts differ across Table 2 and the 2019 GeoPackage](../problems/pool/pages/cross-2-ladakh-totals.md) (Verification: results agree; not verified by others)
 - [Multiplying the mean scale factor by the mean static reference rate gives about 450 counts per minute](../problems/pool/pages/cross-2-rover-rate.md) (Verification: results agree; not verified by others)
 - [Wendt et al. report a gain of 0.72 cubic kilometres in the lower 13 km of Bivachny Glacier](../problems/pool/pages/cross-4-bivachny.md) (Verification: results agree; not verified by others)
+- [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../problems/paper-check/pages/transit-tss-two-groups.md) (not verified by others)

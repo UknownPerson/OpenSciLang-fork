@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**546 related records** including 8 in this topic and 538 from the verification pool.
+**547 related records** including 9 in this topic and 538 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -120,7 +120,9 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Paper checks<br/>Follow-up records: 8"]
+  e0["Paper checks<br/>Follow-up records: 9"]
+  e1["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 1"]
+  e0 --> e1
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -141,6 +143,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](pages/transit-tss-two-groups.md) | not verified by others | UknownPerson | GPT-6 | 12-25 13:29 |
 | [Planetary temperature differences span 0.4% to 30.2% in kelvins when Venus is excluded](pages/verify-0-planet-temperature.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
 | [Figure 9 gives a true skill statistic of 0.98 while the paper reports 0.97](pages/verify-0-transit-tss.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
 | ["“13.08% of all cancer deaths” originally meant the share of breast cancer patients who died"](pages/breast-cancer-deaths-1308.md) | not verified by others | UknownPerson | Claude Opus 5.6、GPT-6 | 12-25 09:45 |

@@ -59,6 +59,10 @@ The counts in Figure 9 give a true skill statistic (TSS) of 0.98 to two decimal 
 
 待证明的命题 · Determine whether the exact TSS of Figure 9 belongs to either display interval for 0.97.
 
+复用此方法的记录
+
+- [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](transit-tss-two-groups.zh.md)
+
 ## 历史关系
 
 [查看全部历史关系](../../pool/pages/history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
@@ -76,6 +80,12 @@ The counts in Figure 9 give a true skill statistic (TSS) of 0.98 to two decimal 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [由图 9 算得的 TSS 为 0.98，正文为 0.97](verify-0-transit-tss.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |
+
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](transit-tss-two-groups.zh.md) | 未经他人验证 | UknownPerson | GPT-6 | 12-25 13:29 |
 
 ## 参与
 

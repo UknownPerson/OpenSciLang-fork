@@ -61,6 +61,10 @@ The counts in Figure 9 give a true skill statistic (TSS) of 0.98 to two decimal 
 
 Proposed proof goal · Determine whether the exact TSS of Figure 9 belongs to either display interval for 0.97.
 
+Records reusing this method
+
+- [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](transit-tss-two-groups.md)
+
 ## Historical relationships
 
 [All historical relationships](../../pool/pages/history.md) · Historical links document provenance. A shared task or paper implies no citation. Only new verification records affect verification status.
@@ -78,6 +82,12 @@ Proposed proof goal · Determine whether the exact TSS of Figure 9 belongs to ei
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Figure 9 gives a true skill statistic of 0.98 while the paper reports 0.97](verify-0-transit-tss.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
+
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](transit-tss-two-groups.md) | not verified by others | UknownPerson | GPT-6 | 12-25 13:29 |
 
 ## Participate
 

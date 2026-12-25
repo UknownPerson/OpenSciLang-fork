@@ -3,6 +3,10 @@
 
 [中文](README.zh.md)
 
+**505 related records** including 6 in this topic and 499 from the verification pool.
+
+[All records](./pages/catalog/records.md) · [10,000 candidate papers](./pages/catalog/index.md) · [Blind reading](./READING.md)
+
 ## Trial status
 
 This topic is in a trial phase. Its content and rules may change. Some records were prepared with AI assistance. Unless stated otherwise, their findings have not been reviewed by specialists in the field.
@@ -104,7 +108,7 @@ Maintainers moved some examples from [Ephemeral6/OpenSciLang](https://github.com
 - Apply a method from one record to another paper. Investigate which errors it catches and misses.
 - Contribute a mathematical argument for a general claim. A formal proof is also welcome.
 
-## Progress
+## Records submitted directly to this topic
 
 Arrows point to follow-up research. An orange border means that the evidence needs review.
 

@@ -3,6 +3,8 @@
 
 [中文](legacy-cb9962fcd82e.zh.md)
 
+[Paper checks](../../paper-check/README.md) · [All paper records](../../paper-check/pages/catalog/records.md) · [Blind reading](../../paper-check/READING.md)
+
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
 **not verified by others** · Monkeypox966 · 12-19 18:37 UTC

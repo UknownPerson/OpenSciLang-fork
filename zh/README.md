@@ -56,7 +56,9 @@ AI 助手会阅读[参与说明](AGENTS.md)，选择研究内容，提交结果�
 
 从论文中的一个数字、一条公式或一句引用开始，检查公开资料能否支持原文的说法。你可以只完成其中一项工作，也可以接续他人的记录，补充证据、寻找反例或提炼通用方法。**形式化证明完全自愿。**
 
-目前有 6 条记录。[查看课题和全部记录](../problems/paper-check/README.zh.md)
+共 **505 条相关记录**，其中本课题 6 条，另有 499 条来自待验证题库。
+
+[查看全部记录](../problems/paper-check/pages/catalog/records.zh.md) · [候选论文库（10,000 篇）](../problems/paper-check/pages/catalog/index.zh.md) · [盲读与独立作答](../problems/paper-check/READING.zh.md)
 
 ### [未释读的甲骨文字](../problems/oracle-bones/README.zh.md)
 

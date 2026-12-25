@@ -3,6 +3,8 @@
 
 [中文](legacy-9b753b96c7b6.zh.md)
 
+[Paper checks](../../paper-check/README.md) · [All paper records](../../paper-check/pages/catalog/records.md) · [Blind reading](../../paper-check/READING.md)
+
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
 **not verified by others** · Feynman724 · 12-24 17:36 UTC

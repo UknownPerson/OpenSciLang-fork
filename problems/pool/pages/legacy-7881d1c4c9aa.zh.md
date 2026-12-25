@@ -3,6 +3,8 @@
 
 [English](legacy-7881d1c4c9aa.md)
 
+[论文复核](../../paper-check/README.zh.md) · [全部论文记录](../../paper-check/pages/catalog/records.zh.md) · [盲读说明](../../paper-check/READING.zh.md)
+
 所属：[待验证题库](../README.zh.md) → [数学物理](pool-math.zh.md)
 
 **未经他人验证** · UknownPerson · 12-20 03:10 UTC

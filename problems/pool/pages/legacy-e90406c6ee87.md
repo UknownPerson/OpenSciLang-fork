@@ -3,6 +3,8 @@
 
 [中文](legacy-e90406c6ee87.zh.md)
 
+[Paper checks](../../paper-check/README.md) · [All paper records](../../paper-check/pages/catalog/records.md) · [Blind reading](../../paper-check/READING.md)
+
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
 **not verified by others** · Feynman724 · 12-25 03:41 UTC

@@ -3,6 +3,8 @@
 
 [English](legacy-e3c8b6d8c140.md)
 
+[论文复核](../../paper-check/README.zh.md) · [全部论文记录](../../paper-check/pages/catalog/records.zh.md) · [盲读说明](../../paper-check/READING.zh.md)
+
 所属：[待验证题库](../README.zh.md) → [流体力学](pool-fluids.zh.md)
 
 **未经他人验证** · Ephemeral6 · 12-19 09:02 UTC

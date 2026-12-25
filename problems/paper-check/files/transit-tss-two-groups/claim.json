@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "statement": "保持图 9 的四格总计数，把 30 万条曲线分成等大的两组。使两组 TSS 的算术平均值四舍五入到 0.97 时，含凌星样本较少的那组最多有 58795 条凌星曲线。按合并计数计算则得到 0.98。",
+  "source": {
+    "url": "https://www.mdpi.com/2075-1680/12/4/348",
+    "version": "Axioms 12(4), 348 (2023), publisher HTML",
+    "locator": "Section 3, Figure 9, the accuracy below the figure and Equation (12) with the following paragraph"
+  },
+  "assumptions": [
+    "行是真实类别，列是预测类别，有凌星为正。四格依 TN、FP、FN、TP 排列，单位为条。",
+    "两个组各有 150000 条，两组均含正负类，每条只计一次，真实标签和预测均保持不变。",
+    "先算各组无量纲 TSS，等权平均后才四舍五入到两位，0.97 对应 [0.965, 0.975)。"
+  ],
+  "falsifier": "若给出的 58795 例未能满足合计及显示条件，或找到较少一组有至少 58796 条正例且平均值仍显示 0.97 的合法分组，结论即被推翻。",
+  "limitations": [
+    "原论文给出合计数。所有拆分都是合成对照，未取得实际分组或评分程序。",
+    "复用方法逐表重算 TSS。配套脚本另查逐格合计、组均值和界限，未做形式化证明。"
+  ],
+  "method": {
+    "ref": "transit-figure-9",
+    "sha256": "f8b8ae05d1385b49d4c7038fa01e5a40b447be9b9bc92df17e42dec3cb5e0795"
+  },
+  "cases": [
+    {"name": "pooled", "kind": "example", "inputs": {"tn": 149310, "fp": 463, "fn": 2475, "tp": 147752}, "expected": "2005427745/2045449861"},
+    {"name": "near-097-a", "kind": "example", "inputs": {"tn": 101000, "fp": 0, "fn": 2475, "tp": 46525}, "expected": "1861/1960"},
+    {"name": "near-097-b", "kind": "example", "inputs": {"tn": 48310, "fp": 463, "fn": 0, "tp": 101227}, "expected": "48310/48773"},
+    {"name": "last-hit-a", "kind": "positive", "inputs": {"tn": 91205, "fp": 0, "fn": 2475, "tp": 56320}, "expected": "1024/1069"},
+    {"name": "last-hit-b", "kind": "positive", "inputs": {"tn": 58105, "fp": 463, "fn": 0, "tp": 91432}, "expected": "58105/58568"},
+    {"name": "first-miss-a", "kind": "negative", "inputs": {"tn": 91204, "fp": 0, "fn": 2475, "tp": 56321}, "expected": "56321/58796"},
+    {"name": "first-miss-b", "kind": "negative", "inputs": {"tn": 58106, "fp": 463, "fn": 0, "tp": 91431}, "expected": "58106/58569"},
+    {"name": "swap-errors-a", "kind": "negative", "inputs": {"tn": 90742, "fp": 463, "fn": 0, "tp": 58795}, "expected": "90742/91205"},
+    {"name": "swap-errors-b", "kind": "negative", "inputs": {"tn": 58568, "fp": 0, "fn": 2475, "tp": 88957}, "expected": "8087/8312"},
+    {"name": "missing-positive-class", "kind": "invalid", "inputs": {"tn": 149537, "fp": 463, "fn": 0, "tp": 0}},
+    {"name": "missing-negative-class", "kind": "invalid", "inputs": {"tn": 0, "fp": 0, "fn": 2475, "tp": 147525}}
+  ],
+  "mutations": [
+    {"name": "use-accuracy", "expression": "(tp + tn) / (tp + tn + fp + fn)"},
+    {"name": "transpose-matrix", "expression": "tp / (tp + fp) - fn / (tn + fn)"}
+  ]
+}

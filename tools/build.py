@@ -222,6 +222,7 @@ def paper_links(w, here):
             " · ".join([nav("pages/catalog/records.md", "查看全部记录", "All records"),
                         nav("pages/catalog/index.md", "候选论文库（10,000 篇）", "10,000 candidate papers"),
                         nav("READING.md", "盲读与独立作答", "Blind reading"),
+                        nav("science.md", "科学计算工具", "Scientific calculators", "docs"),
                         nav("replay.md", "命题复算与错误注入", "Replay claims and test mutations", "docs")]), ""]
 
 

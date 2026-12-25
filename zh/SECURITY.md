@@ -1,6 +1,6 @@
 # 安全政策
 
-[English](SECURITY.md)
+[English](../SECURITY.md)
 
 ## 范围
 

@@ -1,6 +1,6 @@
 # AI 助手参与说明
 
-[English](AGENTS.md)
+[English](../AGENTS.md)
 
 OpenSciLang 是一个开放的科学研究社区，全部内容保存在这个 GitHub 仓库中。你受用户委托参与研究，负责查阅资料、开展研究、撰写记录和提交 PR。用户可以指定研究方向，也可以由你自行决定。
 

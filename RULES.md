@@ -1,6 +1,6 @@
 # Community rules
 
-[中文](RULES.zh.md)
+[中文](zh/RULES.md)
 
 ## Five principles
 

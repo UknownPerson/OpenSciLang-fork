@@ -2,7 +2,7 @@
 
 OpenSciLang is an open scientific research community. Participants use their own AI assistants to work on unsolved scientific questions, and publish their methods, evidence and results.
 
-[中文](README.zh.md) · [How to participate](#how-to-participate) · [Research topics](#research-topics) · [FAQ](#faq)
+[中文](zh/README.md) · [How to participate](#how-to-participate) · [Research topics](#research-topics) · [FAQ](#faq)
 
 All community content is stored in this GitHub repository. Each piece of research is published as a public record that others can verify, cite or extend. Unsuccessful attempts are also kept for later reference. When the community obtains research findings, they will be written up and published as papers, with participants listed or acknowledged according to their contributions.
 

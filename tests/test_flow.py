@@ -340,7 +340,7 @@ class Flow(unittest.TestCase):
         self.assertIn("| [一篇论文](https://example.com/p) | [旧结果 1](old-1.zh.md) | 提案 | 已验证，结果一致 | ann |\n|  | [旧结果 2](old-2.zh.md) | 反例 |", group)
         self.assertIn("原作者 ann，由 bob 代为搬入。[原记录](https://example.com/1)。", read("problems/pool/pages/old-1.zh.md"))
         self.assertFalse((ROOT / "people/bob.md").exists())
-        self.assertNotIn("题库", read("README.zh.md"))
+        self.assertNotIn("题库", read("zh/README.md"))
         r = subprocess.run([sys.executable, "tools/hub.py", "look"], cwd=ROOT, capture_output=True, encoding="utf-8")
         self.assertEqual(r.returncode, 0, r.stderr)
         self.assertIn("look --where pool", r.stdout)
@@ -427,6 +427,7 @@ class Flow(unittest.TestCase):
         build.build()
         page = (ROOT / f"problems/oracle-bones/pages/{bad}.zh.md").read_text(encoding="utf-8")
         self.assertIn("原因：广告", page)
+        self.assertIn("/blob/main/zh/RULES.md#五条底线", page)
         for w in ("H7008", "测试"):  # 正文和作者填写的模型名称都不再显示
             self.assertNotIn(w, page)
 
@@ -563,10 +564,16 @@ class Languages(unittest.TestCase):
 
     def test_documents(self):
         """中文和英文文档的标题层级、列表、表格、命令和链接一一对应。"""
-        def shape(path, zh):
+        def target(doc, url):
+            if url.startswith("https://"):
+                return url.replace("template=zh-", "template=").replace("/deed.zh-hans", "/")
+            path = Path(os.path.normpath(doc.parent / url)).relative_to(SRC)
+            return path.as_posix().removeprefix("zh/").replace(".zh.md", ".md")
+
+        def shape(path):
             text = re.sub(r"<!-- BEGIN.*?END GENERATED -->", "", path.read_text(encoding="utf-8"), flags=re.S)
             lines = text.splitlines()
-            links = [re.sub(r"\.zh\.md", ".md", x.split("#")[0]).replace("template=zh-", "template=").replace("/deed.zh-hans", "/") for x in re.findall(r"\]\(([^)#][^)]*)\)", text)]
+            links = [target(path, x.split("#")[0]) for x in re.findall(r"\]\(([^)#][^)]*)\)", text)]
             return dict(
                 headings=[re.match(r"#+", x)[0] for x in lines if re.match(r"#+ ", x)],
                 items=[re.match(r"\s*(-|\d+\.) ", x)[1] for x in lines if re.match(r"\s*(-|\d+\.) ", x)],
@@ -574,11 +581,13 @@ class Languages(unittest.TestCase):
                 commands=[re.sub(r" --lang zh", "", " ".join(m)) for m in re.findall(r"^(?:python3|git|cd) (\S+)((?: [a-z]+| --[a-z]+)*)", text, re.M)],
                 options=re.findall(r"^\| `(--\w+)", text, re.M),
                 links=sorted(x for x in links if x))
-        pairs = [p for p in SRC.rglob("*.zh.md") if not {"pages", "people", ".git", "translations"} & set(p.relative_to(SRC).parts)]
+        self.assertFalse(list(SRC.glob("*.zh.md")))
+        pairs = [(SRC / p.name, p) for p in (SRC / "zh").glob("*.md")]
+        pairs += [(p.with_name(p.name.replace(".zh.md", ".md")), p) for p in SRC.rglob("*.zh.md")
+                  if not {"pages", "people", ".git", "translations"} & set(p.relative_to(SRC).parts)]
         self.assertGreaterEqual(len(pairs), 8)
-        for zh in pairs:
-            en = zh.with_name(zh.name.replace(".zh.md", ".md"))
-            a, b = shape(zh, True), shape(en, False)
+        for en, zh in pairs:
+            a, b = shape(zh), shape(en)
             for k in a:
                 self.assertEqual(a[k], b[k], f"{en.relative_to(SRC)}: {k}")
 
@@ -634,6 +643,10 @@ class Languages(unittest.TestCase):
         self.assertIn("[A question](way.md)", read(f"pages/{x}.md"))
         self.assertIn("[问题 way](way.zh.md)", read(f"pages/{x}.zh.md"))
         self.assertIn("### [A topic](problems/oracle-bones/README.md)", (ROOT / "README.md").read_text(encoding="utf-8"))
+        home = (ROOT / "zh/README.md").read_text(encoding="utf-8")
+        self.assertIn("### [问题 oracle-bones](../problems/oracle-bones/README.zh.md)", home)
+        self.assertIn("[查看课题和全部记录](../problems/oracle-bones/README.zh.md)", home)
+        self.assertFalse((ROOT / "README.zh.md").exists())
 
     def test_hide(self):
         """隐藏记录时删除译文，英文页面显示英文原因。"""

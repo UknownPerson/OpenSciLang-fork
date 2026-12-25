@@ -5,6 +5,7 @@
 """
 import json, os, re, shutil, sys
 import methods
+import history_links
 from urllib.parse import quote
 from credits import profile_credit, record_credit
 from lib import archived, ROOT, CONFIG, FENCE, IMAGES, LANGS, UNVERIFIED, attached, code_blocks, hidden_file, language, problems, size_text, tr, use, word, world
@@ -220,10 +221,59 @@ def paper_links(w, here):
     return [tr(f"共 **{total} 条相关记录**，其中本课题 {direct} 条，另有 {migrated} 条来自待验证题库。",
                f"**{total} related records** including {direct} in this topic and {migrated} from the verification pool."), "",
             " · ".join([nav("pages/catalog/records.md", "查看全部记录", "All records"),
+                        *([nav("pages/history.md", "历史关系", "Historical links", "problems/pool")]
+                          if "pool" in w.entries and not w.entries["pool"].hidden else []),
                         nav("pages/catalog/index.md", "候选论文库（10,000 篇）", "10,000 candidate papers"),
                         nav("READING.md", "盲读与独立作答", "Blind reading"),
                         nav("science.md", "科学计算工具", "Scientific calculators", "docs"),
                         nav("replay.md", "命题复算与错误注入", "Replay claims and test mutations", "docs")]), ""]
+
+
+def history_page(w):
+    here = local("problems/pool/pages/history.md")
+    out = [NOTE + tr("# 迁入记录的历史关系", "# Relationships in the original project"), "",
+           switch("history.md"), "", history_links.caveat(), "",
+           tr("每条记录都链接到固定版本的原稿。历史引用的方向从引用者指向被引用者。",
+              "Each record links to its source revision. Citations point from the citing record to its source."), ""]
+    counts = [tr(*labels) + " " + str(sum(e["kind"] == k for e in w.history.edges))
+              for k, labels in history_links.KINDS.items()]
+    out += [" · ".join(counts), "",
+            tr("方向按原稿、原投稿说明或测试材料中的明确提及标注。互引保留两个方向。下方两组目录只按任务编号和主文献链接归组。",
+               "Directions follow explicit references in the source files, original PR descriptions or tests. Reciprocal references keep both directions. The two directories below group by task ID and primary document URL only."), ""]
+    for edge in w.history.edges:
+        a, b = w.entries[edge["source"]], w.entries[edge["target"]]
+        extra = ""
+        if edge.get("external") and edge["external"] != edge["path"]:
+            extra = f" · [{tr('原项目依据', 'Upstream evidence')}]({edge['external']})"
+        if edge.get("ref"):
+            extra += f" · [PR #{edge['ref']}](https://github.com/Ephemeral6/OpenSciLang/pull/{edge['ref']})"
+        out += ["- " + tr(*history_links.KINDS[edge["kind"]]) + " · " + link(a, here)
+                + " → " + link(b, here) + f" · [{tr('依据', 'Evidence')}]({edge['path']}) · `{safe(edge['match'], 220)}`" + extra]
+    for kind, label in [("task", tr("同一原任务", "Same original task")),
+                        ("document", tr("同一主文献", "Same primary source"))]:
+        groups = [g for g in w.history.groups if g["kind"] == kind]
+        out += ["", f"## {label} · {len(groups)}", ""]
+        for group in groups:
+            out += ["### " + safe(group["key"], 300), ""]
+            for xid in group["ids"]:
+                x = w.entries[xid]
+                out.append(f"- {link(x, here)} · {safe(x.get('by'))} · [{tr('原稿', 'Source')}]({x.get('source')})")
+            out.append("")
+    return here, "\n".join(out)
+
+
+def history_section(w, x, here):
+    if x.id not in w.history.by_id and x.id != "pool":
+        return []
+    path = os.path.relpath(local("problems/pool/pages/history.md"), os.path.dirname(here)).replace(os.sep, "/")
+    out = [tr("## 历史关系", "## Historical relationships"), "",
+           f"[{tr('查看全部历史关系', 'All historical relationships')}]({path}) · " + history_links.caveat(), ""]
+    for label, peers, evidence in w.history.describe(x.id):
+        more = (f"[{tr('依据', 'Evidence')}]({evidence})" if evidence.startswith((URL + "/blob/main/problems/", "https://github.com/Ephemeral6/OpenSciLang/"))
+                else safe(evidence, 300))
+        out.append(f"- {label} · {more}")
+        out.extend("  - " + link(w.entries[k], here) for k in peers)
+    return out + [""]
 
 
 def entry_page(w, x, index=None, unavailable=()):
@@ -284,6 +334,8 @@ def entry_page(w, x, index=None, unavailable=()):
     if x.id in unavailable:
         out += [tr("> 命题文件或引用的方法已不可用，请核对附件及原方法版本。",
                    "> The claim or its method is unavailable. Check the attachment and the original method version."), ""]
+    if "pool" in w.entries and not w.entries["pool"].hidden:
+        out += history_section(w, x, here)
     uses = [w.entries[u] for u in x.list("uses") if u in w.entries]
     if uses:
         out += [tr("## 引用的记录", "## Cited records"), "", *[f"- {link(u, here)}" for u in uses], ""]
@@ -400,6 +452,8 @@ def build():
             if archived(x.problem) and x.id != x.problem:
                 old = local(f"problems/{x.problem}/pages/{x.id}.md")
                 out[old] = NOTE + tr("资料已归档。", "Archived package. ") + link(x, old)
+        if "pool" in w.entries and not w.entries["pool"].hidden:
+            out.update([history_page(w)])
         out.update([*people_pages(w), front(w)])
     use(before)
     if "paper-check" in w.entries and not w.entries["paper-check"].hidden:

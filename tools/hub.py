@@ -317,6 +317,14 @@ def cmd_read(a):
                 print(tr(f"\n（上级记录的背景：{w.entries[u].name()}）\n{why}", f"\n(Background of the parent record: {w.entries[u].name()})\n{why}"))
         print()
     show_item(w, x)
+    if x.id in w.history.by_id:
+        from history_links import caveat
+        print("\n" + caveat())
+        for label, peers, evidence in w.history.describe(x.id):
+            print(f"{label} · {evidence}")
+            for peer in peers:
+                print(f"  {peer}  {w.entries[peer].name()}")
+        print()
     try:
         item = methods.document(x)
         if item:

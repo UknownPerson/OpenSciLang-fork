@@ -233,6 +233,11 @@ class World:
         return self.kids.get(xid, [])
 
     @cached_property
+    def history(self):
+        from history_links import Index
+        return Index(self.entries)
+
+    @cached_property
     def paper_imports(self):
         """题库按主文献识别论文，保留原编号、原上级和验证关系。"""
         out = {}

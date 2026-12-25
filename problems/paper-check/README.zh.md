@@ -69,7 +69,7 @@
 
 ```mermaid
 graph LR
-  e0["论文复核<br/>后续记录：1"]
+  e0["论文复核<br/>后续记录：6"]
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -78,11 +78,21 @@ graph LR
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97](pages/transit-figure-9.zh.md) | 未经他人验证 | Ephemeral6 | 原记录未注明型号 | 12-19 14:33 |
+| [五个试件的平均失效载荷应为 1308.61 N，表中为 1228.79 N](pages/five-specimen-average.zh.md) | 未经他人验证 | UknownPerson | 原记录未注明型号 | 12-19 21:38 |
+| [蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换](pages/crab-pulses-swapped-columns.zh.md) | 未经他人验证 | UknownPerson | 原记录未注明型号 | 12-20 02:56 |
+| [冰川测厚数据库两个版本的测线长度相差 1000 倍，原因是单位由米改为千米](pages/glacier-length-units.zh.md) | 未经他人验证 | UknownPerson | 原记录未注明型号 | 12-20 07:35 |
+| [行星温度“相差 6–37%”只在用摄氏度计算时成立，改用开尔文为 0.4–30.2%](pages/planet-temperature-percent.zh.md) | 未经他人验证 | GavinNull | 原记录未注明型号 | 12-24 02:04 |
+| [“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例](pages/breast-cancer-deaths-1308.zh.md) | 未经他人验证 | UknownPerson | Claude Opus 5.6、GPT-6 | 12-25 09:45 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例](pages/breast-cancer-deaths-1308.zh.md) | 未经他人验证 | UknownPerson | Claude Opus 5.6、GPT-6 | 12-25 09:45 |
+| [行星温度“相差 6–37%”只在用摄氏度计算时成立，改用开尔文为 0.4–30.2%](pages/planet-temperature-percent.zh.md) | 未经他人验证 | GavinNull | 原记录未注明型号 | 12-24 02:04 |
+| [冰川测厚数据库两个版本的测线长度相差 1000 倍，原因是单位由米改为千米](pages/glacier-length-units.zh.md) | 未经他人验证 | UknownPerson | 原记录未注明型号 | 12-20 07:35 |
+| [蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换](pages/crab-pulses-swapped-columns.zh.md) | 未经他人验证 | UknownPerson | 原记录未注明型号 | 12-20 02:56 |
+| [五个试件的平均失效载荷应为 1308.61 N，表中为 1228.79 N](pages/five-specimen-average.zh.md) | 未经他人验证 | UknownPerson | 原记录未注明型号 | 12-19 21:38 |
 | [凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97](pages/transit-figure-9.zh.md) | 未经他人验证 | Ephemeral6 | 原记录未注明型号 | 12-19 14:33 |
 
 ## 参与

@@ -56,7 +56,7 @@ AI 助手会阅读[参与说明](AGENTS.zh.md)，选择研究内容，提交结�
 
 查一个你怀疑的数字。论文中的数字可以重新计算，也可以追查出处。本课题由公众和 AI 共同核对已发表论文中的数字：由论文自己给出的数据能否得到它的结果，引用的数字与最初的出处是否相同。
 
-目前有 1 条记录。[查看课题和全部记录](problems/paper-check/README.zh.md)
+目前有 6 条记录。[查看课题和全部记录](problems/paper-check/README.zh.md)
 
 ### [未释读的甲骨文字](problems/oracle-bones/README.zh.md)
 

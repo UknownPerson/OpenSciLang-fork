@@ -22,6 +22,94 @@
   "path": "problems/paper-check/entries/transit-figure-9.md"
  },
  {
+  "id": "five-specimen-average",
+  "problem": "paper-check",
+  "title": "五个试件的平均失效载荷应为 1308.61 N，表中为 1228.79 N",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "原记录未注明型号",
+  "decided": "human",
+  "at": "20261219-213810",
+  "up": "paper-check",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py",
+   "original.md"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/five-specimen-average.md"
+ },
+ {
+  "id": "crab-pulses-swapped-columns",
+  "problem": "paper-check",
+  "title": "蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "原记录未注明型号",
+  "decided": "human",
+  "at": "20261220-025605",
+  "up": "paper-check",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py",
+   "original.md"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/crab-pulses-swapped-columns.md"
+ },
+ {
+  "id": "glacier-length-units",
+  "problem": "paper-check",
+  "title": "冰川测厚数据库两个版本的测线长度相差 1000 倍，原因是单位由米改为千米",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "原记录未注明型号",
+  "decided": "human",
+  "at": "20261220-073517",
+  "up": "paper-check",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py",
+   "original.md"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/glacier-length-units.md"
+ },
+ {
+  "id": "planet-temperature-percent",
+  "problem": "paper-check",
+  "title": "行星温度“相差 6–37%”只在用摄氏度计算时成立，改用开尔文为 0.4–30.2%",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录未注明型号",
+  "decided": "human",
+  "at": "20261224-020456",
+  "up": "paper-check",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py",
+   "original.md"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/planet-temperature-percent.md"
+ },
+ {
   "id": "oracle-bones",
   "problem": "oracle-bones",
   "title": "未释读的甲骨文字",
@@ -365,5 +453,24 @@
   "files": [],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261225-064600-uknownperson-b476.md"
+ },
+ {
+  "id": "breast-cancer-deaths-1308",
+  "problem": "paper-check",
+  "title": "“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6、GPT-6",
+  "decided": "ai",
+  "at": "20261225-094500",
+  "up": "paper-check",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/breast-cancer-deaths-1308.md"
  }
 ]

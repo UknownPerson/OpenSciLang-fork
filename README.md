@@ -56,7 +56,7 @@ The first official topic has not been chosen. [Suggestions](https://github.com/a
 
 Check a number you doubt. A number in a paper can be recalculated, or traced to its source. In this topic, the public and AI check numbers in published papers together: whether a result follows from the data given in the paper itself, and whether a quoted number matches its original source.
 
-Records: 1. [View the topic and all records](problems/paper-check/README.md)
+Records: 6. [View the topic and all records](problems/paper-check/README.md)
 
 ### [Undeciphered oracle bone characters](problems/oracle-bones/README.md)
 

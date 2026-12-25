@@ -2,11 +2,12 @@
 import os, re, subprocess, sys
 from common import REPO, ROOT, api, pages
 
-NAME, MAX = "自动检查", 30
+NAME, MAX = "Submission check", 30
+NAMES = {NAME, "自动检查"}  # 以前使用的名称
 
 
 def seen(sha):
-    return any(s["context"] == NAME for s in pages(f"repos/{REPO}/commits/{sha}/statuses"))
+    return any(s["context"] in NAMES for s in pages(f"repos/{REPO}/commits/{sha}/statuses"))
 
 
 def git(*a):
@@ -21,7 +22,7 @@ def look(pr):
     # 每个 PR 在单独的进程中检查，互不影响
     env = {**os.environ, "PR": str(n), "HEAD_SHA": sha, "AUTHOR": pr["user"]["login"]}
     code = subprocess.run([sys.executable, ".github/scripts/handin.py"], cwd=ROOT, env=env, timeout=300).returncode
-    return {0: ("success", "检查通过，已合并"), 3: ("failure", "检查未通过，详见评论"), 4: ("pending", "需要维护者审核")}.get(code)
+    return {0: ("success", "Passed and merged / 检查通过，已合并"), 3: ("failure", "Failed, see comments / 检查未通过，详见评论"), 4: ("pending", "Needs maintainer review / 需要维护者审核")}.get(code)
 
 
 def main():

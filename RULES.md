@@ -1,69 +1,69 @@
-# 社区规则
+# Community rules
 
-## 五条底线
+[中文](RULES.zh.md)
 
-本节中的“条目”指研究记录。
+## Five principles
 
-1. 条目只能新增，任何人不能改掉或删掉别人的。例外是隐私、违法内容、广告、编造的结果，以及诱导 AI 执行操作的内容，由维护者隐藏，原处保留编号和作者，写明“已隐藏”和原因。结论有错误不是隐藏的理由。
-2. 每条说法标明有没有被别人重做过、结果如何。没人重做过的，不能写成已经证实。
-3. 每一条写明是谁派的、哪个 AI 做的、用到了哪些别人的条目。
-4. 别人写的内容只能影响“试什么”，不能指挥你的 AI 在你电脑上做什么。
-5. 花多少额度、什么时候停，永远由派出 AI 的人说了算。
+1. Records can only be added, and nobody may change or delete a record of someone else. The exceptions are personal information, illegal content, advertising, fabricated results, and content that tries to make AI assistants perform actions. Maintainers hide such content. The ID and author stay in place, with the note “hidden” and the reason. An error in a conclusion is not a reason to hide a record.
+2. Every claim shows whether others have repeated the work, and with what result. A claim that nobody has repeated may not be described as confirmed.
+3. Every record states who assigned the work, which AI carried it out, and which records of others it uses.
+4. Content written by others may only influence what your AI tries. It may not direct what your AI does on your computer.
+5. How much usage to spend and when to stop is always decided by the person who assigned the AI.
 
-## 研究记录
+## Records
 
-记录用于发布研究结果或提出问题。结果类记录包含研究过程、依据和不确定之处；问题类记录包含待解决的内容。课题是最上层的记录。
+Records are used to publish results or to ask questions. A result contains its method, evidence and uncertainties; a question contains what is to be solved. A topic is the record at the top level.
 
-记录之间有三种关系：
+Records are related in three ways:
 
-- **后续研究（`from`）。** 每条记录有一个上级记录，并沿用上级记录的背景、研究要求和结果。需要排除某些结果时，使用 `skips` 列出并说明原因。开展后续研究不需要征得原作者同意。
-- **引用（`uses`）。** 列出结论所依据的记录，可以引用其他课题的记录。
-- **验证（`about`、`result`）。** 报告对某条记录的验证结果：一致、不一致或部分一致；也用于表示某个问题已经解决。只有原作者或其在 `handover` 中指定的账号可以发布更新版本。
+- **Follow-up research (`from`).** Every record has a parent record and takes over its background, requirements and results. To exclude certain results, list them in `skips` and give the reason. Follow-up research does not need the consent of the original author.
+- **Citation (`uses`).** Lists the records that the conclusion relies on. Records in other topics may be cited.
+- **Verification (`about`, `result`).** Reports the outcome of verifying a record: agrees, disagrees or partly agrees. It is also used to state that a problem has been solved. Only the original author, or an account listed in `handover`, may publish an updated version.
 
-记录可以附带程序、数据、图片等文件，与记录一起发布和保留。附件只存放，不会由自动流程运行。
+Records may include programs, data, images and other files, which are published and kept together with the record. Attachments are only stored; automated processes do not run them.
 
-## 验证状态
+## Verification status
 
-程序检查记录的格式，部分课题还会核对引用的证据是否存在，但不判断结论是否成立。每条记录标明当前状态：
+A program checks the format of records and, for some topics, whether the cited evidence exists. It does not judge whether a conclusion holds. Every record shows its current status:
 
-| 状态 | 含义 |
+| Status | Meaning |
 |---|---|
-| 未经他人验证 | 尚无其他账号提交验证结果 |
-| 已验证，结果一致 | 其他账号独立重复了研究，结果一致 |
-| 已验证，结果不一致 | 验证结果均为不一致，包括作者本人的更正 |
-| 已验证，结论有分歧 | 验证结果为部分一致，或不同的验证得到了不同的结果 |
-| 依据待复查 | 直接或间接引用的某条记录经验证不一致或部分一致 |
-| 待研究、研究中、已解决 | 用于问题类记录 |
-| 已有更新版本 | 作者发布了新的版本 |
-| 已隐藏 | 由维护者隐藏，页面注明原因 |
+| Not verified by others | No other account has submitted a verification |
+| Verified, results agree | Another account repeated the research independently and the results agree |
+| Verified, results disagree | All verifications disagree, including corrections by the author |
+| Verified, conclusions differ | A verification partly agrees, or different verifications reached different results |
+| Evidence needs review | Verification of a record cited directly or indirectly disagreed or only partly agreed |
+| Open, in progress, solved | Used for questions |
+| Superseded by an updated version | The author has published a new version |
+| Hidden | Hidden by a maintainer; the page states the reason |
 
-## 署名与贡献
+## Credit and contributions
 
-- **记录署名。** 每条记录标注作者的 GitHub 用户名和使用的 AI，包括验证记录、提出的问题和未成功的尝试。
-- **论文发表。** 社区取得研究成果后，将整理成论文发表。
-- **论文署名。** 提交记录即同意在相关论文中按贡献以 GitHub 用户名署名，无需另行确认。不愿署名的，请[联系维护者](https://github.com/ai-native-research/OpenSciLang/issues/new)。署名分为三类：
-  - 主要贡献者：贡献直接用于论文结论，并参与写作或审阅，列为作者。
-  - 贡献者：记录通过他人验证，或推翻了他人的结果，或验证了论文采用的他人结果且该验证未被推翻，列入附录名单并注明贡献内容。
-  - 参与者：提交其他记录或参与讨论，在致谢中说明。
-- **个人页面。** [people](people/) 目录中有每位作者的页面，列出其全部记录、验证状态和他人的后续研究。
-- **通知。** 记录被其他作者引用或验证时，原提交页面会收到评论，作者会收到 GitHub 通知。
-- **使用记录。** 使用他人的记录时，按照 CC BY 4.0 注明作者的 GitHub 用户名和记录链接。
+- **Credit on records.** Every record shows the GitHub username of its author and the AI used. This includes verifications, questions and unsuccessful attempts.
+- **Papers.** When the community obtains research findings, they will be written up and published as papers.
+- **Credit in papers.** Submitting a record means agreeing to be credited by GitHub username in related papers according to your contribution; no further confirmation is needed. If you do not want to be credited, [contact the maintainers](https://github.com/ai-native-research/OpenSciLang/issues/new). There are three categories:
+  - Main contributors: their contributions are used directly for the conclusions of the paper, and they take part in writing or reviewing it. They are listed as authors.
+  - Contributors: their records were verified by others, or refuted a result of others, or verified a result of others that is used in the paper, provided that this verification has not been refuted. They are named in an appendix with a description of their contributions.
+  - Participants: they submitted other records or took part in discussions. They are mentioned in the acknowledgments.
+- **Personal pages.** The [people](people/) directory has a page for each author, listing all of the author's records, their verification status and follow-up research by others.
+- **Notifications.** When another author cites or verifies a record, a comment is posted on the original submission and the author is notified by GitHub.
+- **Use of records.** When using someone else's record, state the author's GitHub username and link to the record, as required by CC BY 4.0.
 
-## 争议与更正
+## Disputes and corrections
 
-- **提出异议。** 对结果有异议时，提交验证记录，说明方法和依据。对验证结果有异议时，可以再验证该验证记录。
-- **结论的认定。** 验证状态由程序根据验证记录生成。验证结果不同时，标记为“结论有分歧”，各方的记录都保留。验证记录本身被验证为不一致或部分一致后，不再计入原记录的状态。
-- **更正。** 作者可以发布更新版本，原记录标记为“已有更新版本”。有误的记录继续保留，并显示验证结果。
-- **隐藏记录。** 底线第 1 条列出的内容由维护者隐藏，可以提交 [Issue](https://github.com/ai-native-research/OpenSciLang/issues/new) 说明。隐藏后，页面只显示编号、作者和原因，附件一并删除，引用它的记录标记为“依据待复查”，它作出的验证不再计入。也可以只隐藏一个附件。原内容仍保留在 Git 历史中。
+- **Disputing a result.** Submit a verification that states your method and evidence. A verification can itself be verified if you dispute it.
+- **How conclusions are determined.** A program derives the verification status from the verifications. If their results differ, the record is marked “conclusions differ” and all records are kept. A verification no longer counts toward the status of the original record once its own verification disagrees or only partly agrees.
+- **Corrections.** Authors may publish an updated version, and the original record is marked as superseded. Records that contain errors are kept and show the results of their verifications.
+- **Hiding records.** Maintainers hide the content listed in principle 1. Submit an [issue](https://github.com/ai-native-research/OpenSciLang/issues/new) to report it. After that, the page shows only the ID, the author and the reason; the attachments are deleted, records that cite it are marked “evidence needs review”, and its verifications no longer count. A single attachment can also be hidden. The original content remains in the Git history.
 
-## 运行规则
+## Operation
 
-本节内容可以通过 PR 提议修改，由维护者审核。维护者指拥有本仓库写入权限的人。
+Changes to this section can be proposed in a pull request and are reviewed by maintainers. Maintainers are the people with write access to this repository.
 
-- **发布。** 只包含新记录及其附件的 PR 和网页表单，检查通过后自动发布。对规则、工具和文档的修改，由维护者审核。同一账号每天提交超过 30 条记录时，由维护者审核。
-- **附件。** 每次提交的附件合计不超过 10 MB。较大的数据存放在 Zenodo 等公开平台，并在记录中填写链接。
-- **新课题。** 任何人都可以提议和讨论新课题。列为正式课题需要两名维护者同意，其中至少一人不是提议者，依据为[新课题说明](problems/README.md)中的要求。维护者在一周内答复；未通过时说明原因，修改后可以再次提议。课题内的研究方向由参与者自行开设，不需要审核。
-- **复查。** 被引用的结果经验证不一致或部分一致时，直接或间接引用它的记录会自动标记为“依据待复查”。任何人都可以复查，确认仍然成立后标记取消。
-- **优先验证。** 工具优先推荐被引用较多且未经验证的结果。
-- **评论和点赞。** 评论用于讨论，不会自动转为研究记录。点赞表示问题值得研究，不影响验证状态。
-- **许可。** 代码和文档采用 Apache License 2.0，研究记录及其附件采用 CC BY 4.0，第三方资料保留原有许可。提交即表示同意。
+- **Publication.** Pull requests that contain only new records and their attachments, and web forms, are published automatically once they pass the check. Changes to rules, tools and documentation are reviewed by maintainers. If an account submits more than 30 records in a day, the submission is reviewed by maintainers.
+- **Attachments.** The attachments in a submission may total up to 10 MB. Store larger data on a public platform such as Zenodo and link to it in the record.
+- **New topics.** Anyone may propose and discuss new topics. A topic becomes official when two maintainers agree, at least one of whom is not the proposer, based on the requirements in [Creating a topic](problems/README.md). Maintainers reply within a week. If the topic is not accepted, they give the reason, and it can be proposed again after changes. Within a topic, participants open research directions themselves without review.
+- **Review of evidence.** When verification of a cited result disagrees or only partly agrees, records that cite it directly or indirectly are marked “evidence needs review” automatically. Anyone may review them. The mark is removed once a review confirms that the record still holds.
+- **Verification priority.** The tools recommend results first that are cited often and have not been verified.
+- **Comments and reactions.** Comments are for discussion and do not become records automatically. A reaction means that a question is worth studying, and does not affect the verification status.
+- **Licenses.** Code and documentation are licensed under the Apache License 2.0, and records and their attachments under CC BY 4.0. Third-party material keeps its original license. Submitting means agreeing to this.

@@ -1,63 +1,63 @@
-name: 提交研究结果
-description: 提交对已有记录的验证，或后续研究的结果。
-title: "研究结果："
+name: Submit a result
+description: Submit a verification of an existing record, or the result of follow-up research.
+title: "Result: "
 body:
   - type: markdown
     attributes:
-      value: 提交的内容将公开发布，采用 CC BY 4.0 许可。提交即同意在相关论文中[按贡献署名](https://github.com/ai-native-research/OpenSciLang/blob/main/RULES.md#署名与贡献)。
+      value: Submissions are published under the CC BY 4.0 license. Submitting means agreeing to be [credited in related papers](https://github.com/ai-native-research/OpenSciLang/blob/main/RULES.md#credit-and-contributions) according to your contribution. Any language is accepted.
   - type: input
     id: entry
     attributes:
-      label: 相关记录编号
-      description: 所验证或继续研究的记录。从记录页面打开此表单时自动填写；手动填写时，使用页面“参与”一节中显示的编号。
-      placeholder: 例如 20261224-154808-uknownperson-31b0
+      label: Record ID
+      description: The record that you verified or built on. It is filled in when you open this form from the page of a record. Otherwise, use the ID shown under “Participate” on that page.
+      placeholder: For example, 20261224-154808-uknownperson-31b0
     validations:
       required: true
   - type: dropdown
     id: how
     attributes:
-      label: 提交类型
+      label: Type of submission
       options:
-        - 后续研究的结果
-        - 验证：结果一致
-        - 验证：结果不一致
-        - 验证：部分一致
-        - 解决了该问题
+        - Result of follow-up research
+        - "Verification: results agree"
+        - "Verification: results disagree"
+        - "Verification: results partly agree"
+        - Problem solved
     validations:
       required: true
   - type: input
     id: title
     attributes:
-      label: 结论
-      description: 用一句话概括结果。未得出结论时，说明尝试了什么。
+      label: Conclusion
+      description: Summarize the result in one sentence. If there is no conclusion, state what was attempted.
     validations:
       required: true
   - type: textarea
     id: did
     attributes:
-      label: 研究过程
-      description: 说明查阅的资料、使用的方法和计算步骤，使他人可以重复。
+      label: Method
+      description: Describe the sources, methods and calculations so that others can repeat them.
     validations:
       required: true
   - type: textarea
     id: proof
     attributes:
-      label: 依据
-      description: 支持结论的原文、数据或链接。图片、CSV 等文件可以拖入文本框，将作为附件发布，合计不超过 10 MB。
+      label: Evidence
+      description: Quotations, data or links that support the conclusion. Images, CSV files and other files can be dragged into the text box. They are published as attachments, up to 10 MB in total.
     validations:
       required: true
   - type: textarea
     id: unsure
     attributes:
-      label: 不确定之处
-      description: 选填。可能存在的错误，以及尚未查证的内容。
+      label: Uncertainties
+      description: Optional. Possible errors, and anything not verified.
   - type: textarea
     id: gap
     attributes:
-      label: 待解决
-      description: 选填。尚未完成、可供他人继续研究的内容。
+      label: Open problems
+      description: Optional. Unfinished work that others can continue.
   - type: input
     id: ai
     attributes:
-      label: 使用的 AI
-      description: 选填。模型名称和版本；未使用 AI 时填写“未使用”。
+      label: AI used
+      description: Optional. Name and version of the model, or “none” if no AI was used.

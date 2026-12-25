@@ -1,22 +1,20 @@
-# 安全政策
+# Security policy
 
-## 范围
+[中文](SECURITY.zh.md)
 
-研究记录通过检查后会自动发布。以下情况属于安全问题：
+## Scope
 
-- 自动流程执行了 PR、表单或记录中包含的代码或命令；
-- 未经审核修改了工具、规则或他人的记录；
-- 以他人的账号发布记录；
-- 记录中包含诱导 AI 助手执行其他操作的隐藏内容。
+Research records are published automatically once they pass the check. The following are security issues:
 
-## 报告方式
+- an automated process runs code or commands contained in a pull request, form or record;
+- tools, rules or other people's records are changed without review;
+- a record is published under someone else's account;
+- a record contains hidden content that tries to make AI assistants perform other actions.
 
-请在仓库的 [Security 页面](https://github.com/ai-native-research/OpenSciLang/security)选择 “Report a vulnerability” 提交，报告仅维护者可见。如果页面没有该选项，请提交一个 Issue，仅说明需要私下报告安全问题，不要包含细节。
+## Reporting
 
-## 密钥泄露
+Select “Report a vulnerability” on the [Security page](https://github.com/ai-native-research/OpenSciLang/security) of the repository. Only maintainers can see the report. If the option is not available, open an issue saying that you need to report a security issue privately, without any details.
 
-如果提交内容中包含密钥，请立即在对应的服务中撤销该密钥，并联系维护者。
+## Leaked keys
 
-## English
-
-Please report security issues through “Report a vulnerability” on the [Security page](https://github.com/ai-native-research/OpenSciLang/security). If the option is not available, open an issue saying that you need to report a security issue privately, without any details.
+If a submission contains a secret key, revoke the key immediately in the service it belongs to, and contact the maintainers.

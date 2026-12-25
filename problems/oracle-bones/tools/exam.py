@@ -8,7 +8,20 @@
 每题的格式：{"given": [[整条卜辞, 位置], ...], "choices": [五组同样格式的例子]}，被隐去的字写作 ◎。随机选择的正确率约为 20%。
 """
 import json, random, subprocess, sys
+from pathlib import Path
+
+sys.path.append(str(Path(__file__).resolve().parents[3] / "tools"))
+from lib import saved, tr, use
 from usage import corpus, features, similarity, weights
+
+ENGLISH = """Test methods that identify characters by usage: one deciphered character is hidden, and the method picks the group of examples of the same character from five groups.
+
+  python3 problems/oracle-bones/tools/exam.py                  test the built-in method
+  python3 problems/oracle-bones/tools/exam.py program.py       test your own method
+
+The program reads the questions from standard input (a JSON list) and writes the answers to standard output (a JSON list of numbers from 0 to 4).
+Each question is {"given": [[inscription, position], ...], "choices": [five groups in the same format]}, with the hidden character written as ◎. Random choice scores about 20%.
+"""
 
 
 def make(rng, n=60):
@@ -42,8 +55,9 @@ if __name__ == "__main__":
     # Windows 的默认编码无法输出部分汉字
     for stream in (sys.stdout, sys.stderr):
         stream.reconfigure(encoding="utf-8")
+    use(saved())
     if len(sys.argv) > 1 and sys.argv[1].startswith("-"):
-        sys.exit(__doc__)
+        sys.exit(tr(__doc__, ENGLISH))
     seed = random.SystemRandom().randrange(10**6)
     qs, ans = make(random.Random(seed))
     if len(sys.argv) > 1:
@@ -54,4 +68,4 @@ if __name__ == "__main__":
     else:
         got = [builtin(q) for q in qs]
     right = sum(a == b for a, b in zip(got, ans))
-    print(f"60 题中答对 {right} 题（{right / 60:.0%}），随机选择约为 20%。试卷编号：{seed}")
+    print(tr(f"60 题中答对 {right} 题（{right / 60:.0%}），随机选择约为 20%。试卷编号：{seed}", f"{right} of 60 correct ({right / 60:.0%}); random choice scores about 20%. Test number: {seed}"))

@@ -324,7 +324,7 @@ def check_entry(w, x, say, human, warn, author, system):
         if x.id != x.problem:
             say(tr("from 未填写。除课题本身外，每条记录都需要指定上级记录", "from is empty; every record except the topic itself needs a parent record"))
         else:
-            human(tr("新课题需要两名维护者同意", "a new topic requires the agreement of two maintainers"))
+            human(tr("新课题需要维护者审核", "a new topic requires review by a maintainer"))
     elif up not in w.entries:
         say(tr(f"from 指定的 {up} 不存在", f"the record {up} given in from does not exist"))
     elif w.entries[up].problem != x.problem:

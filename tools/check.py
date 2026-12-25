@@ -1,9 +1,11 @@
 """提交前和提交后使用的检查程序。提交的内容只作为文字读取，不会运行。"""
-import importlib.util, re, subprocess
+import importlib.util, re, subprocess, unicodedata
 from datetime import datetime, timedelta, timezone
-from lib import CONFIG, ROOT, RESULTS, DECIDED, ENTRY_PATH, STAMPED, World, read_files
+from pathlib import PurePosixPath
+from lib import CONFIG, ROOT, RESULTS, DECIDED, ENTRY_PATH, FILE_PATH, STAMPED, World, read_files
 
 MAX_FILES, MAX_BYTES = 40, 100_000
+MAX_ATTACHED, ATTACHED_BYTES = 1000, CONFIG["files_mb"] * 1_000_000  # 每次提交的附件数量和总大小
 GENERATED = re.compile(r"state\.json|people/.+|problems/[a-z0-9-]+/README\.md|problems/[a-z0-9-]+/pages/.+")
 FIELDS = {"by", "ai", "decided", "at", "from", "uses", "skips", "about", "result", "redid", "call", "until", "handover", "check", "sign"}
 SECRETS = [
@@ -28,7 +30,8 @@ def changes(base, head=None):
         _, mode, _, _, st = meta.split(" ")
         out.append(("链接" if mode in ("120000", "160000") else st[0], path))
     if not head:
-        out += [("A", p) for p in git("ls-files", "--others", "--exclude-standard", "-z").split("\0") if p]
+        # 以 / 结尾的是目录中的另一个 Git 仓库
+        out += [("链接" if p.endswith("/") else "A", p) for p in git("ls-files", "--others", "--exclude-standard", "-z").split("\0") if p]
     return mb, out
 
 
@@ -36,6 +39,9 @@ def history(mb, head, paths, author):
     """合并后每个提交都会公开，因此逐个检查作者、删除过的文件和密钥。"""
     out, again = [], "请运行 python3 tools/hub.py submit，它会将改动合并为一个提交后重新推送"
     commits = git("rev-list", f"{mb}..{head}").split()
+    size = int(git("rev-list", "--disk-usage", "--objects", f"{mb}..{head}"))
+    if size > ATTACHED_BYTES + MAX_FILES * MAX_BYTES:
+        out.append(f"提交历史合计 {size / 1_000_000:.1f} MB，超过上限，其中可能包含已删除或修改过的文件。{again}")
     for c in commits:
         parents, *mails = git("show", "-s", "--format=%P%n%ae%n%ce", c).split("\n")[:3]
         if len(parents.split()) > 1:
@@ -57,6 +63,55 @@ def history(mb, head, paths, author):
     return list(dict.fromkeys(out))
 
 
+def bad_name(path):
+    """附件的文件名是否会妨碍他人使用仓库。返回原因，没有问题则为空。"""
+    if len(path) > 180:
+        return "路径过长，请缩短文件名"
+    for name in FILE_PATH.fullmatch(path)[3].split("/"):
+        if re.search(r'[<>:"\\|?*\x00-\x1f\x7f\ufffd]', name) or name != name.strip(" ").rstrip(".") or re.fullmatch(r"(con|prn|aux|nul|com\d|lpt\d)(\..*)?", name, re.I):
+            return f"文件名“{name}”在 Windows 上无法使用，请改名"
+        if re.fullmatch(r"__pycache__|.*\.py[co]", name, re.I):
+            return f"“{name}”是 Python 编译后的文件，内容无法查看，请删除并只提交源代码"
+        if name.startswith("."):
+            return f"“{name}”以点开头，可能被当作配置文件，请改名或删除"
+        if re.fullmatch(r"(agents|claude|gemini)(\..*)?\.md", name, re.I):
+            return f"“{name}”会被 AI 工具当作指令读取，请改名"
+    return ""
+
+
+def attachments(sizes, read, records):
+    """检查附件。sizes 为 {路径: 字节数}，read 按路径读取内容，records 为本次新增记录的路径。返回 (errors, warns)。"""
+    errors, warns, names = [], [], {}
+    for problem, xid in dict.fromkeys(FILE_PATH.fullmatch(p).groups()[:2] for p in sizes):
+        if f"problems/{problem}/entries/{xid}.md" not in records:
+            errors.append(f"problems/{problem}/files/{xid}/：附件需要与所属的记录一起提交，目录名称为该记录的编号。为已发布的记录补充文件时，请提交新记录")
+    if len(sizes) > MAX_ATTACHED:
+        return errors + [f"每次最多提交 {MAX_ATTACHED} 个附件，当前为 {len(sizes)} 个，请打包后提交"], warns
+    total = sum(sizes.values())
+    if total > ATTACHED_BYTES:
+        return errors + [f"附件合计 {total / 1_000_000:.1f} MB，上限为 {CONFIG['files_mb']} MB。较大的数据请存放在 Zenodo 等公开平台，并在记录中填写链接"], warns
+    for path in sizes:
+        why = bad_name(path)
+        if why:
+            errors.append(f"{path}：{why}")
+            continue
+        # 目录名称同样不能仅大小写不同
+        for part in [path, *map(str, PurePosixPath(path).parents)]:
+            same = names.setdefault(unicodedata.normalize("NFC", part).casefold(), part)
+            if same != part:
+                errors.append(f"{path}：{part} 与 {same} 仅大小写不同，部分系统无法同时保存，请改名")
+                break
+        try:
+            text = read(path).decode("utf-8")
+        except UnicodeDecodeError:
+            continue
+        for (pat, what), out in zip(SECRETS, (errors, warns)):  # 程序和数据中可能正常使用路径，因此只提示
+            m = re.search(pat, text)
+            if m:
+                out.append(f"{path}：包含{what}（{m[0][:4]}…），请" + ("删除" if out is errors else "确认是否可以公开"))
+    return errors, warns
+
+
 def run_check(problem, name, entry):
     """运行课题指定的检查程序，只使用主仓库中的版本。"""
     f = ROOT / "problems" / problem / "tools" / name
@@ -70,21 +125,33 @@ def run_check(problem, name, entry):
 
 def run(base, head=None, author=None, mine=False):
     """mine：提交前在本地检查，不检查中间的提交。
-    返回 errors（必须修改）、human（需要维护者审核）、warns（建议）、added（新增记录）。"""
+    返回 errors（必须修改）、human（需要维护者审核）、warns（建议）、added（新增记录）、files（附件数量）。"""
     errors, human, warns = [], [], []
     mb, diff = changes(base, head)
     if not diff:
-        return dict(errors=["没有检测到改动"], human=[], warns=[], added=[])
+        return dict(errors=["没有检测到改动"], human=[], warns=[], added=[], files=0)
+    paths = {p for _, p in diff}
+    files = [(st, p) for st, p in diff if FILE_PATH.fullmatch(p)]
+    diff = [d for d in diff if d not in files]
     if len(diff) > MAX_FILES:
-        errors.append(f"每次最多提交 {MAX_FILES} 个文件，当前为 {len(diff)} 个，请分批提交")
+        errors.append(f"每次最多提交 {MAX_FILES} 个文件（不含附件），当前为 {len(diff)} 个，请分批提交")
         diff = diff[:MAX_FILES]
-    for m in [] if mine else history(mb, head or "HEAD", {p for _, p in diff}, author):
+    for m in [] if mine else history(mb, head or "HEAD", paths, author):
         errors.append(m)
+    sizes = {}
+    for st, path in files:
+        if st == "链接":
+            errors.append(f"{path}：不支持符号链接和嵌套的 Git 仓库")
+        elif st != "A":
+            errors.append(f"{path}：已发布的附件不能修改或删除。补充或更正请提交新记录。撤销修改：git checkout {mb[:10]} -- {path}")
+        elif len(sizes) <= MAX_ATTACHED:
+            # 文件名有问题时不读取，由后续检查说明原因
+            sizes[path] = 0 if bad_name(path) else int(git("cat-file", "-s", f"{head}:{path}")) if head else (ROOT / path).stat().st_size
     new = {}
     for st, path in diff:
         back = f"撤销修改：git checkout {mb[:10]} -- {path}"
         if st == "链接":
-            errors.append(f"{path}：不支持符号链接")
+            errors.append(f"{path}：不支持符号链接和嵌套的 Git 仓库")
         elif GENERATED.fullmatch(path):
             errors.append(f"{path}：此文件由程序自动生成，请勿修改。{back}（新文件请直接删除）")
         elif ENTRY_PATH.fullmatch(path) and st != "A":
@@ -100,10 +167,18 @@ def run(base, head=None, author=None, mine=False):
                 errors.append(f"{path}：不是文本文件")
         elif re.match(r"problems/[^/]+/entries/", path):
             errors.append(f"{path}：entries 目录只能存放研究记录，文件名只能包含小写英文字母、数字和连字符。请使用 python3 tools/hub.py write 创建文件")
+        elif re.match(r"problems/[^/]+/files/", path):
+            errors.append(f"{path}：附件应存放在 problems/课题/files/记录编号/ 目录中")
         else:
             human.append(f"{path}：不是研究记录，需要维护者审核。如果并非有意修改，请撤销")
+    e, warned = attachments(sizes, lambda p: git("cat-file", "blob", f"{head}:{p}", binary=True) if head else (ROOT / p).read_bytes(), new)
+    errors += e
+    if not head:
+        for path in git("ls-files", "--others", "--ignored", "--exclude-standard", "-z", "--", "problems/*/files/*").split("\0"):
+            if path and "__pycache__" not in path:
+                errors.append(f"{path}：此文件被 Git 的忽略规则排除，不会提交。请改名或删除")
     e, h, w, added = entries(read_files(), new, author)
-    return dict(errors=errors + e, human=human + h, warns=w, added=added)
+    return dict(errors=errors + e, human=human + h, warns=warned + w, added=added, files=len(sizes))
 
 
 def entries(files, new, author, system=()):
@@ -172,7 +247,7 @@ def check_entry(w, x, say, human, warn, author, system):
         if x.id != x.problem:
             say("from 未填写。除课题本身外，每条记录都需要指定上级记录")
         else:
-            human("新课题需要维护者审核")
+            human("新课题需要两名维护者同意")
     elif up not in w.entries:
         say(f"from 指定的 {up} 不存在")
     elif w.entries[up].problem != x.problem:

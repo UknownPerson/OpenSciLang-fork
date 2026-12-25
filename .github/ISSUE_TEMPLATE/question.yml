@@ -24,6 +24,6 @@ body:
     id: detail
     attributes:
       label: 问题说明
-      description: 说明问题的背景、已有的线索，以及怎样算解决。
+      description: 说明问题的背景、已有的线索，以及怎样算解决。图片、CSV 等文件可以拖入文本框，将作为附件发布。
     validations:
       required: true

@@ -20,10 +20,16 @@
 | [Anatomy of Magnetic Anisotropy and Voltage-Controlled Magnetic Anisotropy in Metal Oxide Heterostructure from First Pri…](https://doi.org/10.3390/cryst10121118) | [表中四个磁各向异性能量值均与分项之和吻合](legacy-22b65df61e03.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Competition between Electron–Phonon and Spin–Phonon Interaction on the Band Gap and Phonon Spectrum in Magnetic Semicon…](https://doi.org/10.3390/app14051686) | [式（10）严格取 i = j 且 ω₀ &gt; 0 时，电子项分子为零](legacy-f9c8b4e1cffe.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Direct Imaging of Nanoscale Ferroelectric Domains and Polarization Reversal in Ferroelectric Capacitors](https://doi.org/10.1021/acs.nanolett.5c05032) | [相反极化区域的应变相差 0.12 个百分点](legacy-2d8bccab471a.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [High-gain lithium niobate brillouin laser with tunable phonon frequency of 1∼31 GHz](https://doi.org/10.3389/fphy.2024.1402002) | [铌酸锂环形波导的声子频率上限是 31 GHz 还是 2.6 GHz](legacy-bb1da2abc10f.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [Large Uniaxial Magnetic Anisotropy of Hexagonal Fe-Hf-Sb Alloys](https://doi.org/10.3390/cryst10060430) | [用两组晶胞体积复算 Fe-Hf-Sb 磁各向异性能量密度](legacy-b0867ae5aee7.zh.md) | 复核 | 未经他人验证 | GavinNull |
 | [Magnetic Anisotropy in Single Crystals: A Review](https://doi.org/10.3390/geosciences8080302) | [磁化率张量按迹为 3 归一化时，k′ 乘以平均磁化率绝对值的倒数](legacy-9a403026a657.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
 | [Phonon–Phonon Interactions in the Polarization Dependence of Raman Scattering](https://doi.org/10.1021/acs.jpcc.3c03850) | [在 290 K、100 cm⁻¹ 下，把拉曼位移换算为角频率时漏乘 2π，热占据数会从 1.557 变为 12.17](legacy-ec71e390ed7b.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Polarization Coupling between Ferroelectric Liquids and Ferroelectric Solids: Effects of the Fringing Field Profile](https://doi.org/10.3390/cryst14050425) | [将图 1 两个边缘场强从伏每厘米换算为伏每米，所得值约为正文的十分之一](legacy-15d8acbd7378.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Polarization Switching Kinetics in Thin Ferroelectric HZO Films](https://doi.org/10.3390/nano12234126) | [铁电翻转时间公式中电压增大对指数项的影响](legacy-b224ee15004c.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [Position Dependence of Emission Wavelength of a SiO2 Colloidal Photonic-Crystal Laser](https://doi.org/10.3390/polym12040802) | [由五处晶格常数复核晶体中的空间变化](legacy-bdbcf12dc24e.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [Prediction of Superconductivity in Clathrate Er Hydrides under High Pressure](https://doi.org/10.3390/cryst13050792) | [由修正 McMillan 方程复算 μ* 为 0.1 时的超导临界温度](legacy-03d239f44abd.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [Ultrabroadband phonon laser frequency comb](https://doi.org/10.1117/1.ap.8.2.026004) | [在经典极限下，误用普通频率代替角频率会使声子数估计值缩小到原来的 1/(2π)](legacy-7252d5ca454e.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Volume-Law Entanglement Entropy of Typical Pure Quantum States](https://doi.org/10.1103/prxquantum.3.030201) | [自由费米子环与高斯态的体积律系数能否直接比较](legacy-63ef7db8aa29.zh.md) | 复核 | 未经他人验证 | GavinNull |
 
 ## 参与
 

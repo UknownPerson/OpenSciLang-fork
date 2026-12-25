@@ -17,7 +17,13 @@
 
 | 论文 | 记录 | 类型 | 状态 | 原作者 |
 |---|---|---|---|---|
+| [A New Miniature Wind Turbine for Wind Tunnel Experiments. Part I: Design and Performance](https://doi.org/10.3390/en10070908) | [从额定点与空载点重建风机模型图 9 的黑线](legacy-aa414a0469e8.zh.md) | 复核 | 未经他人验证 | GavinNull |
+| [A Study of Eutectic Temperature of Sugar Mixture for Thermal Energy Storage](https://doi.org/10.3390/en14164852) | [用两种代入方式复算表 2 的活度系数与过量吉布斯能](legacy-dafe3d3ec2bb.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [Advances of Perovskite Solar Cells](https://doi.org/10.3390/cryst14100862) | [这篇钙钛矿特刊编者按只有两页，缺少建立效率模型所需的定量测量](legacy-23af8240fa45.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
+| [Determination of Lithium-Ion Battery Capacity for Practical Applications](https://doi.org/10.3390/batteries9090459) | [式 (15) 能否还原表 4 中常规方案的期末储能状态](legacy-ba6378bed973.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [Efficiency Ranking of Photovoltaic Microinverters and Energy Yield Estimations for Photovoltaic Balcony Power Plants](https://doi.org/10.3390/en17225551) | [表 4 各光伏配置与基准日发电量的回归方向](legacy-1bf947d3cd92.zh.md) | 提案 | 未经他人验证 | GavinNull |
+| [Ethylammonium Bromide- and Potassium-Added CH3NH3PbI3 Perovskite Solar Cells](https://doi.org/10.3390/photonics9110791) | [用名义组分复算钙钛矿表 1 的容忍因子](legacy-88d9f52b14fc.zh.md) | 复核 | 未经他人验证 | GavinNull |
+| [Geometrical Optimization and Transverse Thermoelectric Performances of Fe/Bi2Te2.7Se0.3 Artificially Tilted Multilayer …](https://doi.org/10.3390/mi13020233) | [复核 300 K 下的热电优值最优角度与组分](legacy-49fde05b6cc1.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [Organic Inorganic Hybrid Perovskite Solar Cells](https://doi.org/10.3390/cryst11101171) | [光伏对照论文四组效率中两组与假定辐照度下的复算相符](legacy-61ac00803816.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
 
 ## 参与

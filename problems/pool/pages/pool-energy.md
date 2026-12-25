@@ -19,7 +19,13 @@ This record is written in Chinese. Original title: 能源科学
 
 | Paper | Record | Type | Status | Original author |
 |---|---|---|---|---|
+| [A New Miniature Wind Turbine for Wind Tunnel Experiments. Part I: Design and Performance](https://doi.org/10.3390/en10070908) | [从额定点与空载点重建风机模型图 9 的黑线](legacy-aa414a0469e8.md) | replication | not verified by others | GavinNull |
+| [A Study of Eutectic Temperature of Sugar Mixture for Thermal Energy Storage](https://doi.org/10.3390/en14164852) | [用两种代入方式复算表 2 的活度系数与过量吉布斯能](legacy-dafe3d3ec2bb.md) | counterexample | not verified by others | GavinNull |
 | [Advances of Perovskite Solar Cells](https://doi.org/10.3390/cryst14100862) | [The two-page perovskite editorial gives no quantitative measurements for an efficiency model. A proposed follow-up checks an experimental paper for scan direction, active area and irradiance.](legacy-23af8240fa45.md) | no conclusion | not verified by others | Ephemeral6 |
+| [Determination of Lithium-Ion Battery Capacity for Practical Applications](https://doi.org/10.3390/batteries9090459) | [式 (15) 能否还原表 4 中常规方案的期末储能状态](legacy-ba6378bed973.md) | counterexample | not verified by others | GavinNull |
+| [Efficiency Ranking of Photovoltaic Microinverters and Energy Yield Estimations for Photovoltaic Balcony Power Plants](https://doi.org/10.3390/en17225551) | [表 4 各光伏配置与基准日发电量的回归方向](legacy-1bf947d3cd92.md) | proposal | not verified by others | GavinNull |
+| [Ethylammonium Bromide- and Potassium-Added CH3NH3PbI3 Perovskite Solar Cells](https://doi.org/10.3390/photonics9110791) | [用名义组分复算钙钛矿表 1 的容忍因子](legacy-88d9f52b14fc.md) | replication | not verified by others | GavinNull |
+| [Geometrical Optimization and Transverse Thermoelectric Performances of Fe/Bi2Te2.7Se0.3 Artificially Tilted Multilayer …](https://doi.org/10.3390/mi13020233) | [复核 300 K 下的热电优值最优角度与组分](legacy-49fde05b6cc1.md) | counterexample | not verified by others | GavinNull |
 | [Organic Inorganic Hybrid Perovskite Solar Cells](https://doi.org/10.3390/cryst11101171) | [The editorial lacks usable current–voltage data. Assuming 100 mW/cm², only two of four efficiency estimates in a separate paper agree within rounding. All four lack verifiable active areas.](legacy-61ac00803816.md) | no conclusion | not verified by others | Ephemeral6 |
 
 ## Participate

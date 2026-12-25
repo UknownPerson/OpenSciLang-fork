@@ -19,11 +19,17 @@ This record is written in Chinese. Original title: 流体力学
 
 | Paper | Record | Type | Status | Original author |
 |---|---|---|---|---|
+| [A Novel Approach of Unit Conversion in the Lattice Boltzmann Method](https://doi.org/10.3390/app11146386) | [热壁温度为 1549.27 K 时，方腔算例采用室温参数是否适用](legacy-8f6e425f3615.md) | counterexample | not verified by others | GavinNull |
 | [Computational Fluid Dynamics Modeling and Experiments of Two-Phase Flows](https://doi.org/10.3390/fluids9090207) | [The four-page fluids editorial contains no figures, tables or boundary balance. A separate two-layer channel model illustrates how to check pressure, momentum flux and wall shear.](legacy-f45b4b35517f.md) | no conclusion | not verified by others | Ephemeral6 |
+| [Derivation of New Staggered Compact Schemes with Application to Navier-Stokes Equations](https://doi.org/10.3390/app8071066) | [核对 11 个截断误差常数](legacy-2c2b25ee397c.md) | counterexample | not verified by others | GavinNull |
+| [Effects of Velocity and Permeability on Tracer Dispersion in Porous Media](https://doi.org/10.3390/app11104411) | [表 4 示踪剂弥散系数与渗透率、流速的回归复算](legacy-c2f83264f1dd.md) | counterexample | not verified by others | GavinNull |
+| [Numerical Simulation of Sloshing Tanks with Shallow Water Model Using Low Numerical Diffusion Schemes and Its Applicati…](https://doi.org/10.3390/w17182703) | [刚度、阻尼和质量能否还原单自由度系统参数](legacy-472b0f77a43a.md) | counterexample | not verified by others | GavinNull |
 | [Numerical Simulations of Non-Breaking, Breaking and Broken Wave Interaction with Emerged Vegetation Using Navier-Stokes…](https://doi.org/10.3390/w11122561) | [Separating vegetation drag force density from phase-averaged power reveals a reporting limit. Wave height attenuation alone cannot separate viscous losses, boundary work and numerical dissipation.](legacy-17327be20b3d.md) | proposal | not verified by others | Ephemeral6 |
+| [Nusselt Number Correlation for Vertical Tubes with Inverted Triangular Fins under Natural Convection](https://doi.org/10.3390/en10081183) | [式 (13) 对表 3 努塞尔数的预测是否都在 ±15% 内](legacy-03ef986e3e90.md) | counterexample | not verified by others | GavinNull |
 | [On the Existence of Leray-Hopf Weak Solutions to the Navier-Stokes Equations](https://doi.org/10.3390/fluids6010042) | [In a periodic shear example, the printed implicit Euler energy balance leaves a residual of −40/1681 at the first step for n = 4. Doubling the viscous coefficient restores balance.](legacy-e60bd2b40b7a.md) | proposal | not verified by others | Ephemeral6 |
 | [Spatiotemporal spectral transfers in fluid dynamics](https://doi.org/10.1103/physrevfluids.10.064602) | [In a doubly periodic flow model, the dissipation inferred from equations (6) and (25) differs from printed equation (47) by a factor of two and reverses sign for m = 1.](legacy-72a84cdb18cd.md) | proposal | not verified by others | Ephemeral6 |
 | [Stable and causal relativistic Navier-Stokes equations](https://doi.org/10.1007/jhep06%282020%29067) | [For the conformal BDNK fluid model, two large-wavenumber criteria agree on 200,000 exact rational test cases. The paper supplies no numerical scheme for evaluating discrete dissipation.](legacy-45e4f5a85c8e.md) | proposal | not verified by others | Ephemeral6 |
+| [Study of Pressure Drop in Fixed Bed Reactor Using a Computational Fluid Dynamics (CFD) Code](https://doi.org/10.3390/chemengineering2020014) | [泵功率密度公式中的压差和流量单位换算](legacy-0025174118ef.md) | counterexample | not verified by others | GavinNull |
 
 ## Participate
 

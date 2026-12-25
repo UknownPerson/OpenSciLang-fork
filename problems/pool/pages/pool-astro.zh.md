@@ -21,8 +21,14 @@
 | [Explaining JWST Counts with Galaxy Formation Models](https://doi.org/10.3847/1538-4357/ade700) | [固定光度函数并统一星等阈值后，仅由观测体积差异，红移 1 至 2 区间的每平方度星系数可达 0 至 1 区间的约 2.81 倍](legacy-4306d4331ac1.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Gravitational Lensing of Continuous Gravitational Waves](https://doi.org/10.3390/universe7120502) | [观测者系的时延和放大率绝对值之比只能确定透镜质量与（1＋红移）的乘积](legacy-23dd8e0ca17d.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Gravitational lensing by rotating wormholes](https://doi.org/10.1103/physrevd.97.024042) | [取 b₀ = 4m、a_T = ma_K 时，Teo 与 Kerr 的弱偏折截断式重合](legacy-41667c019caa.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Gravity-darkening Exponents for MESA Stellar Evolution Models](https://doi.org/10.3847/2515-5172/ae244d) | [机读表 1 能否按年龄还原恒星参数 β](legacy-6968db49bd6a.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [Mass density structuring around galaxy formation sites: impact on galaxy basic properties](https://doi.org/10.1093/mnras/stag147) | [在没有演化的合成星系样本中，只改旋转分组阈值，轴比中位数之差就从 11/25 增至 12/25](legacy-87ea9cb034be.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+| [Measuring Supermassive Black Hole Masses with H2O Megamasers: Observations, Methods, and Implications for Black Hole De…](https://doi.org/10.3390/universe11120415) | [由总光度和爱丁顿光度复算表 3 的光度比](legacy-880f4bd93f8f.zh.md) | 复核 | 未经他人验证 | GavinNull |
+| [PSR J1947−1120: A New Huntsman Millisecond Pulsar Binary](https://doi.org/10.3847/1538-4357/ada897) | [PSR J1947−1120 的光度是否都按 5.4 kpc 距离换算](legacy-c2b674968557.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [Recent Observations of Gravitational Waves by LIGO and Virgo Detectors](https://doi.org/10.3390/universe7050137) | [复核 GW190425 源参考系中的啁啾质量](legacy-f29af32afa5e.zh.md) | 复核 | 未经他人验证 | GavinNull |
+| [Search for Invisible Axion Dark Matter with the Axion Dark Matter Experiment](https://doi.org/10.1103/physrevlett.120.151301) | [轴子暗物质排除区间对两种晕模型的依赖](legacy-d02caa95deff.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [Strong Gravitational Lensing of Gravitational Waves: A Review](https://doi.org/10.3390/universe9050200) | [点质量透镜的源偏移 y = 3/2 时，综述的几何光学放大率常数项为 17/30，对读公式给出 17/15，两者相差两倍](legacy-441bb5e458f7.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+| [The Impact of Molecular Hydrogen Cooling on the Galaxy Formation Threshold](https://doi.org/10.3847/2041-8213/adbc6e) | [两种阈值与两个红移下星系占据比例曲线的比较](legacy-2c31f20ddfca.zh.md) | 复核 | 未经他人验证 | GavinNull |
 
 ## 参与
 

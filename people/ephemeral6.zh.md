@@ -3,6 +3,9 @@
 
 [English](ephemeral6.md)
 
+- [欧姆德文版的单段关系](../problems/pool/pages/legacy-fda95f8a38c8.zh.md)（未经他人验证）
+- [欧姆第 20 节的分压式与现代模型](../problems/pool/pages/legacy-39a561253512.zh.md)（未经他人验证）
+- [欧姆英译本第 416 页的单段关系](../problems/pool/pages/legacy-7ede1a428765.zh.md)（未经他人验证）
 - [拟议裂纹能量模型中，几何相似且材料阈值固定时，名义破坏应力随尺度 λ 按 λ^(−1/2) 变化](../problems/pool/pages/legacy-fd01db3d8533.zh.md)（未经他人验证）
 - [式（10）严格取 i = j 且 ω₀ &gt; 0 时，电子项分子为零](../problems/pool/pages/legacy-f9c8b4e1cffe.zh.md)（未经他人验证）
 - [无源、零初值的分数阶热方程例子在 t = 0.6 时，有限区间内热量约为 0.201389](../problems/pool/pages/legacy-fa2c55c522bc.zh.md)（未经他人验证）

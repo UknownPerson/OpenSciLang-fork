@@ -1,5 +1,68 @@
 [
  {
+  "id": "legacy-fda95f8a38c8",
+  "problem": "pool",
+  "title": "欧姆德文版的单段关系",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-082815",
+  "up": "pool-classic",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-fda95f8a38c8.md"
+ },
+ {
+  "id": "legacy-39a561253512",
+  "problem": "pool",
+  "title": "欧姆第 20 节的分压式与现代模型",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-083459",
+  "up": "pool-classic",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-39a561253512.md"
+ },
+ {
+  "id": "legacy-7ede1a428765",
+  "problem": "pool",
+  "title": "欧姆英译本第 416 页的单段关系",
+  "titles": {},
+  "by": "Ephemeral6",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261219-083459",
+  "up": "pool-classic",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-7ede1a428765.md"
+ },
+ {
   "id": "legacy-fd01db3d8533",
   "problem": "pool",
   "title": "拟议裂纹能量模型中，几何相似且材料阈值固定时，名义破坏应力随尺度 λ 按 λ^(−1/2) 变化",
@@ -2188,6 +2251,27 @@
   "path": "problems/pool/entries/legacy-c4c0f9ed1532.md"
  },
  {
+  "id": "legacy-b0867ae5aee7",
+  "problem": "pool",
+  "title": "用两组晶胞体积复算 Fe-Hf-Sb 磁各向异性能量密度",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261222-073917",
+  "up": "pool-matter",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-b0867ae5aee7.md"
+ },
+ {
   "id": "legacy-67967fb4e32c",
   "problem": "pool",
   "title": "六个计算模型中形式化约束与原始定义的对应",
@@ -2207,6 +2291,195 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/legacy-67967fb4e32c.md"
+ },
+ {
+  "id": "legacy-ba6378bed973",
+  "problem": "pool",
+  "title": "式 (15) 能否还原表 4 中常规方案的期末储能状态",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261222-074447",
+  "up": "pool-energy",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-ba6378bed973.md"
+ },
+ {
+  "id": "legacy-6968db49bd6a",
+  "problem": "pool",
+  "title": "机读表 1 能否按年龄还原恒星参数 β",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261222-074544",
+  "up": "pool-astro",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-6968db49bd6a.md"
+ },
+ {
+  "id": "legacy-2c31f20ddfca",
+  "problem": "pool",
+  "title": "两种阈值与两个红移下星系占据比例曲线的比较",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261222-074945",
+  "up": "pool-astro",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-2c31f20ddfca.md"
+ },
+ {
+  "id": "legacy-88d9f52b14fc",
+  "problem": "pool",
+  "title": "用名义组分复算钙钛矿表 1 的容忍因子",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261222-075219",
+  "up": "pool-energy",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-88d9f52b14fc.md"
+ },
+ {
+  "id": "legacy-201c741d93f3",
+  "problem": "pool",
+  "title": "四维混沌系统的李雅普诺夫指数与方程是否相容",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261222-075424",
+  "up": "pool-nonlinear",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-201c741d93f3.md"
+ },
+ {
+  "id": "legacy-12847fbf4f37",
+  "problem": "pool",
+  "title": "输入独立时由线性系数和方差复算 GAIA 模型的 Sobol 指数",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261222-081633",
+  "up": "pool-earth",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-12847fbf4f37.md"
+ },
+ {
+  "id": "legacy-b224ee15004c",
+  "problem": "pool",
+  "title": "铁电翻转时间公式中电压增大对指数项的影响",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261222-081654",
+  "up": "pool-matter",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-b224ee15004c.md"
+ },
+ {
+  "id": "legacy-d02caa95deff",
+  "problem": "pool",
+  "title": "轴子暗物质排除区间对两种晕模型的依赖",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261222-081816",
+  "up": "pool-astro",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-d02caa95deff.md"
+ },
+ {
+  "id": "legacy-63ef7db8aa29",
+  "problem": "pool",
+  "title": "自由费米子环与高斯态的体积律系数能否直接比较",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261222-082927",
+  "up": "pool-matter",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-63ef7db8aa29.md"
  },
  {
   "id": "legacy-97973bd791cd",
@@ -2314,6 +2587,132 @@
   "path": "problems/pool/entries/legacy-a3ac7fb28f0f.md"
  },
  {
+  "id": "legacy-61737a0ab294",
+  "problem": "pool",
+  "title": "单层石墨烯热机的最大功率效率是否恰等于 CA 效率",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261223-141026",
+  "up": "pool-materials",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-61737a0ab294.md"
+ },
+ {
+  "id": "legacy-8f6e425f3615",
+  "problem": "pool",
+  "title": "热壁温度为 1549.27 K 时，方腔算例采用室温参数是否适用",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261223-141542",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-8f6e425f3615.md"
+ },
+ {
+  "id": "legacy-4508aae3f680",
+  "problem": "pool",
+  "title": "由 BODC 的 62 站数据复现表 1 的全部 48 个数",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261223-141721",
+  "up": "pool-earth",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-4508aae3f680.md"
+ },
+ {
+  "id": "legacy-f29af32afa5e",
+  "problem": "pool",
+  "title": "复核 GW190425 源参考系中的啁啾质量",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261223-141731",
+  "up": "pool-astro",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-f29af32afa5e.md"
+ },
+ {
+  "id": "legacy-bb1da2abc10f",
+  "problem": "pool",
+  "title": "铌酸锂环形波导的声子频率上限是 31 GHz 还是 2.6 GHz",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261223-142517",
+  "up": "pool-matter",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-bb1da2abc10f.md"
+ },
+ {
+  "id": "legacy-880f4bd93f8f",
+  "problem": "pool",
+  "title": "由总光度和爱丁顿光度复算表 3 的光度比",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261223-143600",
+  "up": "pool-astro",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-880f4bd93f8f.md"
+ },
+ {
   "id": "legacy-cd116c321af1",
   "problem": "pool",
   "title": "临界角附近的量化与色散",
@@ -2335,6 +2734,153 @@
   "path": "problems/pool/entries/legacy-cd116c321af1.md"
  },
  {
+  "id": "legacy-725a2eb20753",
+  "problem": "pool",
+  "title": "正不动点稳定区间与吸引闭曲线的出现条件是否相容",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261223-144144",
+  "up": "pool-nonlinear",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-725a2eb20753.md"
+ },
+ {
+  "id": "legacy-dafe3d3ec2bb",
+  "problem": "pool",
+  "title": "用两种代入方式复算表 2 的活度系数与过量吉布斯能",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261223-144345",
+  "up": "pool-energy",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-dafe3d3ec2bb.md"
+ },
+ {
+  "id": "legacy-1bf947d3cd92",
+  "problem": "pool",
+  "title": "表 4 各光伏配置与基准日发电量的回归方向",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261223-144411",
+  "up": "pool-energy",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-1bf947d3cd92.md"
+ },
+ {
+  "id": "legacy-03d239f44abd",
+  "problem": "pool",
+  "title": "由修正 McMillan 方程复算 μ* 为 0.1 时的超导临界温度",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261223-145712",
+  "up": "pool-matter",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-03d239f44abd.md"
+ },
+ {
+  "id": "legacy-03ef986e3e90",
+  "problem": "pool",
+  "title": "式 (13) 对表 3 努塞尔数的预测是否都在 ±15% 内",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261223-150644",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-03ef986e3e90.md"
+ },
+ {
+  "id": "legacy-0025174118ef",
+  "problem": "pool",
+  "title": "泵功率密度公式中的压差和流量单位换算",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261223-150646",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-0025174118ef.md"
+ },
+ {
+  "id": "legacy-b9d569020b69",
+  "problem": "pool",
+  "title": "震级不超过 6.5 时，两类场地位移差是否都在 15% 至 30% 之间",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261223-150728",
+  "up": "pool-earth",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-b9d569020b69.md"
+ },
+ {
   "id": "legacy-b23435ea19d8",
   "problem": "pool",
   "title": "阻力、滚动与径向重力对落体模型的影响",
@@ -2354,6 +2900,342 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/legacy-b23435ea19d8.md"
+ },
+ {
+  "id": "legacy-e2b47aa0f6fc",
+  "problem": "pool",
+  "title": "表 6 中晴空长波辐射差异趋势占比的复算",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261223-152422",
+  "up": "pool-earth",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-e2b47aa0f6fc.md"
+ },
+ {
+  "id": "legacy-7daa7fbe2201",
+  "problem": "pool",
+  "title": "用纵向势与横向方程复核表 V 至 VII",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261223-153026",
+  "up": "pool-math",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-7daa7fbe2201.md"
+ },
+ {
+  "id": "legacy-2c2b25ee397c",
+  "problem": "pool",
+  "title": "核对 11 个截断误差常数",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261223-153845",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-2c2b25ee397c.md"
+ },
+ {
+  "id": "legacy-d6cc05efe486",
+  "problem": "pool",
+  "title": "Maxwell–Bloch 方程的 26 项奇次谐波近似解及其周期性",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261223-154254",
+  "up": "pool-math",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-d6cc05efe486.md"
+ },
+ {
+  "id": "legacy-c2b674968557",
+  "problem": "pool",
+  "title": "PSR J1947−1120 的光度是否都按 5.4 kpc 距离换算",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261224-010351",
+  "up": "pool-astro",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-c2b674968557.md"
+ },
+ {
+  "id": "legacy-776d820d5a87",
+  "problem": "pool",
+  "title": "湿期总降水份额的阈值能否沿用到单次降水",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261224-010447",
+  "up": "pool-earth",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-776d820d5a87.md"
+ },
+ {
+  "id": "legacy-1a3be4525251",
+  "problem": "pool",
+  "title": "由孔隙率和干态颗粒导热率复核图 8 的砂样模型",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261224-011439",
+  "up": "pool-materials",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-1a3be4525251.md"
+ },
+ {
+  "id": "legacy-49fde05b6cc1",
+  "problem": "pool",
+  "title": "复核 300 K 下的热电优值最优角度与组分",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261224-012408",
+  "up": "pool-energy",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-49fde05b6cc1.md"
+ },
+ {
+  "id": "legacy-f3f16658bb67",
+  "problem": "pool",
+  "title": "球形扩散模型的外推边界与表 5 的数值核对",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261224-012624",
+  "up": "pool-math",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-f3f16658bb67.md"
+ },
+ {
+  "id": "legacy-472b0f77a43a",
+  "problem": "pool",
+  "title": "刚度、阻尼和质量能否还原单自由度系统参数",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261224-012725",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-472b0f77a43a.md"
+ },
+ {
+  "id": "legacy-bdbcf12dc24e",
+  "problem": "pool",
+  "title": "由五处晶格常数复核晶体中的空间变化",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261224-012802",
+  "up": "pool-matter",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-bdbcf12dc24e.md"
+ },
+ {
+  "id": "legacy-aa414a0469e8",
+  "problem": "pool",
+  "title": "从额定点与空载点重建风机模型图 9 的黑线",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261224-014024",
+  "up": "pool-energy",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-aa414a0469e8.md"
+ },
+ {
+  "id": "legacy-024bb96b94fa",
+  "problem": "pool",
+  "title": "海平面绝对速率等于 GNSS 垂直速度与验潮相对速率之和",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261224-014025",
+  "up": "pool-earth",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-024bb96b94fa.md"
+ },
+ {
+  "id": "legacy-c2f83264f1dd",
+  "problem": "pool",
+  "title": "表 4 示踪剂弥散系数与渗透率、流速的回归复算",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261224-014159",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-c2f83264f1dd.md"
+ },
+ {
+  "id": "legacy-273ae7260f43",
+  "problem": "pool",
+  "title": "裂纹模型中 ω 展开式的误差能否满足给定上界",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261224-014833",
+  "up": "pool-materials",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-273ae7260f43.md"
+ },
+ {
+  "id": "legacy-101a4667bb92",
+  "problem": "pool",
+  "title": "气水混合腔容抗公式中体积模量的平方是否量纲相容",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "原记录见附件，整理使用 GPT-6",
+  "decided": "human",
+  "at": "20261224-020017",
+  "up": "pool-math",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-101a4667bb92.md"
  },
  {
   "id": "planet-temperature-percent",

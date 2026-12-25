@@ -18,8 +18,11 @@
 | 论文 | 记录 | 类型 | 状态 | 原作者 |
 |---|---|---|---|---|
 | [Equibiaxial Strained Oxygen Adsorption on Pristine Graphene, Nitrogen/Boron Doped Graphene, and Defected Graphene](https://doi.org/10.3390/ma13214945) | [若氧分子吸附总结合能相同，单空位与完整石墨烯体系分别按 33 和 34 个原子归一化，前者的每原子结合能就会高约 3%](legacy-37fdecdbe3c1.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Estimating the Thermal Conductivity of Unsaturated Sand](https://doi.org/10.3390/app14093673) | [由孔隙率和干态颗粒导热率复核图 8 的砂样模型](legacy-1a3be4525251.zh.md) | 提案 | 未经他人验证 | GavinNull |
+| [Fracture Mechanics Solutions for Interfacial Cracks between Compressible Thin Layers and Substrates](https://doi.org/10.3390/coatings9030152) | [裂纹模型中 ω 展开式的误差能否满足给定上界](legacy-273ae7260f43.zh.md) | 复核 | 未经他人验证 | GavinNull |
 | [Fracture Mechanics of Tetragraphene: Effects of Structural Variations and Loading Conditions](https://doi.org/10.3390/c11030040) | [300 K 下的 I 型钝裂尖，固定泊松比并用不同模量重标定同一位移场，临界应力强度因子之比随之改变](legacy-6136c6293146.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Fracture Mechanics—Theory, Modeling and Applications](https://doi.org/10.3390/app11167371) | [四页断裂力学社论只在行文中两次出现应力记号，无法据此重建计算](legacy-266c57125e2d.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
+| [Multilayer Graphene as an Endoreversible Otto Engine](https://doi.org/10.3390/nano13091548) | [单层石墨烯热机的最大功率效率是否恰等于 CA 效率](legacy-61737a0ab294.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [Perspective of graphene-based electronic devices: Graphene synthesis and diverse applications](https://doi.org/10.1063/1.5054823) | [两篇石墨烯综述缺乏可对齐的层数与归一化信息](legacy-b42e1175eb23.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
 | [Review of Experimental, Theoretical and Numerical Advances in Multi-Crack Fracture Mechanics](https://doi.org/10.3390/math12243881) | [拟议裂纹能量模型中，几何相似且材料阈值固定时，名义破坏应力随尺度 λ 按 λ^(−1/2) 变化](legacy-fd01db3d8533.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 

@@ -17,11 +17,15 @@
 
 | 论文 | 记录 | 类型 | 状态 | 原作者 |
 |---|---|---|---|---|
+| [A solution for the neutron diffusion equation in the spherical and hemispherical reactors using the residual power seri…](https://doi.org/10.3389/fphy.2023.1229142) | [球形扩散模型的外推边界与表 5 的数值核对](legacy-f3f16658bb67.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [Approximate Closed-Form Solutions for the Maxwell-Bloch Equations via the Optimal Homotopy Asymptotic Method](https://doi.org/10.3390/math10214118) | [Maxwell–Bloch 方程的 26 项奇次谐波近似解及其周期性](legacy-d6cc05efe486.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [Asymptotic Behavior for the Discrete in Time Heat Equation](https://doi.org/10.3390/math10173128) | [全直线上的一维离散时间热方程经精确核算，热核积分为 1，体热源逐步累加](legacy-c2f48679db86.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Automated Rediscovery of the Maxwell Equations](https://doi.org/10.3390/app9142899) | [在重建的判定器中，交替使用频率 100 和 137 后，四条单频下入选的关系被拒绝](legacy-55ee959f5d24.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Boundary Stabilization of Heat Equation with Multi-Point Heat Source](https://doi.org/10.3390/math9080834) | [一个热源的位置从 0.8 移至 0.74 后，S1 变号](legacy-02908cb50b6c.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 | [Dynamics of Soliton Solutions in Nonlocal Maxwell–Bloch Equations](https://doi.org/10.3390/math14214081) | [式（2）中固定实数 λ，同时反演时空且不取共轭，双端衰减要求 η 为奇函数](legacy-935976677abe.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [FDTD for Hydrodynamic Electron Fluid Maxwell Equations](https://doi.org/10.3390/photonics2020459) | [周期网格上使用同源电流时，精确运算保持跨半步的高斯残差](legacy-5a0c37c5e919.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Hadron spectroscopy using the light-front holographic Schrödinger equation and the ’t Hooft equation](https://doi.org/10.1103/physrevd.104.074013) | [用纵向势与横向方程复核表 V 至 VII](legacy-7daa7fbe2201.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [Transmission of Low-Frequency Acoustic Waves in Seawater Piping Systems with Periodical and Adjustable Helmholtz Resona…](https://doi.org/10.3390/jmse5040056) | [气水混合腔容抗公式中体积模量的平方是否量纲相容](legacy-101a4667bb92.zh.md) | 复核 | 未经他人验证 | GavinNull |
 | [Tychonoff Solutions of the Time-Fractional Heat Equation](https://doi.org/10.3390/fractalfract6060292) | [无源、零初值的分数阶热方程例子在 t = 0.6 时，有限区间内热量约为 0.201389](legacy-fa2c55c522bc.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
 
 ## 参与

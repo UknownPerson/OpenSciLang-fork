@@ -54,6 +54,9 @@ This record is written in Chinese. Original title: 经典著作、模型与科�
 |  | [阻力、滚动与径向重力对落体模型的影响](legacy-b23435ea19d8.md) | counterexample | not verified by others | Feynman724 |
 | [G. Kirchhoff · Ueber den Durchgang eines elektrischen Stromes durch eine Ebene](https://zenodo.org/records/2422851) | [基尔霍夫电路定律的 Rattle 表述](legacy-c553fa3de69c.md) | proposal | not verified by others | Monkeypox966 |
 |  | [从麦克斯韦方程到集总电路的适用范围](legacy-bdaf1ce6967d.md) | counterexample | not verified by others | Feynman724 |
+| [G. S. Ohm · The Galvanic Circuit](https://en.wikisource.org/wiki/Page:Scientific_Memoirs,_Vol._2_%281841%29.djvu/490) | [欧姆德文版的单段关系](legacy-fda95f8a38c8.md) | proposal | not verified by others | Ephemeral6 |
+|  | [欧姆第 20 节的分压式与现代模型](legacy-39a561253512.md) | proposal | not verified by others | Ephemeral6 |
+|  | [欧姆英译本第 416 页的单段关系](legacy-7ede1a428765.md) | proposal | not verified by others | Ephemeral6 |
 | [Halo density · 1 / 〔θ₀·(r·｜θ₁｜)^(r²)〕](https://arxiv.org/pdf/2601.05203v1#page=10) | [比较十七个弱引力透镜晕模型](legacy-02637ca91379.md) | proposal | not verified by others | GavinNull |
 | [Halo density · 1/r + r / (θ₀·｜θ₁｜^r)](https://arxiv.org/pdf/2601.05203v1#page=11) | [晕模型的尾部投影、量纲与定义域](legacy-196e8ba376a9.md) | counterexample | not verified by others | Monkeypox966 |
 | [Halo distribution · Energy ratio with exponential suppression](https://arxiv.org/abs/2611.35205) | [暗物质晕模型的截断尺度与等温极限](legacy-673c1dd8ffb7.md) | counterexample | not verified by others | Monkeypox966 |

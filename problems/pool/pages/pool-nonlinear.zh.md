@@ -18,7 +18,9 @@
 | 论文 | 记录 | 类型 | 状态 | 原作者 |
 |---|---|---|---|---|
 | [A Giga-Stable Oscillator with Hidden and Self-Excited Attractors: A Megastable Oscillator Forced by His Twin](https://doi.org/10.3390/e21050535) | [沿同一非平凡驱动轨道，将周期 24.00861 除以 2.77 得约 8.66737](legacy-214a55b2adf8.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [A New Simple Chaotic System with One Nonlinear Term](https://doi.org/10.3390/math10224374) | [四维混沌系统的李雅普诺夫指数与方程是否相容](legacy-201c741d93f3.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [Conservative dynamics in phase oscillator networks](https://doi.org/10.1088/2632-072x/ae669b) | [200 个振子的算例复得理论集体角频率 17/16](legacy-b8ab4a9460c8.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Stability and Neimark–Sacker Bifurcation of a Delay Difference Equation](https://doi.org/10.3390/math11081942) | [正不动点稳定区间与吸引闭曲线的出现条件是否相容](legacy-725a2eb20753.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [The time-dependent harmonic oscillator revisited](https://doi.org/10.1088/1751-8121/adaab5) | [调制参数为 20 的算例中，到时刻 2000 相位误差累积至约 33.53 弧度](legacy-3d926482574d.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 
 ## 参与

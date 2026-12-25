@@ -17,11 +17,17 @@
 
 | 论文 | 记录 | 类型 | 状态 | 原作者 |
 |---|---|---|---|---|
+| [A Novel Approach of Unit Conversion in the Lattice Boltzmann Method](https://doi.org/10.3390/app11146386) | [热壁温度为 1549.27 K 时，方腔算例采用室温参数是否适用](legacy-8f6e425f3615.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [Computational Fluid Dynamics Modeling and Experiments of Two-Phase Flows](https://doi.org/10.3390/fluids9090207) | [这篇四页流体力学社论没有图表或边界平衡式](legacy-f45b4b35517f.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
+| [Derivation of New Staggered Compact Schemes with Application to Navier-Stokes Equations](https://doi.org/10.3390/app8071066) | [核对 11 个截断误差常数](legacy-2c2b25ee397c.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [Effects of Velocity and Permeability on Tracer Dispersion in Porous Media](https://doi.org/10.3390/app11104411) | [表 4 示踪剂弥散系数与渗透率、流速的回归复算](legacy-c2f83264f1dd.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [Numerical Simulation of Sloshing Tanks with Shallow Water Model Using Low Numerical Diffusion Schemes and Its Applicati…](https://doi.org/10.3390/w17182703) | [刚度、阻尼和质量能否还原单自由度系统参数](legacy-472b0f77a43a.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [Numerical Simulations of Non-Breaking, Breaking and Broken Wave Interaction with Emerged Vegetation Using Navier-Stokes…](https://doi.org/10.3390/w11122561) | [将植被阻力密度与相平均功率分开核算后可见，仅有波高衰减数据，无法区分黏性损失、边界做功与数值耗散](legacy-17327be20b3d.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Nusselt Number Correlation for Vertical Tubes with Inverted Triangular Fins under Natural Convection](https://doi.org/10.3390/en10081183) | [式 (13) 对表 3 努塞尔数的预测是否都在 ±15% 内](legacy-03ef986e3e90.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [On the Existence of Leray-Hopf Weak Solutions to the Navier-Stokes Equations](https://doi.org/10.3390/fluids6010042) | [周期剪切流算例取 n = 4 时，印刷的隐式欧拉能量式首步残差为 −40/1681](legacy-e60bd2b40b7a.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Spatiotemporal spectral transfers in fluid dynamics](https://doi.org/10.1103/physrevfluids.10.064602) | [双周期流动模型中，式（6）和（25）推得的耗散项与印刷式（47）相差两倍，m = 1 时符号也相反，原因待核](legacy-72a84cdb18cd.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Stable and causal relativistic Navier-Stokes equations](https://doi.org/10.1007/jhep06%282020%29067) | [共形 BDNK 流体模型的两个大波数判据在 20 万组有理数精确测试中一致](legacy-45e4f5a85c8e.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Study of Pressure Drop in Fixed Bed Reactor Using a Computational Fluid Dynamics (CFD) Code](https://doi.org/10.3390/chemengineering2020014) | [泵功率密度公式中的压差和流量单位换算](legacy-0025174118ef.zh.md) | 反例 | 未经他人验证 | GavinNull |
 
 ## 参与
 

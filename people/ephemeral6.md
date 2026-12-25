@@ -3,6 +3,9 @@
 
 [中文](ephemeral6.zh.md)
 
+- [欧姆德文版的单段关系](../problems/pool/pages/legacy-fda95f8a38c8.md) (not verified by others)
+- [欧姆第 20 节的分压式与现代模型](../problems/pool/pages/legacy-39a561253512.md) (not verified by others)
+- [欧姆英译本第 416 页的单段关系](../problems/pool/pages/legacy-7ede1a428765.md) (not verified by others)
 - [A proposed crack energy model predicts nominal failure stress proportional to λ^(−1/2) under geometric scaling at fixed material threshold. The original Koiter formula remains unchecked.](../problems/pool/pages/legacy-fd01db3d8533.md) (not verified by others)
 - [Setting i = j with ω₀ &gt; 0 makes the electronic numerator vanish in Eq. (10). The equation has no explicit wave vector from which to recover dispersion.](../problems/pool/pages/legacy-f9c8b4e1cffe.md) (not verified by others)
 - [On a finite interval, a source-free fractional heat example with zero initial data gives heat content about 0.201389 at t = 0.6. No insulation condition was imposed.](../problems/pool/pages/legacy-fa2c55c522bc.md) (not verified by others)

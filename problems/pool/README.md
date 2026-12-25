@@ -39,15 +39,15 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Field | Papers | Records | Not verified by others |
 |---|---:|---:|---:|
-| [Astrophysics](pages/pool-astro.md) | 6 | 6 | 6 |
-| [Condensed matter](pages/pool-matter.md) | 7 | 7 | 7 |
-| [Earth and climate](pages/pool-earth.md) | 6 | 6 | 6 |
-| [Energy science](pages/pool-energy.md) | 2 | 2 | 2 |
-| [Fluid mechanics](pages/pool-fluids.md) | 5 | 5 | 5 |
-| [Materials science](pages/pool-materials.md) | 5 | 5 | 5 |
-| [Mathematical physics](pages/pool-math.md) | 6 | 6 | 6 |
-| [Nonlinear systems](pages/pool-nonlinear.md) | 3 | 3 | 3 |
-| [Classical works, models and conjectures](pages/pool-classic.md) | 51 | 72 | 72 |
+| [Astrophysics](pages/pool-astro.md) | 12 | 12 | 12 |
+| [Condensed matter](pages/pool-matter.md) | 13 | 13 | 13 |
+| [Earth and climate](pages/pool-earth.md) | 12 | 12 | 12 |
+| [Energy science](pages/pool-energy.md) | 8 | 8 | 8 |
+| [Fluid mechanics](pages/pool-fluids.md) | 11 | 11 | 11 |
+| [Materials science](pages/pool-materials.md) | 8 | 8 | 8 |
+| [Mathematical physics](pages/pool-math.md) | 10 | 10 | 10 |
+| [Nonlinear systems](pages/pool-nonlinear.md) | 5 | 5 | 5 |
+| [Classical works, models and conjectures](pages/pool-classic.md) | 52 | 75 | 75 |
 
 ## Participate
 

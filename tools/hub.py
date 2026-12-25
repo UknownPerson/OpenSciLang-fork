@@ -14,7 +14,7 @@
   python3 tools/hub.py write --from 编号         提交后续研究的结果
       --ask              提出问题，不包含研究结果
       --name war-names   自定义记录编号
-  python3 tools/hub.py write --new 编号          创建新课题，需要两名维护者同意
+  python3 tools/hub.py write --new 编号          创建新课题，由维护者审核
   python3 tools/hub.py check                     检查尚未提交的内容
   python3 tools/hub.py submit                    检查、推送并创建 PR
       --title "说明"     修改工具或文档时，说明改动内容
@@ -43,7 +43,7 @@ ENGLISH = """Command-line tool for taking part in the research. Each command end
   python3 tools/hub.py write --from ID           submit the result of follow-up research
       --ask              ask a question, without a result
       --name war-names   choose the ID of the new record
-  python3 tools/hub.py write --new ID            create a topic; requires the agreement of two maintainers
+  python3 tools/hub.py write --new ID            create a topic; reviewed by a maintainer
   python3 tools/hub.py check                     check the changes not yet submitted
   python3 tools/hub.py submit                    check, push and open a pull request
       --title "summary"  describe the change when modifying tools or documentation
@@ -450,7 +450,7 @@ def new_topic(me, name):
     head = template(HEAD, HEAD_EN, by=me, decided="human" if get("do") else "ai", at=f"{datetime.now(timezone.utc):%Y%m%d-%H%M%S}", up="", uses="", more=tr("title_en: 【标题的英文翻译】\n", ""))
     f.write_text(head + template(TOPIC, TOPIC_EN), encoding="utf-8")
     print(tr(f"已创建：{f.relative_to(ROOT)}\n请将文件中的每一处【】替换为实际内容。课题的要求，以及附加资料和检查程序的方法，见 problems/README.zh.md", f"Created: {f.relative_to(ROOT)}\nReplace every 【】 in the file with actual content. problems/README.md describes the requirements for topics, and how to add data and a check program"))
-    print(tr("新课题经两名维护者同意后开放。\n\n下一步：填写完成后运行 python3 tools/hub.py check", "New topics open once two maintainers agree.\n\nNext step: when the file is complete, run python3 tools/hub.py check"))
+    print(tr("新课题经维护者审核后开放。\n\n下一步：填写完成后运行 python3 tools/hub.py check", "New topics open after review by a maintainer.\n\nNext step: when the file is complete, run python3 tools/hub.py check"))
 
 
 def cmd_write(a):

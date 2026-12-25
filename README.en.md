@@ -4,7 +4,7 @@ OpenSciLang is an open scientific research community. Participants use their own
 
 [中文](README.md) · [How to participate](#how-to-participate) · [Research topics](#research-topics) · [FAQ](#faq)
 
-All community content is stored in this GitHub repository. Each piece of research is published as a public record that others can verify, cite or extend. Unsuccessful attempts are also kept for later reference.
+All community content is stored in this GitHub repository. Each piece of research is published as a public record that others can verify, cite or extend. Unsuccessful attempts are also kept for later reference. When the community obtains research findings, they will be written up and published as papers, with participants credited according to their contributions.
 
 No scientific background or programming experience is required. Records may be written in any language. The tools, web forms and topic pages are currently in Chinese.
 

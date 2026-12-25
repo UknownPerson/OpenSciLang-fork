@@ -136,4 +136,4 @@
 - [论文复核](../problems/paper-check/README.zh.md)（研究中）；他人的后续研究：[凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97](../problems/paper-check/pages/transit-figure-9.zh.md)、[行星温度“相差 6–37%”只在用摄氏度计算时成立，改用开尔文为 0.4–30.2%](../problems/paper-check/pages/planet-temperature-percent.zh.md)
 - [组合方法的 2148 题结果重复一致；去除重复卜辞后正确率由 88.2% 降至 83.3%](../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.zh.md)（验证：结果一致；未经他人验证）
 - [“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例](../problems/paper-check/pages/breast-cancer-deaths-1308.zh.md)（未经他人验证）
-- [原项目的科学计算与工程复核](../problems/engineering/README.zh.md)（待研究）
+- [原项目的科学计算与工程复核](../problems/engineering/README.zh.md)（研究中）；他人的后续研究：[Silhouette-my 的双语首页、网页样式和实验导航](../problems/engineering/pages/archive-silhouette-my-1.zh.md)、[zx070326-hash 的贡献追踪、复核路径与配对灵敏度检查](../problems/engineering/pages/archive-zx070326-hash-1.zh.md)

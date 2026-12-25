@@ -1,6 +1,7 @@
 """提交前和提交后使用的检查程序。提交的内容只作为文字读取，不会运行。"""
 import importlib.util, re, subprocess, unicodedata
 from datetime import datetime, timedelta, timezone
+from pathlib import PurePosixPath
 from lib import CONFIG, ROOT, RESULTS, DECIDED, ENTRY_PATH, FILE_PATH, STAMPED, World, read_files
 
 MAX_FILES, MAX_BYTES = 40, 100_000
@@ -29,7 +30,8 @@ def changes(base, head=None):
         _, mode, _, _, st = meta.split(" ")
         out.append(("链接" if mode in ("120000", "160000") else st[0], path))
     if not head:
-        out += [("A", p) for p in git("ls-files", "--others", "--exclude-standard", "-z").split("\0") if p]
+        # 以 / 结尾的是目录中的另一个 Git 仓库
+        out += [("链接" if p.endswith("/") else "A", p) for p in git("ls-files", "--others", "--exclude-standard", "-z").split("\0") if p]
     return mb, out
 
 
@@ -37,6 +39,9 @@ def history(mb, head, paths, author):
     """合并后每个提交都会公开，因此逐个检查作者、删除过的文件和密钥。"""
     out, again = [], "请运行 python3 tools/hub.py submit，它会将改动合并为一个提交后重新推送"
     commits = git("rev-list", f"{mb}..{head}").split()
+    size = int(git("rev-list", "--disk-usage", "--objects", f"{mb}..{head}"))
+    if size > ATTACHED_BYTES + MAX_FILES * MAX_BYTES:
+        out.append(f"提交历史合计 {size / 1_000_000:.1f} MB，超过上限，其中可能包含已删除或修改过的文件。{again}")
     for c in commits:
         parents, *mails = git("show", "-s", "--format=%P%n%ae%n%ce", c).split("\n")[:3]
         if len(parents.split()) > 1:
@@ -46,11 +51,7 @@ def history(mb, head, paths, author):
             who = re.fullmatch(r"(?:\d+\+)?([^@+]+)@users\.noreply\.github\.com", m)
             if who and author and who[1].lower() != author.lower():
                 out.append(f"有提交使用了其他账号。{again}")
-        raw = git("diff-tree", "-r", "--root", "--no-commit-id", "--no-renames", "--raw", "--no-abbrev", "-z", c).split("\0")
-        for meta, line in zip(raw[0::2], raw[1::2]):
-            if FILE_PATH.fullmatch(line) and meta.endswith("M"):
-                out.append(f"有附件在提交过程中修改过，旧版本仍会保留在公开历史中。{again}")
-                break
+        for line in git("diff-tree", "-r", "--root", "--no-commit-id", "--no-renames", "--raw", "--no-abbrev", "-z", c).split("\0")[1::2]:
             if line and line not in paths:
                 out.append(f"有文件在提交过程中添加后又删除，或修改后又还原，这些内容仍会保留在公开历史中。{again}")
                 break
@@ -69,6 +70,8 @@ def bad_name(path):
     for name in FILE_PATH.fullmatch(path)[3].split("/"):
         if re.search(r'[<>:"\\|?*\x00-\x1f\x7f\ufffd]', name) or name != name.strip(" ").rstrip(".") or re.fullmatch(r"(con|prn|aux|nul|com\d|lpt\d)(\..*)?", name, re.I):
             return f"文件名“{name}”在 Windows 上无法使用，请改名"
+        if re.fullmatch(r"__pycache__|.*\.py[co]", name, re.I):
+            return f"“{name}”是 Python 编译后的文件，内容无法查看，请删除并只提交源代码"
         if name.startswith("."):
             return f"“{name}”以点开头，可能被当作配置文件，请改名或删除"
         if re.fullmatch(r"(agents|claude|gemini)(\..*)?\.md", name, re.I):
@@ -92,9 +95,12 @@ def attachments(sizes, read, records):
         if why:
             errors.append(f"{path}：{why}")
             continue
-        same = names.setdefault(unicodedata.normalize("NFC", path).casefold(), path)
-        if same != path:
-            errors.append(f"{path}：与 {same} 仅大小写不同，部分系统无法同时保存，请改名")
+        # 目录名称同样不能仅大小写不同
+        for part in [path, *map(str, PurePosixPath(path).parents)]:
+            same = names.setdefault(unicodedata.normalize("NFC", part).casefold(), part)
+            if same != part:
+                errors.append(f"{path}：{part} 与 {same} 仅大小写不同，部分系统无法同时保存，请改名")
+                break
         try:
             text = read(path).decode("utf-8")
         except UnicodeDecodeError:
@@ -135,7 +141,7 @@ def run(base, head=None, author=None, mine=False):
     sizes = {}
     for st, path in files:
         if st == "链接":
-            errors.append(f"{path}：不支持符号链接")
+            errors.append(f"{path}：不支持符号链接和嵌套的 Git 仓库")
         elif st != "A":
             errors.append(f"{path}：已发布的附件不能修改或删除。补充或更正请提交新记录。撤销修改：git checkout {mb[:10]} -- {path}")
         elif len(sizes) <= MAX_ATTACHED:
@@ -145,7 +151,7 @@ def run(base, head=None, author=None, mine=False):
     for st, path in diff:
         back = f"撤销修改：git checkout {mb[:10]} -- {path}"
         if st == "链接":
-            errors.append(f"{path}：不支持符号链接")
+            errors.append(f"{path}：不支持符号链接和嵌套的 Git 仓库")
         elif GENERATED.fullmatch(path):
             errors.append(f"{path}：此文件由程序自动生成，请勿修改。{back}（新文件请直接删除）")
         elif ENTRY_PATH.fullmatch(path) and st != "A":

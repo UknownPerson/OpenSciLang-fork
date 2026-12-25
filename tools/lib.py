@@ -22,23 +22,33 @@ STAMPED = re.compile(r"(\d{8}-\d{6})-([a-z0-9-]+?)-[0-9a-f]{4}")
 FENCE = re.compile(r"((?:\s|>|[-*+]\s|\d+[.)]\s)*)(`{3,}(?=[^`]*$)|~{3,})")
 
 
+def code_blocks(text):
+    """按代码块切分，返回 [(起始行的匹配结果, 各行, 是否有结束行)]。普通文字的匹配结果为 None。"""
+    lines, out, i, never = text.split("\n"), [], 0, {}
+    while i < len(lines):
+        m, stop = FENCE.match(lines[i]), None
+        # 某种标记已确定没有结束行时，后面同样或更长的标记也没有，不再重复查找
+        if m and len(m[2]) < never.get(m[2][0], 10**9):
+            end = re.compile(rf"[\s>]*{re.escape(m[2][0])}{{{len(m[2])},}}[ \t]*")
+            stop = next((j for j in range(i + 1, len(lines)) if end.fullmatch(lines[j])), None)
+            if not stop:
+                never[m[2][0]] = len(m[2])
+        if m:
+            out.append((m, lines[i:stop + 1] if stop else [lines[i]], bool(stop)))
+        elif out and not out[-1][0]:
+            out[-1][1].append(lines[i])
+        else:
+            out.append((None, [lines[i]], False))
+        i = stop + 1 if stop else i + 1
+    return out
+
+
 def code_lines(text):
     """逐行标明是否属于代码块（含首尾的标记行）。返回 ([(行, 是否代码)], 补上的结束行)。
     没有结束的代码块按普通文字处理，并给出结束行；其他情况结束行为空。"""
-    lines, out, i, end = text.split("\n"), [], 0, ""
-    while i < len(lines):
-        m = FENCE.match(lines[i])
-        stop = m and next((j for j in range(i + 1, len(lines))
-                           if re.fullmatch(rf"[\s>]*{re.escape(m[2][0])}{{{len(m[2])},}}[ \t]*", lines[j])), None)
-        if stop:
-            out += [(x, True) for x in lines[i:stop + 1]]
-            i = stop + 1
-            continue
-        if m and not end:
-            end = re.sub(r"[^\s>]", " ", m[1]) + m[2]
-        out.append((lines[i], False))
-        i += 1
-    return out, end
+    blocks = code_blocks(text)
+    first = next((m for m, _, closed in blocks if m and not closed), None)
+    return [(x, closed) for _, lines, closed in blocks for x in lines], re.sub(r"[^\s>]", " ", first[1]) + first[2] if first else ""
 
 
 def parse(text):
@@ -60,7 +70,8 @@ def parse(text):
                 raise ValueError(f"{k.strip()} 的方括号没有闭合")
             v = [x.strip().strip("\"'") for x in v[1:-1].split(",") if x.strip()]
         head[k.strip()] = v
-    body = re.sub(r"<!--.*?-->", "", m[2], flags=re.S).replace("\r\n", "\n").strip()
+    noted, end, rest = m[2].rpartition("-->")  # 只在最后一个注释结束之前查找，避免反复搜索没有结束的注释
+    body = (re.sub(r"<!--.*?-->", "", noted + end, flags=re.S) + rest).replace("\r\n", "\n").strip()
     title, name, parts = "", None, OrderedDict()
     for line, code in code_lines(body)[0]:
         if not code and not title and (t := re.match(r"# +(.+)", line)):
@@ -285,7 +296,7 @@ def read_files(root=ROOT):
 def attached(x, root=ROOT):
     """一条记录的附件：[(目录内的路径, 字节数)]。"""
     d = root / "problems" / x.problem / "files" / x.id
-    return sorted((p.relative_to(d).as_posix(), p.stat().st_size) for p in d.rglob("*") if p.is_file() and "__pycache__" not in p.parts)
+    return sorted((p.relative_to(d).as_posix(), p.stat().st_size) for p in d.rglob("*") if p.is_file())
 
 
 def size_text(n):

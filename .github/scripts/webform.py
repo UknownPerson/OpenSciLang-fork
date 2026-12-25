@@ -111,8 +111,11 @@ def take_files(path, text, got, fetch=download):
             label = (m["label"] or "").strip()
             same = PurePosixPath(label).suffix.lower() == PurePosixPath(tail).suffix.lower() != ""
             name = re.sub(r"[\s\\/:*?\"<>|\x00-\x1f]+", "-", label if same else tail).strip("-. ")[-60:].lstrip("-. ")
-            if not name or f"{folder}/{name}".casefold() in map(str.casefold, files) or checker.bad_name(f"{folder}/{name}"):
+            if not name or checker.bad_name(f"{folder}/{name}"):
                 name = f"file-{len(names) + 1}{PurePosixPath(name).suffix}"
+        stem, end, used, k = PurePosixPath(name).stem, PurePosixPath(name).suffix, [n.casefold() for n in names.values()], 2
+        while name.casefold() in used:
+            name, k = f"{stem}-{k}{end}", k + 1
         names[url] = name
         files[f"{folder}/{name}"] = data
 

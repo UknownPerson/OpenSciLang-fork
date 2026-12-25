@@ -1,5 +1,5 @@
 """在临时仓库中测试提交、引用关系、验证状态和各类错误输入。运行：python3 -m unittest discover tests"""
-import os, re, shutil, subprocess, sys, tempfile, unittest
+import os, re, shutil, subprocess, sys, tempfile, time, unittest
 from pathlib import Path
 
 SRC = Path(__file__).resolve().parent.parent
@@ -245,9 +245,9 @@ class Flow(unittest.TestCase):
         for page in ("README.md", f"pages/{x}.md"):
             text = (ROOT / "problems/oracle-bones" / page).read_text(encoding="utf-8")
             shown = text.split("<details>")[0]  # 折叠部分位于代码块内，保留原文
-            for w in ("@someone", "<img", "](http://evil", "</details>"):
+            for w in ("@someone", "<img", "](http://evil"):
                 self.assertNotIn(w, shown)
-        self.assertEqual(shown.count("~~~"), 2)  # 未闭合的代码块会自动闭合
+        self.assertIn("\n~~~\n</details>\n~~~\n", shown)  # 未闭合的代码块会自动闭合，其中的内容不生效
 
     def test_headings_in_code(self):
         """代码块中以 # 或 ## 开头的行不是标题。"""
@@ -270,18 +270,20 @@ class Flow(unittest.TestCase):
         code = "```python\n@cache\ndef f(a):\n    return a < 1\n```"
         text = build.clean(f"询问 @ann <b>\n{code}\n使用 `a < b` 和 @bob")
         self.assertEqual(text, f"询问 ＠ann &lt;b>\n{code}\n使用 `a < b` 和 ＠bob")
-        self.assertEqual(build.clean("- ```\n  <b>"), "- ```\n  &lt;b>\n  ```")
-        # 代码块或行内代码的边界不能确定时，类似 HTML 标签的内容需要转义
-        for t in ("- ```\n<!--\n```", "> ```\n<!--\n```", "    ```\n<!--\n```", "```\n    ```\n```\n<!--\n```", "```\nx\n```\u3000\n```\n<!--\n```",
-                  "一 `\n二 ` <!-- `三` -->", "a | b\n--|--\n`c | <!-- `", "```\rx\r```\r<!--", "```a |```<!--> ```"):
-            self.assertNotIn("<!--", build.clean(t), t)
+        # 列表或引用中的代码块改为顶格书写，没有结束的补上结束行
+        for t in ("- ```\n  <b>\n  ```\n后", "> ```\n> <b>\n> ```\n后", "    ```\n<b>\n```\n后"):
+            self.assertEqual(build.clean(t), "```\n<b>\n```\n后")
+        self.assertEqual(build.clean("- ```\n  <b>"), "```\n<b>\n```")
+        self.assertEqual(build.clean("`List<int>`"), "<code>List&#60;int&#62;</code>")
+        self.assertFalse(lib.FENCE.match(build.clean("``` 一 `<b>`")))
+        self.assertNotIn("<b>", build.clean("https://a.cn`<b>` 一 `\n二 ` <b> `三`"))
 
-    def test_unclear_code_in_page(self):
-        """一节中的写法不能确定时，整条记录的代码都需要转义。"""
-        x = claim(2, by="bob", extra="\n- ```\n<!--\n```", proof=GOOD + "\n```\n<!--\n```")
-        build.build()
-        page = (ROOT / f"problems/oracle-bones/pages/{x}.md").read_text(encoding="utf-8").split("<details>")[0]
-        self.assertEqual(page.count("<!--"), 1)  # 页首的说明
+    def test_many_unclosed_code(self):
+        """大量没有结束的代码块不会使程序变慢。"""
+        begin = time.time()
+        for t in ("```a\n" * 20000, "~~~a\n```a\n" * 10000, "<!--" * 25000):
+            lib.parse(f"---\nby: a\n---\n{t}"); build.clean(t)
+        self.assertLess(time.time() - begin, 5)
 
     def attach(self, xid, name="a.csv", data=b"1,2\r\n"):
         f = ROOT / f"problems/oracle-bones/files/{xid}/{name}"
@@ -312,15 +314,16 @@ class Flow(unittest.TestCase):
 
     def test_attachment_names(self):
         x = claim(2, by="bob")
-        for name, why in [("a:b.csv", "Windows"), ("con.txt", "Windows"), (".gitattributes", "以点开头"), ("code/CLAUDE.md", "当作指令"), ("AGENTS.md", "当作指令"), ("a" * 150, "过长")]:
-            self.attach(x, name)
-            errs = "".join(check.run("main", None, "bob")["errors"])
-            self.assertIn(why, errs, name)
-            shutil.rmtree(ROOT / "problems/oracle-bones/files")
-        self.attach(x); self.attach(x, "A.csv"); self.attach(x, "x.pyc"); self.attach(x, "k.txt", b"ghp_" + b"a" * 30)
+        for name, why in [("a:b.csv", "Windows"), ("con.txt", "Windows"), (".gitattributes", "以点开头"), ("code/CLAUDE.md", "当作指令"), ("AGENTS.md", "当作指令"), ("c/__pycache__/a.cpython-312.pyc", "编译后"), ("a" * 150, "过长")]:
+            self.assertIn(why, check.bad_name(f"problems/oracle-bones/files/{x}/{name}"), name)
+        folder = f"problems/oracle-bones/files/{x}"
+        for a, b in (("a.csv", "A.csv"), ("data", "Data/x.csv"), ("d/a", "D/b")):  # 部分系统无法同时创建，直接检查
+            self.assertIn("仅大小写不同", "".join(check.attachments({f"{folder}/{a}": 1, f"{folder}/{b}": 1}, lambda p: b"", [f"{E}/{x}.md"])[0]))
+        self.attach(x, "CON.md.txt" if os.name != "nt" else "AGENTS.md"); self.attach(x, "x.pyc"); self.attach(x, "k.txt", b"ghp_" + b"a" * 30)
+        self.attach(x, "repo/a.txt"); subprocess.run(["git", "init", "-q", ROOT / folder / "repo"], check=True)
         self.attach("way"); put("problems/oracle-bones/files/z.txt", "1")
         errs = "".join(check.run("main", None, "bob")["errors"])
-        for why in ("仅大小写不同", "忽略规则", "疑似密钥", "files/way/：附件需要与所属的记录一起提交", "目录中"):
+        for why in ("请改名", "嵌套的 Git 仓库", "忽略规则", "疑似密钥", "files/way/：附件需要与所属的记录一起提交", "目录中"):
             self.assertIn(why, errs)
 
     def test_attachment_size(self):
@@ -332,11 +335,11 @@ class Flow(unittest.TestCase):
         """提交过程中的旧版本也会公开，需要合并为一个提交。"""
         x = claim(2, by="bob")
         git("checkout", "-q", "-b", "pr")
-        for data in (b"1", b"2"):
-            self.attach(x, data=data)
+        for data in (os.urandom(15_000_000), None, b"1"):
+            self.attach(x, data=data) if data else (ROOT / f"problems/oracle-bones/files/{x}/a.csv").unlink()
             git("add", "-A"); git("commit", "-q", "-m", "y")
         git("checkout", "-q", "main")
-        self.assertIn("有附件在提交过程中修改过", "".join(check.run("main", "pr", "bob")["errors"]))
+        self.assertIn("提交历史合计", "".join(check.run("main", "pr", "bob")["errors"]))
 
 
 FORM = {"相关记录编号": "way", "提交类型": "后续研究的结果", "结论": "[7b9lf] 的用法统计", "研究过程": "统计了全部用例", "依据": GOOD, "不确定之处": "_No response_", "待解决": "_No response_", "使用的 AI": "_No response_"}
@@ -401,6 +404,9 @@ class Web(unittest.TestCase):
         self.assertEqual((errors, files), ([], {f"problems/oracle-bones/files/x-1/{k}": v for k, v in [("file-1.png", b"p"), ("用例-表.csv", b"c"), ("file-3.md", b"o")]}))
         self.assertEqual(out.split("\n")[2], f"ai: {csv}")
         self.assertEqual(out.split("\n")[7:], ["![file-1.png](../files/x-1/file-1.png)"] * 2 + ["[用例-表.csv](../files/x-1/%E7%94%A8%E4%BE%8B-%E8%A1%A8.csv)", "[file-3.md](../files/x-1/file-3.md)", "https://example.com/a.png"])
+
+        two = webform.take_files(f"{E}/x-1.md", "---\n---\n" + "\n".join(f"[{n}]({up}files/{i}/x.csv)" for i, n in enumerate(("file-2.csv", "file-2.csv", "FILE-2.csv"))), {}, lambda u: (u.encode(), "text/csv"))[1]
+        self.assertEqual([p.split("/")[-1] for p in two], ["file-2.csv", "file-2-2.csv", "FILE-2-3.csv"])
 
         def fail(url):
             raise OSError

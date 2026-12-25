@@ -25,6 +25,9 @@ python tools/hub.py science units --input data.json
 | `tables` | [表格算术与舍入](science/tables.zh.md) |
 | `scale` | [共同尺度与区间交集](science/scale.zh.md) |
 | `mechanics` | [环域平均与梁柔度](science/mechanics.zh.md) |
+| `thermal` | [热电平衡与钻孔热响应](science/thermal.zh.md) |
+| `wave` | [Caputo 分数阶导数的记忆截断误差](science/wave.zh.md) |
+| `oscillator` | [受迫振动测量与水平剪切波截止频率](science/oscillator.zh.md) |
 
 输入为不超过 64 KiB 的 UTF-8 JSON 对象。非整数请用字符串表示，保留原文末尾的零。每个方法都提供可运行的 `--example`，成功运行后输出所用方法、输入和结果。请按各方法说明检查结果和适用条件，保存原文定位、判断标准和反例。
 

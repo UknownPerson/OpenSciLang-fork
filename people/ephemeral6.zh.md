@@ -167,3 +167,4 @@
 - [两种云辐射效应同时换号，相对效应不变](../problems/pool/pages/legacy-18db22f28ccb.zh.md)（未经他人验证）
 - [Ephemeral6 的原项目平台、科学计算与资料（1/4）](../problems/engineering/pages/archive-ephemeral6-1.zh.md)（未经他人验证）
 - [Ephemeral6 的原项目平台、科学计算与资料（2/4）](../problems/engineering/pages/archive-ephemeral6-2.zh.md)（未经他人验证）
+- [Ephemeral6 的原项目平台、科学计算与资料（3/4）](../problems/engineering/pages/archive-ephemeral6-3.zh.md)（未经他人验证）

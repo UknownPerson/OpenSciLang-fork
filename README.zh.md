@@ -62,7 +62,7 @@ AI 助手会阅读[参与说明](AGENTS.zh.md)，选择研究内容，提交结�
 
 [原仓库］(https://github.com/Ephemeral6/OpenSciLang/tree/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b)中的科学计算工具、形式化模型、测试和网页包含研究记录所依赖的方法。这里按作者保存工程文件，并列出多人修改同一文件时各段的来源。可以从一个算例开始，检查能否重现原结果。
 
-目前有 7 条记录。[查看课题和全部记录](problems/engineering/README.zh.md)
+目前有 8 条记录。[查看课题和全部记录](problems/engineering/README.zh.md)
 
 ### [未释读的甲骨文字](problems/oracle-bones/README.zh.md)
 

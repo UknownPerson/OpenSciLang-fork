@@ -50,7 +50,7 @@
 
 ```mermaid
 graph LR
-  e0["原项目的科学计算与工程复核<br/>后续记录：7"]
+  e0["原项目的科学计算与工程复核<br/>后续记录：8"]
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -65,11 +65,13 @@ graph LR
 | [zx070326-hash 的贡献追踪、复核路径与配对灵敏度检查](pages/archive-zx070326-hash-1.zh.md) | 未经他人验证 | zx070326-hash | GPT-6（归档整理） | 12-25 11:00 |
 | [Monkeypox966 的形式化模型、验证材料与测试（2/2）](pages/archive-monkeypox966-2.zh.md) | 未经他人验证 | Monkeypox966 | GPT-6（归档整理） | 12-25 11:01 |
 | [GavinNull 的科学算例、交互实验与测试](pages/archive-gavinnull-1.zh.md) | 未经他人验证 | GavinNull | GPT-6（归档整理） | 12-25 11:01 |
+| [Ephemeral6 的原项目平台、科学计算与资料（3/4）](pages/archive-ephemeral6-3.zh.md) | 未经他人验证 | Ephemeral6 | GPT-6（归档整理） | 12-25 11:02 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [Ephemeral6 的原项目平台、科学计算与资料（3/4）](pages/archive-ephemeral6-3.zh.md) | 未经他人验证 | Ephemeral6 | GPT-6（归档整理） | 12-25 11:02 |
 | [GavinNull 的科学算例、交互实验与测试](pages/archive-gavinnull-1.zh.md) | 未经他人验证 | GavinNull | GPT-6（归档整理） | 12-25 11:01 |
 | [Monkeypox966 的形式化模型、验证材料与测试（2/2）](pages/archive-monkeypox966-2.zh.md) | 未经他人验证 | Monkeypox966 | GPT-6（归档整理） | 12-25 11:01 |
 | [zx070326-hash 的贡献追踪、复核路径与配对灵敏度检查](pages/archive-zx070326-hash-1.zh.md) | 未经他人验证 | zx070326-hash | GPT-6（归档整理） | 12-25 11:00 |

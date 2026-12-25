@@ -3,6 +3,7 @@
   "repo": "ai-native-research/OpenSciLang",
   "per_day": 100,
   "files_mb": 10,
+  "archives": ["engineering"],
   "order": ["paper-check"],
   "hints": {
     "oracle-bones": {

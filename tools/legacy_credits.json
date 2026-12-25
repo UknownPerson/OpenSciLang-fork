@@ -1,0 +1,2614 @@
+{
+ "revision": "dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b",
+ "people": {
+  "Silhouette-my": {
+   "commits": 1,
+   "added": 3511,
+   "deleted": 1755,
+   "files": 58,
+   "text_lines": 3485
+  },
+  "ExamineeRedBamboo": {
+   "commits": 1,
+   "added": 591,
+   "deleted": 0,
+   "files": 2,
+   "text_lines": 535
+  },
+  "zx070326-hash": {
+   "commits": 2,
+   "added": 1690,
+   "deleted": 12,
+   "files": 29,
+   "text_lines": 1652
+  },
+  "Agonionce": {
+   "commits": 5,
+   "added": 6911,
+   "deleted": 0,
+   "files": 10,
+   "text_lines": 6788
+  },
+  "Feynman724": {
+   "commits": 33,
+   "added": 2199,
+   "deleted": 1,
+   "files": 8,
+   "text_lines": 1441
+  },
+  "Monkeypox966": {
+   "commits": 78,
+   "added": 209211,
+   "deleted": 6,
+   "files": 935,
+   "text_lines": 207630
+  },
+  "GavinNull": {
+   "commits": 125,
+   "added": 52831,
+   "deleted": 5393,
+   "files": 114,
+   "text_lines": 31215
+  },
+  "UknownPerson": {
+   "commits": 185,
+   "added": 8654,
+   "deleted": 418,
+   "files": 138,
+   "text_lines": 6428
+  },
+  "claude": {
+   "commits": 284,
+   "added": 9370,
+   "deleted": 5852,
+   "files": 9,
+   "text_lines": 681
+  },
+  "Ephemeral6": {
+   "commits": 550,
+   "added": 255917,
+   "deleted": 24546,
+   "files": 908,
+   "text_lines": 203642
+  }
+ },
+ "records": {
+  "crab-pulses-swapped-columns": {
+   "author": "UknownPerson",
+   "source": "eb969fd6ea90bb23",
+   "adapted": 38
+  },
+  "five-specimen-average": {
+   "author": "UknownPerson",
+   "source": "57c937a7e701f20f",
+   "adapted": 38
+  },
+  "glacier-length-units": {
+   "author": "UknownPerson",
+   "source": "65c2749b3650abed",
+   "adapted": 38
+  },
+  "legacy-0025174118ef": {
+   "author": "GavinNull",
+   "source": "870611e49adb5617",
+   "joint": {
+    "claude": "001d9f70c4c68ff4bbde4ff70a32f9ab571cd64a"
+   }
+  },
+  "legacy-017d7c5b42e0": {
+   "author": "Ephemeral6",
+   "source": "36a751902011cedb",
+   "joint": {
+    "claude": "44a1881cd24d1c2b1e725227eb60c3ca858a21c8"
+   }
+  },
+  "legacy-024bb96b94fa": {
+   "author": "GavinNull",
+   "source": "7f78f7b6e17b209d",
+   "joint": {
+    "claude": "03ae09f751b2c1e18adfa2a884d290a3d11edb0e"
+   }
+  },
+  "legacy-02637ca91379": {
+   "author": "GavinNull",
+   "source": "99922985afed5110",
+   "joint": {
+    "claude": "4adc0cff1f6423af5e80464b10e1270f1e2d2968"
+   }
+  },
+  "legacy-02908cb50b6c": {
+   "author": "Ephemeral6",
+   "source": "1c196b1403939646",
+   "joint": {
+    "claude": "277c33b1d430c0c67e7a9ebc612877efb23b8121"
+   }
+  },
+  "legacy-030a9a70dc6c": {
+   "author": "Feynman724",
+   "source": "b8a93f1121405677",
+   "edits": {
+    "claude": {
+     "a01bab940af76ce87131c65831e6ed340d02ff6a": [
+      6
+     ]
+    }
+   }
+  },
+  "legacy-03d239f44abd": {
+   "author": "GavinNull",
+   "source": "882aa4a949424ccb",
+   "joint": {
+    "claude": "0adead3ce5c87bb7dcb7f1d22bf860d5adc75c11"
+   }
+  },
+  "legacy-03ef986e3e90": {
+   "author": "GavinNull",
+   "source": "d7f58bd686f9bcb6",
+   "joint": {
+    "claude": "eb2ba97f8c72e6a47ad968e92000f7f5f113b058"
+   }
+  },
+  "legacy-03fb08fc368b": {
+   "author": "Ephemeral6",
+   "source": "91d02953734ae07d",
+   "joint": {
+    "claude": "60175d86fafd83b020f84c3f4a56dfdbeb43f97b"
+   }
+  },
+  "legacy-0451dc201f71": {
+   "author": "Ephemeral6",
+   "source": "d3ae3e119e015c33",
+   "joint": {
+    "claude": "bf4b200f3ff647d369e919a7c16b3829ea2e8bc6"
+   }
+  },
+  "legacy-0565884b247e": {
+   "author": "Ephemeral6",
+   "source": "0ae16bc458e1884c",
+   "joint": {
+    "claude": "8ca2b3f3c7def3b195684782aff6ba81f2c96e9a"
+   }
+  },
+  "legacy-05ad608040cf": {
+   "author": "Ephemeral6",
+   "source": "55b56105ee8d5586",
+   "joint": {
+    "claude": "33a8d673c8a01aa174692311457f17f2d33bc178"
+   }
+  },
+  "legacy-0863d3638fa9": {
+   "author": "Feynman724",
+   "source": "162485fba1bfcd4a",
+   "edits": {
+    "claude": {
+     "a01bab940af76ce87131c65831e6ed340d02ff6a": [
+      6
+     ]
+    }
+   }
+  },
+  "legacy-088c445a756d": {
+   "author": "UknownPerson",
+   "source": "76a35cfdcaf32c67",
+   "edits": {
+    "Ephemeral6": {
+     "6a4176a9036b347cafa2d8b15d53eb1cccc8ffc0": [
+      7
+     ]
+    }
+   }
+  },
+  "legacy-08fb11ace353": {
+   "author": "Feynman724",
+   "source": "bb6f5e1dbea23aa7",
+   "adapted": 60
+  },
+  "legacy-0a4699aa4cab": {
+   "author": "Monkeypox966",
+   "source": "3c6c59aeedd7b4e1",
+   "edits": {
+    "Ephemeral6": {
+     "29d5ffcdaf8372668017c59a42eb0c1de88d73b3": [
+      6,
+      7,
+      11,
+      18,
+      19
+     ]
+    }
+   }
+  },
+  "legacy-0a7f707b5393": {
+   "author": "Ephemeral6",
+   "source": "4d086422385e0b4b",
+   "joint": {
+    "claude": "c53b3353f24f452c36bdc0227244bb815ff9768e"
+   }
+  },
+  "legacy-0cc8f1ae4f1a": {
+   "author": "Monkeypox966",
+   "source": "e78b502a263e2d39",
+   "edits": {
+    "Ephemeral6": {
+     "0fdbda67718d822456fbe2ef8f74f08e81701046": [
+      6,
+      7,
+      13,
+      18,
+      21,
+      22
+     ]
+    }
+   }
+  },
+  "legacy-101a4667bb92": {
+   "author": "GavinNull",
+   "source": "feea2e24a004f064",
+   "joint": {
+    "claude": "9266af0876369ae7f99df4accc8ee1b53c77c0af"
+   }
+  },
+  "legacy-10c91ee38754": {
+   "author": "Monkeypox966",
+   "source": "5d3d1cdef2ecb9b1",
+   "edits": {
+    "UknownPerson": {
+     "cba2fd27475f4e4aa88b1010938ce835c747fd22": [
+      6,
+      7,
+      10,
+      12,
+      13,
+      21,
+      22
+     ]
+    }
+   }
+  },
+  "legacy-12847fbf4f37": {
+   "author": "GavinNull",
+   "source": "f5e1cf73c8d82d09",
+   "joint": {
+    "claude": "82dda72891dcc3bf6dc6fda47ba41f86e4c1d897"
+   }
+  },
+  "legacy-139c6beb950f": {
+   "author": "Monkeypox966",
+   "source": "50175de5d9da8aaa",
+   "edits": {
+    "UknownPerson": {
+     "7e4d15169f68c4757d7bf03673f40e146f66cc74": [
+      6,
+      7,
+      12,
+      13,
+      20,
+      21
+     ]
+    }
+   }
+  },
+  "legacy-145fd3efeb5e": {
+   "author": "UknownPerson",
+   "source": "8c4dbd53f70e9038",
+   "edits": {
+    "Ephemeral6": {
+     "4382f05ebc237fa495ecaf91fcbcac85f4c22a96": [
+      6,
+      7,
+      11,
+      12,
+      16,
+      17
+     ]
+    }
+   }
+  },
+  "legacy-15d8acbd7378": {
+   "author": "Ephemeral6",
+   "source": "2c8ba2f93fa07017",
+   "joint": {
+    "claude": "d802a047bafd06e31e22474e66c900a735bd518b"
+   }
+  },
+  "legacy-1678f8c240b7": {
+   "author": "UknownPerson",
+   "source": "5b7ba3864e1ff567",
+   "edits": {
+    "Ephemeral6": {
+     "380f963b465c8d63bfdfac7044b6fbb0eb97cf2e": [
+      7
+     ]
+    }
+   }
+  },
+  "legacy-16e42f99ed8c": {
+   "author": "Ephemeral6",
+   "source": "76db28c680bcc339",
+   "joint": {
+    "claude": "aa42eec7b89148fce098b8724eb73e7d451f88fb"
+   }
+  },
+  "legacy-17327be20b3d": {
+   "author": "Ephemeral6",
+   "source": "8f804d809b23d50b",
+   "joint": {
+    "claude": "f2db6b0bd8952b3d45e3087509e7cd727edbb319"
+   }
+  },
+  "legacy-182150597cbf": {
+   "author": "Ephemeral6",
+   "source": "0ec903d7755ddd55",
+   "joint": {
+    "claude": "9903c7e8c264dda980eb060bbd222e33e12ba52d"
+   }
+  },
+  "legacy-18313c622f38": {
+   "author": "Ephemeral6",
+   "source": "f444d20106e2665c",
+   "joint": {
+    "claude": "7ad53a6a4fc0ef6d5bca13d550a5a17a8fc561a7"
+   }
+  },
+  "legacy-184bd6ec5d36": {
+   "author": "Ephemeral6",
+   "source": "08c7a1fcca5015be",
+   "joint": {
+    "claude": "3c155a754ed8593284a1709e6dd5ac80b970c771"
+   }
+  },
+  "legacy-18978483edf1": {
+   "author": "Ephemeral6",
+   "source": "aa3708774b292724",
+   "joint": {
+    "claude": "bf6518b011d690df92e2cf05536e6e81bf7bef34"
+   }
+  },
+  "legacy-18db22f28ccb": {
+   "author": "Ephemeral6",
+   "source": "ca7274d9b4e7ee05",
+   "joint": {
+    "claude": "9b6a70fa3ced3e6dbd4c1866372082b008ed8ee1"
+   }
+  },
+  "legacy-192b6a21f413": {
+   "author": "Feynman724",
+   "source": "903568941d81e0b9",
+   "adapted": 60
+  },
+  "legacy-1941897bb0a7": {
+   "author": "Monkeypox966",
+   "source": "877f4b5c8236b390",
+   "edits": {
+    "Ephemeral6": {
+     "9a071c3b20264829af28b1f50df609aa0580baed": [
+      6,
+      7,
+      9,
+      10,
+      11,
+      13,
+      14,
+      17,
+      18,
+      21
+     ]
+    }
+   }
+  },
+  "legacy-196e8ba376a9": {
+   "author": "Monkeypox966",
+   "source": "61388b2d8fb556d9",
+   "edits": {
+    "Ephemeral6": {
+     "66b57a2eb1dacdb8ffa64caf262c3e773356de90": [
+      6,
+      7,
+      10,
+      11,
+      12,
+      19
+     ]
+    }
+   }
+  },
+  "legacy-19e06a14e214": {
+   "author": "Feynman724",
+   "source": "32fd096a7fb82e61",
+   "adapted": 60
+  },
+  "legacy-1a3be4525251": {
+   "author": "GavinNull",
+   "source": "aa150eabbbeb2a3c",
+   "joint": {
+    "claude": "b017ab8741c17bb8829949469a6681472c37dc60"
+   }
+  },
+  "legacy-1b62db3376a6": {
+   "author": "Ephemeral6",
+   "source": "bd2022147918c7c4",
+   "joint": {
+    "claude": "6e41c478675e98e113b3cbdae33ea001c4974beb"
+   }
+  },
+  "legacy-1bf947d3cd92": {
+   "author": "GavinNull",
+   "source": "dce51c946841765c",
+   "joint": {
+    "claude": "f4e8a3edd91241dad78a5e8f7aeb8d093ceebc94"
+   },
+   "edits": {
+    "claude": {
+     "351b76cdd8d8381aae85aa339575030d109859b2": [
+      13
+     ]
+    }
+   }
+  },
+  "legacy-1d46be014109": {
+   "author": "Ephemeral6",
+   "source": "84b014cf2675634d",
+   "joint": {
+    "claude": "47148f933bba86692118a89345aff5f6ad641893"
+   }
+  },
+  "legacy-1e6d6120e980": {
+   "author": "Ephemeral6",
+   "source": "35c853a81cfbf858",
+   "joint": {
+    "claude": "8c013549cd7a1d88ad373588d01c96ecde08eba5"
+   }
+  },
+  "legacy-1fc986f87dd5": {
+   "author": "Ephemeral6",
+   "source": "319415eddc6ba4e9",
+   "joint": {
+    "claude": "f1527e3b81613bd7604042e006df8282176e5d20"
+   }
+  },
+  "legacy-200c5c91c2ac": {
+   "author": "Ephemeral6",
+   "source": "32e2cb226da5409b",
+   "joint": {
+    "claude": "32c1bf7d769c060718c79f0e36bcf6b518e988ed"
+   }
+  },
+  "legacy-201c741d93f3": {
+   "author": "GavinNull",
+   "source": "23c678aef787551b",
+   "joint": {
+    "claude": "fbb785699598701c7f1d4978ba43170c0d6af41b"
+   }
+  },
+  "legacy-20c01e9c2f1d": {
+   "author": "Ephemeral6",
+   "source": "d44a884c556a1466",
+   "joint": {
+    "claude": "a13cda34154dc16e27c7217ca9c581058afb96cf"
+   }
+  },
+  "legacy-214a55b2adf8": {
+   "author": "Ephemeral6",
+   "source": "83e7e6feb8bbc436",
+   "joint": {
+    "claude": "0247c9e3709ae470fde83cade24f2b9b5ef10846"
+   }
+  },
+  "legacy-21c664200896": {
+   "author": "Monkeypox966",
+   "source": "ebb015f0159477c0",
+   "edits": {
+    "Ephemeral6": {
+     "ddcc77a39c532c83b44e623851dd06d9eaae70d6": [
+      6,
+      7,
+      13,
+      14,
+      20,
+      21
+     ]
+    }
+   }
+  },
+  "legacy-22b65df61e03": {
+   "author": "Ephemeral6",
+   "source": "d97cd1c22b958adc",
+   "joint": {
+    "claude": "6e894c2cea5216a65e46ae25d7cd3984d1064e80"
+   }
+  },
+  "legacy-23af8240fa45": {
+   "author": "Ephemeral6",
+   "source": "6d9650e22b339be2",
+   "joint": {
+    "claude": "ce82ebd02bc08d38202e0d938f9708a43a00d160"
+   }
+  },
+  "legacy-23dd8e0ca17d": {
+   "author": "Ephemeral6",
+   "source": "81f9331fda93856c",
+   "joint": {
+    "claude": "1af82c1cbe7074c1ae7a0bf551481689fd1135a6"
+   }
+  },
+  "legacy-242da66d604a": {
+   "author": "Ephemeral6",
+   "source": "dfc4d1746d106c71",
+   "joint": {
+    "claude": "d25c3eeaac31cd83e73edda4de88ceff88fb9ace"
+   }
+  },
+  "legacy-266c57125e2d": {
+   "author": "Ephemeral6",
+   "source": "5cb1ae6456ad1f23",
+   "joint": {
+    "claude": "d6606431431a37d0d07aa7aa0ec3edfa8245fc05"
+   }
+  },
+  "legacy-273ae7260f43": {
+   "author": "GavinNull",
+   "source": "699df0073f5926a2",
+   "joint": {
+    "claude": "b5ec6bae14bf111bdcbb85a0c391eecba244b972"
+   }
+  },
+  "legacy-277711e6b5e0": {
+   "author": "Ephemeral6",
+   "source": "89a238ed35ed1f67",
+   "joint": {
+    "claude": "d7d9f618f370bb26d0ef92678b9b0cbc8c2ac1b4"
+   }
+  },
+  "legacy-27edd2d2ba7e": {
+   "author": "Monkeypox966",
+   "source": "71c4e3aa9ed762c8",
+   "edits": {
+    "Ephemeral6": {
+     "fac31a17b64f3f983b6efc97289f6bb90526abd5": [
+      6,
+      7,
+      10,
+      12,
+      13,
+      14,
+      15,
+      18,
+      19,
+      20
+     ]
+    }
+   }
+  },
+  "legacy-282f4b716f1b": {
+   "author": "Ephemeral6",
+   "source": "1157864c0647a374",
+   "joint": {
+    "claude": "a73b01030a176e1e8026043807c018fc61071392"
+   }
+  },
+  "legacy-292c5d306045": {
+   "author": "Ephemeral6",
+   "source": "aaafb665964901d5",
+   "joint": {
+    "claude": "dd1c01b1c76d720810d5c40b48291055a81c0ec0"
+   }
+  },
+  "legacy-2c2b25ee397c": {
+   "author": "GavinNull",
+   "source": "11ba64b327246afa",
+   "joint": {
+    "claude": "7d6ba297eb905e85c7c467423b77a01159460dc7"
+   }
+  },
+  "legacy-2c31f20ddfca": {
+   "author": "GavinNull",
+   "source": "beb75582a86e005b",
+   "joint": {
+    "claude": "8ed4e30e1c802b7336ce8ab9616f87af52b640c1"
+   }
+  },
+  "legacy-2c4eb5dd58f5": {
+   "author": "Ephemeral6",
+   "source": "9d674daa6732a871",
+   "joint": {
+    "claude": "d85ac87c4c2eaeac8750325e905d05027fa7a87a"
+   }
+  },
+  "legacy-2c5d9c28a528": {
+   "author": "Monkeypox966",
+   "source": "c383ec9f62446aa9",
+   "edits": {
+    "Ephemeral6": {
+     "8074a77ace2a79dc9a32e9bfbe7ba30d77c5433c": [
+      6,
+      7,
+      10,
+      12,
+      13,
+      14,
+      15,
+      19,
+      20,
+      22
+     ]
+    }
+   }
+  },
+  "legacy-2c70e51114c6": {
+   "author": "Ephemeral6",
+   "source": "7e8e5535f95583b3",
+   "joint": {
+    "claude": "b51e1bea1344d3d6e58b4f26cc1fff24d3688d00"
+   }
+  },
+  "legacy-2d3bcc4930e8": {
+   "author": "UknownPerson",
+   "source": "71d4639f8a1858f0",
+   "edits": {
+    "Ephemeral6": {
+     "d7aa8c3c49498229d404d4a29ef1d9737a71da81": [
+      7
+     ]
+    }
+   }
+  },
+  "legacy-2d8bccab471a": {
+   "author": "Ephemeral6",
+   "source": "0593c28494ad4d3a",
+   "joint": {
+    "claude": "6d596ef7a171d8161eeeaeb5638880eecb100d2f"
+   }
+  },
+  "legacy-2d9fbccdeb54": {
+   "author": "Monkeypox966",
+   "source": "f91249a255648f5a",
+   "edits": {
+    "Ephemeral6": {
+     "e491d06f0b439887c93a03352a6da4a31a978c64": [
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      16,
+      18
+     ]
+    }
+   }
+  },
+  "legacy-30c240d976fb": {
+   "author": "Ephemeral6",
+   "source": "864858017da73746",
+   "joint": {
+    "claude": "c10f732c02ca82b9c8fd8273948f53324890575a"
+   }
+  },
+  "legacy-310b135b43fd": {
+   "author": "Ephemeral6",
+   "source": "c4bba8c961e23182",
+   "joint": {
+    "claude": "ee736efffb130c3045595aaa4602596de45626cc"
+   }
+  },
+  "legacy-311a2b51e9e1": {
+   "author": "Ephemeral6",
+   "source": "ade3a53784c553b9",
+   "joint": {
+    "claude": "21086be8d859dfefbbc1c7d92e7e746a7167a26f"
+   }
+  },
+  "legacy-32b469a35645": {
+   "author": "UknownPerson",
+   "source": "d50a61ba6aa99341",
+   "edits": {
+    "Ephemeral6": {
+     "8b81ca5a31433e471bbbc94af69f64e78797aa6b": [
+      7
+     ]
+    }
+   }
+  },
+  "legacy-371691a0ded6": {
+   "author": "Monkeypox966",
+   "source": "f7b0f5eaeb7e227e",
+   "edits": {
+    "UknownPerson": {
+     "68cf3f8ca0eb7289d787ca463c7aedcf64166ad2": [
+      6,
+      7,
+      10,
+      12,
+      13,
+      21,
+      22
+     ]
+    }
+   }
+  },
+  "legacy-37321c295189": {
+   "author": "Feynman724",
+   "source": "5ab0d08bb60c0f44",
+   "edits": {
+    "claude": {
+     "a01bab940af76ce87131c65831e6ed340d02ff6a": [
+      19
+     ]
+    }
+   }
+  },
+  "legacy-37fdecdbe3c1": {
+   "author": "Ephemeral6",
+   "source": "5e8e8df87d33a6ba",
+   "joint": {
+    "claude": "79feaf6584ce6a3ac9a1f3a2b4752942bb1e3aeb"
+   }
+  },
+  "legacy-39a561253512": {
+   "author": "Ephemeral6",
+   "source": "7442fd3d335132bf",
+   "joint": {
+    "claude": "14f9cd583bc377f351d60c4f27acde5fd23d8065"
+   }
+  },
+  "legacy-3d926482574d": {
+   "author": "Ephemeral6",
+   "source": "4cd0ab3202efee3b",
+   "joint": {
+    "claude": "7d7c6f6fa7b85683258885ec6eec584385d2612b"
+   }
+  },
+  "legacy-41667c019caa": {
+   "author": "Ephemeral6",
+   "source": "2060d3f697a078f4",
+   "joint": {
+    "claude": "e6e047cf20124539d5a7984ace592d310a95fc75"
+   }
+  },
+  "legacy-4306d4331ac1": {
+   "author": "Ephemeral6",
+   "source": "a683b33b1ab40cd8",
+   "joint": {
+    "claude": "c982ad0d235b684d96eb6128c15b4148a7012c42"
+   }
+  },
+  "legacy-441bb5e458f7": {
+   "author": "Ephemeral6",
+   "source": "a62eac203eefba68",
+   "joint": {
+    "claude": "20411e7df65760d0daae5a5e8d329bc18608810f"
+   }
+  },
+  "legacy-4423be796255": {
+   "author": "Ephemeral6",
+   "source": "89a2c72d759a58ce",
+   "joint": {
+    "claude": "c69e94fb147507be588f1af4c35cbdd2c3affd82"
+   }
+  },
+  "legacy-4508aae3f680": {
+   "author": "GavinNull",
+   "source": "edaff245dfe85133",
+   "joint": {
+    "claude": "5ff1476e08639713439832fc6fe2e7bff71869b3"
+   }
+  },
+  "legacy-450b1224d4ce": {
+   "author": "Ephemeral6",
+   "source": "67156bfff3cd22d7",
+   "joint": {
+    "claude": "e113109b4737bbd47f3e3d02aefec51079a083de"
+   }
+  },
+  "legacy-45cbeeb3a3bc": {
+   "author": "Ephemeral6",
+   "source": "1cdfbaf2e9f02c2b",
+   "joint": {
+    "claude": "5751d02887cb399f3b8dfe32cb452eecefb64748"
+   }
+  },
+  "legacy-45e4f5a85c8e": {
+   "author": "Ephemeral6",
+   "source": "d4555a67232a6854",
+   "joint": {
+    "claude": "08e44d3720b5f2561d8ca490c7ebc708a0a41df5"
+   }
+  },
+  "legacy-472b0f77a43a": {
+   "author": "GavinNull",
+   "source": "71e065812a9ef736",
+   "joint": {
+    "claude": "bc4316f2aeb5e8d799ec49cb29bd452376b7aa93"
+   }
+  },
+  "legacy-474d2525fc6c": {
+   "author": "Ephemeral6",
+   "source": "f36e0a11c543b2cd",
+   "joint": {
+    "claude": "40c69bff6bb62a95a1fa2b3684180661d144502c"
+   }
+  },
+  "legacy-48f74d48a8dd": {
+   "author": "UknownPerson",
+   "source": "88e03836331fe7c2",
+   "edits": {
+    "Ephemeral6": {
+     "99aa6eed4ed18a5e3f95a2b0ca657f7d6ef306f4": [
+      7,
+      14,
+      15
+     ]
+    }
+   }
+  },
+  "legacy-4973ba32219e": {
+   "author": "Ephemeral6",
+   "source": "3071a88e48736802",
+   "joint": {
+    "claude": "dff11c82ce4393c990c2510b2c187876760fbd87"
+   }
+  },
+  "legacy-49885d34faa8": {
+   "author": "Ephemeral6",
+   "source": "5c76d4741c061aa5",
+   "joint": {
+    "claude": "08c7a44bd34908af67ea1c2ddfd40dd882373814"
+   }
+  },
+  "legacy-49fde05b6cc1": {
+   "author": "GavinNull",
+   "source": "915cdfe3b9b5f2ff",
+   "joint": {
+    "claude": "b03b42108f15244b6302e804a00d809f08dca7da"
+   }
+  },
+  "legacy-4be4fbd73cf6": {
+   "author": "Feynman724",
+   "source": "2ae180a0544862e0",
+   "adapted": 60
+  },
+  "legacy-4bfd0eb9eb6c": {
+   "author": "Ephemeral6",
+   "source": "aaa156362d454510",
+   "joint": {
+    "claude": "07ece40f212539db6d829ba0c15815f4dee238fc"
+   }
+  },
+  "legacy-4c1f0f4b1fb7": {
+   "author": "Ephemeral6",
+   "source": "b286c41556230d0a",
+   "joint": {
+    "claude": "8cad259be4ce58892ff1dfca351381b15cad04c6"
+   }
+  },
+  "legacy-4d351d70de39": {
+   "author": "Ephemeral6",
+   "source": "4c3a9901ceb3e624",
+   "joint": {
+    "claude": "01fc87d30cda72c10ad0d6c2542aba9ab2c6de36"
+   }
+  },
+  "legacy-4d95a82bd302": {
+   "author": "Ephemeral6",
+   "source": "16ad6f306870e94b",
+   "joint": {
+    "claude": "d144b298d9d57b687f742bfccd10df41927d6d40"
+   }
+  },
+  "legacy-4d9edfff83b4": {
+   "author": "Monkeypox966",
+   "source": "72d3a0424f885086",
+   "edits": {
+    "Ephemeral6": {
+     "50797b8f0b5e70894a935dfa1c91663efd814fca": [
+      6,
+      7,
+      10,
+      11,
+      13,
+      14,
+      17,
+      19,
+      20
+     ]
+    }
+   }
+  },
+  "legacy-4ebd57b9ede2": {
+   "author": "Ephemeral6",
+   "source": "ea2ffc07343cb589",
+   "joint": {
+    "claude": "e3e664b1cd699272ddb6420aa0842a609b9405c7"
+   }
+  },
+  "legacy-50854689ef78": {
+   "author": "Ephemeral6",
+   "source": "39ff87b98fc65f25",
+   "joint": {
+    "claude": "c6c14f3b0038000082cd7a60f397edc0e3ce5995"
+   }
+  },
+  "legacy-53fa449cd8ce": {
+   "author": "Ephemeral6",
+   "source": "8da0237ac3282887",
+   "joint": {
+    "claude": "d7d9f618f370bb26d0ef92678b9b0cbc8c2ac1b4"
+   }
+  },
+  "legacy-55ee959f5d24": {
+   "author": "Ephemeral6",
+   "source": "7ae4a17866510306",
+   "joint": {
+    "claude": "c0fd3d48b31393f7ca032575bc3467a0ccc06c9e"
+   }
+  },
+  "legacy-591fa01ab7c2": {
+   "author": "UknownPerson",
+   "source": "c0a0c54d54fd9ede",
+   "edits": {
+    "Ephemeral6": {
+     "88631ed6afe05553473c008265a6ba50d8d0e201": [
+      10
+     ]
+    }
+   }
+  },
+  "legacy-594ae19f61b6": {
+   "author": "Feynman724",
+   "source": "faf9b6730303ad9c",
+   "edits": {
+    "claude": {
+     "a01bab940af76ce87131c65831e6ed340d02ff6a": [
+      6
+     ]
+    }
+   }
+  },
+  "legacy-59d7efa1248c": {
+   "author": "Ephemeral6",
+   "source": "aa12695d19938cc7",
+   "joint": {
+    "claude": "c10f732c02ca82b9c8fd8273948f53324890575a"
+   }
+  },
+  "legacy-5a0c37c5e919": {
+   "author": "Ephemeral6",
+   "source": "0bcd58a30852890a",
+   "joint": {
+    "claude": "4daa0ae9c29bb7b6fea46301d4265a3dc8165bc6"
+   }
+  },
+  "legacy-5c1fc371b09f": {
+   "author": "Feynman724",
+   "source": "40837a1bf22e2820",
+   "edits": {
+    "claude": {
+     "a01bab940af76ce87131c65831e6ed340d02ff6a": [
+      6
+     ]
+    }
+   }
+  },
+  "legacy-5c50814b3e31": {
+   "author": "Ephemeral6",
+   "source": "4bf9f3e158379ca8",
+   "joint": {
+    "claude": "f16a1d3f0ec652f2d0aaa6b9ea07b66551f7f771"
+   }
+  },
+  "legacy-5fd87d498326": {
+   "author": "Monkeypox966",
+   "source": "af6d283a9aa70209",
+   "edits": {
+    "Ephemeral6": {
+     "5bc9565b8729480c305598ac1a12dbaa26b58cbd": [
+      6,
+      7,
+      11,
+      13,
+      14,
+      19,
+      20
+     ]
+    }
+   }
+  },
+  "legacy-5fff9744ec2c": {
+   "author": "Ephemeral6",
+   "source": "e0657244db61ba9a",
+   "joint": {
+    "claude": "37689181de6222db53da19dd3b8de3fd294b17db"
+   }
+  },
+  "legacy-600e61b35ea5": {
+   "author": "Ephemeral6",
+   "source": "483c997416414144",
+   "joint": {
+    "claude": "3bf85feb184968223663d9f6c25113b5490b5825"
+   }
+  },
+  "legacy-6136c6293146": {
+   "author": "Ephemeral6",
+   "source": "f5819684d80ebb18",
+   "joint": {
+    "claude": "f16f42e3d6112b6ac72224a532e2ef5320641c67"
+   }
+  },
+  "legacy-61737a0ab294": {
+   "author": "GavinNull",
+   "source": "6a719849d6b6d6cf",
+   "joint": {
+    "claude": "86843af63709ff4adb8d3bae36345dcded047e41"
+   }
+  },
+  "legacy-61ac00803816": {
+   "author": "Ephemeral6",
+   "source": "86c63a3668b97361",
+   "joint": {
+    "claude": "078ec0130690adc2d952d3940a15369dc063c69d"
+   }
+  },
+  "legacy-631571febbb5": {
+   "author": "Ephemeral6",
+   "source": "0f93369d186d5277",
+   "joint": {
+    "claude": "a6d6d5f5117424bf15809d5e892640dadacfaa08"
+   }
+  },
+  "legacy-63ef7db8aa29": {
+   "author": "GavinNull",
+   "source": "c1c13ed0df5baf52",
+   "joint": {
+    "claude": "2645c1c4821df41b7f308ae884593caf84df73ed"
+   }
+  },
+  "legacy-65bb571b30a1": {
+   "author": "Ephemeral6",
+   "source": "4dd7823f63ffeccc",
+   "joint": {
+    "claude": "b422c0df1863fa5772277ed7b9e8dfba87abf400"
+   }
+  },
+  "legacy-65c586723242": {
+   "author": "Ephemeral6",
+   "source": "ed9f1eabfaddf0a2",
+   "joint": {
+    "claude": "938a0465e471bf00000d9264f2cea977746f1ebf"
+   }
+  },
+  "legacy-661a1daccca2": {
+   "author": "Ephemeral6",
+   "source": "ed003869e7c03f06",
+   "joint": {
+    "claude": "b620295e031a4012e18ec219523f1fe6f66fede5"
+   }
+  },
+  "legacy-66dbe6f7ce80": {
+   "author": "Ephemeral6",
+   "source": "4d1ebcecf93253c8",
+   "joint": {
+    "claude": "d585c8c584d9d8e241b9c76fb8e6e9cd7c1c9036"
+   }
+  },
+  "legacy-673c1dd8ffb7": {
+   "author": "Monkeypox966",
+   "source": "19b8d1c25ea1d0c0",
+   "edits": {
+    "UknownPerson": {
+     "cd666fc2b94a9c0c954b9ec5319ae3da28c73c40": [
+      6,
+      7,
+      10,
+      11,
+      13,
+      14,
+      18,
+      19,
+      21
+     ]
+    }
+   }
+  },
+  "legacy-67967fb4e32c": {
+   "author": "GavinNull",
+   "source": "01fbd63683f22ecb",
+   "joint": {
+    "claude": "1db10d4cf40d0f836d949cb544f93342b8b861ef"
+   }
+  },
+  "legacy-6968db49bd6a": {
+   "author": "GavinNull",
+   "source": "86f60a0e82d9a268",
+   "joint": {
+    "claude": "1a93c6b82f74badc6888f277e2777d64db35216f"
+   }
+  },
+  "legacy-699c1130c17f": {
+   "author": "Monkeypox966",
+   "source": "73e1e259a74d5d17",
+   "edits": {
+    "Ephemeral6": {
+     "eefc569bdf75b8f5c703a279734827f7ac8cca49": [
+      6,
+      7,
+      11,
+      12,
+      13,
+      14,
+      15,
+      19,
+      20,
+      21
+     ]
+    }
+   }
+  },
+  "legacy-69e698631b51": {
+   "author": "Ephemeral6",
+   "source": "e4905151c9fcefc1",
+   "joint": {
+    "claude": "c814ca1c7d8eda3a2fcb89c01c5e53c58b288d2d"
+   }
+  },
+  "legacy-6bc6b683131e": {
+   "author": "Monkeypox966",
+   "source": "e6e68774c016312b",
+   "edits": {
+    "Ephemeral6": {
+     "0a5ba6a5af7b2b31e572345185b385e149b06100": [
+      6,
+      7,
+      10,
+      19,
+      20
+     ]
+    }
+   }
+  },
+  "legacy-6bd8b8ec7dec": {
+   "author": "Ephemeral6",
+   "source": "0fd5cd4718a70a0d",
+   "joint": {
+    "claude": "fb9af1c18cd6ff7d7a65ba3c95af225dd6c40de4"
+   }
+  },
+  "legacy-6f55fd5b18c0": {
+   "author": "UknownPerson",
+   "source": "777dccff6cfe5a25",
+   "edits": {
+    "Ephemeral6": {
+     "c551f59310e70329d0e4008f283c6c650e34c099": [
+      6,
+      7
+     ]
+    }
+   }
+  },
+  "legacy-7069c9e29926": {
+   "author": "Ephemeral6",
+   "source": "0ab851b484bed9cf",
+   "joint": {
+    "claude": "e3e664b1cd699272ddb6420aa0842a609b9405c7"
+   }
+  },
+  "legacy-7231c955a716": {
+   "author": "Ephemeral6",
+   "source": "85e44748ee684854",
+   "joint": {
+    "claude": "d576f99d7f36b51f2ff44d62d510b212572d5955"
+   }
+  },
+  "legacy-7252d5ca454e": {
+   "author": "Ephemeral6",
+   "source": "227fde4c22e59d00",
+   "joint": {
+    "claude": "64601d47ce2295e23ea835fc9df53476decb4666"
+   }
+  },
+  "legacy-725a2eb20753": {
+   "author": "GavinNull",
+   "source": "abe4881fc7d75696",
+   "joint": {
+    "claude": "95c8fe7298ea30f29345df701080a3a6c8dbe858"
+   }
+  },
+  "legacy-72a84cdb18cd": {
+   "author": "Ephemeral6",
+   "source": "c1f2961c9888f4a9",
+   "joint": {
+    "claude": "1a875bf251e0211fe9a4a60db9eafdf205bad877"
+   }
+  },
+  "legacy-7371c281723c": {
+   "author": "Ephemeral6",
+   "source": "51ab1d5372c948fb",
+   "joint": {
+    "claude": "9602ecbdb65fda36fa3ed80718f45c53cd904a44"
+   }
+  },
+  "legacy-73c0abc84b98": {
+   "author": "Monkeypox966",
+   "source": "5379d76e8875e863",
+   "edits": {
+    "Ephemeral6": {
+     "1cca3d1544751d628ba3748f75d3c2625dea10aa": [
+      6,
+      7,
+      9,
+      21,
+      24
+     ]
+    }
+   }
+  },
+  "legacy-74ab8ce7c8cf": {
+   "author": "Feynman724",
+   "source": "919a063fb2705db8",
+   "adapted": 60
+  },
+  "legacy-776d820d5a87": {
+   "author": "GavinNull",
+   "source": "63086c439ab7d11d",
+   "joint": {
+    "claude": "225f3fb6a2e9a1da50c22fa1f5d4bdc74a5c8942"
+   }
+  },
+  "legacy-7a764e1d68cc": {
+   "author": "Ephemeral6",
+   "source": "84d87a065ea4d952",
+   "joint": {
+    "claude": "9602ecbdb65fda36fa3ed80718f45c53cd904a44"
+   }
+  },
+  "legacy-7b04ae243188": {
+   "author": "Ephemeral6",
+   "source": "fddcc58a6545d445",
+   "joint": {
+    "claude": "78a668a4604c97d5bda7efd992420cad5103ff28"
+   }
+  },
+  "legacy-7bbeb94b8e72": {
+   "author": "Monkeypox966",
+   "source": "1c7c2d7eff6e7fea",
+   "edits": {
+    "UknownPerson": {
+     "a2cd35ce245c86318a1b64ba5d5bef541199c213": [
+      6,
+      7
+     ]
+    }
+   }
+  },
+  "legacy-7c50ecf24786": {
+   "author": "Monkeypox966",
+   "source": "bc1e7be7dd7fa6c4",
+   "edits": {
+    "Ephemeral6": {
+     "53813ebafb97f46b6f195d37eb960c0b7257eaab": [
+      6,
+      7,
+      10,
+      11,
+      12,
+      14,
+      19,
+      20
+     ]
+    }
+   }
+  },
+  "legacy-7daa7fbe2201": {
+   "author": "GavinNull",
+   "source": "2e179398e2e6d5cf",
+   "joint": {
+    "claude": "c153e3beaf6c7ad997f33f576527b49b47a3296d"
+   }
+  },
+  "legacy-7daae22bd7c0": {
+   "author": "Monkeypox966",
+   "source": "94c7b2da870a6322",
+   "edits": {
+    "Ephemeral6": {
+     "7164b6df864dcb4eb7e11f12f3e73671acc26c24": [
+      6,
+      7,
+      11,
+      13,
+      21,
+      22
+     ]
+    }
+   }
+  },
+  "legacy-7ede1a428765": {
+   "author": "Ephemeral6",
+   "source": "d0f68615d782b57d",
+   "joint": {
+    "claude": "14f9cd583bc377f351d60c4f27acde5fd23d8065"
+   }
+  },
+  "legacy-8100ad84c01e": {
+   "author": "Ephemeral6",
+   "source": "c29d03ecf49a7652",
+   "joint": {
+    "claude": "ffeff9ff4c9aabe64e3113aa6bfb522479af44d4"
+   }
+  },
+  "legacy-84e9de13c0df": {
+   "author": "Ephemeral6",
+   "source": "04d04f8a223005d5",
+   "joint": {
+    "claude": "ea0e3e9d408f76852906c1866aea566507f4de5e"
+   }
+  },
+  "legacy-85f36498ad14": {
+   "author": "Ephemeral6",
+   "source": "7e211707423ca3aa",
+   "joint": {
+    "claude": "33e4927cd2d041cdd006eda155d7b43bb76ab85b"
+   }
+  },
+  "legacy-87bdd825fbf0": {
+   "author": "Ephemeral6",
+   "source": "07f1a6ad8f4a72b9",
+   "joint": {
+    "claude": "e77ac6a30d7562409ac9fb205eb171802dcda34e"
+   }
+  },
+  "legacy-87cb5e4e1a4a": {
+   "author": "Ephemeral6",
+   "source": "0df0505c55fc1866",
+   "joint": {
+    "claude": "cee2d7d2e89818699b93163308d2b828d10959cc"
+   }
+  },
+  "legacy-87ea9cb034be": {
+   "author": "Ephemeral6",
+   "source": "21d67b24d20db195",
+   "joint": {
+    "claude": "2610bb6ef754dd5cde5ffac0e3ca2b75497966a8"
+   }
+  },
+  "legacy-880f4bd93f8f": {
+   "author": "GavinNull",
+   "source": "4d4dd19b416add6e",
+   "joint": {
+    "claude": "5c35cfc8f6705788e67146da9b60869ca49a6ce6"
+   }
+  },
+  "legacy-889e8db8b88b": {
+   "author": "Monkeypox966",
+   "source": "7cd141bb36161858",
+   "edits": {
+    "UknownPerson": {
+     "7d40cd3b4e5ecf2ba51391b54d7eafebf8a3edb6": [
+      6,
+      7,
+      13,
+      16,
+      20,
+      22,
+      23
+     ]
+    }
+   }
+  },
+  "legacy-88d9f52b14fc": {
+   "author": "GavinNull",
+   "source": "b0e03f69d4ecdbe7",
+   "joint": {
+    "claude": "b98a74470265a88fe3b0de9b204aa60f5022111d"
+   }
+  },
+  "legacy-88e7ad42f9a7": {
+   "author": "Ephemeral6",
+   "source": "217230920dd3072d",
+   "joint": {
+    "claude": "d0857b90e439b1fd0386484867777f4a62141845"
+   }
+  },
+  "legacy-89778815aa59": {
+   "author": "Feynman724",
+   "source": "815510774aeb6978",
+   "adapted": 60
+  },
+  "legacy-8aa4436c4dc5": {
+   "author": "Monkeypox966",
+   "source": "35dc7118be302bc4",
+   "edits": {
+    "UknownPerson": {
+     "0bd6fe290e7b0a03965a34795928a3aa771fc83b": [
+      6,
+      7,
+      10,
+      11,
+      12,
+      14,
+      21,
+      22
+     ]
+    }
+   }
+  },
+  "legacy-8c022465a346": {
+   "author": "Ephemeral6",
+   "source": "3ca1c5bb86c5386a",
+   "joint": {
+    "claude": "cce935d009dc89eb9a405134dfca2379017a61e5"
+   }
+  },
+  "legacy-8c9f9decab29": {
+   "author": "Monkeypox966",
+   "source": "deadf4776a6a1e77",
+   "edits": {
+    "Ephemeral6": {
+     "748ee9c43326e0aad3f4304078ede5da251fe423": [
+      6,
+      7,
+      10,
+      11,
+      13,
+      18
+     ]
+    }
+   }
+  },
+  "legacy-8f158ebb18fd": {
+   "author": "Monkeypox966",
+   "source": "42865ab9f9babb6d",
+   "edits": {
+    "UknownPerson": {
+     "406a679dea8dd7823e803dacf3f850932a0dd907": [
+      6,
+      7,
+      13,
+      18,
+      21,
+      22
+     ]
+    }
+   }
+  },
+  "legacy-8f6e425f3615": {
+   "author": "GavinNull",
+   "source": "d783158b07b7432b",
+   "joint": {
+    "claude": "df9143e1cef91f9b345cb3964be99a075e0f7bf6"
+   }
+  },
+  "legacy-928c6660a80a": {
+   "author": "Ephemeral6",
+   "source": "911e50986640d636",
+   "joint": {
+    "claude": "d19046b51fde881d933fb653cf8bbeacffac10d9"
+   }
+  },
+  "legacy-935976677abe": {
+   "author": "Ephemeral6",
+   "source": "0218c6203eebfddc",
+   "joint": {
+    "claude": "8a95975f22fca00c6ba795ae3995fc94c38b22d9"
+   }
+  },
+  "legacy-94cd85bb17d0": {
+   "author": "Ephemeral6",
+   "source": "f4fa6d3853f73ada",
+   "joint": {
+    "claude": "e77ac6a30d7562409ac9fb205eb171802dcda34e"
+   }
+  },
+  "legacy-96c790ebebd3": {
+   "author": "Ephemeral6",
+   "source": "c1ae29a78e14e55f",
+   "joint": {
+    "claude": "6a69c390c5bfdd4a1d8f9c8b5f6025c87994bacf"
+   }
+  },
+  "legacy-9757e14b8b1e": {
+   "author": "Monkeypox966",
+   "source": "2caab8c1428100a9",
+   "edits": {
+    "UknownPerson": {
+     "b1b0f67a7eeebedbac95d1149f4102ff21a805b0": [
+      6,
+      7,
+      10,
+      11,
+      12,
+      13,
+      16,
+      17,
+      20,
+      21
+     ]
+    }
+   }
+  },
+  "legacy-976043342f9f": {
+   "author": "Ephemeral6",
+   "source": "f80873dea17e2406",
+   "joint": {
+    "claude": "cc11830fed0085e71997937b0dff8d2781275105"
+   }
+  },
+  "legacy-98d0077434fc": {
+   "author": "Feynman724",
+   "source": "c31ae4922b2a177f",
+   "adapted": 60
+  },
+  "legacy-99e16f9ce75f": {
+   "author": "Ephemeral6",
+   "source": "58545e725096fba4",
+   "joint": {
+    "claude": "8a9cca7a575107badae6a28a50de65a0a750efaa"
+   }
+  },
+  "legacy-9a403026a657": {
+   "author": "Ephemeral6",
+   "source": "fa4cc8364c80000c",
+   "joint": {
+    "claude": "10f8268daa181d04e941e642322ae26481346ea1"
+   }
+  },
+  "legacy-9e1247d50017": {
+   "author": "Ephemeral6",
+   "source": "cc54a6dca4b4bdbf",
+   "joint": {
+    "claude": "e7b645e4911c803ec6fad9aa67a6b5c5792837fb"
+   }
+  },
+  "legacy-9e2e0258ddaf": {
+   "author": "Monkeypox966",
+   "source": "8280c077b6f0b69b",
+   "edits": {
+    "Ephemeral6": {
+     "7029255c7a9d9d997ddff5547fb78ae800460008": [
+      6,
+      7,
+      11,
+      13,
+      14,
+      15,
+      20,
+      21
+     ]
+    }
+   }
+  },
+  "legacy-a02a5b0e425a": {
+   "author": "GavinNull",
+   "source": "36a8b1a9284578e3",
+   "joint": {
+    "claude": "fa0b19b112ea6df1d1de43e76af4f213c925ba50"
+   }
+  },
+  "legacy-a29dadb46b71": {
+   "author": "Ephemeral6",
+   "source": "30c9c608da3fd4d3",
+   "joint": {
+    "claude": "82e0bd09e4d53ae021f06d62a1d318f87ca18a04"
+   }
+  },
+  "legacy-a33aa2415bb0": {
+   "author": "Monkeypox966",
+   "source": "afff6c36dd8b326c",
+   "edits": {
+    "Ephemeral6": {
+     "7a7d1c4c8189f5f706bc539b36797ef769b5f45b": [
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      15,
+      16,
+      17,
+      19
+     ]
+    }
+   }
+  },
+  "legacy-a3630d7191e6": {
+   "author": "Ephemeral6",
+   "source": "8623c472faf43f2a",
+   "joint": {
+    "claude": "80c0c5f64f262bd5772da48409ebca692e1e4ed7"
+   }
+  },
+  "legacy-a3b23f76e499": {
+   "author": "Feynman724",
+   "source": "7082f0f863756358",
+   "adapted": 60
+  },
+  "legacy-a50e6de5a43f": {
+   "author": "Ephemeral6",
+   "source": "5f3ed9b33662e6e6",
+   "joint": {
+    "claude": "bf4b200f3ff647d369e919a7c16b3829ea2e8bc6"
+   }
+  },
+  "legacy-a643f79eb26a": {
+   "author": "Ephemeral6",
+   "source": "89722d2676e64fa4",
+   "joint": {
+    "claude": "a08a2be0fc472e8b3f57dd4930f83599c0568849"
+   }
+  },
+  "legacy-a65ae5aa799c": {
+   "author": "Ephemeral6",
+   "source": "abbe540a90145a89",
+   "joint": {
+    "claude": "555e1e8ace6207f3953036e5e49d0754ad0c4e2f"
+   }
+  },
+  "legacy-a776cc3ba140": {
+   "author": "Ephemeral6",
+   "source": "f1c31b0564f2d517",
+   "joint": {
+    "claude": "7daaae1d8abed36cb0dc467b777ed5047e8f4bf4"
+   }
+  },
+  "legacy-a7e934c2609f": {
+   "author": "Monkeypox966",
+   "source": "951300a9ce7587a0",
+   "edits": {
+    "Ephemeral6": {
+     "c7df9bd224b7b1acdd49778c033788822d261464": [
+      6,
+      7,
+      14,
+      15,
+      21,
+      22
+     ]
+    }
+   }
+  },
+  "legacy-a8a41e81832c": {
+   "author": "Ephemeral6",
+   "source": "eb6474a5627d7ea0",
+   "joint": {
+    "claude": "5ae0bc2cd61aa52ce1b3bf28ddab88f415f6e5b3"
+   }
+  },
+  "legacy-a8cafad6b9b6": {
+   "author": "Feynman724",
+   "source": "3746ad402bbd8f34",
+   "edits": {
+    "claude": {
+     "a01bab940af76ce87131c65831e6ed340d02ff6a": [
+      6
+     ]
+    }
+   }
+  },
+  "legacy-a8e20d975bf8": {
+   "author": "Ephemeral6",
+   "source": "c1dfc5c88985914d",
+   "joint": {
+    "claude": "f552baca96d5c0926ad80ff91bcf240c82f99d85"
+   }
+  },
+  "legacy-aa414a0469e8": {
+   "author": "GavinNull",
+   "source": "2a2ce1affd10691f",
+   "joint": {
+    "claude": "23b06082fe4f69c169aa7fa2f73f6c5f94fbe7df"
+   }
+  },
+  "legacy-aa901273198d": {
+   "author": "Ephemeral6",
+   "source": "c1227d24071813e0",
+   "joint": {
+    "claude": "55c77d38496b37c27d1f05f214282f1728e90787"
+   }
+  },
+  "legacy-ab40143be8c2": {
+   "author": "Ephemeral6",
+   "source": "d28038a4ddbb9bfd",
+   "joint": {
+    "claude": "b530761cfee1b12be280b061601cb1fd8cf5ba1e"
+   }
+  },
+  "legacy-aee8a4d00d5d": {
+   "author": "Monkeypox966",
+   "source": "d2d658e66911d819",
+   "edits": {
+    "UknownPerson": {
+     "dd6ac5ace66aa0c5d55adfcc2b33b2f531ee870d": [
+      6,
+      7,
+      14,
+      18,
+      21,
+      22
+     ]
+    }
+   }
+  },
+  "legacy-af77ff534802": {
+   "author": "Ephemeral6",
+   "source": "f82ce55b622ae0d0",
+   "joint": {
+    "claude": "091c8ca43e4ecf936b73883379d77ee847965ad2"
+   }
+  },
+  "legacy-b0867ae5aee7": {
+   "author": "GavinNull",
+   "source": "943298545a158c1c",
+   "joint": {
+    "claude": "5900ea4227293be682686cf8b7e1d0cfb548a6b8"
+   }
+  },
+  "legacy-b1836bb0a992": {
+   "author": "Monkeypox966",
+   "source": "c271460044b7ed7f",
+   "edits": {
+    "Ephemeral6": {
+     "bffae473e81b7726c3461b5535d684d13aeeb321": [
+      6,
+      7,
+      20,
+      21
+     ]
+    }
+   }
+  },
+  "legacy-b224ee15004c": {
+   "author": "GavinNull",
+   "source": "c0c567649d5b28c6",
+   "joint": {
+    "claude": "0232974402bde337f020066cee4d8bb0cf94c884"
+   }
+  },
+  "legacy-b26125aed053": {
+   "author": "Monkeypox966",
+   "source": "36bfb1f8d9ed75b1",
+   "edits": {
+    "Ephemeral6": {
+     "ce35d127fcc70554463d74b767372bfcdb9aa493": [
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      17
+     ]
+    }
+   }
+  },
+  "legacy-b2df096e9c48": {
+   "author": "Ephemeral6",
+   "source": "100103de7f11de65",
+   "joint": {
+    "claude": "a8392031a43cde56937fec2276e8a5a7de9a6a28"
+   }
+  },
+  "legacy-b375f2f67f3f": {
+   "author": "Ephemeral6",
+   "source": "01257f63b77cd9e6",
+   "joint": {
+    "claude": "831a205860ec0096ff2296c7c679b117528d52cb"
+   }
+  },
+  "legacy-b3a7665a5b4c": {
+   "author": "Ephemeral6",
+   "source": "ea53719c06598003",
+   "joint": {
+    "claude": "aa0d14531d375d9f414f55632cd8e1f8e1b8dcd1"
+   }
+  },
+  "legacy-b42e1175eb23": {
+   "author": "Ephemeral6",
+   "source": "acd8865bf57079ca",
+   "joint": {
+    "claude": "7b1e214088a7ebdcb8357c3b05772ade7aa4bcc2"
+   }
+  },
+  "legacy-b504d77a344b": {
+   "author": "Feynman724",
+   "source": "e99578627b777d04",
+   "adapted": 60
+  },
+  "legacy-b5a4c949b387": {
+   "author": "Monkeypox966",
+   "source": "8d4f68aaeeedf69f",
+   "edits": {
+    "Ephemeral6": {
+     "7eb3a7bca0b2e3d3289309338cda5e6221e2c0bf": [
+      6,
+      7,
+      10,
+      11,
+      12,
+      13,
+      18,
+      20,
+      21
+     ]
+    }
+   }
+  },
+  "legacy-b5d7f18ea6b2": {
+   "author": "UknownPerson",
+   "source": "5e193a6dceb2ae23",
+   "edits": {
+    "Ephemeral6": {
+     "2189fa412f6b6354d9a9b9ef4e83177543cb9bb2": [
+      6,
+      7,
+      11,
+      12,
+      16,
+      17
+     ]
+    }
+   }
+  },
+  "legacy-b600f5120f99": {
+   "author": "GavinNull",
+   "source": "91e4c07bae792972",
+   "edits": {
+    "UknownPerson": {
+     "a790678f693c420598696003c1f0f78789689360": [
+      6
+     ]
+    }
+   }
+  },
+  "legacy-b7313845244b": {
+   "author": "Ephemeral6",
+   "source": "268deef8242695c2",
+   "joint": {
+    "claude": "9a861646452ddff516813ee4f7628cd504b4b136"
+   }
+  },
+  "legacy-b807995432ec": {
+   "author": "Ephemeral6",
+   "source": "fae20c205611020f",
+   "joint": {
+    "claude": "1e53e4fe4eb63cf03df23337ee8abaf99359959e"
+   }
+  },
+  "legacy-b84be24a69df": {
+   "author": "Ephemeral6",
+   "source": "ca29578ec4c14873",
+   "joint": {
+    "claude": "f359ba1728c6afe1359eccce830ec4abe9c76dc5"
+   }
+  },
+  "legacy-b85e435c9f43": {
+   "author": "Ephemeral6",
+   "source": "dd2cc2fb3eabedac",
+   "joint": {
+    "claude": "ce8a4566a51699c4f79af7434e1c63f044273ebf"
+   }
+  },
+  "legacy-b8ab4a9460c8": {
+   "author": "Ephemeral6",
+   "source": "9553c0fc1480cf27",
+   "joint": {
+    "claude": "6e93322142edc628fcd2f8b33ef7c72d66224570"
+   }
+  },
+  "legacy-b8df453e94f8": {
+   "author": "UknownPerson",
+   "source": "35b8a187e76d7176",
+   "edits": {
+    "Ephemeral6": {
+     "067ca79738757a4cb53be7b14ed66e8d7be238af": [
+      6,
+      7,
+      9,
+      11,
+      12
+     ]
+    }
+   }
+  },
+  "legacy-b9d569020b69": {
+   "author": "GavinNull",
+   "source": "dbedc5ff3b43371f",
+   "joint": {
+    "claude": "b8bca284a4dbdddbc100e655175aa02327eae2ed"
+   }
+  },
+  "legacy-ba268beb11e6": {
+   "author": "Ephemeral6",
+   "source": "eac99bd1d1e224ef",
+   "joint": {
+    "claude": "986ad3aebe36680a52378c29405f8ecb194a81cc"
+   }
+  },
+  "legacy-ba6378bed973": {
+   "author": "GavinNull",
+   "source": "ec5d7ed82a8bda9d",
+   "joint": {
+    "claude": "1642ce0adca3ab10ff80619acd17ca6556334e9b"
+   }
+  },
+  "legacy-babadd8a25fd": {
+   "author": "Ephemeral6",
+   "source": "347271a26f6ddf56",
+   "joint": {
+    "claude": "8c8a34cc9dc4d3f57229dfee7b2e1d4d2d14cf37"
+   }
+  },
+  "legacy-bac4b15aad4d": {
+   "author": "Ephemeral6",
+   "source": "6362bbe777fb2f48",
+   "joint": {
+    "claude": "8979b91967091ab17974e7e4c2564e674ce287fe"
+   }
+  },
+  "legacy-bb1da2abc10f": {
+   "author": "GavinNull",
+   "source": "85dbbc8cf0465da4",
+   "joint": {
+    "claude": "f28a8932300f45f1fd57605b79832b391928ee5f"
+   },
+   "edits": {
+    "claude": {
+     "f7eac66ad23b72a8d8fee7201b9491ab42999d88": [
+      6,
+      7,
+      10,
+      16
+     ]
+    }
+   }
+  },
+  "legacy-bdbcf12dc24e": {
+   "author": "GavinNull",
+   "source": "e3a8f551b52f3133",
+   "joint": {
+    "claude": "76973dac2848a00abac33784c20eea973bff4402"
+   }
+  },
+  "legacy-bf91c0143051": {
+   "author": "Ephemeral6",
+   "source": "a7af03c7fac441e9",
+   "joint": {
+    "claude": "bf4b200f3ff647d369e919a7c16b3829ea2e8bc6"
+   }
+  },
+  "legacy-c01f6ea0ecb8": {
+   "author": "Ephemeral6",
+   "source": "e54c202f56d9adb7",
+   "joint": {
+    "claude": "a52b665ea971ea066597737d162624955f6fad58"
+   }
+  },
+  "legacy-c21aa80b48ac": {
+   "author": "Ephemeral6",
+   "source": "6cd5009d284f320f",
+   "joint": {
+    "claude": "7b33989065627621c3522b3c5239597159372e36"
+   }
+  },
+  "legacy-c2b674968557": {
+   "author": "GavinNull",
+   "source": "438bb7e46bc4aa2b",
+   "joint": {
+    "claude": "f97dc5113d90a11088bfc0b8c1635a45c493ee7f"
+   }
+  },
+  "legacy-c2f48679db86": {
+   "author": "Ephemeral6",
+   "source": "adcbe2a6233eab0b",
+   "joint": {
+    "claude": "53247415139690f6ed7e8794094df69103079029"
+   }
+  },
+  "legacy-c2f83264f1dd": {
+   "author": "GavinNull",
+   "source": "e344c74ed202caf3",
+   "joint": {
+    "claude": "99d65b17f5ace09b9e8f821860f388f87634be1b"
+   }
+  },
+  "legacy-c4569d21f24b": {
+   "author": "Ephemeral6",
+   "source": "1d973b0c888e6d0f",
+   "joint": {
+    "claude": "e97cd3cad1e21e672aa92d03775f36ca981c66e7"
+   }
+  },
+  "legacy-c4c0f9ed1532": {
+   "author": "GavinNull",
+   "source": "6a9e43f14ce8d541",
+   "joint": {
+    "claude": "c9840dcecd357564b1be6556cfce1181f968dbb3"
+   }
+  },
+  "legacy-c6be26e1807d": {
+   "author": "Monkeypox966",
+   "source": "36f2a8ff3081704b",
+   "edits": {
+    "Ephemeral6": {
+     "2aa70b13858c06fda053cc33b3be5640647a7c94": [
+      6,
+      7,
+      10,
+      12,
+      17,
+      19,
+      20
+     ]
+    }
+   }
+  },
+  "legacy-c979727c2344": {
+   "author": "Ephemeral6",
+   "source": "aa834e0efb217ea4",
+   "joint": {
+    "claude": "b6658f6b9ff1e432de706fa27a93237573880630"
+   }
+  },
+  "legacy-cb82eb448265": {
+   "author": "Monkeypox966",
+   "source": "4ef9ccd129c39478",
+   "edits": {
+    "Ephemeral6": {
+     "296aa465bc2add28801bf64affe54cf5a8bcc3fa": [
+      6,
+      7,
+      15,
+      23,
+      24
+     ]
+    }
+   }
+  },
+  "legacy-cb9962fcd82e": {
+   "author": "Monkeypox966",
+   "source": "a369ad4cf42c3e12",
+   "edits": {
+    "Ephemeral6": {
+     "c759bc19f5dcaee6dace584957dffa2088a86d00": [
+      6,
+      7,
+      12,
+      13,
+      14,
+      15,
+      16,
+      20,
+      22,
+      24
+     ]
+    }
+   }
+  },
+  "legacy-cd53afb87836": {
+   "author": "UknownPerson",
+   "source": "4bcd7f7066a2e68e",
+   "edits": {
+    "Ephemeral6": {
+     "92c4d9aa69a63efaa9718de085f1fa237b2e11a5": [
+      6,
+      7,
+      10,
+      11,
+      12
+     ]
+    }
+   }
+  },
+  "legacy-d02caa95deff": {
+   "author": "GavinNull",
+   "source": "44024c97794ae656",
+   "joint": {
+    "claude": "187eebd121a4241b0325afe355b528966041ef43"
+   }
+  },
+  "legacy-d063c0b564b2": {
+   "author": "Ephemeral6",
+   "source": "e4ca425e613506fc",
+   "joint": {
+    "claude": "9125c824297b11f1b1f5c3d50bf855e2b1e9eb26"
+   }
+  },
+  "legacy-d1500b2a7e39": {
+   "author": "Ephemeral6",
+   "source": "ee967561c9e23631",
+   "joint": {
+    "claude": "a08a2be0fc472e8b3f57dd4930f83599c0568849"
+   }
+  },
+  "legacy-d295b7432616": {
+   "author": "Ephemeral6",
+   "source": "80715afbbe94c76e",
+   "joint": {
+    "claude": "643cd74ddb2db44c844c7d49f8373697836bd649"
+   }
+  },
+  "legacy-d29da9063c3f": {
+   "author": "Ephemeral6",
+   "source": "0e93f3600c522e12",
+   "joint": {
+    "claude": "72d4e80893eb19f4bc302b5b415f8513a3610077"
+   }
+  },
+  "legacy-d41a0ab43953": {
+   "author": "UknownPerson",
+   "source": "2f708c54cf2772d8",
+   "edits": {
+    "Ephemeral6": {
+     "df3b02cff29436c64ce5e2a198fc7654016a57ec": [
+      6,
+      7,
+      10,
+      11,
+      15
+     ]
+    }
+   }
+  },
+  "legacy-d58170daa3b5": {
+   "author": "Ephemeral6",
+   "source": "1521d060ca98e158",
+   "joint": {
+    "claude": "238849df4f9eb19731360fd1e886ff9eb68ed641"
+   }
+  },
+  "legacy-d5bb728c6883": {
+   "author": "UknownPerson",
+   "source": "843894f77e2e086d",
+   "edits": {
+    "Ephemeral6": {
+     "88631ed6afe05553473c008265a6ba50d8d0e201": [
+      7
+     ]
+    }
+   }
+  },
+  "legacy-d6cc05efe486": {
+   "author": "GavinNull",
+   "source": "f24420026463e361",
+   "joint": {
+    "claude": "dcc25e8f6518d71767bd28c94f33543f689e13ec"
+   }
+  },
+  "legacy-d74638244016": {
+   "author": "Ephemeral6",
+   "source": "6e3e4f19846cec4d",
+   "joint": {
+    "claude": "9731940d7fab7a9869631738362b17a3fd83d2d1"
+   }
+  },
+  "legacy-d76ec0ac0cc9": {
+   "author": "Monkeypox966",
+   "source": "9cbabb65f2004957",
+   "edits": {
+    "Ephemeral6": {
+     "dbab52130e2ed6d64c55b7c56a32a0df9c1d62a3": [
+      6,
+      7,
+      12,
+      13,
+      16,
+      17,
+      21,
+      22,
+      25
+     ]
+    }
+   }
+  },
+  "legacy-da1192296918": {
+   "author": "Ephemeral6",
+   "source": "7dfe97a3585a62ff",
+   "joint": {
+    "claude": "4d5c3c4fe4752473c3dc9d72316714db880bf1c8"
+   }
+  },
+  "legacy-da7c4cdd94ab": {
+   "author": "Ephemeral6",
+   "source": "ff3b3a624b22b1da",
+   "joint": {
+    "claude": "112b5a72747bbfbf516c5505360464a9bf79aeb9"
+   }
+  },
+  "legacy-dafe3d3ec2bb": {
+   "author": "GavinNull",
+   "source": "46dd2b6787719cbb",
+   "joint": {
+    "claude": "e81cdd86dc9f9af06c838da114df51825259a672"
+   }
+  },
+  "legacy-dd3b6e4ec39f": {
+   "author": "Monkeypox966",
+   "source": "db090ef65e95edb6",
+   "edits": {
+    "Ephemeral6": {
+     "24e9ca28cf3f5012b265701fc8187c866c491305": [
+      6,
+      7,
+      13,
+      14,
+      15,
+      20,
+      21
+     ]
+    }
+   }
+  },
+  "legacy-ddff65d831ad": {
+   "author": "Monkeypox966",
+   "source": "6cba0c1127588ed4",
+   "edits": {
+    "Ephemeral6": {
+     "4cafee2f10f262d89ee98d34206b3d21d9bd73b6": [
+      6,
+      7,
+      10,
+      12,
+      17,
+      19,
+      20
+     ]
+    }
+   }
+  },
+  "legacy-df9d5da1d40a": {
+   "author": "Monkeypox966",
+   "source": "c7bcb98381332f03",
+   "edits": {
+    "UknownPerson": {
+     "b493e82edcfbe3ef980495a475e22076aaed8e58": [
+      6,
+      7,
+      13,
+      21,
+      22
+     ]
+    }
+   }
+  },
+  "legacy-dfc65d888467": {
+   "author": "Ephemeral6",
+   "source": "ba8596ff28ef88b5",
+   "joint": {
+    "claude": "4b6b3d5b2870929e8a9bca4052ad70badce608e2"
+   }
+  },
+  "legacy-e1295cec073b": {
+   "author": "Ephemeral6",
+   "source": "770807fb02ad44d7",
+   "joint": {
+    "claude": "7a2c9e8f03b37f63b5349dc7a27edd3180950670"
+   }
+  },
+  "legacy-e2b47aa0f6fc": {
+   "author": "GavinNull",
+   "source": "1158b26eb1f83ead",
+   "joint": {
+    "claude": "2c49393fe512609740a5c17010fc43f017d99a26"
+   }
+  },
+  "legacy-e3c8b6d8c140": {
+   "author": "Ephemeral6",
+   "source": "30d53e0fff75940b",
+   "joint": {
+    "claude": "803c7b9fbf64526c72b19324153144d0b20127b4"
+   }
+  },
+  "legacy-e42340a01de6": {
+   "author": "Ephemeral6",
+   "source": "10e06f6d7d889f19",
+   "joint": {
+    "claude": "86910d9295ac507f86903022ba307e0a528539f6"
+   }
+  },
+  "legacy-e5676b67a67b": {
+   "author": "Ephemeral6",
+   "source": "dcac22e2aec1c63c",
+   "joint": {
+    "claude": "a70a6251b45a6b73b9b940dda920b70138c53374"
+   }
+  },
+  "legacy-e60bd2b40b7a": {
+   "author": "Ephemeral6",
+   "source": "6d2dd6238329f7a7",
+   "joint": {
+    "claude": "8cdc2cf72eb26d7ccc29a67a911a0e775c0c6255"
+   }
+  },
+  "legacy-e90406c6ee87": {
+   "author": "Feynman724",
+   "source": "02ee30700381efd7",
+   "adapted": 60
+  },
+  "legacy-e9153f230291": {
+   "author": "Ephemeral6",
+   "source": "7bd4e7f6064ad5e4",
+   "joint": {
+    "claude": "06eea6e0937c986f8975d4e344397cc742beacdb"
+   }
+  },
+  "legacy-ec4a5875d4ac": {
+   "author": "UknownPerson",
+   "source": "2c3e68b57d81df4f",
+   "edits": {
+    "Ephemeral6": {
+     "355f15c082ca34d9b47917b20cdd494a56a69568": [
+      6,
+      7,
+      12,
+      13,
+      17,
+      18
+     ]
+    }
+   }
+  },
+  "legacy-ec71e390ed7b": {
+   "author": "Ephemeral6",
+   "source": "a2e8166f09021c34",
+   "joint": {
+    "claude": "c73a7822ab01f755520a00f41241e3f26647e6c5"
+   }
+  },
+  "legacy-ed4f799e1370": {
+   "author": "Monkeypox966",
+   "source": "6b014347f2f237fb",
+   "edits": {
+    "Ephemeral6": {
+     "a1b8b24700094f0b17336436567ca111723f7596": [
+      6,
+      7,
+      10,
+      11,
+      16,
+      17
+     ]
+    }
+   }
+  },
+  "legacy-ef16115206c0": {
+   "author": "UknownPerson",
+   "source": "52f04c01248f98ba",
+   "edits": {
+    "Ephemeral6": {
+     "88631ed6afe05553473c008265a6ba50d8d0e201": [
+      7
+     ]
+    }
+   }
+  },
+  "legacy-ef4de45b09a4": {
+   "author": "Monkeypox966",
+   "source": "cc17d713fabca93c",
+   "edits": {
+    "Ephemeral6": {
+     "603c8f0c61e96b0c9bcbaacafa64abb6508d6155": [
+      6,
+      7,
+      11,
+      18,
+      20,
+      21
+     ]
+    }
+   }
+  },
+  "legacy-f08598874b88": {
+   "author": "Ephemeral6",
+   "source": "691bdff6d02d763e",
+   "joint": {
+    "claude": "bb5cc0169c7208fc8263574fa24e1fa9bbce1fc5"
+   }
+  },
+  "legacy-f0af94331486": {
+   "author": "Ephemeral6",
+   "source": "f1e64924290f5e07",
+   "joint": {
+    "claude": "108a42fa1e856599b91d9176a751911ceffe895f"
+   }
+  },
+  "legacy-f205647a7c32": {
+   "author": "Ephemeral6",
+   "source": "c2f63cd4360f1ec7",
+   "joint": {
+    "claude": "4dc95c3de54027c607b7e2a5e5ee440d7370310c"
+   }
+  },
+  "legacy-f23ee50676c1": {
+   "author": "Ephemeral6",
+   "source": "7bb82c0da13c2759",
+   "joint": {
+    "claude": "7f45786c9b6eec5a92f9d83398632dfb8f66f9db"
+   }
+  },
+  "legacy-f29af32afa5e": {
+   "author": "GavinNull",
+   "source": "d1fceb2b01b3109c",
+   "joint": {
+    "claude": "a2812d9ec4af828f95910ad17448b400ba11d891"
+   }
+  },
+  "legacy-f2bfca58fc4e": {
+   "author": "Ephemeral6",
+   "source": "d3c58d25b197b758",
+   "joint": {
+    "claude": "97948e3886d234e454e1855eb97e1f01ded0ea55"
+   }
+  },
+  "legacy-f3aadea2e60e": {
+   "author": "Feynman724",
+   "source": "3587e4b03d3bef10",
+   "adapted": 60
+  },
+  "legacy-f3f16658bb67": {
+   "author": "GavinNull",
+   "source": "1ce92d79d168b9cc",
+   "joint": {
+    "claude": "71e693d5bab11bad0aa9f0d3b340b76daa0156bc"
+   }
+  },
+  "legacy-f45b4b35517f": {
+   "author": "Ephemeral6",
+   "source": "959299a599e65d9b",
+   "joint": {
+    "claude": "5ac4501704a6f71d1e220ba03c24c138a0da536c"
+   }
+  },
+  "legacy-f61afbac5e96": {
+   "author": "Ephemeral6",
+   "source": "be4327e0151aa23c",
+   "joint": {
+    "claude": "783890194f14e477d75a5ddc9f593014669b239e"
+   }
+  },
+  "legacy-f7559f30ae6a": {
+   "author": "Ephemeral6",
+   "source": "b2807e61df2d60c1",
+   "joint": {
+    "claude": "7ab9c454013169d7e0ff98ca63ae8f2d121c3bfa"
+   }
+  },
+  "legacy-f76d64e22988": {
+   "author": "Ephemeral6",
+   "source": "9de55b328e63078c",
+   "joint": {
+    "claude": "f396c0040d04e216fbb1241b900bc683f4004e6e"
+   }
+  },
+  "legacy-f86ca6245087": {
+   "author": "Ephemeral6",
+   "source": "fc7aeebb05742686",
+   "joint": {
+    "claude": "295c9cb31598dd213c24213f0b34e4534a6cb757"
+   }
+  },
+  "legacy-f94a0f9eb8ed": {
+   "author": "Monkeypox966",
+   "source": "2c7c02982cacbd0e",
+   "edits": {
+    "UknownPerson": {
+     "8a450e455cf4868ec9891eee078a20f3945040cf": [
+      6,
+      7,
+      11,
+      12,
+      13,
+      16,
+      17,
+      20,
+      21
+     ]
+    }
+   }
+  },
+  "legacy-f94ebe7d162a": {
+   "author": "Feynman724",
+   "source": "d016c3e7459cc7d8",
+   "adapted": 60
+  },
+  "legacy-f9c8b4e1cffe": {
+   "author": "Ephemeral6",
+   "source": "9197d8dd0f08dace",
+   "joint": {
+    "claude": "e61aeb53edf0f262f7e8bd3d4859dbcc8e388f0d"
+   }
+  },
+  "legacy-fa2c55c522bc": {
+   "author": "Ephemeral6",
+   "source": "96971997e8f6e080",
+   "joint": {
+    "claude": "1afd1afea00c99b0dea3c59317ca63d316e99872"
+   }
+  },
+  "legacy-fa3ccb95e01c": {
+   "author": "Feynman724",
+   "source": "d9ea8c3b04e6d8db",
+   "adapted": 60
+  },
+  "legacy-fcd9eda19e53": {
+   "author": "Ephemeral6",
+   "source": "37ddfb6175827290",
+   "joint": {
+    "claude": "4e56433563024074fe80b6f0fed5753e4bd57c67"
+   }
+  },
+  "legacy-fd01db3d8533": {
+   "author": "Ephemeral6",
+   "source": "51b817c20e356fc3",
+   "joint": {
+    "claude": "729395ed8547893243b823169ba02aca882f0691"
+   }
+  },
+  "legacy-fd2316203e34": {
+   "author": "Ephemeral6",
+   "source": "c9577110424b75d5",
+   "joint": {
+    "claude": "ac73f0fb9022cb0815848268965c5f0631ed589a"
+   }
+  },
+  "legacy-fda95f8a38c8": {
+   "author": "Ephemeral6",
+   "source": "55e0a0eba259a8ac",
+   "joint": {
+    "claude": "ea835321e27aab5c96a1f48b9979e6d4d76bcae5"
+   }
+  },
+  "legacy-fdf70b6d7759": {
+   "author": "Ephemeral6",
+   "source": "74886955d8bdaa2e",
+   "joint": {
+    "claude": "e7b645e4911c803ec6fad9aa67a6b5c5792837fb"
+   }
+  },
+  "legacy-fe9211986637": {
+   "author": "Monkeypox966",
+   "source": "a65e7345ab008042",
+   "edits": {
+    "Ephemeral6": {
+     "7f5d2ea067167229c2823517c90590428277ab29": [
+      6,
+      7,
+      13,
+      15,
+      16,
+      18,
+      22,
+      23,
+      24,
+      26,
+      27
+     ]
+    }
+   }
+  },
+  "legacy-ffbd2121f048": {
+   "author": "Monkeypox966",
+   "source": "57f5a6df919960aa",
+   "edits": {
+    "Ephemeral6": {
+     "2165f9ab763c52152a0c870cdf2e4716f7fa9542": [
+      6,
+      7,
+      10,
+      11,
+      12,
+      17
+     ]
+    }
+   }
+  },
+  "planet-temperature-percent": {
+   "author": "GavinNull",
+   "source": "245196fc1afe4993",
+   "joint": {
+    "claude": "4298e23cc52391faab66352d2465cff72c3e2742"
+   },
+   "adapted": 38
+  }
+ }
+}

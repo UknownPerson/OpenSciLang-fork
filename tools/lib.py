@@ -368,10 +368,15 @@ class World:
         return t.id, ([t.id] if t.claim else [])
 
 
+def archived(problem):
+    """Archive IDs remain readable but are not active research topics."""
+    return problem in CONFIG.get("archives", [])
+
+
 def problems(root=ROOT):
-    """全部课题。community.json 的 order 中列出的排在前面。"""
+    """活跃课题。community.json 的 order 中列出的排在前面。"""
     first = CONFIG.get("order", [])
-    names = [p.parent.parent.name for p in (root / "problems").glob("*/entries/*.md") if p.stem == p.parent.parent.name]
+    names = [p.parent.parent.name for p in (root / "problems").glob("*/entries/*.md") if p.stem == p.parent.parent.name and not archived(p.stem)]
     return sorted(names, key=lambda n: (first.index(n) if n in first else len(first), n))
 
 

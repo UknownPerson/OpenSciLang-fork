@@ -20,7 +20,7 @@
 | [An Investigation of the Indentation Elastic Modulus for Metal Films on Flexible Substrates Considering the Substrate Ef…](https://doi.org/10.3390/ma18010154) | [已知基底权重时，式 (6) 可反推薄膜柔量](legacy-15dfbcacd6dc.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Application of Generalized S-Transform in the Measurement of Dynamic Elastic Modulus](https://doi.org/10.3390/app14145995) | [九件试样中，GST 的共振频率重复测量标准差有七件低于 FFT，其中五件的均值却离扫频参考读数更远](legacy-6c6bf4b81143.zh.md) | 复核 | 未经他人验证 | UknownPerson |
 | [Application of Pipe Ring Notched Tensile (PRNT) Specimens to Fracture Mechanics Testing of Ductile Metallic Materials](https://doi.org/10.3390/met15040410) | [P235TR1 管环缺口拉伸模型中，裂宽比相同不足以沿用塑性 J 的几何标定](legacy-1f37cbf94217.zh.md) | 提案 | 未经他人验证 | UknownPerson |
-| [Benchmarking the Elastic Modulus of Conjugated Polymers with Nanoindentation](https://doi.org/10.1021/acs.macromol.4c03081) | [取约化模量 1173 MPa、泊松比 0.35，式 (4) 算得 1029.3 MPa，原文报告 938 MPa](legacy-a776cc3ba140.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Benchmarking the Elastic Modulus of Conjugated Polymers with Nanoindentation](https://doi.org/10.1021/acs.macromol.4c03081) | [取约化模量 1173 MPa、泊松比 0.35，式 (4) 算得 1029.3 MPa，原文报告 938 MPa](legacy-a776cc3ba140.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
 | [Comparison of Elastic Modulus Calculations in ASTM D7205 and CSA S806 for CFRP Rebar Under Elevated Temperature](https://doi.org/10.3390/polym17152143) | [固定碳纤维复合材料试样或合成曲线，只改弦模量的计算区间，检查舍入后的差异是否仍超过指定阈值](legacy-be06ff7cb6a8.zh.md) | 反例 | 未经他人验证 | UknownPerson |
 | [Degradation of Elastic Modulus of Ordinary Concrete Under Flexural Fatigue Loading](https://doi.org/10.3390/infrastructures11030099) | [由六组弯曲疲劳数据复核模量衰减速率与应力范围的关系](legacy-d300c91e308a.zh.md) | 复核 | 未经他人验证 | UknownPerson |
 | [Densification: A Route towards Enhanced Thermal Conductivity of Epoxy Composites](https://doi.org/10.3390/polym13020286) | [同一试样复热后损失的热导率恢复了约 93%](legacy-09c6683c66eb.zh.md) | 提案 | 未经他人验证 | UknownPerson |
@@ -51,6 +51,12 @@
 | [The Effect of Hybridized Carbon Nanotubes, Silica Nanoparticles, and Core-Shell Rubber on Tensile, Fracture Mechanics a…](https://doi.org/10.3390/nano9071057) | [橡胶与二氧化硅混合配方的断裂韧度高于两种单填料配方](legacy-2eab008ab010.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [The Effects of Graphene Oxide and Reduced Graphene Oxide Conductive Additives on Activated Carbon Supercapacitors](https://doi.org/10.3390/pr10112190) | [四组电容器循环数据能否同时满足斜率、标准差与决定系数](legacy-95602faa389d.zh.md) | 反例 | 未经他人验证 | UknownPerson |
 | [Thermal Flow Meter with Integrated Thermal Conductivity Sensor](https://doi.org/10.3390/mi14071280) | [合成传感器算例中，固定温差时气隙加倍使单位长度热流减半](legacy-1e6d6120e980.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [式 (4) 将 P3HT 的约化模量换算为 1029.3 MPa，文中给出 938 MPa](verify-8-p3ht-modulus.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:38 |
 
 ## 参与
 

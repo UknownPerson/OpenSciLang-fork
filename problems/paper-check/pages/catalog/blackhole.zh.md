@@ -17,7 +17,6 @@
 |---|---|---|---|
 | 2026 | [Impact of black hole spin on low-mass black hole–neutron star mergers](https://doi.org/10.1093/mnras/stag652)  | `blackhole-708fabefb185` | [1](../../../pool/pages/legacy-8100ad84c01e.zh.md) |
 | 2025 | [Complex Riemannian Spacetime: Removal of Black Hole Singularities and Black Hole Paradoxes](https://doi.org/10.3390/axioms14060440)  | `blackhole-460a93333574` | [1](../../../pool/pages/legacy-66dbe6f7ce80.zh.md) |
-| 2025 | [Measuring Supermassive Black Hole Masses with H2O Megamasers: Observations, Methods, and Implications for Black Hole Demographics](https://doi.org/10.3390/universe11120415)  | `blackhole-577c4aad48d7` | [1](../../../pool/pages/legacy-880f4bd93f8f.zh.md) |
 | 2025 | [Transition between Schwarzschild black hole and string black hole](https://doi.org/10.1103/mxdb-2j39)  | `blackhole-90ca75ace4d7` | [1](../../../pool/pages/legacy-babadd8a25fd.zh.md) |
 | 2020 | [Strong cosmic censorship in the BTZ black hole](https://doi.org/10.1007/jhep06%282020%29038)  | `blackhole-463fb71c4d4b` | [1](../../../pool/pages/legacy-21c664200896.zh.md) |
 
@@ -117,6 +116,7 @@
 | 2025 | [Kerr effective black hole geometries in supergravity](https://doi.org/10.1103/zp85-xym1)  | `blackhole-0719a752f9ad` | — |
 | 2025 | [Little Red Dots as direct-collapse black hole nurseries](https://doi.org/10.1093/mnras/staf1362)  | `blackhole-6ed0883478e1` | — |
 | 2025 | [Mass-gap Black Holes in Coalescing Neutron Star–Black Hole Binaries](https://doi.org/10.3847/1538-4357/adec6d)  | `blackhole-58f639baf6ac` | — |
+| 2025 | [Measuring Supermassive Black Hole Masses with H2O Megamasers: Observations, Methods, and Implications for Black Hole Demographics](https://doi.org/10.3390/universe11120415)  | `blackhole-577c4aad48d7` | [1](../../../pool/pages/legacy-880f4bd93f8f.zh.md) |
 | 2025 | [Misaligned External Gas Acquisition Boosts Central Black Hole Activities](https://doi.org/10.3847/1538-4357/ae08a4)  | `blackhole-e093eb9254a7` | — |
 | 2025 | [Multimessenger Probes of Supermassive Black Hole Spin Evolution](https://doi.org/10.3847/1538-4357/ad9ea9)  | `blackhole-262c28a6ac47` | — |
 | 2025 | [Non-Singular “Gauss” Black Hole from Non-Locality](https://doi.org/10.3390/universe11040112)  | `blackhole-7b9d3176a6d5` | — |

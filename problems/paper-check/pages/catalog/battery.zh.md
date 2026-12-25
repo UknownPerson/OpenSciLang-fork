@@ -17,7 +17,6 @@
 |---|---|---|---|
 | 2025 | [Global Supply of Secondary Lithium from Lithium-Ion Battery Recycling](https://doi.org/10.3390/recycling10040122)  | `battery-30fef4a4b5e1` | [1](../../../pool/pages/legacy-a29dadb46b71.zh.md) |
 | 2024 | [Lithium-Ion Battery Life Prediction Using Deep Transfer Learning](https://doi.org/10.3390/batteries10120434)  | `battery-169e4009e545` | [1](../../../pool/pages/legacy-ba268beb11e6.zh.md) |
-| 2023 | [Determination of Lithium-Ion Battery Capacity for Practical Applications](https://doi.org/10.3390/batteries9090459)  | `battery-a30c518f6b84` | [1](../../../pool/pages/legacy-ba6378bed973.zh.md) |
 | 2019 | [Comparative Life Cycle Assessment of Mobile Power Banks with Lithium-Ion Battery and Lithium-Ion Polymer Battery](https://doi.org/10.3390/su11195148)  | `battery-909bd9449fc6` | [1](../../../pool/pages/legacy-f2bfca58fc4e.zh.md) |
 
 ## 其他候选论文
@@ -167,6 +166,7 @@
 | 2023 | [An Improved LSTNet Approach for State-of-Health Estimation of Automotive Lithium-Ion Battery](https://doi.org/10.3390/electronics12122647)  | `battery-b207b206b1a1` | — |
 | 2023 | [An unscented kalman filtering method for estimation of state-of-charge of lithium-ion battery](https://doi.org/10.3389/fenrg.2022.998002)  | `battery-962ff874a84f` | — |
 | 2023 | [Calendar Aging Effect on the Open Circuit Voltage of Lithium-Ion Battery](https://doi.org/10.3390/en16134869)  | `battery-f5559e1a493d` | — |
+| 2023 | [Determination of Lithium-Ion Battery Capacity for Practical Applications](https://doi.org/10.3390/batteries9090459)  | `battery-a30c518f6b84` | [1](../../../pool/pages/legacy-ba6378bed973.zh.md) |
 | 2023 | [Hybrid Modeling of Lithium-Ion Battery: Physics-Informed Neural Network for Battery State Estimation](https://doi.org/10.3390/batteries9060301)  | `battery-43c6b0fd3411` | — |
 | 2023 | [Lithium-Ion Battery Aging Analysis of an Electric Vehicle Fleet Using a Tailored Neural Network Structure](https://doi.org/10.3390/app13074448)  | `battery-18ca179f45d6` | — |
 | 2023 | [Lithium-Ion Battery Health Estimation Using an Adaptive Dual Interacting Model Algorithm for Electric Vehicles](https://doi.org/10.3390/app13021132)  | `battery-932ff0bc2e02` | — |

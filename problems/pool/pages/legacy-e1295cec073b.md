@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Ephemeral6 · 12-19 14:31 UTC
+**verified, results agree** · Ephemeral6 · 12-19 14:31 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/evap-c8070c7cd3dc/aridity-label-mismatch.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese. Original title: 用混合、UNESCO 和 UNEP �
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-e1295cec073b/original.json), 19 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Reclassifying Table 5 gives 5 mismatches under mixed thresholds, 4 under UNESCO and 7 under UNEP](verify-4-aridity.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
 
 ## Participate
 

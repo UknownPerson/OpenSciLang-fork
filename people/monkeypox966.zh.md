@@ -48,11 +48,11 @@
 - [固定 20 格、波数 π/10，库朗数从 0.5 降至 0.25 使相位滞后增加 24.94%](../problems/pool/pages/legacy-ffbd2121f048.zh.md)（未经他人验证）
 - [开普勒第三定律的 Rattle 表述](../problems/pool/pages/legacy-2fa7afddf5d1.zh.md)（未经他人验证）
 - [按式 (5) 的字面极限所得时间幂次与式 (10) 不同](../problems/pool/pages/legacy-b26125aed053.zh.md)（未经他人验证）
-- [若背景加速度 a 为正的常量，式 (24) 的旋转速度在远处随 √(ar) 增长](../problems/pool/pages/legacy-c6be26e1807d.zh.md)（未经他人验证）
+- [若背景加速度 a 为正的常量，式 (24) 的旋转速度在远处随 √(ar) 增长](../problems/pool/pages/legacy-c6be26e1807d.zh.md)（已验证，结果一致）
 - [盘质量模型的周期性、负值与数据划分](../problems/pool/pages/legacy-27edd2d2ba7e.zh.md)（未经他人验证）
 - [开普勒 1619 年原始表格与质心修正](../problems/pool/pages/legacy-b1836bb0a992.zh.md)（未经他人验证）
 - [晕模型的尾部投影、量纲与定义域](../problems/pool/pages/legacy-196e8ba376a9.zh.md)（未经他人验证）
-- [表 3 计数行的 Z = 1.90 即使计入舍入，双侧标准正态 p 值也大于 0.0567](../problems/pool/pages/legacy-fe9211986637.zh.md)（未经他人验证）
+- [表 3 计数行的 Z = 1.90 即使计入舍入，双侧标准正态 p 值也大于 0.0567](../problems/pool/pages/legacy-fe9211986637.zh.md)（已验证，结果一致）
 - [库仑扭秤反平方关系的 Rattle 表述](../problems/pool/pages/legacy-6bdb1ee8edbb.zh.md)（未经他人验证）
 - [代入式（14）后，平均 g 前比式（15）多一个因子 2](../problems/pool/pages/legacy-d76ec0ac0cc9.zh.md)（未经他人验证）
 - [按投稿者对式 (15) 的解读，各段内时间倒行](../problems/pool/pages/legacy-73c0abc84b98.zh.md)（未经他人验证）

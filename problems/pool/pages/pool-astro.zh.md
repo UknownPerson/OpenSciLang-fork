@@ -23,7 +23,7 @@
 | [Complex Riemannian Spacetime: Removal of Black Hole Singularities and Black Hole Paradoxes](https://doi.org/10.3390/axioms14060440) | [当 Rᵣ = rₛ 且 ξ 为正，由 α 的模定义的实标量满足 (1 + z)⁴ = 1 + (rₛ/ξ)²，通常与复总红移的模不同](legacy-66dbe6f7ce80.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Coupling 1D stellar evolution with 3D-hydrodynamical simulations on-the-fly – III: stellar evolution at different metal…](https://doi.org/10.1093/mnras/staf937) | [用斯特藩–玻尔兹曼定律复算两个恒星模型的光度，偏差分别为 −0.01% 和 +0.53%，后者超出简单舍入范围](legacy-d58170daa3b5.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Coupling light waves to gravitational waves](https://doi.org/10.1103/g96h-6dg6) | [式（9）与图 2 都给出 −1 边带的相互作用长度较短，+1 边带约为其三倍](legacy-310b135b43fd.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
-| [Dark matter and dark energy denote the gravitation of the expanding universe](https://doi.org/10.3389/fphy.2022.995977) | [若背景加速度 a 为正的常量，式 (24) 的旋转速度在远处随 √(ar) 增长](legacy-c6be26e1807d.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
+| [Dark matter and dark energy denote the gravitation of the expanding universe](https://doi.org/10.3389/fphy.2022.995977) | [若背景加速度 a 为正的常量，式 (24) 的旋转速度在远处随 √(ar) 增长](legacy-c6be26e1807d.zh.md) | 反例 | 已验证，结果一致 | Monkeypox966 |
 | [Dark matter from dark photons: A taxonomy of dark matter production](https://doi.org/10.1103/physrevd.100.095018) | [暗物质质量取 3 GeV、两种有效自由度均不低于 10.75 时，估算毫电荷至少为 10⁻¹²](legacy-ab40143be8c2.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Dark-Matter–Electron Detectors for Dark-Matter–Nucleon Interactions](https://doi.org/10.1103/6qqv-rl7q) | [观测到四个事件时，背景假设从零改为四，95% 置信区间由 [1.37, 9.76] 变为 [0, 5.76]](legacy-a8a41e81832c.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Dartmouth Stellar Evolution Emulator (DSEE). 1. Generative Stellar Evolution Model Database](https://doi.org/10.3847/1538-4357/ae5d36) | [在氦富集参数固定、Z = 0.001 时，一倍和两倍太阳质量模型的初始氦丰度均为 Y = 0.2485，所用关系式不含质量项](legacy-474d2525fc6c.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
@@ -42,7 +42,7 @@
 | [Looking for timing variations in the transits of 16 exoplanets](https://doi.org/10.1093/mnras/stae854) | [GJ 1214 b 的三次凌星相对旧星历都偏晚](legacy-a7cd8d38fa0e.zh.md) | 反例 | 未经他人验证 | UknownPerson |
 | [Magnetospheric response to solar wind forcing: ultra-low-frequency wave–particle interaction perspective](https://doi.org/10.5194/angeo-40-121-2022) | [Zong (2022) ULF wave-particle equations, Table 1, citation premises & STORM comparison](legacy-1ef4584b4856.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Mass density structuring around galaxy formation sites: impact on galaxy basic properties](https://doi.org/10.1093/mnras/stag147) | [在没有演化的合成星系样本中，只改旋转分组阈值，轴比中位数之差就从 11/25 增至 12/25](legacy-87ea9cb034be.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
-| [Measuring Supermassive Black Hole Masses with H2O Megamasers: Observations, Methods, and Implications for Black Hole De…](https://doi.org/10.3390/universe11120415) | [由总光度和爱丁顿光度复算表 3 的光度比](legacy-880f4bd93f8f.zh.md) | 复核 | 未经他人验证 | GavinNull |
+| [Measuring Supermassive Black Hole Masses with H2O Megamasers: Observations, Methods, and Implications for Black Hole De…](https://doi.org/10.3390/universe11120415) | [由总光度和爱丁顿光度复算表 3 的光度比](legacy-880f4bd93f8f.zh.md) | 复核 | 已验证，结果一致 | GavinNull |
 | [Menura : a code for simulating the interaction between a turbulent solar wind and solar system bodies](https://doi.org/10.5194/angeo-40-281-2022) | [Menura (Behar et al. 2022) Ohm/Faraday/CAM/spectra equations & Zenodo v1.0 code](legacy-e7fca8ea86d5.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Multimessenger Exoplanets: Combining Infrared Excess and Astrometry with Gravitational-wave Detections of Double White …](https://doi.org/10.3847/1538-4357/aea07d) | [假定双白矮星距离为 150 秒差距并固定引力波频率，其中一颗星的质量增大 5% 时，模型的行星探测质量下限约降 2.4%](legacy-c4569d21f24b.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Noise and solar-wind/magnetosphere coupling studies: Data](https://doi.org/10.3389/fspas.2022.990789) | [在 721 个完整小时中，先平均横向磁场再算 sin(θ/2)，均值只差 0.00275，因子不超过 0.10 的小时数却从 7 增至 25](legacy-51d2522b4256.zh.md) | 提案 | 未经他人验证 | UknownPerson |
@@ -73,6 +73,13 @@
 | [Velocity of magnetic holes in the solar wind from Cluster multipoint measurements](https://doi.org/10.5194/angeo-41-327-2023) | [复算 69 个磁洞事件，法向速度与表值的偏差均小于各自所列误差的 5%](legacy-8b599f6b6cc9.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Venus's induced magnetosphere during active solar wind conditions at BepiColombo's Venus 1 flyby](https://doi.org/10.5194/angeo-39-811-2021) | [假设全天方向等权且基线稳定，金星在最近点最多遮挡宇宙线代理计数的 3.3684%](legacy-2f3a44ffb7b4.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Wavelet analysis of the magnetotail response to solar wind fluctuations during HILDCAA events](https://doi.org/10.5194/angeo-37-919-2019) | [独立红噪声算例中的 10.62 万是一次谱统计量的取值](legacy-192b6a21f413.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [表 3 有 7 个爱丁顿比超出舍入范围，其中 5 个约为复算值的 3 至 8 倍](verify-5-maser-ratios.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |
+| [背景加速度恒正且不变时，式（24）的旋转速率随半径的平方根增长](verify-5-rotation-limit.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |
 
 ## 参与
 

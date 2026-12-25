@@ -5,7 +5,7 @@
 
 所属：[论文复核](../README.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 14:33 UTC
+**已验证，结果一致** · Ephemeral6 · 12-19 14:33 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/audits/transit-metrics/zh.md)。
 
@@ -58,6 +58,12 @@ The counts in Figure 9 give a true skill statistic (TSS) of 0.98 to two decimal 
 `python3 tools/hub.py replay transit-figure-9`
 
 待证明的命题 · Determine whether the exact TSS of Figure 9 belongs to either display interval for 0.97.
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [由图 9 算得的 TSS 为 0.98，正文为 0.97](verify-0-transit-tss.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |
 
 ## 参与
 

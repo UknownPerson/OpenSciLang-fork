@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**not verified by others** · GavinNull · 12-23 14:36 UTC
+**verified, results agree** · GavinNull · 12-23 14:36 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/blackhole-577c4aad48d7/eddington-ratio-transcription.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-880f4bd93f8f/original.json), 9 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Seven Eddington ratios in Table 3 remain inconsistent after allowing for rounding](verify-5-maser-ratios.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
 
 ## Participate
 

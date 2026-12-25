@@ -36,7 +36,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2021 | [Theoretical Uncertainty Analysis of Satellite Retrieved Aerosol Optical Depth Associated with Surface Albedo and Aerosol Optical Properties](https://doi.org/10.3390/rs13030344)  | `aerosol-2f0f61aeec15` | [1](../../../pool/pages/legacy-d3ebb1a9c2b9.md) |
 | 2020 | [Daytime and nighttime aerosol optical depth implementation in CÆLIS](https://doi.org/10.5194/gi-9-417-2020)  | `aerosol-06e8388646d6` | [1](../../../pool/pages/legacy-d8df68f2ccc5.md) |
 | 2019 | [Nocturnal aerosol optical depth measurements with modified sky radiometer POM-02 using the moon as a light source](https://doi.org/10.5194/amt-12-6465-2019)  | `aerosol-4e244aca83a1` | [1](../../../pool/pages/legacy-cf34ad119d61.md) |
-| 2018 | [Aerosol optical depth in the European Brewer Network](https://doi.org/10.5194/acp-18-3885-2018)  | `aerosol-e9f8579526b6` | [1](../../../pool/pages/legacy-4973ba32219e.md) |
 
 ## Other candidates
 
@@ -256,6 +255,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2019 | [Technical note: Absorption aerosol optical depth components from AERONET observations of mixed dust plumes](https://doi.org/10.5194/amt-12-607-2019)  | `aerosol-23c9274f5285` | — |
 | 2019 | [VALIDATION AND COMPARISON OF FINE-MODE AEROSOL OPTICAL DEPTH PRODUCTS BETWEEN MODIS AND POLDER](https://doi.org/10.5194/isprs-archives-xlii-3-w9-51-2019)  | `aerosol-ea6d44a9e941` | — |
 | 2019 | [Validation, comparison, and integration of GOCI, AHI, MODIS, MISR, and VIIRS aerosol optical depth over East Asia during the 2016 KORUS-AQ campaign](https://doi.org/10.5194/amt-12-4619-2019)  | `aerosol-c9a2abf58974` | — |
+| 2018 | [Aerosol optical depth in the European Brewer Network](https://doi.org/10.5194/acp-18-3885-2018)  | `aerosol-e9f8579526b6` | [1](../../../pool/pages/legacy-4973ba32219e.md) |
 | 2018 | [Aerosol Optical Depth Retrieval over East Asia Using Himawari-8/AHI Data](https://doi.org/10.3390/rs10010137)  | `aerosol-93e10946b964` | — |
 | 2018 | [An Evaluation of MODIS-Retrieved Aerosol Optical Depth over AERONET Sites in Alaska](https://doi.org/10.3390/rs10091384)  | `aerosol-2f85200e6cdb` | — |
 | 2018 | [Characteristic and Driving Factors of Aerosol Optical Depth over Mainland China during 1980–2017](https://doi.org/10.3390/rs10071064)  | `aerosol-701b0a352ab8` | — |

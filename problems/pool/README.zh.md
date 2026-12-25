@@ -39,15 +39,36 @@
 
 | 领域 | 论文 | 记录 | 未经他人验证 |
 |---|---:|---:|---:|
-| [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 30 |
-| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 174 |
-| [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 56 |
+| [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 28 |
+| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 168 |
+| [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 54 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 42 |
-| [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 34 |
-| [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 66 |
-| [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 44 |
+| [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 33 |
+| [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 64 |
+| [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 41 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 22 |
 | [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 129 | 129 |
+
+## 最近更新
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [表 4 六行反推的面积都与期末净冰面积相符，全期的两种变化率却无法用文中密度互换](pages/verify-4-tapado.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:39 |
+| [用同一循环的能量代入式 (15)，常规方案期末储能状态应为负值](pages/verify-8-battery-soe.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:38 |
+| [式 (4) 将 P3HT 的约化模量换算为 1029.3 MPa，文中给出 938 MPa](pages/verify-8-p3ht-modulus.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:38 |
+| [表 5 的 18 个气候区标签按三套标准分别有 5、4、7 个不符](pages/verify-4-aridity.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |
+| [漏乘 2π 会使这个拉曼算例的热占据数从 1.557 变为 12.17](pages/verify-6-raman-occupation.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |
+| [若图 2 的光源工作在 4.28 GHz，晶格常数约为 37.4334 mm](pages/verify-6-lattice-scale.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |
+| [背景加速度恒正且不变时，式（24）的旋转速率随半径的平方根增长](pages/verify-5-rotation-limit.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |
+| [表 3 有 7 个爱丁顿比超出舍入范围，其中 5 个约为复算值的 3 至 8 倍](pages/verify-5-maser-ratios.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |
+| [表 4 用基准日发电量预测各光伏配置的发电量](pages/verify-7-pv-yield.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:34 |
+| [表 6 的 T 型风机弯曲刚度约为弗劳德缩尺目标的 32356 倍](pages/verify-7-rotor-stiffness.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:34 |
+| [表 6 的晴空长波差异趋势占比中，PAY 和 DAV 两站的 Sen 结果无法用舍入解释](pages/recheck-swiss-clear-sky.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:33 |
+| [表 3 计数行的 Z 对应双侧 p 值大于 0.0567，与 0.048 不符](pages/recheck-cirrus-counts.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:33 |
+| [采用表 4 物性，适用范围内 70 个努塞尔数有 7 个预测误差超过 15%](pages/recheck-fin-tube-nusselt.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:33 |
+| [按论文标注的单位，泵功率密度应为式（14）计算值的 100 倍](pages/recheck-pump-power-units.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:33 |
+| [表 1 与第 5 节的专家海平面敏感度估计下限相同，中心值和上限不同](pages/verify-2-expert-tsls.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:27 |
+| [太阳天顶角为 70° 时，臭氧光学空气质量因子比瑞利因子低 1.92%](pages/verify-2-brewer-airmass.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:27 |
 
 ## 参与
 

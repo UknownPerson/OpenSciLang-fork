@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-23 13:20 UTC
+**verified, results agree** · Feynman724 · 12-23 13:20 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/glacier-000996a703dd/table4-area-density-audit.json).
 
@@ -36,6 +36,12 @@ This record is written in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-16e5fa11fd36/original.json), 16 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [All six Tapado area ratios match end-date clean ice but the full-period rates imply an incompatible density](verify-4-tapado.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:39 |
 
 ## Participate
 

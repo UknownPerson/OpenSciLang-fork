@@ -20,7 +20,6 @@
 | 2020 | [Effect of Heat Source Placement on Natural Convection from Cylindrical Surfaces](https://doi.org/10.3390/en13174334)  | `convection-e948904b0d56` | [1](../../../pool/pages/legacy-98675ba2e1b4.zh.md) |
 | 2020 | [Wind Reversal in Bubbly Natural Convection](https://doi.org/10.3390/app10228242)  | `convection-9e7ad310b03a` | [1](../../../pool/pages/legacy-a8e20d975bf8.zh.md) |
 | 2018 | [Experimental Study on Horizontal Cylinders with Triangular Fins under Natural Convection](https://doi.org/10.3390/en11040836)  | `convection-76f608fe1509` | [1](../../../pool/pages/legacy-abc4c7e8d93e.zh.md) |
-| 2017 | [Nusselt Number Correlation for Vertical Tubes with Inverted Triangular Fins under Natural Convection](https://doi.org/10.3390/en10081183)  | `convection-2524e206603a` | [1](../../../pool/pages/legacy-03ef986e3e90.zh.md) |
 
 ## 其他候选论文
 
@@ -235,6 +234,7 @@
 | 2017 | [A Numerical Study on Natural Convection Heat Transfer of Handheld Projectors with a Fin Array](https://doi.org/10.3390/en10030266)  | `convection-d72591c9d312` | — |
 | 2017 | [Natural Convection and Entropy Generation in a Square Cavity with Variable Temperature Side Walls Filled with a Nanofluid: Buongiorno’s Mathematical Model](https://doi.org/10.3390/e19070337)  | `convection-de0866f1ed74` | — |
 | 2017 | [Natural Convection Flow of Fractional Nanofluids Over an Isothermal Vertical Plate with Thermal Radiation](https://doi.org/10.3390/app7030247)  | `convection-e7253abdfeac` | — |
+| 2017 | [Nusselt Number Correlation for Vertical Tubes with Inverted Triangular Fins under Natural Convection](https://doi.org/10.3390/en10081183)  | `convection-2524e206603a` | [1](../../../pool/pages/legacy-03ef986e3e90.zh.md) |
 | 2017 | [Three-Dimensional Lattice Boltzmann Modeling of Dendritic Solidification under Forced and Natural Convection](https://doi.org/10.3390/met7110474)  | `convection-7459045ff4bc` | — |
 | 2016 | [Entropy Generation and Natural Convection of CuO-Water Nanofluid in C-Shaped Cavity under Magnetic Field](https://doi.org/10.3390/e18020050)  | `convection-63e2d8c515ed` | — |
 | 2016 | [Experimental Study of Natural Convection Cooling of Vertical Cylinders with Inclined Plate Fins](https://doi.org/10.3390/en9060391)  | `convection-d74faa0fc056` | — |

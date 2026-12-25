@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Materials science](pool-materials.md)
 
-**not verified by others** · Ephemeral6 · 12-19 12:24 UTC
+**verified, results agree** · Ephemeral6 · 12-19 12:24 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/elastic-51ea60720e5b/indent-modulus-conversion-audit.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese. Original title: 取约化模量 1173 MPa、�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-a776cc3ba140/original.json), 15 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Equation (4) gives a P3HT modulus of 1029.3 MPa versus the reported 938 MPa](verify-8-p3ht-modulus.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:38 |
 
 ## Participate
 

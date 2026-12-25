@@ -29,12 +29,12 @@
 | [Comparative Life Cycle Assessment of Mobile Power Banks with Lithium-Ion Battery and Lithium-Ion Polymer Battery](https://doi.org/10.3390/su11195148) | [电池循环寿命加倍时，模型预测与图 9a 的读数相差 34.8 个点](legacy-f2bfca58fc4e.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 | [Comprehensive Review on Thermoelectric Electrodeposits: Enhancing Thermoelectric Performance Through Nanoengineering](https://doi.org/10.3389/fchem.2021.762896) | [统一单位后，30 个可解析完整行中有 25 行的热电功率因子复算偏差在 2.2% 以内](legacy-4d351d70de39.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Control Strategy of a Hybrid Energy Storage System to Smooth Photovoltaic Power Fluctuations Considering Photovoltaic O…](https://doi.org/10.3390/su11051324) | [光伏可发 500 kW 且电池已达充电上限时，仅将超级电容初始荷电状态从 98% 提至 99%，一分钟并网约束下最低限发功率就从零升至 2.6 kW](legacy-92abf21355eb.zh.md) | 提案 | 未经他人验证 | UknownPerson |
-| [Determination of Lithium-Ion Battery Capacity for Practical Applications](https://doi.org/10.3390/batteries9090459) | [式 (15) 能否还原表 4 中常规方案的期末储能状态](legacy-ba6378bed973.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [Determination of Lithium-Ion Battery Capacity for Practical Applications](https://doi.org/10.3390/batteries9090459) | [式 (15) 能否还原表 4 中常规方案的期末储能状态](legacy-ba6378bed973.zh.md) | 反例 | 已验证，结果一致 | GavinNull |
 | [Direct integration of non-axisymmetric Gaussian wind-turbine wake including yaw and wind-veer effects](https://doi.org/10.5194/wes-10-511-2025) | [non-axisymmetric Gaussian wake integration equations and REWS.py counterexamples](legacy-a8815f96df10.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Dynamics of floating-wind-turbine wakes in a wind tunnel setup](https://doi.org/10.5194/wes-11-3401-2026) | [Fig. C1 ｜RE｜ denominator inversion, cross-DOF k_y artifact, blockage & TSR checks (Amaral et al. 2026)](legacy-447be93e1a20.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Effect of Composition Adjustment on the Thermoelectric Properties of Mg3Bi2-Based Thermoelectric Materials](https://doi.org/10.3390/mi14101844) | [按标称配方匹配两张图，功率因子比在 303 K 低于 1.57，在 423 K 高于 3.03](legacy-48f74d48a8dd.zh.md) | 反例 | 未经他人验证 | UknownPerson |
 | [Effectiveness of Thermal Properties in Thermal Energy Storage Modeling](https://doi.org/10.3389/fmech.2021.690793) | [按相态分段计算，1 kg 材料从 20 升至 90 °C 吸热 349 kJ](legacy-7b04ae243188.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
-| [Efficiency Ranking of Photovoltaic Microinverters and Energy Yield Estimations for Photovoltaic Balcony Power Plants](https://doi.org/10.3390/en17225551) | [表 4 各光伏配置与基准日发电量的回归方向](legacy-1bf947d3cd92.zh.md) | 提案 | 未经他人验证 | GavinNull |
+| [Efficiency Ranking of Photovoltaic Microinverters and Energy Yield Estimations for Photovoltaic Balcony Power Plants](https://doi.org/10.3390/en17225551) | [表 4 各光伏配置与基准日发电量的回归方向](legacy-1bf947d3cd92.zh.md) | 提案 | 已验证，结论有分歧 | GavinNull |
 | [Electrical Modelling and Mismatch Effects of Thermoelectric Modules on Performance of a Thermoelectric Generator for En…](https://doi.org/10.3390/en14113189) | [串并联热电模块何时能达到逐片独立匹配的总功率](legacy-1196386c231a.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Ethylammonium Bromide- and Potassium-Added CH3NH3PbI3 Perovskite Solar Cells](https://doi.org/10.3390/photonics9110791) | [用名义组分复算钙钛矿表 1 的容忍因子](legacy-88d9f52b14fc.zh.md) | 复核 | 未经他人验证 | GavinNull |
 | [Geometrical Optimization and Transverse Thermoelectric Performances of Fe/Bi2Te2.7Se0.3 Artificially Tilted Multilayer …](https://doi.org/10.3390/mi13020233) | [复核 300 K 下的热电优值最优角度与组分](legacy-49fde05b6cc1.zh.md) | 反例 | 未经他人验证 | GavinNull |
@@ -48,7 +48,7 @@
 | [Numerical Modelling of a Floating Wind Turbine Semi-Submersible Platform](https://doi.org/10.3390/app112311270) | [浮式平台实验中，末次升沉峰比前一次高约五个像素](legacy-36c413df6958.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Numerical Simulation of 30% Efficient Lead-Free Perovskite CsSnGeI3-Based Solar Cells](https://doi.org/10.3390/ma15093229) | [按 100 mW/cm² 辐照度和所报电压、填充因子，两种电流密度即使计入舍入也算不出 30.98% 效率](legacy-cb9962fcd82e.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Offshore wind profile characteristics and their impact on floating wind turbine power production](https://doi.org/10.5194/wes-11-3745-2026) | [audit(turbine-197a4dffb103): lidar induction sign inversion, Eq. (4) reversal, pre-tilt & FOWT confounding](legacy-101ef731f430.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [On the scaling of wind turbine rotors](https://doi.org/10.5194/wes-6-601-2021) | [风机转子缩尺核查：表6所示T型弯曲刚度约为目标的3.24万倍](legacy-4be4fbd73cf6.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [On the scaling of wind turbine rotors](https://doi.org/10.5194/wes-6-601-2021) | [风机转子缩尺核查：表6所示T型弯曲刚度约为目标的3.24万倍](legacy-4be4fbd73cf6.zh.md) | 反例 | 已验证，结果一致 | Feynman724 |
 | [Optimization Criteria and Efficiency of a Thermoelectric Generator](https://doi.org/10.3390/e24121812) | [在热接触理想的假设下，热电发电器模型草案给出热端、冷端和电负载之间的精确能量平衡关系](legacy-cdcfbd5f3c12.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Organic Inorganic Hybrid Perovskite Solar Cells](https://doi.org/10.3390/cryst11101171) | [光伏对照论文四组效率中两组与假定辐照度下的复算相符](legacy-61ac00803816.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
 | [Photovoltaic Power Output Prediction Based on TabNet for Regional Distributed Photovoltaic Stations Group](https://doi.org/10.3390/en16155649) | [两条光伏预测的归一化功率平均绝对误差相同，日电量误差却可分别为零和 −20%](legacy-e42340a01de6.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
@@ -61,6 +61,14 @@
 | [Wind Turbine Tower Deformation Measurement Using Terrestrial Laser Scanning on a 3.4 MW Wind Turbine](https://doi.org/10.3390/en14113255) | [两套仪器均测得约 0.30 Hz 的振动](legacy-36f4513e650a.zh.md) | 反例 | 未经他人验证 | UknownPerson |
 | [Wind tunnel experiments on wind turbine wakes in yaw: redefining the wake width](https://doi.org/10.5194/wes-3-257-2018) | [一列标为方差的归档值与剪切应力列完全相同，且含负数](legacy-d277551a780f.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Wind turbine load validation in wakes using wind field reconstruction techniques and nacelle lidar wind retrievals](https://doi.org/10.5194/wes-6-841-2021) | [Audit of DWM wake equations, lidar SNR sign, heatmap bounds, and archived Mann CS code](legacy-ba1e05fc9bf2.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [表 6 的 T 型风机弯曲刚度约为弗劳德缩尺目标的 32356 倍](verify-7-rotor-stiffness.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:34 |
+| [表 4 用基准日发电量预测各光伏配置的发电量](verify-7-pv-yield.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:34 |
+| [用同一循环的能量代入式 (15)，常规方案期末储能状态应为负值](verify-8-battery-soe.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:38 |
 
 ## 参与
 

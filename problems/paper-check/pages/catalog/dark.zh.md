@@ -16,7 +16,6 @@
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
 | 2025 | [Dark-Matter–Electron Detectors for Dark-Matter–Nucleon Interactions](https://doi.org/10.1103/6qqv-rl7q)  | `dark-e65189b31897` | [1](../../../pool/pages/legacy-a8a41e81832c.zh.md) |
-| 2022 | [Dark matter and dark energy denote the gravitation of the expanding universe](https://doi.org/10.3389/fphy.2022.995977)  | `dark-508c6f871c9f` | [1](../../../pool/pages/legacy-c6be26e1807d.zh.md) |
 | 2019 | [Dark matter from dark photons: A taxonomy of dark matter production](https://doi.org/10.1103/physrevd.100.095018)  | `dark-be9b7793f6a2` | [1](../../../pool/pages/legacy-ab40143be8c2.zh.md) |
 | 2018 | [Search for Invisible Axion Dark Matter with the Axion Dark Matter Experiment](https://doi.org/10.1103/physrevlett.120.151301)  | `dark-51abdf3c3bfd` | [1](../../../pool/pages/legacy-d02caa95deff.zh.md) |
 
@@ -158,6 +157,7 @@
 | 2022 | [Assessment of Dark Matter Models Using Dark Matter Correlations across Dwarf Spheroidal Galaxies](https://doi.org/10.3390/universe8070386)  | `dark-ea91f4dca2f9` | — |
 | 2022 | [Atom interferometer tests of dark matter](https://doi.org/10.1103/physrevd.106.095041)  | `dark-04da1c2acff5` | — |
 | 2022 | [Axion dark matter echo: A detailed analysis](https://doi.org/10.1103/physrevd.105.023023)  | `dark-0cd9b86aa3d6` | — |
+| 2022 | [Dark matter and dark energy denote the gravitation of the expanding universe](https://doi.org/10.3389/fphy.2022.995977)  | `dark-508c6f871c9f` | [1](../../../pool/pages/legacy-c6be26e1807d.zh.md) |
 | 2022 | [Dark Matter Searches with Top Quarks](https://doi.org/10.3390/universe9010016)  | `dark-0665f5c3f0e6` | — |
 | 2022 | [Dark photon superradiance quenched by dark matter](https://doi.org/10.1103/physrevd.106.083019)  | `dark-e423626330ea` | — |
 | 2022 | [Dark sound: Collective modes of the axionic dark matter condensate](https://doi.org/10.1103/physrevd.105.023504)  | `dark-3334af3b1555` | — |

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · GavinNull · 12-23 15:06 UTC
+**verified, results agree** · GavinNull · 12-23 15:06 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/convection-2524e206603a/fifteen-percent-band.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-03ef986e3e90/original.json), 12 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [With Table 4 properties, seven of 70 in-range Nusselt numbers fall outside the 15% error band](recheck-fin-tube-nusselt.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:33 |
 
 ## Participate
 

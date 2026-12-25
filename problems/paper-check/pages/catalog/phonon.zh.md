@@ -18,7 +18,6 @@
 | 2026 | [Ultrabroadband phonon laser frequency comb](https://doi.org/10.1117/1.ap.8.2.026004)  | `phonon-ec2896383a03` | [1](../../../pool/pages/legacy-7252d5ca454e.zh.md) |
 | 2024 | [Competition between Electron–Phonon and Spin–Phonon Interaction on the Band Gap and Phonon Spectrum in Magnetic Semiconductors](https://doi.org/10.3390/app14051686)  | `phonon-c25cbada5385` | [1](../../../pool/pages/legacy-f9c8b4e1cffe.zh.md) |
 | 2024 | [High-gain lithium niobate brillouin laser with tunable phonon frequency of 1∼31 GHz](https://doi.org/10.3389/fphy.2024.1402002)  | `phonon-77c345125c1a` | [1](../../../pool/pages/legacy-bb1da2abc10f.zh.md) |
-| 2023 | [Phonon–Phonon Interactions in the Polarization Dependence of Raman Scattering](https://doi.org/10.1021/acs.jpcc.3c03850)  | `phonon-541414ea9561` | [1](../../../pool/pages/legacy-ec71e390ed7b.zh.md) |
 | 2022 | [Molecular overtones and two-phonon combination bands in the near-infrared spectra of talc, brucite and lizardite](https://doi.org/10.5194/ejm-34-627-2022)  | `phonon-81e38ba225b3` | [1](../../../pool/pages/legacy-71f9e587a4ec.zh.md) |
 | 2020 | [Measuring the Electron–Phonon Interaction in Two-Dimensional Superconductors with He-Atom Scattering](https://doi.org/10.3390/condmat5040079)  | `phonon-191545d1da3f` | [1](../../../pool/pages/legacy-4f4d7ce6f985.zh.md) |
 
@@ -202,6 +201,7 @@
 | 2023 | [Phonon Blockade in Parametrically Pumped Acoustic Cavity at Finite Temperature](https://doi.org/10.3390/sym15010245)  | `phonon-f3646da08157` | — |
 | 2023 | [Phonon Dominated Thermal Transport in Metallic Niobium Diselenide from First Principles Calculations](https://doi.org/10.3390/nano13020315)  | `phonon-378ae9344b9d` | — |
 | 2023 | [Phonon-Mediated Quasiparticle Lifetime Renormalizations in Few-Layer Hexagonal Boron Nitride](https://doi.org/10.1021/acs.nanolett.3c02086)  | `phonon-acb9b650f9cb` | — |
+| 2023 | [Phonon–Phonon Interactions in the Polarization Dependence of Raman Scattering](https://doi.org/10.1021/acs.jpcc.3c03850)  | `phonon-541414ea9561` | [1](../../../pool/pages/legacy-ec71e390ed7b.zh.md) |
 | 2023 | [Resonant Exciton Scattering Reveals Raman Forbidden Phonon Modes in Layered GeS](https://doi.org/10.1021/acs.jpclett.3c00783)  | `phonon-112c2af2f956` | — |
 | 2023 | [Surface properties of 1T-TaS2 and contrasting its electron-phonon coupling with TlBiTe2 from helium atom scattering](https://doi.org/10.3389/fchem.2023.1249290)  | `phonon-c1959cdc2ce1` | — |
 | 2023 | [Temperature-Dependent Phonon Scattering and Photoluminescence in Vertical MoS2/WSe2 Heterostructures](https://doi.org/10.3390/nano13162349)  | `phonon-03cbf12923f0` | — |

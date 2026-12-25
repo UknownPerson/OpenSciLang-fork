@@ -17,7 +17,6 @@
 |---|---|---|---|
 | 2026 | [Global modeling of ice nucleating particles of multiple aerosol species and associated cloud radiative effects](https://doi.org/10.5194/acp-26-10893-2026)  | `cloud-cdd0c85b34c1` | [1](../../../pool/pages/legacy-e6da56f37585.zh.md) |
 | 2026 | [Isolating the influence of aerosols on Arctic cloud radiative effects during a polluted warm air mass intrusion](https://doi.org/10.5194/acp-26-16309-2026)  | `cloud-c2814223793e` | [1](../../../pool/pages/legacy-92c38a492736.zh.md) |
-| 2026 | [Long-term trends in daytime cirrus cloud radiative effects: analyzing twenty years of Micropulse Lidar Network measurements at Greenbelt, Maryland in eastern North America](https://doi.org/10.5194/acp-26-411-2026)  | `cloud-aa04cdea449e` | [1](../../../pool/pages/legacy-fe9211986637.zh.md) |
 | 2026 | [Meteorological drivers of the low-cloud radiative feedback pattern effect and its uncertainty](https://doi.org/10.5194/acp-26-4289-2026)  | `cloud-7bf1ce4be53c` | [1](../../../pool/pages/legacy-d39ada33bbbb.zh.md) |
 | 2026 | [Satellite-based estimation of high-altitude ice cloud radiative forcing derived through a Rapid Contrail-RF Estimation Approach](https://doi.org/10.5194/amt-19-437-2026)  | `cloud-b0be70dfb727` | [1](../../../pool/pages/legacy-08fb11ace353.zh.md) |
 | 2025 | [Estimation of aerosol and cloud radiative heating rate in the tropical stratosphere using a radiative kernel method](https://doi.org/10.5194/gmd-18-2569-2025)  | `cloud-37f37c990a26` | [1](../../../pool/pages/legacy-d439d36c7cf4.zh.md) |
@@ -36,13 +35,13 @@
 | 2023 | [Insights into 3D cloud radiative transfer effects for the Orbiting Carbon Observatory](https://doi.org/10.5194/amt-16-2145-2023)  | `cloud-9ef7d1c6b9ed` | [1](../../../pool/pages/legacy-fe77fe7af387.zh.md) |
 | 2021 | [Vertical structure of cloud radiative heating in the tropics: confronting the EC-Earth v3.3.1/3P model with satellite observations](https://doi.org/10.5194/gmd-14-4087-2021)  | `cloud-52e46990f1da` | [1](../../../pool/pages/legacy-9823885ca8f3.zh.md) |
 | 2020 | [Reassessment of shortwave surface cloud radiative forcing in the Arctic: consideration of surface-albedo–cloud interactions](https://doi.org/10.5194/acp-20-9895-2020)  | `cloud-d4c7cef9d4c6` | [1](../../../pool/pages/legacy-0e192bbe4026.zh.md) |
-| 2019 | [Trends in surface radiation and cloud radiative effect at four Swiss sites for the 1996–2015 period](https://doi.org/10.5194/acp-19-13227-2019)  | `cloud-bdc8d7ead862` | [1](../../../pool/pages/legacy-e2b47aa0f6fc.zh.md) |
 
 ## 其他候选论文
 
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
 | 2026 | [A Hybrid Framework for Downward Solar Radiation Modeling by Considering 3D Cloud Radiative Effect](https://doi.org/10.3390/rs18234200)  | `cloud-d8152627bc1d` | — |
+| 2026 | [Long-term trends in daytime cirrus cloud radiative effects: analyzing twenty years of Micropulse Lidar Network measurements at Greenbelt, Maryland in eastern North America](https://doi.org/10.5194/acp-26-411-2026)  | `cloud-aa04cdea449e` | [1](../../../pool/pages/legacy-fe9211986637.zh.md) |
 | 2026 | [Low-Level Cloud Radiative Forcing Enhances Wind-Farm Wake Recovery](https://doi.org/10.1103/86lm-1nr3)  | `cloud-b58bad52aae7` | — |
 | 2026 | [The Impact of Cloud-Radiative Forcing on the Boundary Layer Evolution for Landfalling Tropical Cyclones](https://doi.org/10.3390/hydrometeorology1020009)  | `cloud-d4d78d2f131c` | — |
 | 2025 | [Contributions of surface and cloud variability to the solar surface cloud radiative effect in the Arctic](https://doi.org/10.1088/1755-1315/1522/1/012015)  | `cloud-ed6758d813f1` | — |
@@ -60,6 +59,7 @@
 | 2020 | [Measurements of Cloud Radiative Effect across the Southern Ocean (43° S–79° S, 63° E–158° W)](https://doi.org/10.3390/atmos11090949)  | `cloud-ae22e8e75d44` | — |
 | 2020 | [Response of surface shortwave cloud radiative effect to greenhouse gases and aerosols and its impact on summer maximum temperature](https://doi.org/10.5194/acp-20-8251-2020)  | `cloud-adc275ea74c5` | — |
 | 2019 | [A statistical and process-oriented evaluation of cloud radiative effects in high-resolution global models](https://doi.org/10.5194/gmd-12-1679-2019)  | `cloud-afef479735d6` | — |
+| 2019 | [Trends in surface radiation and cloud radiative effect at four Swiss sites for the 1996–2015 period](https://doi.org/10.5194/acp-19-13227-2019)  | `cloud-bdc8d7ead862` | [1](../../../pool/pages/legacy-e2b47aa0f6fc.zh.md) |
 | 2018 | [Impacts on cloud radiative effects induced by coexisting aerosols converted from international shipping and maritime DMS emissions](https://doi.org/10.5194/acp-18-16793-2018)  | `cloud-c8ebcdfdd1e6` | — |
 | 2018 | [INVESTIGATION OF CLOUDS AND CLOUD RADIATIVE FORCING ON THE WINDWARD SIDE OF THE MADAGASCAR MOUNTAIN CHAINS](https://doi.org/10.5194/isprs-archives-xlii-5-901-2018)  | `cloud-dc27c0559d15` | — |
 | 2018 | [The efficacy of aerosol–cloud radiative perturbations from near-surface emissions in deep open-cell stratocumuli](https://doi.org/10.5194/acp-18-17475-2018)  | `cloud-b188f56ee10f` | — |

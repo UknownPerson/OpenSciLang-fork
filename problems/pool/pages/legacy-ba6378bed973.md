@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**not verified by others** · GavinNull · 12-22 07:44 UTC
+**verified, results agree** · GavinNull · 12-22 07:44 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/battery-a30c518f6b84/conventional-soe-sign.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-ba6378bed973/original.json), 7 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Equation (15) implies a negative final state of energy for the conventional method at both temperatures](verify-8-battery-soe.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:38 |
 
 ## Participate
 

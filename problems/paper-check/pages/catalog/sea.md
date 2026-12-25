@@ -28,7 +28,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [A newly reconciled dataset for identifying sea level rise and variability in Dublin Bay](https://doi.org/10.5194/os-18-511-2022)  | `sea-516dfcf328d6` | [1](../../../pool/pages/legacy-daa7d863c683.md) |
 | 2022 | [Effects of Sea Level Rise on Tidal Dynamics in Macrotidal Hangzhou Bay](https://doi.org/10.3390/jmse10070964)  | `sea-84352bc0c559` | [1](../../../pool/pages/legacy-0234fa1bd666.md) |
 | 2021 | [Fishing Industry Perspectives on Sea-Level Rise Risk and Adaptation](https://doi.org/10.3390/w13081124)  | `sea-05ddfa9d8611` | [1](../../../pool/pages/legacy-fd2316203e34.md) |
-| 2021 | [The transient sensitivity of sea level rise](https://doi.org/10.5194/os-17-181-2021)  | `sea-28680c84c76a` | [1](../../../pool/pages/legacy-631571febbb5.md) |
 | 2019 | [Simulating barrier island response to sea level rise with the barrier island and inlet environment (BRIE) model v1.0](https://doi.org/10.5194/gmd-12-4013-2019)  | `sea-b0ec741b8608` | [1](../../../pool/pages/legacy-d12837429092.md) |
 | 2019 | [THE VERTICAL LAND MOTION OF TIDE GAUGE AND ABSOLUTE SEA LEVEL RISE IN BOHAI SEA](https://doi.org/10.5194/isprs-annals-iv-2-w5-601-2019)  | `sea-206035b0cc57` | [1](../../../pool/pages/legacy-024bb96b94fa.md) |
 | 2017 | [Land Subsidence in Chiayi, Taiwan, from Compaction Well, Leveling and ALOS/PALSAR: Aquaculture-Induced Relative Sea Level Rise](https://doi.org/10.3390/rs10010040)  | `sea-26434c290684` | [1](../../../pool/pages/legacy-25bced33bd62.md) |
@@ -234,6 +233,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2021 | [Status of Mean Sea Level Rise around the USA (2020)](https://doi.org/10.3390/geohazards2020005)  | `sea-c1585fdf32a2` | — |
 | 2021 | [The Comparative Study of Adaptation Measure to Sea Level Rise in Thailand](https://doi.org/10.3390/jmse9060588)  | `sea-a14bfa3b8bad` | — |
 | 2021 | [The Impact of Sea-Level Rise on Urban Properties in Tampa Due to Climate Change](https://doi.org/10.3390/w14010013)  | `sea-f044c324b05e` | — |
+| 2021 | [The transient sensitivity of sea level rise](https://doi.org/10.5194/os-17-181-2021)  | `sea-28680c84c76a` | [1](../../../pool/pages/legacy-631571febbb5.md) |
 | 2021 | [Threat Posed by Future Sea-Level Rise to Freshwater Resources in the Upper Pearl River Estuary](https://doi.org/10.3390/jmse9030291)  | `sea-0e03494c1d66` | — |
 | 2021 | [Threats to Cultural Heritage Caused by the Global Sea Level Rise as a Result of the Global Warming](https://doi.org/10.3390/w13182577)  | `sea-0e64a109f6e4` | — |
 | 2021 | [Unravelling the Importance of Uncertainties in Global-Scale Coastal Flood Risk Assessments under Sea Level Rise](https://doi.org/10.3390/w13060774)  | `sea-b81e7fa3030d` | — |

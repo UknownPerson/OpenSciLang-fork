@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · GavinNull · 12-23 15:24 UTC
+**verified, results agree** · GavinNull · 12-23 15:24 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/cloud-bdc8d7ead862/sen-share-table6.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-e2b47aa0f6fc/original.json), 9 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Rounding cannot explain the PAY and DAV Sen percentages for cloud-free longwave discrepancies in Table 6](recheck-swiss-clear-sky.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:33 |
 
 ## Participate
 

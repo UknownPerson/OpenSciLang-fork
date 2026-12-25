@@ -59,7 +59,7 @@
 | [Numerical Simulations of Non-Breaking, Breaking and Broken Wave Interaction with Emerged Vegetation Using Navier-Stokes…](https://doi.org/10.3390/w11122561) | [将植被阻力密度与相平均功率分开核算后可见，仅有波高衰减数据，无法区分黏性损失、边界做功与数值耗散](legacy-17327be20b3d.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Numerical analysis of dynamics between debris flows and wave propagation using multi-layer shallow water equations](https://doi.org/10.5194/nhess-26-5957-2026) | [Audit of Lee et al. (2026) multi-layer SWE discretization, friction splitting, and Table 4-5 R^2](legacy-c5c155d5c537.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Numerical simulation study of porous media heat exchangers based on the porous media substitution model](https://doi.org/10.1088/1742-6596/3041/1/012020) | [精确分数复算支持 j/f 恒等式](legacy-182150597cbf.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
-| [Nusselt Number Correlation for Vertical Tubes with Inverted Triangular Fins under Natural Convection](https://doi.org/10.3390/en10081183) | [式 (13) 对表 3 努塞尔数的预测是否都在 ±15% 内](legacy-03ef986e3e90.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [Nusselt Number Correlation for Vertical Tubes with Inverted Triangular Fins under Natural Convection](https://doi.org/10.3390/en10081183) | [式 (13) 对表 3 努塞尔数的预测是否都在 ±15% 内](legacy-03ef986e3e90.zh.md) | 反例 | 已验证，结果一致 | GavinNull |
 | [On dissipation timescales of the basic second-order moments: the effect on the energy and flux budget (EFB) turbulence …](https://doi.org/10.5194/npg-31-395-2024) | [Audit EFB closure realizability, Eq. (39) sign, budget signs, and 3D dissipation](legacy-4833bde3204d.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [On the Existence of Leray-Hopf Weak Solutions to the Navier-Stokes Equations](https://doi.org/10.3390/fluids6010042) | [周期剪切流算例取 n = 4 时，印刷的隐式欧拉能量式首步残差为 −40/1681](legacy-e60bd2b40b7a.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [On turbulence models and lidar measurements for wind turbine control](https://doi.org/10.5194/wes-6-1491-2021) | [CW lidar weighting focus inversion, Table 1 grid contradiction, and coherence check](legacy-3292398fa71a.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -74,7 +74,7 @@
 | [Spatiotemporal spectral transfers in fluid dynamics](https://doi.org/10.1103/physrevfluids.10.064602) | [双周期流动模型中，式（6）和（25）推得的耗散项与印刷式（47）相差两倍，m = 1 时符号也相反，原因待核](legacy-72a84cdb18cd.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Stable and causal relativistic Navier-Stokes equations](https://doi.org/10.1007/jhep06%282020%29067) | [共形 BDNK 流体模型的两个大波数判据在 20 万组有理数精确测试中一致](legacy-45e4f5a85c8e.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Staggered Conservative Scheme for 2-Dimensional Shallow Water Flows](https://doi.org/10.3390/fluids5030149) | [按论文参数构造轴对称抛物盆快照，对完整湿盘积分，各相位的 V/π 均为 3,125,000 m³](legacy-ec4a5875d4ac.zh.md) | 提案 | 未经他人验证 | UknownPerson |
-| [Study of Pressure Drop in Fixed Bed Reactor Using a Computational Fluid Dynamics (CFD) Code](https://doi.org/10.3390/chemengineering2020014) | [泵功率密度公式中的压差和流量单位换算](legacy-0025174118ef.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [Study of Pressure Drop in Fixed Bed Reactor Using a Computational Fluid Dynamics (CFD) Code](https://doi.org/10.3390/chemengineering2020014) | [泵功率密度公式中的压差和流量单位换算](legacy-0025174118ef.zh.md) | 反例 | 已验证，结果一致 | GavinNull |
 | [Study on Spontaneous Capillary Imbibition in Irregular Geometries Using the Lattice Boltzmann Approach](https://doi.org/10.3390/pr13113527) | [对等间隙水平直狭缝的两相黏性前缘，用精确有理数包络处理两相黏度相等和狭缝恰好填满这两个边界](legacy-0d72691a09af.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [The lattice Boltzmann method for wind farm simulations: a review](https://doi.org/10.5194/wes-11-983-2026) | [Audit Korb et al. (2026, WES 11): Eq. (17) 3x viscosity error, Eq.](legacy-31ab5e3a2a4b.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Turbulence distortion matters in predicting inflow turbulence noise of future wind turbines](https://doi.org/10.5194/wes-11-299-2026) | [数值滤波未知时，含畸变和不含畸变的合成谱在相同 76 个频点均能拟合出 −3.708448 的斜率](legacy-16e42f99ed8c.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
@@ -83,6 +83,13 @@
 | [Use of simple analytical solutions in the calibration of shallow water equation debris flow models](https://doi.org/10.5194/esurf-13-665-2025) | [Audit Bonomelli et al. (2025, ESurf 13): inverted Sobol Eq. (8), sign-flipped Bingham Eq. (21) & +58% prose error, unphysical cos(theta) vertical-cliff collapse, unrecomputed Table 3/5 & stale Fig.](legacy-58ff110f978e.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Vehicle-induced turbulence and atmospheric pollution](https://doi.org/10.5194/acp-21-12291-2021) | [湍流模型高斯指数和能量关系的核对](legacy-87be831c8b3a.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Wind Reversal in Bubbly Natural Convection](https://doi.org/10.3390/app10228242) | [固定瑞利数与普朗特数时，加入蒸汽气泡使平均努塞尔数升至约 2.78 倍](legacy-a8e20d975bf8.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [按论文标注的单位，泵功率密度应为式（14）计算值的 100 倍](recheck-pump-power-units.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:33 |
+| [采用表 4 物性，适用范围内 70 个努塞尔数有 7 个预测误差超过 15%](recheck-fin-tube-nusselt.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:33 |
 
 ## 参与
 

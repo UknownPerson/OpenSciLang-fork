@@ -30,7 +30,6 @@
 | 2024 | [GAIA: A New Formula for Reference Evapotranspiration](https://doi.org/10.3390/atmos15121465)  | `evap-133c0a1a956f` | [1](../../../pool/pages/legacy-12847fbf4f37.zh.md) |
 | 2024 | [PyEt v1.3.1: a Python package for the estimation of potential evapotranspiration](https://doi.org/10.5194/gmd-17-7083-2024)  | `evap-686229882f6c` | [1](../../../pool/pages/legacy-b4c689839523.zh.md) |
 | 2024 | [Satellite-based near-real-time global daily terrestrial evapotranspiration estimates](https://doi.org/10.5194/essd-16-3993-2024)  | `evap-21890994b9a8` | [1](../../../pool/pages/legacy-fa3ccb95e01c.zh.md) |
-| 2023 | [On the Sensitivity of Standardized-Precipitation-Evapotranspiration and Aridity Indexes Using Alternative Potential Evapotranspiration Models](https://doi.org/10.3390/hydrology10030064)  | `evap-c8070c7cd3dc` | [1](../../../pool/pages/legacy-e1295cec073b.zh.md) |
 | 2022 | [Attribution of global evapotranspiration trends based on the Budyko framework](https://doi.org/10.5194/hess-26-3691-2022)  | `evap-5e6de3645e9a` | [1](../../../pool/pages/legacy-699c1130c17f.zh.md) |
 | 2022 | [Correcting Thornthwaite potential evapotranspiration using a global grid of local coefficients to support temperature-based estimations of reference evapotranspiration and aridity indices](https://doi.org/10.5194/essd-14-163-2022)  | `evap-fbbcf040f820` | [1](../../../pool/pages/legacy-e356d06b5487.zh.md) |
 | 2021 | [Long-term variations in actual evapotranspiration over the Tibetan Plateau](https://doi.org/10.5194/essd-13-3513-2021)  | `evap-7f88abbb5369` | [1](../../../pool/pages/legacy-be0220429f34.zh.md) |
@@ -150,6 +149,7 @@
 | 2023 | [IoT and Ensemble Long-Short-Term-Memory-Based Evapotranspiration Forecasting for Riyadh](https://doi.org/10.3390/s23177583)  | `evap-6a56ac3b5674` | — |
 | 2023 | [Meteorological Influences on Reference Evapotranspiration in Different Geographical Regions](https://doi.org/10.3390/w15030454)  | `evap-7c029b40742e` | — |
 | 2023 | [Modeling Potential Evapotranspiration by Improved Machine Learning Methods Using Limited Climatic Data](https://doi.org/10.3390/w15030486)  | `evap-96d52682ad7e` | — |
+| 2023 | [On the Sensitivity of Standardized-Precipitation-Evapotranspiration and Aridity Indexes Using Alternative Potential Evapotranspiration Models](https://doi.org/10.3390/hydrology10030064)  | `evap-c8070c7cd3dc` | [1](../../../pool/pages/legacy-e1295cec073b.zh.md) |
 | 2023 | [Quantification of Evapotranspiration by Calculations and Measurements Using a Lysimeter](https://doi.org/10.3390/w15020373)  | `evap-deef23b9fc24` | — |
 | 2023 | [Rainwater Retention Test of Various Green Roofs: Influence on Membrane Temperatures and Evapotranspiration](https://doi.org/10.3390/buildings13082058)  | `evap-bb67299a4808` | — |
 | 2023 | [Simulation of Irrigation Strategy Based on Stochastic Rainfall and Evapotranspiration](https://doi.org/10.3390/agronomy13112849)  | `evap-d11c3a1f70d7` | — |

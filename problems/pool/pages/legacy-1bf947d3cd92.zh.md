@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [能源科学](pool-energy.zh.md)
 
-**未经他人验证** · GavinNull · 12-23 14:44 UTC
+**已验证，结论有分歧** · GavinNull · 12-23 14:44 UTC
 
 原作者 GavinNull，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/photovoltaic-218f3582086d/wattage-scaling.json)。
 
@@ -37,6 +37,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-1bf947d3cd92/original.json)，7 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [表 4 用基准日发电量预测各光伏配置的发电量](verify-7-pv-yield.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:34 |
 
 ## 参与
 

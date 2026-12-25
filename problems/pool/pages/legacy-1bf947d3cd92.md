@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**not verified by others** · GavinNull · 12-23 14:44 UTC
+**verified, conclusions differ** · GavinNull · 12-23 14:44 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/photovoltaic-218f3582086d/wattage-scaling.json).
 
@@ -39,6 +39,12 @@ This record is written in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-1bf947d3cd92/original.json), 7 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Table 4 uses the reference yield to predict daily output for each PV configuration](verify-7-pv-yield.md) | Verification: results partly agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:34 |
 
 ## Participate
 

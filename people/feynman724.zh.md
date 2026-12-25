@@ -17,7 +17,7 @@
 
 ## 署名记录
 
-- [冰川表 4 中面积和密度的复算](../problems/pool/pages/legacy-16e5fa11fd36.zh.md)（未经他人验证）
+- [冰川表 4 中面积和密度的复算](../problems/pool/pages/legacy-16e5fa11fd36.zh.md)（已验证，结果一致）
 - [表 2 的植被指数列是否互换](../problems/pool/pages/legacy-0e6fbf93707a.zh.md)（未经他人验证）
 - [湍流模型高斯指数和能量关系的核对](../problems/pool/pages/legacy-87be831c8b3a.zh.md)（未经他人验证）
 - [表 4 中偏差的稀释效应与附录 A 的计算](../problems/pool/pages/legacy-bd2ed6ba47e8.zh.md)（未经他人验证）
@@ -75,7 +75,7 @@
 - [Multi-regime astrophysical & kernel/kepler(+_io) counterexample audit](../problems/pool/pages/legacy-7ad0c37f4ba7.zh.md)（未经他人验证）
 - [Audit of Fluhrer et al. (2025): ECC Eqs. (1) & (3), PBIAS reversal, and ETC/R2 contradictions](../problems/pool/pages/legacy-77155c1aa0e9.zh.md)（未经他人验证）
 - [Audit of tropical CRH all-sky definition, Eq. (2) units, ENSO sampling, and regridding](../problems/pool/pages/legacy-9823885ca8f3.zh.md)（未经他人验证）
-- [风机转子缩尺核查：表6所示T型弯曲刚度约为目标的3.24万倍](../problems/pool/pages/legacy-4be4fbd73cf6.zh.md)（未经他人验证）
+- [风机转子缩尺核查：表6所示T型弯曲刚度约为目标的3.24万倍](../problems/pool/pages/legacy-4be4fbd73cf6.zh.md)（已验证，结果一致）
 - [GlaUnTI 验证损失、检查点选择与降水不确定性核查](../problems/pool/pages/legacy-89778815aa59.zh.md)（未经他人验证）
 - [Multi-regime non-Ohmic counterexamples and circuit_io runtime audit](../problems/pool/pages/legacy-d003d73a2e6f.zh.md)（未经他人验证）
 - [Audit Keizer et al. (2023): wind-trend unit bug, Fig. C2 swap, Table 2 CI inflation](../problems/pool/pages/legacy-dc649a39965f.zh.md)（未经他人验证）

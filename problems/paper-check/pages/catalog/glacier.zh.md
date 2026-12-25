@@ -42,7 +42,6 @@
 | 2023 | [Glacier Energy and Mass Balance (GEMB): a model of firn processes for cryosphere research](https://doi.org/10.5194/gmd-16-2277-2023)  | `glacier-c3d30d1556d2` | [1](../../../pool/pages/legacy-e2017c44dce9.zh.md) |
 | 2023 | [Universal differential equations for glacier ice flow modelling](https://doi.org/10.5194/gmd-16-6671-2023)  | `glacier-6dc4bbd5d3e1` | [1](../../../pool/pages/legacy-df2d089f15d6.zh.md) |
 | 2022 | [Coupling a global glacier model to a global hydrological model prevents underestimation of glacier runoff](https://doi.org/10.5194/hess-26-5971-2022)  | `glacier-33a4cc9b1fd2` | [1](../../../pool/pages/legacy-950b492fb018.zh.md) |
-| 2022 | [Glacier and rock glacier changes since the 1950s in the La Laguna catchment, Chile](https://doi.org/10.5194/tc-16-647-2022)  | `glacier-000996a703dd` | [1](../../../pool/pages/legacy-16e5fa11fd36.zh.md) |
 | 2022 | [Halving of Swiss glacier volume since 1931 observed from terrestrial image photogrammetry](https://doi.org/10.5194/tc-16-3249-2022)  | `glacier-6ed51cf83303` | [1](../../../pool/pages/legacy-1e8edd650e40.zh.md) |
 | 2022 | [Multitemporal glacier inventory revealing four decades of glacier changes in the Ladakh region](https://doi.org/10.5194/essd-14-4171-2022)  | `glacier-bcd9e9e43645` | [1](../../../pool/pages/legacy-37321c295189.zh.md) |
 | 2022 | [Rescue and homogenization of 140 years of glacier mass balance data in Switzerland](https://doi.org/10.5194/essd-14-3293-2022)  | `glacier-405051a65d3e` | [1](../../../pool/pages/legacy-71e3eaaafc0d.zh.md) |
@@ -178,6 +177,7 @@
 | 2022 | [Formation of glacier tables caused by differential ice melting: field observation and modelling](https://doi.org/10.5194/tc-16-2617-2022)  | `glacier-fb2276e944dd` | — |
 | 2022 | [Geodetic Mass Balance of Haxilegen Glacier No. 51, Eastern Tien Shan, from 1964 to 2018](https://doi.org/10.3390/rs14020272)  | `glacier-0069c02105e3` | — |
 | 2022 | [Geometric controls of tidewater glacier dynamics](https://doi.org/10.5194/tc-16-581-2022)  | `glacier-f1f4bd9f4eb6` | — |
+| 2022 | [Glacier and rock glacier changes since the 1950s in the La Laguna catchment, Chile](https://doi.org/10.5194/tc-16-647-2022)  | `glacier-000996a703dd` | [1](../../../pool/pages/legacy-16e5fa11fd36.zh.md) |
 | 2022 | [Glacier Changes in India’s Dhauliganga Catchment over the Past Two Decades](https://doi.org/10.3390/rs14225692)  | `glacier-43f03ccd153c` | — |
 | 2022 | [Glacier Mass Balance Based on Two Digital Elevation Models and Ground Observation Records for the Baishui River Glacier No. 1 in Yulong Snow Mountain, Southeastern Qinghai–Tibet Plateau](https://doi.org/10.3389/feart.2022.883673)  | `glacier-db95c24c9e8a` | — |
 | 2022 | [Glacier Mass Loss Simulation Based on Remote Sensing Data: A Case Study of the Yala Glacier and the Qiyi Glacier in the Third Pole](https://doi.org/10.3390/rs14205190)  | `glacier-cc5a2b10bbe2` | — |

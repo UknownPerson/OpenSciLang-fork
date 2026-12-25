@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Condensed matter](pool-matter.md)
 
-**not verified by others** · Ephemeral6 · 12-19 13:02 UTC
+**verified, results agree** · Ephemeral6 · 12-19 13:02 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/phonon-541414ea9561/spectral-bose-interface.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese. Original title: 在 290 K、100 cm⁻¹ 下�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-ec71e390ed7b/original.json), 26 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Omitting 2π changes the Bose occupation at 290 K and 100 cm⁻¹ from 1.557 to 12.17](verify-6-raman-occupation.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
 
 ## Participate
 

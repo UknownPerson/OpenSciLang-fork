@@ -24,7 +24,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Along-Wind Aerodynamic Damping of Wind Turbine Towers: Determination by Wind Tunnel Tests and Impact on Tower Lifetime](https://doi.org/10.3390/en15061984)  | `turbine-87e8903aab2a` | [1](../../../pool/pages/legacy-d5bb728c6883.md) |
 | 2022 | [Structural Testing by Torsion of Scalable Wind Turbine Blades](https://doi.org/10.3390/polym14193937)  | `turbine-554fe6d6a90b` | [1](../../../pool/pages/legacy-b8df453e94f8.md) |
 | 2021 | [Numerical Modelling of a Floating Wind Turbine Semi-Submersible Platform](https://doi.org/10.3390/app112311270)  | `turbine-8cb04dae93de` | [1](../../../pool/pages/legacy-36c413df6958.md) |
-| 2021 | [On the scaling of wind turbine rotors](https://doi.org/10.5194/wes-6-601-2021)  | `turbine-8e8b934866d5` | [1](../../../pool/pages/legacy-4be4fbd73cf6.md) |
 | 2021 | [Wind turbine load validation in wakes using wind field reconstruction techniques and nacelle lidar wind retrievals](https://doi.org/10.5194/wes-6-841-2021)  | `turbine-ae551b7f523b` | [1](../../../pool/pages/legacy-ba1e05fc9bf2.md) |
 | 2021 | [Wind Turbine Tower Deformation Measurement Using Terrestrial Laser Scanning on a 3.4 MW Wind Turbine](https://doi.org/10.3390/en14113255)  | `turbine-c35a17ea6621` | [1](../../../pool/pages/legacy-36f4513e650a.md) |
 | 2020 | [Wind Turbine Performance in Very Large Wind Farms: Betz Analysis Revisited](https://doi.org/10.3390/en13051078)  | `turbine-b36098664f95` | [1](../../../pool/pages/legacy-d76ec0ac0cc9.md) |
@@ -215,6 +214,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2021 | [Integrated Surrogate Optimization of a Vertical Axis Wind Turbine](https://doi.org/10.3390/en15010233)  | `turbine-77d1423b82f2` | — |
 | 2021 | [LVRT and Stability Enhancement of Grid-Tied Wind Farm Using DFIG-Based Wind Turbine](https://doi.org/10.3390/asi4020033)  | `turbine-e4095ca22b54` | — |
 | 2021 | [Machine Learning-Based Tools for Wind Turbine Acoustic Monitoring](https://doi.org/10.3390/app11146488)  | `turbine-85317631eb06` | — |
+| 2021 | [On the scaling of wind turbine rotors](https://doi.org/10.5194/wes-6-601-2021)  | `turbine-8e8b934866d5` | [1](../../../pool/pages/legacy-4be4fbd73cf6.md) |
 | 2021 | [On the Wind Turbine Wake and Forest Terrain Interaction](https://doi.org/10.3390/en14217204)  | `turbine-17b72ffc7ef4` | — |
 | 2021 | [Optical Methods for Measuring Icing of Wind Turbine Blades](https://doi.org/10.3390/en14206485)  | `turbine-6013ce51e2dd` | — |
 | 2021 | [Optimization of the Yaw Control Error of Wind Turbine](https://doi.org/10.3389/fenrg.2021.626681)  | `turbine-53dbdf29b167` | — |

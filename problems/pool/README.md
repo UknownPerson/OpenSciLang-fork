@@ -39,15 +39,36 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Field | Papers | Records | Not verified by others |
 |---|---:|---:|---:|
-| [Astrophysics](pages/pool-astro.md) | 55 | 56 | 56 |
-| [Condensed matter](pages/pool-matter.md) | 30 | 30 | 30 |
-| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 174 |
-| [Energy science](pages/pool-energy.md) | 44 | 44 | 44 |
-| [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 66 |
-| [Materials science](pages/pool-materials.md) | 34 | 34 | 34 |
+| [Astrophysics](pages/pool-astro.md) | 55 | 56 | 54 |
+| [Condensed matter](pages/pool-matter.md) | 30 | 30 | 28 |
+| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 168 |
+| [Energy science](pages/pool-energy.md) | 44 | 44 | 41 |
+| [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 64 |
+| [Materials science](pages/pool-materials.md) | 34 | 34 | 33 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 42 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 22 |
 | [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 129 | 129 |
+
+## Recent records
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [All six Tapado area ratios match end-date clean ice but the full-period rates imply an incompatible density](pages/verify-4-tapado.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:39 |
+| [Equation (15) implies a negative final state of energy for the conventional method at both temperatures](pages/verify-8-battery-soe.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:38 |
+| [Equation (4) gives a P3HT modulus of 1029.3 MPa versus the reported 938 MPa](pages/verify-8-p3ht-modulus.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:38 |
+| [Reclassifying Table 5 gives 5 mismatches under mixed thresholds, 4 under UNESCO and 7 under UNEP](pages/verify-4-aridity.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
+| [Omitting 2π changes the Bose occupation at 290 K and 100 cm⁻¹ from 1.557 to 12.17](pages/verify-6-raman-occupation.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
+| [A 4.28 GHz operating frequency implies a lattice constant of 37.4334 mm](pages/verify-6-lattice-scale.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
+| [Equation (24) predicts a rotation speed growing as the square root of radius for constant positive background acceleration](pages/verify-5-rotation-limit.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
+| [Seven Eddington ratios in Table 3 remain inconsistent after allowing for rounding](pages/verify-5-maser-ratios.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
+| [Table 4 uses the reference yield to predict daily output for each PV configuration](pages/verify-7-pv-yield.md) | Verification: results partly agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:34 |
+| [The T-model bending stiffness in Table 6 is about 32,356 times the Froude target](pages/verify-7-rotor-stiffness.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:34 |
+| [Rounding cannot explain the PAY and DAV Sen percentages for cloud-free longwave discrepancies in Table 6](pages/recheck-swiss-clear-sky.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:33 |
+| [The two-sided normal p-value for the Counts row in Table 3 stays above 0.0567 after rounding](pages/recheck-cirrus-counts.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:33 |
+| [With Table 4 properties, seven of 70 in-range Nusselt numbers fall outside the 15% error band](pages/recheck-fin-tube-nusselt.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:33 |
+| [The stated units require a pump power density 100 times that given by Equation (14)](pages/recheck-pump-power-units.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:33 |
+| [Table 1 and Section 5 disagree on the central estimate and upper limit of expert sea level sensitivity](pages/verify-2-expert-tsls.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:27 |
+| [At a solar zenith angle of 70°, the ozone air mass factor is 1.92% below the Rayleigh factor](pages/verify-2-brewer-airmass.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:27 |
 
 ## Participate
 

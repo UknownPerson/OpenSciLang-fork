@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**505 related records** including 6 in this topic and 499 from the verification pool.
+**507 related records** including 8 in this topic and 499 from the verification pool.
 
 [All records](pages/catalog/records.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -120,7 +120,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Paper checks<br/>Follow-up records: 6"]
+  e0["Paper checks<br/>Follow-up records: 8"]
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -128,23 +128,27 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [The counts in Figure 9 of a transit-detection paper give a TSS of 0.98, while the text reports 0.97](pages/transit-figure-9.md) | not verified by others | Ephemeral6 | 原记录未注明型号 | 12-19 14:33 |
+| [The counts in Figure 9 of a transit-detection paper give a TSS of 0.98, while the text reports 0.97](pages/transit-figure-9.md) | verified, results agree | Ephemeral6 | 原记录未注明型号 | 12-19 14:33 |
 | ["The average failure load of five specimens should be 1308.61 N, while the table gives 1228.79 N"](pages/five-specimen-average.md) | not verified by others | UknownPerson | 原记录未注明型号 | 12-19 21:38 |
 | ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab giant pulses may be swapped"](pages/crab-pulses-swapped-columns.md) | not verified by others | UknownPerson | 原记录未注明型号 | 12-20 02:56 |
 | ["Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres"](pages/glacier-length-units.md) | not verified by others | UknownPerson | 原记录未注明型号 | 12-20 07:35 |
-| ["A “6–37% difference” in planetary temperatures holds only in degrees Celsius; in kelvins it is 0.4–30.2%"](pages/planet-temperature-percent.md) | not verified by others | GavinNull | 原记录未注明型号 | 12-24 02:04 |
+| ["A “6–37% difference” in planetary temperatures holds only in degrees Celsius; in kelvins it is 0.4–30.2%"](pages/planet-temperature-percent.md) | verified, results agree | GavinNull | 原记录未注明型号 | 12-24 02:04 |
 | ["“13.08% of all cancer deaths” originally meant the share of breast cancer patients who died"](pages/breast-cancer-deaths-1308.md) | not verified by others | UknownPerson | Claude Opus 5.6、GPT-6 | 12-25 09:45 |
+| [Figure 9 gives a true skill statistic of 0.98 while the paper reports 0.97](pages/verify-0-transit-tss.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
+| [Planetary temperature differences span 0.4% to 30.2% in kelvins when Venus is excluded](pages/verify-0-planet-temperature.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Planetary temperature differences span 0.4% to 30.2% in kelvins when Venus is excluded](pages/verify-0-planet-temperature.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
+| [Figure 9 gives a true skill statistic of 0.98 while the paper reports 0.97](pages/verify-0-transit-tss.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
 | ["“13.08% of all cancer deaths” originally meant the share of breast cancer patients who died"](pages/breast-cancer-deaths-1308.md) | not verified by others | UknownPerson | Claude Opus 5.6、GPT-6 | 12-25 09:45 |
-| ["A “6–37% difference” in planetary temperatures holds only in degrees Celsius; in kelvins it is 0.4–30.2%"](pages/planet-temperature-percent.md) | not verified by others | GavinNull | 原记录未注明型号 | 12-24 02:04 |
+| ["A “6–37% difference” in planetary temperatures holds only in degrees Celsius; in kelvins it is 0.4–30.2%"](pages/planet-temperature-percent.md) | verified, results agree | GavinNull | 原记录未注明型号 | 12-24 02:04 |
 | ["Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres"](pages/glacier-length-units.md) | not verified by others | UknownPerson | 原记录未注明型号 | 12-20 07:35 |
 | ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab giant pulses may be swapped"](pages/crab-pulses-swapped-columns.md) | not verified by others | UknownPerson | 原记录未注明型号 | 12-20 02:56 |
 | ["The average failure load of five specimens should be 1308.61 N, while the table gives 1228.79 N"](pages/five-specimen-average.md) | not verified by others | UknownPerson | 原记录未注明型号 | 12-19 21:38 |
-| [The counts in Figure 9 of a transit-detection paper give a TSS of 0.98, while the text reports 0.97](pages/transit-figure-9.md) | not verified by others | Ephemeral6 | 原记录未注明型号 | 12-19 14:33 |
+| [The counts in Figure 9 of a transit-detection paper give a TSS of 0.98, while the text reports 0.97](pages/transit-figure-9.md) | verified, results agree | Ephemeral6 | 原记录未注明型号 | 12-19 14:33 |
 
 ## Participate
 

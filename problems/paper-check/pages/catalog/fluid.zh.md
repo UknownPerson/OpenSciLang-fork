@@ -21,7 +21,6 @@
 | 2024 | [Computational Fluid Dynamics Methodology to Estimate the Drag Coefficient of Balls in Rolling Element Bearings](https://doi.org/10.3390/dynamics4020018)  | `fluid-6d5c1bcd1012` | [1](../../../pool/pages/legacy-46d0d6cfc7f2.zh.md) |
 | 2024 | [Computational Fluid Dynamics Modeling and Experiments of Two-Phase Flows](https://doi.org/10.3390/fluids9090207) 社论 | `fluid-2198b0a62795` | [1](../../../pool/pages/legacy-f45b4b35517f.zh.md) |
 | 2022 | [Experimental and Computational Fluid Dynamics Study of the Flow Field of a Model Pump Turbine](https://doi.org/10.3389/fenrg.2022.911874)  | `fluid-b05ef02d4987` | [1](../../../pool/pages/legacy-94c68bc9b552.zh.md) |
-| 2018 | [Study of Pressure Drop in Fixed Bed Reactor Using a Computational Fluid Dynamics (CFD) Code](https://doi.org/10.3390/chemengineering2020014)  | `fluid-d8d2e1e98a38` | [1](../../../pool/pages/legacy-0025174118ef.zh.md) |
 
 ## 其他候选论文
 
@@ -147,6 +146,7 @@
 | 2018 | [Computational Fluid Dynamics for Modeling Gravity Currents in the Presence of Oscillatory Ambient Flow](https://doi.org/10.3390/w10050635)  | `fluid-f59199b709b5` | — |
 | 2018 | [Computational Fluid Dynamics Modeling and Validating Experiments of Airflow in a Data Center](https://doi.org/10.3390/en11030644)  | `fluid-9c757fc268db` | — |
 | 2018 | [Contaminant Particle Motion in Lubricating Grease Flow: A Computational Fluid Dynamics Approach](https://doi.org/10.3390/lubricants6010010)  | `fluid-08389f88b147` | — |
+| 2018 | [Study of Pressure Drop in Fixed Bed Reactor Using a Computational Fluid Dynamics (CFD) Code](https://doi.org/10.3390/chemengineering2020014)  | `fluid-d8d2e1e98a38` | [1](../../../pool/pages/legacy-0025174118ef.zh.md) |
 | 2016 | [A Comparative Computational Fluid Dynamics Study on an Innovative Exhaust Air Energy Recovery Wind Turbine Generator](https://doi.org/10.3390/en9050346)  | `fluid-aacdb952432f` | — |
 | 2016 | [How to Study Thermal Applications of Open-Cell Metal Foam: Experiments and Computational Fluid Dynamics](https://doi.org/10.3390/ma9020094)  | `fluid-df9cbda81a34` | — |
 | 2015 | [Computational Fluid Dynamics and Visualisation of Coastal Flows in Tidal Channels Supporting Ocean Energy Development](https://doi.org/10.3390/en8065997)  | `fluid-71c9a47fea3d` | — |

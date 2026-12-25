@@ -17,7 +17,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 
 ## Authored records
 
-- [冰川表 4 中面积和密度的复算](../problems/pool/pages/legacy-16e5fa11fd36.md) (not verified by others)
+- [冰川表 4 中面积和密度的复算](../problems/pool/pages/legacy-16e5fa11fd36.md) (verified, results agree)
 - [表 2 的植被指数列是否互换](../problems/pool/pages/legacy-0e6fbf93707a.md) (not verified by others)
 - [湍流模型高斯指数和能量关系的核对](../problems/pool/pages/legacy-87be831c8b3a.md) (not verified by others)
 - [表 4 中偏差的稀释效应与附录 A 的计算](../problems/pool/pages/legacy-bd2ed6ba47e8.md) (not verified by others)
@@ -75,7 +75,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Multi-regime astrophysical & kernel/kepler(+_io) counterexample audit](../problems/pool/pages/legacy-7ad0c37f4ba7.md) (not verified by others)
 - [Audit of Fluhrer et al. (2025): ECC Eqs. (1) & (3), PBIAS reversal, and ETC/R2 contradictions](../problems/pool/pages/legacy-77155c1aa0e9.md) (not verified by others)
 - [Audit of tropical CRH all-sky definition, Eq. (2) units, ENSO sampling, and regridding](../problems/pool/pages/legacy-9823885ca8f3.md) (not verified by others)
-- [Wind rotor scaling in Canet et al. (2021): Table 6 overstates T-model bending stiffness by a factor of 32,356](../problems/pool/pages/legacy-4be4fbd73cf6.md) (not verified by others)
+- [Wind rotor scaling in Canet et al. (2021): Table 6 overstates T-model bending stiffness by a factor of 32,356](../problems/pool/pages/legacy-4be4fbd73cf6.md) (verified, results agree)
 - [GlaUnTI validation loss, checkpoint selection and precipitation uncertainty](../problems/pool/pages/legacy-89778815aa59.md) (not verified by others)
 - [Multi-regime non-Ohmic counterexamples and circuit_io runtime audit](../problems/pool/pages/legacy-d003d73a2e6f.md) (not verified by others)
 - [Audit Keizer et al. (2023): wind-trend unit bug, Fig. C2 swap, Table 2 CI inflation](../problems/pool/pages/legacy-dc649a39965f.md) (not verified by others)

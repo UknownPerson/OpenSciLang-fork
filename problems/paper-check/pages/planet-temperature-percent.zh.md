@@ -5,7 +5,7 @@
 
 所属：[论文复核](../README.zh.md)
 
-**未经他人验证** · GavinNull · 12-24 02:04 UTC
+**已验证，结果一致** · GavinNull · 12-24 02:04 UTC
 
 原作者 GavinNull，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/exoplanet-9e1ae763050c/celsius-percent.json)。
 
@@ -60,6 +60,12 @@
 
 - [check.py](../files/planet-temperature-percent/check.py)，3 KB
 - [original.md](../files/planet-temperature-percent/original.md)，8 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [排除金星后，按开尔文计算的行星温度相对差为 0.4% 至 30.2%](verify-0-planet-temperature.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |
 
 ## 参与
 

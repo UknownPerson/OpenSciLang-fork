@@ -33,9 +33,9 @@
 | [Multiband Superconductivity, Polarons, Jahn-Teller Polarons, Heterogeneity, and High-Temperature Superconductivity](https://doi.org/10.3390/condmat9040056) | [弱耦合 BCS 计算草案为平均场能隙消失温度给出毫开尔文上下界](legacy-c21aa80b48ac.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [On the Exact Variance of Tsallis Entanglement Entropy in a Random Pure State](https://doi.org/10.3390/e21050539) | [取 m = n = 2、q = −3/4 时，Tsallis 熵方差发散](legacy-4d9edfff83b4.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Phase Transition Behavior of the Layered Perovskite CsBi0.6La0.4Nb2O7: A Hybrid Improper Ferroelectric](https://doi.org/10.3390/cryst7050135) | [三档温度衍射实验能够识别多宽的中间相区](legacy-3496ce4d25a0.zh.md) | 提案 | 未经他人验证 | UknownPerson |
-| [Phonon–Phonon Interactions in the Polarization Dependence of Raman Scattering](https://doi.org/10.1021/acs.jpcc.3c03850) | [在 290 K、100 cm⁻¹ 下，把拉曼位移换算为角频率时漏乘 2π，热占据数会从 1.557 变为 12.17](legacy-ec71e390ed7b.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Phonon–Phonon Interactions in the Polarization Dependence of Raman Scattering](https://doi.org/10.1021/acs.jpcc.3c03850) | [在 290 K、100 cm⁻¹ 下，把拉曼位移换算为角频率时漏乘 2π，热占据数会从 1.557 变为 12.17](legacy-ec71e390ed7b.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
 | [Photonic Band Gaps and Resonance Modes in 2D Twisted Moiré Photonic Crystal](https://doi.org/10.3390/photonics8100408) | [简化两流体模型除保持无量纲几何外，还需保持 a²(1−T/Tc)](legacy-abb0a1c924eb.zh.md) | 提案 | 未经他人验证 | UknownPerson |
-| [Photonic Topological States in a Two-Dimensional Gyrotropic Photonic Crystal](https://doi.org/10.3390/cryst9030137) | [若归一化工作频率对应 4.28 GHz，可推得晶格常数约 37.4334 mm](legacy-5fff9744ec2c.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Photonic Topological States in a Two-Dimensional Gyrotropic Photonic Crystal](https://doi.org/10.3390/cryst9030137) | [若归一化工作频率对应 4.28 GHz，可推得晶格常数约 37.4334 mm](legacy-5fff9744ec2c.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
 | [Polarization Coupling between Ferroelectric Liquids and Ferroelectric Solids: Effects of the Fringing Field Profile](https://doi.org/10.3390/cryst14050425) | [将图 1 两个边缘场强从伏每厘米换算为伏每米，所得值约为正文的十分之一](legacy-15d8acbd7378.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Polarization Switching Kinetics in Thin Ferroelectric HZO Films](https://doi.org/10.3390/nano12234126) | [铁电翻转时间公式中电压增大对指数项的影响](legacy-b224ee15004c.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [Position Dependence of Emission Wavelength of a SiO2 Colloidal Photonic-Crystal Laser](https://doi.org/10.3390/polym12040802) | [由五处晶格常数复核晶体中的空间变化](legacy-bdbcf12dc24e.zh.md) | 反例 | 未经他人验证 | GavinNull |
@@ -47,6 +47,13 @@
 | [Temporal Entanglement from Holographic Entanglement Entropy](https://doi.org/10.1103/qlsv-gp22) | [真空等时半圆模型中，固定截断尺度并忽略其正幂修正，圆柱半径加倍时纠缠熵增加 (c/3) ln 2 纳特](legacy-69e698631b51.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Ultrabroadband phonon laser frequency comb](https://doi.org/10.1117/1.ap.8.2.026004) | [在经典极限下，误用普通频率代替角频率会使声子数估计值缩小到原来的 1/(2π)](legacy-7252d5ca454e.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Volume-Law Entanglement Entropy of Typical Pure Quantum States](https://doi.org/10.1103/prxquantum.3.030201) | [自由费米子环与高斯态的体积律系数能否直接比较](legacy-63ef7db8aa29.zh.md) | 复核 | 未经他人验证 | GavinNull |
+
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [若图 2 的光源工作在 4.28 GHz，晶格常数约为 37.4334 mm](verify-6-lattice-scale.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |
+| [漏乘 2π 会使这个拉曼算例的热占据数从 1.557 变为 12.17](verify-6-raman-occupation.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |
 
 ## 参与
 

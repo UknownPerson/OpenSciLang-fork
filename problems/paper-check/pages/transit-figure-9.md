@@ -5,7 +5,7 @@
 
 Part of: [Paper checks](../README.md)
 
-**not verified by others** · Ephemeral6 · 12-19 14:33 UTC
+**verified, results agree** · Ephemeral6 · 12-19 14:33 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/audits/transit-metrics/zh.md).
 
@@ -60,6 +60,12 @@ The counts in Figure 9 give a true skill statistic (TSS) of 0.98 to two decimal 
 `python3 tools/hub.py replay transit-figure-9`
 
 Proposed proof goal · Determine whether the exact TSS of Figure 9 belongs to either display interval for 0.97.
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Figure 9 gives a true skill statistic of 0.98 while the paper reports 0.97](verify-0-transit-tss.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
 
 ## Participate
 

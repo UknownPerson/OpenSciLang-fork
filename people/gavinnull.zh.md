@@ -43,7 +43,7 @@
 - [舍入何时改变开普勒定律的检验结论](../problems/pool/pages/legacy-c4c0f9ed1532.zh.md)（未经他人验证）
 - [用两组晶胞体积复算 Fe-Hf-Sb 磁各向异性能量密度](../problems/pool/pages/legacy-b0867ae5aee7.zh.md)（未经他人验证）
 - [六个计算模型中形式化约束与原始定义的对应](../problems/pool/pages/legacy-67967fb4e32c.zh.md)（未经他人验证）
-- [式 (15) 能否还原表 4 中常规方案的期末储能状态](../problems/pool/pages/legacy-ba6378bed973.zh.md)（未经他人验证）
+- [式 (15) 能否还原表 4 中常规方案的期末储能状态](../problems/pool/pages/legacy-ba6378bed973.zh.md)（已验证，结果一致）
 - [机读表 1 能否按年龄还原恒星参数 β](../problems/pool/pages/legacy-6968db49bd6a.zh.md)（未经他人验证）
 - [两种阈值与两个红移下星系占据比例曲线的比较](../problems/pool/pages/legacy-2c31f20ddfca.zh.md)（未经他人验证）
 - [用名义组分复算钙钛矿表 1 的容忍因子](../problems/pool/pages/legacy-88d9f52b14fc.zh.md)（未经他人验证）
@@ -57,15 +57,15 @@
 - [由 BODC 的 62 站数据复现表 1 的全部 48 个数](../problems/pool/pages/legacy-4508aae3f680.zh.md)（未经他人验证）
 - [复核 GW190425 源参考系中的啁啾质量](../problems/pool/pages/legacy-f29af32afa5e.zh.md)（未经他人验证）
 - [铌酸锂环形波导的声子频率上限是 31 GHz 还是 2.6 GHz](../problems/pool/pages/legacy-bb1da2abc10f.zh.md)（未经他人验证）
-- [由总光度和爱丁顿光度复算表 3 的光度比](../problems/pool/pages/legacy-880f4bd93f8f.zh.md)（未经他人验证）
+- [由总光度和爱丁顿光度复算表 3 的光度比](../problems/pool/pages/legacy-880f4bd93f8f.zh.md)（已验证，结果一致）
 - [正不动点稳定区间与吸引闭曲线的出现条件是否相容](../problems/pool/pages/legacy-725a2eb20753.zh.md)（未经他人验证）
 - [用两种代入方式复算表 2 的活度系数与过量吉布斯能](../problems/pool/pages/legacy-dafe3d3ec2bb.zh.md)（未经他人验证）
-- [表 4 各光伏配置与基准日发电量的回归方向](../problems/pool/pages/legacy-1bf947d3cd92.zh.md)（未经他人验证）
+- [表 4 各光伏配置与基准日发电量的回归方向](../problems/pool/pages/legacy-1bf947d3cd92.zh.md)（已验证，结论有分歧）
 - [由修正 McMillan 方程复算 μ* 为 0.1 时的超导临界温度](../problems/pool/pages/legacy-03d239f44abd.zh.md)（未经他人验证）
-- [式 (13) 对表 3 努塞尔数的预测是否都在 ±15% 内](../problems/pool/pages/legacy-03ef986e3e90.zh.md)（未经他人验证）
-- [泵功率密度公式中的压差和流量单位换算](../problems/pool/pages/legacy-0025174118ef.zh.md)（未经他人验证）
+- [式 (13) 对表 3 努塞尔数的预测是否都在 ±15% 内](../problems/pool/pages/legacy-03ef986e3e90.zh.md)（已验证，结果一致）
+- [泵功率密度公式中的压差和流量单位换算](../problems/pool/pages/legacy-0025174118ef.zh.md)（已验证，结果一致）
 - [震级不超过 6.5 时，两类场地位移差是否都在 15% 至 30% 之间](../problems/pool/pages/legacy-b9d569020b69.zh.md)（未经他人验证）
-- [表 6 中晴空长波辐射差异趋势占比的复算](../problems/pool/pages/legacy-e2b47aa0f6fc.zh.md)（未经他人验证）
+- [表 6 中晴空长波辐射差异趋势占比的复算](../problems/pool/pages/legacy-e2b47aa0f6fc.zh.md)（已验证，结果一致）
 - [用纵向势与横向方程复核表 V 至 VII](../problems/pool/pages/legacy-7daa7fbe2201.zh.md)（未经他人验证）
 - [核对 11 个截断误差常数](../problems/pool/pages/legacy-2c2b25ee397c.zh.md)（未经他人验证）
 - [Maxwell–Bloch 方程的 26 项奇次谐波近似解及其周期性](../problems/pool/pages/legacy-d6cc05efe486.zh.md)（未经他人验证）
@@ -81,4 +81,4 @@
 - [表 4 示踪剂弥散系数与渗透率、流速的回归复算](../problems/pool/pages/legacy-c2f83264f1dd.zh.md)（未经他人验证）
 - [裂纹模型中 ω 展开式的误差能否满足给定上界](../problems/pool/pages/legacy-273ae7260f43.zh.md)（未经他人验证）
 - [气水混合腔容抗公式中体积模量的平方是否量纲相容](../problems/pool/pages/legacy-101a4667bb92.zh.md)（未经他人验证）
-- [行星温度“相差 6–37%”只在用摄氏度计算时成立，改用开尔文为 0.4–30.2%](../problems/paper-check/pages/planet-temperature-percent.zh.md)（未经他人验证）
+- [行星温度“相差 6–37%”只在用摄氏度计算时成立，改用开尔文为 0.4–30.2%](../problems/paper-check/pages/planet-temperature-percent.zh.md)（已验证，结果一致）

@@ -21,7 +21,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2020 | [Helicity Enhanced Torsion Sensor Based on Liquid Filled Twisted Photonic Crystal Fibers](https://doi.org/10.3390/s20051490)  | `crystal-d6e6b2ac8d87` | [1](../../../pool/pages/legacy-591fa01ab7c2.md) |
 | 2020 | [Hollow-Core Photonic Crystal Fiber Mach–Zehnder Interferometer for Gas Sensing](https://doi.org/10.3390/s20102807)  | `crystal-fd821b106aaf` | [1](../../../pool/pages/legacy-ef16115206c0.md) |
 | 2020 | [Position Dependence of Emission Wavelength of a SiO2 Colloidal Photonic-Crystal Laser](https://doi.org/10.3390/polym12040802)  | `crystal-12e4b2e5c0b7` | [1](../../../pool/pages/legacy-bdbcf12dc24e.md) |
-| 2019 | [Photonic Topological States in a Two-Dimensional Gyrotropic Photonic Crystal](https://doi.org/10.3390/cryst9030137)  | `crystal-97a908afe78b` | [1](../../../pool/pages/legacy-5fff9744ec2c.md) |
 | 2016 | [Integrated photonic crystal selective emitter for thermophotovoltaics](https://doi.org/10.1117/1.jnp.10.016014)  | `crystal-0bda82da1e92` | [1](../../../pool/pages/legacy-242da66d604a.md) |
 
 ## Other candidates
@@ -261,6 +260,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2019 | [Photonic Crystal Circular Defect (CirD) Laser](https://doi.org/10.3390/photonics6020054)  | `crystal-743b5b9e2f87` | — |
 | 2019 | [Photonic Crystal Fiber Plasmonic Sensor Based on Dual Optofluidic Channel](https://doi.org/10.3390/s19235150)  | `crystal-976c66f2d38d` | — |
 | 2019 | [Photonic crystal-based compact high-power vacuum electronic devices](https://doi.org/10.1103/physrevaccelbeams.22.044702)  | `crystal-f099bb4a26cf` | — |
+| 2019 | [Photonic Topological States in a Two-Dimensional Gyrotropic Photonic Crystal](https://doi.org/10.3390/cryst9030137)  | `crystal-97a908afe78b` | [1](../../../pool/pages/legacy-5fff9744ec2c.md) |
 | 2019 | [Polarization Converter Based on Square Lattice Photonic Crystal Fiber with Double-Hole Units](https://doi.org/10.3390/cryst9020058)  | `crystal-9bf0d15b1cd5` | — |
 | 2019 | [Progress in Photonic-Crystal Surface-Emitting Lasers](https://doi.org/10.3390/photonics6030096)  | `crystal-de46855eab6a` | — |
 | 2019 | [Prospects of Photonic Crystal Fiber as Physical Sensor: An Overview](https://doi.org/10.3390/s19030464)  | `crystal-bad9a87397d1` | — |

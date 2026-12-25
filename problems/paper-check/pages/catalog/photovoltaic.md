@@ -16,7 +16,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
 | 2026 | [Advanced Photovoltaic Technologies and Intelligent Integration in Solar Photovoltaic and Photovoltaic–Thermal Systems: A Materials Innovation Perspective](https://doi.org/10.3390/en19102441)  | `photovoltaic-88d57e9c1b70` | [1](../../../pool/pages/legacy-65c586723242.md) |
-| 2024 | [Efficiency Ranking of Photovoltaic Microinverters and Energy Yield Estimations for Photovoltaic Balcony Power Plants](https://doi.org/10.3390/en17225551)  | `photovoltaic-218f3582086d` | [1](../../../pool/pages/legacy-1bf947d3cd92.md) |
 | 2024 | [Wall Shading Losses of Photovoltaic Systems](https://doi.org/10.3390/en17205089)  | `photovoltaic-14958c63016d` | [1](../../../pool/pages/legacy-b5d7f18ea6b2.md) |
 | 2023 | [Irradiance and cloud optical properties from solar photovoltaic systems](https://doi.org/10.5194/amt-16-4975-2023)  | `photovoltaic-3420dc37af8f` | [1](../../../pool/pages/legacy-03fc4294fe54.md) |
 | 2023 | [Photovoltaic Power Output Prediction Based on TabNet for Regional Distributed Photovoltaic Stations Group](https://doi.org/10.3390/en16155649)  | `photovoltaic-b051c16dde38` | [1](../../../pool/pages/legacy-e42340a01de6.md) |
@@ -107,6 +106,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2024 | [Design of small independent photovoltaic power generation system](https://doi.org/10.1088/1742-6596/2836/1/012002)  | `photovoltaic-a477a0d69661` | — |
 | 2024 | [Ecological construction status of photovoltaic power plants in China’s deserts](https://doi.org/10.3389/fenvs.2024.1406546)  | `photovoltaic-78aa76b803af` | — |
 | 2024 | [Economics of Snow Accumulation on Photovoltaic Modules](https://doi.org/10.3390/en17122962)  | `photovoltaic-554f4ac0260c` | — |
+| 2024 | [Efficiency Ranking of Photovoltaic Microinverters and Energy Yield Estimations for Photovoltaic Balcony Power Plants](https://doi.org/10.3390/en17225551)  | `photovoltaic-218f3582086d` | [1](../../../pool/pages/legacy-1bf947d3cd92.md) |
 | 2024 | [Electromagnetic Interference from Solar Photovoltaic Systems: A Review](https://doi.org/10.3390/electronics14010031)  | `photovoltaic-015f2a056625` | — |
 | 2024 | [Enhancing Photovoltaic Power Predictions with Deep Physical Chain Model](https://doi.org/10.3390/a17100445)  | `photovoltaic-51139e56e321` | — |
 | 2024 | [Evaluating Photovoltaic Conversion Performance under Artificial Indoor Lighting](https://doi.org/10.3390/electronics13173378)  | `photovoltaic-ffad3cc79e99` | — |

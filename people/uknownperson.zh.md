@@ -186,3 +186,21 @@
 - [论文复核](../problems/paper-check/README.zh.md)（研究中）；他人的后续研究：[凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97](../problems/paper-check/pages/transit-figure-9.zh.md)、[行星温度“相差 6–37%”只在用摄氏度计算时成立，改用开尔文为 0.4–30.2%](../problems/paper-check/pages/planet-temperature-percent.zh.md)
 - [组合方法的 2148 题结果重复一致；去除重复卜辞后正确率由 88.2% 降至 83.3%](../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.zh.md)（验证：结果一致；未经他人验证）
 - [“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例](../problems/paper-check/pages/breast-cancer-deaths-1308.zh.md)（未经他人验证）
+- [太阳天顶角为 70° 时，臭氧光学空气质量因子比瑞利因子低 1.92%](../problems/pool/pages/verify-2-brewer-airmass.zh.md)（验证：结果一致；未经他人验证）
+- [表 1 与第 5 节的专家海平面敏感度估计下限相同，中心值和上限不同](../problems/pool/pages/verify-2-expert-tsls.zh.md)（验证：结果一致；未经他人验证）
+- [按论文标注的单位，泵功率密度应为式（14）计算值的 100 倍](../problems/pool/pages/recheck-pump-power-units.zh.md)（验证：结果一致；未经他人验证）
+- [采用表 4 物性，适用范围内 70 个努塞尔数有 7 个预测误差超过 15%](../problems/pool/pages/recheck-fin-tube-nusselt.zh.md)（验证：结果一致；未经他人验证）
+- [表 3 计数行的 Z 对应双侧 p 值大于 0.0567，与 0.048 不符](../problems/pool/pages/recheck-cirrus-counts.zh.md)（验证：结果一致；未经他人验证）
+- [表 6 的晴空长波差异趋势占比中，PAY 和 DAV 两站的 Sen 结果无法用舍入解释](../problems/pool/pages/recheck-swiss-clear-sky.zh.md)（验证：结果一致；未经他人验证）
+- [表 6 的 T 型风机弯曲刚度约为弗劳德缩尺目标的 32356 倍](../problems/pool/pages/verify-7-rotor-stiffness.zh.md)（验证：结果一致；未经他人验证）
+- [表 4 用基准日发电量预测各光伏配置的发电量](../problems/pool/pages/verify-7-pv-yield.zh.md)（验证：部分一致；未经他人验证）
+- [表 3 有 7 个爱丁顿比超出舍入范围，其中 5 个约为复算值的 3 至 8 倍](../problems/pool/pages/verify-5-maser-ratios.zh.md)（验证：结果一致；未经他人验证）
+- [背景加速度恒正且不变时，式（24）的旋转速率随半径的平方根增长](../problems/pool/pages/verify-5-rotation-limit.zh.md)（验证：结果一致；未经他人验证）
+- [由图 9 算得的 TSS 为 0.98，正文为 0.97](../problems/paper-check/pages/verify-0-transit-tss.zh.md)（验证：结果一致；未经他人验证）
+- [排除金星后，按开尔文计算的行星温度相对差为 0.4% 至 30.2%](../problems/paper-check/pages/verify-0-planet-temperature.zh.md)（验证：结果一致；未经他人验证）
+- [若图 2 的光源工作在 4.28 GHz，晶格常数约为 37.4334 mm](../problems/pool/pages/verify-6-lattice-scale.zh.md)（验证：结果一致；未经他人验证）
+- [漏乘 2π 会使这个拉曼算例的热占据数从 1.557 变为 12.17](../problems/pool/pages/verify-6-raman-occupation.zh.md)（验证：结果一致；未经他人验证）
+- [表 5 的 18 个气候区标签按三套标准分别有 5、4、7 个不符](../problems/pool/pages/verify-4-aridity.zh.md)（验证：结果一致；未经他人验证）
+- [式 (4) 将 P3HT 的约化模量换算为 1029.3 MPa，文中给出 938 MPa](../problems/pool/pages/verify-8-p3ht-modulus.zh.md)（验证：结果一致；未经他人验证）
+- [用同一循环的能量代入式 (15)，常规方案期末储能状态应为负值](../problems/pool/pages/verify-8-battery-soe.zh.md)（验证：结果一致；未经他人验证）
+- [表 4 六行反推的面积都与期末净冰面积相符，全期的两种变化率却无法用文中密度互换](../problems/pool/pages/verify-4-tapado.zh.md)（验证：结果一致；未经他人验证）

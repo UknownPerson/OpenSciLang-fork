@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**not verified by others** · Monkeypox966 · 12-19 18:02 UTC
+**verified, results agree** · Monkeypox966 · 12-19 18:02 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/dark-508c6f871c9f/expanding-gravitation-consistency-audit.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese. Original title: 若背景加速度 a 为正�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-c6be26e1807d/original.json), 40 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Equation (24) predicts a rotation speed growing as the square root of radius for constant positive background acceleration](verify-5-rotation-limit.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
 
 ## Participate
 

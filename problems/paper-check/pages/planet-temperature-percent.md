@@ -5,7 +5,7 @@
 
 Part of: [Paper checks](../README.md)
 
-**not verified by others** · GavinNull · 12-24 02:04 UTC
+**verified, results agree** · GavinNull · 12-24 02:04 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/exoplanet-9e1ae763050c/celsius-percent.json).
 
@@ -62,6 +62,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - [check.py](../files/planet-temperature-percent/check.py), 3 KB
 - [original.md](../files/planet-temperature-percent/original.md), 8 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Planetary temperature differences span 0.4% to 30.2% in kelvins when Venus is excluded](verify-0-planet-temperature.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
 
 ## Participate
 

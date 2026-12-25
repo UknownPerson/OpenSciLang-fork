@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Condensed matter](pool-matter.md)
 
-**not verified by others** · Ephemeral6 · 12-19 16:11 UTC
+**verified, results agree** · Ephemeral6 · 12-19 16:11 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/crystal-97a908afe78b/gyrotropic-scale-contract.json).
 
@@ -38,6 +38,12 @@ This record is written in Chinese. Original title: 若归一化工作频率对�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-5fff9744ec2c/original.json), 23 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [A 4.28 GHz operating frequency implies a lattice constant of 37.4334 mm](verify-6-lattice-scale.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
 
 ## Participate
 

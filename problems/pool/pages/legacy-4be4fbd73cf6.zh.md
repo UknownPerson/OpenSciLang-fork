@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [能源科学](pool-energy.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 18:05 UTC
+**已验证，结果一致** · Feynman724 · 12-24 18:05 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/647a44cb6fccbefa358f3780ac6568204c273962/contributions/turbine-8e8b934866d5/rotor-scaling-mach-table6-torque-audit.json)。
 
@@ -41,6 +41,12 @@ T型直径比为2.8/178.3，五次方约为9.55066×10⁻¹⁰。表6的1/32,360
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [revised.json](../files/legacy-4be4fbd73cf6/revised.json)，46 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [表 6 的 T 型风机弯曲刚度约为弗劳德缩尺目标的 32356 倍](verify-7-rotor-stiffness.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:34 |
 
 ## 参与
 

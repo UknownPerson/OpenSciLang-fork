@@ -17,7 +17,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 |---|---|---|---|
 | 2026 | [Degradation of Elastic Modulus of Ordinary Concrete Under Flexural Fatigue Loading](https://doi.org/10.3390/infrastructures11030099)  | `elastic-0bddb4c8eeb6` | [1](../../../pool/pages/legacy-d300c91e308a.md) |
 | 2025 | [An Investigation of the Indentation Elastic Modulus for Metal Films on Flexible Substrates Considering the Substrate Effect](https://doi.org/10.3390/ma18010154)  | `elastic-c3fd7a562e0c` | [1](../../../pool/pages/legacy-15dfbcacd6dc.md) |
-| 2025 | [Benchmarking the Elastic Modulus of Conjugated Polymers with Nanoindentation](https://doi.org/10.1021/acs.macromol.4c03081)  | `elastic-51ea60720e5b` | [1](../../../pool/pages/legacy-a776cc3ba140.md) |
 | 2025 | [Comparison of Elastic Modulus Calculations in ASTM D7205 and CSA S806 for CFRP Rebar Under Elevated Temperature](https://doi.org/10.3390/polym17152143)  | `elastic-ec4533608123` | [1](../../../pool/pages/legacy-be06ff7cb6a8.md) |
 | 2025 | [Mechanical Properties and Elastic Modulus Prediction of Mixed Coal Gangue Concrete](https://doi.org/10.3390/ma18061240)  | `elastic-6e2ded88bc43` | [1](../../../pool/pages/legacy-19aafdc4dd24.md) |
 | 2024 | [Application of Generalized S-Transform in the Measurement of Dynamic Elastic Modulus](https://doi.org/10.3390/app14145995)  | `elastic-be57d8288664` | [1](../../../pool/pages/legacy-6c6bf4b81143.md) |
@@ -47,6 +46,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2026 | [Relationships Between Ultrasonic-Based Elastic Modulus Loss, Mass Loss and Strength Loss in Two Hardwoods Commonly Used in Northern Chinese Timber Heritage](https://doi.org/10.3390/buildings16010237)  | `elastic-caf47f6962f2` | — |
 | 2026 | [The effect of ordering on the elastic modulus of metallic alloys](https://doi.org/10.3389/ftmal.2026.1919694)  | `elastic-4ec5d3f7ff00` | — |
 | 2025 | [Analysis Method for the Pouring Stage of Concrete-Filled Steel Tube (CFST) Arch Bridges Considering Time-Varying Heat of Hydration and Elastic Modulus](https://doi.org/10.3390/buildings15101711)  | `elastic-537574257fa1` | — |
+| 2025 | [Benchmarking the Elastic Modulus of Conjugated Polymers with Nanoindentation](https://doi.org/10.1021/acs.macromol.4c03081)  | `elastic-51ea60720e5b` | [1](../../../pool/pages/legacy-a776cc3ba140.md) |
 | 2025 | [Effect of Filler Type, Content, and Silanization on the Flexural Strength, Elastic Modulus, Shore D Hardness, and Two-Body Wear of PAEK Compounds](https://doi.org/10.3390/ma18122736)  | `elastic-064db520aea7` | — |
 | 2025 | [Effect of Matric Suction on Shear Strength and Elastic Modulus of Unsaturated Soil in Reconstituted and Undisturbed Samples](https://doi.org/10.3390/app15158309)  | `elastic-fa67e2803370` | — |
 | 2025 | [Elastic modulus characterization of high-speed permanent magnet motor rotor composite material based on micromechanics](https://doi.org/10.1088/1742-6596/3043/1/012086)  | `elastic-f5a5ff199483` | — |

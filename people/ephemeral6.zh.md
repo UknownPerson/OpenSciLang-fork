@@ -156,7 +156,7 @@
 - [精确分数复算支持 j/f 恒等式](../problems/pool/pages/legacy-182150597cbf.zh.md)（未经他人验证）
 - [粗糙度恒定时，直接积分前沿方程得到的增长项比式（11）多一个因子 2](../problems/pool/pages/legacy-e9153f230291.zh.md)（未经他人验证）
 - [试样尺寸固定时，模量随平行节理数增加而下降](../problems/pool/pages/legacy-d295b7432616.zh.md)（未经他人验证）
-- [取约化模量 1173 MPa、泊松比 0.35，式 (4) 算得 1029.3 MPa，原文报告 938 MPa](../problems/pool/pages/legacy-a776cc3ba140.zh.md)（未经他人验证）
+- [取约化模量 1173 MPa、泊松比 0.35，式 (4) 算得 1029.3 MPa，原文报告 938 MPa](../problems/pool/pages/legacy-a776cc3ba140.zh.md)（已验证，结果一致）
 - [按 24 种加入顺序迭代并平均，五相热导率模型复算 13 项表值的偏差均不超过 0.52%](../problems/pool/pages/legacy-282f4b716f1b.zh.md)（未经他人验证）
 - [合成传感器算例中，固定温差时气隙加倍使单位长度热流减半](../problems/pool/pages/legacy-1e6d6120e980.zh.md)（未经他人验证）
 - [弱耦合 BCS 计算草案为平均场能隙消失温度给出毫开尔文上下界](../problems/pool/pages/legacy-c21aa80b48ac.zh.md)（未经他人验证）
@@ -169,7 +169,7 @@
 - [将图 1 两个边缘场强从伏每厘米换算为伏每米，所得值约为正文的十分之一](../problems/pool/pages/legacy-15d8acbd7378.zh.md)（未经他人验证）
 - [统一单位后，30 个可解析完整行中有 25 行的热电功率因子复算偏差在 2.2% 以内](../problems/pool/pages/legacy-4d351d70de39.zh.md)（未经他人验证）
 - [涂层研究表中电导率一栏使用了电阻率单位](../problems/pool/pages/legacy-7231c955a716.zh.md)（未经他人验证）
-- [在 290 K、100 cm⁻¹ 下，把拉曼位移换算为角频率时漏乘 2π，热占据数会从 1.557 变为 12.17](../problems/pool/pages/legacy-ec71e390ed7b.zh.md)（未经他人验证）
+- [在 290 K、100 cm⁻¹ 下，把拉曼位移换算为角频率时漏乘 2π，热占据数会从 1.557 变为 12.17](../problems/pool/pages/legacy-ec71e390ed7b.zh.md)（已验证，结果一致）
 - [在经典极限下，误用普通频率代替角频率会使声子数估计值缩小到原来的 1/(2π)](../problems/pool/pages/legacy-7252d5ca454e.zh.md)（未经他人验证）
 - [将长度倒数直接代入式 (3.38) 的指数会使结果依赖长度单位](../problems/pool/pages/legacy-babadd8a25fd.zh.md)（未经他人验证）
 - [在 DD2 模拟中，去掉零自旋点后，快速抛射质量与自旋的线性拟合 R² 从 0.1588 升至 0.6387](../problems/pool/pages/legacy-8100ad84c01e.zh.md)（未经他人验证）
@@ -187,7 +187,7 @@
 - [太阳风动压在 120 秒内从约 1.34 升至 2.68 nPa，符合初筛条件](../problems/pool/pages/legacy-184bd6ec5d36.zh.md)（未经他人验证）
 - [均匀磁场近似下，反转极性会使两个带符号因子同时变号，估算能量不变](../problems/pool/pages/legacy-928c6660a80a.zh.md)（未经他人验证）
 - [假设近海和验潮站海面趋势一致，取抬升为正，把地面运动加到相对海面速率上，可复现济州与仁川两站的升速排名反转](../problems/pool/pages/legacy-8c022465a346.zh.md)（未经他人验证）
-- [表 1 和第 5 节给出的全球海平面敏感度专家估计，中心值相差每世纪每开尔文 0.05 米，上限相差 0.12 米，原因未定](../problems/pool/pages/legacy-631571febbb5.zh.md)（未经他人验证）
+- [表 1 和第 5 节给出的全球海平面敏感度专家估计，中心值相差每世纪每开尔文 0.05 米，上限相差 0.12 米，原因未定](../problems/pool/pages/legacy-631571febbb5.zh.md)（已验证，结果一致）
 - [冰厚从 500 米增至 2800 米时，经验有效压力与覆冰压力之比从 1/4 降至 1/25](../problems/pool/pages/legacy-e5676b67a67b.zh.md)（未经他人验证）
 - [Bivachny 冰川跃动期间，下游 13 千米的体积增加 0.72 立方千米](../problems/pool/pages/legacy-c01f6ea0ecb8.zh.md)（未经他人验证）
 - [预印本第 3 版中，按式（2）对色散量求脉冲相位的导数，所得符号与式（26b）相反](../problems/pool/pages/legacy-a65ae5aa799c.zh.md)（未经他人验证）
@@ -195,13 +195,13 @@
 - [将平均标定系数乘以平均静态参考计数，得到移动仪器参考计数率约每分钟 450 次](../problems/pool/pages/legacy-dfc65d888467.zh.md)（未经他人验证）
 - [五天累计同为 30 mm 的合成算例中，降水由三天均摊改为一天集中时，饱和响应下的 γ 从 3/40 降至 3/80，线性响应下则不变](../problems/pool/pages/legacy-c979727c2344.zh.md)（未经他人验证）
 - [同样年降水 100 mm，分布在 1 到 100 个湿日时，湿日平均强度从每天 100 mm 降至 1 mm](../problems/pool/pages/legacy-fcd9eda19e53.zh.md)（未经他人验证）
-- [用混合、UNESCO 和 UNEP 三套阈值重分同一组干燥指数，表 5 的 18 个标签分别有 5、4、7 个不符](../problems/pool/pages/legacy-e1295cec073b.zh.md)（未经他人验证）
+- [用混合、UNESCO 和 UNEP 三套阈值重分同一组干燥指数，表 5 的 18 个标签分别有 5、4、7 个不符](../problems/pool/pages/legacy-e1295cec073b.zh.md)（已验证，结果一致）
 - [按显示精度给舍入留出余量后，137 行灌溉记录仍有 22 行的日均值乘天数与累计量不相容](../problems/pool/pages/legacy-bac4b15aad4d.zh.md)（未经他人验证）
-- [太阳天顶角 70° 时，式 (5) 的臭氧气团质量比瑞利气团质量小约 1.92%](../problems/pool/pages/legacy-4973ba32219e.zh.md)（未经他人验证）
+- [太阳天顶角 70° 时，式 (5) 的臭氧气团质量比瑞利气团质量小约 1.92%](../problems/pool/pages/legacy-4973ba32219e.zh.md)（已验证，结果一致）
 - [气溶胶光学厚度研究未明确目标波长和随机留出的分组单位](../problems/pool/pages/legacy-88e7ad42f9a7.zh.md)（未经他人验证）
 - [合成幂律算例中，位移矩的固定剔除阈值使以米计的高阶结果缺失，改用厘米却能保留](../problems/pool/pages/legacy-4c1f0f4b1fb7.zh.md)（未经他人验证）
 - [在震级 3.5 至 7.2 的 371 个格点上，精确分数核算显示可用频带下限恰为高通截止频率的 1.25 倍，上限固定为 25.808 Hz](../problems/pool/pages/legacy-a3630d7191e6.zh.md)（未经他人验证）
-- [凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97](../problems/paper-check/pages/transit-figure-9.zh.md)（未经他人验证）
+- [凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97](../problems/paper-check/pages/transit-figure-9.zh.md)（已验证，结果一致）
 - [两组温度同幅平移时卫星偏差不变](../problems/pool/pages/legacy-f08598874b88.zh.md)（未经他人验证）
 - [综述用前一夜的基础温度定义白天海温异常](../problems/pool/pages/legacy-f7559f30ae6a.zh.md)（未经他人验证）
 - [由实度和弦长反推两组风洞试验的叶片半径](../problems/pool/pages/legacy-96c790ebebd3.zh.md)（未经他人验证）
@@ -224,7 +224,7 @@
 - [重建的中心差分格式可保持平底静水 20 步不变](../problems/pool/pages/legacy-f86ca6245087.zh.md)（未经他人验证）
 - [归一化测点信号不足以检验能流守恒](../problems/pool/pages/legacy-b7313845244b.zh.md)（未经他人验证）
 - [忽略等离子体系本征频率，观测推得波长 17.20 dᵢ](../problems/pool/pages/legacy-da1192296918.zh.md)（未经他人验证）
-- [若归一化工作频率对应 4.28 GHz，可推得晶格常数约 37.4334 mm](../problems/pool/pages/legacy-5fff9744ec2c.zh.md)（未经他人验证）
+- [若归一化工作频率对应 4.28 GHz，可推得晶格常数约 37.4334 mm](../problems/pool/pages/legacy-5fff9744ec2c.zh.md)（已验证，结果一致）
 - [0.7 eV 对应的光伏截止波长 1771.20 nm 与原文吻合](../problems/pool/pages/legacy-242da66d604a.zh.md)（未经他人验证）
 - [表中四个磁各向异性能量值均与分项之和吻合](../problems/pool/pages/legacy-22b65df61e03.zh.md)（未经他人验证）
 - [磁化率张量按迹为 3 归一化时，k′ 乘以平均磁化率绝对值的倒数](../problems/pool/pages/legacy-9a403026a657.zh.md)（未经他人验证）

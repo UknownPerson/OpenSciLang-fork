@@ -68,8 +68,10 @@ def bad_name(path):
     if len(path) > 180:
         return "路径过长，请缩短文件名"
     for name in FILE_PATH.fullmatch(path)[3].split("/"):
-        if re.search(r'[<>:"\\|?*\x00-\x1f\x7f\ufffd]', name) or name != name.strip(" ").rstrip(".") or re.fullmatch(r"(con|prn|aux|nul|com\d|lpt\d)(\..*)?", name, re.I):
+        if re.search(r'[<>:"\\|?*\x00-\x1f\x7f\ufffd]', name) or name != name.strip(" ").rstrip(".") or re.fullmatch(r"(con|prn|aux|nul|conin\$|conout\$|com\d|lpt\d) *(\..*)?|git~1", name, re.I):
             return f"文件名“{name}”在 Windows 上无法使用，请改名"
+        if any(unicodedata.category(c) == "Cf" for c in name):
+            return f"文件名“{name}”含有看不见的字符，请改名"
         if re.fullmatch(r"__pycache__|.*\.py[co]", name, re.I):
             return f"“{name}”是 Python 编译后的文件，内容无法查看，请删除并只提交源代码"
         if name.startswith("."):

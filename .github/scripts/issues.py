@@ -14,7 +14,10 @@ def main():
         if m:
             known[m[1]] = i
     for xid, i in known.items():
-        if xid not in w.entries and i["state"] == "open":  # 记录已被删除
+        title = "征集参与：已隐藏的记录"
+        if xid in w.entries and w.entries[xid].hidden and i["title"] != title:
+            api(f"repos/{REPO}/issues/{i['number']}", "PATCH", state="closed", title=title)
+        elif xid not in w.entries and i["state"] == "open":  # 记录已被删除
             say(i["number"], "对应的记录已从仓库中删除，关闭此 Issue。")
             api(f"repos/{REPO}/issues/{i['number']}", "PATCH", state="closed")
     calls = sorted((x for x in w.entries.values() if x.get("call") == "yes"), key=lambda x: (len(w.chain(x.id)), x.at))

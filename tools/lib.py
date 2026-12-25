@@ -18,6 +18,8 @@ ENTRY_PATH = re.compile(r"problems/([a-z0-9-]+)/entries/([a-z0-9][a-z0-9-]{1,90}
 FILE_PATH = re.compile(r"problems/([a-z0-9-]+)/files/([^/]+)/(.+)", re.S)
 IMAGES = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg"}
 STAMPED = re.compile(r"(\d{8}-\d{6})-([a-z0-9-]+?)-[0-9a-f]{4}")
+# 维护者可以隐藏记录的原因，与 RULES.md 的底线第 1 条一致
+REASONS = ["隐私", "违法内容", "广告", "编造的结果", "诱导 AI 执行操作"]
 # 代码块的起始行，可以位于列表或引用中
 FENCE = re.compile(r"((?:\s|>|[-*+]\s|\d+[.)]\s)*)(`{3,}(?=[^`]*$)|~{3,})")
 
@@ -84,6 +86,20 @@ def parse(text):
     return head, title, OrderedDict((k, "\n".join(v).strip()) for k, v in parts.items())
 
 
+def hide(text, reason, at):
+    """返回隐藏后的记录：保留作者、时间和记录之间的关系，去掉标题、正文和其他文字。"""
+    head, _, _ = parse(text)
+    show = lambda v: f"[{', '.join(v)}]" if isinstance(v, list) else v
+    keep = [f"{k}: {show(v)}".rstrip() for k, v in head.items() if k in ("by", "decided", "at", "from", "uses", "about", "result", "pr", "issue")]
+    return "\n".join(["---", *keep, f"hidden: {reason}", f"hidden_at: {at}", "---", "", "# 已隐藏的记录", ""])
+
+
+def hidden_file(text):
+    """已隐藏的附件原处保留“文件名.hidden”，内容为原因和时间。返回原因，格式不符则为空。"""
+    m = re.fullmatch(r"(.+)\r?\n\d{8}-\d{6}\r?\n", text)
+    return m[1] if m and m[1] in REASONS else ""
+
+
 class Entry:
     def __init__(self, path, text):
         m = ENTRY_PATH.fullmatch(path)
@@ -106,6 +122,11 @@ class Entry:
     def claim(self):
         """有依据的是研究结果，没有依据的是问题。"""
         return bool(self.parts.get("依据"))
+
+    @property
+    def hidden(self):
+        """维护者隐藏的原因，没有隐藏则为空。"""
+        return self.get("hidden")
 
     @property
     def gap(self):
@@ -187,7 +208,7 @@ class World:
         seen = set()
         while xid not in seen:
             seen.add(xid)
-            new = [r for r in self.replies.get(xid, []) if r.get("result") == "replaces" and self.may_replace(xid, r.get("by"))]
+            new = [r for r in self.replies.get(xid, []) if r.get("result") == "replaces" and not r.hidden and self.may_replace(xid, r.get("by"))]
             if not new:
                 break
             xid = new[-1].id
@@ -196,17 +217,21 @@ class World:
     def valid_replies(self, xid):
         """有效的验证：验证本身没有被推翻。作者验证自己的结果为一致时不计入；作者更正自己的结果、解决自己提出的问题时计入。"""
         e = self.entries.get(xid)
-        return [r for r in self.replies.get(xid, []) if r.get("result") in ("holds", "fails", "partly")
+        return [r for r in self.replies.get(xid, []) if r.get("result") in ("holds", "fails", "partly") and not r.hidden
                 and (r.get("by").lower() != (e.get("by").lower() if e else "") or r.get("result") != "holds" or e and not e.claim) and not self.broken_at(r.id)]
 
     def broken_at(self, xid):
-        """最近一次被验证为不一致的时间，没有则为空。"""
+        """最近一次被验证为不一致的时间；已隐藏的记录为隐藏的时间。没有则为空。"""
+        if xid in self.entries and self.entries[xid].hidden:
+            return self.entries[xid].get("hidden_at")
         if xid not in self.entries or not self.entries[xid].claim:
             return ""
         return max([r.at for r in self.valid_replies(xid) if r.get("result") in ("fails", "partly")], default="")
 
     def mark(self, xid):
         e = self.entries[xid]
+        if e.hidden:
+            return "已隐藏"
         got = {r.get("result") for r in self.valid_replies(xid)}
         if not e.claim:
             if "holds" in got:
@@ -231,7 +256,7 @@ class World:
         # 这条记录验证的对象不影响它自己
         seen = (*seen, xid, self.entries[xid].get("about") if xid in self.entries else "")
         when = max([t for u in self.deps(xid) if u not in seen for t in (self.broken_at(u), self.shaken_at(u, seen)) if t], default="")
-        looked = [r for r in self.replies.get(xid, []) if r.at > when and r.get("result") in ("holds", "fails", "partly") and not self.broken_at(r.id)]
+        looked = [r for r in self.replies.get(xid, []) if r.at > when and r.get("result") in ("holds", "fails", "partly") and not r.hidden and not self.broken_at(r.id)]
         return "" if looked else when
 
     def why_shaken(self, xid):
@@ -259,6 +284,8 @@ class World:
         return len([x for x in out if self.entries[x].get("by") != self.entries[xid].get("by")])
 
     def status(self, xid):
+        if self.entries[xid].hidden:
+            return "已隐藏"
         if self.latest(xid) != xid:
             return "已有更新版本"
         return self.mark(xid) + ("，依据待复查" if self.shaken_at(xid) else "")

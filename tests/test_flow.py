@@ -314,7 +314,7 @@ class Flow(unittest.TestCase):
 
     def test_attachment_names(self):
         x = claim(2, by="bob")
-        for name, why in [("a:b.csv", "Windows"), ("con.txt", "Windows"), ("con .txt", "Windows"), ("CONIN$", "Windows"), ("git~1", "Windows"), ("\u200b.git", "看不见"), (".gitattributes", "以点开头"), ("code/CLAUDE.md", "当作指令"), ("AGENTS.md", "当作指令"), ("c/__pycache__/a.cpython-312.pyc", "编译后"), ("a" * 150, "过长")]:
+        for name, why in [("a:b.csv", "Windows"), ("con.txt", "Windows"), ("con .txt", "Windows"), ("CONIN$", "Windows"), ("git~1", "Windows"), ("\u200b.git", "看不见"), (".gitattributes", "以点开头"), ("code/CLAUDE.md", "当作指令"), ("AGENTS.md", "当作指令"), ("c/__pycache__/a.cpython-312.pyc", "编译后"), ("a.csv.hidden", "已隐藏"), ("a" * 150, "过长")]:
             self.assertIn(why, check.bad_name(f"problems/oracle-bones/files/{x}/{name}"), name)
         folder = f"problems/oracle-bones/files/{x}"
         for a, b in (("a.csv", "A.csv"), ("data", "Data/x.csv"), ("d/a", "D/b")):  # 部分系统无法同时创建，直接检查
@@ -340,6 +340,56 @@ class Flow(unittest.TestCase):
             git("add", "-A"); git("commit", "-q", "-m", "y")
         git("checkout", "-q", "main")
         self.assertIn("提交历史合计", "".join(check.run("main", "pr", "bob")["errors"]))
+
+    def test_hide(self):
+        """隐藏后只保留作者和关系，引用它的记录待复查，它的验证不再计入。"""
+        bad = claim(2, by="bob", uses=self.first, about="way", result="holds")
+        user = claim(3, by="cat", uses=bad)
+        self.assertEqual(lib.world().mark("way"), "已解决")
+        git("add", "-A"); git("commit", "-q", "-m", "z")
+        f = ROOT / E / f"{bad}.md"
+        old = f.read_text(encoding="utf-8")
+        f.write_text(lib.hide(old, "广告", "20260102-000000"), encoding="utf-8")
+        w = lib.world()
+        self.assertEqual((w.status(bad), w.mark("way"), bool(w.shaken_at(user))), ("已隐藏", "研究中", True))
+        res = self.check()
+        self.assertEqual((res["errors"], len(res["human"])), ([], 1))  # 需要维护者审核
+        f.write_text(old.replace("用例较少", "用例很多"), encoding="utf-8")
+        self.assertIn("不能修改", "".join(check.run("main", None, "bob")["errors"]))
+        f.write_text(lib.hide(old, "观点不同", "20260102-000000"), encoding="utf-8")
+        self.assertIn("不能修改", "".join(check.run("main", None, "bob")["errors"]))
+        f.write_text(lib.hide(old, "广告", "20260102-000000"), encoding="utf-8")
+        claim(4, by="dan", uses=bad)
+        self.assertIn("已由维护者隐藏", "".join(check.run("main", None, "dan")["errors"]))
+        build.build()
+        page = (ROOT / f"problems/oracle-bones/pages/{bad}.md").read_text(encoding="utf-8")
+        self.assertIn("原因：广告", page)
+        for w in ("H7008", "测试"):  # 正文和作者填写的模型名称都不再显示
+            self.assertNotIn(w, page)
+
+    def test_hide_attachments(self):
+        """隐藏一个附件时原处注明原因；隐藏记录时附件一并删除。"""
+        hub = lambda *a: subprocess.run([sys.executable, "tools/hub.py", "hide", *a], cwd=ROOT, check=True, capture_output=True)
+        x = claim(2, by="bob")
+        self.attach(x); self.attach(x, "b/图.png")
+        git("add", "-A"); git("commit", "-q", "-m", "z")
+        hub(x, "--reason", "隐私", "--file", "b/图.png")
+        r = self.check()
+        self.assertEqual((r["errors"], len(r["human"])), ([], 1))
+        git("merge", "-q", "pr"); git("branch", "-D", "pr")
+        build.build()
+        self.assertIn("- b/图.png：已由维护者隐藏，原因：隐私", (ROOT / f"problems/oracle-bones/pages/{x}.md").read_text(encoding="utf-8"))
+        git("checkout", "-q", "--", "."); git("clean", "-qfd")
+        # 隐藏记录但保留附件时不通过
+        f = ROOT / E / f"{x}.md"
+        old = f.read_bytes()
+        f.write_text(lib.hide(old.decode(), "广告", "20260102-000000"), encoding="utf-8")
+        self.assertIn("一并删除", "".join(check.run("main", None, "bob")["errors"]))
+        f.write_bytes(old)
+        hub(x, "--reason", "广告")
+        self.assertEqual(lib.attached(lib.world().entries[x]), [])
+        r = self.check()
+        self.assertEqual((r["errors"], len(r["human"])), ([], 1))
 
 
 FORM = {"相关记录编号": "way", "提交类型": "后续研究的结果", "结论": "[7b9lf] 的用法统计", "研究过程": "统计了全部用例", "依据": GOOD, "不确定之处": "_No response_", "待解决": "_No response_", "使用的 AI": "_No response_"}

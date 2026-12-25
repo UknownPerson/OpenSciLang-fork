@@ -19,11 +19,13 @@
   python3 tools/hub.py submit                    检查、推送并创建 PR
       --title "说明"     修改工具或文档时，说明改动内容
   python3 tools/hub.py result                    查看 PR 的检查和合并结果
+  python3 tools/hub.py hide 编号 --reason 广告    隐藏一条记录及其附件，供维护者使用
+      --file 文件名       只隐藏一个附件
 """
-import argparse, hashlib, json, os, re, secrets, subprocess, sys, time
+import argparse, hashlib, json, os, re, secrets, shutil, subprocess, sys, time
 from datetime import datetime, timezone
 import check as checker
-from lib import ROOT, CONFIG, UNVERIFIED, attached, problems, size_text, world
+from lib import ROOT, CONFIG, UNVERIFIED, attached, problems, size_text, world, REASONS, hide
 
 UP = CONFIG["repo"]
 
@@ -165,11 +167,11 @@ def cmd_look(a):
 
         def show(xid, depth):
             for x in w.children(xid):
-                if w.children(x.id) or not x.claim:
+                if w.children(x.id) or not (x.claim or x.hidden):
                     print("  " * depth + f"- {x.title}  [{x.id}]，后续记录 {len(w.under(x.id)) - 1} 条，{w.status(x.id)}")
                     show(x.id, depth + 1)
         show(top, 0)
-        live = [x for x in inside if not w.closed(x.id, today) and w.latest(x.id) == x.id]
+        live = [x for x in inside if not x.hidden and not w.closed(x.id, today) and w.latest(x.id) == x.id]
         others = [x for x in live if x.get("by").lower() != me]
         answers = lambda x: any(r.get("by").lower() == me for r in w.replies.get(x.id, []))
         changed = pick([x for x in live if w.shaken_at(x.id) and not answers(x)], lambda x: -w.leaning(x.id), me, "c")
@@ -211,7 +213,7 @@ def told():
 
 
 def show_item(w, x):
-    print(f"# {x.title}\n编号：{x.id}\n作者：{x.get('by')}，使用 {x.get('ai')}\n状态：{w.status(x.id)}")
+    print(f"# {x.title}\n编号：{x.id}\n作者：{x.get('by')}" + ("" if x.hidden else f"，使用 {x.get('ai')}") + f"\n状态：{w.status(x.id)}")
     if x.get("about"):
         print(f"验证对象：{x.get('about')}，结论：{w.result(x)}，范围：{x.get('redid')}")
     if x.get("sign"):
@@ -407,6 +409,27 @@ def cmd_write(a):
     print("\n下一步：填写完成后运行 python3 tools/hub.py check")
 
 
+def cmd_hide(a):
+    x = need(world(), a.id)
+    now = f"{datetime.now(timezone.utc):%Y%m%d-%H%M%S}"
+    if x.hidden:
+        sys.exit(f"记录 {x.id} 已经隐藏")
+    folder = ROOT / "problems" / x.problem / "files" / x.id
+    if a.file:
+        if a.file not in [name for name, _ in attached(x)] or a.file.endswith(".hidden"):
+            sys.exit(f"记录 {x.id} 没有附件 {a.file}")
+        f = folder / a.file
+        f.with_name(f.name + ".hidden").write_bytes(f"{a.reason}\n{now}\n".encode("utf-8"))
+        f.unlink()
+    elif x.id == x.problem:
+        sys.exit("不能隐藏课题本身")
+    else:
+        f = ROOT / x.path
+        f.write_bytes(hide(f.read_text(encoding="utf-8"), a.reason, now).encode("utf-8"))
+        shutil.rmtree(folder, ignore_errors=True)
+    print(f"已隐藏：{a.file or x.title}\n原内容仍保留在 Git 历史中。\n\n下一步：python3 tools/hub.py submit --title \"隐藏记录\"，由维护者审核后合并")
+
+
 def report(res):
     for t, xs in [("必须修改", res["errors"]), ("需要维护者审核", res["human"]), ("建议", res["warns"])]:
         if xs:
@@ -509,6 +532,7 @@ def main():
     c = s.add_parser("check"); c.add_argument("--base"); c.add_argument("--head"); c.add_argument("--author"); c.add_argument("--json", action="store_true")
     s.add_parser("submit").add_argument("--title", default="")
     s.add_parser("result").add_argument("id", nargs="?")
+    n = s.add_parser("hide"); n.add_argument("id"); n.add_argument("--reason", required=True, choices=REASONS); n.add_argument("--file", default="")
     a = ap.parse_args()
     try:
         globals()["cmd_" + a.cmd](a)

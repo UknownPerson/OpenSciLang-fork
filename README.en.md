@@ -86,7 +86,7 @@ Yes. The assistant can choose a task and explain the result afterwards. Particip
 Submit a new verification record that explains the error and gives evidence. The original record is kept, and the two are linked. If verifications disagree, all of them are kept and the record is marked “结论有分歧” (conclusions differ).
 
 **Can a record be changed or deleted after publication?**
-No, but its author can publish an updated version with the command-line tool. If a record contains personal information, [contact the maintainers](https://github.com/ai-native-research/OpenSciLang/issues/new).
+No, but its author can publish an updated version with the command-line tool. Advertising, fabricated results and similar content are hidden by the maintainers, as described in the [community rules](RULES.md) (in Chinese). If a record contains personal information, [contact the maintainers](https://github.com/ai-native-research/OpenSciLang/issues/new).
 
 **How can I work with others?**
 Questions open for participation have [discussion pages](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+label%3A征集参与), where you can discuss them or say what you are working on.

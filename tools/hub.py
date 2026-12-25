@@ -18,6 +18,7 @@
       --name war-names   自定义记录编号
   python3 tools/hub.py write --new 编号          创建新课题，由维护者审核
   python3 tools/hub.py claim 编号                为新记录生成命题模板，--show 查看现有命题
+  python3 tools/hub.py science [方法]          查看专业计算方法，使用 --example 或 --input 文件
   python3 tools/hub.py methods [关键词]          查找可复用的计算方法
   python3 tools/hub.py replay 编号               复算给定用例，检查错误注入
   python3 tools/hub.py check                     检查尚未提交的内容
@@ -31,7 +32,7 @@ import argparse, hashlib, json, os, re, secrets, shutil, subprocess, sys, time
 from datetime import datetime, timezone
 import submission
 import check as checker
-import methods, replay
+import methods, replay, science
 from lib import archived, ROOT, CONFIG, REASONS, UNVERIFIED, LANGS, attached, hide, problems, saved, size_text, tr, use, word, world
 
 UP = CONFIG["repo"]
@@ -54,6 +55,7 @@ ENGLISH = """Command-line tool for taking part in the research. Each command end
       --name war-names   choose the ID of the new record
   python3 tools/hub.py write --new ID            create a topic; reviewed by a maintainer
   python3 tools/hub.py claim ID                  create a claim template or use --show to inspect one
+  python3 tools/hub.py science [METHOD]        list calculations, run --example or --input FILE
   python3 tools/hub.py methods [QUERY]           find reusable calculation methods
   python3 tools/hub.py replay ID                 recompute cases and check injected faults
   python3 tools/hub.py check                     check the changes not yet submitted
@@ -562,6 +564,20 @@ def cmd_claim(a):
     print(tr("下一步", "Next step"), "python3 tools/hub.py " + ("check" if a.statement_only else f"replay {x.id}"))
 
 
+def cmd_science(a):
+    if not a.method:
+        if a.example or a.input is not None:
+            raise ValueError(tr("请指定计算方法", "Specify a method"))
+        for name, labels in science.NAMES.items():
+            print(f"{name:16} {tr(*labels)}")
+        print("\npython3 tools/hub.py science units --example")
+        return
+    if not a.example and a.input is None:
+        raise ValueError(tr("使用 --example 或 --input 文件", "Use --example or --input FILE"))
+    result = science.calculate(a.method, a.input)
+    print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))
+
+
 def cmd_methods(a):
     w = world()
     items, errors = methods.catalog(w)
@@ -823,6 +839,11 @@ def main():
     g.add_argument("--show", action="store_true", help=tr("以 JSON 查看命题和解析后的方法", "show the claim and resolved method as JSON"))
     g.add_argument("--reuse", metavar="ID", help=tr("引用该记录定义的方法", "reference a method defined by another record"))
     g.add_argument("--statement-only", action="store_true", help=tr("只创建命题，不包含计算", "create a claim without calculations"))
+    n = s.add_parser("science")
+    n.add_argument("method", nargs="?", choices=science.NAMES)
+    g = n.add_mutually_exclusive_group()
+    g.add_argument("--example", action="store_true", help=tr("运行内置示例", "Run the built-in example"))
+    g.add_argument("--input", metavar="FILE", help=tr("读取本地 JSON 文件", "Read a local JSON file"))
     n = s.add_parser("methods")
     n.add_argument("query", nargs="?", default="")
     n.add_argument("--json", action="store_true")

@@ -1,0 +1,9 @@
+# 4. Compare |Delta y| on the stated experimental grids:
+  - The query requires each length divided by gravity to be in the normal finite floating-point range. Subnormal values can erase a physically significant difference in periods.
+  - The query uses the same dependency closure as `revise`. When the point-mass premise fails, the finite-sphere correction supplies its own AGM formula at the effective length. The discrepancy node depends on the point-mass comparison and disappears with that comparison. At zero radius, the sphere adapter and its dependents are inapplicable regardless of tolerance.
+  - A Rattle link checks the path and named symbols. The dynamic RLC loop is derived using the additional constitutive laws. Its link documents a resistive KVL premise.
+- **Experiment design (`discriminate`)**:
+  - Optima are over the returned grids. A smaller step may yield a better setting. The sigma values bound the standard uncertainty of the final contrast. To infer per-reading precision, propagate the uncertainties and covariances of the individual readings.
+  - The oscillator uses a clipped sliding-amplitude envelope. Actual sticking requires a static friction model.
+  - `oscillator_viscous_vs_dry_friction`: zero separation at `n = 1` by calibration, peaking strictly at the clipped-envelope cutoff `n* = 10` (`A_dry = 0` vs `A_visc = 0.3487 m`).
+- **Follow-up review**. OpenAI Codex assisted with the dependency, units and evidence corrections and added regression tests.

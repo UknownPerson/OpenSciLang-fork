@@ -1,0 +1,9 @@
+      "statement": "m * d^2(x)/dt^2 = F_ext(t) + F_damp(dx/dt) + F_spring(x). Multiplying by v = dx/dt yields d(T_kin)/dt = (F_ext + F_damp + F_spring) * v regardless of damping or spring linearity.",
+      "statement": "Force magnitude |F_spring| = k * x and U = (1/2) * k * x^2 inside 0 < x <= x_yield with unloaded zero-baseline subtraction x = L - L0.",
+      "statement": "For two linear springs in series with k1 > 0 and k2 > 0, compliance adds (c_eq = 1/k1 + 1/k2) and stiffness obeys harmonic composition k_eq = (1/k1 + 1/k2)^(-1) < min(k1, k2), structurally isomorphic to parallel ohmic resistors.",
+          "note": "Uses signed restoring force F_spring = -k * x."
+      "statement": "L * d^2(q)/dt^2 + V_R(dq/dt) + (1 / C) * q = V_ext(t). The linked resistive loop sums illustrate the KVL premise. The dynamic equation additionally uses the inductor and capacitor laws.",
+      "status": "recomputed_exact",
+      "statement": "For free underdamped motion with positive viscous damping (Q > 1/2), successive same-direction peak amplitudes decay strictly geometrically: A_n = A_0 * exp(-n * pi / sqrt(Q^2 - 1/4)), never arresting in finite time.",
+      "statement": "Replacing F_damp = -c * dx/dt with dry sliding friction F_dry = -mu * N * sgn(dx/dt) gives amplitude loss Delta A = 4 * mu * N / k per complete sliding cycle. A clipped amplitude envelope reaches zero at n* = ceil(k * A_0 / (4 * mu * N)). The physical sticking point depends on static friction. The sliding law is nonlinear, invalidating superposition and constant-Q exponential decay while preserving Newton-II energy balance and electrical RLC equations.",
+          "witness": "At cycle n = 10, the clipped envelope vanishes (A_10 = 0), while calibrated viscous decay predicts A_10 = 0.9^10 * A_0 = 0.348678 * A_0.",

@@ -1,0 +1,112 @@
+test("rounding exact geometric readings can make both cooling tests Radiative", () => {
+  const exact = [0, 1, 2, 3].map(n => (73 / 4) * 2 ** -n);
+  const rounded = exact.map(Math.round);
+  assert.deepEqual(rounded, [18, 9, 5, 2]);
+  assert.equal(M.classifyTriple(...exact.slice(0, 3)).verdict, "Geometric");
+  assert.equal(M.dropTest(exact).verdict, "Geometric");
+  assert.equal(M.classifyTriple(...rounded.slice(0, 3)).verdict, "Radiative");
+  const drops = M.dropTest(rounded);
+  assert.deepEqual([...drops.drops], [9, 4, 3]);
+  assert.equal(drops.verdict, "Radiative");
+});
+
+  // Independent endpoint for the unsnapped curve at s = 100.
+  const iron100End = extractFitCurvePoints(byId.get("plot").innerHTML).at(-1);
+  near(iron100End[1], ironYScale(100 + 372 ** 3 / 890 ** 2), 0.05);
+
+  // Off-grid replay must survive a reversible keyboard excursion, even near sign changes.
+  const replayed = [];
+  const slider = byId.get("shift-slider");
+  for (const s of [264.79999999999995, 215.9930734003707, 1e-10, 1e-20]) {
+    currentHash = "#c1/iron/" + s;
+    for (const fn of winListeners.get("hashchange")) fn();
+    assert.equal(slider.step, "any");
+    slider.dispatch("keydown", {key: "ArrowRight"});
+    assert.equal(Number(slider.value), s + 1);
+    slider.dispatch("keydown", {key: "ArrowLeft"});
+    byId.get("export-json").dispatch("click");
+    const saved = JSON.parse(createdBlobs.at(-1).text);
+    replayed.push([currentHash, saved.assumed_ambient_shift, byId.get("verdict-3").textContent,
+      Math.sign(saved.current_shift_series.gap_d3)]);
+  }
+  assert.deepEqual(replayed, [
+    ["#c1/iron/264.79999999999995", 264.79999999999995, "Radiative", 1],
+    ["#c1/iron/215.9930734003707", 215.9930734003707, "Radiative", 1],
+    ["#c1/iron/1e-10", 1e-10, "Radiative", -1],
+    ["#c1/iron/1e-20", 1e-20, "Radiative", -1]
+  ]);
+  // A new input replaces the previous keyboard origin. Clamping restores native stepping.
+  slider.dispatch("keydown", {key: "ArrowRight"});
+  slider.value = "322.99999999999994";
+  slider.dispatch("input");
+  slider.dispatch("change");
+  assert.equal(currentHash, "#c1/iron/322.99999999999994");
+  slider.dispatch("keydown", {key: "ArrowRight"});
+  assert.equal(currentHash, "#c1/iron/323");
+  assert.equal(slider.step, "1");
+    recoverQuota = false,
+    navigateBeforeRetry = false,
+    if (recoverQuota) {
+      // A new quota window opens after the last failed write, with no further gestures.
+      nowMs += 10000;
+      replaceCalls = 0;
+      if (navigateBeforeRetry) pageUrlObj.hash = "#c1/minimal/snap";
+      for (const fn of [...timers.values()]) fn();
+      return {hashBeforeFlush, hash: pageUrlObj.hash, replaceCalls};
+    }
+
+  assert.deepEqual(runSliderQuotaScenario({advanceMsPerStep: 150, recoverQuota: true}), {
+    hashBeforeFlush: "#c1/iron/99", hash: "#c1/iron/120", replaceCalls: 1
+  });
+  assert.deepEqual(runSliderQuotaScenario({advanceMsPerStep: 150, recoverQuota: true, navigateBeforeRetry: true}), {
+    hashBeforeFlush: "#c1/iron/99", hash: "#c1/minimal/snap", replaceCalls: 0
+  });
+    assert.ok(html.includes(isZh ? "精确且等间隔的读数" : "exact, equally spaced readings"), file);
+    for (const value of ["(73/4)·2⁻ⁿ", "(18, 9, 5, 2)", "(9, 4, 3)"]) assert.ok(html.includes(value), file);
+    assert.ok(html.includes('href="https://github.com/Ephemeral6/OpenSciLang/pull/522">@GavinNull · #522</a>'), file);
+test("bilingual footer navigation preserves replay, shift precision, WCAG slider contrast, and R11 mutation killers", () => {
+        children: [],
+        append(child) { this.children.push(child); },
+          const evt = {defaultPrevented: false, preventDefault() { this.defaultPrevented = true; }, ...event};
+          return evt;
+    // Let the real lang.js build its footer, then exercise the generated anchor.
+    const footer = makeEl("footer", {querySelectorAll: () => []});
+    const topLinks = () => footer.children.flatMap(row => row.children).filter(a => a.href === "#top");
+    let focused = null;
+    const brand = makeEl("brand", {cloneNode: () => makeEl("copy"), focus() { focused = this; }});
+      scrollTo: ({top}) => { sandbox.scrollY = top; },
+        querySelector: sel => sel === ".masthead .brand" ? brand : null,
+        querySelectorAll: sel => {
+          if (sel === "body:not(.home-page) footer") return [footer];
+          if (sel === 'footer a[href="#top"]') return topLinks();
+          return sel === "#preset-grid button[data-preset]" ? presetBtns : [];
+        },
+      return readView();
+    }
+
+    function readView() {
+    const [top] = topLinks();
+    assert.ok(top, "missing shared Back to top link");
+    for (const [hash, detail] of [["#c1/iron/snap", 0], ["#c1/iron/215.9930734003707", 1]]) {
+      const before = gotoHash(hash);
+      sandbox.scrollY = 900;
+      focused = top;
+      const click = top.dispatch("click", {button: 0, detail}); // Enter or primary click
+      if (!click.defaultPrevented) gotoHash(top.href);
+      assert.deepEqual(readView(), before);
+      assert.equal(pageUrlObj.hash, hash);
+      assert.equal(sandbox.scrollY, 0);
+      assert.equal(focused, brand);
+    }
+    for (const options of [{ctrlKey: true}, {metaKey: true}, {altKey: true}, {shiftKey: true}, {button: 1}]) {
+      sandbox.scrollY = 900;
+      focused = top;
+      assert.equal(top.dispatch("click", {button: 0, ...options}).defaultPrevented, false);
+      assert.equal(sandbox.scrollY, 900);
+      assert.equal(focused, top);
+    }
+
+    const nearZero = gotoHash("#c1/iron/215.9930734003707");
+    assert.equal(nearZero.readout, "s = 215.9930734003707 K");
+    assert.ok(nearZero.caption.includes("s = 215.9930734003707 K"));
+    assert.equal(nearZero.res3, "+1.66e−14");

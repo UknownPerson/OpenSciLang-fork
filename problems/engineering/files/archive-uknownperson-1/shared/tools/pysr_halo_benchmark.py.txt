@@ -1,0 +1,9 @@
+    raise ArithmeticError("hypergeometric series did not converge")
+    # For the density and its derivative c-a = 3/2. When a*(1-z)
+    # is large, the two continuation terms can dwarf their sum.
+    # Sum the positive series directly outside the near-unity region.
+    if z <= 0.5 or (0.5 < z < 1.0 and 0.0 < a < c and b > 0 and a * (1.0 - z) > 1.0):
+        # The term ratio approaches z. Near unity, the derivative may
+        # need more iterations than the original 2000-term limit.
+        budget = min(100000, max(2000, math.ceil(64.0 / (1.0 - z))))
+        return _hyp2f1_series(a, b, c, z, max_n=budget)

@@ -1,0 +1,52 @@
+                      grids and reporting 3-sigma / 5-sigma budgets for the
+                      uncertainty of the final contrast.
+    # Divide first to keep the inertia term proportional to the length scale.
+    l_eff = l_center + 0.4 * (bob_radius / l_center) * bob_radius
+    # Subnormal radicands can round distinct lengths to the same period.
+    # The raw length is the smallest and the effective length the largest.
+    _require(math.isfinite(l_eff) and sys.float_info.min <= l_top / g
+             and math.isfinite(l_eff / g), "period inputs outside normal floating-point range")
+    _require(0.0 < t_raw_l_top <= t_combined_exact < math.inf,
+             "periods outside floating-point range")
+    graph = load_json_strict(GRAPHS_DIR / "pendulum.json")
+    dropped: list[str] = []
+    if adapter_mandatory_for_tol:
+        mandatory_adapters.append("pendulum.adapter.bob_top_length")
+        recomputation_steps.append(
+            f"Apply pendulum.adapter.bob_top_length: L_center = L_top + R = {l_center:.6f} m "
+            f"(omitting R causes {raw_adapter_err * 100.0:.4f}% error > tol {tol * 100.0:.4f}%)."
+        )
+    if not point_mass_ok:
+        dropped.append("pendulum.assumption.point_mass_bob")
+        dropped.append("pendulum.assumption.small_angle")
+    if small_angle_ok and point_mass_ok and not combined_small_point_ok:
+        dropped.append("pendulum.formula.small_period")
+    # Use the same dependency closure as the revise command. A zero-radius
+    # point mass has no sphere geometry, independently of the error budget.
+    invalidated_for_tol = revise_graph(graph, dropped)["invalidated"] if dropped else []
+    excluded = set(invalidated_for_tol)
+    if not adapter_applied:
+        excluded.update(revise_graph(graph, ["pendulum.assumption.rigid_spherical_bob"])["invalidated"])
+    valid_nodes = [node["id"] for node in graph["nodes"]
+                   if node["kind"] != "bibliography_note" and node["id"] not in excluded]
+
+        recommended_model = "pendulum.correction.finite_sphere (combined L_eff & AGM)"
+            "Assumes a rigid support at large amplitudes. A flexible string can go slack. "
+    """Return a grid optimum and uncertainty budgets for the contrast."""
+    result = _search_grid(pair_id)
+    result["min_precision_for_falsification"]["scope"] = (
+        "Standard uncertainty of the full contrast, including propagated input errors. "
+        "Individual reading precision depends on the measurement model."
+    )
+    return result
+
+
+def _search_grid(pair_id: str) -> dict:
+    """Find the best separation on the indicated discrete search grid."""
+            "search_bounds": {"theta0_deg": [5.0, 60.0], "step_deg": 0.5, "l_center_m": l_center, "g_m_s2": g},
+            "search_bounds": {"r_over_l_center": [0.01, 0.25], "ratio_step": 0.01, "l_center_m": l_center, "theta0_deg": "small (<= 2 deg)"},
+            "search_bounds": {"t0_c": [30.0, 1000.0], "step_c": 10, "ta_c": 10.0, "h_w_m2k": h_conv, "dt_s": dt_step},
+                "step_deg": 0.25,
+                "On the 0.25 degree grid, maximizing d1/d2 subject to 4*(a/s2)^3 <= 1% yields the widest "
+            "the clipped linear envelope cutoff n* = ceil(1/eta) = 10 where the model "
+    p_disc = sub.add_parser("discriminate", help="Compare competing models on a finite grid")

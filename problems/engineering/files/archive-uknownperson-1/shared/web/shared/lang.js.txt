@@ -1,0 +1,16 @@
+  // Skip to the content without replacing the experiment state in the URL.
+  for (const link of document.querySelectorAll('a.skip[href="#main"]')) {
+    link.addEventListener("click", event => {
+      const main = document.getElementById("main");
+      if (!main) return;
+      event.preventDefault();
+      if (!main.hasAttribute("tabindex")) {
+        main.setAttribute("tabindex", "-1");
+        main.addEventListener("blur", () => {
+          if (main.getAttribute("tabindex") === "-1") main.removeAttribute("tabindex");
+        }, {once:true});
+      }
+      main.focus({preventScroll:true});
+      main.scrollIntoView();
+    });
+  }

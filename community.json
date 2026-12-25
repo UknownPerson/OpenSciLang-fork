@@ -4,7 +4,7 @@
   "per_day": 100,
   "files_mb": 10,
   "archives": ["engineering"],
-  "order": ["paper-check"],
+  "order": ["crystals", "oracle-bones", "paper-check"],
   "hints": {
     "oracle-bones": {
       "zh": "- 【片号】「【卜辞原文】」：【说明】",

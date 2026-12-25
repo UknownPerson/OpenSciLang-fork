@@ -200,4 +200,7 @@ def build():
 
 
 if __name__ == "__main__":
+    # Windows 的默认编码无法输出部分汉字
+    for stream in (sys.stdout, sys.stderr):
+        stream.reconfigure(encoding="utf-8")
     print(f"已生成 {len(build())} 个页面")

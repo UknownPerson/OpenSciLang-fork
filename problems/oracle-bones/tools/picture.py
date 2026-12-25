@@ -86,4 +86,7 @@ def main():
 
 
 if __name__ == "__main__":
+    # Windows 的默认编码无法输出部分汉字
+    for stream in (sys.stdout, sys.stderr):
+        stream.reconfigure(encoding="utf-8")
     main()

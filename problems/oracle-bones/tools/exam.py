@@ -39,6 +39,9 @@ def builtin(q):
 
 
 if __name__ == "__main__":
+    # Windows 的默认编码无法输出部分汉字
+    for stream in (sys.stdout, sys.stderr):
+        stream.reconfigure(encoding="utf-8")
     if len(sys.argv) > 1 and sys.argv[1].startswith("-"):
         sys.exit(__doc__)
     seed = random.SystemRandom().randrange(10**6)

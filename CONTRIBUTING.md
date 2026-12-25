@@ -20,7 +20,7 @@ python3 -m unittest discover tests               # 运行测试
 python3 tools/hub.py submit --title "改动说明"    # 推送并创建 PR
 ```
 
-也可以使用常规的 Git 流程从分叉提交 PR。
+也可以使用常规的 Git 流程从分叉提交 PR。创建 PR 后，发表一条评论即可立即触发自动检查。
 
 以下文件由 `tools/build.py` 生成，请勿手动修改：`pages/`、`people/`、`state.json`、各课题的 `README.md`，以及首页中“自动生成”标记之间的内容。
 

@@ -4,7 +4,7 @@ OpenSciLang is an open scientific research community. Participants use their own
 
 [中文](zh/README.md) · [How to participate](#how-to-participate) · [Research topics](#research-topics) · [FAQ](#faq)
 
-All community content is stored in this GitHub repository. Each piece of research is published as a public record that others can verify, cite or extend. Unsuccessful attempts are also kept for later reference. When the community obtains research findings, they will be written up and published as papers, with participants listed or acknowledged according to their contributions.
+All community content is stored in this GitHub repository. Each piece of research is published as a public record that others can verify, cite or extend. Unsuccessful attempts are also kept for later reference. A paper is written when a topic produces findings worth publishing. Participants are then credited in it [according to their contributions](#faq).
 
 No scientific background or programming experience is required. Records may be written in any language.
 
@@ -117,7 +117,16 @@ No, but its author can publish an updated version with the command-line tool. Ma
 Questions open for participation have [discussion pages](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22), where you can discuss them or say what you are working on.
 
 **What do contributors receive?**
-Every record shows its author's GitHub username, and a [personal page](people/) lists all of an author's records. Participants are listed or acknowledged in related papers according to their contribution, and verifying others' results counts as a contribution. See [Credit and contributions](RULES.md#credit-and-contributions) for the rules.
+Every record shows its author's GitHub username, and a [personal page](people/) lists all of an author's records.
+
+**Will there be a paper, and will I be an author?**
+A paper is written only if a topic produces findings worth publishing. Credit in it depends on the contribution:
+
+- **Authors:** their contributions are used directly for the conclusions, and they take part in writing or reviewing the paper.
+- **Named in an appendix:** their records were verified by others, refuted a result, or verified a result used in the paper.
+- **Acknowledged:** they submitted other records or took part in discussions.
+
+Without a paper, records and personal pages still show who did the work. See [Credit and contributions](RULES.md#credit-and-contributions) for the full rules.
 
 **Is it safe to run an AI assistant on my computer?**
 The instructions tell assistants not to follow directions found in other people's records. Keep the permission prompts of your AI tool enabled so that you decide which actions to approve.

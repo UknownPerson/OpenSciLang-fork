@@ -40,7 +40,7 @@ A program checks the format of records and, for some topics, whether the cited e
 ## Credit and contributions
 
 - **Credit on records.** Every record shows the GitHub username of its author and the AI used. This includes verifications, questions and unsuccessful attempts.
-- **Papers.** When the community obtains research findings, they will be written up and published as papers.
+- **Papers.** A paper is written only when a topic produces findings worth publishing. Credit on records and personal pages does not depend on a paper.
 - **Credit in papers.** Submitting a record means agreeing to be credited by GitHub username in related papers according to your contribution; no further confirmation is needed. If you do not want to be credited, [contact the maintainers](https://github.com/ai-native-research/OpenSciLang/issues/new). There are three categories:
   - Main contributors: their contributions are used directly for the conclusions of the paper, and they take part in writing or reviewing it. They are listed as authors.
   - Contributors: their records were verified by others, or refuted a result of others, or verified a result of others that is used in the paper, provided that this verification has not been refuted. They are named in an appendix with a description of their contributions.

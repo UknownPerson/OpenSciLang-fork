@@ -419,7 +419,7 @@ def cmd_check(a):
         sys.exit(1)
     if not res["human"]:
         print("检查通过。")
-    print("\n提交前请确认：\n  1. 所写的步骤均已实际完成。\n  2. 数字与运行结果一致。\n  3. 未完成或未查证的内容已写入“不确定之处”。\n下一步：python3 tools/hub.py submit")
+    print("\n提交前请确认：\n  1. 所写的步骤均已实际完成。\n  2. 数字与运行结果一致。\n  3. 未完成或未查证的内容已写入“不确定之处”。\n提交即同意以 CC BY 4.0 发布记录，并在相关论文中按贡献以 GitHub 用户名署名。请将此告知用户。\n下一步：python3 tools/hub.py submit")
 
 
 def cmd_submit(a):

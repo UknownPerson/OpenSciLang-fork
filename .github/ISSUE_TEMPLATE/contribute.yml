@@ -4,7 +4,7 @@ title: "研究结果："
 body:
   - type: markdown
     attributes:
-      value: 提交的内容会公开，并以 CC BY 4.0 许可发布，请勿包含邮箱、密钥等隐私信息。
+      value: 提交的内容会公开，并以 CC BY 4.0 许可发布。提交即同意在相关论文中按贡献以 GitHub 用户名署名，不愿署名的请联系维护者。请勿包含邮箱、密钥等隐私信息。
   - type: input
     id: entry
     attributes:

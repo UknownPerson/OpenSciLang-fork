@@ -88,6 +88,8 @@ python3 tools/hub.py write --new 新编号                    # 新课题，要�
 
 `check` 未通过时，根据提示修改。`submit` 会提交改动、推送分支并创建 PR。
 
+提交即同意以 CC BY 4.0 发布记录，并在相关论文中按贡献以 GitHub 用户名署名。提交前将此告知用户，无需等待回复。
+
 ```sh
 python3 tools/hub.py check
 python3 tools/hub.py submit

@@ -33,6 +33,25 @@
 
 - [original.json](../files/legacy-a37a6dd73d2f/original.json)，14 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 原任务相同 · hooke-source
+  - [胡克 1678 年原文的比例关系](legacy-4d95a82bd302.zh.md)
+  - [弹性限度与离散模型的误差](legacy-91cb09db5fd7.zh.md)
+- 主文献相同 · https://archive.org/details/bim_early-english-books-1641-1700_lectures-de-potentia-res_hooke-robert_1678/page/n2/mode/1up
+  - [胡克 1678 年原文的比例关系](legacy-4d95a82bd302.zh.md)
+  - [胡克弹性定律的反例复核：力学、动力学、几何与形式化内核](legacy-5a8d49722259.zh.md)
+  - [两根线性弹簧静态串联时柔度相加](legacy-661a1daccca2.zh.md)
+  - [弹簧串联模型的 Rattle 表述](legacy-7bbeb94b8e72.zh.md)
+  - [弹性限度与离散模型的误差](legacy-91cb09db5fd7.zh.md)
+  - [弹簧自重、预载与量化的影响](legacy-a3ac7fb28f0f.zh.md)
+- 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-91cb09db5fd7/original.json)
+  - [弹性限度与离散模型的误差](legacy-91cb09db5fd7.zh.md)
+- 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-a37a6dd73d2f/original.json)
+  - [胡克 1678 年原文的比例关系](legacy-4d95a82bd302.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

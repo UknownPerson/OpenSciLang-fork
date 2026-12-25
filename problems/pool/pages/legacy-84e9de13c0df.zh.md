@@ -35,6 +35,21 @@
 
 - [original.json](../files/legacy-84e9de13c0df/original.json)，8 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 原任务相同 · snell-model
+  - [折射定律的 Rattle 表述](legacy-8ec4d7ef48ac.zh.md)
+  - [临界角附近的量化与色散](legacy-cd116c321af1.zh.md)
+- 主文献相同 · https://fr.wikisource.org/wiki/Page:%C5%92uvres_de_Descartes,_%C3%A9d._Cousin,_tome_V.djvu/29
+  - [折射定律的 Rattle 表述](legacy-8ec4d7ef48ac.zh.md)
+  - [临界角附近的量化与色散](legacy-cd116c321af1.zh.md)
+- 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-8ec4d7ef48ac/original.json)
+  - [折射定律的 Rattle 表述](legacy-8ec4d7ef48ac.zh.md)
+- 历史后续研究 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-cd116c321af1/original.json)
+  - [临界角附近的量化与色散](legacy-cd116c321af1.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

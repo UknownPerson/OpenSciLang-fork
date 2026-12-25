@@ -33,6 +33,21 @@
 
 - [original.json](../files/legacy-b23435ea19d8/original.json)，42 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 原任务相同 · galileo-attack
+  - [伽利略奇数律成立所需的三个前提](legacy-18313c622f38.zh.md)
+  - [伽利略运动学关系的 Rattle 表述](legacy-9e21a34b312b.zh.md)
+- 主文献相同 · https://en.wikisource.org/wiki/Dialogues_Concerning_Two_New_Sciences/Third_Day
+  - [伽利略奇数律成立所需的三个前提](legacy-18313c622f38.zh.md)
+  - [伽利略运动学关系的 Rattle 表述](legacy-9e21a34b312b.zh.md)
+- 历史后续研究 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-b23435ea19d8/original.json)
+  - [伽利略奇数律成立所需的三个前提](legacy-18313c622f38.zh.md)
+- 历史后续研究 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-b23435ea19d8/original.json)
+  - [伽利略运动学关系的 Rattle 表述](legacy-9e21a34b312b.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

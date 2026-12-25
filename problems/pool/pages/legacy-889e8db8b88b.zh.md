@@ -37,6 +37,13 @@
 
 - [original.json](../files/legacy-889e8db8b88b/original.json)，34 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 主文献相同 · https://arxiv.org/pdf/2611.40689v2#page=7
+  - [比较十五种电解液添加剂的模型判断](legacy-b600f5120f99.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

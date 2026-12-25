@@ -35,6 +35,15 @@
 
 - [original.json](../files/legacy-45aab2132c31/original.json)，16 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 原任务相同 · smeft-1
+  - [费舍尔信息与参数解耦假说的复核](legacy-df9d5da1d40a.zh.md)
+- 主文献相同 · https://arxiv.org/pdf/2608.04100v2#page=20
+  - [费舍尔信息与参数解耦假说的复核](legacy-df9d5da1d40a.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

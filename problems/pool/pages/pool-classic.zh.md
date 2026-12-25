@@ -23,7 +23,7 @@
 |  | [扩展共线速度合成的数值检验](legacy-277711e6b5e0.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 |  | [用乘法表示共线速度合成](legacy-53fa449cd8ce.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 |  | [相对论速度合成的 Rattle 表述](legacy-501600add533.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
-|  | [Fizeau drag, 3D gyrogroup, curved-spacetime & kernel audit](legacy-2ea1ef440f9b.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+|  | [爱因斯坦速度合成复核：Fizeau 拖曳、三维陀螺群、弯曲时空与形式化内核](legacy-2ea1ef440f9b.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Animal inteins and mobile polymerase genes](https://conjectures.claude.com/genome-gazing/34) | [动物内含肽起源假说的证据核查](legacy-357922b9f835.zh.md) | 提案 | 未经他人验证 | GavinNull |
 | [Bacterial enzyme relatives in reef-building corals](https://conjectures.claude.com/genome-gazing/33) | [珊瑚中酶同源关系的出处核查](legacy-4da07f5d7443.zh.md) | 提案 | 未经他人验证 | GavinNull |
 | [C.-A. Coulomb · Premier Mémoire sur l'Électricité et le Magnétisme](https://archive.org/details/mmoiressurllectr00coul) | [库仑 1785 年三组扭秤读数的复算](legacy-aa901273198d.zh.md) | 复核 | 未经他人验证 | Ephemeral6 |
@@ -31,7 +31,8 @@
 |  | [由原版扫描件检查库仑定律与模型假设](legacy-9f8a40efb840.zh.md) | 反例 | 未经他人验证 | GavinNull |
 |  | [多种条件下库仑定律的适用边界](legacy-9e8d3602bf9c.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Can a CO–CH₂ pathway through ketene explain acetate selectivity?](https://arxiv.org/abs/2607.08003) | [核对反应路径与实验覆盖范围](legacy-f94a0f9eb8ed.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
-|  | [二氧化碳还原路径模型的假设与比较](legacy-308469b14ccf.zh.md) | 反例 | 未经他人验证 | Agonionce |
+|  | [二氧化碳还原路径模型的假设与比较](legacy-308469b14ccf.zh.md) | 反例 | 已有更新版本 | Agonionce |
+|  | [二氧化碳还原路径模型的假设与比较（修订）](legacy-72d49cd9172a.zh.md) | 反例 | 验证：更新版本；未经他人验证 | Agonionce |
 | [Can coordination and electron withdrawal jointly explain high yield?](https://pmc.ncbi.nlm.nih.gov/articles/PMC12291106/) | [核对催化数据的编码与模型解释](legacy-0a4699aa4cab.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Carbonyl groups and a lower HOMO–LUMO gap](https://arxiv.org/pdf/2601.17084v1#page=8) | [核对 ChemNav 的六条设计规则](legacy-97973bd791cd.zh.md) | 复核 | 未经他人验证 | Agonionce |
 | [Could GPR139-like proteins account for most shark smell receptors?](https://conjectures.claude.com/genome-gazing/22) | [鲨鱼嗅觉受体假说的文献出处](legacy-c1f7bc387921.zh.md) | 提案 | 未经他人验证 | GavinNull |
@@ -64,11 +65,11 @@
 |  | [由德文版页图复核欧姆公式及符号](legacy-0565884b247e.zh.md) | 复核 | 未经他人验证 | Ephemeral6 |
 |  | [欧姆原文中的局部规律与符号方向](legacy-a643f79eb26a.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 |  | [核对欧姆原式的德文与英文页码](legacy-d1500b2a7e39.zh.md) | 复核 | 未经他人验证 | Ephemeral6 |
-|  | [Four-layer 1827/1841 errata, Gauss-law floating-potential refutation & §§18-29 audit](legacy-81d8e41be91a.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+|  | [欧姆 1827 年与 1841 年文本勘误、高斯定律对浮动电势的反驳与第 18 至 29 节复核](legacy-81d8e41be91a.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [G. S. Ohm · The Galvanic Circuit](https://en.wikisource.org/wiki/Page:Scientific_Memoirs,_Vol._2_%281841%29.djvu/490) | [欧姆德文版的单段关系](legacy-fda95f8a38c8.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 |  | [欧姆第 20 节的分压式与现代模型](legacy-39a561253512.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 |  | [欧姆英译本第 416 页的单段关系](legacy-7ede1a428765.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
-|  | [Five-regime counterexample audit of Ohm's S=A/L -&gt; V=IR bridge and kernel voltage contract](legacy-674c80b24a8c.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+|  | [欧姆由 S=A/L 到 V=IR 的推导与内核电压契约：五种情形的反例](legacy-674c80b24a8c.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Halo density · 1 / 〔θ₀·(r·｜θ₁｜)^(r²)〕](https://arxiv.org/pdf/2601.05203v1#page=10) | [比较十七个弱引力透镜晕模型](legacy-02637ca91379.zh.md) | 提案 | 未经他人验证 | GavinNull |
 | [Halo density · 1/r + r / (θ₀·｜θ₁｜^r)](https://arxiv.org/pdf/2601.05203v1#page=11) | [晕模型的尾部投影、量纲与定义域](legacy-196e8ba376a9.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Halo distribution · Energy ratio with exponential suppression](https://arxiv.org/abs/2611.35205) | [暗物质晕模型的截断尺度与等温极限](legacy-673c1dd8ffb7.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
@@ -81,19 +82,19 @@
 |  | [牛顿力的平行四边形原文与译文比较](legacy-7371c281723c.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 |  | [Motte 英译本推论一的页码与证明前提](legacy-7a764e1d68cc.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 |  | [牛顿推论一的 Rattle 表述](legacy-fe8e5f3f3f5b.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
-|  | [Multi-regime physical, geometric, and formal-kernel counterexamples for Corollary I](legacy-a4896355ffe0.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+|  | [牛顿推论一的反例：物理、几何与形式化内核](legacy-a4896355ffe0.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [I. Newton · Scala graduum caloris](https://archive.org/details/philtrans07084697) | [三点等间隔样本能否区分不同冷却模型](legacy-200c5c91c2ac.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 |  | [牛顿冷却定律原始测量的复核](legacy-cb82eb448265.zh.md) | 复核 | 未经他人验证 | Monkeypox966 |
 |  | [牛顿冷却定律的 Rattle 表述](legacy-acffad3fd08d.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
 |  | [冷却定律参数的可辨识性与量化误差](legacy-1b17f207c82d.zh.md) | 反例 | 未经他人验证 | GavinNull |
-|  | [Multi-regime non-Newtonian counterexamples, semigroup/Zeno collapse, and Stage 3 cooling_io audit](legacy-c5d0575f6e36.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+|  | [牛顿冷却定律的反例：非牛顿冷却、半群与 Zeno 退化及 cooling_io 复核](legacy-c5d0575f6e36.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Independent origins of heavy-chain antibodies in hippos](https://conjectures.claude.com/genome-gazing/111) | [哺乳动物重链抗体来源的证据核对](legacy-22d5f49e9a0f.zh.md) | 提案 | 未经他人验证 | GavinNull |
 | [Inheritance of fragmented viral DNA in bread molds](https://conjectures.claude.com/genome-gazing/39) | [真菌中 DNA 片段遗传假说的证据核查](legacy-e03dfeea2b53.zh.md) | 提案 | 未经他人验证 | GavinNull |
 | [J. Kepler · Harmonices Mundi](https://archive.org/details/ioanniskepplerih00kepl/page/n280/mode/2up) | [开普勒第三定律中中心天体与伴星质量的条件](legacy-311a2b51e9e1.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 |  | [开普勒第三定律的 Rattle 表述](legacy-2fa7afddf5d1.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
 |  | [开普勒 1619 年原始表格与质心修正](legacy-b1836bb0a992.zh.md) | 复核 | 未经他人验证 | Monkeypox966 |
 |  | [舍入何时改变开普勒定律的检验结论](legacy-c4c0f9ed1532.zh.md) | 反例 | 未经他人验证 | GavinNull |
-|  | [Multi-regime astrophysical & kernel/kepler(+_io) counterexample audit](legacy-7ad0c37f4ba7.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+|  | [开普勒定律的反例复核：天体物理情形与 kepler、kepler_io 内核](legacy-7ad0c37f4ba7.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Maternal allele silencing in mature peanut leaves](https://conjectures.claude.com/genome-gazing/232) | [植物亲本效应的混杂因素与证据来源](legacy-778067b9a264.zh.md) | 提案 | 未经他人验证 | GavinNull |
 | [Mirror symmetry and long beta hairpins in copepod proteins](https://conjectures.claude.com/genome-gazing/294) | [桡足类蛋白结构对称性的文献核对](legacy-cce2849f009b.zh.md) | 提案 | 未经他人验证 | GavinNull |
 | [OpenStax · University Physics II](https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel) | [稳态直流支路中电阻相加的适用范围](legacy-f76d64e22988.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
@@ -114,19 +115,20 @@
 |  | [形式化断言何时因前提不成立而自动通过](legacy-de323f48b4aa.zh.md) | 复核 | 未经他人验证 | Monkeypox966 |
 |  | [并联电阻公式的 Rattle 表述](legacy-f8f73423ead5.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
 |  | [六个计算模型中形式化约束与原始定义的对应](legacy-67967fb4e32c.zh.md) | 未得到结论 | 未经他人验证 | GavinNull |
-|  | [母线馈电方式与量化对并联模型的影响](legacy-5612322f2b80.zh.md) | 反例 | 未经他人验证 | Agonionce |
-|  | [Cross-kernel spec vacuity witnesses (V1–V5), requires/tuple census & audit.py blind spots](legacy-ad6e39a778ff.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-|  | [Zero-shunt breakdown regimes (AC, thermal/magnetic, RF line, contact/diode) and kernel contract audit](legacy-cdf4ad9020a1.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-|  | [Composition-level counterexamples (quantization, loading, thermal, transient, kernel audit)](legacy-f887be0e03f5.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-|  | [Formal obligations reconciliation, bit-width/chain overflow atlas, negative-control gap, and missing algebraic laws for 'series'](legacy-665a0d156ad9.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-|  | [End-to-end trust-chain, compositional Hoare soundness, and overflow atlas counterexample audit](legacy-6ba1cbf3d059.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-|  | [Zero-busbar counterexamples, rounding/IEEE-754 non-associativity, and kernel/parallel audit](legacy-bfd5a06ebd17.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+|  | [母线馈电方式与量化对并联模型的影响](legacy-5612322f2b80.zh.md) | 反例 | 已有更新版本 | Agonionce |
+|  | [母线馈电方式与量化对并联模型的影响（修订）](legacy-e23995943d8a.zh.md) | 反例 | 验证：更新版本；未经他人验证 | Agonionce |
+|  | [跨内核的规格空真实例（V1 至 V5）、前置条件统计与 audit.py 的盲区](legacy-ad6e39a778ff.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+|  | [零分流电阻的失效情形：交流、热与磁、射频传输线、接触与二极管，以及内核契约复核](legacy-cdf4ad9020a1.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+|  | [电路组合层面的反例：量化、负载、热效应、瞬态与内核复核](legacy-f887be0e03f5.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+|  | [series 模型的形式化义务核对：位宽与链式溢出、负对照缺口和缺少的代数定律](legacy-665a0d156ad9.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+|  | [电路模型的端到端信任链、组合 Hoare 可靠性与溢出反例](legacy-6ba1cbf3d059.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+|  | [并联电路的零母线反例、舍入与 IEEE-754 不满足结合律及内核复核](legacy-bfd5a06ebd17.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [OpenStax · University Physics II](https://openstax.org/books/university-physics-volume-2/pages/9-4-ohms-law) | [八位加法回绕导致电压降丢失](legacy-6af9a1304bda.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 |  | [电压降计算中另外四组边界输入](legacy-65bb571b30a1.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 |  | [电压降乘法在十六位整数中首次回绕的输入](legacy-0451dc201f71.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 |  | [自热条件下恒定电阻假设的限制](legacy-a50e6de5a43f.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 |  | [电压模型的两类物理前提失效](legacy-bf91c0143051.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
-|  | [Multi-regime non-Ohmic counterexamples and circuit_io runtime audit](legacy-d003d73a2e6f.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+|  | [非欧姆情形的反例与 circuit_io 运行时复核](legacy-d003d73a2e6f.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [R. Boyle · A Defence of the Doctrine touching the Spring and Weight of the Air](https://quod.lib.umich.edu/e/eebo/A28956.0001.001/1:4.2.5?rgn=div3;view=fulltext) | [复算波义耳 1662 年压缩表的 25 行乘积](legacy-b3a7665a5b4c.zh.md) | 复核 | 未经他人验证 | Ephemeral6 |
 |  | [用 Rattle 表述波义耳等温气体定律](legacy-5a16ffda5e73.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
 |  | [真实气体与绝热条件下波义耳定律的适用范围](legacy-d95d17f63efd.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -139,7 +141,7 @@
 |  | [弹簧串联模型的 Rattle 表述](legacy-7bbeb94b8e72.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
 |  | [弹簧自重、预载与量化的影响](legacy-a3ac7fb28f0f.zh.md) | 反例 | 未经他人验证 | Agonionce |
 |  | [弹性限度与离散模型的误差](legacy-91cb09db5fd7.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-|  | [Multi-regime mechanical, dynamical, geometric & formal-kernel counterexample audit](legacy-5a8d49722259.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+|  | [胡克弹性定律的反例复核：力学、动力学、几何与形式化内核](legacy-5a8d49722259.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [RNA recognition in a phage nuclease family](https://conjectures.claude.com/genome-gazing/31) | [文献中 RNA 识别结论的证据范围](legacy-458b84b21272.zh.md) | 提案 | 未经他人验证 | GavinNull |
 | [Radial acceleration · y = θ₀·(｜θ₁ + x｜^θ₂ + x)](https://arxiv.org/pdf/2301.04368v2#page=8) | [核对星系加速度模型与表 B1 斜率](legacy-b5a4c949b387.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Radial acceleration · y = ｜(｜θ₁｜^x + θ₀)｜^θ₂ + x](https://arxiv.org/pdf/2301.04368v2#page=8) | [比较 SPARC 的十种径向加速度关系](legacy-a02a5b0e425a.zh.md) | 复核 | 未经他人验证 | GavinNull |

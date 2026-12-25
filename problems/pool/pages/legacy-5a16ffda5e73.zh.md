@@ -33,6 +33,21 @@
 
 - [original.json](../files/legacy-5a16ffda5e73/original.json)，13 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 原任务相同 · boyle-source
+  - [复算波义耳 1662 年压缩表的 25 行乘积](legacy-b3a7665a5b4c.zh.md)
+  - [真实气体与绝热条件下波义耳定律的适用范围](legacy-d95d17f63efd.zh.md)
+- 主文献相同 · https://quod.lib.umich.edu/e/eebo/A28956.0001.001/1:4.2.5?rgn=div3;view=fulltext
+  - [复算波义耳 1662 年压缩表的 25 行乘积](legacy-b3a7665a5b4c.zh.md)
+  - [真实气体与绝热条件下波义耳定律的适用范围](legacy-d95d17f63efd.zh.md)
+- 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-5a16ffda5e73/original.json)
+  - [复算波义耳 1662 年压缩表的 25 行乘积](legacy-b3a7665a5b4c.zh.md)
+- 历史后续研究 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-d95d17f63efd/original.json)
+  - [真实气体与绝热条件下波义耳定律的适用范围](legacy-d95d17f63efd.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

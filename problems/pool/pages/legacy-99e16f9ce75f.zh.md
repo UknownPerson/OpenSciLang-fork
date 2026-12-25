@@ -37,6 +37,18 @@
 
 - [original.json](../files/legacy-99e16f9ce75f/original.json)，9 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 原任务相同 · exoplanet-c4f1b6670ac4
+  - [图 9 的 TSS 为 0.980434](legacy-9e2e0258ddaf.zh.md)
+- 主文献相同 · https://doi.org/10.3390/axioms12040348
+  - [图 9 的 TSS 为 0.980434](legacy-9e2e0258ddaf.zh.md)
+  - [凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97](../../paper-check/pages/transit-figure-9.zh.md)
+- 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-9e2e0258ddaf/original.json)
+  - [图 9 的 TSS 为 0.980434](legacy-9e2e0258ddaf.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

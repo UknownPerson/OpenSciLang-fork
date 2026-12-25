@@ -37,6 +37,17 @@
 
 - [original.json](../files/legacy-2c4eb5dd58f5/original.json)，20 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 原任务相同 · bifurcation-d338bd9fc0a0
+  - [单位圆极限环上，核 G₃ 在空间上均匀](legacy-a7e934c2609f.zh.md)
+- 主文献相同 · https://doi.org/10.3390/math11112573
+  - [单位圆极限环上，核 G₃ 在空间上均匀](legacy-a7e934c2609f.zh.md)
+- 历史后续研究 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-a7e934c2609f/original.json)
+  - [单位圆极限环上，核 G₃ 在空间上均匀](legacy-a7e934c2609f.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

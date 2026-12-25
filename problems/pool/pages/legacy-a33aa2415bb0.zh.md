@@ -37,6 +37,15 @@
 
 - [original.json](../files/legacy-a33aa2415bb0/original.json)，42 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 主文献相同 · https://arxiv.org/pdf/2601.17084v1#page=8
+  - [核对 ChemNav 的六条设计规则](legacy-97973bd791cd.zh.md)
+- 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-97973bd791cd/original.json)
+  - [核对 ChemNav 的六条设计规则](legacy-97973bd791cd.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

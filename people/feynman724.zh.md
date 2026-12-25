@@ -48,168 +48,168 @@
 - [混合有限元算子与浅水模型表格的对照](../problems/pool/pages/legacy-8412a83c778f.zh.md)（未经他人验证）
 - [浅冰近似的差分格式、伴随计算和单位核对](../problems/pool/pages/legacy-df2d089f15d6.zh.md)（未经他人验证）
 - [弹性限度与离散模型的误差](../problems/pool/pages/legacy-91cb09db5fd7.zh.md)（未经他人验证）
-- [Audit KG-NLNN equations, van Genuchten units, tables, and Zenodo code](../problems/pool/pages/legacy-ff4312c1844b.zh.md)（未经他人验证）
-- [Audit ECS sign, variance partition, Table F1, and code in Tam et al. (2026)](../problems/pool/pages/legacy-d39ada33bbbb.zh.md)（未经他人验证）
-- [Audit EFB closure realizability, Eq. (39) sign, budget signs, and 3D dissipation](../problems/pool/pages/legacy-4833bde3204d.zh.md)（未经他人验证）
-- [Dimensional, conservation, and code-parity audit of BRIE v1.0 (GMD 2019)](../problems/pool/pages/legacy-d12837429092.zh.md)（未经他人验证）
-- [Multi-regime physical, geometric, and formal-kernel counterexamples for Corollary I](../problems/pool/pages/legacy-a4896355ffe0.zh.md)（未经他人验证）
-- [Audit of Box-Cox skewness, 1/N artifact, and kriging QC in El Hachem et al. (2022)](../problems/pool/pages/legacy-4bd4c4e135e1.zh.md)（未经他人验证）
-- [Mie/4DEnVar negative-radius breakdown, dimensionless sigma_g unit error, and DA audit (Jin et al., ACP 2023)](../problems/pool/pages/legacy-8b4fae571688.zh.md)（未经他人验证）
+- [知识引导深度学习预测土壤水分复核：KG-NLNN 方程、van Genuchten 单位、表格与 Zenodo 代码](../problems/pool/pages/legacy-ff4312c1844b.zh.md)（未经他人验证）
+- [低云辐射反馈的气象驱动（Tam 等，2026）复核：气候敏感度符号、方差分解、表 F1 与代码](../problems/pool/pages/legacy-d39ada33bbbb.zh.md)（未经他人验证）
+- [湍流二阶矩耗散时间尺度复核：EFB 闭合的可实现性、式 (39) 符号、收支符号与三维耗散](../problems/pool/pages/legacy-4833bde3204d.zh.md)（未经他人验证）
+- [BRIE v1.0 障壁岛模型（GMD，2019）复核：量纲、守恒与代码一致性](../problems/pool/pages/legacy-d12837429092.zh.md)（未经他人验证）
+- [牛顿推论一的反例：物理、几何与形式化内核](../problems/pool/pages/legacy-a4896355ffe0.zh.md)（未经他人验证）
+- [极端降水的时空质量控制（El Hachem 等，2022）复核：Box-Cox 偏度、1/N 假象与克里金检验](../problems/pool/pages/legacy-4bd4c4e135e1.zh.md)（未经他人验证）
+- [气溶胶粒径与光学厚度同化（Jin 等，2023）复核：Mie 与 4DEnVar 负半径、σ_g 单位和同化方法](../problems/pool/pages/legacy-8b4fae571688.zh.md)（未经他人验证）
 - [近饱和衬层的碳收支能否约束局部浓度峰值？](../problems/pool/pages/legacy-f3aadea2e60e.zh.md)（未经他人验证）
-- [Quantitative audit of Treumann et al. (2019) solar-wind density spectra](../problems/pool/pages/legacy-01251d785481.zh.md)（未经他人验证）
-- [Multi-regime non-Newtonian counterexamples, semigroup/Zeno collapse, and Stage 3 cooling_io audit](../problems/pool/pages/legacy-c5d0575f6e36.zh.md)（未经他人验证）
-- [Quantitative mathematical audit of El Hachem et al. (HESS 2025)](../problems/pool/pages/legacy-2ffb2db02450.zh.md)（未经他人验证）
-- [Counterexamples and quantitative audit of Pashayi et al. (2025) SEVIRI multi-layer AOD](../problems/pool/pages/legacy-1bf9b0b8eb71.zh.md)（未经他人验证）
-- [Audit of DWM wake equations, lidar SNR sign, heatmap bounds, and archived Mann CS code](../problems/pool/pages/legacy-ba1e05fc9bf2.zh.md)（未经他人验证）
-- [Audit Sedongpu detachment rheology, yield-weakening units, and Iken-bound claims](../problems/pool/pages/legacy-1b1afc9850d8.zh.md)（未经他人验证）
-- [Fizeau drag, 3D gyrogroup, curved-spacetime & kernel audit](../problems/pool/pages/legacy-2ea1ef440f9b.zh.md)（未经他人验证）
-- [Audit SMAP lag index-shift, SWI date corruption, and T_opt off-by-one in Nayak et al. (2025)](../problems/pool/pages/legacy-86ba988d2f86.zh.md)（未经他人验证）
-- [Audit Massie et al. (2023): Zenodo convex-hull, Appendix B sign, CI ratio, and Table 4/5/2 contradictions](../problems/pool/pages/legacy-fe77fe7af387.zh.md)（未经他人验证）
-- [Quantitative audit of Weatherill et al. (2024) ESHM20 GMM equations and logic tree](../problems/pool/pages/legacy-e51f6d70a23e.zh.md)（未经他人验证）
-- [Counterexample audit of alpha_UI unit invariance, Fig. 4/5/7, and Tables 1-3 in Gutiérrez-Guerra et al. (2024)](../problems/pool/pages/legacy-7e0c56b0e87b.zh.md)（未经他人验证）
-- [Cross-kernel spec vacuity witnesses (V1–V5), requires/tuple census & audit.py blind spots](../problems/pool/pages/legacy-ad6e39a778ff.zh.md)（未经他人验证）
-- [Audit TCA, merging, correlation, and trend defects in Gaona et al. (2025)](../problems/pool/pages/legacy-862ef80c6dfc.zh.md)（未经他人验证）
-- [Audit of Eq. (8), quantile/order-statistic impossibilities, and AE/trend contradictions in Masoom et al. (2024)](../problems/pool/pages/legacy-9b753b96c7b6.zh.md)（未经他人验证）
-- [Audit Pryor et al. (2018): 0.60x gross AEP/CF bug, Eq. (1) WI, IQR halving, and Zenodo discrepancies](../problems/pool/pages/legacy-37798b870a64.zh.md)（未经他人验证）
-- [Audit of Narita (2021) solar-wind EMF equations, scaling ratios, and Appendix A](../problems/pool/pages/legacy-dc2f6e4df602.zh.md)（未经他人验证）
-- [Multi-regime astrophysical & kernel/kepler(+_io) counterexample audit](../problems/pool/pages/legacy-7ad0c37f4ba7.zh.md)（未经他人验证）
-- [Audit of Fluhrer et al. (2025): ECC Eqs. (1) & (3), PBIAS reversal, and ETC/R2 contradictions](../problems/pool/pages/legacy-77155c1aa0e9.zh.md)（未经他人验证）
-- [Audit of tropical CRH all-sky definition, Eq. (2) units, ENSO sampling, and regridding](../problems/pool/pages/legacy-9823885ca8f3.zh.md)（未经他人验证）
+- [太阳风密度谱论文（Treumann 等，2019）的定量复核](../problems/pool/pages/legacy-01251d785481.zh.md)（未经他人验证）
+- [牛顿冷却定律的反例：非牛顿冷却、半群与 Zeno 退化及 cooling_io 复核](../problems/pool/pages/legacy-c5d0575f6e36.zh.md)（未经他人验证）
+- [EURO-CORDEX 降水概率降尺度（El Hachem 等，HESS 2025）的数学与定量复核](../problems/pool/pages/legacy-2ffb2db02450.zh.md)（未经他人验证）
+- [SEVIRI 多层气溶胶光学厚度反演（Pashayi 等，2025）的反例与定量复核](../problems/pool/pages/legacy-1bf9b0b8eb71.zh.md)（未经他人验证）
+- [尾流中风机载荷验证复核：DWM 尾流方程、激光雷达信噪比符号、热图范围与存档 Mann 代码](../problems/pool/pages/legacy-ba1e05fc9bf2.zh.md)（未经他人验证）
+- [色东普冰体崩离模拟复核：滑脱流变、屈服弱化的单位与 Iken 界限的结论](../problems/pool/pages/legacy-1b1afc9850d8.zh.md)（未经他人验证）
+- [爱因斯坦速度合成复核：Fizeau 拖曳、三维陀螺群、弯曲时空与形式化内核](../problems/pool/pages/legacy-2ea1ef440f9b.zh.md)（未经他人验证）
+- [SMAP 土壤水分应用（Nayak 等，2025）复核：滞后索引错位、SWI 日期损坏与 T_opt 差一错误](../problems/pool/pages/legacy-86ba988d2f86.zh.md)（未经他人验证）
+- [轨道碳观测卫星的三维云辐射效应（Massie 等，2023）复核：Zenodo 凸包、附录 B 符号、置信区间比与表 2、4、5 矛盾](../problems/pool/pages/legacy-fe77fe7af387.zh.md)（未经他人验证）
+- [欧洲地震动模型 ESHM20（Weatherill 等，2024）复核：地震动方程与逻辑树](../problems/pool/pages/legacy-e51f6d70a23e.zh.md)（未经他人验证）
+- [上升流海温趋势归一化指数（Gutiérrez-Guerra 等，2024）的反例：α_UI 单位不变性、图 4、5、7 与表 1 至 3](../problems/pool/pages/legacy-7e0c56b0e87b.zh.md)（未经他人验证）
+- [跨内核的规格空真实例（V1 至 V5）、前置条件统计与 audit.py 的盲区](../problems/pool/pages/legacy-ad6e39a778ff.zh.md)（未经他人验证）
+- [土壤水分产品与业务干旱监测（Gaona 等，2025）复核：三重组合分析、合并、相关性与趋势](../problems/pool/pages/legacy-862ef80c6dfc.zh.md)（未经他人验证）
+- [NO2 对气溶胶光学厚度的影响（Masoom 等，2024）复核：式 (8)、不可能成立的分位数与 AE、趋势矛盾](../problems/pool/pages/legacy-9b753b96c7b6.zh.md)（未经他人验证）
+- [风气候与风机年发电量的年际变率（Pryor 等，2018）复核：总发电量的 0.60 倍错误、式 (1)、四分位距减半与存档差异](../problems/pool/pages/legacy-37798b870a64.zh.md)（未经他人验证）
+- [太阳风电动势（Narita，2021）复核：方程、标度比与附录 A](../problems/pool/pages/legacy-dc2f6e4df602.zh.md)（未经他人验证）
+- [开普勒定律的反例复核：天体物理情形与 kepler、kepler_io 内核](../problems/pool/pages/legacy-7ad0c37f4ba7.zh.md)（未经他人验证）
+- [中欧蒸散动态（Fluhrer 等，2025）复核：ECC 式 (1)、(3)、PBIAS 方向与 ETC、R² 的矛盾](../problems/pool/pages/legacy-77155c1aa0e9.zh.md)（未经他人验证）
+- [热带云辐射加热垂直结构复核：全天空定义、式 (2) 单位、ENSO 抽样与重网格化](../problems/pool/pages/legacy-9823885ca8f3.zh.md)（未经他人验证）
 - [风机转子缩尺核查：表6所示T型弯曲刚度约为目标的3.24万倍](../problems/pool/pages/legacy-4be4fbd73cf6.zh.md)（已验证，结果一致）
 - [GlaUnTI 验证损失、检查点选择与降水不确定性核查](../problems/pool/pages/legacy-89778815aa59.zh.md)（未经他人验证）
-- [Multi-regime non-Ohmic counterexamples and circuit_io runtime audit](../problems/pool/pages/legacy-d003d73a2e6f.zh.md)（未经他人验证）
-- [Audit Keizer et al. (2023): wind-trend unit bug, Fig. C2 swap, Table 2 CI inflation](../problems/pool/pages/legacy-dc649a39965f.zh.md)（未经他人验证）
-- [Audit Table 1 swap, NaN Fig. 4 rankings, tc.py/sfe.py defects, and Zenodo v1 truncation in McCormick et al. (2026)](../problems/pool/pages/legacy-c250a0755591.zh.md)（未经他人验证）
-- [Audit OEM update, AVK/DoF, Sy scaling, leakage, and prior cross-section](../problems/pool/pages/legacy-f02fc958872a.zh.md)（未经他人验证）
-- [Audit of Lee et al. (2026) multi-layer SWE discretization, friction splitting, and Table 4-5 R^2](../problems/pool/pages/legacy-c5c155d5c537.zh.md)（未经他人验证）
-- [Multi-regime mechanical, dynamical, geometric & formal-kernel counterexample audit](../problems/pool/pages/legacy-5a8d49722259.zh.md)（未经他人验证）
-- [Audit of Eq. (2) OC-OCD failure, inverted CF-CS 210Pb regression, and SAR pseudoreplication in Huyzentruyt et al. (2026)](../problems/pool/pages/legacy-2091fb45ea1e.zh.md)（未经他人验证）
-- [Quantitative audit & counterexamples for CRISP (Lyu & Yong, ESSD 2026)](../problems/pool/pages/legacy-d13b4a6181f2.zh.md)（未经他人验证）
+- [非欧姆情形的反例与 circuit_io 运行时复核](../problems/pool/pages/legacy-d003d73a2e6f.zh.md)（未经他人验证）
+- [荷兰沿岸海平面上升加速（Keizer 等，2023）复核：风趋势单位错误、图 C2 互换与表 2 置信区间偏大](../problems/pool/pages/legacy-dc649a39965f.zh.md)（未经他人验证）
+- [三重组合验证美国本土蒸散（McCormick 等，2026）复核：表 1 互换、图 4 排名含 NaN、代码缺陷与 Zenodo v1 截断](../problems/pool/pages/legacy-c250a0755591.zh.md)（未经他人验证）
+- [由光谱光学厚度反演气溶胶成分复核：OEM 更新、平均核与自由度、Sy 缩放、数据泄漏与先验截面](../problems/pool/pages/legacy-f02fc958872a.zh.md)（未经他人验证）
+- [泥石流与波浪传播的多层浅水模拟（Lee 等，2026）复核：离散格式、摩擦分裂与表 4、表 5 的 R²](../problems/pool/pages/legacy-c5c155d5c537.zh.md)（未经他人验证）
+- [胡克弹性定律的反例复核：力学、动力学、几何与形式化内核](../problems/pool/pages/legacy-5a8d49722259.zh.md)（未经他人验证）
+- [潮汐沼泽退化与碳埋藏（Huyzentruyt 等，2026）复核：式 (2)、210Pb 回归方向与伪重复](../problems/pool/pages/legacy-2091fb45ea1e.zh.md)（未经他人验证）
+- [CRISP 多维逐日降水数据集（Lyu 与 Yong，2026）的定量复核与反例](../problems/pool/pages/legacy-d13b4a6181f2.zh.md)（未经他人验证）
 - [航迹云辐射强迫查找表与卫星短波通量统计核查](../problems/pool/pages/legacy-08fb11ace353.zh.md)（未经他人验证）
-- [Quantitative audit of poro-LEFM scaling, tip stress Eq. (F1), and poro-VEVP code defects in Li et al. (2025)](../problems/pool/pages/legacy-d58cea28c83d.zh.md)（未经他人验证）
-- [Zero-shunt breakdown regimes (AC, thermal/magnetic, RF line, contact/diode) and kernel contract audit](../problems/pool/pages/legacy-cdf4ad9020a1.zh.md)（未经他人验证）
-- [Audit Eq. (2) loss units, spherical gradient metric, 14.24 C land sentinel, Table 3/4 arithmetic, and Zenodo L3S leakage in Zhao et al. (2026)](../problems/pool/pages/legacy-47b4a255eb46.zh.md)（未经他人验证）
-- [Primary-source audit: Eq. (1) 1000x unit mismatch, TCH unbounded objective, phantom CSH/R²-vs-r, and Fig. 3 vs Fig. 11 partition impossibility](../problems/pool/pages/legacy-f151787dece9.zh.md)（未经他人验证）
-- [Audit aerosol evaluation bugs, 24x emission error, and mean-median radiative sign reversals](../problems/pool/pages/legacy-92c38a492736.zh.md)（未经他人验证）
-- [Quantitative audit of Agrawal & McCloskey (2024): Delta-A normalization, attenuation regression, correlation, and supplement defects](../problems/pool/pages/legacy-286fa6e394dd.zh.md)（未经他人验证）
-- [Composition-level counterexamples (quantization, loading, thermal, transient, kernel audit)](../problems/pool/pages/legacy-f887be0e03f5.zh.md)（未经他人验证）
-- [Audit SIA surface-velocity formula, uncertainty propagation, 369-d baseline, and NetCDF georeferencing in Dobler et al. (2026)](../problems/pool/pages/legacy-42b158233fbc.zh.md)（未经他人验证）
-- [Quantitative audit of TSEB-PT equations, LE-ET tables, and humidity/ET0 domains in Bates et al. (2026)](../problems/pool/pages/legacy-8d39a9a736ca.zh.md)（未经他人验证）
-- [Audit of cp=1080 bias, staggered np.gradient CRH, [1:] CRH_bar shift, and IWP inflation in Sepulveda Araya et al. (ACP 2025)](../problems/pool/pages/legacy-6a171ad4578e.zh.md)（未经他人验证）
-- [Audit of Korb et al. (2026) stratified ABL LBM equations, VirtualFluids v0.3.0, and archived data](../problems/pool/pages/legacy-d0ecd12e6c00.zh.md)（未经他人验证）
-- [Five-regime counterexample audit of Ohm's S=A/L -&gt; V=IR bridge and kernel voltage contract](../problems/pool/pages/legacy-674c80b24a8c.zh.md)（未经他人验证）
-- [Audit of Yang et al. (2026) ACP: TEM/RI/O3 equation defects, SD-WACCM6 GWD mismatch, and 2002 ENSO/SSW confounder](../problems/pool/pages/legacy-5e0c06afb17f.zh.md)（未经他人验证）
-- [Audit benchmark leakage, sign-agreement threshold, period mismatch, and Table S4 in Heselschwerdt et al. (2026)](../problems/pool/pages/legacy-9c49150a7345.zh.md)（未经他人验证）
-- [Stratospheric radiative kernel delp, SSA, SZA, and Fig. 9 audit](../problems/pool/pages/legacy-d439d36c7cf4.zh.md)（未经他人验证）
-- [Audit AMOC saddle-node Airy scaling, reduced-model branch domain, and E-CCM figure bugs](../problems/pool/pages/legacy-8c016782657e.zh.md)（未经他人验证）
-- [Formal obligations reconciliation, bit-width/chain overflow atlas, negative-control gap, and missing algebraic laws for 'series'](../problems/pool/pages/legacy-665a0d156ad9.zh.md)（未经他人验证）
-- [Audit uncertainty propagation, diurnal indexing, calendar gaps, and baseline closure in Daves et al. (ESSD 2026)](../problems/pool/pages/legacy-b3c3cda62ce2.zh.md)（未经他人验证）
-- [Audit EURO-SUPREME variance decomposition, Fig. 7 averaging sign, and UK ARF double-counting](../problems/pool/pages/legacy-1d31852d6324.zh.md)（未经他人验证）
-- [Audit detrained cirrus Eq. (2) sign, lifecycle dilation sign reversal, and Zenodo NetCDF defects](../problems/pool/pages/legacy-f4e7a97cc242.zh.md)（未经他人验证）
-- [Quantitative & code-vs-paper audit of van der Laan et al. (2026, WES 11, 2647-2668)](../problems/pool/pages/legacy-d3c717982296.zh.md)（未经他人验证）
-- [End-to-end trust-chain, compositional Hoare soundness, and overflow atlas counterexample audit](../problems/pool/pages/legacy-6ba1cbf3d059.zh.md)（未经他人验证）
-- [Bedmap Himalayas dataset, dv/dt sign, and clutter-code audit](../problems/pool/pages/legacy-43ac205dabf7.zh.md)（未经他人验证）
-- [Audit of Debeire et al. (2025): NetCDF label scrambling, invalid quadratic p-values, F1/asymmetry & quantile defects](../problems/pool/pages/legacy-f0a483106e3d.zh.md)（未经他人验证）
-- [Audit of Fiddes et al. (2024) Southern Ocean cloud ML/SHAP bias evaluation](../problems/pool/pages/legacy-6eb2c874bdf1.zh.md)（未经他人验证）
-- [Audit Barry et al. (2023) AMT PV irradiance/COD model, PVRAD code, and Zenodo archive](../problems/pool/pages/legacy-03fc4294fe54.zh.md)（未经他人验证）
-- [Four-layer 1827/1841 errata, Gauss-law floating-potential refutation & §§18-29 audit](../problems/pool/pages/legacy-81d8e41be91a.zh.md)（未经他人验证）
-- [Audit of Hartl et al. (2026) AGI5: Table S4 pd.cut drop, buffer uncertainty, Table S3 mean/median & PANGAEA join defects](../problems/pool/pages/legacy-dfb272cc4a6f.zh.md)（未经他人验证）
-- [Quantitative, code, dataset, and checkpoint audit of Franch et al. (2025) GPTCast](../problems/pool/pages/legacy-5c21eb17cee7.zh.md)（未经他人验证）
-- [Audit reversed mass weights, NWP tile misregistration, and Eq. (4) vs Eq. (2) in Keshtgar et al. (2024)](../problems/pool/pages/legacy-331de3bfa620.zh.md)（未经他人验证）
-- [Audit Larsén et al. (2026) offshore TI LUT stability, roughness, Appendix B, Table 1, and code defects](../problems/pool/pages/legacy-6d012860f77a.zh.md)（未经他人验证）
-- [Zero-busbar counterexamples, rounding/IEEE-754 non-associativity, and kernel/parallel audit](../problems/pool/pages/legacy-bfd5a06ebd17.zh.md)（未经他人验证）
-- [Audit of Gardner et al. (2023) GEMB v1.0: MO stability bugs, SmbFAC /1000 error, Eq. 7-8 defects & compaction/hysteresis failures](../problems/pool/pages/legacy-e2017c44dce9.zh.md)（未经他人验证）
-- [Quantitative, R-code, NetCDF, and topology audit of Thomson et al. (2026) global ET trends](../problems/pool/pages/legacy-763f2650e6f1.zh.md)（未经他人验证）
-- [Audit CRH budget double-counting, 3-day subsetting, unit errors, and microphysics Eqs. (4)-(12) in Sullivan et al. (2023)](../problems/pool/pages/legacy-8a130eda731d.zh.md)（未经他人验证）
-- [Audit SWEET v1.0 (GMD 2026): REXI Eq. (5) sign error, Polvani defects, benchmark mismatches, and lake-at-rest / wet-dry invariants](../problems/pool/pages/legacy-2192839b2af5.zh.md)（未经他人验证）
-- [Audit of Schlutow et al. (2026) BLDFM: TSEI3 sign bug, linear-shooting blow-up, 1st-order MOST & convergence/MOST/unit defects](../problems/pool/pages/legacy-10a86f24f99b.zh.md)（未经他人验证）
-- [Audit of Shapero et al. (2021) icepack v1.0: 4x HybridModel shear bug, 840.9x Fig. 4 mass error, 1st-order LaxWendroff & broken L-BFGS](../problems/pool/pages/legacy-8b318ec4a01a.zh.md)（未经他人验证）
+- [浮力驱动岩脉的连续塑性与断裂模型（Li 等，2025）复核：孔隙线弹性断裂标度、尖端应力式 (F1) 与代码缺陷](../problems/pool/pages/legacy-d58cea28c83d.zh.md)（未经他人验证）
+- [零分流电阻的失效情形：交流、热与磁、射频传输线、接触与二极管，以及内核契约复核](../problems/pool/pages/legacy-cdf4ad9020a1.zh.md)（未经他人验证）
+- [多卫星 U-Net 海表温度重建（Zhao 等，2026）复核：损失函数单位、球面梯度、陆地填充值、表 3 与表 4 及数据泄漏](../problems/pool/pages/legacy-47b4a255eb46.zh.md)（未经他人验证）
+- [分类器引导的全球陆地蒸散集成复核：式 (1) 单位相差 1000 倍、TCH 目标函数无下界、R² 与 r 混用及图 3、图 11 矛盾](../problems/pool/pages/legacy-f151787dece9.zh.md)（未经他人验证）
+- [气溶胶对北极云辐射效应的影响复核：评估代码错误、排放相差 24 倍与均值、中位数的辐射符号相反](../problems/pool/pages/legacy-92c38a492736.zh.md)（未经他人验证）
+- [基于模拟的地震动强度估计（Agrawal 与 McCloskey，2024）复核：ΔA 归一化、衰减回归、相关性与补充材料](../problems/pool/pages/legacy-286fa6e394dd.zh.md)（未经他人验证）
+- [电路组合层面的反例：量化、负载、热效应、瞬态与内核复核](../problems/pool/pages/legacy-f887be0e03f5.zh.md)（未经他人验证）
+- [慢速冰川流动（Dobler 等，2026）复核：浅冰近似表面速度公式、不确定度传播、369 天基线与 NetCDF 地理坐标](../problems/pool/pages/legacy-42b158233fbc.zh.md)（未经他人验证）
+- [作物蒸散与水分胁迫（Bates 等，2026）复核：TSEB-PT 方程、潜热与蒸散表、湿度和 ET0 的取值范围](../problems/pool/pages/legacy-8d39a9a736ca.zh.md)（未经他人验证）
+- [冰晶复杂度与冰云辐射加热（Sepulveda Araya 等，2025）复核：cp=1080 偏差、交错网格梯度、数组错位与冰水路径偏大](../problems/pool/pages/legacy-6a171ad4578e.zh.md)（未经他人验证）
+- [稳定层结大气边界层的格子玻尔兹曼大涡模拟（Korb 等，2026）复核：方程、VirtualFluids v0.3.0 与存档数据](../problems/pool/pages/legacy-d0ecd12e6c00.zh.md)（未经他人验证）
+- [欧姆由 S=A/L 到 V=IR 的推导与内核电压契约：五种情形的反例](../problems/pool/pages/legacy-674c80b24a8c.zh.md)（未经他人验证）
+- [印度洋海温对南半球影响（Yang 等，2026）复核：TEM、RI 与 O3 方程、重力波拖曳不一致及 2002 年混杂因素](../problems/pool/pages/legacy-5e0c06afb17f.zh.md)（未经他人验证）
+- [极端降水对蓝绿水分配的影响（Heselschwerdt 等，2026）复核：基准泄漏、符号一致阈值、时段不一致与表 S4](../problems/pool/pages/legacy-9c49150a7345.zh.md)（未经他人验证）
+- [热带气溶胶和云的辐射加热率复核：平流层核函数的气压差、单次散射反照率、太阳天顶角与图 9](../problems/pool/pages/legacy-d439d36c7cf4.zh.md)（未经他人验证）
+- [AMOC 崩溃的鞍结分岔复核：Airy 标度、简化模型分支的定义域与 E-CCM 图件错误](../problems/pool/pages/legacy-8c016782657e.zh.md)（未经他人验证）
+- [series 模型的形式化义务核对：位宽与链式溢出、负对照缺口和缺少的代数定律](../problems/pool/pages/legacy-665a0d156ad9.zh.md)（未经他人验证）
+- [爱尔兰 Malin Head 海温长序列（Daves 等，2026）复核：不确定度传播、日内索引、日历缺口与基准闭合](../problems/pool/pages/legacy-b3c3cda62ce2.zh.md)（未经他人验证）
+- [EURO-SUPREME 次日降水极值复核：方差分解、图 7 的平均符号与英国 ARF 重复计入](../problems/pool/pages/legacy-1d31852d6324.zh.md)（未经他人验证）
+- [脱离对流的卷云寿命与高云辐射效应复核：式 (2) 符号、生命周期延长的符号反转与 NetCDF 缺陷](../problems/pool/pages/legacy-f4e7a97cc242.zh.md)（未经他人验证）
+- [风机 CFD 替代模型（van der Laan 等，2026）的定量复核与代码对照](../problems/pool/pages/legacy-d3c717982296.zh.md)（未经他人验证）
+- [电路模型的端到端信任链、组合 Hoare 可靠性与溢出反例](../problems/pool/pages/legacy-6ba1cbf3d059.zh.md)（未经他人验证）
+- [Bedmap Himalayas 复核：数据集、dv/dt 符号与杂波代码](../problems/pool/pages/legacy-43ac205dabf7.zh.md)（未经他人验证）
+- [陆地降水预估的因果约束（Debeire 等，2025）复核：NetCDF 标签错乱、二次项 p 值无效、F1 与分位数缺陷](../problems/pool/pages/legacy-f0a483106e3d.zh.md)（未经他人验证）
+- [南大洋云辐射偏差的机器学习评估（Fiddes 等，2024）复核：SHAP 与偏差评价](../problems/pool/pages/legacy-6eb2c874bdf1.zh.md)（未经他人验证）
+- [光伏系统反演辐照度与云光学厚度（Barry 等，2023）复核：AMT 论文模型、PVRAD 代码与 Zenodo 存档](../problems/pool/pages/legacy-03fc4294fe54.zh.md)（未经他人验证）
+- [欧姆 1827 年与 1841 年文本勘误、高斯定律对浮动电势的反驳与第 18 至 29 节复核](../problems/pool/pages/legacy-81d8e41be91a.zh.md)（未经他人验证）
+- [奥地利冰川清单 AGI5（Hartl 等，2026）复核：表 S4 分组遗漏、缓冲区不确定度、表 S3 均值与中位数和 PANGAEA 连接](../problems/pool/pages/legacy-dfb272cc4a6f.zh.md)（未经他人验证）
+- [GPTCast 降水临近预报（Franch 等，2025）复核：数值、代码、数据集与模型检查点](../problems/pool/pages/legacy-5c21eb17cee7.zh.md)（未经他人验证）
+- [理想温带气旋的云辐射加热（Keshtgar 等，2024）复核：质量权重颠倒、NWP 分块错位与式 (4)、(2)](../problems/pool/pages/legacy-331de3bfa620.zh.md)（未经他人验证）
+- [全球海上湍流强度模拟（Larsén 等，2026）复核：查找表稳定度、粗糙度、附录 B、表 1 与代码](../problems/pool/pages/legacy-6d012860f77a.zh.md)（未经他人验证）
+- [并联电路的零母线反例、舍入与 IEEE-754 不满足结合律及内核复核](../problems/pool/pages/legacy-bfd5a06ebd17.zh.md)（未经他人验证）
+- [GEMB v1.0 冰川能量与物质平衡模型（Gardner 等，2023）复核：MO 稳定度错误、SmbFAC 相差 1000 倍、式 (7)、(8) 与压实](../problems/pool/pages/legacy-e2017c44dce9.zh.md)（未经他人验证）
+- [全球蒸散趋势（Thomson 等，2026）复核：数值、R 代码、NetCDF 与拓扑](../problems/pool/pages/legacy-763f2650e6f1.zh.md)（未经他人验证）
+- [北大西洋云辐射加热（Sullivan 等，2023）复核：收支重复计入、3 天抽样、单位与微物理式 (4) 至 (12)](../problems/pool/pages/legacy-8a130eda731d.zh.md)（未经他人验证）
+- [SWEET v1.0 浅水方程测试环境（GMD，2026）复核：REXI 式 (5) 符号、Polvani 算例、基准差异与静水和干湿不变量](../problems/pool/pages/legacy-2192839b2af5.zh.md)（未经他人验证）
+- [BLDFM 边界层扩散与足迹模型（Schlutow 等，2026）复核：TSEI3 符号、线性打靶法发散、一阶 MOST 与单位](../problems/pool/pages/legacy-10a86f24f99b.zh.md)（未经他人验证）
+- [icepack v1.0（Shapero 等，2021）复核：HybridModel 剪切相差 4 倍、图 4 质量误差、一阶 LaxWendroff 与 L-BFGS](../problems/pool/pages/legacy-8b318ec4a01a.zh.md)（未经他人验证）
 - [VISEA 辐射偏差的站点覆盖与表 3 类别均值核查](../problems/pool/pages/legacy-fa3ccb95e01c.zh.md)（未经他人验证）
-- [Audit uncapped 1585x bacterial INP extrapolation, 2.01x power-law CRE inflation, and 3 vs 5 um fungal spore mismatch in Kawai et al. (2026)](../problems/pool/pages/legacy-e6da56f37585.zh.md)（未经他人验证）
-- [Audit SERGHEI v2.1 / SERGHEI-LPT (GMD 2025): SWE Eq. (2)-(3) & dispersion errors, 1st-order RK4 collapse, broken random walk, and wet-dry LPT coupling](../problems/pool/pages/legacy-9da9117d1561.zh.md)（未经他人验证）
-- [Audit of Jafari & Lehning (2026) SNOWPACKFoam: 2x vapor double-counting, MPI velocity reduction bug, Eqs. (1)-(2) sign error, Celsius fallacy & paired Ra-Nu proof](../problems/pool/pages/legacy-af5679a86b2d.zh.md)（未经他人验证）
-- [Audit of Ramme et al. (2025) FRISIAv1.0 & FRIDAv2.1: no-op SLR randomization, 24x productivity inversion, Eq. 5-18 & Table B2 errors, omitted VLM](../problems/pool/pages/legacy-b3f1d256ff41.zh.md)（未经他人验证）
-- [Error-propagation, Hamming-filter, moving-window, Fibonacci-grid, and metadata audit of Hahn et al. (2026) H SAF ASCAT SSM](../problems/pool/pages/legacy-052c59774930.zh.md)（未经他人验证）
-- [Audit Fig. 10 -3.74 W m^-2 bias flip, Fig. 5b h_data[0] broadcast bug, Fig. 3 swapped axes, Fig. 8 5-core leak, Fig. S4 16.9x error bars, and 60x cooling-rate error in Jones et al. (2024)](../problems/pool/pages/legacy-4b52474ee4a5.zh.md)（未经他人验证）
-- [Audit Yoshimura (2022, GMD 15): DFS Eq. (64)/(94)/(101)/(B10-B11)/(I6)/(I14) errors, Supplement Table S2 energy-as-mass mislabeling, Helmholtz cache bug, and lake-at-rest / wet-dry probe](../problems/pool/pages/legacy-b1e3a8366e91.zh.md)（未经他人验证）
-- [Audit of Adams et al. (2026) Socrates 24.11 photolysis: Ly-a QY aliasing (CH4/C2H6), CH3/OCS truncation, Fig. 13 0.02 AU (4x flux) error & Zenodo archive defects](../problems/pool/pages/legacy-4c48e64db1af.zh.md)（未经他人验证）
-- [Audit of Treu et al. (2024) HCC & Watson (2022): 1000x MDT bug, unfixed rescale(data), validation/selection-bias errors, VLM confounding](../problems/pool/pages/legacy-3a38a5a41bf6.zh.md)（未经他人验证）
+- [多种气溶胶冰核粒子的全球模拟（Kawai 等，2026）复核：细菌外推未设上限、幂律云辐射效应偏大与真菌孢子粒径不一致](../problems/pool/pages/legacy-e6da56f37585.zh.md)（未经他人验证）
+- [SERGHEI v2.1 粒子输运模型（GMD，2025）复核：浅水方程式 (2)、(3)、弥散项、RK4 降为一阶、随机游走与干湿耦合](../problems/pool/pages/legacy-9da9117d1561.zh.md)（未经他人验证）
+- [冻原积雪自然对流模型 SNOWPACKFoam（Jafari 与 Lehning，2026）复核：水汽重复计入、MPI 归约、式 (1)、(2) 符号与摄氏温度误用](../problems/pool/pages/legacy-af5679a86b2d.zh.md)（未经他人验证）
+- [FRISIA v1.0 与 FRIDA v2.1 海平面影响模型（Ramme 等，2025）复核：随机化未生效、生产率颠倒、公式与表 B2 错误](../problems/pool/pages/legacy-b3f1d256ff41.zh.md)（未经他人验证）
+- [H SAF ASCAT 土壤水分产品（Hahn 等，2026）复核：误差传播、Hamming 滤波、滑动窗口、斐波那契网格与元数据](../problems/pool/pages/legacy-052c59774930.zh.md)（未经他人验证）
+- [对流云生命周期与辐射效应（Jones 等，2024）复核：图 10 偏差符号、图 5b 广播错误、图 3 坐标轴、误差棒与冷却率](../problems/pool/pages/legacy-4b52474ee4a5.zh.md)（未经他人验证）
+- [球面双傅里叶级数方法（Yoshimura，2022）复核：多处公式错误、表 S2 误标、Helmholtz 缓存与静水、干湿检验](../problems/pool/pages/legacy-b1e3a8366e91.zh.md)（未经他人验证）
+- [Socrates 24.11 光解速率（Adams 等，2026）复核：Ly-α 量子产率、CH3/OCS 截断、图 13 通量与 Zenodo 存档](../problems/pool/pages/legacy-4c48e64db1af.zh.md)（未经他人验证）
+- [逐小时沿海水位重建（Treu 等，2024）与 Watson（2022）复核：MDT 相差 1000 倍、缩放错误、验证与选择偏差、垂直地表运动](../problems/pool/pages/legacy-3a38a5a41bf6.zh.md)（未经他人验证）
 - [中国土壤湿度降尺度公式、栅格与验证统计核查](../problems/pool/pages/legacy-74ab8ce7c8cf.zh.md)（未经他人验证）
-- [Audit 43% vs +75.4% transfer error, Fig. 8/Abstract/Sect. 3.1 contradictions, Fig. S7a 2x rate bug, NetCDF sigma/lat corruptions, Table 3 math, and Fig. S10 p&lt;0.01 failure in Sigl et al. (2022)](../problems/pool/pages/legacy-ba7383bcc6be.zh.md)（未经他人验证）
-- [Audit Pynaert et al. (2025, WES 10): Eqs. (11)/(12)/(28)-(30)/(A3) errors, live f_aero_CFDFW.py transposed update_dcm bug, asymmetric J, ABL UDF NaN & roughness mismatches](../problems/pool/pages/legacy-9f5b1de5bf0b.zh.md)（未经他人验证）
-- [Audit of Gunell et al. (2021) Rosetta 67P ion acoustic waves: 2-pop OML T_ec (2.8x-3.0x) defect, hidden m=6 outbound pole order, scalar-｜B｜ curl & Landau damping length](../problems/pool/pages/legacy-75f95ba3e765.zh.md)（未经他人验证）
-- [Audit of Depsky et al. (2023) DSCIM-Coastal v1.1 & Guaraglia et al. (2026): 1000x seawall land-rent bug, movefactor/GDP errors, lookup/collapse bugs, datum/VLM contract](../problems/pool/pages/legacy-fbc70d004797.zh.md)（未经他人验证）
-- [Equation, p.w.a. estimator, aridity-index, PANGAEA GeoTIFF, validation-leakage, and Thornthwaite contract audit of Aschonitis et al. (2022)](../problems/pool/pages/legacy-e356d06b5487.zh.md)（未经他人验证）
+- [火山平流层硫注入与气溶胶光学厚度（Sigl 等，2022）复核：传递误差、图 8 与正文矛盾、图 S7a 速率相差 2 倍与 NetCDF 错误](../problems/pool/pages/legacy-ba7383bcc6be.zh.md)（未经他人验证）
+- [机载风能系统气动伺服模拟（Pynaert 等，2025）复核：公式错误、update_dcm 转置、惯量不对称、NaN 与粗糙度不一致](../problems/pool/pages/legacy-9f5b1de5bf0b.zh.md)（未经他人验证）
+- [Rosetta 彗星离子声波（Gunell 等，2021）复核：双群体电子温度、外向极点阶数、旋度计算与 Landau 阻尼长度](../problems/pool/pages/legacy-75f95ba3e765.zh.md)（未经他人验证）
+- [DSCIM-Coastal v1.1（Depsky 等，2023）与 Guaraglia 等（2026）复核：海堤地租相差 1000 倍、GDP 与迁移系数、查找表和基准面](../problems/pool/pages/legacy-fbc70d004797.zh.md)（未经他人验证）
+- [Thornthwaite 潜在蒸散全球校正（Aschonitis 等，2022）复核：公式、加权估计、干旱指数、GeoTIFF 与验证泄漏](../problems/pool/pages/legacy-e356d06b5487.zh.md)（未经他人验证）
 - [龙卷风补表所列 1967 年 10 月 15 日与目录记录相差一年](../problems/pool/pages/legacy-a3b23f76e499.zh.md)（未经他人验证）
-- [Audit Zhou et al. (2020, GMD 13): Lake-at-rest CRK4/CRK3 0/0 NaN, wet-dry negativity, NRK4 Eq. (37)-(44) tau contradiction, topography & L2-norm errors, live TMCORE v1.0 bugs](../problems/pool/pages/legacy-e5f48e0d6e03.zh.md)（未经他人验证）
-- [Audit of Lv et al. (2024) polar ice-cutting fracture model: Eq. (12) pi/4 pole & sign error, missing N=3 in Eq. (13) (p=2.1e-9), Fig. 12-13 swaps/rake inversion & LEFM size effect](../problems/pool/pages/legacy-c17f7c938da4.zh.md)（未经他人验证）
-- [Audit of Mu et al. (2025) 945-Gauge Sea Level Reconstruction: Non-PSD Covariance, Kalman Forcing Omission, Jump/VLM Contamination & Modeler Contract](../problems/pool/pages/legacy-86b8edf4fd5b.zh.md)（未经他人验证）
+- [任意结构 C 网格的平方守恒格式（Zhou 等，2020）复核：静水状态 0/0、干湿负水深、NRK4 的 τ 矛盾与 TMCORE v1.0 错误](../problems/pool/pages/legacy-e5f48e0d6e03.zh.md)（未经他人验证）
+- [极地冰切削断裂模型（Lv 等，2024）复核：式 (12) 极点与符号、式 (13) 缺少 N=3、图 12 与图 13 互换及尺寸效应](../problems/pool/pages/legacy-c17f7c938da4.zh.md)（未经他人验证）
+- [945 个验潮站的海平面重建（Mu 等，2025）复核：协方差非半正定、Kalman 强迫遗漏、跳变与垂直地表运动](../problems/pool/pages/legacy-86b8edf4fd5b.zh.md)（未经他人验证）
 - [南极跨半球权重的检查只覆盖三种月份与分辨率组合](../problems/pool/pages/legacy-19e06a14e214.zh.md)（未经他人验证）
-- [Audit impossible ARM_SGP AERONET Level 2.0 SSA claim, SGP-mislabeled-as-Beijing Figs. 5 & 7, Fig. 4 vs Table 1 675 nm contradictions, in-sample Fig. 9 duplication, and Chiliński (2019) Eq.](../problems/pool/pages/legacy-ed35ed5e46b9.zh.md)（未经他人验证）
-- [Audit Korb et al. (2026, WES 11): Eq. (17) 3x viscosity error, Eq.](../problems/pool/pages/legacy-31ab5e3a2a4b.zh.md)（未经他人验证）
-- [Audit of Bonino et al. (2022) NEMO4 bulk fluxes: ECMWF z0&lt;=1mm cap & Cen^2 bug, 10x/4x/Pacific warm-layer bugs, CdNC_CeEC_NS gustiness leakage & Yao-Shi (2026) comparison](../problems/pool/pages/legacy-f5ce607196e0.zh.md)（未经他人验证）
-- [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied Eq. (1)/539 Density Model, 10x Unteraar Unit Corruption & UG1 Cross-Paper Contract](../problems/pool/pages/legacy-71e3eaaafc0d.zh.md)（未经他人验证）
-- [Live Zenodo BMA-ET NetCDF-3 archive, Supplement TCH/BTCH math, Tables 2-3, and cross-paper fusion contract audit of Wu et al. (2025)](../problems/pool/pages/legacy-1936f44365ff.zh.md)（未经他人验证）
-- [Audit undisclosed MOSAiC-ACA flight exclusions (76.6% sea-ice loss), Table 1 denominator/censoring bias, bimodal-median seasonal reversal, 10^6x LWC unit error, fixed-F_dw algebra, and Arouf et al.](../problems/pool/pages/legacy-99b828807539.zh.md)（未经他人验证）
-- [Audit Bonomelli et al. (2025, ESurf 13): inverted Sobol Eq. (8), sign-flipped Bingham Eq. (21) & +58% prose error, unphysical cos(theta) vertical-cliff collapse, unrecomputed Table 3/5 & stale Fig.](../problems/pool/pages/legacy-58ff110f978e.zh.md)（未经他人验证）
-- [Audit of Cao et al. (2021) ESSD SSTG: Table 1/2 SI bounds impossibility, broken Eqs. (1)/(7)/(19)/(28) & missing GOTM cool-skin, 4x Taylor labels, broken code.rar & 2002_SSTG raster audit](../problems/pool/pages/legacy-058b8b1951b5.zh.md)（未经他人验证）
-- [Audit of Ibrahim & Sun (2026) NW Africa Sea Level Budget: Geocentric-vs-Relative VLM Sign Inversion, Non-RLR PSMSL 2036 & NGL GNSS Audit, Barometric Contradiction & Continuity Errors](../problems/pool/pages/legacy-3e1ab1bd65da.zh.md)（未经他人验证）
-- [Unweighted continental/decadal aggregation, Table 14 July-selection bug, Eq. (1) 10^6x unit error, and cross-scale pipeline audit of Elnashar et al. (2021)](../problems/pool/pages/legacy-7c8cc920e32e.zh.md)（未经他人验证）
+- [AI 反演气溶胶光学厚度与单次散射反照率复核：AERONET 数据说明、站点误标、675 nm 矛盾与样本内验证](../problems/pool/pages/legacy-ed35ed5e46b9.zh.md)（未经他人验证）
+- [风电场格子玻尔兹曼方法综述（Korb 等，2026）复核：式 (17) 的黏度相差 3 倍及其他公式](../problems/pool/pages/legacy-31ab5e3a2a4b.zh.md)（未经他人验证）
+- [NEMO4 海气通量整体参数化（Bonino 等，2022）复核：ECMWF 粗糙度上限、Cen² 错误、暖层代码与阵风项泄漏](../problems/pool/pages/legacy-f5ce607196e0.zh.md)（未经他人验证）
+- [瑞士冰川单点物质平衡数据集（Geibel 等，2022）复核：式 (2)、未使用的密度模型、Unteraar 单位相差 10 倍与跨论文一致性](../problems/pool/pages/legacy-71e3eaaafc0d.zh.md)（未经他人验证）
+- [全球陆地蒸散多数据集融合（Wu 等，2025）复核：Zenodo 数据、补充材料中的 TCH/BTCH 推导与表 2、表 3](../problems/pool/pages/legacy-1936f44365ff.zh.md)（未经他人验证）
+- [弥散冰区航空云辐射效应观测复核：未说明的航次剔除、表 1 分母与删失偏差、双峰中位数反转与液态水含量单位](../problems/pool/pages/legacy-99b828807539.zh.md)（未经他人验证）
+- [浅水模型校准中的解析解（Bonomelli 等，2025）复核：Sobol 式 (8) 颠倒、Bingham 式 (21) 符号、陡坡极限与表 3、表 5](../problems/pool/pages/legacy-58ff110f978e.zh.md)（未经他人验证）
+- [全球海表温度数据集 SSTG（Cao 等，2021）复核：表 1、表 2 的取值范围、四个公式、泰勒图标注、代码与 2002 年栅格](../problems/pool/pages/legacy-058b8b1951b5.zh.md)（未经他人验证）
+- [热带大西洋海平面收支（Ibrahim 与 Sun，2026）复核：垂直地表运动符号、PSMSL 与 GNSS 台站、气压与连续性](../problems/pool/pages/legacy-3e1ab1bd65da.zh.md)（未经他人验证）
+- [1982–2019 年全球实际蒸散合成（Elnashar 等，2021）复核：未加权汇总、表 14 的 7 月筛选、式 (1) 单位与跨尺度流程](../problems/pool/pages/legacy-7c8cc920e32e.zh.md)（未经他人验证）
 - [云层重叠假设会改变模型与相机年均云量差的符号](../problems/pool/pages/legacy-f94ebe7d162a.zh.md)（未经他人验证）
-- [Audit Feulner et al. (2023, ESD 14): Eq. (1) lmfit2 stall at a3=1+2^-52 (2.67x chi2, 10x sigma_a1), 1200 Ma 570/580 ppm split, swapped Fig.](../problems/pool/pages/legacy-44942919bf15.zh.md)（未经他人验证）
-- [Audit of Richter et al. (2026) TC Bayesian COSIPY: PyMC observed= double-counting & Stage-1 SLA leakage, standardized KS test, albedo.py global 0.30 bug, 10x pf prior & LHS2/SEB audit](../problems/pool/pages/legacy-0bd2ce30f052.zh.md)（未经他人验证）
-- [Audit of Fu et al. (2025) CWV & SST CDR: NetCDF 273.15 K Unit & Sentinel-Merge Corruption, Table 4 Sign/Log-Square Errors, Error Covariance & GNSS/Covariance Contradictions](../problems/pool/pages/legacy-16d86ac46e95.zh.md)（未经他人验证）
-- [Falsified whole-TP p&lt;0.05 trends, conflicting East-West partitions, 496 vs 515 mm mass contradiction, SEBS Eqs. (2)/(6)/(8) bugs, and ERA5 cross-paper audit of Han et al. (2021)](../problems/pool/pages/legacy-be0220429f34.zh.md)（未经他人验证）
-- [Audit global-spherical windspharm Helmholtz confounding (7.12x budget closure & sign reversals), Fig. 9 ddtbnd omission, Eq. (9) 1/Delta_sigma singularity, Fig. 6 10x-64x labels, and Fig.](../problems/pool/pages/legacy-45b9865f9cab.zh.md)（未经他人验证）
-- [Audit Li et al. (2026, HESS 30): SH/FCC crystal mislabeling & Kepler reversal, fixed-porosity confounding, Eq. (8) missing theta_m (2.47x), 11x-69x Table 2 split, 163x-252x Fig.](../problems/pool/pages/legacy-dfe8746052bd.zh.md)（未经他人验证）
-- [Audit of Hank et al. (2026) TC BASLI-VGS Pine Island Glacier: 1/293 likelihood tempering rank reversal, Eq.](../problems/pool/pages/legacy-914daa779fb4.zh.md)（未经他人验证）
-- [Forensic Audit of DINCAE 1.0 (Barth et al., GMD 2020): Disabled Dropout, Missing 2π Seasonality, Table 2 Depth-Ablation Swap, Output-Layer & Loss/Averaging Contradictions](../problems/pool/pages/legacy-495b0761e3ad.zh.md)（未经他人验证）
-- [Asymmetric Bessel SD rank flips in Fig. 10, undisclosed 22.2% G6/G7 dropout & 12-vs-8 site leak, floor()/Forest-Bias contradictions, code/Eq. bugs, and ET_a-vs-ET_0 cross-paper audit of Mwangi et al.](../problems/pool/pages/legacy-9fa900cf1c39.zh.md)（未经他人验证）
+- [水行星雪球分岔（Feulner 等，2023）复核：式 (1) 拟合停滞、1200 Ma 的 570/580 ppm 差异与图件互换](../problems/pool/pages/legacy-44942919bf15.zh.md)（未经他人验证）
+- [冰川表面能量平衡的贝叶斯校准（Richter 等，2026）复核：重复计入观测、第一阶段数据泄漏、KS 检验与反照率代码](../problems/pool/pages/legacy-0bd2ce30f052.zh.md)（未经他人验证）
+- [大气水汽与海表温度气候数据集（Fu 等，2025）复核：NetCDF 单位、哨兵值合并、表 4 与误差协方差](../problems/pool/pages/legacy-16d86ac46e95.zh.md)（未经他人验证）
+- [青藏高原实际蒸散长期变化（Han 等，2021）复核：全区趋势显著性、东西分区、496 与 515 mm 矛盾及 SEBS 公式](../problems/pool/pages/legacy-be0220429f34.zh.md)（未经他人验证）
+- [理想气旋的云辐射影响复核：全球球面 Helmholtz 分解的混杂、图 9 遗漏项、式 (9) 奇点与图 6 标注](../problems/pool/pages/legacy-45b9865f9cab.zh.md)（未经他人验证）
+- [多孔介质中涡旋对溶质运移的影响（Li 等，2026）复核：SH 与 FCC 晶体误标、固定孔隙率混杂、式 (8) 缺少 θ_m 与表 2](../problems/pool/pages/legacy-dfe8746052bd.zh.md)（未经他人验证）
+- [Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转](../problems/pool/pages/legacy-914daa779fb4.zh.md)（未经他人验证）
+- [DINCAE 1.0（Barth 等，2020）复核：dropout 未启用、季节项缺少 2π、表 2 深度消融互换及损失与平均的矛盾](../problems/pool/pages/legacy-495b0761e3ad.zh.md)（未经他人验证）
+- [长期蒸散集合估计的不确定性（Mwangi 等）复核：图 10 排序、未说明的 22.2% 剔除、站点数泄漏与 ETa、ET0 对照](../problems/pool/pages/legacy-9fa900cf1c39.zh.md)（未经他人验证）
 - [太阳风排列熵的窗口跨度与实际采样点重叠程度不同](../problems/pool/pages/legacy-98d0077434fc.zh.md)（未经他人验证）
-- [Audit Kmec & Sir (2024, HESS 28): Eq. (8) / main.py double-negated bottom vacuum sink (23x-58x, S&lt;0.01), silent 56%-63% top-flux clamping, Eq.](../problems/pool/pages/legacy-f33ab5bd585d.zh.md)（未经他人验证）
-- [Audit of Doong et al. (2019) ESSD Coastal Typhoon SST Drops: stale 34-typhoon Figs. 5 & 7 suppressing R^2=0.254 wind correlation, Morakot Table 4 Hualien/Suao contradictions & PANGAEA 895002 QC failures](../problems/pool/pages/legacy-772512430d46.zh.md)（未经他人验证）
-- [audit(sea-3ec376093386): PSMSL primary-data falsification of annual OLS, GIA baseline, and VLM contract](../problems/pool/pages/legacy-f757617442c7.zh.md)（未经他人验证）
-- [unmasked CLMS SWI LowQFLAG (0.6350) corruption, snow-filtering asymmetry, and Table 4/S1 contradictions in Heistermann et al. (2026)](../problems/pool/pages/legacy-601a1351bf1f.zh.md)（未经他人验证）
+- [非饱和多孔介质二维重力流（Kmec 与 Sir，2024）复核：式 (8) 与 main.py 的底部边界双重取负及顶部通量截断](../problems/pool/pages/legacy-f33ab5bd585d.zh.md)（未经他人验证）
+- [台风引起的沿海海温骤降（Doong 等，2019）复核：图 5、图 7 未更新、莫拉克台站数据矛盾与 PANGAEA 质量控制](../problems/pool/pages/legacy-772512430d46.zh.md)（未经他人验证）
+- [中欧海上航线海平面上升与极端事件复核：PSMSL 原始数据否定年均线性趋势、GIA 基准与垂直地表运动](../problems/pool/pages/legacy-f757617442c7.zh.md)（未经他人验证）
+- [宇宙射线中子土壤水分监测（Heistermann 等，2026）复核：CLMS SWI 质量标志未屏蔽、积雪筛选不对称与表 4、表 S1 矛盾](../problems/pool/pages/legacy-601a1351bf1f.zh.md)（未经他人验证）
 - [磁场三个分量都反向，法向投影仍可保持正值](../problems/pool/pages/legacy-e90406c6ee87.zh.md)（未经他人验证）
-- [pH Eq. (8)/Fig. 4b-c inversion, Nernst-Planck Eq. (12) flux ratio, and velocity/MSD/Table 2 contradictions](../problems/pool/pages/legacy-e463023b61a1.zh.md)（未经他人验证）
-- [audit(phonon-81e38ba225b3): brucite Table 6 parity swap, lizardite Birge-Sponer, and Talwar (2024) unitarity defects](../problems/pool/pages/legacy-71f9e587a4ec.zh.md)（未经他人验证）
-- [Schiaparelli Glacier GPR dataset & figure counterexamples (Gacitúa et al., 2021)](../problems/pool/pages/legacy-3f377687a2b2.zh.md)（未经他人验证）
-- [audit(evap-5c95afc0f025): Table 2 PET equation, reproducibility, and metric-table counterexamples (Tanguy et al., 2018)](../problems/pool/pages/legacy-98ef89078314.zh.md)（未经他人验证）
-- [Zong (2022) ULF wave-particle equations, Table 1, citation premises & STORM comparison](../problems/pool/pages/legacy-1ef4584b4856.zh.md)（未经他人验证）
-- [CLBM/ALM kernel, relaxation, cumulant, limiter & Sect. 7 contradictions (Asmuth et al. 2020)](../problems/pool/pages/legacy-7301fde84a99.zh.md)（未经他人验证）
-- [VIIRS nighttime AOD partition MSE impossibility, Table 1 non-monotonicity & 2019/2026 contract incompatibilities](../problems/pool/pages/legacy-5f662e32e9cb.zh.md)（未经他人验证）
+- [横向混合与反应实验复核：pH 式 (8) 与图 4b、4c 颠倒、Nernst-Planck 式 (12) 通量比及表 2 矛盾](../problems/pool/pages/legacy-e463023b61a1.zh.md)（未经他人验证）
+- [近红外分子泛频与双声子谱带复核：水镁石表 6 宇称互换、利蛇纹石 Birge-Sponer 与 Talwar（2024）的幺正性](../problems/pool/pages/legacy-71f9e587a4ec.zh.md)（未经他人验证）
+- [Schiaparelli 冰川探地雷达数据（Gacitúa 等，2021）：数据集与图件的反例](../problems/pool/pages/legacy-3f377687a2b2.zh.md)（未经他人验证）
+- [英国潜在蒸散历史格点重建（Tanguy 等，2018）的反例：表 2 方程、可重复性与指标表](../problems/pool/pages/legacy-98ef89078314.zh.md)（未经他人验证）
+- [超低频波与粒子相互作用综述（Zong，2022）复核：公式、表 1、引用前提及与 STORM 的比较](../problems/pool/pages/legacy-1ef4584b4856.zh.md)（未经他人验证）
+- [风机尾流的格子玻尔兹曼致动线模拟（Asmuth 等，2020）复核：核函数、松弛、累积量、限制器与第 7 节矛盾](../problems/pool/pages/legacy-7301fde84a99.zh.md)（未经他人验证）
+- [VIIRS 夜间气溶胶光学厚度复核：分组均方误差不可能成立、表 1 非单调及 2019 与 2026 版本不相容](../problems/pool/pages/legacy-5f662e32e9cb.zh.md)（未经他人验证）
 - [冰芯 I10 的七点拟合与图 11 的回归系数仍有差异](../problems/pool/pages/legacy-b504d77a344b.zh.md)（未经他人验证）
-- [Table 2 impossibilities, phantom PP18 datum, misattributions & Eq. (8)/(15) defects in Cochran et al. (2026)](../problems/pool/pages/legacy-016450d9c51c.zh.md)（未经他人验证）
-- [Menura (Behar et al. 2022) Ohm/Faraday/CAM/spectra equations & Zenodo v1.0 code](../problems/pool/pages/legacy-e7fca8ea86d5.zh.md)（未经他人验证）
-- [LBM Eq. (4) mass loss, Tables 2–3 contradictions, and Zenodo code bugs (Schubiger et al. 2020)](../problems/pool/pages/legacy-c2d096867e2a.zh.md)（未经他人验证）
-- [audit(glacier-8653a2ec91d7): terminus-driven model index-shift, frozen tau_d, AVA v0, and Pamir cross-audit](../problems/pool/pages/legacy-a641b11f7eb5.zh.md)（未经他人验证）
-- [ISSM lake velocity bug, Budd Eq.(1), marine-fjord bias & protocol defects](../problems/pool/pages/legacy-44965f2b9828.zh.md)（未经他人验证）
-- [Fig. 10c/Table 1 mismatch, Fig. 6a R² misreporting, Eq. 1 & porosity failure boundaries](../problems/pool/pages/legacy-a2a5ba5f8c06.zh.md)（未经他人验证）
-- [scale-mapping formula defects, training-R misread, Table 1 circularity, and global/regional trend contradictions](../problems/pool/pages/legacy-95bb45e73b0b.zh.md)（未经他人验证）
-- [units, K_PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../problems/pool/pages/legacy-033313c2ccbe.zh.md)（未经他人验证）
-- [AOD fusion equations, Tables 4-6 bias/ULP, Fig. 11 LOOCV, and GEO-LEO comparison](../problems/pool/pages/legacy-e14178c24877.zh.md)（未经他人验证）
-- [frontal ablation 8-yr volume error, Coulomb units, artificial flotation & ISSM comparison](../problems/pool/pages/legacy-539e3b353bec.zh.md)（未经他人验证）
-- [(Cheng et al. 2026): pre_NDVI leakage/phenology confounding, +1 d duration bug, elbow bugs, and Fig. 4/Sect. 3.3 discrepancies](../problems/pool/pages/legacy-b5749bf16038.zh.md)（未经他人验证）
-- [Fig. 8 conservation error, Sect. 3.3 inverted complement, Appendix A LR-swap confounder, and AAOD cross-audit](../problems/pool/pages/legacy-905d967f5bda.zh.md)（未经他人验证）
-- [audit(turbine-197a4dffb103): lidar induction sign inversion, Eq. (4) reversal, pre-tilt & FOWT confounding](../problems/pool/pages/legacy-101ef731f430.zh.md)（未经他人验证）
-- [solar AOD Eq. (3), Fig. S1 R^2/r, Tables S3-S6 quantiles & Fig. 14 trends](../problems/pool/pages/legacy-4709653c4dc1.zh.md)（未经他人验证）
-- [DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler et al. (2026)](../problems/pool/pages/legacy-0293bd5ad897.zh.md)（未经他人验证）
-- [audit(rain-9a009d1c68cf): Table 6 weather-system contradictions & Section 3.1 monthly extrema audit](../problems/pool/pages/legacy-84e89c0f1180.zh.md)（未经他人验证）
-- [Moustaka et al. (2026) CAMS EAC4 AOD equations, Zenodo archive, Table S1 & ONI](../problems/pool/pages/legacy-3e2aa686fd8d.zh.md)（未经他人验证）
-- [Parma Table 2 half-ULP Eh-RMSE failure, +/-2 sigma^2 CI error, and Secchia speedup inconsistencies](../problems/pool/pages/legacy-c00dd67f6249.zh.md)（未经他人验证）
-- [TEF Eq. (8) sign inversion, Fig. 8 Q2.mean bug, GETM rho_0/rho_ice melt mismatch, and ESD cross-audit](../problems/pool/pages/legacy-9868316b78a2.zh.md)（未经他人验证）
-- [dataset/surging filter gaps, Eq. (5) singularity, and Zhang (2023) cross-audit](../problems/pool/pages/legacy-2599d685d6da.zh.md)（未经他人验证）
-- [Table 2 KGE/r inversion, Knoben benchmark error, and 20.5x Table 1 area contradiction in AGILE-GISS 2026](../problems/pool/pages/legacy-60d90f19e830.zh.md)（未经他人验证）
-- [stride-j box-counting artifact, phase decorrelation, GSE/GSM error, and figure defects](../problems/pool/pages/legacy-0c7cc53ccd58.zh.md)（未经他人验证）
-- [CW lidar weighting focus inversion, Table 1 grid contradiction, and coherence check](../problems/pool/pages/legacy-3292398fa71a.zh.md)（未经他人验证）
-- [catchment area, fresh-snow albedo, mass-budget, and geodetic window contradictions](../problems/pool/pages/legacy-6e175fa0fef7.zh.md)（未经他人验证）
-- [centerline indexing bug, ERA5-Land radiation inflation, Table 2 mass/uncertainty errors, and altimetry equations (Zhao et al., 2026)](../problems/pool/pages/legacy-305484891462.zh.md)（未经他人验证）
-- [Fig. 6b/6c impossible NSE annotations, Fig. 5b inverted legend & circularity, partial-month KGE bias, and CMRSET cross-paper contract](../problems/pool/pages/legacy-d1bd74829857.zh.md)（未经他人验证）
+- [蒸散分割综述（Cochran 等，2026）复核：表 2 的矛盾、PP18 数据、引用归属与式 (8)、(15)](../problems/pool/pages/legacy-016450d9c51c.zh.md)（未经他人验证）
+- [Menura 太阳风模拟代码（Behar 等，2022）复核：Ohm、Faraday、CAM 与谱方程及 Zenodo v1.0 代码](../problems/pool/pages/legacy-e7fca8ea86d5.zh.md)（未经他人验证）
+- [复杂地形风场的格子玻尔兹曼模拟（Schubiger 等，2020）复核：式 (4) 质量损失、表 2 与表 3 矛盾及代码错误](../problems/pool/pages/legacy-c2d096867e2a.zh.md)（未经他人验证）
+- [格陵兰溢出冰川次季节变化复核：末端驱动模型索引错位、固定的 τ_d、AVA v0 与帕米尔对照](../problems/pool/pages/legacy-a641b11f7eb5.zh.md)（未经他人验证）
+- [冰前湖对冰动力影响的模拟复核：ISSM 湖泊速度错误、Budd 式 (1)、海洋峡湾偏差与实验方案](../problems/pool/pages/legacy-44965f2b9828.zh.md)（未经他人验证）
+- [用卫星土壤水分校准模型复核：图 10c 与表 1 不符、图 6a 的 R² 误报、式 (1) 与孔隙率失效边界](../problems/pool/pages/legacy-a2a5ba5f8c06.zh.md)（未经他人验证）
+- [1959 年以来能见度反演的气溶胶光学厚度复核：尺度映射公式、训练集 R 的误读、表 1 循环论证与趋势矛盾](../problems/pool/pages/legacy-95bb45e73b0b.zh.md)（未经他人验证）
+- [非饱和多孔介质半连续模型（Kmec 等，2023）复核：单位、K_PS、表 2 数据合并与代码错误](../problems/pool/pages/legacy-033313c2ccbe.zh.md)（未经他人验证）
+- [印度气溶胶光学厚度多传感器融合复核：融合方程、表 4 至 6 的偏差与舍入、图 11 留一验证及 GEO 与 LEO 比较](../problems/pool/pages/legacy-e14178c24877.zh.md)（未经他人验证）
+- [冰川由陆地末端转为湖泊末端的动力变化复核：8 年前缘消融体积、Coulomb 单位、人为漂浮与 ISSM 对照](../problems/pool/pages/legacy-539e3b353bec.zh.md)（未经他人验证）
+- [全球植被对干湿极端的响应（Cheng 等，2026）复核：前期 NDVI 泄漏、持续时间多 1 天、拐点代码与图 4、3.3 节差异](../problems/pool/pages/legacy-b5749bf16038.zh.md)（未经他人验证）
+- [吸湿增长与人为气溶胶变化复核：图 8 守恒错误、3.3 节补集颠倒、附录 A 激光雷达比互换与 AAOD 对照](../problems/pool/pages/legacy-905d967f5bda.zh.md)（未经他人验证）
+- [海上风廓线与漂浮式风机论文复核：激光雷达诱导符号、式 (4) 方向与预倾角混杂](../problems/pool/pages/legacy-101ef731f430.zh.md)（未经他人验证）
+- [极区气溶胶光学厚度测量综述复核：式 (3)、图 S1 的 R² 与 r、表 S3 至 S6 分位数和图 14 趋势](../problems/pool/pages/legacy-4709653c4dc1.zh.md)（未经他人验证）
+- [干旱安第斯冰川与冻土高程变化（Stammler 等，2026）复核：DGNSS 归一化与基准偏差、检出限和表格错误](../problems/pool/pages/legacy-0293bd5ad897.zh.md)（未经他人验证）
+- [新奥勒松天气系统与降水复核：表 6 的矛盾与 3.1 节的月极值](../problems/pool/pages/legacy-84e89c0f1180.zh.md)（未经他人验证）
+- [CAMS EAC4 气溶胶光学厚度（Moustaka 等，2026）复核：公式、Zenodo 存档、表 S1 与 ONI](../problems/pool/pages/legacy-3e2aa686fd8d.zh.md)（未经他人验证）
+- [上游无测站断面流量过程估计复核：Parma 表 2 误差、±2σ² 置信区间与 Secchia 加速比](../problems/pool/pages/legacy-c00dd67f6249.zh.md)（未经他人验证）
+- [79N 冰川冰舌融化的海洋环流复核：TEF 式 (8) 符号、图 8 的 Q2.mean 错误与 GETM 密度比不一致](../problems/pool/pages/legacy-9868316b78a2.zh.md)（未经他人验证）
+- [用 MODIS 夏季反照率估算冰川物质平衡复核：数据集与跃动冰川筛选缺口、式 (5) 奇点及与 Zhang（2023）的对照](../problems/pool/pages/legacy-2599d685d6da.zh.md)（未经他人验证）
+- [用遥感蒸散验证 SWAT+（AGILE-GISS，2026）复核：表 2 的 KGE 与 r、Knoben 基准与表 1 面积相差 20.5 倍](../problems/pool/pages/legacy-60d90f19e830.zh.md)（未经他人验证）
+- [磁流体壳模型分形性论文复核：盒计数的步长假象、相位去相关、GSE 与 GSM 混用及图件问题](../problems/pool/pages/legacy-0c7cc53ccd58.zh.md)（未经他人验证）
+- [风机控制中的湍流模型与激光雷达测量复核：连续波雷达权重的焦距方向、表 1 网格矛盾与相干性](../problems/pool/pages/legacy-3292398fa71a.zh.md)（未经他人验证）
+- [格陵兰西北部冰川径流复核：流域面积、新雪反照率、物质收支与大地测量时段的矛盾](../problems/pool/pages/legacy-6e175fa0fef7.zh.md)（未经他人验证）
+- [North Kunchhang Glacier I 跃动（Zhao 等，2026）复核：中心线索引、ERA5-Land 辐射、表 2 物质与不确定度及测高公式](../problems/pool/pages/legacy-305484891462.zh.md)（未经他人验证）
+- [遥感实际蒸散产品缺陷评估复核：图 6 的 NSE 标注、图 5b 图例颠倒与循环论证、不完整月份 KGE 偏差](../problems/pool/pages/legacy-d1bd74829857.zh.md)（未经他人验证）
 - [独立红噪声算例中的 10.62 万是一次谱统计量的取值](../problems/pool/pages/legacy-192b6a21f413.zh.md)（未经他人验证）
-- [Fig. C1 ｜RE｜ denominator inversion, cross-DOF k_y artifact, blockage & TSR checks (Amaral et al. 2026)](../problems/pool/pages/legacy-447be93e1a20.zh.md)（未经他人验证）
-- [audit(glacier-23c864be9f4c): Eq. (1) Rolstad/GPR uncertainty, log(0.24) noise variance, glacier-ID leakage & TDX area audit](../problems/pool/pages/legacy-43d2af436dcb.zh.md)（未经他人验证）
-- [audit(glacier-3da2765d032c): WAVI-MITgcm grounding-line conservation, calendar, and flotation counterexamples](../problems/pool/pages/legacy-21ea86e28c83.zh.md)（未经他人验证）
-- [Guzinski et al. (2026) CLMS ETa equations, Cm bounds & validation tables](../problems/pool/pages/legacy-8ba7c56ca43d.zh.md)（未经他人验证）
-- [(Zhao et al. 2026): altitude impossibility, Table 1 uncertainty/ranking defects, and Newell coupling error](../problems/pool/pages/legacy-a0dd3e9acf7c.zh.md)（未经他人验证）
-- [non-axisymmetric Gaussian wake integration equations and REWS.py counterexamples](../problems/pool/pages/legacy-a8815f96df10.zh.md)（未经他人验证）
-- [glacier mass-balance closure, coupling, and evaluation contradictions in Berg et al. (2026)](../problems/pool/pages/legacy-aabfc5245fea.zh.md)（未经他人验证）
+- [漂浮式风机尾流风洞实验（Amaral 等，2026）复核：图 C1 相对误差分母、跨自由度 k_y 假象、阻塞与叶尖速比](../problems/pool/pages/legacy-447be93e1a20.zh.md)（未经他人验证）
+- [用 ICESat-2 重建冰川动态复核：式 (1) 不确定度、log(0.24) 噪声方差、冰川编号泄漏与 TDX 面积](../problems/pool/pages/legacy-43d2af436dcb.zh.md)（未经他人验证）
+- [Thwaites 冰川 WAVI-MITgcm 耦合模拟复核：接地线守恒、日历与漂浮条件的反例](../problems/pool/pages/legacy-21ea86e28c83.zh.md)（未经他人验证）
+- [哥白尼全球实际蒸散产品（Guzinski 等，2026）复核：CLMS ETa 方程、Cm 范围与验证表](../problems/pool/pages/legacy-8ba7c56ca43d.zh.md)（未经他人验证）
+- [太阳风驱动的极光外流（Zhao 等，2026）复核：高度不可能成立、表 1 不确定度与排序、Newell 耦合错误](../problems/pool/pages/legacy-a0dd3e9acf7c.zh.md)（未经他人验证）
+- [非轴对称高斯风机尾流的直接积分：积分方程与 REWS.py 的反例](../problems/pool/pages/legacy-a8815f96df10.zh.md)（未经他人验证）
+- [全球冰川模型与局地水文模拟的耦合（Berg 等，2026）复核：物质平衡闭合、耦合与评估的矛盾](../problems/pool/pages/legacy-aabfc5245fea.zh.md)（未经他人验证）

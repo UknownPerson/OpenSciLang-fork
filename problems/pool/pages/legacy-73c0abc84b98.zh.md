@@ -37,6 +37,17 @@
 
 - [original.json](../files/legacy-73c0abc84b98/original.json)，48 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 原任务相同 · bifurcation-01baa3d6b138
+  - [每周期左右各碰撞一次且 ρ 为正时，按转录碰撞律，仅当边界等势，右侧碰撞损失的两倍才等于一阶总碰撞损失](legacy-4423be796255.zh.md)
+- 主文献相同 · https://doi.org/10.1088/1742-6596/3370/1/012009
+  - [每周期左右各碰撞一次且 ρ 为正时，按转录碰撞律，仅当边界等势，右侧碰撞损失的两倍才等于一阶总碰撞损失](legacy-4423be796255.zh.md)
+- 历史后续研究 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-73c0abc84b98/original.json)
+  - [每周期左右各碰撞一次且 ρ 为正时，按转录碰撞律，仅当边界等势，右侧碰撞损失的两倍才等于一阶总碰撞损失](legacy-4423be796255.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

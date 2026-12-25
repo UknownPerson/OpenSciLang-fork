@@ -14,14 +14,14 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 ## Source edits (47)
 
 - [An exact two-node counterexample shows that locally convex S3 updates can change heat-capacity-weighted energy in an insulated chain without sources. A shared-flux calculation serves as a control.](../problems/pool/pages/legacy-088c445a756d.md) · 1 lines edited
-- [核对催化数据的编码与模型解释](../problems/pool/pages/legacy-0a4699aa4cab.md) · 5 lines edited
-- [高红移发散与描述长度的单位依赖](../problems/pool/pages/legacy-0cc8f1ae4f1a.md) · 6 lines edited
+- [Checking the encoding of catalysis data and the interpretation of the model](../problems/pool/pages/legacy-0a4699aa4cab.md) · 5 lines edited
+- [High-redshift divergence and the unit dependence of description length](../problems/pool/pages/legacy-0cc8f1ae4f1a.md) · 6 lines edited
 - [Increasing disk coverage from 45% to 60% changes mean drag by +2/5 N at the lower dome aspect ratio. Averaging both ratios equally gives −23/60 N.](../problems/pool/pages/legacy-145fd3efeb5e.md) · 6 lines edited
 - [With fixed windows and definitions, uniform amplitude scaling preserves both earthquake duration measures. Reordering samples can change both, leaving the actual spectral adjustment procedure undetermined.](../problems/pool/pages/legacy-1678f8c240b7.md) · 1 lines edited
 - [Under the lemma’s positive derivative convention, two of six plotted solutions coincide up to sign. The other four give nonzero residuals even away from singularities.](../problems/pool/pages/legacy-1941897bb0a7.md) · 10 lines edited
-- [晕模型的尾部投影、量纲与定义域](../problems/pool/pages/legacy-196e8ba376a9.md) · 6 lines edited
+- [Tail projection, dimensions and domain of halo models](../problems/pool/pages/legacy-196e8ba376a9.md) · 6 lines edited
 - [For a rotating quantum-corrected BTZ black hole, recomputing the stress tensor from the metric swaps the off-diagonal indices printed in equation (3.3). The difference vanishes for zero rotation.](../problems/pool/pages/legacy-21c664200896.md) · 6 lines edited
-- [盘质量模型的周期性、负值与数据划分](../problems/pool/pages/legacy-27edd2d2ba7e.md) · 10 lines edited
+- [Periodicity, negative values and data splits in a disk mass model](../problems/pool/pages/legacy-27edd2d2ba7e.md) · 10 lines edited
 - [Three smooth channel flows have positive velocity at an interior point where its Laplacian vanishes. These counterexamples address the local singularity test and leave general three-dimensional regularity open.](../problems/pool/pages/legacy-2c5d9c28a528.md) · 10 lines edited
 - [A synthetic friction oscillator distinguishes the averaged amplitude envelope from displacement at the first stop during leftward sliding.](../problems/pool/pages/legacy-2d3bcc4930e8.md) · 1 lines edited
 - [Fixing the printed weights and zero-temperature values in a two-gap model gives a lower bound near 3.113 for γλ, above the reported critical value near 1.8.](../problems/pool/pages/legacy-2d9fbccdeb54.md) · 9 lines edited
@@ -36,26 +36,26 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [The contributor’s reading of equation (15) reverses time within each segment. In a deeper left well at n = 2, it changes the calculated threshold from about 2,256 to 558.](../problems/pool/pages/legacy-73c0abc84b98.md) · 5 lines edited
 - [A Hall-type tensor with a nonzero skew part has positive dissipation and determinant 65. This example shows that invertibility alone cannot establish symmetry.](../problems/pool/pages/legacy-7c50ecf24786.md) · 8 lines edited
 - [On an exact radial diffusion solution with zero spatial truncation error, both published schemes show first-order time convergence. A midpoint Crank–Nicolson control reaches second order.](../problems/pool/pages/legacy-7daae22bd7c0.md) · 6 lines edited
-- [晕模型中的分界曲线、对数底与一一对应](../problems/pool/pages/legacy-8c9f9decab29.md) · 6 lines edited
+- [Boundary curves, logarithm base and one-to-one correspondence in halo models](../problems/pool/pages/legacy-8c9f9decab29.md) · 6 lines edited
 - [Figure 9 gives TSS 0.980434. With 300,000 cases, truncating accuracy and TSS to 99.02% and 0.97 permits at most 146,999 minority cases. The figure shows 149,773.](../problems/pool/pages/legacy-9e2e0258ddaf.md) · 8 lines edited
-- [复核光催化实验中的设计规则](../problems/pool/pages/legacy-a33aa2415bb0.md) · 10 lines edited
+- [Checking design rules in photocatalysis experiments](../problems/pool/pages/legacy-a33aa2415bb0.md) · 10 lines edited
 - [On the unit-circle limit cycle, kernel G₃ is spatially uniform. Matching common-noise power makes its reduced phase prediction identical to G₁, isolating the effect of attenuation.](../problems/pool/pages/legacy-a7e934c2609f.md) · 6 lines edited
-- [开普勒 1619 年原始表格与质心修正](../problems/pool/pages/legacy-b1836bb0a992.md) · 4 lines edited
+- [Kepler's original table of 1619 and the centre-of-mass correction](../problems/pool/pages/legacy-b1836bb0a992.md) · 4 lines edited
 - [Taking equation (5) literally gives a different power of time than equation (10). Even using (10), equation (36) leaves a PDE residual of +8.140855 at one smooth point.](../problems/pool/pages/legacy-b26125aed053.md) · 9 lines edited
-- [核对星系加速度模型与表 B1 斜率](../problems/pool/pages/legacy-b5a4c949b387.md) · 9 lines edited
+- [Checking galaxy acceleration models and the slopes in Table B1](../problems/pool/pages/legacy-b5a4c949b387.md) · 9 lines edited
 - [For a west wall, a direct sunlight test agrees with positive shadow length at ground level under matching geometry. Raising the observation point breaks that equivalence.](../problems/pool/pages/legacy-b5d7f18ea6b2.md) · 6 lines edited
 - [Direct substitution for blade torsion gives 131.15 MPa. Reconstructing principal stresses gives 105.83 MPa if both inputs share one strain rosette reading. Raw channels are unavailable.](../problems/pool/pages/legacy-b8df453e94f8.md) · 5 lines edited
 - [With positive constant background acceleration a, equation (24) gives a rotation speed growing as √(ar) at large radius. This rules out a flat outer curve under that additive model.](../problems/pool/pages/legacy-c6be26e1807d.md) · 7 lines edited
-- [牛顿冷却定律原始测量的复核](../problems/pool/pages/legacy-cb82eb448265.md) · 5 lines edited
+- [Checking the original measurements behind Newton's law of cooling](../problems/pool/pages/legacy-cb82eb448265.md) · 5 lines edited
 - [At 100 mW/cm², neither printed current density yields 30.98% efficiency with the reported voltage and fill factor, even allowing for rounding. The comparison paper passes both checks.](../problems/pool/pages/legacy-cb9962fcd82e.md) · 10 lines edited
 - [Using printed values for steady scatter and three-second Allan deviation gives ethanol detection limits of 0.69 and 0.07 percentage points by volume. The paper lists 0.68 and 0.08.](../problems/pool/pages/legacy-cd53afb87836.md) · 5 lines edited
 - [For a free elastic plate 4 mm thick, Table 1 gives a first shear-horizontal cutoff near 187.989 kHz. The sign of the squared wavenumber distinguishes propagation from evanescence.](../problems/pool/pages/legacy-d41a0ab43953.md) · 5 lines edited
 - [Two wind speeds give the same drag coefficient, 0.70. Three synthetic curves through both points yield three different local damping terms when the full force is linearized.](../problems/pool/pages/legacy-d5bb728c6883.md) · 1 lines edited
 - [Substitution into Eq. (14) yields a factor of two on mean g missing from Eq. (15). In a synthetic forward-flow case, this changes 4/25 to 1/4 while preserving quadratic scaling.](../problems/pool/pages/legacy-d76ec0ac0cc9.md) · 9 lines edited
-- [暗能量声速与表 3 数值核对](../problems/pool/pages/legacy-dd3b6e4ec39f.md) · 7 lines edited
+- [Checking the dark energy sound speed and the values in Table 3](../problems/pool/pages/legacy-dd3b6e4ec39f.md) · 7 lines edited
 - [With unit grid spacing, the printed nine-point Laplacian returns 96 for a quadratic field whose exact Laplacian is 16. Missing normalization explains the sixfold discrepancy. Implementation remains unknown.](../problems/pool/pages/legacy-ddff65d831ad.md) · 7 lines edited
 - [For the parabolic basin parameters, V/π stays at 3,125,000 m³ across phases. The check compares periods derived from nominal parameters and from the rounded frequency.](../problems/pool/pages/legacy-ec4a5875d4ac.md) · 6 lines edited
-- [睡眠电流与磁共振相位假说中的混杂因素](../problems/pool/pages/legacy-ed4f799e1370.md) · 6 lines edited
+- [Confounding factors in a hypothesis on sleep currents and magnetic resonance phase](../problems/pool/pages/legacy-ed4f799e1370.md) · 6 lines edited
 - [In a synthetic spectrum with evenly spaced valleys, removing the nitrogen frame turns a +1,220 pm shift into an apparent −480 pm shift under nearest-valley tracking.](../problems/pool/pages/legacy-ef16115206c0.md) · 1 lines edited
 - [For nonzero ε, symbolic substitution makes the printed soliton satisfy the equation precisely when k₁ + k₂ = 3. The stated parameter line meets this condition only at (3, 0).](../problems/pool/pages/legacy-ef4de45b09a4.md) · 6 lines edited
 - [Even allowing for rounding, Table 3’s count statistic Z = 1.90 gives a two-sided normal p-value above 0.0567. The reported 0.048 would change the decision at 5%.](../problems/pool/pages/legacy-fe9211986637.md) · 11 lines edited
@@ -70,48 +70,48 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 
 ## Authored records
 
-- [欧姆第 24 节讨论的稳态回路范围](../problems/pool/pages/legacy-1eb6c4e0628e.md) (not verified by others)
-- [从有向位移重建平行四边形](../problems/pool/pages/legacy-4cf93f335fa9.md) (not verified by others)
-- [八位加法回绕导致电压降丢失](../problems/pool/pages/legacy-6af9a1304bda.md) (not verified by others)
-- [两个同为 3c/5 的速度在不同惯性系中如何合成](../problems/pool/pages/legacy-ef80c2367068.md) (not verified by others)
-- [电压降计算中另外四组边界输入](../problems/pool/pages/legacy-65bb571b30a1.md) (not verified by others)
-- [稳态直流支路中电阻相加的适用范围](../problems/pool/pages/legacy-f76d64e22988.md) (not verified by others)
-- [爱因斯坦第 5 节的十个速度合成算例](../problems/pool/pages/legacy-b375f2f67f3f.md) (not verified by others)
-- [由德文版页图复核欧姆公式及符号](../problems/pool/pages/legacy-0565884b247e.md) (not verified by others)
-- [复核牛顿推论一的几何构造](../problems/pool/pages/legacy-b84be24a69df.md) (not verified by others)
-- [串联电阻函数的输入输出位宽与约束](../problems/pool/pages/legacy-d74638244016.md) (not verified by others)
-- [欧姆德文版的单段关系](../problems/pool/pages/legacy-fda95f8a38c8.md) (not verified by others)
-- [欧姆第 20 节的分压式与现代模型](../problems/pool/pages/legacy-39a561253512.md) (not verified by others)
-- [欧姆英译本第 416 页的单段关系](../problems/pool/pages/legacy-7ede1a428765.md) (not verified by others)
-- [串联规则的单一路径前提](../problems/pool/pages/legacy-9e1247d50017.md) (not verified by others)
-- [欧姆原文中的局部规律与符号方向](../problems/pool/pages/legacy-a643f79eb26a.md) (not verified by others)
-- [核对欧姆原式的德文与英文页码](../problems/pool/pages/legacy-d1500b2a7e39.md) (not verified by others)
-- [何时允许零欧姆元件进入串联规则](../problems/pool/pages/legacy-fdf70b6d7759.md) (not verified by others)
-- [电压驱动的两种电路模型如何接入串联计算](../problems/pool/pages/legacy-30c240d976fb.md) (not verified by others)
-- [串联计算的静态检查与未完成的构建](../problems/pool/pages/legacy-4ebd57b9ede2.md) (not verified by others)
-- [串联电阻与电压降的组合顺序](../problems/pool/pages/legacy-59d7efa1248c.md) (not verified by others)
-- [从上游源码核对串联模型的证明条件](../problems/pool/pages/legacy-7069c9e29926.md) (not verified by others)
-- [电压降乘法在十六位整数中首次回绕的输入](../problems/pool/pages/legacy-0451dc201f71.md) (not verified by others)
-- [自热条件下恒定电阻假设的限制](../problems/pool/pages/legacy-a50e6de5a43f.md) (not verified by others)
-- [电压模型的两类物理前提失效](../problems/pool/pages/legacy-bf91c0143051.md) (not verified by others)
-- [牛顿力的平行四边形原文与译文比较](../problems/pool/pages/legacy-7371c281723c.md) (not verified by others)
-- [Motte 英译本推论一的页码与证明前提](../problems/pool/pages/legacy-7a764e1d68cc.md) (not verified by others)
-- [复查电路基线库的构建与验证记录](../problems/pool/pages/legacy-87bdd825fbf0.md) (not verified by others)
-- [基线电路库中契约的覆盖范围](../problems/pool/pages/legacy-94cd85bb17d0.md) (not verified by others)
-- [扩展共线速度合成的数值检验](../problems/pool/pages/legacy-277711e6b5e0.md) (not verified by others)
-- [用乘法表示共线速度合成](../problems/pool/pages/legacy-53fa449cd8ce.md) (not verified by others)
-- [胡克 1678 年原文的比例关系](../problems/pool/pages/legacy-4d95a82bd302.md) (not verified by others)
-- [两根线性弹簧静态串联时柔度相加](../problems/pool/pages/legacy-661a1daccca2.md) (not verified by others)
-- [两正电阻并联的节点条件](../problems/pool/pages/legacy-03fb08fc368b.md) (not verified by others)
-- [基尔霍夫 1845 年原文中的电路定律](../problems/pool/pages/legacy-af77ff534802.md) (not verified by others)
-- [伽利略奇数律成立所需的三个前提](../problems/pool/pages/legacy-18313c622f38.md) (not verified by others)
-- [复算波义耳 1662 年压缩表的 25 行乘积](../problems/pool/pages/legacy-b3a7665a5b4c.md) (not verified by others)
-- [用半弦重读笛卡尔的折射定律](../problems/pool/pages/legacy-84e9de13c0df.md) (not verified by others)
-- [库仑 1785 年三组扭秤读数的复算](../problems/pool/pages/legacy-aa901273198d.md) (not verified by others)
-- [三点等间隔样本能否区分不同冷却模型](../problems/pool/pages/legacy-200c5c91c2ac.md) (not verified by others)
-- [开普勒第三定律中中心天体与伴星质量的条件](../problems/pool/pages/legacy-311a2b51e9e1.md) (not verified by others)
-- [三条自然数等式的约束范围](../problems/pool/pages/legacy-f61afbac5e96.md) (not verified by others)
-- [从串联电阻计算电压降时的位宽约束](../problems/pool/pages/legacy-18978483edf1.md) (not verified by others)
+- [Scope of the steady-state circuits discussed in Section 24 of Ohm's work](../problems/pool/pages/legacy-1eb6c4e0628e.md) (not verified by others)
+- [Reconstructing a parallelogram from directed displacements](../problems/pool/pages/legacy-4cf93f335fa9.md) (not verified by others)
+- [Loss of voltage drop caused by wraparound in 8-bit addition](../problems/pool/pages/legacy-6af9a1304bda.md) (not verified by others)
+- [How do two velocities of 3c/5 combine in different inertial frames?](../problems/pool/pages/legacy-ef80c2367068.md) (not verified by others)
+- [Four further sets of boundary inputs for the voltage drop calculation](../problems/pool/pages/legacy-65bb571b30a1.md) (not verified by others)
+- [Scope of applicability of adding resistances in a steady-state DC branch](../problems/pool/pages/legacy-f76d64e22988.md) (not verified by others)
+- [Ten worked examples of velocity addition for Einstein's Section 5](../problems/pool/pages/legacy-b375f2f67f3f.md) (not verified by others)
+- [Checking Ohm's formula and symbols against page images of the German edition](../problems/pool/pages/legacy-0565884b247e.md) (not verified by others)
+- [Checking the geometric construction in Newton's Corollary I](../problems/pool/pages/legacy-b84be24a69df.md) (not verified by others)
+- [Input and output bit widths and constraints of the series resistance function](../problems/pool/pages/legacy-d74638244016.md) (not verified by others)
+- [The single-segment relation in the German edition of Ohm](../problems/pool/pages/legacy-fda95f8a38c8.md) (not verified by others)
+- [The voltage division formula in Section 20 of Ohm's work and the modern model](../problems/pool/pages/legacy-39a561253512.md) (not verified by others)
+- [The single-segment relation on page 416 of the English translation of Ohm](../problems/pool/pages/legacy-7ede1a428765.md) (not verified by others)
+- [The single-path premise of the series rule](../problems/pool/pages/legacy-9e1247d50017.md) (not verified by others)
+- [Local law and sign direction in Ohm's original text](../problems/pool/pages/legacy-a643f79eb26a.md) (not verified by others)
+- [Checking German and English page numbers for Ohm's original formula](../problems/pool/pages/legacy-d1500b2a7e39.md) (not verified by others)
+- [When may zero-ohm elements enter the series rule?](../problems/pool/pages/legacy-fdf70b6d7759.md) (not verified by others)
+- [Connecting two voltage-driven circuit models to a series calculation](../problems/pool/pages/legacy-30c240d976fb.md) (not verified by others)
+- [Static checks of a series calculation and an incomplete build](../problems/pool/pages/legacy-4ebd57b9ede2.md) (not verified by others)
+- [Order of composition of series resistance and voltage drop](../problems/pool/pages/legacy-59d7efa1248c.md) (not verified by others)
+- [Checking the proof conditions of the series model against upstream source code](../problems/pool/pages/legacy-7069c9e29926.md) (not verified by others)
+- [Inputs at which the voltage drop product first wraps around in 16-bit integers](../problems/pool/pages/legacy-0451dc201f71.md) (not verified by others)
+- [Limits of the constant-resistance assumption under self-heating](../problems/pool/pages/legacy-a50e6de5a43f.md) (not verified by others)
+- [Failure of two kinds of physical premise in the voltage model](../problems/pool/pages/legacy-bf91c0143051.md) (not verified by others)
+- [Comparison of the original text and translation of Newton's parallelogram of forces](../problems/pool/pages/legacy-7371c281723c.md) (not verified by others)
+- [Page number and proof premises of Corollary I in Motte's English translation](../problems/pool/pages/legacy-7a764e1d68cc.md) (not verified by others)
+- [Reviewing the build and verification records of a circuit baseline library](../problems/pool/pages/legacy-87bdd825fbf0.md) (not verified by others)
+- [Coverage of contracts in the baseline circuit library](../problems/pool/pages/legacy-94cd85bb17d0.md) (not verified by others)
+- [Numerical tests of extended collinear velocity addition](../problems/pool/pages/legacy-277711e6b5e0.md) (not verified by others)
+- [Collinear velocity addition expressed as multiplication](../problems/pool/pages/legacy-53fa449cd8ce.md) (not verified by others)
+- [The proportional relation in Hooke's original text of 1678](../problems/pool/pages/legacy-4d95a82bd302.md) (not verified by others)
+- [Compliances add for two linear springs in static series connection](../problems/pool/pages/legacy-661a1daccca2.md) (not verified by others)
+- [Node conditions for two positive resistances in parallel](../problems/pool/pages/legacy-03fb08fc368b.md) (not verified by others)
+- [Circuit laws in Kirchhoff's original text of 1845](../problems/pool/pages/legacy-af77ff534802.md) (not verified by others)
+- [Three premises required for Galileo's odd-number rule](../problems/pool/pages/legacy-18313c622f38.md) (not verified by others)
+- [Recalculating the 25 products in Boyle's compression table of 1662](../problems/pool/pages/legacy-b3a7665a5b4c.md) (not verified by others)
+- [Rereading Descartes' law of refraction in terms of half-chords](../problems/pool/pages/legacy-84e9de13c0df.md) (not verified by others)
+- [Recalculating Coulomb's three torsion balance readings of 1785](../problems/pool/pages/legacy-aa901273198d.md) (not verified by others)
+- [Can three equally spaced samples distinguish between cooling models?](../problems/pool/pages/legacy-200c5c91c2ac.md) (not verified by others)
+- [Conditions on the central body and companion mass in Kepler's third law](../problems/pool/pages/legacy-311a2b51e9e1.md) (not verified by others)
+- [Scope of constraint of three equations over natural numbers](../problems/pool/pages/legacy-f61afbac5e96.md) (not verified by others)
+- [Bit-width constraints when calculating voltage drop from series resistance](../problems/pool/pages/legacy-18978483edf1.md) (not verified by others)
 - [Replacing the tabulated stellar radius with the value from equation (9) changes the central transit duration from 2.649 to 6.743 hours. One example cannot identify the simulator’s actual inputs.](../problems/pool/pages/legacy-99e16f9ce75f.md) (not verified by others)
 - [For the chosen Gaussian initial condition, three numerical cases preserve the squared norm. Adding an imaginary potential or loss makes it decrease. General self-adjointness remains unproved.](../problems/pool/pages/legacy-450b1224d4ce.md) (not verified by others)
 - [A proposed crack energy model predicts nominal failure stress proportional to λ^(−1/2) under geometric scaling at fixed material threshold. The original Koiter formula remains unchecked.](../problems/pool/pages/legacy-fd01db3d8533.md) (not verified by others)
@@ -130,7 +130,7 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [In a free, lossless isotropic plate, scaling both bulk wave speeds and thickness together preserves the Lamb mode group speed ratio. This leaves the absolute scale undetermined.](../problems/pool/pages/legacy-f205647a7c32.md) (not verified by others)
 - [At h = 2 and K = 9/4, the fractional logistic map’s period-doubling equations yield 1/3 and 2/3. These algebraic candidates alone cannot establish stability or convergence.](../problems/pool/pages/legacy-6bd8b8ec7dec.md) (not verified by others)
 - [Alternating frequencies 100 and 137 eliminates four relations accepted on single-frequency samples. Two curl relations and two wave equations still pass the reconstructed detector’s threshold.](../problems/pool/pages/legacy-55ee959f5d24.md) (not verified by others)
-- [电路组合后的契约能否覆盖各项前提](../problems/pool/pages/legacy-b2df096e9c48.md) (not verified by others)
+- [Do contracts still cover all premises after circuits are composed?](../problems/pool/pages/legacy-b2df096e9c48.md) (not verified by others)
 - [For spherical wave impedance, the caption’s approximation agrees at r/λ = 1. Just above r/λ = 3, recalculated values can still exceed its stated strict bound.](../problems/pool/pages/legacy-2c70e51114c6.md) (not verified by others)
 - [Using the same signed wave speed in both equations leaves a nonzero residual for a traveling wave with nonzero amplitude and frequency. The impedance sign depends on the pressure convention.](../problems/pool/pages/legacy-50854689ef78.md) (not verified by others)
 - [Shifting one heat source from 0.8 to 0.74 reverses the sign of S1. Keeping nominal feedback gives a positive eigenvalue near 0.387, challenging extrapolation to displaced sources.](../problems/pool/pages/legacy-02908cb50b6c.md) (not verified by others)

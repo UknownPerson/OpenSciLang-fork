@@ -35,6 +35,29 @@
 
 - [original.json](../files/legacy-200c5c91c2ac/original.json)，15 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 原任务相同 · cooling-attack
+  - [冷却定律参数的可辨识性与量化误差](legacy-1b17f207c82d.zh.md)
+  - [牛顿冷却定律的 Rattle 表述](legacy-acffad3fd08d.zh.md)
+  - [牛顿冷却定律的反例：非牛顿冷却、半群与 Zeno 退化及 cooling_io 复核](legacy-c5d0575f6e36.zh.md)
+  - [牛顿冷却定律原始测量的复核](legacy-cb82eb448265.zh.md)
+- 主文献相同 · https://archive.org/details/philtrans07084697
+  - [冷却定律参数的可辨识性与量化误差](legacy-1b17f207c82d.zh.md)
+  - [牛顿冷却定律的 Rattle 表述](legacy-acffad3fd08d.zh.md)
+  - [牛顿冷却定律的反例：非牛顿冷却、半群与 Zeno 退化及 cooling_io 复核](legacy-c5d0575f6e36.zh.md)
+  - [牛顿冷却定律原始测量的复核](legacy-cb82eb448265.zh.md)
+- 历史后续研究 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-1b17f207c82d/original.json)
+  - [冷却定律参数的可辨识性与量化误差](legacy-1b17f207c82d.zh.md)
+- 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-acffad3fd08d/original.json)
+  - [牛顿冷却定律的 Rattle 表述](legacy-acffad3fd08d.zh.md)
+- 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-c5d0575f6e36/original.json)
+  - [牛顿冷却定律的反例：非牛顿冷却、半群与 Zeno 退化及 cooling_io 复核](legacy-c5d0575f6e36.zh.md)
+- 历史后续研究 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-cb82eb448265/original.json)
+  - [牛顿冷却定律原始测量的复核](legacy-cb82eb448265.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

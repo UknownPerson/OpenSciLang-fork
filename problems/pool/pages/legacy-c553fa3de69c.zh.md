@@ -33,6 +33,21 @@
 
 - [original.json](../files/legacy-c553fa3de69c/original.json)，15 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 原任务相同 · kirchhoff-source
+  - [基尔霍夫 1845 年原文中的电路定律](legacy-af77ff534802.zh.md)
+  - [从麦克斯韦方程到集总电路的适用范围](legacy-bdaf1ce6967d.zh.md)
+- 主文献相同 · https://zenodo.org/records/2422851
+  - [基尔霍夫 1845 年原文中的电路定律](legacy-af77ff534802.zh.md)
+  - [从麦克斯韦方程到集总电路的适用范围](legacy-bdaf1ce6967d.zh.md)
+- 历史后续研究 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-bdaf1ce6967d/original.json)
+  - [从麦克斯韦方程到集总电路的适用范围](legacy-bdaf1ce6967d.zh.md)
+- 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-c553fa3de69c/original.json)
+  - [基尔霍夫 1845 年原文中的电路定律](legacy-af77ff534802.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

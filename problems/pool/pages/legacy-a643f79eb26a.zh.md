@@ -35,6 +35,29 @@
 
 - [original.json](../files/legacy-a643f79eb26a/original.json)，15 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 原任务相同 · ohm-source
+  - [由德文版页图复核欧姆公式及符号](legacy-0565884b247e.zh.md)
+  - [欧姆第 24 节讨论的稳态回路范围](legacy-1eb6c4e0628e.zh.md)
+  - [欧姆 1827 年与 1841 年文本勘误、高斯定律对浮动电势的反驳与第 18 至 29 节复核](legacy-81d8e41be91a.zh.md)
+  - [核对欧姆原式的德文与英文页码](legacy-d1500b2a7e39.zh.md)
+- 主文献相同 · https://textgridrep.de/browse/4bpj1.0
+  - [由德文版页图复核欧姆公式及符号](legacy-0565884b247e.zh.md)
+  - [欧姆第 24 节讨论的稳态回路范围](legacy-1eb6c4e0628e.zh.md)
+  - [欧姆 1827 年与 1841 年文本勘误、高斯定律对浮动电势的反驳与第 18 至 29 节复核](legacy-81d8e41be91a.zh.md)
+  - [核对欧姆原式的德文与英文页码](legacy-d1500b2a7e39.zh.md)
+- 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-674c80b24a8c/original.json)
+  - [欧姆由 S=A/L 到 V=IR 的推导与内核电压契约：五种情形的反例](legacy-674c80b24a8c.zh.md)
+- 历史更正 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-81d8e41be91a/original.json)
+  - [欧姆 1827 年与 1841 年文本勘误、高斯定律对浮动电势的反驳与第 18 至 29 节复核](legacy-81d8e41be91a.zh.md)
+- 历史后续研究 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-a643f79eb26a/original.json)
+  - [欧姆第 24 节讨论的稳态回路范围](legacy-1eb6c4e0628e.zh.md)
+- 历史引用 指向 · [依据](https://github.com/Ephemeral6/OpenSciLang/pull/31)
+  - [核对欧姆原式的德文与英文页码](legacy-d1500b2a7e39.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

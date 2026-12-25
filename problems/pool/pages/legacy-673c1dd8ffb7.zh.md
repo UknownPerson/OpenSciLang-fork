@@ -37,6 +37,16 @@
 
 - [original.json](../files/legacy-673c1dd8ffb7/original.json)，39 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 主文献相同 · https://arxiv.org/abs/2611.35205
+  - [比较 PySR 的四个晕模型](legacy-82e5d9cab30d.zh.md)
+  - [超 Plummer 模型的总质量与截距](legacy-8aa4436c4dc5.zh.md)
+  - [晕模型中的分界曲线、对数底与一一对应](legacy-8c9f9decab29.zh.md)
+  - [多方模型的次维里状态与截断](legacy-aee8a4d00d5d.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

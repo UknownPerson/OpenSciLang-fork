@@ -33,6 +33,37 @@
 
 - [original.json](../files/legacy-1eb6c4e0628e/original.json)，2 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 原任务相同 · ohm-source
+  - [由德文版页图复核欧姆公式及符号](legacy-0565884b247e.zh.md)
+  - [欧姆 1827 年与 1841 年文本勘误、高斯定律对浮动电势的反驳与第 18 至 29 节复核](legacy-81d8e41be91a.zh.md)
+  - [欧姆原文中的局部规律与符号方向](legacy-a643f79eb26a.zh.md)
+  - [核对欧姆原式的德文与英文页码](legacy-d1500b2a7e39.zh.md)
+- 主文献相同 · https://textgridrep.de/browse/4bpj1.0
+  - [由德文版页图复核欧姆公式及符号](legacy-0565884b247e.zh.md)
+  - [欧姆 1827 年与 1841 年文本勘误、高斯定律对浮动电势的反驳与第 18 至 29 节复核](legacy-81d8e41be91a.zh.md)
+  - [欧姆原文中的局部规律与符号方向](legacy-a643f79eb26a.zh.md)
+  - [核对欧姆原式的德文与英文页码](legacy-d1500b2a7e39.zh.md)
+- 历史后续研究 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-0565884b247e/original.json)
+  - [由德文版页图复核欧姆公式及符号](legacy-0565884b247e.zh.md)
+- 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-674c80b24a8c/original.json)
+  - [欧姆由 S=A/L 到 V=IR 的推导与内核电压契约：五种情形的反例](legacy-674c80b24a8c.zh.md)
+- 历史复核 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-81d8e41be91a/original.json)
+  - [欧姆 1827 年与 1841 年文本勘误、高斯定律对浮动电势的反驳与第 18 至 29 节复核](legacy-81d8e41be91a.zh.md)
+- 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-9e1247d50017/original.json)
+  - [串联规则的单一路径前提](legacy-9e1247d50017.zh.md)
+- 历史后续研究 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-a643f79eb26a/original.json)
+  - [欧姆原文中的局部规律与符号方向](legacy-a643f79eb26a.zh.md)
+- 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-af77ff534802/original.json)
+  - [基尔霍夫 1845 年原文中的电路定律](legacy-af77ff534802.zh.md)
+- 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-bf91c0143051/original.json)
+  - [电压模型的两类物理前提失效](legacy-bf91c0143051.zh.md)
+- 历史复核 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-d1500b2a7e39/original.json)
+  - [核对欧姆原式的德文与英文页码](legacy-d1500b2a7e39.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

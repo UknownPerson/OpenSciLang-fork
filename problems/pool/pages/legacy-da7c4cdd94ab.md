@@ -39,6 +39,17 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - [original.json](../files/legacy-da7c4cdd94ab/original.json), 29 KB
 
+## Historical relationships
+
+[All historical relationships](history.md) · Historical links document provenance. A shared task or paper implies no citation. Only new verification records affect verification status.
+
+- Same original task · chaos-b6de400756ef
+  - [Rescaling coordinates throughout the coupled equations preserves physical coupling.](legacy-5fd87d498326.md)
+- Same primary source · https://doi.org/10.3390/e24121807
+  - [Rescaling coordinates throughout the coupled equations preserves physical coupling.](legacy-5fd87d498326.md)
+- Historical citation from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-5fd87d498326/original.json)
+  - [Rescaling coordinates throughout the coupled equations preserves physical coupling.](legacy-5fd87d498326.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

@@ -37,6 +37,15 @@
 
 - [original.json](../files/legacy-df9d5da1d40a/original.json)，40 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 原任务相同 · smeft-1
+  - [比较 SMEFT 的六个算符](legacy-45aab2132c31.zh.md)
+- 主文献相同 · https://arxiv.org/pdf/2608.04100v2#page=20
+  - [比较 SMEFT 的六个算符](legacy-45aab2132c31.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

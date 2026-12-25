@@ -56,9 +56,9 @@ The first official topic has not been chosen. [Suggestions](https://github.com/a
 
 Start with a number, a formula or a quotation in a paper. Does the public evidence support the claim? You can check just one point or build on another record by adding evidence, finding a counterexample or developing a reusable method. **Formal proof is optional.**
 
-**507 related records** including 8 in this topic and 499 from the verification pool.
+**508 related records** including 8 in this topic and 500 from the verification pool.
 
-[All records](problems/paper-check/pages/catalog/records.md) · [10,000 candidate papers](problems/paper-check/pages/catalog/index.md) · [Blind reading](problems/paper-check/READING.md) · [Scientific calculators](docs/science.md) · [Replay claims and test mutations](docs/replay.md)
+[All records](problems/paper-check/pages/catalog/records.md) · [Historical links](problems/pool/pages/history.md) · [10,000 candidate papers](problems/paper-check/pages/catalog/index.md) · [Blind reading](problems/paper-check/READING.md) · [Scientific calculators](docs/science.md) · [Replay claims and test mutations](docs/replay.md)
 
 ### [Undeciphered oracle bone characters](problems/oracle-bones/README.md)
 

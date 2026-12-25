@@ -59,6 +59,18 @@ The counts in Figure 9 give a true skill statistic (TSS) of 0.98 to two decimal 
 
 待证明的命题 · Determine whether the exact TSS of Figure 9 belongs to either display interval for 0.97.
 
+## 历史关系
+
+[查看全部历史关系](../../pool/pages/history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 主文献相同 · https://doi.org/10.3390/axioms12040348
+  - [把表列恒星半径换成式（9）的估值，中心凌星时长从 2.649 小时变为 6.743 小时](../../pool/pages/legacy-99e16f9ce75f.zh.md)
+  - [图 9 的 TSS 为 0.980434](../../pool/pages/legacy-9e2e0258ddaf.zh.md)
+- 历史后续研究 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-9e2e0258ddaf/original.json)
+  - [图 9 的 TSS 为 0.980434](../../pool/pages/legacy-9e2e0258ddaf.zh.md)
+- 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/paper-check/files/transit-figure-9/original.md)
+  - [图 9 的 TSS 为 0.980434](../../pool/pages/legacy-9e2e0258ddaf.zh.md)
+
 ## 验证记录
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |

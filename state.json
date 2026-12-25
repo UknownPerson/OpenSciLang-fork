@@ -3,7 +3,9 @@
   "id": "legacy-1eb6c4e0628e",
   "problem": "pool",
   "title": "欧姆第 24 节讨论的稳态回路范围",
-  "titles": {},
+  "titles": {
+   "en": "Scope of the steady-state circuits discussed in Section 24 of Ohm's work"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -24,7 +26,9 @@
   "id": "legacy-4cf93f335fa9",
   "problem": "pool",
   "title": "从有向位移重建平行四边形",
-  "titles": {},
+  "titles": {
+   "en": "Reconstructing a parallelogram from directed displacements"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -45,7 +49,9 @@
   "id": "legacy-6af9a1304bda",
   "problem": "pool",
   "title": "八位加法回绕导致电压降丢失",
-  "titles": {},
+  "titles": {
+   "en": "Loss of voltage drop caused by wraparound in 8-bit addition"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -66,7 +72,9 @@
   "id": "legacy-ef80c2367068",
   "problem": "pool",
   "title": "两个同为 3c/5 的速度在不同惯性系中如何合成",
-  "titles": {},
+  "titles": {
+   "en": "How do two velocities of 3c/5 combine in different inertial frames?"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -87,7 +95,9 @@
   "id": "legacy-65bb571b30a1",
   "problem": "pool",
   "title": "电压降计算中另外四组边界输入",
-  "titles": {},
+  "titles": {
+   "en": "Four further sets of boundary inputs for the voltage drop calculation"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -108,7 +118,9 @@
   "id": "legacy-f76d64e22988",
   "problem": "pool",
   "title": "稳态直流支路中电阻相加的适用范围",
-  "titles": {},
+  "titles": {
+   "en": "Scope of applicability of adding resistances in a steady-state DC branch"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -129,7 +141,9 @@
   "id": "legacy-b375f2f67f3f",
   "problem": "pool",
   "title": "爱因斯坦第 5 节的十个速度合成算例",
-  "titles": {},
+  "titles": {
+   "en": "Ten worked examples of velocity addition for Einstein's Section 5"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -150,7 +164,9 @@
   "id": "legacy-0565884b247e",
   "problem": "pool",
   "title": "由德文版页图复核欧姆公式及符号",
-  "titles": {},
+  "titles": {
+   "en": "Checking Ohm's formula and symbols against page images of the German edition"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -171,7 +187,9 @@
   "id": "legacy-b84be24a69df",
   "problem": "pool",
   "title": "复核牛顿推论一的几何构造",
-  "titles": {},
+  "titles": {
+   "en": "Checking the geometric construction in Newton's Corollary I"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -192,7 +210,9 @@
   "id": "legacy-d74638244016",
   "problem": "pool",
   "title": "串联电阻函数的输入输出位宽与约束",
-  "titles": {},
+  "titles": {
+   "en": "Input and output bit widths and constraints of the series resistance function"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -213,7 +233,9 @@
   "id": "legacy-fda95f8a38c8",
   "problem": "pool",
   "title": "欧姆德文版的单段关系",
-  "titles": {},
+  "titles": {
+   "en": "The single-segment relation in the German edition of Ohm"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -234,7 +256,9 @@
   "id": "legacy-39a561253512",
   "problem": "pool",
   "title": "欧姆第 20 节的分压式与现代模型",
-  "titles": {},
+  "titles": {
+   "en": "The voltage division formula in Section 20 of Ohm's work and the modern model"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -255,7 +279,9 @@
   "id": "legacy-7ede1a428765",
   "problem": "pool",
   "title": "欧姆英译本第 416 页的单段关系",
-  "titles": {},
+  "titles": {
+   "en": "The single-segment relation on page 416 of the English translation of Ohm"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -276,7 +302,9 @@
   "id": "legacy-9e1247d50017",
   "problem": "pool",
   "title": "串联规则的单一路径前提",
-  "titles": {},
+  "titles": {
+   "en": "The single-path premise of the series rule"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -297,7 +325,9 @@
   "id": "legacy-a643f79eb26a",
   "problem": "pool",
   "title": "欧姆原文中的局部规律与符号方向",
-  "titles": {},
+  "titles": {
+   "en": "Local law and sign direction in Ohm's original text"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -318,7 +348,9 @@
   "id": "legacy-d1500b2a7e39",
   "problem": "pool",
   "title": "核对欧姆原式的德文与英文页码",
-  "titles": {},
+  "titles": {
+   "en": "Checking German and English page numbers for Ohm's original formula"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -339,7 +371,9 @@
   "id": "legacy-fdf70b6d7759",
   "problem": "pool",
   "title": "何时允许零欧姆元件进入串联规则",
-  "titles": {},
+  "titles": {
+   "en": "When may zero-ohm elements enter the series rule?"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -360,7 +394,9 @@
   "id": "legacy-30c240d976fb",
   "problem": "pool",
   "title": "电压驱动的两种电路模型如何接入串联计算",
-  "titles": {},
+  "titles": {
+   "en": "Connecting two voltage-driven circuit models to a series calculation"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -381,7 +417,9 @@
   "id": "legacy-4ebd57b9ede2",
   "problem": "pool",
   "title": "串联计算的静态检查与未完成的构建",
-  "titles": {},
+  "titles": {
+   "en": "Static checks of a series calculation and an incomplete build"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -402,7 +440,9 @@
   "id": "legacy-59d7efa1248c",
   "problem": "pool",
   "title": "串联电阻与电压降的组合顺序",
-  "titles": {},
+  "titles": {
+   "en": "Order of composition of series resistance and voltage drop"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -423,7 +463,9 @@
   "id": "legacy-7069c9e29926",
   "problem": "pool",
   "title": "从上游源码核对串联模型的证明条件",
-  "titles": {},
+  "titles": {
+   "en": "Checking the proof conditions of the series model against upstream source code"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -444,7 +486,9 @@
   "id": "legacy-0451dc201f71",
   "problem": "pool",
   "title": "电压降乘法在十六位整数中首次回绕的输入",
-  "titles": {},
+  "titles": {
+   "en": "Inputs at which the voltage drop product first wraps around in 16-bit integers"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -465,7 +509,9 @@
   "id": "legacy-a50e6de5a43f",
   "problem": "pool",
   "title": "自热条件下恒定电阻假设的限制",
-  "titles": {},
+  "titles": {
+   "en": "Limits of the constant-resistance assumption under self-heating"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -486,7 +532,9 @@
   "id": "legacy-bf91c0143051",
   "problem": "pool",
   "title": "电压模型的两类物理前提失效",
-  "titles": {},
+  "titles": {
+   "en": "Failure of two kinds of physical premise in the voltage model"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -507,7 +555,9 @@
   "id": "legacy-7371c281723c",
   "problem": "pool",
   "title": "牛顿力的平行四边形原文与译文比较",
-  "titles": {},
+  "titles": {
+   "en": "Comparison of the original text and translation of Newton's parallelogram of forces"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -528,7 +578,9 @@
   "id": "legacy-7a764e1d68cc",
   "problem": "pool",
   "title": "Motte 英译本推论一的页码与证明前提",
-  "titles": {},
+  "titles": {
+   "en": "Page number and proof premises of Corollary I in Motte's English translation"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -549,7 +601,9 @@
   "id": "legacy-87bdd825fbf0",
   "problem": "pool",
   "title": "复查电路基线库的构建与验证记录",
-  "titles": {},
+  "titles": {
+   "en": "Reviewing the build and verification records of a circuit baseline library"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -570,7 +624,9 @@
   "id": "legacy-94cd85bb17d0",
   "problem": "pool",
   "title": "基线电路库中契约的覆盖范围",
-  "titles": {},
+  "titles": {
+   "en": "Coverage of contracts in the baseline circuit library"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -591,7 +647,9 @@
   "id": "legacy-277711e6b5e0",
   "problem": "pool",
   "title": "扩展共线速度合成的数值检验",
-  "titles": {},
+  "titles": {
+   "en": "Numerical tests of extended collinear velocity addition"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -612,7 +670,9 @@
   "id": "legacy-53fa449cd8ce",
   "problem": "pool",
   "title": "用乘法表示共线速度合成",
-  "titles": {},
+  "titles": {
+   "en": "Collinear velocity addition expressed as multiplication"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -633,7 +693,9 @@
   "id": "legacy-4d95a82bd302",
   "problem": "pool",
   "title": "胡克 1678 年原文的比例关系",
-  "titles": {},
+  "titles": {
+   "en": "The proportional relation in Hooke's original text of 1678"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -654,7 +716,9 @@
   "id": "legacy-661a1daccca2",
   "problem": "pool",
   "title": "两根线性弹簧静态串联时柔度相加",
-  "titles": {},
+  "titles": {
+   "en": "Compliances add for two linear springs in static series connection"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -675,7 +739,9 @@
   "id": "legacy-03fb08fc368b",
   "problem": "pool",
   "title": "两正电阻并联的节点条件",
-  "titles": {},
+  "titles": {
+   "en": "Node conditions for two positive resistances in parallel"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -696,7 +762,9 @@
   "id": "legacy-af77ff534802",
   "problem": "pool",
   "title": "基尔霍夫 1845 年原文中的电路定律",
-  "titles": {},
+  "titles": {
+   "en": "Circuit laws in Kirchhoff's original text of 1845"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -717,7 +785,9 @@
   "id": "legacy-18313c622f38",
   "problem": "pool",
   "title": "伽利略奇数律成立所需的三个前提",
-  "titles": {},
+  "titles": {
+   "en": "Three premises required for Galileo's odd-number rule"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -738,7 +808,9 @@
   "id": "legacy-b3a7665a5b4c",
   "problem": "pool",
   "title": "复算波义耳 1662 年压缩表的 25 行乘积",
-  "titles": {},
+  "titles": {
+   "en": "Recalculating the 25 products in Boyle's compression table of 1662"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -759,7 +831,9 @@
   "id": "legacy-84e9de13c0df",
   "problem": "pool",
   "title": "用半弦重读笛卡尔的折射定律",
-  "titles": {},
+  "titles": {
+   "en": "Rereading Descartes' law of refraction in terms of half-chords"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -780,7 +854,9 @@
   "id": "legacy-aa901273198d",
   "problem": "pool",
   "title": "库仑 1785 年三组扭秤读数的复算",
-  "titles": {},
+  "titles": {
+   "en": "Recalculating Coulomb's three torsion balance readings of 1785"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -801,7 +877,9 @@
   "id": "legacy-200c5c91c2ac",
   "problem": "pool",
   "title": "三点等间隔样本能否区分不同冷却模型",
-  "titles": {},
+  "titles": {
+   "en": "Can three equally spaced samples distinguish between cooling models?"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -822,7 +900,9 @@
   "id": "legacy-311a2b51e9e1",
   "problem": "pool",
   "title": "开普勒第三定律中中心天体与伴星质量的条件",
-  "titles": {},
+  "titles": {
+   "en": "Conditions on the central body and companion mass in Kepler's third law"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -843,7 +923,9 @@
   "id": "legacy-f61afbac5e96",
   "problem": "pool",
   "title": "三条自然数等式的约束范围",
-  "titles": {},
+  "titles": {
+   "en": "Scope of constraint of three equations over natural numbers"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -864,7 +946,9 @@
   "id": "legacy-18978483edf1",
   "problem": "pool",
   "title": "从串联电阻计算电压降时的位宽约束",
-  "titles": {},
+  "titles": {
+   "en": "Bit-width constraints when calculating voltage drop from series resistance"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -1263,7 +1347,9 @@
   "id": "legacy-b2df096e9c48",
   "problem": "pool",
   "title": "电路组合后的契约能否覆盖各项前提",
-  "titles": {},
+  "titles": {
+   "en": "Do contracts still cover all premises after circuits are composed?"
+  },
   "by": "Ephemeral6",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -4036,7 +4122,9 @@
   "id": "legacy-501600add533",
   "problem": "pool",
   "title": "相对论速度合成的 Rattle 表述",
-  "titles": {},
+  "titles": {
+   "en": "A Rattle formulation of relativistic velocity addition"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -4456,7 +4544,9 @@
   "id": "legacy-cb82eb448265",
   "problem": "pool",
   "title": "牛顿冷却定律原始测量的复核",
-  "titles": {},
+  "titles": {
+   "en": "Checking the original measurements behind Newton's law of cooling"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -4498,7 +4588,9 @@
   "id": "legacy-2d04a386d524",
   "problem": "pool",
   "title": "在另一台主机上复核电路模型的构建",
-  "titles": {},
+  "titles": {
+   "en": "Checking the build of a circuit model on another host"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -4582,7 +4674,9 @@
   "id": "legacy-dd3b6e4ec39f",
   "problem": "pool",
   "title": "暗能量声速与表 3 数值核对",
-  "titles": {},
+  "titles": {
+   "en": "Checking the dark energy sound speed and the values in Table 3"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -4624,7 +4718,9 @@
   "id": "legacy-de323f48b4aa",
   "problem": "pool",
   "title": "形式化断言何时因前提不成立而自动通过",
-  "titles": {},
+  "titles": {
+   "en": "When formal assertions pass automatically because their premises do not hold"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -4645,7 +4741,9 @@
   "id": "legacy-a33aa2415bb0",
   "problem": "pool",
   "title": "复核光催化实验中的设计规则",
-  "titles": {},
+  "titles": {
+   "en": "Checking design rules in photocatalysis experiments"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -4666,7 +4764,9 @@
   "id": "legacy-8ec4d7ef48ac",
   "problem": "pool",
   "title": "折射定律的 Rattle 表述",
-  "titles": {},
+  "titles": {
+   "en": "A Rattle formulation of the law of refraction"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -4687,7 +4787,9 @@
   "id": "legacy-b5a4c949b387",
   "problem": "pool",
   "title": "核对星系加速度模型与表 B1 斜率",
-  "titles": {},
+  "titles": {
+   "en": "Checking galaxy acceleration models and the slopes in Table B1"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -4729,7 +4831,9 @@
   "id": "legacy-f8f73423ead5",
   "problem": "pool",
   "title": "并联电阻公式的 Rattle 表述",
-  "titles": {},
+  "titles": {
+   "en": "A Rattle formulation of the parallel resistance formula"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -4750,7 +4854,9 @@
   "id": "legacy-0a4699aa4cab",
   "problem": "pool",
   "title": "核对催化数据的编码与模型解释",
-  "titles": {},
+  "titles": {
+   "en": "Checking the encoding of catalysis data and the interpretation of the model"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -4792,7 +4898,9 @@
   "id": "legacy-ed4f799e1370",
   "problem": "pool",
   "title": "睡眠电流与磁共振相位假说中的混杂因素",
-  "titles": {},
+  "titles": {
+   "en": "Confounding factors in a hypothesis on sleep currents and magnetic resonance phase"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -4813,7 +4921,9 @@
   "id": "legacy-9e21a34b312b",
   "problem": "pool",
   "title": "伽利略运动学关系的 Rattle 表述",
-  "titles": {},
+  "titles": {
+   "en": "A Rattle formulation of Galileo's kinematic relations"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -4834,7 +4944,9 @@
   "id": "legacy-5a16ffda5e73",
   "problem": "pool",
   "title": "用 Rattle 表述波义耳等温气体定律",
-  "titles": {},
+  "titles": {
+   "en": "A Rattle formulation of Boyle's law for isothermal gases"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -4918,7 +5030,9 @@
   "id": "legacy-fe8e5f3f3f5b",
   "problem": "pool",
   "title": "牛顿推论一的 Rattle 表述",
-  "titles": {},
+  "titles": {
+   "en": "A Rattle formulation of Newton's Corollary I"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -4981,7 +5095,9 @@
   "id": "legacy-2fa7afddf5d1",
   "problem": "pool",
   "title": "开普勒第三定律的 Rattle 表述",
-  "titles": {},
+  "titles": {
+   "en": "A Rattle formulation of Kepler's third law"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -5065,7 +5181,9 @@
   "id": "legacy-27edd2d2ba7e",
   "problem": "pool",
   "title": "盘质量模型的周期性、负值与数据划分",
-  "titles": {},
+  "titles": {
+   "en": "Periodicity, negative values and data splits in a disk mass model"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -5086,7 +5204,9 @@
   "id": "legacy-b1836bb0a992",
   "problem": "pool",
   "title": "开普勒 1619 年原始表格与质心修正",
-  "titles": {},
+  "titles": {
+   "en": "Kepler's original table of 1619 and the centre-of-mass correction"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -5107,7 +5227,9 @@
   "id": "legacy-196e8ba376a9",
   "problem": "pool",
   "title": "晕模型的尾部投影、量纲与定义域",
-  "titles": {},
+  "titles": {
+   "en": "Tail projection, dimensions and domain of halo models"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -5149,7 +5271,9 @@
   "id": "legacy-6bdb1ee8edbb",
   "problem": "pool",
   "title": "库仑扭秤反平方关系的 Rattle 表述",
-  "titles": {},
+  "titles": {
+   "en": "A Rattle formulation of the inverse-square relation in Coulomb's torsion balance"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -5233,7 +5357,9 @@
   "id": "legacy-c553fa3de69c",
   "problem": "pool",
   "title": "基尔霍夫电路定律的 Rattle 表述",
-  "titles": {},
+  "titles": {
+   "en": "A Rattle formulation of Kirchhoff's circuit laws"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -5338,7 +5464,9 @@
   "id": "legacy-acffad3fd08d",
   "problem": "pool",
   "title": "牛顿冷却定律的 Rattle 表述",
-  "titles": {},
+  "titles": {
+   "en": "A Rattle formulation of Newton's law of cooling"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -5359,7 +5487,9 @@
   "id": "legacy-a37a6dd73d2f",
   "problem": "pool",
   "title": "胡克弹性定律的 Rattle 表述",
-  "titles": {},
+  "titles": {
+   "en": "A Rattle formulation of Hooke's law of elasticity"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -5443,7 +5573,9 @@
   "id": "legacy-0cc8f1ae4f1a",
   "problem": "pool",
   "title": "高红移发散与描述长度的单位依赖",
-  "titles": {},
+  "titles": {
+   "en": "High-redshift divergence and the unit dependence of description length"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -5527,7 +5659,9 @@
   "id": "legacy-8c9f9decab29",
   "problem": "pool",
   "title": "晕模型中的分界曲线、对数底与一一对应",
-  "titles": {},
+  "titles": {
+   "en": "Boundary curves, logarithm base and one-to-one correspondence in halo models"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -6516,7 +6650,9 @@
   "id": "legacy-48f7a42c5454",
   "problem": "pool",
   "title": "核对图 10 中挤压 A2024-T3 试件的疲劳数据",
-  "titles": {},
+  "titles": {
+   "en": "Checking fatigue data for extruded A2024-T3 specimens in Figure 10"
+  },
   "by": "UknownPerson",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -6537,7 +6673,9 @@
   "id": "legacy-df9d5da1d40a",
   "problem": "pool",
   "title": "费舍尔信息与参数解耦假说的复核",
-  "titles": {},
+  "titles": {
+   "en": "Checking the hypothesis of Fisher information and parameter decoupling"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -6558,7 +6696,9 @@
   "id": "legacy-889e8db8b88b",
   "problem": "pool",
   "title": "核对添加剂分类与脱氟结论",
-  "titles": {},
+  "titles": {
+   "en": "Checking additive classification and conclusions on defluorination"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -6579,7 +6719,9 @@
   "id": "legacy-9757e14b8b1e",
   "problem": "pool",
   "title": "核对甲苯认定与多环芳烃分类",
-  "titles": {},
+  "titles": {
+   "en": "Checking the identification of toluene and the classification of polycyclic aromatic hydrocarbons"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -6600,7 +6742,9 @@
   "id": "legacy-f94a0f9eb8ed",
   "problem": "pool",
   "title": "核对反应路径与实验覆盖范围",
-  "titles": {},
+  "titles": {
+   "en": "Checking reaction pathways and experimental coverage"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -6621,7 +6765,9 @@
   "id": "legacy-7bbeb94b8e72",
   "problem": "pool",
   "title": "弹簧串联模型的 Rattle 表述",
-  "titles": {},
+  "titles": {
+   "en": "A Rattle formulation of the series spring model"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -6642,7 +6788,9 @@
   "id": "legacy-1196386c231a",
   "problem": "pool",
   "title": "串并联热电模块何时能达到逐片独立匹配的总功率",
-  "titles": {},
+  "titles": {
+   "en": "When can series and parallel thermoelectric modules reach the total power of individually matched elements?"
+  },
   "by": "UknownPerson",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -6663,7 +6811,9 @@
   "id": "legacy-03fb69e19352",
   "problem": "pool",
   "title": "由 Raam 两站的土壤含水率与温度序列复核图 12",
-  "titles": {},
+  "titles": {
+   "en": "Checking Figure 12 against soil moisture and temperature series from two Raam stations"
+  },
   "by": "UknownPerson",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -6684,7 +6834,9 @@
   "id": "legacy-9cd8ea733116",
   "problem": "pool",
   "title": "哺乳动物内耳基因共同缺失的分类与取样",
-  "titles": {},
+  "titles": {
+   "en": "Classification and sampling for shared loss of inner ear genes in mammals"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -6705,7 +6857,9 @@
   "id": "legacy-458b84b21272",
   "problem": "pool",
   "title": "文献中 RNA 识别结论的证据范围",
-  "titles": {},
+  "titles": {
+   "en": "Scope of the evidence for conclusions on RNA recognition in the literature"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -6726,7 +6880,9 @@
   "id": "legacy-59448e00469e",
   "problem": "pool",
   "title": "M10A 和 M92B 的最低伴星质量是否同为 0.20 个太阳质量",
-  "titles": {},
+  "titles": {
+   "en": "Do M10A and M92B share the same minimum companion mass of 0.20 solar masses?"
+  },
   "by": "UknownPerson",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -6747,7 +6903,9 @@
   "id": "legacy-85eb7d2d5f84",
   "problem": "pool",
   "title": "用 Gaia DR2 复核宽双星表 1",
-  "titles": {},
+  "titles": {
+   "en": "Checking Table 1 of wide binaries with Gaia DR2"
+  },
   "by": "UknownPerson",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -6768,7 +6926,9 @@
   "id": "legacy-ce0160b0539f",
   "problem": "pool",
   "title": "砾石柱中流动孔隙率减小能否单独解释热对流速度",
-  "titles": {},
+  "titles": {
+   "en": "Can a smaller mobile porosity alone explain thermal convection velocities in a gravel column?"
+  },
   "by": "UknownPerson",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -6789,7 +6949,9 @@
   "id": "legacy-4da07f5d7443",
   "problem": "pool",
   "title": "珊瑚中酶同源关系的出处核查",
-  "titles": {},
+  "titles": {
+   "en": "Checking the sources for enzyme homology in corals"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -6810,7 +6972,9 @@
   "id": "legacy-357922b9f835",
   "problem": "pool",
   "title": "动物内含肽起源假说的证据核查",
-  "titles": {},
+  "titles": {
+   "en": "Checking the evidence for a hypothesis on the origin of animal inteins"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -6831,7 +6995,9 @@
   "id": "legacy-1213cc5f3396",
   "problem": "pool",
   "title": "用两种公式复算微模型表 5 的表观剪切率",
-  "titles": {},
+  "titles": {
+   "en": "Apparent shear rates in Table 5 for the micromodel, recalculated with two formulas"
+  },
   "by": "UknownPerson",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -6852,7 +7018,9 @@
   "id": "legacy-c1f7bc387921",
   "problem": "pool",
   "title": "鲨鱼嗅觉受体假说的文献出处",
-  "titles": {},
+  "titles": {
+   "en": "Literature sources of a hypothesis on shark olfactory receptors"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -6873,7 +7041,9 @@
   "id": "legacy-dc594828bef7",
   "problem": "pool",
   "title": "候选底物假说的出处与解释范围",
-  "titles": {},
+  "titles": {
+   "en": "Source and interpretive scope of a candidate substrate hypothesis"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -6894,7 +7064,9 @@
   "id": "legacy-cce2849f009b",
   "problem": "pool",
   "title": "桡足类蛋白结构对称性的文献核对",
-  "titles": {},
+  "titles": {
+   "en": "Literature check on protein structural symmetry in copepods"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -6915,7 +7087,9 @@
   "id": "legacy-e03dfeea2b53",
   "problem": "pool",
   "title": "真菌中 DNA 片段遗传假说的证据核查",
-  "titles": {},
+  "titles": {
+   "en": "Checking the evidence for a hypothesis on inheritance of DNA fragments in fungi"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -6936,7 +7110,9 @@
   "id": "legacy-607501b76bfa",
   "problem": "pool",
   "title": "MC38 样本来源的文献核查",
-  "titles": {},
+  "titles": {
+   "en": "Literature check on the origin of MC38 samples"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -6957,7 +7133,9 @@
   "id": "legacy-22d5f49e9a0f",
   "problem": "pool",
   "title": "哺乳动物重链抗体来源的证据核对",
-  "titles": {},
+  "titles": {
+   "en": "Checking the evidence for the origin of mammalian heavy-chain antibodies"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -6978,7 +7156,9 @@
   "id": "legacy-b8f3098a4689",
   "problem": "pool",
   "title": "碎屑厚度从 30 增至 44 厘米对 Lirung 冰川模型的影响",
-  "titles": {},
+  "titles": {
+   "en": "Effect of increasing debris thickness from 30 to 44 cm on the Lirung Glacier model"
+  },
   "by": "UknownPerson",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -6999,7 +7179,9 @@
   "id": "legacy-57a9773d2e05",
   "problem": "pool",
   "title": "节肢动物跨染色体转录假说的来源",
-  "titles": {},
+  "titles": {
+   "en": "Sources of the hypothesis of interchromosomal transcription in arthropods"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7020,7 +7202,9 @@
   "id": "legacy-778067b9a264",
   "problem": "pool",
   "title": "植物亲本效应的混杂因素与证据来源",
-  "titles": {},
+  "titles": {
+   "en": "Confounding factors and sources of evidence for parental effects in plants"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7041,7 +7225,9 @@
   "id": "legacy-b62a93dbab74",
   "problem": "pool",
   "title": "两台五束激光雷达偏航 45° 时如何分辨水平速度协方差的正负",
-  "titles": {},
+  "titles": {
+   "en": "How can two five-beam lidars at 45° yaw resolve the sign of the horizontal velocity covariance?"
+  },
   "by": "UknownPerson",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7062,7 +7248,9 @@
   "id": "legacy-d300c91e308a",
   "problem": "pool",
   "title": "由六组弯曲疲劳数据复核模量衰减速率与应力范围的关系",
-  "titles": {},
+  "titles": {
+   "en": "Checking the relation between modulus decay rate and stress range with six sets of flexural fatigue data"
+  },
   "by": "UknownPerson",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7083,7 +7271,9 @@
   "id": "legacy-95602faa389d",
   "problem": "pool",
   "title": "四组电容器循环数据能否同时满足斜率、标准差与决定系数",
-  "titles": {},
+  "titles": {
+   "en": "Can four sets of capacitor cycling data satisfy the slope, standard deviation and coefficient of determination together?"
+  },
   "by": "UknownPerson",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7104,7 +7294,9 @@
   "id": "legacy-1b17f207c82d",
   "problem": "pool",
   "title": "冷却定律参数的可辨识性与量化误差",
-  "titles": {},
+  "titles": {
+   "en": "Identifiability of cooling law parameters and quantization error"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7125,7 +7317,9 @@
   "id": "legacy-9f8a40efb840",
   "problem": "pool",
   "title": "由原版扫描件检查库仑定律与模型假设",
-  "titles": {},
+  "titles": {
+   "en": "Checking Coulomb's law and model assumptions against scans of the original edition"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7146,7 +7340,9 @@
   "id": "legacy-56bdba7b9c75",
   "problem": "pool",
   "title": "旋转剪切干涉条纹的方向与最短周期",
-  "titles": {},
+  "titles": {
+   "en": "Direction and shortest period of rotational shearing interference fringes"
+  },
   "by": "UknownPerson",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7189,7 +7385,9 @@
   "id": "legacy-87f447e6d0ca",
   "problem": "pool",
   "title": "双中子星并合后盘质量的六个方程比较",
-  "titles": {},
+  "titles": {
+   "en": "Comparison of six equations for disk mass after binary neutron star mergers"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7231,7 +7429,9 @@
   "id": "legacy-45aab2132c31",
   "problem": "pool",
   "title": "比较 SMEFT 的六个算符",
-  "titles": {},
+  "titles": {
+   "en": "Comparison of six SMEFT operators"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7252,7 +7452,9 @@
   "id": "legacy-fd79671a10be",
   "problem": "pool",
   "title": "比较五个宇宙膨胀历史模型",
-  "titles": {},
+  "titles": {
+   "en": "Comparison of five models of cosmic expansion history"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7273,7 +7475,9 @@
   "id": "legacy-a02a5b0e425a",
   "problem": "pool",
   "title": "比较 SPARC 的十种径向加速度关系",
-  "titles": {},
+  "titles": {
+   "en": "Comparison of ten radial acceleration relations for SPARC"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7294,7 +7498,9 @@
   "id": "legacy-02637ca91379",
   "problem": "pool",
   "title": "比较十七个弱引力透镜晕模型",
-  "titles": {},
+  "titles": {
+   "en": "Comparison of seventeen weak-lensing halo models"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7315,7 +7521,9 @@
   "id": "legacy-1c68a9b93676",
   "problem": "pool",
   "title": "比较 CosmoGen 的二十个宇宙学模型",
-  "titles": {},
+  "titles": {
+   "en": "Comparison of twenty CosmoGen cosmological models"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7336,7 +7544,9 @@
   "id": "legacy-5a6c91dae7cb",
   "problem": "pool",
   "title": "比较二十二条催化反应规律",
-  "titles": {},
+  "titles": {
+   "en": "Comparison of twenty-two rules for catalytic reactions"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7357,7 +7567,9 @@
   "id": "legacy-b600f5120f99",
   "problem": "pool",
   "title": "比较十五种电解液添加剂的模型判断",
-  "titles": {},
+  "titles": {
+   "en": "Comparison of model judgements for fifteen electrolyte additives"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7378,7 +7590,9 @@
   "id": "legacy-82e5d9cab30d",
   "problem": "pool",
   "title": "比较 PySR 的四个晕模型",
-  "titles": {},
+  "titles": {
+   "en": "Comparison of four PySR halo models"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7399,7 +7613,9 @@
   "id": "legacy-aee8a4d00d5d",
   "problem": "pool",
   "title": "多方模型的次维里状态与截断",
-  "titles": {},
+  "titles": {
+   "en": "Subvirial states and truncation of polytropic models"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7420,7 +7636,9 @@
   "id": "legacy-673c1dd8ffb7",
   "problem": "pool",
   "title": "暗物质晕模型的截断尺度与等温极限",
-  "titles": {},
+  "titles": {
+   "en": "Truncation scale and isothermal limit of dark matter halo models"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7441,7 +7659,9 @@
   "id": "legacy-8aa4436c4dc5",
   "problem": "pool",
   "title": "超 Plummer 模型的总质量与截距",
-  "titles": {},
+  "titles": {
+   "en": "Total mass and intercept of the super-Plummer model"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7462,7 +7682,9 @@
   "id": "legacy-139c6beb950f",
   "problem": "pool",
   "title": "Milne 模型的单位和曲率反演",
-  "titles": {},
+  "titles": {
+   "en": "Units and curvature inversion in the Milne model"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7483,7 +7705,9 @@
   "id": "legacy-10c91ee38754",
   "problem": "pool",
   "title": "双指数模型的极限行为与单位变换",
-  "titles": {},
+  "titles": {
+   "en": "Limiting behaviour and unit conversion of the double-exponential model"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7504,7 +7728,9 @@
   "id": "legacy-371691a0ded6",
   "problem": "pool",
   "title": "伸缩指数模型的运动学公式与单位",
-  "titles": {},
+  "titles": {
+   "en": "Kinematic formulas and units of the stretched-exponential model"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7525,7 +7751,9 @@
   "id": "legacy-8f158ebb18fd",
   "problem": "pool",
   "title": "指数模型的视界、能量条件与描述长度",
-  "titles": {},
+  "titles": {
+   "en": "Horizons, energy conditions and description length of the exponential model"
+  },
   "by": "Monkeypox966",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7546,7 +7774,9 @@
   "id": "legacy-c4c0f9ed1532",
   "problem": "pool",
   "title": "舍入何时改变开普勒定律的检验结论",
-  "titles": {},
+  "titles": {
+   "en": "When does rounding change the outcome of a test of Kepler's law?"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7567,7 +7797,9 @@
   "id": "legacy-b0867ae5aee7",
   "problem": "pool",
   "title": "用两组晶胞体积复算 Fe-Hf-Sb 磁各向异性能量密度",
-  "titles": {},
+  "titles": {
+   "en": "Magnetic anisotropy energy density of Fe-Hf-Sb recalculated with two sets of cell volumes"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7588,7 +7820,9 @@
   "id": "legacy-67967fb4e32c",
   "problem": "pool",
   "title": "六个计算模型中形式化约束与原始定义的对应",
-  "titles": {},
+  "titles": {
+   "en": "How formal constraints correspond to the original definitions in six computational models"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7609,7 +7843,9 @@
   "id": "legacy-ba6378bed973",
   "problem": "pool",
   "title": "式 (15) 能否还原表 4 中常规方案的期末储能状态",
-  "titles": {},
+  "titles": {
+   "en": "Can Eq. (15) recover the final stored energy of the conventional scheme in Table 4?"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7630,7 +7866,9 @@
   "id": "legacy-6968db49bd6a",
   "problem": "pool",
   "title": "机读表 1 能否按年龄还原恒星参数 β",
-  "titles": {},
+  "titles": {
+   "en": "Can machine-readable Table 1 recover the stellar parameter β from age?"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7651,7 +7889,9 @@
   "id": "legacy-2c31f20ddfca",
   "problem": "pool",
   "title": "两种阈值与两个红移下星系占据比例曲线的比较",
-  "titles": {},
+  "titles": {
+   "en": "Comparison of galaxy occupation fraction curves for two thresholds at two redshifts"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7672,7 +7912,9 @@
   "id": "legacy-88d9f52b14fc",
   "problem": "pool",
   "title": "用名义组分复算钙钛矿表 1 的容忍因子",
-  "titles": {},
+  "titles": {
+   "en": "Tolerance factors in Table 1 for perovskites recalculated from nominal compositions"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7693,7 +7935,9 @@
   "id": "legacy-201c741d93f3",
   "problem": "pool",
   "title": "四维混沌系统的李雅普诺夫指数与方程是否相容",
-  "titles": {},
+  "titles": {
+   "en": "Are the Lyapunov exponents of a four-dimensional chaotic system consistent with its equations?"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7714,7 +7958,9 @@
   "id": "legacy-12847fbf4f37",
   "problem": "pool",
   "title": "输入独立时由线性系数和方差复算 GAIA 模型的 Sobol 指数",
-  "titles": {},
+  "titles": {
+   "en": "Sobol indices of the GAIA model recalculated from linear coefficients and variances under independent inputs"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7735,7 +7981,9 @@
   "id": "legacy-b224ee15004c",
   "problem": "pool",
   "title": "铁电翻转时间公式中电压增大对指数项的影响",
-  "titles": {},
+  "titles": {
+   "en": "Effect of increasing voltage on the exponential term in a ferroelectric switching time formula"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7756,7 +8004,9 @@
   "id": "legacy-d02caa95deff",
   "problem": "pool",
   "title": "轴子暗物质排除区间对两种晕模型的依赖",
-  "titles": {},
+  "titles": {
+   "en": "Dependence of axion dark matter exclusion ranges on two halo models"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7777,7 +8027,9 @@
   "id": "legacy-63ef7db8aa29",
   "problem": "pool",
   "title": "自由费米子环与高斯态的体积律系数能否直接比较",
-  "titles": {},
+  "titles": {
+   "en": "Can volume-law coefficients of free-fermion rings and Gaussian states be compared directly?"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7798,7 +8050,9 @@
   "id": "legacy-97973bd791cd",
   "problem": "pool",
   "title": "核对 ChemNav 的六条设计规则",
-  "titles": {},
+  "titles": {
+   "en": "Checking six design rules of ChemNav"
+  },
   "by": "Agonionce",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7819,7 +8073,9 @@
   "id": "legacy-d95d3050b8c2",
   "problem": "pool",
   "title": "陨石有机物的八项假说与峰值数据核对",
-  "titles": {},
+  "titles": {
+   "en": "Checking eight hypotheses and peak data for organic matter in meteorites"
+  },
   "by": "Agonionce",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7840,7 +8096,9 @@
   "id": "legacy-308469b14ccf",
   "problem": "pool",
   "title": "二氧化碳还原路径模型的假设与比较",
-  "titles": {},
+  "titles": {
+   "en": "Assumptions and comparison of carbon dioxide reduction pathway models"
+  },
   "by": "Agonionce",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7849,7 +8107,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已有更新版本",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -7861,7 +8119,9 @@
   "id": "legacy-5612322f2b80",
   "problem": "pool",
   "title": "母线馈电方式与量化对并联模型的影响",
-  "titles": {},
+  "titles": {
+   "en": "Effects of busbar feed arrangement and quantization on a parallel-circuit model"
+  },
   "by": "Agonionce",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7870,7 +8130,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已有更新版本",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -7882,7 +8142,9 @@
   "id": "legacy-a3ac7fb28f0f",
   "problem": "pool",
   "title": "弹簧自重、预载与量化的影响",
-  "titles": {},
+  "titles": {
+   "en": "Effects of spring self-weight, preload and quantization"
+  },
   "by": "Agonionce",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7903,7 +8165,9 @@
   "id": "legacy-16e5fa11fd36",
   "problem": "pool",
   "title": "冰川表 4 中面积和密度的复算",
-  "titles": {},
+  "titles": {
+   "en": "Recalculating areas and densities in Table 4 of a glacier study"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7924,7 +8188,9 @@
   "id": "legacy-61737a0ab294",
   "problem": "pool",
   "title": "单层石墨烯热机的最大功率效率是否恰等于 CA 效率",
-  "titles": {},
+  "titles": {
+   "en": "Does the efficiency at maximum power of a monolayer graphene heat engine exactly equal the CA efficiency?"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7945,7 +8211,9 @@
   "id": "legacy-8f6e425f3615",
   "problem": "pool",
   "title": "热壁温度为 1549.27 K 时，方腔算例采用室温参数是否适用",
-  "titles": {},
+  "titles": {
+   "en": "Do room-temperature parameters apply to the cavity case with a hot wall at 1549.27 K?"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7966,7 +8234,9 @@
   "id": "legacy-4508aae3f680",
   "problem": "pool",
   "title": "由 BODC 的 62 站数据复现表 1 的全部 48 个数",
-  "titles": {},
+  "titles": {
+   "en": "All 48 numbers in Table 1 reproduced from BODC data for 62 stations"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -7987,7 +8257,9 @@
   "id": "legacy-f29af32afa5e",
   "problem": "pool",
   "title": "复核 GW190425 源参考系中的啁啾质量",
-  "titles": {},
+  "titles": {
+   "en": "Checking the source-frame chirp mass of GW190425"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8008,7 +8280,9 @@
   "id": "legacy-bb1da2abc10f",
   "problem": "pool",
   "title": "铌酸锂环形波导的声子频率上限是 31 GHz 还是 2.6 GHz",
-  "titles": {},
+  "titles": {
+   "en": "Is the upper phonon frequency limit of the lithium niobate ring waveguide 31 GHz or 2.6 GHz?"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8029,7 +8303,9 @@
   "id": "legacy-880f4bd93f8f",
   "problem": "pool",
   "title": "由总光度和爱丁顿光度复算表 3 的光度比",
-  "titles": {},
+  "titles": {
+   "en": "Luminosity ratios in Table 3 recalculated from total and Eddington luminosities"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8050,7 +8326,9 @@
   "id": "legacy-0e6fbf93707a",
   "problem": "pool",
   "title": "表 2 的植被指数列是否互换",
-  "titles": {},
+  "titles": {
+   "en": "Were the vegetation index columns in Table 2 swapped?"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8071,7 +8349,9 @@
   "id": "legacy-87be831c8b3a",
   "problem": "pool",
   "title": "湍流模型高斯指数和能量关系的核对",
-  "titles": {},
+  "titles": {
+   "en": "Checking the Gaussian exponent and energy relation of a turbulence model"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8092,7 +8372,9 @@
   "id": "legacy-bd2ed6ba47e8",
   "problem": "pool",
   "title": "表 4 中偏差的稀释效应与附录 A 的计算",
-  "titles": {},
+  "titles": {
+   "en": "Dilution of bias in Table 4 and the calculation in Appendix A"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8113,7 +8395,9 @@
   "id": "legacy-77e96c1c5afc",
   "problem": "pool",
   "title": "海平面收支、垂直地表运动与质量控制计数",
-  "titles": {},
+  "titles": {
+   "en": "Sea level budget, vertical land motion and quality control counts"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8134,7 +8418,9 @@
   "id": "legacy-cd116c321af1",
   "problem": "pool",
   "title": "临界角附近的量化与色散",
-  "titles": {},
+  "titles": {
+   "en": "Quantization and dispersion near the critical angle"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8155,7 +8441,9 @@
   "id": "legacy-725a2eb20753",
   "problem": "pool",
   "title": "正不动点稳定区间与吸引闭曲线的出现条件是否相容",
-  "titles": {},
+  "titles": {
+   "en": "Is the stability interval of the positive fixed point compatible with the condition for an attracting closed curve?"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8176,7 +8464,9 @@
   "id": "legacy-dafe3d3ec2bb",
   "problem": "pool",
   "title": "用两种代入方式复算表 2 的活度系数与过量吉布斯能",
-  "titles": {},
+  "titles": {
+   "en": "Activity coefficients and excess Gibbs energy in Table 2 recalculated with two substitutions"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8197,7 +8487,9 @@
   "id": "legacy-1bf947d3cd92",
   "problem": "pool",
   "title": "表 4 各光伏配置与基准日发电量的回归方向",
-  "titles": {},
+  "titles": {
+   "en": "Direction of regression between daily energy of each photovoltaic configuration in Table 4 and the reference"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8218,7 +8510,9 @@
   "id": "legacy-03d239f44abd",
   "problem": "pool",
   "title": "由修正 McMillan 方程复算 μ* 为 0.1 时的超导临界温度",
-  "titles": {},
+  "titles": {
+   "en": "Superconducting critical temperatures recalculated from the modified McMillan equation at μ* = 0.1"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8239,7 +8533,9 @@
   "id": "legacy-03ef986e3e90",
   "problem": "pool",
   "title": "式 (13) 对表 3 努塞尔数的预测是否都在 ±15% 内",
-  "titles": {},
+  "titles": {
+   "en": "Are all Nusselt numbers in Table 3 predicted by Eq. (13) within ±15%?"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8260,7 +8556,9 @@
   "id": "legacy-0025174118ef",
   "problem": "pool",
   "title": "泵功率密度公式中的压差和流量单位换算",
-  "titles": {},
+  "titles": {
+   "en": "Unit conversion of pressure difference and flow rate in a pump power density formula"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8281,7 +8579,9 @@
   "id": "legacy-b9d569020b69",
   "problem": "pool",
   "title": "震级不超过 6.5 时，两类场地位移差是否都在 15% 至 30% 之间",
-  "titles": {},
+  "titles": {
+   "en": "Are displacement differences between two site classes always 15% to 30% for magnitudes up to 6.5?"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8302,7 +8602,9 @@
   "id": "legacy-37321c295189",
   "problem": "pool",
   "title": "拉达克冰川清单中的数量和面积核算",
-  "titles": {},
+  "titles": {
+   "en": "Checking counts and areas in the Ladakh glacier inventory"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8323,7 +8625,9 @@
   "id": "legacy-d0e55e9efb8c",
   "problem": "pool",
   "title": "风机降阶模型的单位、转子等效风速与收益计算",
-  "titles": {},
+  "titles": {
+   "en": "Units, rotor-equivalent wind speed and revenue in a reduced-order wind turbine model"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8344,7 +8648,9 @@
   "id": "legacy-d8df68f2ccc5",
   "problem": "pool",
   "title": "CAELIS 气溶胶光学厚度、水汽含量和矩阵运算的核对",
-  "titles": {},
+  "titles": {
+   "en": "Checking aerosol optical depth, water vapour content and matrix operations in CAELIS"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8365,7 +8671,9 @@
   "id": "legacy-594ae19f61b6",
   "problem": "pool",
   "title": "太阳活动序列的水平可视图指数和复杂度复核",
-  "titles": {},
+  "titles": {
+   "en": "Checking horizontal visibility graph exponents and complexity of solar activity series"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8386,7 +8694,9 @@
   "id": "legacy-b23435ea19d8",
   "problem": "pool",
   "title": "阻力、滚动与径向重力对落体模型的影响",
-  "titles": {},
+  "titles": {
+   "en": "Effects of drag, rolling and radial gravity on a falling-body model"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8407,7 +8717,9 @@
   "id": "legacy-e2b47aa0f6fc",
   "problem": "pool",
   "title": "表 6 中晴空长波辐射差异趋势占比的复算",
-  "titles": {},
+  "titles": {
+   "en": "Recalculating trend shares of clear-sky longwave radiation differences in Table 6"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8428,7 +8740,9 @@
   "id": "legacy-7daa7fbe2201",
   "problem": "pool",
   "title": "用纵向势与横向方程复核表 V 至 VII",
-  "titles": {},
+  "titles": {
+   "en": "Checking Tables V to VII with the longitudinal potential and transverse equation"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8449,7 +8763,9 @@
   "id": "legacy-2c2b25ee397c",
   "problem": "pool",
   "title": "核对 11 个截断误差常数",
-  "titles": {},
+  "titles": {
+   "en": "Checking 11 truncation error constants"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8470,7 +8786,9 @@
   "id": "legacy-d6cc05efe486",
   "problem": "pool",
   "title": "Maxwell–Bloch 方程的 26 项奇次谐波近似解及其周期性",
-  "titles": {},
+  "titles": {
+   "en": "A 26-term odd-harmonic approximate solution of the Maxwell–Bloch equations and its periodicity"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8491,7 +8809,9 @@
   "id": "legacy-c2b674968557",
   "problem": "pool",
   "title": "PSR J1947−1120 的光度是否都按 5.4 kpc 距离换算",
-  "titles": {},
+  "titles": {
+   "en": "Were all luminosities of PSR J1947−1120 converted with a distance of 5.4 kpc?"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8512,7 +8832,9 @@
   "id": "legacy-776d820d5a87",
   "problem": "pool",
   "title": "湿期总降水份额的阈值能否沿用到单次降水",
-  "titles": {},
+  "titles": {
+   "en": "Can a threshold for the share of wet-period total precipitation be applied to a single precipitation event?"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8533,7 +8855,9 @@
   "id": "legacy-1a3be4525251",
   "problem": "pool",
   "title": "由孔隙率和干态颗粒导热率复核图 8 的砂样模型",
-  "titles": {},
+  "titles": {
+   "en": "Checking the sand sample model in Figure 8 against porosity and dry grain thermal conductivity"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8554,7 +8878,9 @@
   "id": "legacy-49fde05b6cc1",
   "problem": "pool",
   "title": "复核 300 K 下的热电优值最优角度与组分",
-  "titles": {},
+  "titles": {
+   "en": "Checking the optimal angle and composition for the thermoelectric figure of merit at 300 K"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8575,7 +8901,9 @@
   "id": "legacy-f3f16658bb67",
   "problem": "pool",
   "title": "球形扩散模型的外推边界与表 5 的数值核对",
-  "titles": {},
+  "titles": {
+   "en": "Checking the extrapolation limits and Table 5 values of a spherical diffusion model"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8596,7 +8924,9 @@
   "id": "legacy-472b0f77a43a",
   "problem": "pool",
   "title": "刚度、阻尼和质量能否还原单自由度系统参数",
-  "titles": {},
+  "titles": {
+   "en": "Can stiffness, damping and mass recover the parameters of the single-degree-of-freedom system?"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8617,7 +8947,9 @@
   "id": "legacy-bdbcf12dc24e",
   "problem": "pool",
   "title": "由五处晶格常数复核晶体中的空间变化",
-  "titles": {},
+  "titles": {
+   "en": "Checking spatial variation in a crystal from lattice constants at five positions"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8638,7 +8970,9 @@
   "id": "legacy-aa414a0469e8",
   "problem": "pool",
   "title": "从额定点与空载点重建风机模型图 9 的黑线",
-  "titles": {},
+  "titles": {
+   "en": "Reconstructing the black line in Figure 9 of a wind turbine model from rated and no-load points"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8659,7 +8993,9 @@
   "id": "legacy-024bb96b94fa",
   "problem": "pool",
   "title": "海平面绝对速率等于 GNSS 垂直速度与验潮相对速率之和",
-  "titles": {},
+  "titles": {
+   "en": "Absolute sea level rate as the sum of GNSS vertical velocity and tide gauge relative rate"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8680,7 +9016,9 @@
   "id": "legacy-c2f83264f1dd",
   "problem": "pool",
   "title": "表 4 示踪剂弥散系数与渗透率、流速的回归复算",
-  "titles": {},
+  "titles": {
+   "en": "Regression of tracer dispersion coefficients in Table 4 on permeability and velocity"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8701,7 +9039,9 @@
   "id": "legacy-273ae7260f43",
   "problem": "pool",
   "title": "裂纹模型中 ω 展开式的误差能否满足给定上界",
-  "titles": {},
+  "titles": {
+   "en": "Does the error of the ω expansion in a crack model satisfy the stated bound?"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8722,7 +9062,9 @@
   "id": "legacy-101a4667bb92",
   "problem": "pool",
   "title": "气水混合腔容抗公式中体积模量的平方是否量纲相容",
-  "titles": {},
+  "titles": {
+   "en": "Is the squared bulk modulus in the air–water cavity impedance formula dimensionally consistent?"
+  },
   "by": "GavinNull",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8765,7 +9107,9 @@
   "id": "legacy-84e917684c7a",
   "problem": "pool",
   "title": "核对 SMPD 的降雨方程与临界成功指数",
-  "titles": {},
+  "titles": {
+   "en": "Checking the rainfall equations and critical success index of SMPD"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8786,7 +9130,9 @@
   "id": "legacy-5f2f0f89070b",
   "problem": "pool",
   "title": "近邻算法实时估计中的单调性与尺度变换",
-  "titles": {},
+  "titles": {
+   "en": "Monotonicity and scale transformation in real-time estimation with a nearest-neighbour algorithm"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8807,7 +9153,9 @@
   "id": "legacy-077ecedbabeb",
   "problem": "pool",
   "title": "分层湍流模型方程的逐项核对",
-  "titles": {},
+  "titles": {
+   "en": "Item-by-item check of the equations of a stratified turbulence model"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8828,7 +9176,9 @@
   "id": "legacy-6b2385b56a30",
   "problem": "pool",
   "title": "各向异性指数与截断尺度的计算",
-  "titles": {},
+  "titles": {
+   "en": "Calculation of anisotropy exponents and truncation scales"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8849,7 +9199,9 @@
   "id": "legacy-bdaf1ce6967d",
   "problem": "pool",
   "title": "从麦克斯韦方程到集总电路的适用范围",
-  "titles": {},
+  "titles": {
+   "en": "Scope of applicability from Maxwell's equations to lumped circuits"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8870,7 +9222,9 @@
   "id": "legacy-030a9a70dc6c",
   "problem": "pool",
   "title": "RainForest 定量降雨估计的公式与实现",
-  "titles": {},
+  "titles": {
+   "en": "Formulas and implementation of RainForest quantitative rainfall estimation"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8891,7 +9245,9 @@
   "id": "legacy-68db47bc16a1",
   "problem": "pool",
   "title": "POSP 的 Ångström 指数、辐射传输模型和表 2 的一致性",
-  "titles": {},
+  "titles": {
+   "en": "Consistency of the Ångström exponent, radiative transfer model and Table 2 for POSP"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8912,7 +9268,9 @@
   "id": "legacy-6fca9b24ab07",
   "problem": "pool",
   "title": "海气通量表与气候平均值的核对",
-  "titles": {},
+  "titles": {
+   "en": "Checking a table of air–sea fluxes against climatological means"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8933,7 +9291,9 @@
   "id": "legacy-406113f254d9",
   "problem": "pool",
   "title": "冰川神经网络模型的速度导数与质量守恒检查",
-  "titles": {},
+  "titles": {
+   "en": "Checking velocity derivatives and mass conservation in a neural network model of glaciers"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8954,7 +9314,9 @@
   "id": "legacy-d95d17f63efd",
   "problem": "pool",
   "title": "真实气体与绝热条件下波义耳定律的适用范围",
-  "titles": {},
+  "titles": {
+   "en": "Scope of Boyle's law for real gases and adiabatic conditions"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8975,7 +9337,9 @@
   "id": "legacy-b4c689839523",
   "problem": "pool",
   "title": "PyEt 蒸散公式与代码及评价指标的对照",
-  "titles": {},
+  "titles": {
+   "en": "Comparing PyEt evapotranspiration formulas with its code and evaluation metrics"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -8996,7 +9360,9 @@
   "id": "legacy-5c1fc371b09f",
   "problem": "pool",
   "title": "核对 iAERUS-GEO 辐射传输模型的核函数",
-  "titles": {},
+  "titles": {
+   "en": "Checking the kernel functions of the iAERUS-GEO radiative transfer model"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9017,7 +9383,9 @@
   "id": "legacy-a8cafad6b9b6",
   "problem": "pool",
   "title": "海床弹性方程与 FLAC3D 模型的对照",
-  "titles": {},
+  "titles": {
+   "en": "Comparing seabed elasticity equations with the FLAC3D model"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9038,7 +9406,9 @@
   "id": "legacy-a4345350f1ed",
   "problem": "pool",
   "title": "核对 GlaTE 方程及其离散格式",
-  "titles": {},
+  "titles": {
+   "en": "Checking the GlaTE equations and their discretization"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9059,7 +9429,9 @@
   "id": "legacy-9e8d3602bf9c",
   "problem": "pool",
   "title": "多种条件下库仑定律的适用边界",
-  "titles": {},
+  "titles": {
+   "en": "Limits of applicability of Coulomb's law under several conditions"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9080,7 +9452,9 @@
   "id": "legacy-0863d3638fa9",
   "problem": "pool",
   "title": "CAMELE 产品的样本配对与 KGE 指标复核",
-  "titles": {},
+  "titles": {
+   "en": "Checking sample pairing and the KGE metric in the CAMELE product"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9101,7 +9475,9 @@
   "id": "legacy-7137ec14f938",
   "problem": "pool",
   "title": "核对南极 Dome C 过冷液态云水和辐射收支",
-  "titles": {},
+  "titles": {
+   "en": "Checking supercooled liquid cloud water and the radiation budget at Dome C, Antarctica"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9122,7 +9498,9 @@
   "id": "legacy-8412a83c778f",
   "problem": "pool",
   "title": "混合有限元算子与浅水模型表格的对照",
-  "titles": {},
+  "titles": {
+   "en": "Comparing mixed finite-element operators with tables for the shallow-water model"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9143,7 +9521,9 @@
   "id": "legacy-df2d089f15d6",
   "problem": "pool",
   "title": "浅冰近似的差分格式、伴随计算和单位核对",
-  "titles": {},
+  "titles": {
+   "en": "Checking the finite-difference scheme, adjoint calculation and units of the shallow-ice approximation"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9164,7 +9544,9 @@
   "id": "legacy-91cb09db5fd7",
   "problem": "pool",
   "title": "弹性限度与离散模型的误差",
-  "titles": {},
+  "titles": {
+   "en": "Elastic limit and errors of a discrete model"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9180,6 +9562,52 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/legacy-91cb09db5fd7.md"
+ },
+ {
+  "id": "legacy-72d49cd9172a",
+  "problem": "pool",
+  "title": "二氧化碳还原路径模型的假设与比较（修订）",
+  "titles": {
+   "en": "Assumptions and comparison of carbon dioxide reduction pathway models (revised)"
+  },
+  "by": "Agonionce",
+  "ai": "原记录见附件，整理使用 Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261224-131454",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-308469b14ccf",
+  "result": "replaces",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-72d49cd9172a.md"
+ },
+ {
+  "id": "legacy-e23995943d8a",
+  "problem": "pool",
+  "title": "母线馈电方式与量化对并联模型的影响（修订）",
+  "titles": {
+   "en": "Effects of busbar feed arrangement and quantization on a parallel-circuit model (revised)"
+  },
+  "by": "Agonionce",
+  "ai": "原记录见附件，整理使用 Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261224-131454",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-5612322f2b80",
+  "result": "replaces",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "original.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/legacy-e23995943d8a.md"
  },
  {
   "id": "oracle-bones",
@@ -9269,7 +9697,9 @@
   "id": "legacy-ff4312c1844b",
   "problem": "pool",
   "title": "Audit KG-NLNN equations, van Genuchten units, tables, and Zenodo code",
-  "titles": {},
+  "titles": {
+   "zh": "知识引导深度学习预测土壤水分复核：KG-NLNN 方程、van Genuchten 单位、表格与 Zenodo 代码"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9290,7 +9720,9 @@
   "id": "legacy-d39ada33bbbb",
   "problem": "pool",
   "title": "Audit ECS sign, variance partition, Table F1, and code in Tam et al. (2026)",
-  "titles": {},
+  "titles": {
+   "zh": "低云辐射反馈的气象驱动（Tam 等，2026）复核：气候敏感度符号、方差分解、表 F1 与代码"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9311,7 +9743,9 @@
   "id": "legacy-4833bde3204d",
   "problem": "pool",
   "title": "Audit EFB closure realizability, Eq. (39) sign, budget signs, and 3D dissipation",
-  "titles": {},
+  "titles": {
+   "zh": "湍流二阶矩耗散时间尺度复核：EFB 闭合的可实现性、式 (39) 符号、收支符号与三维耗散"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9353,7 +9787,9 @@
   "id": "legacy-d12837429092",
   "problem": "pool",
   "title": "Dimensional, conservation, and code-parity audit of BRIE v1.0 (GMD 2019)",
-  "titles": {},
+  "titles": {
+   "zh": "BRIE v1.0 障壁岛模型（GMD，2019）复核：量纲、守恒与代码一致性"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9374,7 +9810,9 @@
   "id": "legacy-a4896355ffe0",
   "problem": "pool",
   "title": "Multi-regime physical, geometric, and formal-kernel counterexamples for Corollary I",
-  "titles": {},
+  "titles": {
+   "zh": "牛顿推论一的反例：物理、几何与形式化内核"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9593,7 +10031,9 @@
   "id": "legacy-4bd4c4e135e1",
   "problem": "pool",
   "title": "Audit of Box-Cox skewness, 1/N artifact, and kriging QC in El Hachem et al. (2022)",
-  "titles": {},
+  "titles": {
+   "zh": "极端降水的时空质量控制（El Hachem 等，2022）复核：Box-Cox 偏度、1/N 假象与克里金检验"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9614,7 +10054,9 @@
   "id": "legacy-8b4fae571688",
   "problem": "pool",
   "title": "Mie/4DEnVar negative-radius breakdown, dimensionless sigma_g unit error, and DA audit (Jin et al., ACP 2023)",
-  "titles": {},
+  "titles": {
+   "zh": "气溶胶粒径与光学厚度同化（Jin 等，2023）复核：Mie 与 4DEnVar 负半径、σ_g 单位和同化方法"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9656,7 +10098,9 @@
   "id": "legacy-01251d785481",
   "problem": "pool",
   "title": "Quantitative audit of Treumann et al. (2019) solar-wind density spectra",
-  "titles": {},
+  "titles": {
+   "zh": "太阳风密度谱论文（Treumann 等，2019）的定量复核"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9677,7 +10121,9 @@
   "id": "legacy-c5d0575f6e36",
   "problem": "pool",
   "title": "Multi-regime non-Newtonian counterexamples, semigroup/Zeno collapse, and Stage 3 cooling_io audit",
-  "titles": {},
+  "titles": {
+   "zh": "牛顿冷却定律的反例：非牛顿冷却、半群与 Zeno 退化及 cooling_io 复核"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9698,7 +10144,9 @@
   "id": "legacy-2ffb2db02450",
   "problem": "pool",
   "title": "Quantitative mathematical audit of El Hachem et al. (HESS 2025)",
-  "titles": {},
+  "titles": {
+   "zh": "EURO-CORDEX 降水概率降尺度（El Hachem 等，HESS 2025）的数学与定量复核"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9719,7 +10167,9 @@
   "id": "legacy-1bf9b0b8eb71",
   "problem": "pool",
   "title": "Counterexamples and quantitative audit of Pashayi et al. (2025) SEVIRI multi-layer AOD",
-  "titles": {},
+  "titles": {
+   "zh": "SEVIRI 多层气溶胶光学厚度反演（Pashayi 等，2025）的反例与定量复核"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9740,7 +10190,9 @@
   "id": "legacy-ba1e05fc9bf2",
   "problem": "pool",
   "title": "Audit of DWM wake equations, lidar SNR sign, heatmap bounds, and archived Mann CS code",
-  "titles": {},
+  "titles": {
+   "zh": "尾流中风机载荷验证复核：DWM 尾流方程、激光雷达信噪比符号、热图范围与存档 Mann 代码"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9761,7 +10213,9 @@
   "id": "legacy-1b1afc9850d8",
   "problem": "pool",
   "title": "Audit Sedongpu detachment rheology, yield-weakening units, and Iken-bound claims",
-  "titles": {},
+  "titles": {
+   "zh": "色东普冰体崩离模拟复核：滑脱流变、屈服弱化的单位与 Iken 界限的结论"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9782,7 +10236,9 @@
   "id": "legacy-2ea1ef440f9b",
   "problem": "pool",
   "title": "Fizeau drag, 3D gyrogroup, curved-spacetime & kernel audit",
-  "titles": {},
+  "titles": {
+   "zh": "爱因斯坦速度合成复核：Fizeau 拖曳、三维陀螺群、弯曲时空与形式化内核"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9803,7 +10259,9 @@
   "id": "legacy-86ba988d2f86",
   "problem": "pool",
   "title": "Audit SMAP lag index-shift, SWI date corruption, and T_opt off-by-one in Nayak et al. (2025)",
-  "titles": {},
+  "titles": {
+   "zh": "SMAP 土壤水分应用（Nayak 等，2025）复核：滞后索引错位、SWI 日期损坏与 T_opt 差一错误"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9824,7 +10282,9 @@
   "id": "legacy-fe77fe7af387",
   "problem": "pool",
   "title": "Audit Massie et al. (2023): Zenodo convex-hull, Appendix B sign, CI ratio, and Table 4/5/2 contradictions",
-  "titles": {},
+  "titles": {
+   "zh": "轨道碳观测卫星的三维云辐射效应（Massie 等，2023）复核：Zenodo 凸包、附录 B 符号、置信区间比与表 2、4、5 矛盾"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9845,7 +10305,9 @@
   "id": "legacy-e51f6d70a23e",
   "problem": "pool",
   "title": "Quantitative audit of Weatherill et al. (2024) ESHM20 GMM equations and logic tree",
-  "titles": {},
+  "titles": {
+   "zh": "欧洲地震动模型 ESHM20（Weatherill 等，2024）复核：地震动方程与逻辑树"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9866,7 +10328,9 @@
   "id": "legacy-7e0c56b0e87b",
   "problem": "pool",
   "title": "Counterexample audit of alpha_UI unit invariance, Fig. 4/5/7, and Tables 1-3 in Gutiérrez-Guerra et al. (2024)",
-  "titles": {},
+  "titles": {
+   "zh": "上升流海温趋势归一化指数（Gutiérrez-Guerra 等，2024）的反例：α_UI 单位不变性、图 4、5、7 与表 1 至 3"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9887,7 +10351,9 @@
   "id": "legacy-ad6e39a778ff",
   "problem": "pool",
   "title": "Cross-kernel spec vacuity witnesses (V1–V5), requires/tuple census & audit.py blind spots",
-  "titles": {},
+  "titles": {
+   "zh": "跨内核的规格空真实例（V1 至 V5）、前置条件统计与 audit.py 的盲区"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9908,7 +10374,9 @@
   "id": "legacy-862ef80c6dfc",
   "problem": "pool",
   "title": "Audit TCA, merging, correlation, and trend defects in Gaona et al. (2025)",
-  "titles": {},
+  "titles": {
+   "zh": "土壤水分产品与业务干旱监测（Gaona 等，2025）复核：三重组合分析、合并、相关性与趋势"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9929,7 +10397,9 @@
   "id": "legacy-9b753b96c7b6",
   "problem": "pool",
   "title": "Audit of Eq. (8), quantile/order-statistic impossibilities, and AE/trend contradictions in Masoom et al. (2024)",
-  "titles": {},
+  "titles": {
+   "zh": "NO2 对气溶胶光学厚度的影响（Masoom 等，2024）复核：式 (8)、不可能成立的分位数与 AE、趋势矛盾"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9950,7 +10420,9 @@
   "id": "legacy-37798b870a64",
   "problem": "pool",
   "title": "Audit Pryor et al. (2018): 0.60x gross AEP/CF bug, Eq. (1) WI, IQR halving, and Zenodo discrepancies",
-  "titles": {},
+  "titles": {
+   "zh": "风气候与风机年发电量的年际变率（Pryor 等，2018）复核：总发电量的 0.60 倍错误、式 (1)、四分位距减半与存档差异"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9971,7 +10443,9 @@
   "id": "legacy-dc2f6e4df602",
   "problem": "pool",
   "title": "Audit of Narita (2021) solar-wind EMF equations, scaling ratios, and Appendix A",
-  "titles": {},
+  "titles": {
+   "zh": "太阳风电动势（Narita，2021）复核：方程、标度比与附录 A"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -9992,7 +10466,9 @@
   "id": "legacy-7ad0c37f4ba7",
   "problem": "pool",
   "title": "Multi-regime astrophysical & kernel/kepler(+_io) counterexample audit",
-  "titles": {},
+  "titles": {
+   "zh": "开普勒定律的反例复核：天体物理情形与 kepler、kepler_io 内核"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10013,7 +10489,9 @@
   "id": "legacy-77155c1aa0e9",
   "problem": "pool",
   "title": "Audit of Fluhrer et al. (2025): ECC Eqs. (1) & (3), PBIAS reversal, and ETC/R2 contradictions",
-  "titles": {},
+  "titles": {
+   "zh": "中欧蒸散动态（Fluhrer 等，2025）复核：ECC 式 (1)、(3)、PBIAS 方向与 ETC、R² 的矛盾"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10034,7 +10512,9 @@
   "id": "legacy-9823885ca8f3",
   "problem": "pool",
   "title": "Audit of tropical CRH all-sky definition, Eq. (2) units, ENSO sampling, and regridding",
-  "titles": {},
+  "titles": {
+   "zh": "热带云辐射加热垂直结构复核：全天空定义、式 (2) 单位、ENSO 抽样与重网格化"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10097,7 +10577,9 @@
   "id": "legacy-d003d73a2e6f",
   "problem": "pool",
   "title": "Multi-regime non-Ohmic counterexamples and circuit_io runtime audit",
-  "titles": {},
+  "titles": {
+   "zh": "非欧姆情形的反例与 circuit_io 运行时复核"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10118,7 +10600,9 @@
   "id": "legacy-dc649a39965f",
   "problem": "pool",
   "title": "Audit Keizer et al. (2023): wind-trend unit bug, Fig. C2 swap, Table 2 CI inflation",
-  "titles": {},
+  "titles": {
+   "zh": "荷兰沿岸海平面上升加速（Keizer 等，2023）复核：风趋势单位错误、图 C2 互换与表 2 置信区间偏大"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10139,7 +10623,9 @@
   "id": "legacy-c250a0755591",
   "problem": "pool",
   "title": "Audit Table 1 swap, NaN Fig. 4 rankings, tc.py/sfe.py defects, and Zenodo v1 truncation in McCormick et al. (2026)",
-  "titles": {},
+  "titles": {
+   "zh": "三重组合验证美国本土蒸散（McCormick 等，2026）复核：表 1 互换、图 4 排名含 NaN、代码缺陷与 Zenodo v1 截断"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10160,7 +10646,9 @@
   "id": "legacy-f02fc958872a",
   "problem": "pool",
   "title": "Audit OEM update, AVK/DoF, Sy scaling, leakage, and prior cross-section",
-  "titles": {},
+  "titles": {
+   "zh": "由光谱光学厚度反演气溶胶成分复核：OEM 更新、平均核与自由度、Sy 缩放、数据泄漏与先验截面"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10181,7 +10669,9 @@
   "id": "legacy-c5c155d5c537",
   "problem": "pool",
   "title": "Audit of Lee et al. (2026) multi-layer SWE discretization, friction splitting, and Table 4-5 R^2",
-  "titles": {},
+  "titles": {
+   "zh": "泥石流与波浪传播的多层浅水模拟（Lee 等，2026）复核：离散格式、摩擦分裂与表 4、表 5 的 R²"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10202,7 +10692,9 @@
   "id": "legacy-5a8d49722259",
   "problem": "pool",
   "title": "Multi-regime mechanical, dynamical, geometric & formal-kernel counterexample audit",
-  "titles": {},
+  "titles": {
+   "zh": "胡克弹性定律的反例复核：力学、动力学、几何与形式化内核"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10223,7 +10715,9 @@
   "id": "legacy-2091fb45ea1e",
   "problem": "pool",
   "title": "Audit of Eq. (2) OC-OCD failure, inverted CF-CS 210Pb regression, and SAR pseudoreplication in Huyzentruyt et al. (2026)",
-  "titles": {},
+  "titles": {
+   "zh": "潮汐沼泽退化与碳埋藏（Huyzentruyt 等，2026）复核：式 (2)、210Pb 回归方向与伪重复"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10244,7 +10738,9 @@
   "id": "legacy-d13b4a6181f2",
   "problem": "pool",
   "title": "Quantitative audit & counterexamples for CRISP (Lyu & Yong, ESSD 2026)",
-  "titles": {},
+  "titles": {
+   "zh": "CRISP 多维逐日降水数据集（Lyu 与 Yong，2026）的定量复核与反例"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10286,7 +10782,9 @@
   "id": "legacy-d58cea28c83d",
   "problem": "pool",
   "title": "Quantitative audit of poro-LEFM scaling, tip stress Eq. (F1), and poro-VEVP code defects in Li et al. (2025)",
-  "titles": {},
+  "titles": {
+   "zh": "浮力驱动岩脉的连续塑性与断裂模型（Li 等，2025）复核：孔隙线弹性断裂标度、尖端应力式 (F1) 与代码缺陷"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10307,7 +10805,9 @@
   "id": "legacy-cdf4ad9020a1",
   "problem": "pool",
   "title": "Zero-shunt breakdown regimes (AC, thermal/magnetic, RF line, contact/diode) and kernel contract audit",
-  "titles": {},
+  "titles": {
+   "zh": "零分流电阻的失效情形：交流、热与磁、射频传输线、接触与二极管，以及内核契约复核"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10328,7 +10828,9 @@
   "id": "legacy-47b4a255eb46",
   "problem": "pool",
   "title": "Audit Eq. (2) loss units, spherical gradient metric, 14.24 C land sentinel, Table 3/4 arithmetic, and Zenodo L3S leakage in Zhao et al. (2026)",
-  "titles": {},
+  "titles": {
+   "zh": "多卫星 U-Net 海表温度重建（Zhao 等，2026）复核：损失函数单位、球面梯度、陆地填充值、表 3 与表 4 及数据泄漏"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10349,7 +10851,9 @@
   "id": "legacy-f151787dece9",
   "problem": "pool",
   "title": "Primary-source audit: Eq. (1) 1000x unit mismatch, TCH unbounded objective, phantom CSH/R²-vs-r, and Fig. 3 vs Fig. 11 partition impossibility",
-  "titles": {},
+  "titles": {
+   "zh": "分类器引导的全球陆地蒸散集成复核：式 (1) 单位相差 1000 倍、TCH 目标函数无下界、R² 与 r 混用及图 3、图 11 矛盾"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10370,7 +10874,9 @@
   "id": "legacy-92c38a492736",
   "problem": "pool",
   "title": "Audit aerosol evaluation bugs, 24x emission error, and mean-median radiative sign reversals",
-  "titles": {},
+  "titles": {
+   "zh": "气溶胶对北极云辐射效应的影响复核：评估代码错误、排放相差 24 倍与均值、中位数的辐射符号相反"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10391,7 +10897,9 @@
   "id": "legacy-286fa6e394dd",
   "problem": "pool",
   "title": "Quantitative audit of Agrawal & McCloskey (2024): Delta-A normalization, attenuation regression, correlation, and supplement defects",
-  "titles": {},
+  "titles": {
+   "zh": "基于模拟的地震动强度估计（Agrawal 与 McCloskey，2024）复核：ΔA 归一化、衰减回归、相关性与补充材料"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10412,7 +10920,9 @@
   "id": "legacy-f887be0e03f5",
   "problem": "pool",
   "title": "Composition-level counterexamples (quantization, loading, thermal, transient, kernel audit)",
-  "titles": {},
+  "titles": {
+   "zh": "电路组合层面的反例：量化、负载、热效应、瞬态与内核复核"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10433,7 +10943,9 @@
   "id": "legacy-42b158233fbc",
   "problem": "pool",
   "title": "Audit SIA surface-velocity formula, uncertainty propagation, 369-d baseline, and NetCDF georeferencing in Dobler et al. (2026)",
-  "titles": {},
+  "titles": {
+   "zh": "慢速冰川流动（Dobler 等，2026）复核：浅冰近似表面速度公式、不确定度传播、369 天基线与 NetCDF 地理坐标"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10454,7 +10966,9 @@
   "id": "legacy-8d39a9a736ca",
   "problem": "pool",
   "title": "Quantitative audit of TSEB-PT equations, LE-ET tables, and humidity/ET0 domains in Bates et al. (2026)",
-  "titles": {},
+  "titles": {
+   "zh": "作物蒸散与水分胁迫（Bates 等，2026）复核：TSEB-PT 方程、潜热与蒸散表、湿度和 ET0 的取值范围"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10475,7 +10989,9 @@
   "id": "legacy-6a171ad4578e",
   "problem": "pool",
   "title": "Audit of cp=1080 bias, staggered np.gradient CRH, [1:] CRH_bar shift, and IWP inflation in Sepulveda Araya et al. (ACP 2025)",
-  "titles": {},
+  "titles": {
+   "zh": "冰晶复杂度与冰云辐射加热（Sepulveda Araya 等，2025）复核：cp=1080 偏差、交错网格梯度、数组错位与冰水路径偏大"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10496,7 +11012,9 @@
   "id": "legacy-d0ecd12e6c00",
   "problem": "pool",
   "title": "Audit of Korb et al. (2026) stratified ABL LBM equations, VirtualFluids v0.3.0, and archived data",
-  "titles": {},
+  "titles": {
+   "zh": "稳定层结大气边界层的格子玻尔兹曼大涡模拟（Korb 等，2026）复核：方程、VirtualFluids v0.3.0 与存档数据"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10517,7 +11035,9 @@
   "id": "legacy-674c80b24a8c",
   "problem": "pool",
   "title": "Five-regime counterexample audit of Ohm's S=A/L -&gt; V=IR bridge and kernel voltage contract",
-  "titles": {},
+  "titles": {
+   "zh": "欧姆由 S=A/L 到 V=IR 的推导与内核电压契约：五种情形的反例"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10538,7 +11058,9 @@
   "id": "legacy-5e0c06afb17f",
   "problem": "pool",
   "title": "Audit of Yang et al. (2026) ACP: TEM/RI/O3 equation defects, SD-WACCM6 GWD mismatch, and 2002 ENSO/SSW confounder",
-  "titles": {},
+  "titles": {
+   "zh": "印度洋海温对南半球影响（Yang 等，2026）复核：TEM、RI 与 O3 方程、重力波拖曳不一致及 2002 年混杂因素"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10559,7 +11081,9 @@
   "id": "legacy-9c49150a7345",
   "problem": "pool",
   "title": "Audit benchmark leakage, sign-agreement threshold, period mismatch, and Table S4 in Heselschwerdt et al. (2026)",
-  "titles": {},
+  "titles": {
+   "zh": "极端降水对蓝绿水分配的影响（Heselschwerdt 等，2026）复核：基准泄漏、符号一致阈值、时段不一致与表 S4"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10580,7 +11104,9 @@
   "id": "legacy-d439d36c7cf4",
   "problem": "pool",
   "title": "Stratospheric radiative kernel delp, SSA, SZA, and Fig. 9 audit",
-  "titles": {},
+  "titles": {
+   "zh": "热带气溶胶和云的辐射加热率复核：平流层核函数的气压差、单次散射反照率、太阳天顶角与图 9"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10601,7 +11127,9 @@
   "id": "legacy-8c016782657e",
   "problem": "pool",
   "title": "Audit AMOC saddle-node Airy scaling, reduced-model branch domain, and E-CCM figure bugs",
-  "titles": {},
+  "titles": {
+   "zh": "AMOC 崩溃的鞍结分岔复核：Airy 标度、简化模型分支的定义域与 E-CCM 图件错误"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10622,7 +11150,9 @@
   "id": "legacy-665a0d156ad9",
   "problem": "pool",
   "title": "Formal obligations reconciliation, bit-width/chain overflow atlas, negative-control gap, and missing algebraic laws for `series`",
-  "titles": {},
+  "titles": {
+   "zh": "series 模型的形式化义务核对：位宽与链式溢出、负对照缺口和缺少的代数定律"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10643,7 +11173,9 @@
   "id": "legacy-b3c3cda62ce2",
   "problem": "pool",
   "title": "Audit uncertainty propagation, diurnal indexing, calendar gaps, and baseline closure in Daves et al. (ESSD 2026)",
-  "titles": {},
+  "titles": {
+   "zh": "爱尔兰 Malin Head 海温长序列（Daves 等，2026）复核：不确定度传播、日内索引、日历缺口与基准闭合"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10664,7 +11196,9 @@
   "id": "legacy-1d31852d6324",
   "problem": "pool",
   "title": "Audit EURO-SUPREME variance decomposition, Fig. 7 averaging sign, and UK ARF double-counting",
-  "titles": {},
+  "titles": {
+   "zh": "EURO-SUPREME 次日降水极值复核：方差分解、图 7 的平均符号与英国 ARF 重复计入"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10685,7 +11219,9 @@
   "id": "legacy-f4e7a97cc242",
   "problem": "pool",
   "title": "Audit detrained cirrus Eq. (2) sign, lifecycle dilation sign reversal, and Zenodo NetCDF defects",
-  "titles": {},
+  "titles": {
+   "zh": "脱离对流的卷云寿命与高云辐射效应复核：式 (2) 符号、生命周期延长的符号反转与 NetCDF 缺陷"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10706,7 +11242,9 @@
   "id": "legacy-d3c717982296",
   "problem": "pool",
   "title": "Quantitative & code-vs-paper audit of van der Laan et al. (2026, WES 11, 2647-2668)",
-  "titles": {},
+  "titles": {
+   "zh": "风机 CFD 替代模型（van der Laan 等，2026）的定量复核与代码对照"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10727,7 +11265,9 @@
   "id": "legacy-6ba1cbf3d059",
   "problem": "pool",
   "title": "End-to-end trust-chain, compositional Hoare soundness, and overflow atlas counterexample audit",
-  "titles": {},
+  "titles": {
+   "zh": "电路模型的端到端信任链、组合 Hoare 可靠性与溢出反例"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10748,7 +11288,9 @@
   "id": "legacy-43ac205dabf7",
   "problem": "pool",
   "title": "Bedmap Himalayas dataset, dv/dt sign, and clutter-code audit",
-  "titles": {},
+  "titles": {
+   "zh": "Bedmap Himalayas 复核：数据集、dv/dt 符号与杂波代码"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10769,7 +11311,9 @@
   "id": "legacy-f0a483106e3d",
   "problem": "pool",
   "title": "Audit of Debeire et al. (2025): NetCDF label scrambling, invalid quadratic p-values, F1/asymmetry & quantile defects",
-  "titles": {},
+  "titles": {
+   "zh": "陆地降水预估的因果约束（Debeire 等，2025）复核：NetCDF 标签错乱、二次项 p 值无效、F1 与分位数缺陷"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10790,7 +11334,9 @@
   "id": "legacy-6eb2c874bdf1",
   "problem": "pool",
   "title": "Audit of Fiddes et al. (2024) Southern Ocean cloud ML/SHAP bias evaluation",
-  "titles": {},
+  "titles": {
+   "zh": "南大洋云辐射偏差的机器学习评估（Fiddes 等，2024）复核：SHAP 与偏差评价"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10811,7 +11357,9 @@
   "id": "legacy-03fc4294fe54",
   "problem": "pool",
   "title": "Audit Barry et al. (2023) AMT PV irradiance/COD model, PVRAD code, and Zenodo archive",
-  "titles": {},
+  "titles": {
+   "zh": "光伏系统反演辐照度与云光学厚度（Barry 等，2023）复核：AMT 论文模型、PVRAD 代码与 Zenodo 存档"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10832,7 +11380,9 @@
   "id": "legacy-81d8e41be91a",
   "problem": "pool",
   "title": "Four-layer 1827/1841 errata, Gauss-law floating-potential refutation & §§18-29 audit",
-  "titles": {},
+  "titles": {
+   "zh": "欧姆 1827 年与 1841 年文本勘误、高斯定律对浮动电势的反驳与第 18 至 29 节复核"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10853,7 +11403,9 @@
   "id": "legacy-dfb272cc4a6f",
   "problem": "pool",
   "title": "Audit of Hartl et al. (2026) AGI5: Table S4 pd.cut drop, buffer uncertainty, Table S3 mean/median & PANGAEA join defects",
-  "titles": {},
+  "titles": {
+   "zh": "奥地利冰川清单 AGI5（Hartl 等，2026）复核：表 S4 分组遗漏、缓冲区不确定度、表 S3 均值与中位数和 PANGAEA 连接"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10874,7 +11426,9 @@
   "id": "legacy-5c21eb17cee7",
   "problem": "pool",
   "title": "Quantitative, code, dataset, and checkpoint audit of Franch et al. (2025) GPTCast",
-  "titles": {},
+  "titles": {
+   "zh": "GPTCast 降水临近预报（Franch 等，2025）复核：数值、代码、数据集与模型检查点"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10895,7 +11449,9 @@
   "id": "legacy-331de3bfa620",
   "problem": "pool",
   "title": "Audit reversed mass weights, NWP tile misregistration, and Eq. (4) vs Eq. (2) in Keshtgar et al. (2024)",
-  "titles": {},
+  "titles": {
+   "zh": "理想温带气旋的云辐射加热（Keshtgar 等，2024）复核：质量权重颠倒、NWP 分块错位与式 (4)、(2)"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10916,7 +11472,9 @@
   "id": "legacy-6d012860f77a",
   "problem": "pool",
   "title": "Audit Larsén et al. (2026) offshore TI LUT stability, roughness, Appendix B, Table 1, and code defects",
-  "titles": {},
+  "titles": {
+   "zh": "全球海上湍流强度模拟（Larsén 等，2026）复核：查找表稳定度、粗糙度、附录 B、表 1 与代码"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10937,7 +11495,9 @@
   "id": "legacy-bfd5a06ebd17",
   "problem": "pool",
   "title": "Zero-busbar counterexamples, rounding/IEEE-754 non-associativity, and kernel/parallel audit",
-  "titles": {},
+  "titles": {
+   "zh": "并联电路的零母线反例、舍入与 IEEE-754 不满足结合律及内核复核"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10958,7 +11518,9 @@
   "id": "legacy-e2017c44dce9",
   "problem": "pool",
   "title": "Audit of Gardner et al. (2023) GEMB v1.0: MO stability bugs, SmbFAC /1000 error, Eq. 7-8 defects & compaction/hysteresis failures",
-  "titles": {},
+  "titles": {
+   "zh": "GEMB v1.0 冰川能量与物质平衡模型（Gardner 等，2023）复核：MO 稳定度错误、SmbFAC 相差 1000 倍、式 (7)、(8) 与压实"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -10979,7 +11541,9 @@
   "id": "legacy-763f2650e6f1",
   "problem": "pool",
   "title": "Quantitative, R-code, NetCDF, and topology audit of Thomson et al. (2026) global ET trends",
-  "titles": {},
+  "titles": {
+   "zh": "全球蒸散趋势（Thomson 等，2026）复核：数值、R 代码、NetCDF 与拓扑"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11000,7 +11564,9 @@
   "id": "legacy-8a130eda731d",
   "problem": "pool",
   "title": "Audit CRH budget double-counting, 3-day subsetting, unit errors, and microphysics Eqs. (4)-(12) in Sullivan et al. (2023)",
-  "titles": {},
+  "titles": {
+   "zh": "北大西洋云辐射加热（Sullivan 等，2023）复核：收支重复计入、3 天抽样、单位与微物理式 (4) 至 (12)"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11021,7 +11587,9 @@
   "id": "legacy-2192839b2af5",
   "problem": "pool",
   "title": "Audit SWEET v1.0 (GMD 2026): REXI Eq. (5) sign error, Polvani defects, benchmark mismatches, and lake-at-rest / wet-dry invariants",
-  "titles": {},
+  "titles": {
+   "zh": "SWEET v1.0 浅水方程测试环境（GMD，2026）复核：REXI 式 (5) 符号、Polvani 算例、基准差异与静水和干湿不变量"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11042,7 +11610,9 @@
   "id": "legacy-10a86f24f99b",
   "problem": "pool",
   "title": "Audit of Schlutow et al. (2026) BLDFM: TSEI3 sign bug, linear-shooting blow-up, 1st-order MOST & convergence/MOST/unit defects",
-  "titles": {},
+  "titles": {
+   "zh": "BLDFM 边界层扩散与足迹模型（Schlutow 等，2026）复核：TSEI3 符号、线性打靶法发散、一阶 MOST 与单位"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11063,7 +11633,9 @@
   "id": "legacy-8b318ec4a01a",
   "problem": "pool",
   "title": "Audit of Shapero et al. (2021) icepack v1.0: 4x HybridModel shear bug, 840.9x Fig. 4 mass error, 1st-order LaxWendroff & broken L-BFGS",
-  "titles": {},
+  "titles": {
+   "zh": "icepack v1.0（Shapero 等，2021）复核：HybridModel 剪切相差 4 倍、图 4 质量误差、一阶 LaxWendroff 与 L-BFGS"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11105,7 +11677,9 @@
   "id": "legacy-e6da56f37585",
   "problem": "pool",
   "title": "Audit uncapped 1585x bacterial INP extrapolation, 2.01x power-law CRE inflation, and 3 vs 5 um fungal spore mismatch in Kawai et al. (2026)",
-  "titles": {},
+  "titles": {
+   "zh": "多种气溶胶冰核粒子的全球模拟（Kawai 等，2026）复核：细菌外推未设上限、幂律云辐射效应偏大与真菌孢子粒径不一致"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11126,7 +11700,9 @@
   "id": "legacy-9da9117d1561",
   "problem": "pool",
   "title": "Audit SERGHEI v2.1 / SERGHEI-LPT (GMD 2025): SWE Eq. (2)-(3) & dispersion errors, 1st-order RK4 collapse, broken random walk, and wet-dry LPT coupling",
-  "titles": {},
+  "titles": {
+   "zh": "SERGHEI v2.1 粒子输运模型（GMD，2025）复核：浅水方程式 (2)、(3)、弥散项、RK4 降为一阶、随机游走与干湿耦合"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11147,7 +11723,9 @@
   "id": "legacy-af5679a86b2d",
   "problem": "pool",
   "title": "Audit of Jafari & Lehning (2026) SNOWPACKFoam: 2x vapor double-counting, MPI velocity reduction bug, Eqs. (1)-(2) sign error, Celsius fallacy & paired Ra-Nu proof",
-  "titles": {},
+  "titles": {
+   "zh": "冻原积雪自然对流模型 SNOWPACKFoam（Jafari 与 Lehning，2026）复核：水汽重复计入、MPI 归约、式 (1)、(2) 符号与摄氏温度误用"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11168,7 +11746,9 @@
   "id": "legacy-b3f1d256ff41",
   "problem": "pool",
   "title": "Audit of Ramme et al. (2025) FRISIAv1.0 & FRIDAv2.1: no-op SLR randomization, 24x productivity inversion, Eq. 5-18 & Table B2 errors, omitted VLM",
-  "titles": {},
+  "titles": {
+   "zh": "FRISIA v1.0 与 FRIDA v2.1 海平面影响模型（Ramme 等，2025）复核：随机化未生效、生产率颠倒、公式与表 B2 错误"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11189,7 +11769,9 @@
   "id": "legacy-052c59774930",
   "problem": "pool",
   "title": "Error-propagation, Hamming-filter, moving-window, Fibonacci-grid, and metadata audit of Hahn et al. (2026) H SAF ASCAT SSM",
-  "titles": {},
+  "titles": {
+   "zh": "H SAF ASCAT 土壤水分产品（Hahn 等，2026）复核：误差传播、Hamming 滤波、滑动窗口、斐波那契网格与元数据"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11210,7 +11792,9 @@
   "id": "legacy-4b52474ee4a5",
   "problem": "pool",
   "title": "Audit Fig. 10 -3.74 W m^-2 bias flip, Fig. 5b h_data[0] broadcast bug, Fig. 3 swapped axes, Fig. 8 5-core leak, Fig. S4 16.9x error bars, and 60x cooling-rate error in Jones et al. (2024)",
-  "titles": {},
+  "titles": {
+   "zh": "对流云生命周期与辐射效应（Jones 等，2024）复核：图 10 偏差符号、图 5b 广播错误、图 3 坐标轴、误差棒与冷却率"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11231,7 +11815,9 @@
   "id": "legacy-b1e3a8366e91",
   "problem": "pool",
   "title": "Audit Yoshimura (2022, GMD 15): DFS Eq. (64)/(94)/(101)/(B10-B11)/(I6)/(I14) errors, Supplement Table S2 energy-as-mass mislabeling, Helmholtz cache bug, and lake-at-rest / wet-dry probe",
-  "titles": {},
+  "titles": {
+   "zh": "球面双傅里叶级数方法（Yoshimura，2022）复核：多处公式错误、表 S2 误标、Helmholtz 缓存与静水、干湿检验"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11252,7 +11838,9 @@
   "id": "legacy-4c48e64db1af",
   "problem": "pool",
   "title": "Audit of Adams et al. (2026) Socrates 24.11 photolysis: Ly-a QY aliasing (CH4/C2H6), CH3/OCS truncation, Fig. 13 0.02 AU (4x flux) error & Zenodo archive defects",
-  "titles": {},
+  "titles": {
+   "zh": "Socrates 24.11 光解速率（Adams 等，2026）复核：Ly-α 量子产率、CH3/OCS 截断、图 13 通量与 Zenodo 存档"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11273,7 +11861,9 @@
   "id": "legacy-3a38a5a41bf6",
   "problem": "pool",
   "title": "Audit of Treu et al. (2024) HCC & Watson (2022): 1000x MDT bug, unfixed rescale(data), validation/selection-bias errors, VLM confounding",
-  "titles": {},
+  "titles": {
+   "zh": "逐小时沿海水位重建（Treu 等，2024）与 Watson（2022）复核：MDT 相差 1000 倍、缩放错误、验证与选择偏差、垂直地表运动"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11315,7 +11905,9 @@
   "id": "legacy-ba7383bcc6be",
   "problem": "pool",
   "title": "Audit 43% vs +75.4% transfer error, Fig. 8/Abstract/Sect. 3.1 contradictions, Fig. S7a 2x rate bug, NetCDF sigma/lat corruptions, Table 3 math, and Fig. S10 p&lt;0.01 failure in Sigl et al. (2022)",
-  "titles": {},
+  "titles": {
+   "zh": "火山平流层硫注入与气溶胶光学厚度（Sigl 等，2022）复核：传递误差、图 8 与正文矛盾、图 S7a 速率相差 2 倍与 NetCDF 错误"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11336,7 +11928,9 @@
   "id": "legacy-9f5b1de5bf0b",
   "problem": "pool",
   "title": "Audit Pynaert et al. (2025, WES 10): Eqs. (11)/(12)/(28)-(30)/(A3) errors, live f_aero_CFDFW.py transposed update_dcm bug, asymmetric J, ABL UDF NaN & roughness mismatches",
-  "titles": {},
+  "titles": {
+   "zh": "机载风能系统气动伺服模拟（Pynaert 等，2025）复核：公式错误、update_dcm 转置、惯量不对称、NaN 与粗糙度不一致"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11357,7 +11951,9 @@
   "id": "legacy-75f95ba3e765",
   "problem": "pool",
   "title": "Audit of Gunell et al. (2021) Rosetta 67P ion acoustic waves: 2-pop OML T_ec (2.8x-3.0x) defect, hidden m=6 outbound pole order, scalar-|B| curl & Landau damping length",
-  "titles": {},
+  "titles": {
+   "zh": "Rosetta 彗星离子声波（Gunell 等，2021）复核：双群体电子温度、外向极点阶数、旋度计算与 Landau 阻尼长度"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11378,7 +11974,9 @@
   "id": "legacy-fbc70d004797",
   "problem": "pool",
   "title": "Audit of Depsky et al. (2023) DSCIM-Coastal v1.1 & Guaraglia et al. (2026): 1000x seawall land-rent bug, movefactor/GDP errors, lookup/collapse bugs, datum/VLM contract",
-  "titles": {},
+  "titles": {
+   "zh": "DSCIM-Coastal v1.1（Depsky 等，2023）与 Guaraglia 等（2026）复核：海堤地租相差 1000 倍、GDP 与迁移系数、查找表和基准面"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11399,7 +11997,9 @@
   "id": "legacy-e356d06b5487",
   "problem": "pool",
   "title": "Equation, p.w.a. estimator, aridity-index, PANGAEA GeoTIFF, validation-leakage, and Thornthwaite contract audit of Aschonitis et al. (2022)",
-  "titles": {},
+  "titles": {
+   "zh": "Thornthwaite 潜在蒸散全球校正（Aschonitis 等，2022）复核：公式、加权估计、干旱指数、GeoTIFF 与验证泄漏"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11441,7 +12041,9 @@
   "id": "legacy-e5f48e0d6e03",
   "problem": "pool",
   "title": "Audit Zhou et al. (2020, GMD 13): Lake-at-rest CRK4/CRK3 0/0 NaN, wet-dry negativity, NRK4 Eq. (37)-(44) tau contradiction, topography & L2-norm errors, live TMCORE v1.0 bugs",
-  "titles": {},
+  "titles": {
+   "zh": "任意结构 C 网格的平方守恒格式（Zhou 等，2020）复核：静水状态 0/0、干湿负水深、NRK4 的 τ 矛盾与 TMCORE v1.0 错误"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11462,7 +12064,9 @@
   "id": "legacy-c17f7c938da4",
   "problem": "pool",
   "title": "Audit of Lv et al. (2024) polar ice-cutting fracture model: Eq. (12) pi/4 pole & sign error, missing N=3 in Eq. (13) (p=2.1e-9), Fig. 12-13 swaps/rake inversion & LEFM size effect",
-  "titles": {},
+  "titles": {
+   "zh": "极地冰切削断裂模型（Lv 等，2024）复核：式 (12) 极点与符号、式 (13) 缺少 N=3、图 12 与图 13 互换及尺寸效应"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11505,7 +12109,9 @@
   "id": "legacy-86b8edf4fd5b",
   "problem": "pool",
   "title": "Audit of Mu et al. (2025) 945-Gauge Sea Level Reconstruction: Non-PSD Covariance, Kalman Forcing Omission, Jump/VLM Contamination & Modeler Contract",
-  "titles": {},
+  "titles": {
+   "zh": "945 个验潮站的海平面重建（Mu 等，2025）复核：协方差非半正定、Kalman 强迫遗漏、跳变与垂直地表运动"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11547,7 +12153,9 @@
   "id": "legacy-ed35ed5e46b9",
   "problem": "pool",
   "title": "Audit impossible ARM_SGP AERONET Level 2.0 SSA claim, SGP-mislabeled-as-Beijing Figs. 5 & 7, Fig. 4 vs Table 1 675 nm contradictions, in-sample Fig. 9 duplication, and Chiliński (2019) Eq.",
-  "titles": {},
+  "titles": {
+   "zh": "AI 反演气溶胶光学厚度与单次散射反照率复核：AERONET 数据说明、站点误标、675 nm 矛盾与样本内验证"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11568,7 +12176,9 @@
   "id": "legacy-31ab5e3a2a4b",
   "problem": "pool",
   "title": "Audit Korb et al. (2026, WES 11): Eq. (17) 3x viscosity error, Eq.",
-  "titles": {},
+  "titles": {
+   "zh": "风电场格子玻尔兹曼方法综述（Korb 等，2026）复核：式 (17) 的黏度相差 3 倍及其他公式"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11589,7 +12199,9 @@
   "id": "legacy-f5ce607196e0",
   "problem": "pool",
   "title": "Audit of Bonino et al. (2022) NEMO4 bulk fluxes: ECMWF z0&lt;=1mm cap & Cen^2 bug, 10x/4x/Pacific warm-layer bugs, CdNC_CeEC_NS gustiness leakage & Yao-Shi (2026) comparison",
-  "titles": {},
+  "titles": {
+   "zh": "NEMO4 海气通量整体参数化（Bonino 等，2022）复核：ECMWF 粗糙度上限、Cen² 错误、暖层代码与阵风项泄漏"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11610,7 +12222,9 @@
   "id": "legacy-71e3eaaafc0d",
   "problem": "pool",
   "title": "Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied Eq. (1)/539 Density Model, 10x Unteraar Unit Corruption & UG1 Cross-Paper Contract",
-  "titles": {},
+  "titles": {
+   "zh": "瑞士冰川单点物质平衡数据集（Geibel 等，2022）复核：式 (2)、未使用的密度模型、Unteraar 单位相差 10 倍与跨论文一致性"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11631,7 +12245,9 @@
   "id": "legacy-1936f44365ff",
   "problem": "pool",
   "title": "Live Zenodo BMA-ET NetCDF-3 archive, Supplement TCH/BTCH math, Tables 2-3, and cross-paper fusion contract audit of Wu et al. (2025)",
-  "titles": {},
+  "titles": {
+   "zh": "全球陆地蒸散多数据集融合（Wu 等，2025）复核：Zenodo 数据、补充材料中的 TCH/BTCH 推导与表 2、表 3"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11652,7 +12268,9 @@
   "id": "legacy-99b828807539",
   "problem": "pool",
   "title": "Audit undisclosed MOSAiC-ACA flight exclusions (76.6% sea-ice loss), Table 1 denominator/censoring bias, bimodal-median seasonal reversal, 10^6x LWC unit error, fixed-F_dw algebra, and Arouf et al.",
-  "titles": {},
+  "titles": {
+   "zh": "弥散冰区航空云辐射效应观测复核：未说明的航次剔除、表 1 分母与删失偏差、双峰中位数反转与液态水含量单位"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11673,7 +12291,9 @@
   "id": "legacy-58ff110f978e",
   "problem": "pool",
   "title": "Audit Bonomelli et al. (2025, ESurf 13): inverted Sobol Eq. (8), sign-flipped Bingham Eq. (21) & +58% prose error, unphysical cos(theta) vertical-cliff collapse, unrecomputed Table 3/5 & stale Fig.",
-  "titles": {},
+  "titles": {
+   "zh": "浅水模型校准中的解析解（Bonomelli 等，2025）复核：Sobol 式 (8) 颠倒、Bingham 式 (21) 符号、陡坡极限与表 3、表 5"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11694,7 +12314,9 @@
   "id": "legacy-058b8b1951b5",
   "problem": "pool",
   "title": "Audit of Cao et al. (2021) ESSD SSTG: Table 1/2 SI bounds impossibility, broken Eqs. (1)/(7)/(19)/(28) & missing GOTM cool-skin, 4x Taylor labels, broken code.rar & 2002_SSTG raster audit",
-  "titles": {},
+  "titles": {
+   "zh": "全球海表温度数据集 SSTG（Cao 等，2021）复核：表 1、表 2 的取值范围、四个公式、泰勒图标注、代码与 2002 年栅格"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11715,7 +12337,9 @@
   "id": "legacy-3e1ab1bd65da",
   "problem": "pool",
   "title": "Audit of Ibrahim & Sun (2026) NW Africa Sea Level Budget: Geocentric-vs-Relative VLM Sign Inversion, Non-RLR PSMSL 2036 & NGL GNSS Audit, Barometric Contradiction & Continuity Errors",
-  "titles": {},
+  "titles": {
+   "zh": "热带大西洋海平面收支（Ibrahim 与 Sun，2026）复核：垂直地表运动符号、PSMSL 与 GNSS 台站、气压与连续性"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11736,7 +12360,9 @@
   "id": "legacy-7c8cc920e32e",
   "problem": "pool",
   "title": "Unweighted continental/decadal aggregation, Table 14 July-selection bug, Eq. (1) 10^6x unit error, and cross-scale pipeline audit of Elnashar et al. (2021)",
-  "titles": {},
+  "titles": {
+   "zh": "1982–2019 年全球实际蒸散合成（Elnashar 等，2021）复核：未加权汇总、表 14 的 7 月筛选、式 (1) 单位与跨尺度流程"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11778,7 +12404,9 @@
   "id": "legacy-44942919bf15",
   "problem": "pool",
   "title": "Audit Feulner et al. (2023, ESD 14): Eq. (1) lmfit2 stall at a3=1+2^-52 (2.67x chi2, 10x sigma_a1), 1200 Ma 570/580 ppm split, swapped Fig.",
-  "titles": {},
+  "titles": {
+   "zh": "水行星雪球分岔（Feulner 等，2023）复核：式 (1) 拟合停滞、1200 Ma 的 570/580 ppm 差异与图件互换"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11799,7 +12427,9 @@
   "id": "legacy-0bd2ce30f052",
   "problem": "pool",
   "title": "Audit of Richter et al. (2026) TC Bayesian COSIPY: PyMC observed= double-counting & Stage-1 SLA leakage, standardized KS test, albedo.py global 0.30 bug, 10x pf prior & LHS2/SEB audit",
-  "titles": {},
+  "titles": {
+   "zh": "冰川表面能量平衡的贝叶斯校准（Richter 等，2026）复核：重复计入观测、第一阶段数据泄漏、KS 检验与反照率代码"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11820,7 +12450,9 @@
   "id": "legacy-16d86ac46e95",
   "problem": "pool",
   "title": "Audit of Fu et al. (2025) CWV & SST CDR: NetCDF 273.15 K Unit & Sentinel-Merge Corruption, Table 4 Sign/Log-Square Errors, Error Covariance & GNSS/Covariance Contradictions",
-  "titles": {},
+  "titles": {
+   "zh": "大气水汽与海表温度气候数据集（Fu 等，2025）复核：NetCDF 单位、哨兵值合并、表 4 与误差协方差"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11841,7 +12473,9 @@
   "id": "legacy-be0220429f34",
   "problem": "pool",
   "title": "Falsified whole-TP p&lt;0.05 trends, conflicting East-West partitions, 496 vs 515 mm mass contradiction, SEBS Eqs. (2)/(6)/(8) bugs, and ERA5 cross-paper audit of Han et al. (2021)",
-  "titles": {},
+  "titles": {
+   "zh": "青藏高原实际蒸散长期变化（Han 等，2021）复核：全区趋势显著性、东西分区、496 与 515 mm 矛盾及 SEBS 公式"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11862,7 +12496,9 @@
   "id": "legacy-45b9865f9cab",
   "problem": "pool",
   "title": "Audit global-spherical windspharm Helmholtz confounding (7.12x budget closure & sign reversals), Fig. 9 ddtbnd omission, Eq. (9) 1/Delta_sigma singularity, Fig. 6 10x-64x labels, and Fig.",
-  "titles": {},
+  "titles": {
+   "zh": "理想气旋的云辐射影响复核：全球球面 Helmholtz 分解的混杂、图 9 遗漏项、式 (9) 奇点与图 6 标注"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11883,7 +12519,9 @@
   "id": "legacy-dfe8746052bd",
   "problem": "pool",
   "title": "Audit Li et al. (2026, HESS 30): SH/FCC crystal mislabeling & Kepler reversal, fixed-porosity confounding, Eq. (8) missing theta_m (2.47x), 11x-69x Table 2 split, 163x-252x Fig.",
-  "titles": {},
+  "titles": {
+   "zh": "多孔介质中涡旋对溶质运移的影响（Li 等，2026）复核：SH 与 FCC 晶体误标、固定孔隙率混杂、式 (8) 缺少 θ_m 与表 2"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11904,7 +12542,9 @@
   "id": "legacy-914daa779fb4",
   "problem": "pool",
   "title": "Audit of Hank et al. (2026) TC BASLI-VGS Pine Island Glacier: 1/293 likelihood tempering rank reversal, Eq.",
-  "titles": {},
+  "titles": {
+   "zh": "Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11925,7 +12565,9 @@
   "id": "legacy-495b0761e3ad",
   "problem": "pool",
   "title": "Forensic Audit of DINCAE 1.0 (Barth et al., GMD 2020): Disabled Dropout, Missing 2π Seasonality, Table 2 Depth-Ablation Swap, Output-Layer & Loss/Averaging Contradictions",
-  "titles": {},
+  "titles": {
+   "zh": "DINCAE 1.0（Barth 等，2020）复核：dropout 未启用、季节项缺少 2π、表 2 深度消融互换及损失与平均的矛盾"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11946,7 +12588,9 @@
   "id": "legacy-9fa900cf1c39",
   "problem": "pool",
   "title": "Asymmetric Bessel SD rank flips in Fig. 10, undisclosed 22.2% G6/G7 dropout & 12-vs-8 site leak, floor()/Forest-Bias contradictions, code/Eq. bugs, and ET_a-vs-ET_0 cross-paper audit of Mwangi et al.",
-  "titles": {},
+  "titles": {
+   "zh": "长期蒸散集合估计的不确定性（Mwangi 等）复核：图 10 排序、未说明的 22.2% 剔除、站点数泄漏与 ETa、ET0 对照"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -11988,7 +12632,9 @@
   "id": "legacy-f33ab5bd585d",
   "problem": "pool",
   "title": "Audit Kmec & Sir (2024, HESS 28): Eq. (8) / main.py double-negated bottom vacuum sink (23x-58x, S&lt;0.01), silent 56%-63% top-flux clamping, Eq.",
-  "titles": {},
+  "titles": {
+   "zh": "非饱和多孔介质二维重力流（Kmec 与 Sir，2024）复核：式 (8) 与 main.py 的底部边界双重取负及顶部通量截断"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12009,7 +12655,9 @@
   "id": "legacy-772512430d46",
   "problem": "pool",
   "title": "Audit of Doong et al. (2019) ESSD Coastal Typhoon SST Drops: stale 34-typhoon Figs. 5 & 7 suppressing R^2=0.254 wind correlation, Morakot Table 4 Hualien/Suao contradictions & PANGAEA 895002 QC failures",
-  "titles": {},
+  "titles": {
+   "zh": "台风引起的沿海海温骤降（Doong 等，2019）复核：图 5、图 7 未更新、莫拉克台站数据矛盾与 PANGAEA 质量控制"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12030,7 +12678,9 @@
   "id": "legacy-f757617442c7",
   "problem": "pool",
   "title": "audit(sea-3ec376093386): PSMSL primary-data falsification of annual OLS, GIA baseline, and VLM contract",
-  "titles": {},
+  "titles": {
+   "zh": "中欧海上航线海平面上升与极端事件复核：PSMSL 原始数据否定年均线性趋势、GIA 基准与垂直地表运动"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12051,7 +12701,9 @@
   "id": "legacy-601a1351bf1f",
   "problem": "pool",
   "title": "unmasked CLMS SWI LowQFLAG (0.6350) corruption, snow-filtering asymmetry, and Table 4/S1 contradictions in Heistermann et al. (2026)",
-  "titles": {},
+  "titles": {
+   "zh": "宇宙射线中子土壤水分监测（Heistermann 等，2026）复核：CLMS SWI 质量标志未屏蔽、积雪筛选不对称与表 4、表 S1 矛盾"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12093,7 +12745,9 @@
   "id": "legacy-e463023b61a1",
   "problem": "pool",
   "title": "pH Eq. (8)/Fig. 4b-c inversion, Nernst-Planck Eq. (12) flux ratio, and velocity/MSD/Table 2 contradictions",
-  "titles": {},
+  "titles": {
+   "zh": "横向混合与反应实验复核：pH 式 (8) 与图 4b、4c 颠倒、Nernst-Planck 式 (12) 通量比及表 2 矛盾"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12114,7 +12768,9 @@
   "id": "legacy-71f9e587a4ec",
   "problem": "pool",
   "title": "audit(phonon-81e38ba225b3): brucite Table 6 parity swap, lizardite Birge-Sponer, and Talwar (2024) unitarity defects",
-  "titles": {},
+  "titles": {
+   "zh": "近红外分子泛频与双声子谱带复核：水镁石表 6 宇称互换、利蛇纹石 Birge-Sponer 与 Talwar（2024）的幺正性"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12135,7 +12791,9 @@
   "id": "legacy-3f377687a2b2",
   "problem": "pool",
   "title": "Schiaparelli Glacier GPR dataset & figure counterexamples (Gacitúa et al., 2021)",
-  "titles": {},
+  "titles": {
+   "zh": "Schiaparelli 冰川探地雷达数据（Gacitúa 等，2021）：数据集与图件的反例"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12156,7 +12814,9 @@
   "id": "legacy-98ef89078314",
   "problem": "pool",
   "title": "audit(evap-5c95afc0f025): Table 2 PET equation, reproducibility, and metric-table counterexamples (Tanguy et al., 2018)",
-  "titles": {},
+  "titles": {
+   "zh": "英国潜在蒸散历史格点重建（Tanguy 等，2018）的反例：表 2 方程、可重复性与指标表"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12177,7 +12837,9 @@
   "id": "legacy-1ef4584b4856",
   "problem": "pool",
   "title": "Zong (2022) ULF wave-particle equations, Table 1, citation premises & STORM comparison",
-  "titles": {},
+  "titles": {
+   "zh": "超低频波与粒子相互作用综述（Zong，2022）复核：公式、表 1、引用前提及与 STORM 的比较"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12198,7 +12860,9 @@
   "id": "legacy-7301fde84a99",
   "problem": "pool",
   "title": "CLBM/ALM kernel, relaxation, cumulant, limiter & Sect. 7 contradictions (Asmuth et al. 2020)",
-  "titles": {},
+  "titles": {
+   "zh": "风机尾流的格子玻尔兹曼致动线模拟（Asmuth 等，2020）复核：核函数、松弛、累积量、限制器与第 7 节矛盾"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12219,7 +12883,9 @@
   "id": "legacy-5f662e32e9cb",
   "problem": "pool",
   "title": "VIIRS nighttime AOD partition MSE impossibility, Table 1 non-monotonicity & 2019/2026 contract incompatibilities",
-  "titles": {},
+  "titles": {
+   "zh": "VIIRS 夜间气溶胶光学厚度复核：分组均方误差不可能成立、表 1 非单调及 2019 与 2026 版本不相容"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12261,7 +12927,9 @@
   "id": "legacy-016450d9c51c",
   "problem": "pool",
   "title": "Table 2 impossibilities, phantom PP18 datum, misattributions & Eq. (8)/(15) defects in Cochran et al. (2026)",
-  "titles": {},
+  "titles": {
+   "zh": "蒸散分割综述（Cochran 等，2026）复核：表 2 的矛盾、PP18 数据、引用归属与式 (8)、(15)"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12282,7 +12950,9 @@
   "id": "legacy-e7fca8ea86d5",
   "problem": "pool",
   "title": "Menura (Behar et al. 2022) Ohm/Faraday/CAM/spectra equations & Zenodo v1.0 code",
-  "titles": {},
+  "titles": {
+   "zh": "Menura 太阳风模拟代码（Behar 等，2022）复核：Ohm、Faraday、CAM 与谱方程及 Zenodo v1.0 代码"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12303,7 +12973,9 @@
   "id": "legacy-c2d096867e2a",
   "problem": "pool",
   "title": "LBM Eq. (4) mass loss, Tables 2–3 contradictions, and Zenodo code bugs (Schubiger et al. 2020)",
-  "titles": {},
+  "titles": {
+   "zh": "复杂地形风场的格子玻尔兹曼模拟（Schubiger 等，2020）复核：式 (4) 质量损失、表 2 与表 3 矛盾及代码错误"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12324,7 +12996,9 @@
   "id": "legacy-a641b11f7eb5",
   "problem": "pool",
   "title": "audit(glacier-8653a2ec91d7): terminus-driven model index-shift, frozen tau_d, AVA v0, and Pamir cross-audit",
-  "titles": {},
+  "titles": {
+   "zh": "格陵兰溢出冰川次季节变化复核：末端驱动模型索引错位、固定的 τ_d、AVA v0 与帕米尔对照"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12345,7 +13019,9 @@
   "id": "legacy-44965f2b9828",
   "problem": "pool",
   "title": "ISSM lake velocity bug, Budd Eq.(1), marine-fjord bias & protocol defects",
-  "titles": {},
+  "titles": {
+   "zh": "冰前湖对冰动力影响的模拟复核：ISSM 湖泊速度错误、Budd 式 (1)、海洋峡湾偏差与实验方案"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12366,7 +13042,9 @@
   "id": "legacy-a2a5ba5f8c06",
   "problem": "pool",
   "title": "Fig. 10c/Table 1 mismatch, Fig. 6a R² misreporting, Eq. 1 & porosity failure boundaries",
-  "titles": {},
+  "titles": {
+   "zh": "用卫星土壤水分校准模型复核：图 10c 与表 1 不符、图 6a 的 R² 误报、式 (1) 与孔隙率失效边界"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12387,7 +13065,9 @@
   "id": "legacy-95bb45e73b0b",
   "problem": "pool",
   "title": "scale-mapping formula defects, training-R misread, Table 1 circularity, and global/regional trend contradictions",
-  "titles": {},
+  "titles": {
+   "zh": "1959 年以来能见度反演的气溶胶光学厚度复核：尺度映射公式、训练集 R 的误读、表 1 循环论证与趋势矛盾"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12408,7 +13088,9 @@
   "id": "legacy-033313c2ccbe",
   "problem": "pool",
   "title": "units, K_PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)",
-  "titles": {},
+  "titles": {
+   "zh": "非饱和多孔介质半连续模型（Kmec 等，2023）复核：单位、K_PS、表 2 数据合并与代码错误"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12429,7 +13111,9 @@
   "id": "legacy-e14178c24877",
   "problem": "pool",
   "title": "AOD fusion equations, Tables 4-6 bias/ULP, Fig. 11 LOOCV, and GEO-LEO comparison",
-  "titles": {},
+  "titles": {
+   "zh": "印度气溶胶光学厚度多传感器融合复核：融合方程、表 4 至 6 的偏差与舍入、图 11 留一验证及 GEO 与 LEO 比较"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12450,7 +13134,9 @@
   "id": "legacy-539e3b353bec",
   "problem": "pool",
   "title": "frontal ablation 8-yr volume error, Coulomb units, artificial flotation & ISSM comparison",
-  "titles": {},
+  "titles": {
+   "zh": "冰川由陆地末端转为湖泊末端的动力变化复核：8 年前缘消融体积、Coulomb 单位、人为漂浮与 ISSM 对照"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12471,7 +13157,9 @@
   "id": "legacy-b5749bf16038",
   "problem": "pool",
   "title": "(Cheng et al. 2026): pre_NDVI leakage/phenology confounding, +1 d duration bug, elbow bugs, and Fig. 4/Sect. 3.3 discrepancies",
-  "titles": {},
+  "titles": {
+   "zh": "全球植被对干湿极端的响应（Cheng 等，2026）复核：前期 NDVI 泄漏、持续时间多 1 天、拐点代码与图 4、3.3 节差异"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12492,7 +13180,9 @@
   "id": "legacy-905d967f5bda",
   "problem": "pool",
   "title": "Fig. 8 conservation error, Sect. 3.3 inverted complement, Appendix A LR-swap confounder, and AAOD cross-audit",
-  "titles": {},
+  "titles": {
+   "zh": "吸湿增长与人为气溶胶变化复核：图 8 守恒错误、3.3 节补集颠倒、附录 A 激光雷达比互换与 AAOD 对照"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12513,7 +13203,9 @@
   "id": "legacy-101ef731f430",
   "problem": "pool",
   "title": "audit(turbine-197a4dffb103): lidar induction sign inversion, Eq. (4) reversal, pre-tilt & FOWT confounding",
-  "titles": {},
+  "titles": {
+   "zh": "海上风廓线与漂浮式风机论文复核：激光雷达诱导符号、式 (4) 方向与预倾角混杂"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12534,7 +13226,9 @@
   "id": "legacy-4709653c4dc1",
   "problem": "pool",
   "title": "solar AOD Eq. (3), Fig. S1 R^2/r, Tables S3-S6 quantiles & Fig. 14 trends",
-  "titles": {},
+  "titles": {
+   "zh": "极区气溶胶光学厚度测量综述复核：式 (3)、图 S1 的 R² 与 r、表 S3 至 S6 分位数和图 14 趋势"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12555,7 +13249,9 @@
   "id": "legacy-0293bd5ad897",
   "problem": "pool",
   "title": "DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler et al. (2026)",
-  "titles": {},
+  "titles": {
+   "zh": "干旱安第斯冰川与冻土高程变化（Stammler 等，2026）复核：DGNSS 归一化与基准偏差、检出限和表格错误"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12576,7 +13272,9 @@
   "id": "legacy-84e89c0f1180",
   "problem": "pool",
   "title": "audit(rain-9a009d1c68cf): Table 6 weather-system contradictions & Section 3.1 monthly extrema audit",
-  "titles": {},
+  "titles": {
+   "zh": "新奥勒松天气系统与降水复核：表 6 的矛盾与 3.1 节的月极值"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12597,7 +13295,9 @@
   "id": "legacy-3e2aa686fd8d",
   "problem": "pool",
   "title": "Moustaka et al. (2026) CAMS EAC4 AOD equations, Zenodo archive, Table S1 & ONI",
-  "titles": {},
+  "titles": {
+   "zh": "CAMS EAC4 气溶胶光学厚度（Moustaka 等，2026）复核：公式、Zenodo 存档、表 S1 与 ONI"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12618,7 +13318,9 @@
   "id": "legacy-c00dd67f6249",
   "problem": "pool",
   "title": "Parma Table 2 half-ULP Eh-RMSE failure, +/-2 sigma^2 CI error, and Secchia speedup inconsistencies",
-  "titles": {},
+  "titles": {
+   "zh": "上游无测站断面流量过程估计复核：Parma 表 2 误差、±2σ² 置信区间与 Secchia 加速比"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12639,7 +13341,9 @@
   "id": "legacy-9868316b78a2",
   "problem": "pool",
   "title": "TEF Eq. (8) sign inversion, Fig. 8 Q2.mean bug, GETM rho_0/rho_ice melt mismatch, and ESD cross-audit",
-  "titles": {},
+  "titles": {
+   "zh": "79N 冰川冰舌融化的海洋环流复核：TEF 式 (8) 符号、图 8 的 Q2.mean 错误与 GETM 密度比不一致"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12681,7 +13385,9 @@
   "id": "legacy-2599d685d6da",
   "problem": "pool",
   "title": "dataset/surging filter gaps, Eq. (5) singularity, and Zhang (2023) cross-audit",
-  "titles": {},
+  "titles": {
+   "zh": "用 MODIS 夏季反照率估算冰川物质平衡复核：数据集与跃动冰川筛选缺口、式 (5) 奇点及与 Zhang（2023）的对照"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12702,7 +13408,9 @@
   "id": "legacy-60d90f19e830",
   "problem": "pool",
   "title": "Table 2 KGE/r inversion, Knoben benchmark error, and 20.5x Table 1 area contradiction in AGILE-GISS 2026",
-  "titles": {},
+  "titles": {
+   "zh": "用遥感蒸散验证 SWAT+（AGILE-GISS，2026）复核：表 2 的 KGE 与 r、Knoben 基准与表 1 面积相差 20.5 倍"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12723,7 +13431,9 @@
   "id": "legacy-0c7cc53ccd58",
   "problem": "pool",
   "title": "stride-j box-counting artifact, phase decorrelation, GSE/GSM error, and figure defects",
-  "titles": {},
+  "titles": {
+   "zh": "磁流体壳模型分形性论文复核：盒计数的步长假象、相位去相关、GSE 与 GSM 混用及图件问题"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12744,7 +13454,9 @@
   "id": "legacy-3292398fa71a",
   "problem": "pool",
   "title": "CW lidar weighting focus inversion, Table 1 grid contradiction, and coherence check",
-  "titles": {},
+  "titles": {
+   "zh": "风机控制中的湍流模型与激光雷达测量复核：连续波雷达权重的焦距方向、表 1 网格矛盾与相干性"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12765,7 +13477,9 @@
   "id": "legacy-6e175fa0fef7",
   "problem": "pool",
   "title": "catchment area, fresh-snow albedo, mass-budget, and geodetic window contradictions",
-  "titles": {},
+  "titles": {
+   "zh": "格陵兰西北部冰川径流复核：流域面积、新雪反照率、物质收支与大地测量时段的矛盾"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12786,7 +13500,9 @@
   "id": "legacy-305484891462",
   "problem": "pool",
   "title": "centerline indexing bug, ERA5-Land radiation inflation, Table 2 mass/uncertainty errors, and altimetry equations (Zhao et al., 2026)",
-  "titles": {},
+  "titles": {
+   "zh": "North Kunchhang Glacier I 跃动（Zhao 等，2026）复核：中心线索引、ERA5-Land 辐射、表 2 物质与不确定度及测高公式"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12807,7 +13523,9 @@
   "id": "legacy-d1bd74829857",
   "problem": "pool",
   "title": "Fig. 6b/6c impossible NSE annotations, Fig. 5b inverted legend & circularity, partial-month KGE bias, and CMRSET cross-paper contract",
-  "titles": {},
+  "titles": {
+   "zh": "遥感实际蒸散产品缺陷评估复核：图 6 的 NSE 标注、图 5b 图例颠倒与循环论证、不完整月份 KGE 偏差"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12849,7 +13567,9 @@
   "id": "legacy-447be93e1a20",
   "problem": "pool",
   "title": "Fig. C1 |RE| denominator inversion, cross-DOF k_y artifact, blockage & TSR checks (Amaral et al. 2026)",
-  "titles": {},
+  "titles": {
+   "zh": "漂浮式风机尾流风洞实验（Amaral 等，2026）复核：图 C1 相对误差分母、跨自由度 k_y 假象、阻塞与叶尖速比"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12870,7 +13590,9 @@
   "id": "legacy-43d2af436dcb",
   "problem": "pool",
   "title": "audit(glacier-23c864be9f4c): Eq. (1) Rolstad/GPR uncertainty, log(0.24) noise variance, glacier-ID leakage & TDX area audit",
-  "titles": {},
+  "titles": {
+   "zh": "用 ICESat-2 重建冰川动态复核：式 (1) 不确定度、log(0.24) 噪声方差、冰川编号泄漏与 TDX 面积"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12891,7 +13613,9 @@
   "id": "legacy-21ea86e28c83",
   "problem": "pool",
   "title": "audit(glacier-3da2765d032c): WAVI-MITgcm grounding-line conservation, calendar, and flotation counterexamples",
-  "titles": {},
+  "titles": {
+   "zh": "Thwaites 冰川 WAVI-MITgcm 耦合模拟复核：接地线守恒、日历与漂浮条件的反例"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12912,7 +13636,9 @@
   "id": "legacy-8ba7c56ca43d",
   "problem": "pool",
   "title": "Guzinski et al. (2026) CLMS ETa equations, Cm bounds & validation tables",
-  "titles": {},
+  "titles": {
+   "zh": "哥白尼全球实际蒸散产品（Guzinski 等，2026）复核：CLMS ETa 方程、Cm 范围与验证表"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12933,7 +13659,9 @@
   "id": "legacy-a0dd3e9acf7c",
   "problem": "pool",
   "title": "(Zhao et al. 2026): altitude impossibility, Table 1 uncertainty/ranking defects, and Newell coupling error",
-  "titles": {},
+  "titles": {
+   "zh": "太阳风驱动的极光外流（Zhao 等，2026）复核：高度不可能成立、表 1 不确定度与排序、Newell 耦合错误"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12954,7 +13682,9 @@
   "id": "legacy-a8815f96df10",
   "problem": "pool",
   "title": "non-axisymmetric Gaussian wake integration equations and REWS.py counterexamples",
-  "titles": {},
+  "titles": {
+   "zh": "非轴对称高斯风机尾流的直接积分：积分方程与 REWS.py 的反例"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",
@@ -12975,7 +13705,9 @@
   "id": "legacy-aabfc5245fea",
   "problem": "pool",
   "title": "glacier mass-balance closure, coupling, and evaluation contradictions in Berg et al. (2026)",
-  "titles": {},
+  "titles": {
+   "zh": "全球冰川模型与局地水文模拟的耦合（Berg 等，2026）复核：物质平衡闭合、耦合与评估的矛盾"
+  },
   "by": "Feynman724",
   "ai": "原记录见附件，整理使用 GPT-6",
   "decided": "human",

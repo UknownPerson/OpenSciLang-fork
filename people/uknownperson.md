@@ -13,19 +13,19 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 
 ## Source edits (13)
 
-- [双指数模型的极限行为与单位变换](../problems/pool/pages/legacy-10c91ee38754.md) · 7 lines edited
-- [Milne 模型的单位和曲率反演](../problems/pool/pages/legacy-139c6beb950f.md) · 6 lines edited
-- [伸缩指数模型的运动学公式与单位](../problems/pool/pages/legacy-371691a0ded6.md) · 7 lines edited
-- [暗物质晕模型的截断尺度与等温极限](../problems/pool/pages/legacy-673c1dd8ffb7.md) · 9 lines edited
-- [弹簧串联模型的 Rattle 表述](../problems/pool/pages/legacy-7bbeb94b8e72.md) · 2 lines edited
-- [核对添加剂分类与脱氟结论](../problems/pool/pages/legacy-889e8db8b88b.md) · 7 lines edited
-- [超 Plummer 模型的总质量与截距](../problems/pool/pages/legacy-8aa4436c4dc5.md) · 8 lines edited
-- [指数模型的视界、能量条件与描述长度](../problems/pool/pages/legacy-8f158ebb18fd.md) · 6 lines edited
-- [核对甲苯认定与多环芳烃分类](../problems/pool/pages/legacy-9757e14b8b1e.md) · 10 lines edited
-- [多方模型的次维里状态与截断](../problems/pool/pages/legacy-aee8a4d00d5d.md) · 6 lines edited
-- [比较十五种电解液添加剂的模型判断](../problems/pool/pages/legacy-b600f5120f99.md) · 1 lines edited
-- [费舍尔信息与参数解耦假说的复核](../problems/pool/pages/legacy-df9d5da1d40a.md) · 5 lines edited
-- [核对反应路径与实验覆盖范围](../problems/pool/pages/legacy-f94a0f9eb8ed.md) · 9 lines edited
+- [Limiting behaviour and unit conversion of the double-exponential model](../problems/pool/pages/legacy-10c91ee38754.md) · 7 lines edited
+- [Units and curvature inversion in the Milne model](../problems/pool/pages/legacy-139c6beb950f.md) · 6 lines edited
+- [Kinematic formulas and units of the stretched-exponential model](../problems/pool/pages/legacy-371691a0ded6.md) · 7 lines edited
+- [Truncation scale and isothermal limit of dark matter halo models](../problems/pool/pages/legacy-673c1dd8ffb7.md) · 9 lines edited
+- [A Rattle formulation of the series spring model](../problems/pool/pages/legacy-7bbeb94b8e72.md) · 2 lines edited
+- [Checking additive classification and conclusions on defluorination](../problems/pool/pages/legacy-889e8db8b88b.md) · 7 lines edited
+- [Total mass and intercept of the super-Plummer model](../problems/pool/pages/legacy-8aa4436c4dc5.md) · 8 lines edited
+- [Horizons, energy conditions and description length of the exponential model](../problems/pool/pages/legacy-8f158ebb18fd.md) · 6 lines edited
+- [Checking the identification of toluene and the classification of polycyclic aromatic hydrocarbons](../problems/pool/pages/legacy-9757e14b8b1e.md) · 10 lines edited
+- [Subvirial states and truncation of polytropic models](../problems/pool/pages/legacy-aee8a4d00d5d.md) · 6 lines edited
+- [Comparison of model judgements for fifteen electrolyte additives](../problems/pool/pages/legacy-b600f5120f99.md) · 1 lines edited
+- [Checking the hypothesis of Fisher information and parameter decoupling](../problems/pool/pages/legacy-df9d5da1d40a.md) · 5 lines edited
+- [Checking reaction pathways and experimental coverage](../problems/pool/pages/legacy-f94a0f9eb8ed.md) · 9 lines edited
 
 ## Migration edits (17)
 
@@ -155,18 +155,18 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Which Swiss glaciers disappeared? Checking overlap with the modern map and checking for missing IDs disagree on 101 old outlines. Both groups account for 3.6% of net ice loss after rounding.](../problems/pool/pages/legacy-1e8edd650e40.md) (not verified by others)
 - [Adjust the projected mass and two orbits can give the same radial velocity amplitude for HD 80606 b. Their predicted times between extrema differ by weeks.](../problems/pool/pages/legacy-90b9d1af61bb.md) (not verified by others)
 - [The final heave peak in a floating platform experiment looks five pixels taller than the previous one. The rise survives two pixels of reading error per peak. At three pixels even its sign is uncertain.](../problems/pool/pages/legacy-36c413df6958.md) (not verified by others)
-- [核对图 10 中挤压 A2024-T3 试件的疲劳数据](../problems/pool/pages/legacy-48f7a42c5454.md) (not verified by others)
-- [串并联热电模块何时能达到逐片独立匹配的总功率](../problems/pool/pages/legacy-1196386c231a.md) (not verified by others)
-- [由 Raam 两站的土壤含水率与温度序列复核图 12](../problems/pool/pages/legacy-03fb69e19352.md) (not verified by others)
-- [M10A 和 M92B 的最低伴星质量是否同为 0.20 个太阳质量](../problems/pool/pages/legacy-59448e00469e.md) (not verified by others)
-- [用 Gaia DR2 复核宽双星表 1](../problems/pool/pages/legacy-85eb7d2d5f84.md) (not verified by others)
-- [砾石柱中流动孔隙率减小能否单独解释热对流速度](../problems/pool/pages/legacy-ce0160b0539f.md) (not verified by others)
-- [用两种公式复算微模型表 5 的表观剪切率](../problems/pool/pages/legacy-1213cc5f3396.md) (not verified by others)
-- [碎屑厚度从 30 增至 44 厘米对 Lirung 冰川模型的影响](../problems/pool/pages/legacy-b8f3098a4689.md) (not verified by others)
-- [两台五束激光雷达偏航 45° 时如何分辨水平速度协方差的正负](../problems/pool/pages/legacy-b62a93dbab74.md) (not verified by others)
-- [由六组弯曲疲劳数据复核模量衰减速率与应力范围的关系](../problems/pool/pages/legacy-d300c91e308a.md) (not verified by others)
-- [四组电容器循环数据能否同时满足斜率、标准差与决定系数](../problems/pool/pages/legacy-95602faa389d.md) (not verified by others)
-- [旋转剪切干涉条纹的方向与最短周期](../problems/pool/pages/legacy-56bdba7b9c75.md) (not verified by others)
+- [Checking fatigue data for extruded A2024-T3 specimens in Figure 10](../problems/pool/pages/legacy-48f7a42c5454.md) (not verified by others)
+- [When can series and parallel thermoelectric modules reach the total power of individually matched elements?](../problems/pool/pages/legacy-1196386c231a.md) (not verified by others)
+- [Checking Figure 12 against soil moisture and temperature series from two Raam stations](../problems/pool/pages/legacy-03fb69e19352.md) (not verified by others)
+- [Do M10A and M92B share the same minimum companion mass of 0.20 solar masses?](../problems/pool/pages/legacy-59448e00469e.md) (not verified by others)
+- [Checking Table 1 of wide binaries with Gaia DR2](../problems/pool/pages/legacy-85eb7d2d5f84.md) (not verified by others)
+- [Can a smaller mobile porosity alone explain thermal convection velocities in a gravel column?](../problems/pool/pages/legacy-ce0160b0539f.md) (not verified by others)
+- [Apparent shear rates in Table 5 for the micromodel, recalculated with two formulas](../problems/pool/pages/legacy-1213cc5f3396.md) (not verified by others)
+- [Effect of increasing debris thickness from 30 to 44 cm on the Lirung Glacier model](../problems/pool/pages/legacy-b8f3098a4689.md) (not verified by others)
+- [How can two five-beam lidars at 45° yaw resolve the sign of the horizontal velocity covariance?](../problems/pool/pages/legacy-b62a93dbab74.md) (not verified by others)
+- [Checking the relation between modulus decay rate and stress range with six sets of flexural fatigue data](../problems/pool/pages/legacy-d300c91e308a.md) (not verified by others)
+- [Can four sets of capacitor cycling data satisfy the slope, standard deviation and coefficient of determination together?](../problems/pool/pages/legacy-95602faa389d.md) (not verified by others)
+- [Direction and shortest period of rotational shearing interference fringes](../problems/pool/pages/legacy-56bdba7b9c75.md) (not verified by others)
 - ["Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres"](../problems/paper-check/pages/glacier-length-units.md) (not verified by others)
 - [This exercise reconstructs two readings from Dublin station 432 using different zero levels. Direct subtraction suggests a rise of 199 mm. On a common datum, mean tide level fell 39 mm from 1977 to 1978.](../problems/pool/pages/legacy-daa7d863c683.md) (not verified by others)
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) (in progress)

@@ -33,6 +33,31 @@
 
 - [original.json](../files/legacy-fe8e5f3f3f5b/original.json)，12 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 原任务相同 · newton-source
+  - [从有向位移重建平行四边形](legacy-4cf93f335fa9.zh.md)
+  - [牛顿力的平行四边形原文与译文比较](legacy-7371c281723c.zh.md)
+  - [Motte 英译本推论一的页码与证明前提](legacy-7a764e1d68cc.zh.md)
+  - [牛顿推论一的反例：物理、几何与形式化内核](legacy-a4896355ffe0.zh.md)
+  - [复核牛顿推论一的几何构造](legacy-b84be24a69df.zh.md)
+- 主文献相同 · https://en.wikisource.org/wiki/The_Mathematical_Principles_of_Natural_Philosophy_%281729%29/Axioms,_or_Laws_of_Motion
+  - [从有向位移重建平行四边形](legacy-4cf93f335fa9.zh.md)
+  - [牛顿力的平行四边形原文与译文比较](legacy-7371c281723c.zh.md)
+  - [Motte 英译本推论一的页码与证明前提](legacy-7a764e1d68cc.zh.md)
+  - [牛顿推论一的反例：物理、几何与形式化内核](legacy-a4896355ffe0.zh.md)
+  - [复核牛顿推论一的几何构造](legacy-b84be24a69df.zh.md)
+- 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-a4896355ffe0/original.json)
+  - [牛顿推论一的反例：物理、几何与形式化内核](legacy-a4896355ffe0.zh.md)
+- 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-fe8e5f3f3f5b/original.json)
+  - [牛顿力的平行四边形原文与译文比较](legacy-7371c281723c.zh.md)
+- 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-fe8e5f3f3f5b/original.json)
+  - [Motte 英译本推论一的页码与证明前提](legacy-7a764e1d68cc.zh.md)
+- 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-fe8e5f3f3f5b/original.json)
+  - [复核牛顿推论一的几何构造](legacy-b84be24a69df.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

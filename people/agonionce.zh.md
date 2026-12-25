@@ -19,6 +19,8 @@
 
 - [核对 ChemNav 的六条设计规则](../problems/pool/pages/legacy-97973bd791cd.zh.md)（未经他人验证）
 - [陨石有机物的八项假说与峰值数据核对](../problems/pool/pages/legacy-d95d3050b8c2.zh.md)（未经他人验证）
-- [二氧化碳还原路径模型的假设与比较](../problems/pool/pages/legacy-308469b14ccf.zh.md)（未经他人验证）
-- [母线馈电方式与量化对并联模型的影响](../problems/pool/pages/legacy-5612322f2b80.zh.md)（未经他人验证）
+- [二氧化碳还原路径模型的假设与比较](../problems/pool/pages/legacy-308469b14ccf.zh.md)（已有更新版本）
+- [母线馈电方式与量化对并联模型的影响](../problems/pool/pages/legacy-5612322f2b80.zh.md)（已有更新版本）
 - [弹簧自重、预载与量化的影响](../problems/pool/pages/legacy-a3ac7fb28f0f.zh.md)（未经他人验证）
+- [二氧化碳还原路径模型的假设与比较（修订）](../problems/pool/pages/legacy-72d49cd9172a.zh.md)（验证：更新版本；未经他人验证）
+- [母线馈电方式与量化对并联模型的影响（修订）](../problems/pool/pages/legacy-e23995943d8a.zh.md)（验证：更新版本；未经他人验证）

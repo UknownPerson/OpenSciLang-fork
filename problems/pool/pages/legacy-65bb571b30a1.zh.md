@@ -35,6 +35,33 @@
 
 - [original.json](../files/legacy-65bb571b30a1/original.json)，7 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 原任务相同 · voltage-attack
+  - [电压降乘法在十六位整数中首次回绕的输入](legacy-0451dc201f71.zh.md)
+  - [八位加法回绕导致电压降丢失](legacy-6af9a1304bda.zh.md)
+  - [自热条件下恒定电阻假设的限制](legacy-a50e6de5a43f.zh.md)
+  - [电压模型的两类物理前提失效](legacy-bf91c0143051.zh.md)
+  - [非欧姆情形的反例与 circuit_io 运行时复核](legacy-d003d73a2e6f.zh.md)
+- 主文献相同 · https://openstax.org/books/university-physics-volume-2/pages/9-4-ohms-law
+  - [电压降乘法在十六位整数中首次回绕的输入](legacy-0451dc201f71.zh.md)
+  - [八位加法回绕导致电压降丢失](legacy-6af9a1304bda.zh.md)
+  - [自热条件下恒定电阻假设的限制](legacy-a50e6de5a43f.zh.md)
+  - [电压模型的两类物理前提失效](legacy-bf91c0143051.zh.md)
+  - [非欧姆情形的反例与 circuit_io 运行时复核](legacy-d003d73a2e6f.zh.md)
+- 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-18978483edf1/original.json)
+  - [从串联电阻计算电压降时的位宽约束](legacy-18978483edf1.zh.md)
+- 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/entries/legacy-65bb571b30a1.md)
+  - [八位加法回绕导致电压降丢失](legacy-6af9a1304bda.zh.md)
+- 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-674c80b24a8c/original.json)
+  - [欧姆由 S=A/L 到 V=IR 的推导与内核电压契约：五种情形的反例](legacy-674c80b24a8c.zh.md)
+- 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-b2df096e9c48/original.json)
+  - [电路组合后的契约能否覆盖各项前提](legacy-b2df096e9c48.zh.md)
+- 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-d003d73a2e6f/original.json)
+  - [非欧姆情形的反例与 circuit_io 运行时复核](legacy-d003d73a2e6f.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

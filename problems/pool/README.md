@@ -35,6 +35,11 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - [LICENSE.txt](files/pool/LICENSE.txt), 11 KB
 
+## Historical relationships
+
+[All historical relationships](pages/history.md) · Historical links document provenance. A shared task or paper implies no citation. Only new verification records affect verification status.
+
+
 ## Papers and records
 
 | Field | Papers | Records | Not verified by others |
@@ -47,7 +52,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 33 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 42 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 22 |
-| [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 129 | 129 |
+| [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 131 |
 
 ## Recent records
 

@@ -17,8 +17,10 @@ The archive includes this account’s work in 10 files, with 6,788 retained text
 
 ## Authored records
 
-- [核对 ChemNav 的六条设计规则](../problems/pool/pages/legacy-97973bd791cd.md) (not verified by others)
-- [陨石有机物的八项假说与峰值数据核对](../problems/pool/pages/legacy-d95d3050b8c2.md) (not verified by others)
-- [二氧化碳还原路径模型的假设与比较](../problems/pool/pages/legacy-308469b14ccf.md) (not verified by others)
-- [母线馈电方式与量化对并联模型的影响](../problems/pool/pages/legacy-5612322f2b80.md) (not verified by others)
-- [弹簧自重、预载与量化的影响](../problems/pool/pages/legacy-a3ac7fb28f0f.md) (not verified by others)
+- [Checking six design rules of ChemNav](../problems/pool/pages/legacy-97973bd791cd.md) (not verified by others)
+- [Checking eight hypotheses and peak data for organic matter in meteorites](../problems/pool/pages/legacy-d95d3050b8c2.md) (not verified by others)
+- [Assumptions and comparison of carbon dioxide reduction pathway models](../problems/pool/pages/legacy-308469b14ccf.md) (superseded by an updated version)
+- [Effects of busbar feed arrangement and quantization on a parallel-circuit model](../problems/pool/pages/legacy-5612322f2b80.md) (superseded by an updated version)
+- [Effects of spring self-weight, preload and quantization](../problems/pool/pages/legacy-a3ac7fb28f0f.md) (not verified by others)
+- [Assumptions and comparison of carbon dioxide reduction pathway models (revised)](../problems/pool/pages/legacy-72d49cd9172a.md) (Verification: updated version; not verified by others)
+- [Effects of busbar feed arrangement and quantization on a parallel-circuit model (revised)](../problems/pool/pages/legacy-e23995943d8a.md) (Verification: updated version; not verified by others)

@@ -37,6 +37,15 @@
 
 - [original.json](../files/legacy-dd3b6e4ec39f/original.json)，31 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 主文献相同 · https://arxiv.org/pdf/2509.15453v2#page=7
+  - [比较 CosmoGen 的二十个宇宙学模型](legacy-1c68a9b93676.zh.md)
+- 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-1c68a9b93676/original.json)
+  - [比较 CosmoGen 的二十个宇宙学模型](legacy-1c68a9b93676.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

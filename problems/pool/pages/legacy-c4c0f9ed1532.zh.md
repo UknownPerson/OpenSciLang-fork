@@ -35,6 +35,23 @@
 
 - [original.json](../files/legacy-c4c0f9ed1532/original.json)，10 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 原任务相同 · kepler-model
+  - [开普勒第三定律的 Rattle 表述](legacy-2fa7afddf5d1.zh.md)
+  - [开普勒第三定律中中心天体与伴星质量的条件](legacy-311a2b51e9e1.zh.md)
+  - [开普勒定律的反例复核：天体物理情形与 kepler、kepler_io 内核](legacy-7ad0c37f4ba7.zh.md)
+  - [开普勒 1619 年原始表格与质心修正](legacy-b1836bb0a992.zh.md)
+- 主文献相同 · https://archive.org/details/ioanniskepplerih00kepl/page/n280/mode/2up
+  - [开普勒第三定律的 Rattle 表述](legacy-2fa7afddf5d1.zh.md)
+  - [开普勒第三定律中中心天体与伴星质量的条件](legacy-311a2b51e9e1.zh.md)
+  - [开普勒定律的反例复核：天体物理情形与 kepler、kepler_io 内核](legacy-7ad0c37f4ba7.zh.md)
+  - [开普勒 1619 年原始表格与质心修正](legacy-b1836bb0a992.zh.md)
+- 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-7ad0c37f4ba7/original.json)
+  - [开普勒定律的反例复核：天体物理情形与 kepler、kepler_io 内核](legacy-7ad0c37f4ba7.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

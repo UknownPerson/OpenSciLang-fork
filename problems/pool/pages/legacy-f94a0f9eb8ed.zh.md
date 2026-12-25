@@ -37,6 +37,19 @@
 
 - [original.json](../files/legacy-f94a0f9eb8ed/original.json)，41 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 原任务相同 · cothinker-ketene
+  - [二氧化碳还原路径模型的假设与比较](legacy-308469b14ccf.zh.md)
+  - [二氧化碳还原路径模型的假设与比较（修订）](legacy-72d49cd9172a.zh.md)
+- 主文献相同 · https://arxiv.org/abs/2607.08003
+  - [二氧化碳还原路径模型的假设与比较](legacy-308469b14ccf.zh.md)
+  - [二氧化碳还原路径模型的假设与比较（修订）](legacy-72d49cd9172a.zh.md)
+- 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-308469b14ccf/original.json)
+  - [二氧化碳还原路径模型的假设与比较](legacy-308469b14ccf.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

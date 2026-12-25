@@ -61,6 +61,18 @@ The counts in Figure 9 give a true skill statistic (TSS) of 0.98 to two decimal 
 
 Proposed proof goal · Determine whether the exact TSS of Figure 9 belongs to either display interval for 0.97.
 
+## Historical relationships
+
+[All historical relationships](../../pool/pages/history.md) · Historical links document provenance. A shared task or paper implies no citation. Only new verification records affect verification status.
+
+- Same primary source · https://doi.org/10.3390/axioms12040348
+  - [Replacing the tabulated stellar radius with the value from equation (9) changes the central transit duration from 2.649 to 6.743 hours. One example cannot identify the simulator’s actual inputs.](../../pool/pages/legacy-99e16f9ce75f.md)
+  - [Figure 9 gives TSS 0.980434. With 300,000 cases, truncating accuracy and TSS to 99.02% and 0.97 permits at most 146,999 minority cases. The figure shows 149,773.](../../pool/pages/legacy-9e2e0258ddaf.md)
+- Historical follow-up from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-9e2e0258ddaf/original.json)
+  - [Figure 9 gives TSS 0.980434. With 300,000 cases, truncating accuracy and TSS to 99.02% and 0.97 permits at most 146,999 minority cases. The figure shows 149,773.](../../pool/pages/legacy-9e2e0258ddaf.md)
+- Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/paper-check/files/transit-figure-9/original.md)
+  - [Figure 9 gives TSS 0.980434. With 300,000 cases, truncating accuracy and TSS to 99.02% and 0.97 permits at most 146,999 minority cases. The figure shows 149,773.](../../pool/pages/legacy-9e2e0258ddaf.md)
+
 ## Verifications
 
 | Record | Status | Author | AI used | Time (UTC) |

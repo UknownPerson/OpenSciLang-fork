@@ -35,6 +35,29 @@
 
 - [original.json](../files/legacy-fda95f8a38c8/original.json)，24 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 原任务相同 · voltage-model
+  - [欧姆第 20 节的分压式与现代模型](legacy-39a561253512.zh.md)
+  - [欧姆由 S=A/L 到 V=IR 的推导与内核电压契约：五种情形的反例](legacy-674c80b24a8c.zh.md)
+  - [欧姆英译本第 416 页的单段关系](legacy-7ede1a428765.zh.md)
+- 主文献相同 · https://en.wikisource.org/wiki/Page:Scientific_Memoirs,_Vol._2_%281841%29.djvu/490
+  - [欧姆第 20 节的分压式与现代模型](legacy-39a561253512.zh.md)
+  - [欧姆由 S=A/L 到 V=IR 的推导与内核电压契约：五种情形的反例](legacy-674c80b24a8c.zh.md)
+  - [欧姆英译本第 416 页的单段关系](legacy-7ede1a428765.zh.md)
+- 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-18978483edf1/original.json)
+  - [从串联电阻计算电压降时的位宽约束](legacy-18978483edf1.zh.md)
+- 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-674c80b24a8c/original.json)
+  - [欧姆由 S=A/L 到 V=IR 的推导与内核电压契约：五种情形的反例](legacy-674c80b24a8c.zh.md)
+- 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-b2df096e9c48/original.json)
+  - [电路组合后的契约能否覆盖各项前提](legacy-b2df096e9c48.zh.md)
+- 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-fda95f8a38c8/original.json)
+  - [由德文版页图复核欧姆公式及符号](legacy-0565884b247e.zh.md)
+- 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-fda95f8a38c8/original.json)
+  - [稳态直流支路中电阻相加的适用范围](legacy-f76d64e22988.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

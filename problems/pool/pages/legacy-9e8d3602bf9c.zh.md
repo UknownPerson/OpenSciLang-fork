@@ -33,6 +33,25 @@
 
 - [original.json](../files/legacy-9e8d3602bf9c/original.json)，43 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 原任务相同 · coulomb-source
+  - [库仑扭秤反平方关系的 Rattle 表述](legacy-6bdb1ee8edbb.zh.md)
+  - [由原版扫描件检查库仑定律与模型假设](legacy-9f8a40efb840.zh.md)
+  - [库仑 1785 年三组扭秤读数的复算](legacy-aa901273198d.zh.md)
+- 主文献相同 · https://archive.org/details/mmoiressurllectr00coul
+  - [库仑扭秤反平方关系的 Rattle 表述](legacy-6bdb1ee8edbb.zh.md)
+  - [由原版扫描件检查库仑定律与模型假设](legacy-9f8a40efb840.zh.md)
+  - [库仑 1785 年三组扭秤读数的复算](legacy-aa901273198d.zh.md)
+- 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-9e8d3602bf9c/original.json)
+  - [库仑扭秤反平方关系的 Rattle 表述](legacy-6bdb1ee8edbb.zh.md)
+- 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-9e8d3602bf9c/original.json)
+  - [由原版扫描件检查库仑定律与模型假设](legacy-9f8a40efb840.zh.md)
+- 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-9e8d3602bf9c/original.json)
+  - [库仑 1785 年三组扭秤读数的复算](legacy-aa901273198d.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

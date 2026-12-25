@@ -37,6 +37,13 @@
 
 - [original.json](../files/legacy-196e8ba376a9/original.json)，33 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-02637ca91379/original.json)
+  - [比较十七个弱引力透镜晕模型](legacy-02637ca91379.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

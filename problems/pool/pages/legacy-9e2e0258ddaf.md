@@ -39,6 +39,22 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - [original.json](../files/legacy-9e2e0258ddaf/original.json), 24 KB
 
+## Historical relationships
+
+[All historical relationships](history.md) · Historical links document provenance. A shared task or paper implies no citation. Only new verification records affect verification status.
+
+- Same original task · exoplanet-c4f1b6670ac4
+  - [Replacing the tabulated stellar radius with the value from equation (9) changes the central transit duration from 2.649 to 6.743 hours. One example cannot identify the simulator’s actual inputs.](legacy-99e16f9ce75f.md)
+- Same primary source · https://doi.org/10.3390/axioms12040348
+  - [Replacing the tabulated stellar radius with the value from equation (9) changes the central transit duration from 2.649 to 6.743 hours. One example cannot identify the simulator’s actual inputs.](legacy-99e16f9ce75f.md)
+  - [The counts in Figure 9 of a transit-detection paper give a TSS of 0.98, while the text reports 0.97](../../paper-check/pages/transit-figure-9.md)
+- Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-9e2e0258ddaf/original.json)
+  - [Replacing the tabulated stellar radius with the value from equation (9) changes the central transit duration from 2.649 to 6.743 hours. One example cannot identify the simulator’s actual inputs.](legacy-99e16f9ce75f.md)
+- Historical follow-up to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-9e2e0258ddaf/original.json)
+  - [The counts in Figure 9 of a transit-detection paper give a TSS of 0.98, while the text reports 0.97](../../paper-check/pages/transit-figure-9.md)
+- Historical citation from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/paper-check/files/transit-figure-9/original.md)
+  - [The counts in Figure 9 of a transit-detection paper give a TSS of 0.98, while the text reports 0.97](../../paper-check/pages/transit-figure-9.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

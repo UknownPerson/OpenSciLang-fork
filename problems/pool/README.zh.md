@@ -35,6 +35,11 @@
 
 - [LICENSE.txt](files/pool/LICENSE.txt)，11 KB
 
+## 历史关系
+
+[查看全部历史关系](pages/history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+
 ## 论文和记录
 
 | 领域 | 论文 | 记录 | 未经他人验证 |
@@ -47,7 +52,7 @@
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 64 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 41 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 22 |
-| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 129 | 129 |
+| [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 131 |
 
 ## 最近更新
 

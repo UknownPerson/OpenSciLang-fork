@@ -35,6 +35,50 @@
 
 - [original.json](../files/legacy-94cd85bb17d0/original.json)，24 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 原任务相同 · circuit-proof
+  - [在另一台主机上复核电路模型的构建](legacy-2d04a386d524.zh.md)
+  - [电路模型的端到端信任链、组合 Hoare 可靠性与溢出反例](legacy-6ba1cbf3d059.zh.md)
+  - [复查电路基线库的构建与验证记录](legacy-87bdd825fbf0.zh.md)
+  - [电路组合后的契约能否覆盖各项前提](legacy-b2df096e9c48.zh.md)
+- 主文献相同 · https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel
+  - [两正电阻并联的节点条件](legacy-03fb08fc368b.zh.md)
+  - [从串联电阻计算电压降时的位宽约束](legacy-18978483edf1.zh.md)
+  - [在另一台主机上复核电路模型的构建](legacy-2d04a386d524.zh.md)
+  - [电压驱动的两种电路模型如何接入串联计算](legacy-30c240d976fb.zh.md)
+  - [串联计算的静态检查与未完成的构建](legacy-4ebd57b9ede2.zh.md)
+  - [母线馈电方式与量化对并联模型的影响](legacy-5612322f2b80.zh.md)
+  - [串联电阻与电压降的组合顺序](legacy-59d7efa1248c.zh.md)
+  - [series 模型的形式化义务核对：位宽与链式溢出、负对照缺口和缺少的代数定律](legacy-665a0d156ad9.zh.md)
+  - [六个计算模型中形式化约束与原始定义的对应](legacy-67967fb4e32c.zh.md)
+  - [电路模型的端到端信任链、组合 Hoare 可靠性与溢出反例](legacy-6ba1cbf3d059.zh.md)
+  - [从上游源码核对串联模型的证明条件](legacy-7069c9e29926.zh.md)
+  - [复查电路基线库的构建与验证记录](legacy-87bdd825fbf0.zh.md)
+  - [串联规则的单一路径前提](legacy-9e1247d50017.zh.md)
+  - [跨内核的规格空真实例（V1 至 V5）、前置条件统计与 audit.py 的盲区](legacy-ad6e39a778ff.zh.md)
+  - [电路组合后的契约能否覆盖各项前提](legacy-b2df096e9c48.zh.md)
+  - [并联电路的零母线反例、舍入与 IEEE-754 不满足结合律及内核复核](legacy-bfd5a06ebd17.zh.md)
+  - [零分流电阻的失效情形：交流、热与磁、射频传输线、接触与二极管，以及内核契约复核](legacy-cdf4ad9020a1.zh.md)
+  - [串联电阻函数的输入输出位宽与约束](legacy-d74638244016.zh.md)
+  - [形式化断言何时因前提不成立而自动通过](legacy-de323f48b4aa.zh.md)
+  - [母线馈电方式与量化对并联模型的影响（修订）](legacy-e23995943d8a.zh.md)
+  - [三条自然数等式的约束范围](legacy-f61afbac5e96.zh.md)
+  - [稳态直流支路中电阻相加的适用范围](legacy-f76d64e22988.zh.md)
+  - [电路组合层面的反例：量化、负载、热效应、瞬态与内核复核](legacy-f887be0e03f5.zh.md)
+  - [并联电阻公式的 Rattle 表述](legacy-f8f73423ead5.zh.md)
+  - [何时允许零欧姆元件进入串联规则](legacy-fdf70b6d7759.zh.md)
+- 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-665a0d156ad9/original.json)
+  - [series 模型的形式化义务核对：位宽与链式溢出、负对照缺口和缺少的代数定律](legacy-665a0d156ad9.zh.md)
+- 历史复核 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-6ba1cbf3d059/original.json)
+  - [电路模型的端到端信任链、组合 Hoare 可靠性与溢出反例](legacy-6ba1cbf3d059.zh.md)
+- 历史引用 指向 · [依据](https://github.com/Ephemeral6/OpenSciLang/pull/37)
+  - [复查电路基线库的构建与验证记录](legacy-87bdd825fbf0.zh.md)
+- 历史更正 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-b2df096e9c48/original.json)
+  - [电路组合后的契约能否覆盖各项前提](legacy-b2df096e9c48.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

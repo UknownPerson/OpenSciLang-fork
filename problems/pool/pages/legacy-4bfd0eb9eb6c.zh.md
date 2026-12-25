@@ -37,6 +37,17 @@
 
 - [original.json](../files/legacy-4bfd0eb9eb6c/original.json)，20 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 原任务相同 · schrodinger-493e69f969c9
+  - [沿用引理的正号导数约定，六组图示解中有两组取同号时重合，其余四组在非奇点也有非零残差](legacy-1941897bb0a7.zh.md)
+- 主文献相同 · https://doi.org/10.3390/axioms13100663
+  - [沿用引理的正号导数约定，六组图示解中有两组取同号时重合，其余四组在非奇点也有非零残差](legacy-1941897bb0a7.zh.md)
+- 历史后续研究 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-1941897bb0a7/original.json)
+  - [沿用引理的正号导数约定，六组图示解中有两组取同号时重合，其余四组在非奇点也有非零残差](legacy-1941897bb0a7.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

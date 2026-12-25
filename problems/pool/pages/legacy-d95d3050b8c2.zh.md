@@ -35,6 +35,15 @@
 
 - [original.json](../files/legacy-d95d3050b8c2/original.json)，35 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 主文献相同 · https://arxiv.org/pdf/2503.23170v1#page=8
+  - [核对甲苯认定与多环芳烃分类](legacy-9757e14b8b1e.zh.md)
+- 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-d95d3050b8c2/original.json)
+  - [核对甲苯认定与多环芳烃分类](legacy-9757e14b8b1e.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

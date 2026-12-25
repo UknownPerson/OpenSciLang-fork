@@ -33,6 +33,21 @@
 
 - [original.json](../files/legacy-cd116c321af1/original.json)，42 KB
 
+## 历史关系
+
+[查看全部历史关系](history.zh.md) · 历史关系用于追溯来源。同一任务或文献不代表相互引用。只有新提交的验证记录影响验证状态。
+
+- 原任务相同 · snell-model
+  - [用半弦重读笛卡尔的折射定律](legacy-84e9de13c0df.zh.md)
+  - [折射定律的 Rattle 表述](legacy-8ec4d7ef48ac.zh.md)
+- 主文献相同 · https://fr.wikisource.org/wiki/Page:%C5%92uvres_de_Descartes,_%C3%A9d._Cousin,_tome_V.djvu/29
+  - [用半弦重读笛卡尔的折射定律](legacy-84e9de13c0df.zh.md)
+  - [折射定律的 Rattle 表述](legacy-8ec4d7ef48ac.zh.md)
+- 历史后续研究 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-cd116c321af1/original.json)
+  - [用半弦重读笛卡尔的折射定律](legacy-84e9de13c0df.zh.md)
+- 历史后续研究 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-cd116c321af1/original.json)
+  - [折射定律的 Rattle 表述](legacy-8ec4d7ef48ac.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

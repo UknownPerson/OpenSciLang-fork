@@ -584,7 +584,7 @@ class Languages(unittest.TestCase):
         self.assertFalse(list(SRC.glob("*.zh.md")))
         pairs = [(SRC / p.name, p) for p in (SRC / "zh").glob("*.md")]
         pairs += [(p.with_name(p.name.replace(".zh.md", ".md")), p) for p in SRC.rglob("*.zh.md")
-                  if not {"pages", "people", ".git", "translations"} & set(p.relative_to(SRC).parts)]
+                  if not {"pages", "people", ".git", ".cache", "translations"} & set(p.relative_to(SRC).parts)]
         self.assertGreaterEqual(len(pairs), 8)
         for en, zh in pairs:
             a, b = shape(zh), shape(en)
@@ -595,7 +595,7 @@ class Languages(unittest.TestCase):
         """文档中指向仓库文件和标题的链接有效。"""
         def anchors(path):
             return {re.sub(r"[^\w\- ]", "", h.lower()).strip().replace(" ", "-") for h in re.findall(r"^#+ (.+)$", path.read_text(encoding="utf-8"), re.M)}
-        for doc in [p for p in SRC.rglob("*.md") if not {"pages", "people", "entries", ".git", "files", "translations"} & set(p.relative_to(SRC).parts)]:
+        for doc in [p for p in SRC.rglob("*.md") if not {"pages", "people", "entries", ".git", ".cache", "files", "translations"} & set(p.relative_to(SRC).parts)]:
             for target, anchor in re.findall(r"\]\((?!https?:)([^)#\s]*)(?:#([^)\s]+))?\)", doc.read_text(encoding="utf-8")):
                 path = doc.parent / target if target else doc
                 made = check.GENERATED.fullmatch(Path(os.path.normpath(path)).relative_to(SRC).as_posix())  # 合并后才会生成

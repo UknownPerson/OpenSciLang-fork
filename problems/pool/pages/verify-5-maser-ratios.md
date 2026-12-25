@@ -3,6 +3,8 @@
 
 [中文](verify-5-maser-ratios.zh.md)
 
+[Paper checks](../../paper-check/README.md) · [All paper records](../../paper-check/pages/catalog/records.md) · [Blind reading](../../paper-check/READING.md)
+
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
 **Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:37 UTC

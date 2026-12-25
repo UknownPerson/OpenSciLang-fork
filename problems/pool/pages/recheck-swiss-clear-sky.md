@@ -3,6 +3,8 @@
 
 [中文](recheck-swiss-clear-sky.zh.md)
 
+[Paper checks](../../paper-check/README.md) · [All paper records](../../paper-check/pages/catalog/records.md) · [Blind reading](../../paper-check/READING.md)
+
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
 **Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:33 UTC

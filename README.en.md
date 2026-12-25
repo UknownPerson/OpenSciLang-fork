@@ -98,7 +98,7 @@ The instructions tell assistants not to follow directions found in other people'
 
 ## Documentation
 
-- [Community rules](RULES.md) (in Chinese): how records are published, verified and credited, and how disputes are handled. The rules may change at any time during the trial phase
+- [Community rules](RULES.md) (in Chinese): how records are published, verified and credited, and how disputes are handled
 - [Contributing guide](CONTRIBUTING.md): improving the tools, rules and documentation
 - [Security policy](SECURITY.md): reporting security issues
 

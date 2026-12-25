@@ -1,0 +1,31 @@
+  let keyboardRun = null;
+  let urlRetryTimer = null;
+    if (urlRetryTimer !== null) {
+      clearTimeout(urlRetryTimer);
+      urlRetryTimer = null;
+    }
+  function writeHashNow(hash, allowRetry = true) {
+      // Retry only the latest view once after the history quota window.
+      if (allowRetry && typeof setTimeout === "function" && typeof clearTimeout === "function") {
+        const previous = location.hash;
+        urlRetryTimer = setTimeout(() => {
+          if (location.hash === previous && currentCanonicalHash === hash) writeHashNow(hash, false);
+        }, 10000);
+      }
+    // Near agreement a rounded shift can preserve the sign but change the gap by orders of magnitude.
+    if (hasFourth && Math.abs(analysis.gapAtShiftD3) < 10 ** (-digits)) {
+      return String(v).replace("-", "−");
+    }
+  function render(writeURL = true, immediateURL = true, keyRun = null) {
+    keyboardRun = keyRun;
+    // and "any" on snap or off-grid replay. A tiny offset can round onto a grid
+    // point mid-excursion, so keep handling the keys until it returns or clamps.
+    const offGrid = analysis.isExactSnap || keyboardRun !== null || (bounds.step > 0 && shift !== nearestGrid);
+    // Count steps from the replayed value. Even (s + 1) - 1 can lose a tiny s.
+    const start = keyboardRun?.start ?? currentShift;
+    const steps = (keyboardRun?.steps ?? 0) + dir;
+    const next = start + steps * bounds.step;
+    const keepRun = !currentSnapped && steps !== 0 && next > bounds.min && next < bounds.max;
+    currentShift = Math.min(bounds.max, Math.max(bounds.min, next));
+    render(true, true, keepRun ? {start, steps} : null);
+    currentShift = Math.min(bounds.max, Math.max(bounds.min, raw));

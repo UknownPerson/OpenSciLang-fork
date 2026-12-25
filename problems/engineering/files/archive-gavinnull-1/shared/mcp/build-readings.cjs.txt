@@ -1,0 +1,4 @@
+if (process.argv.length > 3 || (process.argv.length === 3 && process.argv[2] !== "--check")) {
+  fs.writeSync(2, "Usage: node build-readings.cjs [--check]\n");
+  process.exit(2);
+}

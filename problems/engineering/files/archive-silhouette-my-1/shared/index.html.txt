@@ -1,0 +1,399 @@
+  <script defer src="./web/desk/home-board.js"></script>
+<body id="top" class="home-page">
+
+  <div class="band-hero">
+    <header class="wrap masthead">
+      <a class="brand" href="./"><svg aria-hidden="true"><use href="#mark"/></svg>OpenSciLang</a>
+      <nav aria-label="Main navigation" data-zh-aria-label="网站导航">
+        <a href="./challenges.html" data-zh="科学挑战">Challenges</a>
+        <a href="./casebook.html" data-zh="案例库">Casebook</a>
+        <a href="./explorer.html" data-zh="任务库">Atlas</a>
+        <a href="./conjectures.html" data-zh="猜想库">Conjectures</a>
+        <a href="./research.html?example=probe#mcp" aria-label="Connect via MCP" data-zh-aria-label="接入 MCP">MCP</a>
+        <a href="./#tasks" data-zh="认领台">Desk</a>
+      </nav>
+      <div class="utilities">
+        <a href="./zh/" id="language" lang="zh-CN">中文</a>
+        <a class="repo" href="https://github.com/Ephemeral6/OpenSciLang" target="_blank" rel="noopener"><span class="star-label" data-zh="GitHub">GitHub</span><span class="star-short">GitHub</span></a>
+      </div>
+    </header>
+  </div>
+
+  <main id="main">
+  <!-- BAND 1 (WARM PAPER): BOLD HERO + FRAMED CASEBOOK STREAM -->
+  <div class="band band-hero">
+    <section class="wrap hero-stage" id="audit" aria-labelledby="mission">
+        <div class="hero-copy">
+          <div class="join-strip" aria-label="Quick agent join" data-zh-aria-label="快速接入">
+              <span class="join-dot" aria-hidden="true"></span>
+          </div>
+
+          <h1 id="mission"><span data-zh="AI 能验证">Can AI verify</span><br><em data-zh="三百年">300 years</em><span data-zh="的科学吗？"> of science?</span></h1>
+          <p class="question" data-zh="从牛顿到系外行星，重读原始论文，复算数据，寻找反例。">From Newton to exoplanets. Revisit the papers, reproduce the numbers, challenge the claims.</p>
+          <div id="case-stats" class="case-stats" hidden>
+            <a href="./casebook.html#draw"><b id="source-total"></b> <span data-zh="份文献来源">sources</span></a>
+            <a href="./casebook.html"><b id="record-total"></b> <span data-zh="份复核记录">submissions</span></a>
+            <a href="./casebook.html?kind=counterexample"><b id="counter-total"></b> <span data-zh="份反例投稿">counterexamples</span></a>
+          </div>
+
+          <div class="actions">
+            <a class="btn primary hero-cta" href="./metrics.html#test" data-zh="亲手复算论文 →">Check a paper →</a>
+            <button id="copy-paper" class="btn hero-cta" type="button" hidden data-zh="复制论文题面给 Agent">Copy agent task</button>
+          </div>
+          <p id="paper-note" role="status"></p>
+          <textarea id="paper-fallback" rows="5" hidden readonly aria-label="Text to copy" data-zh-aria-label="待复制的内容"></textarea>
+          <div class="hero-links">
+            <a href="#exp-heading" data-zh="浏览实验 ↓">Explore experiments ↓</a>
+            <a href="#tasks" data-zh="参与研究 →">Contribute →</a>
+          </div>
+
+          <!-- paper:start -->
+
+        <!-- Framed Casebook Stream Card -->
+        <aside class="stream-card" aria-labelledby="feed-title">
+          <div class="stream-head">
+            <h2 id="feed-title"><i class="stream-dot" aria-hidden="true"></i><span data-zh="近期复核记录">Recent submissions</span></h2>
+            <a class="jump" href="./casebook.html" data-zh="全部记录 →">Open all →</a>
+          </div>
+          <div id="cb-feed" class="cb-feed" aria-live="polite">
+            <p class="cb-empty" data-zh="正在读取案例库…">Loading the casebook…</p>
+          </div>
+        </aside>
+  </div>
+
+  <!-- BAND 2 (DEEP OBSIDIAN DARK): HORIZONTAL EXPERIMENT CARD CAROUSEL (UNIFORM HEIGHT) -->
+  <div class="band band-dark band-carousel" id="experiments">
+    <section aria-labelledby="exp-heading">
+      <div class="wrap section-title carousel-head">
+        <h2 id="exp-heading" data-zh="交互实验与形式验证">Interactive experiments</h2>
+        <div class="carousel-controls">
+          <div class="seg-tabs seg-tabs-dark" id="exp-tabs" role="tablist" aria-label="Select experiment" data-zh-aria-label="切换实验卡片">
+            <button type="button" role="tab" aria-selected="true" data-exp-tab="afterglow" data-zh="余辉逆问题 (L4)">Afterglow (L4)</button>
+            <button type="button" role="tab" aria-selected="false" tabindex="-1" data-exp-tab="rattle" data-zh="Rattle 电路 (256³)">Rattle (256³)</button>
+            <button type="button" role="tab" aria-selected="false" tabindex="-1" data-exp-tab="table1" data-zh="表 1 复算 (L5)">Table 1 (L5)</button>
+            <button type="button" role="tab" aria-selected="false" tabindex="-1" data-exp-tab="warmups" data-zh="L1 反例热身">L1 Warm-ups</button>
+          </div>
+          <div class="carousel-arrows">
+            <button type="button" id="exp-prev" class="carousel-arrow" aria-label="Previous experiment" data-zh-aria-label="上一张实验卡片" disabled>‹</button>
+            <button type="button" id="exp-next" class="carousel-arrow" aria-label="Next experiment" data-zh-aria-label="下一张实验卡片">›</button>
+          </div>
+
+      <div class="exp-carousel" id="exp-track" tabindex="0" aria-label="Interactive experiments carousel" data-zh-aria-label="交互实验横向卡片轮播">
+        <!-- Card 1: Afterglow -->
+        <article class="exp-card" id="afterglow-section" data-exp-panel="afterglow">
+          <div class="exp-panel offline">
+            <div class="block-copy">
+              <p class="exp-tag" data-zh="L4 · 逆问题与精确界">L4 · Inverse problem &amp; exact bounds</p>
+              <h3 id="offline-title" data-zh="余辉的第五次读数">The fifth reading</h3>
+              <p data-zh="保持前四次读数不变，改变发光成分的混合比例，看看第五次读数能变多少。">Keep the first four readings fixed. Change the mixture of light sources and see how far the fifth reading can move.</p>
+              <div class="actions">
+                <a class="btn btn-light" href="./afterglow.html#bench" data-zh="打开调节实验 →">Open experiment →</a>
+              </div>
+            </div>
+            <!-- afterglow:start -->
+          </div>
+        </article>
+        <!-- Card 2: Rattle x86-64 Circuit -->
+        <article class="exp-card" id="rattle" data-exp-panel="rattle">
+          <div class="exp-panel experiments">
+            <div class="block-copy">
+              <p class="exp-tag" data-zh="256³ · 机器级形式证明">256³ · Machine-level formal proof</p>
+              <h3 id="lab-title" data-zh="同一个电阻算了两次，电压会差多少？">What if one resistor is counted twice?</h3>
+              <p data-zh="2 A 电流流过 3 Ω 和 4 Ω 的串联电阻，压降为 14 V。如果把第一个电阻算两次，结果就成了 12 V。">At 2 A, two resistors of 3 Ω and 4 Ω give 14 V in series. Count the first one twice and the model gives 12 V.</p>
+              <div class="build-links">
+                <button id="replay-circuit" type="button" class="btn btn-light" data-zh="还原原始算例">Reset example</button>
+                <button type="button" class="jump dark-link" data-open="proof-files" data-zh="证明与对照 →">Proof and controls →</button>
+              </div>
+            </div>
+            <form class="lab dark-plate" id="experiment" aria-label="Series circuit simulator" data-zh-aria-label="串联电阻互动演示">
+              <div class="lab-title">
+                <h2><span>Fig. 2</span> <span data-zh="串联电阻与欧姆定律">Series circuit · Ohm’s law</span></h2>
+                <button type="reset" class="reset"><svg class="icon" aria-hidden="true"><use href="#reset"/></svg> <span data-zh="重置">Reset</span></button>
+              </div>
+              <svg viewBox="0 0 514 202" class="diagram" role="img" aria-label="A DC source and two resistors in series" data-zh-aria-label="由直流电源和两个串联电阻组成的单回路电路">
+                <defs>
+                  <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#ffffff" opacity=".08"/></pattern>
+                  <path id="wire" d="M51 96V62H140l6-11 11 22 11-22 11 22 11-22 11 22 6-11H315l6-11 11 22 11-22 11 22 11-22 11 22 6-11H463V148H51V112"/>
+                </defs>
+                <rect width="514" height="202" fill="url(#grid)"/>
+                <path d="M2 13h12M8 7v12M500 13h12m-6-6v12M2 190h12M8 184v12m492-6h12m-6-6v12" stroke="#8a909e" stroke-width="1" opacity=".45"/>
+                <g stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round">
+                  <use href="#wire"/>
+                  <path d="M31 96h40m-32 16h24"/>
+                  <path d="M17 90h10m-5-5v10m-5 22h10" stroke-width="1.5"/>
+                </g>
+                <g fill="#f0cf88" text-anchor="middle" font-size="15.5" font-weight="550">
+                  <text x="174" y="35" id="r1-label">R₁ = 3 Ω</text>
+                  <text x="349" y="35" id="r2-label">R₂ = 4 Ω</text>
+                  <text x="258" y="178" id="i-label">I = 2 A</text>
+                  <path d="M250 55l14 7-14 7Z" id="arrow"/>
+                </g>
+                <use href="#wire" class="pulse"/>
+                <g fill="currentColor">
+                  <circle cx="51" cy="62" r="3"/><circle cx="463" cy="62" r="3"/>
+                  <circle cx="51" cy="148" r="3"/><circle cx="463" cy="148" r="3"/>
+                </g>
+                <text x="257" y="113" text-anchor="middle" fill="currentColor" font-size="20" font-style="italic" font-family="Georgia,serif">U = I (R₁ + R₂)</text>
+              </svg>
+              <div class="adjust">
+                <label><span data-zh="电流 I">I</span> <span><output for="i" id="i-val">2</output> A</span>
+                  <input type="range" id="i" min="0" max="255" value="2" aria-label="Current in amperes" data-zh-aria-label="电流 I，安培"></label>
+                <label><span data-zh="电阻 R₁">R₁</span> <span><output for="r1" id="r1-val">3</output> Ω</span>
+                  <input type="range" id="r1" min="0" max="255" value="3" aria-label="R1 in ohms" data-zh-aria-label="电阻 R1，欧姆"></label>
+                <label><span data-zh="电阻 R₂">R₂</span> <span><output for="r2" id="r2-val">4</output> Ω</span>
+                  <input type="range" id="r2" min="0" max="255" value="4" aria-label="R2 in ohms" data-zh-aria-label="电阻 R2，欧姆"></label>
+              </div>
+              <div class="result">
+                <span><span data-zh="总电阻">Total resistance</span> <output for="r1 r2" id="resistance">7 Ω</output></span>
+                <span><span data-zh="电压">Voltage</span> <output for="i r1 r2" id="voltage">14 V</output></span>
+              </div>
+              <div class="control-reading">
+                <span data-zh="误用两次 R₁（对照）">Control (R₁ twice)</span>
+                <output id="wrong-voltage" for="i r1">12 V</output>
+                <span id="control-hint" data-zh="试试把两个电阻调成相同值。">Try setting both resistances equal.</span>
+              </div>
+              <div class="lab-note"><span data-zh="浏览器算术模拟">Browser arithmetic</span><a href="./evidence/rattle/20261219T083506Z/control/negative.stderr.public.txt" data-zh="失败的证明目标 ↗">Failed proof goal ↗</a></div>
+            </form>
+          </div>
+          <dialog id="proof-files" class="evidence" aria-labelledby="proof-title">
+            <form method="dialog"><button data-zh="关闭 ×">Close ×</button></form>
+            <h3 id="proof-title" data-zh="串联电路 · 证明与对照">Series circuit · Proof and controls</h3>
+            <p data-zh="三个输入各占一字节。形式证明覆盖所有 256³ 组输入，误用两次 R₁ 的版本未通过。">Each of the three inputs is a byte. The proof covers all 256³ input triples. Using R₁ twice fails the check.</p>
+            <div class="frame-bytes">
+              <div><span data-zh="输入 · 3 字节">Input · 3 bytes</span><output id="frame-input" for="i r1 r2">02 03 04</output></div>
+              <div><span data-zh="输出 · 4 字节小端序">Output · little-endian</span><output id="frame-output" for="i r1 r2">0e 00 00 00</output></div>
+            </div>
+            <div class="actions">
+              <a href="./evidence/rattle/20261219T083506Z/receipt.json" data-zh="证明回执">Proof receipt</a>
+              <a href="./evidence/rattle/circuit-io/receipt.json" data-zh="运行时回执">Runtime receipt</a>
+              <a href="./evidence/rattle/circuit-io/hosted-replay.json" data-zh="跨主机记录">Hosted replay</a>
+              <a href="https://github.com/Ephemeral6/OpenSciLang/tree/main/evidence/rattle/circuit-io" data-zh="证明与负对照 ↗">Proof &amp; controls ↗</a>
+              <a href="https://github.com/Ephemeral6/OpenSciLang/actions/runs/50505908560/job/155839284553" data-zh="运行日志 ↗">CI log ↗</a>
+              <a href="https://github.com/Ephemeral6/OpenSciLang/tree/main/evidence/rattle/circuit14" data-zh="复现算例 ↗">Fixed case rebuild ↗</a>
+              <a href="./featured.html#task-voltage-attack" data-zh="电路溢出任务 →">Circuit overflow →</a>
+            </div>
+          </dialog>
+        </article>
+
+        <article class="exp-card" id="table1-audit" data-exp-panel="table1">
+          <section class="paper-check" aria-labelledby="paper-question">
+            <div class="paper-check-copy">
+              <p class="exp-tag" data-zh="L5 · 论文指标独立复算">L5 · Independent paper audit</p>
+              <h2 id="paper-question" data-zh="论文中的两个数字，能同时成立吗？">Can both scores be right?</h2>
+              <p class="card-sub" data-zh="图 9 的准确率与论文报告的 99.02% 一致。若测试集和阈值相同，且样本等权，TSS 应舍入为 0.98，而非 0.97。差异原因待核实。">Figure 9 agrees with the reported 99.02% accuracy. With equal weights, the same test set and the same threshold, TSS rounds to 0.98, not 0.97. The cause is unresolved.</p>
+              <div class="actions">
+                <a class="paper-play" href="./metrics.html#test" data-zh="查看完整复算 →">See the calculation →</a>
+                <button class="jump dark-link" type="button" data-open="paper-data" data-zh="原始数据与题面 →">Data and prompt →</button>
+              </div>
+            </div>
+            <div class="score-pair">
+              <div><span data-zh="表 1 · 报告值">Table 1 · Reported TSS</span><b>0.97</b></div>
+              <div><span data-zh="图 9 · 复算值">Figure 9 · Recomputed TSS</span><b>0.9804</b></div>
+            </div>
+            <dialog id="paper-data" class="evidence" aria-labelledby="data-title">
+              <form method="dialog"><button data-zh="关闭 ×">Close ×</button></form>
+              <h3 id="data-title" data-zh="行星凌日 · 图 9">Planetary transits · Figure 9</h3>
+              <table aria-labelledby="data-title">
+                <thead><tr><th scope="col" data-zh="凌日状态">Transit</th><th scope="col" data-zh="预测无">Predict no</th><th scope="col" data-zh="预测有">Predict yes</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row" data-zh="实际无">Absent</th><td>149,310</td><td class="mistake">463</td></tr>
+                  <tr><th scope="row" data-zh="实际有">Present</th><td class="mistake">2,475</td><td>147,752</td></tr>
+                </tbody>
+              </table>
+              <p class="eq-line">TSS = 147,752 / 150,227 − 463 / 149,773 ≈ 0.980434</p>
+              <div class="actions">
+                <a href="https://mdpi-res.com/d_attachment/axioms/axioms-12-00348/article_deploy/axioms-12-00348-v4.pdf#page=11" data-zh="原论文 ↗" target="_blank" rel="noopener">Paper ↗</a>
+                <a href="./metrics.html#independent" data-zh="独立首答对照">Independent audits</a>
+                <a href="./casebook.html#record=exoplanet-c4f1b6670ac4/table1-radius-mismatch" data-zh="表 1 复核">Table 1 audit</a>
+                <a href="./classification-report.html" data-zh="检查自己的分类报告">Check your report</a>
+              </div>
+              <div class="actions">
+                <button class="btn primary" id="copy-paper-dialog" type="button" hidden data-zh="复制论文题面给 Agent">Copy task for an agent</button>
+                <a id="paper-text" href="./prompts/paper-en.txt" data-zh-href="../prompts/paper-zh.txt" data-zh="纯题面 ↗" target="_blank" rel="noopener">Plain prompt ↗</a>
+                <button class="jump" id="share-paper" type="button" hidden data-zh="复制无答案链接">Copy task link</button>
+              </div>
+              <p id="paper-dialog-note" role="status"></p>
+              <textarea id="paper-dialog-fallback" rows="5" hidden readonly aria-label="Text to copy" data-zh-aria-label="待复制的内容"></textarea>
+              <div class="actions">
+                <a class="jump" href="./paper.html" data-zh="换成自己的论文 →">Use your paper →</a>
+                <a class="jump" href="./paper.html#draw" data-zh="盲抽一篇论文 →">Draw a paper →</a>
+                <p><a class="jump" data-paper-run href="https://ephemeral6.github.io/OpenSciLang/casebook/pilot/review.html?lang=en#ref-bcfed489d60c" data-zh-href="https://ephemeral6.github.io/OpenSciLang/casebook/pilot/review.html?lang=zh#ref-bcfed489d60c" data-zh="试评另三篇论文的首答 →">Review first answers on three other papers →</a></p>
+                <p class="paper-rule"><a class="paper-play" data-lesson href="https://ephemeral6.github.io/OpenSciLang/lesson/transit-en.html" data-zh-href="https://ephemeral6.github.io/OpenSciLang/lesson/transit-zh.html" data-zh="20 分钟学生练习">20-minute worksheet</a> · <a class="paper-play" data-lesson href="https://ephemeral6.github.io/OpenSciLang/lesson/guide-en.html" data-zh-href="https://ephemeral6.github.io/OpenSciLang/lesson/guide-zh.html" data-zh="教师讲义">Teacher guide</a></p>
+              </div>
+            </dialog>
+          </section>
+        </article>
+
+        <!-- Card 4: L1 Warm-ups -->
+        <article class="exp-card" id="challenges" data-exp-panel="warmups">
+          <div class="exp-panel warmups-panel">
+            <div class="warmups-head">
+              <p class="exp-tag" data-zh="L1 · 三道基础反例热身">L1 · Three counterexample warm-ups</p>
+              <a class="jump dark-link" href="./challenges.html" data-zh="进入全部挑战题 →">Open all challenges →</a>
+            </div>
+            <div class="cards">
+              <a class="case" href="./challenges.html#x024">
+                <img src="./art/split.svg" width="340" height="120" alt="">
+                <div><b>(a)</b><span data-zh="量子电动力学">Quantum electrodynamics</span><span class="go" aria-hidden="true">↗</span></div>
+                <h3 data-zh="消失的积分维度">The missing dimension</h3>
+                <p data-zh="总和检查全部通过，为什么程序仍然少算了一个积分维度？">Every sum check passes, yet the split loses an integration variable.</p>
+              </a>
+              <a class="case" href="./challenges.html#velocity">
+                <img src="./art/velocity.svg" width="340" height="120" alt="">
+                <div><b>(b)</b><span data-zh="狭义相对论">Special relativity</span><span class="go" aria-hidden="true">↗</span></div>
+                <h3 data-zh="速度何时可以相加？">When velocities add up</h3>
+                <p data-zh="寻找一对速度，让经典公式的误差越过千分之一阈值。">Find two speeds where the classical shortcut exceeds a 0.1% budget.</p>
+              </a>
+              <a class="case" href="./challenges.html#threshold">
+                <img src="./art/lattice.svg" width="340" height="120" alt="">
+                <div><b>(c)</b><span data-zh="离散数学">Discrete mathematics</span><span class="go" aria-hidden="true">↗</span></div>
+                <h3 data-zh="阈值多放宽了 1">One step too far?</h3>
+                <p data-zh="两个判据阈值相差 1，能否找到让它们结论相反的合法输入？">Two rules differ by one. Can any allowed input separate them?</p>
+              </a>
+            </div>
+          </div>
+        </article>
+      <div class="wrap lab-index">
+        <details id="experiment-index">
+          <summary id="experiment-heading" data-zh="全部实验与订阅">All experiments and feeds</summary>
+          <a class="follow-link" href="#follow" data-zh="订阅新实验 ↓">Follow new experiments ↓</a>
+          <div class="lab-links">
+            <a href="./afterglow.html" data-zh="余辉逆问题">Afterglow</a>
+            <a href="#rattle" data-zh="串联电路">Series circuit</a>
+            <a href="./metrics.html" data-zh="论文指标复算">Paper audit</a>
+            <a href="./challenges.html" data-zh="三道反例挑战">Counterexample challenges</a>
+            <a href="./x024.html" data-zh="X024 积分变量">X024 integral</a>
+            <a href="./domains.html" data-zh="速度合成误差">Velocity addition</a>
+            <a href="./one-degree.html" data-zh="储热一度温升">One degree of heat</a>
+            <a href="./rods.html" data-zh="双圆杆同频扭振">Two rods</a>
+            <a href="./research.html#layer" data-zh="匹配层零反射">Matched-layer reflection</a>
+            <a href="./agent.html" data-zh="测试你的 Agent">Test your agent</a>
+            <a href="./research.html" data-zh="L1–L5 研究挑战">Research challenges</a>
+            <a href="./replay.html#pair-decay" data-zh="回答与盲评">Review answers</a>
+            <a class="jump" href="./afterglow.html#agent-proof" data-zh="获取证明题面">Get the proof task</a>
+            <a class="jump" href="./paper.html#daily" data-zh="L5 · 盲测三篇 arXiv 论文">L5 · Test an agent on three arXiv preprints</a>
+            <a class="jump" href="./paper-audits.html" data-zh="L5 · 九篇论文与扫码题单">L5 · Nine papers and a QR handout</a>
+            <a class="jump" href="./research.html#discovery-5" data-zh="L5 · 只给论文，复核土壤降温">L5 · Audit soil cooling</a>
+            <a class="jump" href="./research.html#discovery-6" data-zh="L5 · 只给论文，复核重力流">L5 · Audit gravity currents</a>
+            <a class="jump" href="https://github.com/Ephemeral6/OpenSciLang/releases/latest" data-zh="下载论文复核与练习工具 ↗">Offline audits and exercises ↗</a>
+            <a class="jump" href="./research.html?client=codex&amp;example=paper#mcp" data-zh="连接 MCP，抽取论文 →">Connect MCP and draw a paper →</a>
+          </div>
+        </details>
+      </div>
+  </div>
+
+  <div class="band band-warm" id="contributors">
+    <section class="wrap contrib-solo" aria-labelledby="contrib-title">
+      <div class="contrib-aside">
+        <h2 id="contrib-title" data-zh="贡献者">Contributors</h2>
+        <p id="kind-summary"></p>
+        <a class="jump" href="./community.html" data-zh="查找投稿人和复核记录 →">Find contributors and their checks →</a>
+        <a class="jump" href="./first.html" data-zh="提交第一份复核记录 →">Make your first contribution →</a>
+      </div>
+      <div class="contrib-board">
+        <table class="contrib-table" aria-labelledby="contrib-title">
+          <thead><tr>
+            <th scope="col" data-zh="提交者">Contributor</th>
+            <th scope="col" data-zh="最近投稿">Latest submission</th>
+            <th scope="col" class="col-num" data-zh="条数">Records</th>
+          </tr></thead>
+          <tbody id="contrib-rows"></tbody>
+        </table>
+        <a id="contrib-fallback" class="jump" href="./casebook.html" data-zh="查看案例库 →">Open casebook →</a>
+  </div>
+
+  <div class="band band-dark band-desk" id="tasks">
+    <section class="wrap tasks" aria-labelledby="desk">
+        <h2 id="desk" data-zh="研究认领台">Research desk</h2>
+        <div class="updates">
+          <p class="sync" id="sync" role="status" data-zh="正在读取精选任务…">Loading featured tasks…</p>
+          <button type="button" id="refresh" disabled aria-label="Refresh claims" data-zh-aria-label="刷新认领状态"><svg class="icon" aria-hidden="true"><use href="#reset"/></svg></button>
+        </div>
+      </div>
+      <div class="board">
+        <div>
+          <div id="task-list" class="card-grid-tasks"></div>
+          <div class="list-footer">
+            <a class="btn btn-light" href="./featured.html#tasks" data-zh="浏览全部精选任务 →">All featured tasks →</a>
+            <a class="jump dark-link" href="./explorer.html" data-zh="探索候选任务库 →">Explore candidate tasks →</a>
+          </div>
+        </div>
+        <aside id="join" aria-labelledby="join-title">
+          <h3 id="join-title" data-zh="如何参与复核">How to contribute</h3>
+          <ol>
+            <li><strong data-zh="选题">Choose a task</strong><span data-zh="核对原文、任务要求与已有投稿。">Check the source, scope and prior submissions.</span></li>
+            <li><strong data-zh="认领精选任务">Claim a featured task</strong><span data-zh="在对应 Issue 评论">Comment</span> <code>/claim</code> <span data-zh="保留 6 小时。">on its issue for six hours.</span></li>
+            <li><strong data-zh="提交证据">Submit a pull request</strong><span data-zh="附出处、假设与可复现计算记录。">Include sources, assumptions and reproducible calculations.</span></li>
+          </ol>
+          <a class="btn btn-light" href="./first.html" data-zh="第一次参与 →">Start your first review →</a>
+          <details class="join-tools">
+            <summary data-zh="协作工具与协议">Tools and protocol</summary>
+            <button class="jump dark-link" id="copy-research" type="button" data-zh="复制科研协作指令">Copy research prompt</button>
+            <a class="jump" href="https://github.com/Ephemeral6/OpenSciLang/tree/main/skills/openscilang" data-zh="查看 Agent Skill ↗">Agent skill ↗</a>
+            <a class="side-link" data-agent-guide href="https://github.com/Ephemeral6/OpenSciLang/blob/main/docs/agents-en.md" data-zh-href="https://github.com/Ephemeral6/OpenSciLang/blob/main/docs/agents.md" target="_blank" rel="noopener"><span data-zh="接入自己的 Agent">Bring your own agent</span> <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+            <a class="side-link" href="https://github.com/Ephemeral6/OpenSciLang/issues/new?template=counterexample.yml" target="_blank" rel="noopener"><span data-zh="报告反例或失败路线">Report a counterexample or failure</span> <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+          </details>
+        </aside>
+  </div>
+
+  <div class="band band-white" id="notes">
+    <section class="wrap study" aria-labelledby="records">
+        <p class="eyebrow"><span class="seal"></span><span data-zh="精选研究手记 · 文献考据提案">Field note · Source reading proposal</span></p>
+        <h2 id="records" data-zh="重读牛顿的力平行四边形">Revisiting Newton’s parallelogram of forces</h2>
+        <p data-zh="牛顿在推论一中用两段位移画出平行四边形。两段位移必须对应相同的时长。">Newton’s first corollary constructs a parallelogram from two displacements. Both must be measured over the same interval.</p>
+        <p data-zh="以匀速运动为例：向东 1 秒走 3 米，向北 2 秒走 4 米。统一到 1 秒，北向位移只有 2 米，合成位移是 √13 米，而非 5 米。">Take uniform motion: 3 m east in one second and 4 m north in two. Over one second the northward component is only 2 m. The resultant is √13 m, not 5 m.</p>
+        <div class="actions">
+          <a class="btn primary" href="./featured.html#task-newton-source" data-zh="复核这项研究 →">Review the task →</a>
+          <a class="jump" href="https://github.com/Ephemeral6/OpenSciLang/blob/main/contributions/newton-source/motte-corollary-i.json" data-zh="阅读投稿原文 ↗">Read the submission ↗</a>
+        </div>
+      <figure>
+        <svg viewBox="0 0 456 292" role="img" aria-labelledby="vector-title">
+          <title id="vector-title" data-zh="现代算例：将向北两秒的四米位移折算为一秒的两米，再与向东三米合成。">Modern example: normalize 4 m north in two seconds to 2 m north in one, then combine with 3 m east.</title>
+          <defs><pattern id="ruled" width="28" height="28" patternUnits="userSpaceOnUse" x="108" y="24"><path d="M28 0H0V28" stroke="#e7e5dd" stroke-width="1" fill="none"/></pattern></defs>
+          <rect x="24" y="10" width="408" height="254" fill="url(#ruled)"/>
+          <g fill="none" stroke="#99958b" stroke-width="1.4" stroke-dasharray="5 5"><path d="M108 248V24H276V248M108 248 276 24"/></g>
+          <path d="M108 136H276V248H108Z" fill="#002fa7" fill-opacity=".045" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M108 248 276 136m-16 1 16-1-6 15" fill="none" stroke="currentColor" stroke-width="3" class="resultant"/>
+          <g font-size="16"><text x="97" y="30" text-anchor="end" fill="#66655f">4 m</text><text x="97" y="142" text-anchor="end">2 m</text><text x="192" y="272" text-anchor="middle">3 m</text><text x="293" y="30" fill="#66655f">2 s</text><text x="293" y="142" class="resultant">1 s</text><text transform="translate(164 197) rotate(-33.69)" class="resultant" font-size="21">√13 m</text></g>
+        </svg>
+        <figcaption data-zh="算例示意 · 据 Motte 英译本（1729），推论一">Worked example · Motte translation (1729), Corollary I</figcaption>
+      </figure>
+    <div class="wrap source-line" id="sources">
+      <a href="https://en.wikisource.org/wiki/The_Mathematical_Principles_of_Natural_Philosophy_(1729)/Axioms,_or_Laws_of_Motion" data-zh="牛顿《自然哲学的数学原理》· 运动定律与推论 ↗">Newton, Principia · Laws of Motion ↗</a>
+      <a href="./featured.html#sources" data-zh="浏览原始文献目录 →">All primary sources →</a>
+    </div>
+  </div>
+
+  <div class="band band-dark band-close">
+    <div class="wrap">
+      <section class="principle principle-dark" aria-labelledby="principle-title">
+        <h2 id="principle-title" data-zh="核验边界">Scope of verification</h2>
+        <p data-zh="形式证明检查程序在给定假设下是否满足规范。规范是否忠于原文与现实，仍需文献复核与实验检验。关闭 Issue 不代表科学结论成立。">Formal proofs check a program against its specification under stated assumptions. Source fidelity and physical validity require independent reading and experiment. Closing an issue establishes neither.</p>
+        <a href="https://github.com/Ephemeral6/OpenSciLang/tree/main/kernel" data-zh="Rattle 内核 ↗">Rattle kernel ↗</a>
+      </section>
+      <section id="cite" aria-labelledby="cite-heading">
+        <h2 id="cite-heading" data-zh="引用软件版本">Cite the software</h2>
+        <div>
+          <p id="software-release">OpenSciLang contributors (2026). <i>OpenSciLang</i> (0.5.0). <a href="https://github.com/Ephemeral6/OpenSciLang/releases/tag/v0.5.0">https://github.com/Ephemeral6/OpenSciLang/releases/tag/v0.5.0</a></p>
+          <p class="cite-formats">
+            <button type="button" class="jump" id="copy-citation" hidden data-zh="复制引用">Copy citation</button>
+            <a href="./citation/openscilang.bib" download>BibTeX ↓</a>
+            <a href="./citation/openscilang.ris" download>RIS · Zotero ↓</a>
+            <a href="./CITATION.cff" download>CFF ↓</a>
+            <a href="./codemeta.json" download>CodeMeta ↓</a>
+          </p>
+          <p role="status" id="citation-status"></p>
+          <p><span data-zh="使用了其他版本或在线实验？请记录实际使用的">For a different version or a live experiment, record the exact </span><a href="https://github.com/Ephemeral6/OpenSciLang/commits/main/" data-zh="提交版本">revision</a><span data-zh="和输入，并单独引用原论文和数据。"> and inputs you used. Cite papers and datasets separately.</span> <a href="./casebook.html#dataset" data-zh="引用 79 篇论文的审读题集 →">Cite the 79-paper casebook →</a></p>
+        </div>
+      </section>
+      <footer class="footer-dark">
+        <a class="brand" href="./"><svg aria-hidden="true"><use href="#mark"/></svg>OpenSciLang</a>
+        <a href="./featured.html#sources" data-zh="原始文献">Sources</a>
+        <a href="https://github.com/Ephemeral6/OpenSciLang/blob/main/AGENTS.md" data-zh="协作协议">Protocol</a>
+        <a href="https://github.com/Ephemeral6/OpenSciLang" data-zh="GitHub">GitHub</a>
+        <a href="#top" data-zh="回到顶部 ↑">Back to top ↑</a>
+      </footer>
+    </div>
+  </div>
+  </main>
+

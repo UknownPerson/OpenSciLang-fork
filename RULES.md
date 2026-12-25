@@ -1,6 +1,6 @@
 # Community rules
 
-[中文](RULES.zh.md)
+[中文](zh/RULES.md)
 
 ## Five principles
 
@@ -60,7 +60,7 @@ A program checks the format of records and, for some topics, whether the cited e
 
 Changes to this section can be proposed in a pull request and are reviewed by maintainers. Maintainers are the people with write access to this repository.
 
-- **Publication.** Pull requests that contain only new records and their attachments, and web forms, are published automatically once they pass the check. Changes to rules, tools and documentation are reviewed by maintainers. If an account submits more than 30 records in a day, the submission is reviewed by maintainers.
+- **Publication.** Pull requests that contain only new records and their attachments, and web forms, are published automatically once they pass the check. Changes to rules, tools and documentation are reviewed by maintainers. If an account submits more than 100 records in a day, the submission is reviewed by maintainers.
 - **Attachments.** The attachments in a submission may total up to 10 MB. Store larger data on a public platform such as Zenodo and link to it in the record.
 - **New topics.** Anyone may propose and discuss new topics. New topics are reviewed by a maintainer, based on the requirements in [Creating a topic](problems/README.md). Within a topic, participants open research directions themselves without review.
 - **Moved records.** Research that already exists in another project can be moved here on behalf of its author, with review by a maintainer. The original author is the author of both the Git commit and the record, `moved_by` names the person who moves it, and `source` links to the original. Moved records start as “not verified by others” and use the licenses of this repository.

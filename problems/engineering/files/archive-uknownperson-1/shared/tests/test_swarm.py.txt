@@ -1,0 +1,79 @@
+from unittest.mock import call, patch
+def denied(code=5):
+    error = PermissionError("access denied")
+    error.winerror = code
+    return error
+
+
+    @patch.object(swarm.time, "sleep")
+    def test_publish_retries_only_replace(self, sleep):
+        path = self.root / "manifest.json"
+        pending = path.with_suffix(".json.part")
+        attempts = [denied(), denied(), path]
+        with patch.object(Path, "write_bytes", autospec=True) as write, \
+                patch.object(Path, "replace", autospec=True, side_effect=attempts) as replace:
+            swarm.publish_local(path, b"new")
+        write.assert_called_once_with(pending, b"new")
+        self.assertEqual(replace.call_args_list, [call(pending, path)] * 3)
+        self.assertEqual(sleep.call_args_list, [call(.01), call(.02)])
+
+    @patch.object(swarm.time, "sleep")
+    def test_publish_exhaustion_preserves_both_files(self, sleep):
+        path = self.root / "manifest.json"
+        path.write_bytes(b"old")
+        errors = [denied() for _ in range(5)]
+        with patch.object(Path, "replace", side_effect=errors) as replace, \
+                self.assertRaises(PermissionError) as caught:
+            swarm.publish_local(path, b"new")
+        self.assertEqual(replace.call_count, 5)
+        self.assertIs(caught.exception, errors[-1])
+        self.assertEqual(sleep.call_args_list, [call(.01), call(.02), call(.04), call(.08)])
+        self.assertEqual(path.read_bytes(), b"old")
+        self.assertEqual(path.with_suffix(".json.part").read_bytes(), b"new")
+
+    @patch.object(swarm.time, "sleep")
+    def test_publish_propagates_other_errors_immediately(self, sleep):
+        path = self.root / "manifest.json"
+        other = OSError("not a permission error")
+        other.winerror = 5
+        for error in (PermissionError(), denied(32), other, FileNotFoundError(), KeyboardInterrupt()):
+            with self.subTest(error=error), patch.object(Path, "replace", side_effect=error) as replace:
+                with self.assertRaises(type(error)) as caught:
+                    swarm.publish_local(path, b"new")
+                self.assertIs(caught.exception, error)
+                replace.assert_called_once_with(path)
+        with patch.object(Path, "write_bytes", side_effect=denied()) as write, \
+                patch.object(Path, "replace") as replace, self.assertRaises(PermissionError):
+            swarm.publish_local(path, b"new")
+        write.assert_called_once_with(b"new")
+        replace.assert_not_called()
+        sleep.assert_not_called()
+
+        orig_iter, orig_stat, orig_lstat = Path.iterdir, Path.stat, Path.lstat
+        only_cached = lambda p: iter([folder]) if p == self.out else orig_iter(p)
+            with patch.object(Path, "iterdir", only_cached), patch.object(Path, "stat", stat_fn), \
+    def test_reuse_rejects_linked_or_unreadable_root_before_starting_workers(self):
+        tasks, sources = swarm.load_catalog(self.catalog)
+        original = Path.lstat
+        for entry in (SimpleNamespace(st_mode=stat.S_IFLNK), denied()):
+            def root_info(path, *args, **kwargs):
+                if path != self.out:
+                    return original(path, *args, **kwargs)
+                if isinstance(entry, OSError):
+                    raise entry
+                return entry
+
+            with self.subTest(entry=entry), patch.object(Path, "lstat", root_info), patch.object(swarm, "invoke") as worker:
+                with self.assertRaises((ValueError, PermissionError)):
+                    swarm.run({"a": tasks["a"]}, sources, self.out, reuse=True)
+                worker.assert_not_called()
+            self.assertFalse(self.out.exists())
+
+    def test_reuse_stops_before_worker_when_run_listing_fails(self):
+        tasks, sources = swarm.load_catalog(self.catalog)
+        self.out.mkdir()
+        with patch.object(Path, "iterdir", side_effect=denied()), patch.object(swarm, "invoke") as worker:
+            with self.assertRaises(PermissionError):
+                swarm.run({"a": tasks["a"]}, sources, self.out, reuse=True, agent=["unused"])
+            worker.assert_not_called()
+        self.assertEqual(list(self.out.iterdir()), [])

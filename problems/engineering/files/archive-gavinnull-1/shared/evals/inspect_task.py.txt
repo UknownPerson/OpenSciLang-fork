@@ -1,0 +1,17 @@
+if __package__:
+    from .export_inspect import line, questions
+else:
+    from export_inspect import line, questions
+    if lang not in ("en", "zh"):
+        raise ValueError("Use en or zh / 请选择 en 或 zh")
+    if isinstance(model, str) and ("," in model or not model.strip()):
+        raise ValueError("Choose exactly one model / 只可指定一个模型")
+    raw_dir = Path(directory)
+    if raw_dir.is_symlink() or raw_dir.exists():
+        raise FileExistsError(f"Directory already exists / 目录已存在: {raw_dir}")
+    directory = raw_dir.resolve()
+    receipts = directory / "receipts.jsonl"
+    evaluation = openscilang(lang, str(receipts))
+    directory.mkdir(parents=True, exist_ok=False)
+    receipts.touch(exist_ok=False)
+        evaluation, model=model, epochs=1,

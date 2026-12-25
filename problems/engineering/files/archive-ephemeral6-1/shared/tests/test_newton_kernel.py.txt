@@ -1,0 +1,4 @@
+        gitattrs = (KDIR / ".gitattributes").read_text("utf-8")
+            "BUILD.bazel text eol=lf",
+            "verify_newton.py text eol=lf",
+            "negative_control_newton.py text eol=lf",

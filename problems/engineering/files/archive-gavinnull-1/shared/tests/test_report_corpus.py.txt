@@ -1,0 +1,13 @@
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
+    def test_check_rejects_changed_line_endings(self):
+        with TemporaryDirectory() as folder, patch.object(report_corpus, "DEST", Path(folder)), \
+                patch.object(report_corpus, "files", return_value=[("reports.jsonl", "{}\n")]), \
+                patch("sys.argv", ["report_corpus.py", "--check"]):
+            path = Path(folder) / "reports.jsonl"
+            path.write_bytes(b"{}\n")
+            report_corpus.main()
+            path.write_bytes(b"{}\r\n")
+            with self.assertRaisesRegex(SystemExit, "reports.jsonl"):
+                report_corpus.main()
+

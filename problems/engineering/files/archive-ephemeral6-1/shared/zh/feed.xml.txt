@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
+  <title>OpenSciLang 科学实验</title>
+  <id>https://ephemeral6.github.io/OpenSciLang/zh/feed.xml</id>
+  <link rel="self" href="https://ephemeral6.github.io/OpenSciLang/zh/feed.xml" type="application/atom+xml" />
+  <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/zh/#experiments" type="text/html" />
+  <author>
+    <name>OpenSciLang contributors</name>
+  </author>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/zh/bns-disk.html</id>
+    <title>同一组预测能同时复现表 1 中的 MSE 和 R² 吗？</title>
+    <updated>2026-12-20T10:28:37Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/zh/bns-disk.html" type="text/html" />
+    <category term="双中子星并合" />
+    <summary>式（11）预测两颗中子星并合后的盘质量。给 119 次模拟相同的权重，同一组预测能算出论文报告的两项指标吗？</summary>
+    <content type="html">&lt;p&gt;式（11）预测两颗中子星并合后的盘质量。给 119 次模拟相同的权重，同一组预测能算出论文报告的两项指标吗？&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/zh/bns-disk.html"&gt;动手复算&lt;/a&gt;&lt;/p&gt;&lt;p&gt;对比原始预测和两种处理负质量的方法，再检查舍入给两项指标各留了多少余地。&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/tree/main/audits/bns-disk"&gt;@Monkeypox966 · #318 和 @GavinNull · #519&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+    <title>模拟降温时，读数之和能一步增加 50% 吗？</title>
+    <updated>2026-12-20T09:24:43Z</updated>
+    <summary>两端保持为零，最高温度也没上升。仅靠舍入，所有节点的读数之和就能增加一半吗？</summary>
+    <content type="html">&lt;p&gt;两端保持为零，最高温度也没上升。仅靠舍入，所有节点的读数之和就能增加一半吗？&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/zh/heat-dissipation.html"&gt;动手复算&lt;/a&gt;&lt;/p&gt;&lt;p&gt;对比三种舍入规则，找出抛物线初值下累计误差首次严格小于上界的步数。&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/pull/521"&gt;@GavinNull · #521&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/zh/dublin.html</id>
+    <title>潮位真的上涨了 199 毫米吗？</title>
+    <updated>2026-12-20T08:36:00Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/zh/dublin.html" type="text/html" />
+    <category term="海平面" />
+    <summary>都柏林港的四个年度读数，中间两年的变化方向与四年的拟合斜率一定一致吗？</summary>
+    <content type="html">&lt;p&gt;都柏林港的四个年度读数，中间两年的变化方向与四年的拟合斜率一定一致吗？&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/zh/dublin.html"&gt;动手复算&lt;/a&gt;&lt;/p&gt;&lt;p&gt;移动标尺零点，核对两份档案，再证明两个方向相反的精确区间。&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/pull/511"&gt;源自 @UknownPerson 的提案 · #511&lt;/a&gt;&lt;/p&gt;</content>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/zh/six-checks.html</id>
+    <title>两条路径结果相同，跟对了波谷吗？</title>
+    <updated>2026-12-20T07:01:00Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/zh/six-checks.html#frames/900" type="text/html" />
+    <category term="光学传感" />
+    <summary>在合成光谱里，把氦气偏移设为 900 pm。两条路径都给出 −360 pm。它们跟踪的是哪条谷？</summary>
+    <content type="html">&lt;p&gt;在合成光谱里，把氦气偏移设为 900 pm。两条路径都给出 −360 pm。它们跟踪的是哪条谷？&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/zh/six-checks.html#frames/900"&gt;动手复算&lt;/a&gt;&lt;/p&gt;&lt;p&gt;从 −440 pm 出发，标记原来的谷，比较它的位移和两条路径的结果。再试 780 pm，看看跳过中间一帧会发生什么。&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/pull/479"&gt;@UknownPerson 的反例 · #479&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/zh/bsm.html</id>
+    <title>同一组场，系数变少了？</title>
+    <updated>2026-12-20T06:19:00Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/zh/bsm.html" type="text/html" />
+    <category term="粒子物理" />
+    <summary>加入第二个希格斯双重态让系数个数从 61 增至 127。如果要求仅第二个双重态变号时理论不变，系数个数还能翻倍吗？</summary>
+    <content type="html">&lt;p&gt;加入第二个希格斯双重态让系数个数从 61 增至 127。如果要求仅第二个双重态变号时理论不变，系数个数还能翻倍吗？&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/zh/bsm.html"&gt;动手复算&lt;/a&gt;&lt;/p&gt;&lt;p&gt;复算允许的相互作用，再改变物质粒子的代数。对照两份 Agent 首答，并用独立的 Python 算法复核。&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/tree/main/casebook/bsm"&gt;两份 BSM Atlas 初版审读记录&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/zh/orbit.html</id>
+    <title>这颗行星的轨道可能是圆吗？</title>
+    <updated>2026-12-20T03:42:00Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/zh/orbit.html" type="text/html" />
+    <category term="系外行星" />
+    <summary>一条曲线能解释恒星 HD 80606 的七次速度观测吗？</summary>
+    <content type="html">&lt;p&gt;一条曲线能解释恒星 HD 80606 的七次速度观测吗？&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/zh/orbit.html"&gt;动手复算&lt;/a&gt;&lt;/p&gt;&lt;p&gt;加入第五次观测，允许振幅和相位任意调整。用四个权重证明最小误差，再试着放宽周期。&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/pull/435"&gt;@UknownPerson 的振幅对照 · #435&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/zh/gw170817.html</id>
+    <title>窗函数能藏起仪器干扰吗？</title>
+    <updated>2026-12-19T22:14:00Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/zh/gw170817.html" type="text/html" />
+    <category term="引力波" />
+    <summary>对齐两版 GW170817 数据，哪段四分之一秒的记录变化最大？</summary>
+    <content type="html">&lt;p&gt;对齐两版 GW170817 数据，哪段四分之一秒的记录变化最大？&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/zh/gw170817.html"&gt;动手复算&lt;/a&gt;&lt;/p&gt;&lt;p&gt;只改变七个片段的边缘权重。利文斯顿中心窗在平权时弱于一个对照，降低边缘权重后却超过全部对照。换到汉福德再试一次。&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/pull/406"&gt;@UknownPerson 的台站对照 · #406&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/zh/precision-recall.html</id>
+    <title>已知精确率和召回率，能反推准确率吗？</title>
+    <updated>2026-12-19T20:37:00Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/zh/precision-recall.html" type="text/html" />
+    <category term="机器学习" />
+    <summary>100 个样本，精确率和召回率都显示 0.80。准确率可以是 67% 吗？69% 呢？</summary>
+    <content type="html">&lt;p&gt;100 个样本，精确率和召回率都显示 0.80。准确率可以是 67% 吗？69% 呢？&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/zh/precision-recall.html"&gt;动手复算&lt;/a&gt;&lt;/p&gt;&lt;p&gt;这个合成示例有 37 张相容矩阵。准确率可以是 67%，但不能是 69%。补充实际正类样本数可以缩小范围。&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/blob/main/docs/precision-recall.md"&gt;计数证明和算例&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/zh/tides.html</id>
+    <title>半天还是半个月？</title>
+    <updated>2026-12-19T20:21:00Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/zh/tides.html" type="text/html" />
+    <category term="海温采样" />
+    <summary>两种海温模型在每天零点的读数都相同。还没看到数据时，至少要预定几次加测？</summary>
+    <content type="html">&lt;p&gt;两种海温模型在每天零点的读数都相同。还没看到数据时，至少要预定几次加测？&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/zh/tides.html"&gt;动手复算&lt;/a&gt;&lt;/p&gt;&lt;p&gt;只安排一个时刻，总有某个初相能让两者重合。在合成实验中，取 03:00 和 09:00 则能覆盖所有初相。还可以对读另一份首答，看看改变潮流方向会怎样。&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/pull/353"&gt;@UknownPerson 的采样提案 · #353&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/zh/rounding.html</id>
+    <title>分数完全相同，误判方向能全部反过来吗？</title>
+    <updated>2026-12-19T18:11:00Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/zh/rounding.html" type="text/html" />
+    <category term="模型评估" />
+    <summary>三个类别，每类四个样本。即使分数完全不舍入，两张矩阵最少要错几次，才能得到完全相同的报告？</summary>
+    <content type="html">&lt;p&gt;三个类别，每类四个样本。即使分数完全不舍入，两张矩阵最少要错几次，才能得到完全相同的报告？&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/zh/rounding.html"&gt;动手复算&lt;/a&gt;&lt;/p&gt;&lt;p&gt;错三次的 56 张矩阵中，恰有两张报告相同。把三次误判沿环路反向就能得到另一张。在这个有限实验里，错两次或更少时，每张矩阵的精确报告都是唯一的。&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/tree/main/rounding"&gt;数据下载与复算代码&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/zh/three-classes.html</id>
+    <title>30 次误判，究竟错在哪？</title>
+    <updated>2026-12-19T17:08:14Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/zh/three-classes.html" type="text/html" />
+    <category term="机器学习" />
+    <summary>三个类别各有 100 个样本。每类的精确率、召回率和 F1 都恰好等于 0.9。有多少个 A 被误判成了 B？能否让所有错误的方向反过来，同时保持报告不变？</summary>
+    <content type="html">&lt;p&gt;三个类别各有 100 个样本。每类的精确率、召回率和 F1 都恰好等于 0.9。有多少个 A 被误判成了 B？能否让所有错误的方向反过来，同时保持报告不变？&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/zh/three-classes.html"&gt;动手复算&lt;/a&gt;&lt;/p&gt;&lt;p&gt;每类都有 10 次漏报和 10 次误报。如果 A 判成 B 的次数是 x，那么 B 判成 C、C 判成 A 的次数也都是 x。三个反方向各有 10 − x 次。0 到 10 的每个整数都可行，11 张矩阵给出的指标完全相同。&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/blob/main/docs/three-classes.md"&gt;数学证明与 Python 示例&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/zh/metrics.html#one-sample</id>
+    <title>行星检测能同时报出 99.02% 和 0.97 吗？</title>
+    <updated>2026-12-19T16:00:26Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/zh/metrics.html#one-sample" type="text/html" />
+    <category term="天文学" />
+    <summary>假设行星检测器的两次测试各有 30 万条样本，阳性数分别为 146,999 和 147,000。哪一次的准确率和TSS（命中率减误报率）截断到小数点后两位，能同时得到 99.02% 和 0.97？</summary>
+    <content type="html">&lt;p&gt;假设行星检测器的两次测试各有 30 万条样本，阳性数分别为 146,999 和 147,000。哪一次的准确率和TSS（命中率减误报率）截断到小数点后两位，能同时得到 99.02% 和 0.97？&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/zh/metrics.html#one-sample"&gt;动手复算&lt;/a&gt;&lt;/p&gt;&lt;p&gt;假设样本等权且只用一个阈值，最多可以错 2,940 次。把错误全分给样本较少的类别，TSS 最低。第一组的最低值略小于 0.98，第二组恰好是 0.98。这里的类别数量是假设值，论文图 9 的样本划分另有数据。&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/pull/246"&gt;@Monkeypox966 的独立复核 · #246&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/zh/classification-report.html</id>
+    <title>满分分类报告能藏下多少次错误？</title>
+    <updated>2026-12-19T14:51:44Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/zh/classification-report.html" type="text/html" />
+    <category term="机器学习" />
+    <summary>一份合成二分类报告的各项分数都显示为 1.00，两类各有 9,999 个样本。预测最多可能错多少次？</summary>
+    <content type="html">&lt;p&gt;一份合成二分类报告的各项分数都显示为 1.00，两类各有 9,999 个样本。预测最多可能错多少次？&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/zh/classification-report.html"&gt;动手复算&lt;/a&gt;&lt;/p&gt;&lt;p&gt;四舍五入保留两位小数，每类答对 9,950 个，召回率仍会显示为 1.00。再少一个就不行。两类各错 49 个时，其余分数也都能显示为 1.00，合计 98 个错误。这里假设只用一个等权测试集。跨折取平均时需要重新分析。&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/blob/main/docs/classification-report.md"&gt;推导与测试&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/zh/one-degree.html</id>
+    <title>只升温一度，从几度开始测？</title>
+    <updated>2026-12-19T14:15:23Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/zh/one-degree.html" type="text/html" />
+    <category term="热力学" />
+    <summary>两种模型给出的熔化区间分别是 45–47 °C 和 46–48 °C。只能把 2 千克样品加热 1 °C，温度计可能偏差 0.2 °C，该从几度开始？</summary>
+    <content type="html">&lt;p&gt;两种模型给出的熔化区间分别是 45–47 °C 和 46–48 °C。只能把 2 千克样品加热 1 °C，温度计可能偏差 0.2 °C，该从几度开始？&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/zh/one-degree.html"&gt;动手复算&lt;/a&gt;&lt;/p&gt;&lt;p&gt;单次读数没有独立校准，两种模型可以用不同的偏差解释读数。比较各自的完整读数区间。当潜热在 210–213 kJ/kg 之间时，按题设从 44.8 °C 开始，区间至少相隔 126.06 kJ。把偏差上限改为 0.5 °C，任何起点都无法保证区分两种模型。&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/pull/193"&gt;@UknownPerson 的原始算例 · #193&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/zh/afterglow.html</id>
+    <title>四次亮度读数能确定第五次吗？</title>
+    <updated>2026-12-19T12:59:20Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/zh/afterglow.html" type="text/html" />
+    <category term="反问题" />
+    <summary>探测器每秒读数依次是 512、192、80、36。每个发光成分每秒都保留自身亮度的固定比例。不同混合物的下一次读数能否分别为 17 和 18？</summary>
+    <content type="html">&lt;p&gt;探测器每秒读数依次是 512、192、80、36。每个发光成分每秒都保留自身亮度的固定比例。不同混合物的下一次读数能否分别为 17 和 18？&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/zh/afterglow.html"&gt;动手复算&lt;/a&gt;&lt;/p&gt;&lt;p&gt;两个读数都能与前四次精确吻合。若各成分的权重非负、保留比例在 (0, 1] 内，所有可能值组成区间 [17, 131/7)。允许某个成分在一秒后完全消失，右端点也能取到。证明同样适用于连续混合。&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/blob/main/web/experiments/afterglow-model.js"&gt;精确计算模型&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://ephemeral6.github.io/OpenSciLang/zh/rods.html</id>
+    <title>两根圆杆的扭振频率都是 1,000 Hz，哪根的杨氏模量更大？</title>
+    <updated>2026-12-19T09:53:47Z</updated>
+    <link rel="alternate" href="https://ephemeral6.github.io/OpenSciLang/zh/rods.html" type="text/html" />
+    <category term="力学" />
+    <summary>两根均匀、各向同性的圆杆长一米，泊松比均为 0.25。两端自由时，一阶扭振频率相同。它们的杨氏模量一定相同吗？</summary>
+    <content type="html">&lt;p&gt;两根均匀、各向同性的圆杆长一米，泊松比均为 0.25。两端自由时，一阶扭振频率相同。它们的杨氏模量一定相同吗？&lt;/p&gt;&lt;p&gt;&lt;a href="https://ephemeral6.github.io/OpenSciLang/zh/rods.html"&gt;动手复算&lt;/a&gt;&lt;/p&gt;&lt;p&gt;测量可以确定杨氏模量与密度的比值。按题设把密度从 2,500 提高到 5,000 kg/m³，同时把杨氏模量从 25 提高到 50 GPa，频率保持不变。可以先试这组合成数据，再核对 Leon 和 Chen 论文中的铝杆算例。&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Ephemeral6/OpenSciLang/pull/82"&gt;@UknownPerson 的提案 · #82&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

@@ -1,0 +1,5 @@
+      "statement": "This FTCS model requires 0 <= r = (alpha * dt) / dx^2 <= 1/2 for nonnegative diffusion weights and dx > 0. This sufficient bound need not be necessary for a particular finite grid.",
+      "statement": "For decreasing excesses d_i = T_i - Ta with 0 < d2 < d1 < d0 at equal intervals, the model tests d1 / d0 == d2 / d1 in native.Rat. Shifting the ambient and all readings by the same amount preserves the test.",
+      "statement": "The checked triple (990,472,324) satisfies d1/d0 < d2/d1. A separate integer-temperature witness gives a radiative factor greater than 29 times the small-excess limit. These checks do not derive the three measurements from a radiative cooling ODE.",
+          "note": "For this explicit FTCS stencil, 0 <= r <= 1/2 suffices for stability and the maximum principle."
+      "statement": "On the checked grid a = p/256 and b = q/256 with 0 <= p,q <= 255, E(a, b) = (a + b) / (1 + a * b) < 1.",

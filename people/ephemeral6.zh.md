@@ -3,6 +3,73 @@
 
 [English](ephemeral6.md)
 
+## 原项目贡献
+
+原仓库共 550 次署名提交，新增 255,917 行，删除 24,546 行。含联合署名，不计合并提交。
+
+工程归档中有 908 个文件包含该账号的工作，保留文本 203,642 行。行数按最后一次修改归属，不能衡量研究贡献大小。
+
+[历史明细](../problems/engineering/files/engineering/history.tsv) · [归档与还原](../archive/README.zh.md)
+
+## 原稿修订 (47)
+
+- [精确的双节点反例表明，五阶段 S3 的局部凸更新仍可改变绝热无源链的热容加权能量](../problems/pool/pages/legacy-088c445a756d.zh.md) · 修订 1 行
+- [核对催化数据的编码与模型解释](../problems/pool/pages/legacy-0a4699aa4cab.zh.md) · 修订 5 行
+- [高红移发散与描述长度的单位依赖](../problems/pool/pages/legacy-0cc8f1ae4f1a.zh.md) · 修订 6 行
+- [圆盘名义覆盖率由 45% 增至 60% 时，低穹顶高径比组的平均阻力增加 2/5 牛顿](../problems/pool/pages/legacy-145fd3efeb5e.zh.md) · 修订 6 行
+- [时间窗和指标定义固定时，整条加速度记录等比例缩放无法解释两种地震时长的变化](../problems/pool/pages/legacy-1678f8c240b7.zh.md) · 修订 1 行
+- [沿用引理的正号导数约定，六组图示解中有两组取同号时重合，其余四组在非奇点也有非零残差](../problems/pool/pages/legacy-1941897bb0a7.zh.md) · 修订 10 行
+- [晕模型的尾部投影、量纲与定义域](../problems/pool/pages/legacy-196e8ba376a9.zh.md) · 修订 6 行
+- [从量子修正的旋转 BTZ 黑洞度规重算应力张量，非对角项的混合指标与式 (3.3) 印刷次序相反](../problems/pool/pages/legacy-21c664200896.zh.md) · 修订 6 行
+- [盘质量模型的周期性、负值与数据划分](../problems/pool/pages/legacy-27edd2d2ba7e.zh.md) · 修订 10 行
+- [三组光滑通道流都在内部某点满足速度拉普拉斯为零且流速为正](../problems/pool/pages/legacy-2c5d9c28a528.zh.md) · 修订 10 行
+- [自由摩擦振子的合成反例区分了平均振幅包络与初始左滑时速度首次为零的位移](../problems/pool/pages/legacy-2d3bcc4930e8.zh.md) · 修订 1 行
+- [固定所列拟合权重与零温值，两能隙模型给出 γλ 下界约 3.113，高于所报约 1.8 的临界值](../problems/pool/pages/legacy-2d9fbccdeb54.zh.md) · 修订 9 行
+- [Earendel 的两种候选配对给出相同的三角形朝向序列](../problems/pool/pages/legacy-32b469a35645.zh.md) · 修订 1 行
+- [按标称配方匹配两张图，功率因子比在 303 K 低于 1.57，在 423 K 高于 3.03](../problems/pool/pages/legacy-48f74d48a8dd.zh.md) · 修订 3 行
+- [取 m = n = 2、q = −3/4 时，Tsallis 熵方差发散](../problems/pool/pages/legacy-4d9edfff83b4.zh.md) · 修订 9 行
+- [两种单调模型都符合八个已测设置，在未测组合 (3.925, 1.488) 分别预测 254 和 307 nm·mm/rad](../problems/pool/pages/legacy-591fa01ab7c2.zh.md) · 修订 1 行
+- [对整个耦合方程作坐标缩放，物理耦合保持不变](../problems/pool/pages/legacy-5fd87d498326.zh.md) · 修订 7 行
+- [气象条件恒定时，年通量直接代入日公式得参考蒸散量每年 718.71 毫米，按日计算后年化得 2076.65 毫米](../problems/pool/pages/legacy-699c1130c17f.zh.md) · 修订 10 行
+- [若两式描述同一介质波速，仅在折射率为 √2 时相容](../problems/pool/pages/legacy-6bc6b683131e.zh.md) · 修订 5 行
+- [局部阈值直方图相同的双黏性流动网络，跨支路重新分配阈值可改变中间压差下的总流量，同一支路内换序则无影响](../problems/pool/pages/legacy-6f55fd5b18c0.zh.md) · 修订 2 行
+- [按投稿者对式 (15) 的解读，各段内时间倒行](../problems/pool/pages/legacy-73c0abc84b98.zh.md) · 修订 5 行
+- [一个含非零反对称部分的霍尔型张量保持正耗散，行列式为 65](../problems/pool/pages/legacy-7c50ecf24786.zh.md) · 修订 8 行
+- [在空间截断误差为零的径向扩散精确解上，两种刊出格式的时间收敛阶均为一阶，中点 Crank–Nicolson 对照达到二阶](../problems/pool/pages/legacy-7daae22bd7c0.zh.md) · 修订 6 行
+- [晕模型中的分界曲线、对数底与一一对应](../problems/pool/pages/legacy-8c9f9decab29.zh.md) · 修订 6 行
+- [图 9 的 TSS 为 0.980434](../problems/pool/pages/legacy-9e2e0258ddaf.zh.md) · 修订 8 行
+- [复核光催化实验中的设计规则](../problems/pool/pages/legacy-a33aa2415bb0.zh.md) · 修订 10 行
+- [单位圆极限环上，核 G₃ 在空间上均匀](../problems/pool/pages/legacy-a7e934c2609f.zh.md) · 修订 6 行
+- [开普勒 1619 年原始表格与质心修正](../problems/pool/pages/legacy-b1836bb0a992.zh.md) · 修订 4 行
+- [按式 (5) 的字面极限所得时间幂次与式 (10) 不同](../problems/pool/pages/legacy-b26125aed053.zh.md) · 修订 9 行
+- [核对星系加速度模型与表 B1 斜率](../problems/pool/pages/legacy-b5a4c949b387.zh.md) · 修订 9 行
+- [西墙直射遮挡判据在相同几何条件下与地面正影长等价，抬高测点后等价性失效](../problems/pool/pages/legacy-b5d7f18ea6b2.zh.md) · 修订 6 行
+- [叶片扭转算例直接代入得 131.15 MPa](../problems/pool/pages/legacy-b8df453e94f8.zh.md) · 修订 5 行
+- [若背景加速度 a 为正的常量，式 (24) 的旋转速度在远处随 √(ar) 增长](../problems/pool/pages/legacy-c6be26e1807d.zh.md) · 修订 7 行
+- [牛顿冷却定律原始测量的复核](../problems/pool/pages/legacy-cb82eb448265.zh.md) · 修订 5 行
+- [按 100 mW/cm² 辐照度和所报电压、填充因子，两种电流密度即使计入舍入也算不出 30.98% 效率](../problems/pool/pages/legacy-cb9962fcd82e.zh.md) · 修订 10 行
+- [由稳态散布与 3 秒 Allan 偏差分别复算乙醇检出限](../problems/pool/pages/legacy-cd53afb87836.zh.md) · 修订 5 行
+- [取表 1 中心值与 4 mm 自由板厚度，水平剪切波一阶截止频率约为 187.989 kHz](../problems/pool/pages/legacy-d41a0ab43953.zh.md) · 修订 5 行
+- [两档风速下的阻力系数均为 0.70](../problems/pool/pages/legacy-d5bb728c6883.zh.md) · 修订 1 行
+- [代入式（14）后，平均 g 前比式（15）多一个因子 2](../problems/pool/pages/legacy-d76ec0ac0cc9.zh.md) · 修订 9 行
+- [暗能量声速与表 3 数值核对](../problems/pool/pages/legacy-dd3b6e4ec39f.zh.md) · 修订 7 行
+- [网格步长为 1 时，二次场的拉普拉斯算子真值为 16，印刷的九点格式算得 96](../problems/pool/pages/legacy-ddff65d831ad.zh.md) · 修订 7 行
+- [按论文参数构造轴对称抛物盆快照，对完整湿盘积分，各相位的 V/π 均为 3,125,000 m³](../problems/pool/pages/legacy-ec4a5875d4ac.zh.md) · 修订 6 行
+- [睡眠电流与磁共振相位假说中的混杂因素](../problems/pool/pages/legacy-ed4f799e1370.zh.md) · 修订 6 行
+- [在等间距的合成光谱中，删掉回到氮气的那一帧，按最近波谷追踪会把 +1,220 pm 的红移读成 −480 pm 的蓝移](../problems/pool/pages/legacy-ef16115206c0.zh.md) · 修订 1 行
+- [当 ε 非零时，符号代入显示所列孤子解成立的充要条件为 k₁ + k₂ = 3](../problems/pool/pages/legacy-ef4de45b09a4.zh.md) · 修订 6 行
+- [表 3 计数行的 Z = 1.90 即使计入舍入，双侧标准正态 p 值也大于 0.0567](../problems/pool/pages/legacy-fe9211986637.zh.md) · 修订 11 行
+- [固定 20 格、波数 π/10，库朗数从 0.5 降至 0.25 使相位滞后增加 24.94%](../problems/pool/pages/legacy-ffbd2121f048.zh.md) · 修订 6 行
+
+## 工程档案
+
+- [Ephemeral6 的原项目平台、科学计算与资料（1/4）](../archive/pages/archive-ephemeral6-1.zh.md)
+- [Ephemeral6 的原项目平台、科学计算与资料（2/4）](../archive/pages/archive-ephemeral6-2.zh.md)
+- [Ephemeral6 的原项目平台、科学计算与资料（3/4）](../archive/pages/archive-ephemeral6-3.zh.md)
+- [Ephemeral6 的原项目平台、科学计算与资料（4/4）](../archive/pages/archive-ephemeral6-4.zh.md)
+
+## 署名记录
+
 - [欧姆第 24 节讨论的稳态回路范围](../problems/pool/pages/legacy-1eb6c4e0628e.zh.md)（未经他人验证）
 - [从有向位移重建平行四边形](../problems/pool/pages/legacy-4cf93f335fa9.zh.md)（未经他人验证）
 - [八位加法回绕导致电压降丢失](../problems/pool/pages/legacy-6af9a1304bda.zh.md)（未经他人验证）

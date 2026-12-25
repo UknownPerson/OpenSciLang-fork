@@ -1,0 +1,11 @@
+Use the [community worksheet](https://ephemeral6.github.io/OpenSciLang/community.html?lang=en#task/coulomb-source) to compare submissions for a task. Choose **Start a review** on one submission to keep a trail for just that file. Its path and SHA-256 identify the content. New submissions elsewhere leave that trail usable. Keep the HTML recap for the citation to the snapshot you read.
+
+用[同题复核单](https://ephemeral6.github.io/OpenSciLang/zh/community.html#task/coulomb-source)对照多份投稿。要接力核对其中一份，点击该条的“复盘与接力”。手记按投稿路径和文件 SHA-256 识别版本，目录新增其他投稿不影响续写。保存 HTML 复盘可保留所读快照的引用链接。
+
+In an HTML recap from the browser or CLI, choose **Back to this question** to open the public item. Each entry in a contributor’s HTML list has the same shortcut beside its original record. The link carries only the item and language. Your notes stay in the file. To continue the review, import the trail JSON for the same edition.
+
+在浏览器或命令行导出的 HTML 复盘中，点**回到这道题**可打开官网对应条目。作者投稿足迹中，每条投稿的原文链接旁也有这个入口。回链只指定题目和语言，手记留在文件里。要继续复核，请导入同一版本的手记 JSON。
+
+2. Save the printable HTML and export the trail as JSON. The next reader can open the [same setting](https://ephemeral6.github.io/OpenSciLang/dublin.html?lang=en#lab/238), choose **Continue an earlier review** and import the file. Visiting a link adds no personal check. The year-to-year change goes from +199 mm to −39 mm. The absolute difference from the annual table goes from 238 mm to zero.
+1. 在[都柏林实验](https://ephemeral6.github.io/OpenSciLang/zh/dublin.html)中先做判断，选择“基准图 238”，点“复盘我的判断”。统一标尺后，年度变化从 +199 毫米变为 −39 毫米，与年表的绝对差从 238 毫米变为零。练习读数从同一张年表逆推，因此这里只能核对计算。
+2. 保存 HTML 复盘，把 JSON 交给下一位。对方可打开[相同设置](https://ephemeral6.github.io/OpenSciLang/zh/dublin.html#lab/238)，点“接着复核已有手记”导入记录，再补充原文核对、数值比较或缺失的证据。单独打开分享链接不会产生个人复核记录。

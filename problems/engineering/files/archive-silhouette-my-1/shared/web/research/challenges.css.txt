@@ -1,0 +1,11 @@
+.cases {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:var(--page-start) 0 40px}
+.challenge {margin:0 auto 60px}
+#question {line-height:1.12;margin:17px 0;text-wrap:balance}
+.bench {display:grid;grid-template-columns:42fr 58fr;gap:0;border:1px solid var(--edge-strong);border-radius:8px;background:var(--paper)}
+.inputs input[type=number] {font:16px var(--mono);padding:6px;border:1px solid var(--edge-strong);width:80px;text-align:center;border-radius:4px}
+.inputs input[type=number]:invalid {border-color:var(--err)}
+.inputs input[type=range] {height:30px;margin:10px 0;appearance:auto;background:transparent;accent-color:var(--accent)}
+.inputs input[type=range]::-moz-range-thumb {background:var(--accent);box-shadow:none}
+.bench .lab {border-radius:0 4px 4px 0;box-shadow:none;display:flex;flex-direction:column;justify-content:center;background-color:var(--plate-dark);background-image:radial-gradient(#ffffff14 1px,transparent 1px);background-size:14px 14px}
+#feedback.retry {background:var(--err-soft);border-color:var(--err)}
+  .cases {gap:10px;margin:var(--page-start) 0 22px}

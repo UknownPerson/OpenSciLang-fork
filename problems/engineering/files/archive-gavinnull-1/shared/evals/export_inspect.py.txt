@@ -1,0 +1,15 @@
+import re
+SOURCE_LIMIT = 4 * 1024**2
+SURROGATES = re.compile(r"[\ud800-\udfff]")
+    if lang not in ("en", "zh"):
+        raise ValueError("Use en or zh / 请选择 en 或 zh")
+    text = json.dumps(record, ensure_ascii=False, separators=(",", ":"), allow_nan=False) + "\n"
+    text = SURROGATES.sub(lambda match: f"\\u{ord(match.group(0)):04x}", text)
+    return text.encode("utf-8")
+    source, output = Path(source), Path(output)
+    if source.suffix != ".jsonl" or source.is_symlink() or not source.is_file():
+        raise ValueError("Expected local receipts (.jsonl, ≤4 MiB) / 只接受本地回执")
+    with source.open("rb") as stream:
+        content = stream.read(SOURCE_LIMIT + 1)
+    if len(content) > SOURCE_LIMIT:
+    for number, raw in enumerate(content.splitlines(), 1):

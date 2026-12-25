@@ -1,0 +1,14 @@
+    q0 = -1.0 + 0.5 * s0
+    z_tr = None if x_tr is None else x_tr - 1.0
+    if spec.model_key == "lcdm" and spec.theta1 is not None:
+        # q0 = (B/2 - A)/(A + B). Scale by an exact power of two so
+        # neither a large sum nor subtraction of rounded logs changes its sign.
+        scale = math.frexp(max(spec.theta0, spec.theta1))[1]
+        a, b = math.ldexp(spec.theta0, -scale), math.ldexp(spec.theta1, -scale)
+        q0 = (0.5 * b - a) / (a + b)
+        if b > 0 and b / 4 < a < b:
+            # z_tr = (2 A / B)^(1/3) - 1, including the zero-redshift limit.
+            z_tr = math.expm1(math.log1p((2 * a - b) / b) / 3)
+        "H0_km_s_Mpc": math.exp(0.5 * ln_y0), "q0": q0, "w_eff_0": -1.0 + s0 / 3.0,
+        "accelerates_at_z0": q0 < 0.0,
+        "z_tr": z_tr, "z_dec": None if x_dec is None else x_dec - 1.0,

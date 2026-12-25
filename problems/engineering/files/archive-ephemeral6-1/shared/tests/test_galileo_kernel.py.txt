@@ -1,0 +1,4 @@
+        gitattrs = (KDIR / ".gitattributes").read_text("utf-8")
+            "BUILD.bazel text eol=lf",
+            "verify_galileo.py text eol=lf",
+            "negative_control_galileo.py text eol=lf",

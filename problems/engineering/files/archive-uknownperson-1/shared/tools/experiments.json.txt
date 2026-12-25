@@ -1,0 +1,6 @@
+    "source": "https://github.com/Ephemeral6/OpenSciLang/pull/552",
+      "credit": "@GavinNull · #552"
+      "credit": "@GavinNull · #552"
+    "source": "https://github.com/Ephemeral6/OpenSciLang/pull/553",
+      "credit": "@GavinNull · #553"
+      "credit": "@GavinNull · #553"

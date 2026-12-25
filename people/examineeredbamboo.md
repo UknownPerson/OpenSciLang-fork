@@ -3,4 +3,18 @@
 
 [中文](examineeredbamboo.zh.md)
 
+## Original project contributions
+
+Original repository: 1 credited commits, 591 additions and 0 deletions. Includes co-authors and excludes merges.
+
+The archive includes this account’s work in 2 files, with 535 retained text lines. Last-edit counts do not measure scientific merit.
+
+[File history](../problems/engineering/files/engineering/history.tsv) · [Archive and restoration](../archive/README.md)
+
+## Engineering archive
+
+- [Engineering contributions by ExamineeRedBamboo](../archive/pages/archive-examineeredbamboo-1.md)
+
+## Authored records
+
 - [A proposed finite-memory Caputo model gives unbounded worst-case truncation estimates for orders strictly between one and two at fixed window length. Alternating histories provide a bounded control.](../problems/pool/pages/legacy-cbfcd8035d93.md) (not verified by others)

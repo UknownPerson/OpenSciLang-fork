@@ -1,0 +1,647 @@
+diff --git a/contributions/cothinker-ketene/cothinker-ketene-pathway-benchmark.json b/contributions/cothinker-ketene/cothinker-ketene-pathway-benchmark.json
+index 308469b14ccf689eee31815c55080252e61216c1..72d49cd9172a3719f1f9f2afb57128e1cc8d0da9 100644
+--- a/contributions/cothinker-ketene/cothinker-ketene-pathway-benchmark.json
++++ b/contributions/cothinker-ketene/cothinker-ketene-pathway-benchmark.json
+@@ -4,16 +4,16 @@
+   "kind": "counterexample",
+   "draft": {
+     "summary": "Four molar branching models reproduce 22 separate Fig. 5 readings from Choudhury et al. with exact carbon and electron balances. Solution capture and direct surface attack give identical terminal rates and Faradaic efficiencies. Each of eight pH comparisons also admits unchanged or 10% lower acetate production.",
+-    "artifact": "# Can Figure 5 identify ketene release or an increase in acetate production?\n\n[The companion audit](contributions/cothinker-ketene/ghost-co-ch2-route-untested-design-and-fig5-audit.json) establishes the manuscript and figure provenance. This benchmark tests two inferences from the plotted Faradaic efficiencies (FE). **M1 and M2 give identical rates and currents for all eight products even though only M1 releases ketene. M4 reproduces the rise in acetate FE in every pH pair at a constant absolute acetate rate.**\n\n## What the solver counts\n\nUse rates `r` in mol per unit time on a common electrode area. Use positive cathodic current magnitudes `j = n_e r` in mol electrons per unit time, omitting the common Faraday constant. Then `J = Σ j` and `FE = j/J`. The reference feed is CO₂.\n\n| Product | H₂ | CO | HCOO⁻ | CH₃OH | CH₄ | CH₃COO⁻ | C₂H₄ | C₂H₅OH |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|\n| Electrons per molecule | 2 | 2 | 2 | 6 | 8 | 8 | 12 | 12 |\n| Carbon atoms | 0 | 1 | 1 | 1 | 1 | 2 | 2 | 2 |\n\nIn formal proton/electron bookkeeping, `2 CO₂ + 8 H⁺ + 8 e⁻ → H₂CCO* + 3 H₂O` accounts for all eight electrons. Desorption and `H₂CCO(aq) + OH⁻ → CH₃COO⁻` require zero more. Ethanol formation requires four more. Consequently `FE_acetate / FE_ethanol = (2/3) × (r_acetate / r_ethanol)`.\n\nThe forward solver in [tools/cothinker_benchmark.py](tools/cothinker_benchmark.py) takes CO₂ consumption and the hydrogen evolution reaction (HER) rate as independent molar inputs. CO₂ feeds formate or CO*. After methanol branches off, each pair of coupled CO* units gives one HCCO*. The remaining CO* gives equal moles of CO and methane. At HCCO*, survival probability `q` leads to bound ketene and Buffer-H diversion leads to ethylene. The solver checks each node, total carbon against CO₂ input, pathway electrons against product currents, the acetate/ethanol relation, and nonnegative FE summing to one. All checks run under `-O`.\n\n## Four constructions\n\nFor the inverse calculation start at `J = 1`. Denote the acetate, formate and methanol FE fractions by `x, y, z`. Their molar targets are `a = x/8, f = y/2, m = z/6`. At the bound node use relative rates for reduction, desorption and direct surface attack. In solution, readsorption competes with OH⁻ capture. Both direct reduction and readsorption lead to ethanol.\n\n* **M1, solution capture.** Let `e = 1/800` mol per unit time and supply `B = a + 2e` to the bound node. Set the CO* coupling fraction after methanol and `q` both to `4/5`. Reduction and desorption compete at odds `e : (a+e)`. Capture wins a fraction `a/(a+e)` of the desorbed molecules. Exactly `a` reach acetate and `2e` reach ethanol.\n* **M2, surface attack.** Keep the same upstream inputs. Set desorption to zero. Direct OH⁻ attack on the bound acyl competes with reduction at molar odds `a : 2e`. The entire terminal vector is unchanged. In both M1 and M2, HER takes the remaining electron budget.\n* **M3, upstream gating.** Keep desorption at zero and surface molar odds at `4:1`, hence current odds at `8:3`. Use `q = 3/4 + x/2`, an HER current fraction `(1−x)/20` and HCCO* supply `5a/(4q)`. In each pH pair the formate branch probability, HER rate and Buffer-H diversion probability fall.\n* **M4, constant acetate rate.** Use zero desorption, fixed surface odds `6:1`, `q = 5/6` and HER current fraction `1/20`. In M3 and M4 the residual current supplies the equimolar CO/CH₄ mixture at five electrons per carbon on average. In M4 multiply both molar inputs by `1/x`. This gives `J = 1/x`, `j_acetate = 1` and `r_acetate = 1/8` across the sweep. Ethanol and ethylene rates also stay fixed. Absolute HER and formate currents fall in all eight pairs. CO and methane can rise.\n\n**Worked example.** Fig. 5b at Cu:Fe 3:1 and pH 7.5 gives `(x,y,z) = (299/1000, 0, 51/1000)`. M1 supplies `319/8000` to the bound node, desorbs `309/8000` and captures `299/8000`. M2 forms the same acetate directly. Both yield `1/400` ethanol. Their acetate/ethanol molar ratio is `299/20` and their FE ratio is `299/30`. For M4, the total current is `J = 1000/299`.\n\n## What would distinguish these explanations?\n\nLet `t = J(7.5)/J(6.8)`. The acetate rate ratio is `t × x(7.5)/x(6.8)`. At the thresholds below the rate is constant. A measured ratio above the threshold implies increasing production, and a ratio below implies decreasing production.\n\n| Cu:Fe | Fig. 5a threshold | Fig. 5b threshold |\n|---|---:|---:|\n| 4:1 | 604/1609 | 61/158 |\n| 3:1 | 125/376 | 99/299 |\n| 2:1 | 1501/2806 | 149/279 |\n| 1:1 | 1501/1603 | 15/16 |\n\nThe benchmark reruns M4 at pH 7.5 with both molar inputs multiplied by `9/10`. Every FE is unchanged, yet acetate production falls to `9/80` and its partial current to `9/10`. The required measurement is total current density on the same time and area basis as product quantification, or absolute acetate production directly.\n\nEven complete product currents leave M1 and M2 tied. A calibrated downstream trap selective for free ketene, with transport, lifetime and alternative acyl-donor controls, probes their difference. A ketene signal alone leaves the upstream C–C partner unresolved. That assignment needs a precursor-specific observation such as time-resolved positional isotope transfer with scrambling controls.\n\n## Reproduce offline\n\nUse Python 3.11+ and the standard library. The last command takes a directory containing the pinned PDF named `paper.pdf`, `2607.08003.pdf` or `2607.08003v1.pdf`.\n\n```sh\npython3 -I -O tools/cothinker_benchmark.py\npython3 -I -O tools/cothinker_benchmark.py --json\npython3 -m unittest tests/test_cothinker_benchmark.py -v\npython3 contribute.py check\npython3 -I -O tools/cothinker_benchmark.py --raw-dir \"$RAW_DIR\"\n```",
++    "artifact": "# Can Figure 5 identify ketene release or an increase in acetate production?\n\n[The companion audit](contributions/cothinker-ketene/ghost-co-ch2-route-untested-design-and-fig5-audit.json) establishes the manuscript and figure provenance. This benchmark tests two inferences from the plotted Faradaic efficiencies (FE). **M1 and M2 give identical rates and currents for all eight products even though only M1 releases ketene. M4 reproduces the rise in acetate FE in every pH pair at a constant absolute acetate rate.**\n\n## What the solver counts\n\nUse rates `r` in mol per unit time on a common electrode area. Use positive cathodic current magnitudes `j = n_e r` in mol electrons per unit time, omitting the common Faraday constant. Then `J = Σ j` and `FE = j/J`. The reference feed is CO₂.\n\n| Product | H₂ | CO | HCOO⁻ | CH₃OH | CH₄ | CH₃COO⁻ | C₂H₄ | C₂H₅OH |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|\n| Electrons per molecule | 2 | 2 | 2 | 6 | 8 | 8 | 12 | 12 |\n| Carbon atoms | 0 | 1 | 1 | 1 | 1 | 2 | 2 | 2 |\n\nIn formal proton/electron bookkeeping, `2 CO₂ + 8 H⁺ + 8 e⁻ → H₂CCO* + 3 H₂O` accounts for all eight electrons. Desorption and `H₂CCO(aq) + OH⁻ → CH₃COO⁻` require zero more. Ethanol formation requires four more. Consequently `FE_acetate / FE_ethanol = (2/3) × (r_acetate / r_ethanol)`.\n\nThe forward solver in [tools/cothinker_benchmark.py](tools/cothinker_benchmark.py) takes CO₂ consumption and the hydrogen evolution reaction (HER) rate as independent molar inputs. CO₂ feeds formate or CO*. After methanol branches off, each pair of coupled CO* units gives one HCCO*. The remaining CO* gives equal moles of CO and methane. At HCCO*, survival probability `q` leads to bound ketene and Buffer-H diversion leads to ethylene. The solver checks each node, total carbon against CO₂ input, pathway electrons against product currents, the acetate/ethanol relation, and nonnegative FE summing to one. All checks run under `-O`.\n\n## Four constructions\n\nFor the inverse calculation start at `J = 1`. Denote the acetate, formate and methanol FE fractions by `x, y, z`. Their molar targets are `a = x/8, f = y/2, m = z/6`. At the bound node use relative rates for reduction, desorption and direct surface attack. In solution, readsorption competes with OH⁻ capture. Both direct reduction and readsorption lead to ethanol.\n\n* **M1, solution capture.** Let `e = 1/800` mol per unit time and supply `B = a + 2e` to the bound node. Set the CO* coupling fraction after methanol and `q` both to `4/5`. Reduction and desorption compete at odds `e : (a+e)`. Capture wins a fraction `a/(a+e)` of the desorbed molecules. Exactly `a` reach acetate and `2e` reach ethanol.\n* **M2, surface attack.** Keep the same upstream inputs. Set desorption to zero. Direct OH⁻ attack on the bound acyl competes with reduction at molar odds `a : 2e`. The entire terminal vector is unchanged. In both M1 and M2, HER takes the remaining electron budget.\n* **M3, upstream gating.** Keep desorption at zero and surface molar odds at `4:1`, hence current odds at `8:3`. Use `q = 3/4 + x/2`, an HER current fraction `(1−x)/20` and HCCO* supply `5a/(4q)`. In each pH pair the formate branch probability, HER rate and Buffer-H diversion probability fall.\n* **M4, constant acetate rate.** Use zero desorption, fixed surface odds `6:1`, `q = 5/6` and HER current fraction `1/20`. In M3 and M4 the residual current supplies the equimolar CO/CH₄ mixture at five electrons per carbon on average. In M4 multiply both molar inputs by `1/x`. This gives `J = 1/x`, `j_acetate = 1` and `r_acetate = 1/8` across the sweep. Ethanol and ethylene rates also stay fixed. Absolute HER and formate currents fall in all eight pairs. CO and methane can rise.\n\n**Worked example.** Fig. 5b at Cu:Fe 3:1 and pH 7.5 gives `(x,y,z) = (299/1000, 0, 51/1000)`. M1 supplies `319/8000` to the bound node, desorbs `309/8000` and captures `299/8000`. M2 forms the same acetate directly. Both yield `1/400` ethanol. Their acetate/ethanol molar ratio is `299/20` and their FE ratio is `299/30`. For M4, the total current is `J = 1000/299`.\n\n## What would distinguish these explanations?\n\nFor a single measurement or steady-state model, the acetate partial current is `j_acetate = J × x`, where `x` is the decimal acetate Faradaic efficiency. Let `t = J(7.5)/J(6.8)`. Then the single-run acetate rate ratio is `t × x(7.5)/x(6.8)`. At the eight thresholds below the rate is constant; a ratio above the threshold implies increasing production, and a ratio below implies decreasing production.\n\n| Cu:Fe | Fig. 5a threshold | Fig. 5b threshold |\n|---|---:|---:|\n| 4:1 | 604/1609 | 61/158 |\n| 3:1 | 125/376 | 99/299 |\n| 2:1 | 1501/2806 | 149/279 |\n| 1:1 | 1501/1603 | 15/16 |\n\nThe benchmark reruns M4 at pH 7.5 with both molar inputs multiplied by `9/10`. Every FE is unchanged, yet acetate production falls to `9/80` and its partial current to `9/10`. The required measurement is total current density on the same time and area basis as product quantification, or absolute acetate production directly.\n\nChoudhury et al. report averages of at least three independent measurements (p. 15). Aggregating replicates requires pairing `J` and `x` per run before averaging, or weighting consistently with total charge, duration and electrode area; knowing only the two arithmetic means generally leaves the direction of mean acetate production undetermined. As a synthetic demonstration verified with exact `Fraction` arithmetic (equal area and duration per run; demonstration values only, not paper data), take three pH 6.8 runs with `J = 1` and `x = 0.3002`, giving mean `j_acetate = 4503/15000` (`= 1501/5000`). At pH 7.5, take `x = (0.2206, 0.3206, 0.4206)` and `J = (1.5, 1, 0.5)`: the mean current ratio is `1 > 1501/1603`, yet mean paired `j_acetate` drops from `4503/15000` to `4309/15000`. Reversing the high-pH current pairing to `J = (0.5, 1, 1.5)` leaves both marginal means unchanged (`mean J = 1`, `mean x = 1603/5000`) while raising mean paired `j_acetate` to `5309/15000`.\n\nEven complete product currents leave M1 and M2 tied. A calibrated downstream trap selective for free ketene, with transport, lifetime and alternative acyl-donor controls, probes their difference. A ketene signal alone leaves the upstream C–C partner unresolved. That assignment needs a precursor-specific observation such as time-resolved positional isotope transfer with scrambling controls.\n\n## Reproduce offline\n\nUse Python 3.11+ and the standard library. The last command takes a directory containing the pinned PDF named `paper.pdf`, `2607.08003.pdf` or `2607.08003v1.pdf`.\n\n```sh\npython3 -I -O tools/cothinker_benchmark.py\npython3 -I -O tools/cothinker_benchmark.py --json\npython3 -m unittest tests/test_cothinker_benchmark.py -v\npython3 contribute.py check\npython3 -I -O tools/cothinker_benchmark.py --raw-dir \"$RAW_DIR\"\n```",
+     "evidence": [
+       "Sutanay Choudhury et al., Reaction-network reasoning with frontier models for experimentally confirmed catalyst-selectivity hypotheses, arXiv:2607.08003, 9 July 2026, https://arxiv.org/pdf/2607.08003. Fig. 2 and Table 1 (pp. 4–6) motivate the branches. Compare the rate and FE claim on p. 9 with Fig. 5 on p. 10 and the charge-based FE method on p. 15.",
+       "Verified PDF of 5,328,882 bytes, SHA-256 425706856c25d573f7323a88f8296045e21cb3dd617435d8a964ed2813e5cb3a. Fig. 5 object 80 0 has 278,343 FlateDecode bytes. Its 1377 × 1095 RGB raster gives 4,523,445 bytes, SHA-256 7308bd34c9a9e6d734d15dc80c504e900e1505628acc907f1d14d73251af50da.",
+       "The companion audit §6 supplies native 220 ppi readings. For 5b use (473.870 − y)/3.39974 pp at each boundary, then difference the cumulative values rounded to 0.1 pp. Before rounding, segments and totals are within 0.17 pp of integers. The resulting stacks leave 62.0–67.0% unplotted at pH 7.5. Panels 5a and 5c retain 0.01 pp coordinates. The 1:1 bicarbonate values at pH 6.8 are 30.02% and 32.03% (+2.01 pp), requiring a symmetric half-width of at least 1.005 pp for overlap.",
+-      "tests/test_cothinker_benchmark.py checks all 88 model and panel combinations, including the 8:12 electron weighting, perturbations of branch rates and stoichiometry, the eight current thresholds and a two-pixel PDF fixture. The JSON output includes exact rational inputs, internal flows, rates, currents and FE for each witness."
++      "tests/test_cothinker_benchmark.py checks all 88 model and panel combinations, including the 8:12 electron weighting, perturbations of branch rates and stoichiometry, the eight current thresholds, the synthetic Fraction replicate-pairing counterexample, and a two-pixel PDF fixture. The JSON output includes exact rational inputs, internal flows, rates, currents and FE for each witness."
+     ],
+     "limitations": [
+       "These are condition-specific inverse constructions in a lumped steady-state microkinetic network. They show non-uniqueness within this class. They neither estimate elementary rate constants nor establish whether ketene was released. The current scales and competing branches are illustrative.",
+-      "Eight 5a readings, eight 5b stacks and six 5c readings cover 12 distinct condition triples. The panels are separate targets. Only 5b constrains co-products. We borrow its formate and methanol FE for 5a and assume 20% and 5% respectively for 5c. A zero represents no visible segment. The raster hashes authenticate the input image. They do not validate digitization accuracy, quantify replicate dispersion or recover unreported currents.",
++      "Eight 5a readings, eight 5b stacks and six 5c readings cover 12 distinct condition triples (88 model results and eight pH-pair thresholds). The panels are separate targets rather than a joint fit with one shared parameter set: only 5b constrains co-products, 5a borrows its formate and methanol FE, and 5c assumes 20% formate and 5% methanol (a zero represents no visible segment). Because p. 15 reports averages of at least three independent measurements without paired per-run currents or charges, two arithmetic means alone do not determine the direction of mean acetate production, as illustrated by the synthetic Fraction counterexample. The PDF and raster hashes authenticate the input files only; they do not validate digitization accuracy, quantify replicate dispersion or recover unreported currents.",
+       "OpenAI Codex assisted with source checks, modeling, implementation, testing and drafting. No experiment or Rattle build was performed. The registry status remains indirect and the record awaits independent scientific review."
+     ]
+   }
+diff --git a/contributions/parallel-model/busbar-feed-and-quantization.json b/contributions/parallel-model/busbar-feed-and-quantization.json
+index 5612322f2b804866d55a0415190e11df40c53dc9..e23995943d8a5f5cd5dcf6bfc0c829ca32854f92 100644
+--- a/contributions/parallel-model/busbar-feed-and-quantization.json
++++ b/contributions/parallel-model/busbar-feed-and-quantization.json
+@@ -15,7 +15,7 @@
+     ],
+     "limitations": [
+       "The busbar calculation assumes linear steady-state DC, two equal lumped rail resistances and an ideal voltmeter. Positive branch resistances are required by the grounded nodal solver (collapsed drive terminals fall outside its contract); at r = 0 each rail merges its two nodes.",
+-      "The modular and fixed-point calculations model unguarded arithmetic patterns rather than existing kernel bugs: kernel/parallel uses u8 inputs (products fit in u16), and kernel/parallel_io widens both operations to u64. At scale S = 65536, controls with R2 >= 65536 use unbounded integers exceeding u16 input and u32 product ranges.",
++      "The modular and fixed-point calculations model unguarded arithmetic patterns rather than existing kernel bugs: kernel/parallel uses u8 inputs (products fit in u16), and kernel/parallel_io widens both operations to u64. At S = 65536, 10 of the 14 boundary pairs have R2 outside the u16 input range. The products of all three named examples fit in u32. Only (65536, 65536) and (65536, 65537) have R1 × R2 above the u32 maximum.",
+       "Python integer and rational calculations only (rattle_build_executed: false). No Rattle or AnTT build was run, and the physical models have no experimental validation here.",
+       "Prepared with assistance from OpenAI Codex CLI (GPT-6.3 Astra) and Antigravity (Gemini Carbon). No independent human review has been performed."
+     ]
+diff --git a/tests/test_astroagents_benchmark.py b/tests/test_astroagents_benchmark.py
+index 9886fd709afda716f82e069012d7e628abd9727d..f6af4af4a6bd6b70ce77377d580391522ddc8514 100644
+--- a/tests/test_astroagents_benchmark.py
++++ b/tests/test_astroagents_benchmark.py
+@@ -2,11 +2,13 @@
+ from __future__ import annotations
+ 
+ import csv
++import errno
+ from fractions import Fraction
+ import hashlib
+ from io import StringIO
+ import json
+ import math
++import os
+ from pathlib import Path
+ import subprocess
+ import sys
+@@ -389,7 +391,7 @@ class AstroAgentsBenchmarkTests(unittest.TestCase):
+                 self.assertIn(f"{row[kind + '_variance']} → {row[kind + '_sd']:.6f}", artifact)
+ 
+     def test_isolated_optimized_cli(self) -> None:
+-        command = [sys.executable, "-I", "-O", "-X", "utf8", str(ROOT / "tools" / "astroagents_benchmark.py")]
++        command = [sys.executable, "-I", "-O", str(ROOT / "tools" / "astroagents_benchmark.py")]
+         report = ab.evaluate()
+         structured = subprocess.check_output([*command, "--json"], encoding="utf-8")
+         self.assertEqual(json.loads(structured), report)
+@@ -399,6 +401,18 @@ class AstroAgentsBenchmarkTests(unittest.TestCase):
+                        "24/36 (66.67%)", "60/149 (40.27%)", "M/Z 128.17"):
+             self.assertIn(phrase, text)
+ 
++    def test_cp1252_legacy_stdout_and_stringio_main(self) -> None:
++        script = str(ROOT / "tools" / "astroagents_benchmark.py")
++        env = {**os.environ, "PYTHONUTF8": "0", "PYTHONIOENCODING": "cp1252"}
++        for flags in ([], ["--json"]):
++            normal = subprocess.check_output([sys.executable, "-I", script, *flags])
++            legacy = subprocess.check_output([sys.executable, script, *flags], env=env)
++            self.assertEqual(legacy, normal)
++            self.assertTrue(legacy.decode("utf-8"))
++        with mock.patch.object(sys, "stdout", StringIO()) as text_out:
++            self.assertEqual(ab.main([]), 0)
++        self.assertEqual(text_out.getvalue(), ab.format_text(ab.evaluate()) + "\n")
++
+ 
+ class RawVerificationTests(unittest.TestCase):
+     def setUp(self) -> None:
+@@ -568,6 +582,15 @@ class RawVerificationTests(unittest.TestCase):
+         prompt_path.unlink()
+         prompt_path.write_bytes(original_prompt)
+ 
++    def test_symlink_unexpected_oserrors_propagate(self) -> None:
++        for code, message in ((errno.EIO, "I/O error"), (errno.ENOSPC, "No space left on device")):
++            with self.subTest(errno=code), mock.patch.object(
++                Path, "symlink_to", side_effect=OSError(code, message)
++            ):
++                with self.assertRaises(OSError) as ctx:
++                    self.test_symlinks_and_nonregular_files_rejected()
++                self.assertEqual(ctx.exception.errno, code)
++
+ 
+ if __name__ == "__main__":
+     unittest.main()
+diff --git a/tests/test_chemnav_benchmark.py b/tests/test_chemnav_benchmark.py
+index a485086c833e0cc5b4966ce5ba7af6f316e11b29..107f39e26bd27bb61ebc9628243b2f02f6d2e617 100644
+--- a/tests/test_chemnav_benchmark.py
++++ b/tests/test_chemnav_benchmark.py
+@@ -2,10 +2,12 @@
+ from __future__ import annotations
+ 
+ from fractions import Fraction as F
++import errno
+ import hashlib
+ import itertools
+ import json
+ import math
++import os
+ from pathlib import Path
+ import subprocess
+ import sys
+@@ -20,6 +22,14 @@ from tools import chemnav_benchmark as cb
+ SCRIPT = ROOT / "tools/chemnav_benchmark.py"
+ NOTE = ROOT / "contributions/chemnav-carbonyl/chemnav-6-rules-unified-benchmark.json"
+ KEYS = ["ether", "carbonyl", "halogen", "conjugation", "cyano", "amine"]
++_POSIX_SYMLINK_SKIP_ERRNOS = frozenset({errno.ENOSYS, errno.ENOTSUP, errno.EOPNOTSUPP, errno.EPERM})
++_WINDOWS_SYMLINK_SKIP_WINERRORS = frozenset({1, 1314})
++
++
++def _is_symlink_capability_error(exc: OSError) -> bool:
++    if os.name == "nt" and exc.winerror in _WINDOWS_SYMLINK_SKIP_WINERRORS:
++        return True
++    return exc.errno in _POSIX_SYMLINK_SKIP_ERRNOS
+ 
+ 
+ class ChemNavBenchmarkTests(unittest.TestCase):
+@@ -302,10 +312,18 @@ class ChemNavBenchmarkTests(unittest.TestCase):
+         self.assertEqual(json.loads(output), self.report)
+         self.assertEqual(subprocess.check_output(command, encoding="utf-8"), cb.format_text(self.report) + "\n")
+         with tempfile.TemporaryDirectory() as td:
+-            p = subprocess.run([*command, "--raw-dir", td], capture_output=True, text=True)
++            p = subprocess.run([*command, "--raw-dir", td], capture_output=True, encoding="utf-8")
+             self.assertNotEqual(p.returncode, 0)
+             self.assertIn("seed_molecules.csv", p.stderr)
+ 
++    def test_cli_cp1252_legacy_stdout_encoding(self):
++        env = {**os.environ, "PYTHONUTF8": "0", "PYTHONIOENCODING": "cp1252"}
++        for flags in ([], ["--json"]):
++            normal = subprocess.check_output([sys.executable, "-I", str(SCRIPT), *flags])
++            legacy = subprocess.check_output([sys.executable, str(SCRIPT), *flags], env=env)
++            self.assertEqual(legacy, normal)
++            self.assertTrue(legacy.decode("utf-8"))
++
+     def test_contribution_schema_sources_and_results(self):
+         self.assertLessEqual(NOTE.stat().st_size, 128 * 1024)
+         note = json.loads(NOTE.read_text(encoding="utf-8"))
+@@ -475,7 +493,7 @@ class RawDirectoryTests(unittest.TestCase):
+                     cb.verify_raw_dir(self.directory)
+                 path.write_bytes(data)
+ 
+-    def test_symlinks_nonregular_files_and_extreme_t_bounds(self):
++    def test_nonregular_files_and_extreme_t_bounds(self):
+         self.assertEqual(cb.t_two_sided(1e-200, 146.0), 1.0)
+         self.assertEqual(cb.t_two_sided(1e200, 146.0), 0.0)
+         pdf_dir = self.directory / "paper.pdf"
+@@ -484,14 +502,18 @@ class RawDirectoryTests(unittest.TestCase):
+             cb.verify_raw_dir(self.directory)
+         pdf_dir.rmdir()
+ 
++    def test_symlinks_rejected(self):
+         outside = Path(self.enterContext(tempfile.TemporaryDirectory()))
+         outside_file = outside / "outside.csv"
+         outside_file.write_bytes(self.files["seed_molecules.csv"])
+         try:
+             root_link = outside / "raw_link"
+             root_link.symlink_to(self.directory, target_is_directory=True)
++        # defensive-ok: skip only when OS privilege or filesystem capability forbids symlink creation
+         except OSError as exc:
+-            self.skipTest(f"symlinks unavailable: {exc}")
++            if _is_symlink_capability_error(exc):
++                self.skipTest(f"symlinks unavailable: {exc}")
++            raise
+         with self.assertRaisesRegex(ValueError, "Symlinked raw directory"):
+             cb.verify_raw_dir(root_link)
+ 
+@@ -515,6 +537,15 @@ class RawDirectoryTests(unittest.TestCase):
+         seed_path.unlink()
+         seed_path.write_bytes(self.files["seed_molecules.csv"])
+ 
++    def test_symlink_unexpected_oserrors_propagate(self):
++        for code, message in ((errno.EIO, "I/O error"), (errno.ENOSPC, "No space left on device")):
++            with self.subTest(errno=code), mock.patch.object(
++                Path, "symlink_to", side_effect=OSError(code, message)
++            ):
++                with self.assertRaises(OSError) as ctx:
++                    self.test_symlinks_rejected()
++                self.assertEqual(ctx.exception.errno, code)
++
+     def test_malformed_and_nonfinite_seed_rows_even_with_matching_digest(self):
+         name = "seed_molecules.csv"
+         data = self.files[name]
+diff --git a/tests/test_cothinker_benchmark.py b/tests/test_cothinker_benchmark.py
+index 7f27f08042d2c3fc0d86addfae9ad96faa9f92c9..147dd55e55824f25161f814b6de7e4579ad6676a 100644
+--- a/tests/test_cothinker_benchmark.py
++++ b/tests/test_cothinker_benchmark.py
+@@ -1,9 +1,11 @@
+ """Offline tests for the CoThinker audit and its constructive counterexamples."""
+ from dataclasses import replace
++import errno
+ from fractions import Fraction as F
+ import hashlib
+ import json
+ import math
++import os
+ from pathlib import Path
+ import subprocess
+ import sys
+@@ -22,6 +24,14 @@ CLI = [sys.executable, "-I", "-O", str(ROOT / "tools/cothinker_benchmark.py")]
+ MODELS = (cb.M1, cb.M2, cb.M3, cb.M4)
+ ACETATE, ETHANOL = "CH3COO-", "C2H5OH"
+ NOTE = ROOT / "contributions/cothinker-ketene/cothinker-ketene-pathway-benchmark.json"
++_POSIX_SYMLINK_SKIP_ERRNOS = frozenset({errno.ENOSYS, errno.ENOTSUP, errno.EOPNOTSUPP, errno.EPERM})
++_WINDOWS_SYMLINK_SKIP_WINERRORS = frozenset({1, 1314})
++
++
++def _is_symlink_capability_error(exc: OSError) -> bool:
++    if os.name == "nt" and exc.winerror in _WINDOWS_SYMLINK_SKIP_WINERRORS:
++        return True
++    return exc.errno in _POSIX_SYMLINK_SKIP_ERRNOS
+ 
+ 
+ class ManuscriptTests(unittest.TestCase):
+@@ -270,6 +280,38 @@ class EquivalenceTests(unittest.TestCase):
+             self.assertEqual(s["falling_j_total_ratio"], F(9, 10) * s["j_total_ratio"])
+             self.assertEqual((s["falling_r_acetate"], s["falling_j_acetate"]), (F(9, 80), F(9, 10)))
+ 
++    def test_replicate_pairing_counterexample(self):
++        demo = cb.replicate_pairing_demo()
++        self.assertTrue(demo["synthetic_demo"])
++        self.assertIn("not from Choudhury et al.", demo["scope"])
++        self.assertEqual(demo["threshold_mean_x_ratio"], F(1501, 1603))
++        self.assertEqual(demo["mean_j_ratio"], F(1))
++        self.assertGreater(demo["mean_j_ratio"], demo["threshold_mean_x_ratio"])
++
++        low = demo["ph_6.8"]
++        fall = demo["ph_7.5_falling_pairing"]
++        rise = demo["ph_7.5_rising_pairing"]
++        self.assertEqual(low["mean_j"], F(1))
++        self.assertEqual(low["mean_x"], F(1501, 5000))
++        self.assertEqual(low["mean_j_acetate"], F(4503, 15000))
++        self.assertEqual(low["mean_j_acetate_over_15000"], "4503/15000")
++
++        self.assertEqual((fall["mean_j"], fall["mean_x"]), (F(1), F(1603, 5000)))
++        self.assertEqual((rise["mean_j"], rise["mean_x"]), (F(1), F(1603, 5000)))
++        self.assertEqual(fall["mean_j_acetate"], F(4309, 15000))
++        self.assertEqual(fall["mean_j_acetate_over_15000"], "4309/15000")
++        self.assertEqual(rise["mean_j_acetate"], F(5309, 15000))
++        self.assertEqual(rise["mean_j_acetate_over_15000"], "5309/15000")
++        self.assertLess(fall["mean_j_acetate"], low["mean_j_acetate"])
++        self.assertGreater(rise["mean_j_acetate"], low["mean_j_acetate"])
++
++        record = json.loads(NOTE.read_text(encoding="utf-8"))
++        artifact = record["draft"]["artifact"]
++        for expected in ("4503/15000", "4309/15000", "5309/15000", "1501/1603", "not paper data"):
++            self.assertIn(expected, artifact)
++        protocol = cb.evaluate()["experiments"]["mechanism"]["total_current_ratio"]["protocol"]
++        self.assertIn("pair J and x per run", protocol)
++
+     def test_balance_checks_reject_wrong_stoichiometry(self):
+         _, bar = cb.FIG5B["4:1", "6.8"]
+         p = cb.parameterizations(bar)[cb.M1]
+@@ -359,9 +401,19 @@ class OfflineTests(unittest.TestCase):
+                     for opts in ([], ["-O"])]
+             self.assertEqual(*runs)
+         text = subprocess.check_output(CLI, encoding="utf-8")
+-        for expected in ("+2.01 pp", "6.04 -> 16.09", "1501/1603", "15/16", "10% less acetate"):
++        for expected in ("+2.01 pp", "6.04 -> 16.09", "1501/1603", "15/16", "10% less acetate",
++                         "4503/15000 -> 4309/15000"):
+             self.assertIn(expected, text)
+ 
++    def test_cp1252_legacy_stdout_encoding(self):
++        script = CLI[-1]
++        env = {**os.environ, "PYTHONUTF8": "0", "PYTHONIOENCODING": "cp1252"}
++        for flags in ([], ["--json"]):
++            normal = subprocess.check_output([sys.executable, "-I", script, *flags])
++            legacy = subprocess.check_output([sys.executable, script, *flags], env=env)
++            self.assertEqual(legacy, normal)
++            self.assertTrue(legacy.decode("utf-8"))
++
+     RGB = b"\x00\xff\x80\x40\x20\x10"
+ 
+     @staticmethod
+@@ -442,22 +494,28 @@ class OfflineTests(unittest.TestCase):
+             self.assertIn("PDF size mismatch", run.stderr)
+             self.assertEqual(run.stdout, "")
+ 
+-    def test_symlinks_and_nonregular_pdf_rejected(self):
+-        with TemporaryDirectory() as tmp, TemporaryDirectory() as outside_tmp:
++    def test_nonregular_pdf_rejected(self):
++        with TemporaryDirectory() as tmp:
+             root = Path(tmp)
+-            outside = Path(outside_tmp)
+             (root / "paper.pdf").mkdir()
+             with self.assertRaisesRegex(ValueError, "regular PDF"):
+                 cb.verify_raw_dir(root)
+             (root / "paper.pdf").rmdir()
+ 
++    def test_symlinks_rejected(self):
++        with TemporaryDirectory() as tmp, TemporaryDirectory() as outside_tmp:
++            root = Path(tmp)
++            outside = Path(outside_tmp)
+             target_pdf = outside / "real.pdf"
+             target_pdf.write_bytes(b"%PDF-1.7\nfixture")
+             try:
+                 dir_link = outside / "raw_link"
+                 dir_link.symlink_to(root, target_is_directory=True)
++            # defensive-ok: skip only when OS privilege or filesystem capability forbids symlink creation
+             except OSError as exc:
+-                self.skipTest(f"symlinks unavailable: {exc}")
++                if _is_symlink_capability_error(exc):
++                    self.skipTest(f"symlinks unavailable: {exc}")
++                raise
+             with self.assertRaisesRegex(ValueError, "Symlinked raw directory"):
+                 cb.verify_raw_dir(dir_link)
+ 
+@@ -471,6 +529,15 @@ class OfflineTests(unittest.TestCase):
+             with self.assertRaisesRegex(ValueError, "Symlinked PDF"):
+                 cb.verify_raw_dir(root)
+ 
++    def test_symlink_unexpected_oserrors_propagate(self):
++        for code, message in ((errno.EIO, "I/O error"), (errno.ENOSPC, "No space left on device")):
++            with self.subTest(errno=code), patch.object(
++                Path, "symlink_to", side_effect=OSError(code, message)
++            ):
++                with self.assertRaises(OSError) as ctx:
++                    self.test_symlinks_rejected()
++                self.assertEqual(ctx.exception.errno, code)
++
+ 
+ if __name__ == "__main__":
+     unittest.main()
+diff --git a/tests/test_parallel_model_boundaries.py b/tests/test_parallel_model_boundaries.py
+index 82753588e22d5ee4cfc9b97ccccd6cdc4c5cb685..e7584bf6d05120cb834bb5915948fb2551465c9a 100644
+--- a/tests/test_parallel_model_boundaries.py
++++ b/tests/test_parallel_model_boundaries.py
+@@ -269,6 +269,43 @@ class ParallelModelBoundariesTests(unittest.TestCase):
+         self.assertEqual(cq["failure_mode_3_total_conductance_zero"]["g_total"], 0)
+         self.assertNotIn("R_q_exact_ohm", cq["failure_mode_3_total_conductance_zero"])
+ 
++    def test_s65536_boundary_input_and_product_bitwidths(self):
++        u16_max = (1 << 16) - 1
++        u32_max = (1 << 32) - 1
++        boundary_pairs = [
++            (a, b)
++            for a in (1, 10, 100, 1000, 65536)
++            for b in (65535, 65536, 65537)
++            if b >= a
++        ]
++        self.assertEqual(len(boundary_pairs), 14)
++        self.assertEqual(sum(b > u16_max for _, b in boundary_pairs), 10)
++
++        named_examples = [
++            ((1000, 65536), 65_536_000),
++            ((1000, 65537), 65_537_000),
++            ((10, 65537), 655_370),
++        ]
++        for (r1, r2), expected_product in named_examples:
++            self.assertIn((r1, r2), boundary_pairs)
++            self.assertGreater(r2, u16_max)
++            self.assertEqual(r1 * r2, expected_product)
++            self.assertLessEqual(r1 * r2, u32_max)
++
++        above_u32 = [(r1, r2, r1 * r2) for r1, r2 in boundary_pairs if r1 * r2 > u32_max]
++        self.assertEqual(
++            above_u32,
++            [
++                (65536, 65536, 4_294_967_296),
++                (65536, 65537, 4_295_032_832),
++            ],
++        )
++
++        limitation = contribute.read(CONTRIB_PATH)["draft"]["limitations"][1]
++        self.assertIn("10 of the 14 boundary pairs have R2 outside the u16 input range.", limitation)
++        self.assertIn("The products of all three named examples fit in u32.", limitation)
++        self.assertIn("Only (65536, 65536) and (65536, 65537) have R1 × R2 above the u32 maximum.", limitation)
++
+     def test_strict_floor_equality_and_neighboring_remainders(self):
+         ghost = self.report["conductance_quantization"]["failure_mode_1_ghost_open"]
+         for row, g1, rem, exact, floor in (
+@@ -313,6 +350,18 @@ class ParallelModelBoundariesTests(unittest.TestCase):
+         env = os.environ.copy()
+         env["PYTHONIOENCODING"] = "cp1252"
+         env["PYTHONUTF8"] = "0"
++        proc_norm_txt = subprocess.run(
++            [sys.executable, "-I", str(SCRIPT_PATH)],
++            capture_output=True,
++            check=True,
++        )
++        proc_legacy_txt = subprocess.run(
++            [sys.executable, str(SCRIPT_PATH)],
++            capture_output=True,
++            check=True,
++            env=env,
++        )
++        self.assertEqual(proc_legacy_txt.stdout, proc_norm_txt.stdout)
+         proc_legacy = subprocess.run(
+             [sys.executable, str(SCRIPT_PATH), "--json"],
+             capture_output=True,
+diff --git a/tests/test_spring_compose_boundaries.py b/tests/test_spring_compose_boundaries.py
+index 4bc2b025b58f4c81ae16de71ab75dd766f89d08d..e72ab9d1d2d1bb9d2edeaca19085b07ebc087bad 100644
+--- a/tests/test_spring_compose_boundaries.py
++++ b/tests/test_spring_compose_boundaries.py
+@@ -396,6 +396,18 @@ class SpringComposeBoundaryTests(unittest.TestCase):
+         env = os.environ.copy()
+         env["PYTHONIOENCODING"] = "cp1252"
+         env["PYTHONUTF8"] = "0"
++        normal_text = subprocess.run(
++            [sys.executable, "-I", str(SCRIPT)],
++            check=True,
++            capture_output=True,
++        )
++        legacy_text = subprocess.run(
++            [sys.executable, str(SCRIPT)],
++            check=True,
++            capture_output=True,
++            env=env,
++        )
++        self.assertEqual(legacy_text.stdout, normal_text.stdout)
+         legacy = subprocess.run(
+             [sys.executable, str(SCRIPT), "--json"],
+             check=True,
+@@ -404,6 +416,34 @@ class SpringComposeBoundaryTests(unittest.TestCase):
+         )
+         self.assertEqual(json.loads(legacy.stdout.decode("utf-8")), self.report)
+ 
++    def test_double_optimize_flag_help_and_json_byte_identical(self) -> None:
++        normal_help = subprocess.run(
++            [sys.executable, "-I", str(SCRIPT), "--help"],
++            check=True,
++            capture_output=True,
++            encoding="utf-8",
++        )
++        oo_help = subprocess.run(
++            [sys.executable, "-I", "-OO", str(SCRIPT), "--help"],
++            check=True,
++            capture_output=True,
++            encoding="utf-8",
++        )
++        self.assertIn("Exact checks for Featured Issue #19 (spring-compose).", oo_help.stdout)
++        self.assertEqual(oo_help.stdout, normal_help.stdout)
++
++        normal_json = subprocess.run(
++            [sys.executable, "-I", str(SCRIPT), "--json"],
++            check=True,
++            capture_output=True,
++        )
++        oo_json = subprocess.run(
++            [sys.executable, "-I", "-OO", str(SCRIPT), "--json"],
++            check=True,
++            capture_output=True,
++        )
++        self.assertEqual(oo_json.stdout, normal_json.stdout)
++
+     def test_isolated_cli_byte_identical_with_optimize_flag(self) -> None:
+         normal = subprocess.run(
+             [sys.executable, "-I", str(SCRIPT), "--json"],
+diff --git a/tools/astroagents_benchmark.py b/tools/astroagents_benchmark.py
+index 134e152221a8ba1f9f4477e95b47a0063b5567b9..0500ddffa45643228279305855bbc0f1ab0dbb72 100644
+--- a/tools/astroagents_benchmark.py
++++ b/tools/astroagents_benchmark.py
+@@ -21,6 +21,7 @@ import os
+ from pathlib import Path
+ import re
+ import stat
++import sys
+ from typing import NamedTuple
+ 
+ 
+@@ -1127,4 +1128,5 @@ def main(argv: list[str] | None = None) -> int:
+ 
+ 
+ if __name__ == "__main__":
++    sys.stdout.reconfigure(encoding="utf-8", newline="\n")
+     raise SystemExit(main())
+diff --git a/tools/chemnav_benchmark.py b/tools/chemnav_benchmark.py
+index e6bfcd70d9260e286687f013a4921142278345ff..d05240854bc831b71ecf045fd3e4813b295f750b 100644
+--- a/tools/chemnav_benchmark.py
++++ b/tools/chemnav_benchmark.py
+@@ -829,8 +829,6 @@ def main(argv: list[str] | None = None) -> int:
+     cli.add_argument("--json", action="store_true", help="emit structured JSON report")
+     cli.add_argument("--raw-dir", type=Path, help="verify five pinned files (flat or repository layout, PDF optional)")
+     args = cli.parse_args(argv)
+-    if hasattr(sys.stdout, "reconfigure"):
+-        sys.stdout.reconfigure(encoding="utf-8")
+     report = evaluate()
+     if args.raw_dir is not None:
+         report["raw_verification"] = verify_raw_dir(args.raw_dir)
+@@ -839,4 +837,5 @@ def main(argv: list[str] | None = None) -> int:
+ 
+ 
+ if __name__ == "__main__":
++    sys.stdout.reconfigure(encoding="utf-8", newline="\n")
+     raise SystemExit(main())
+diff --git a/tools/cothinker_benchmark.py b/tools/cothinker_benchmark.py
+index e851d35e1ad70ecdfa5fe4d9a4d6ed1a3c68a4c7..e2b3e514b11ceb8ff06157bd1df01f13bb4d6d09 100644
+--- a/tools/cothinker_benchmark.py
++++ b/tools/cothinker_benchmark.py
+@@ -503,6 +503,60 @@ def denominator_shifts(rows: list[dict]) -> list[dict]:
+     return shifts
+ 
+ 
++def replicate_pairing_demo() -> dict:
++    """Synthetic equal-area, equal-duration 3-run pairing counterexample (not paper data)."""
++    j_low = (F(1), F(1), F(1))
++    x_low = (F("0.3002"), F("0.3002"), F("0.3002"))
++    x_high = (F("0.2206"), F("0.3206"), F("0.4206"))
++    j_fall = (F("1.5"), F(1), F("0.5"))
++    j_rise = tuple(reversed(j_fall))
++
++    def summarize(j_runs: tuple[F, ...], x_runs: tuple[F, ...]) -> dict:
++        n = len(j_runs)
++        paired = tuple(j * x for j, x in zip(j_runs, x_runs, strict=True))
++        mean_j = sum(j_runs) / n
++        mean_x = sum(x_runs) / n
++        mean_j_ac = sum(paired) / n
++        return {
++            "j_runs": list(j_runs),
++            "x_runs": list(x_runs),
++            "j_acetate_runs": list(paired),
++            "mean_j": mean_j,
++            "mean_x": mean_x,
++            "mean_j_acetate": mean_j_ac,
++            "mean_j_acetate_over_15000": f"{int(mean_j_ac * 15000)}/15000",
++        }
++
++    low = summarize(j_low, x_low)
++    fall = summarize(j_fall, x_high)
++    rise = summarize(j_rise, x_high)
++    threshold = low["mean_x"] / fall["mean_x"]
++    mean_j_ratio = fall["mean_j"] / low["mean_j"]
++    if (threshold != F(1501, 1603)
++            or mean_j_ratio != F(1)
++            or not (mean_j_ratio > threshold)
++            or low["mean_j_acetate"] != F(4503, 15000)
++            or fall["mean_j_acetate"] != F(4309, 15000)
++            or rise["mean_j_acetate"] != F(5309, 15000)
++            or (fall["mean_j"], fall["mean_x"]) != (rise["mean_j"], rise["mean_x"])
++            or not (fall["mean_j_acetate"] < low["mean_j_acetate"] < rise["mean_j_acetate"])):
++        raise ArithmeticError("Synthetic replicate pairing counterexample failed")
++    return {
++        "synthetic_demo": True,
++        "scope": "Synthetic demonstration only (equal electrode area and duration across three runs); "
++                 "values are not from Choudhury et al. (p. 15 reports means of >= 3 independent runs).",
++        "single_run_rule": "For one measurement or steady-state model, j_acetate = J * x and the eight "
++                           "pH-pair thresholds hold. Across replicates, pair J and x per run before "
++                           "averaging (or weight consistently by total charge, duration and area); "
++                           "arithmetic means of J and x alone do not fix the direction of mean production.",
++        "threshold_mean_x_ratio": threshold,
++        "mean_j_ratio": mean_j_ratio,
++        "ph_6.8": low,
++        "ph_7.5_falling_pairing": fall,
++        "ph_7.5_rising_pairing": rise,
++    }
++
++
+ def kinetics() -> dict:
+     """Conditional Fig. 3 estimates. Only the exponential needs floating point."""
+     temperature = F("298.15")
+@@ -591,7 +645,10 @@ def experiment_matrix(rows: list[dict]) -> dict:
+             "j_acetate / j_C2H4."),
+         "total_current_ratio": (
+             lambda k: [hi["j_total"] / lo["j_total"] for _, _, lo, hi in ph_pairs(rows, k)],
+-            "Measure the current ratio across each pH pair to test the M4 threshold."),
++            "For one measurement or steady-state model, j_acetate = J * x tests the eight M4 thresholds. "
++            "Across replicates (p. 15 reports >= 3 independent runs), pair J and x per run before averaging "
++            "(or weight consistently by total charge, time and area); arithmetic means of J and x alone do "
++            "not fix the direction of mean acetate production."),
+         "ketene_ir": (
+             lambda k: [p[k]["aqueous"] > 0 for p in points],
+             "Test a solution-assigned operando ATR-SEIRAS C=C=O band "
+@@ -648,6 +705,7 @@ def evaluate() -> dict:
+             },
+             "conclusion": "The plotted FEs identify neither ketene release nor the sign of the rate change.",
+             "denominator_shifts": denominator_shifts(rows),
++            "replicate_pairing_demo": replicate_pairing_demo(),
+             "rows": rows,
+         },
+         "experiments": experiment_matrix(rows),
+@@ -687,9 +745,14 @@ def format_text(report: dict) -> str:
+         "Exact carbon and charge balances passed. Acetate/ethanol FE ratio = 2/3 × molar ratio.",
+     ])
+     lines.extend(f"{tag}  {eq['routes'][model]}" for tag, model in MODELS.items())
++    demo = eq["replicate_pairing_demo"]
+     lines.extend([
+         "M4 holds r_acetate = 1/8 and j_acetate = 1 in arbitrary units.",
+         "Scaling high-pH inputs by 9/10 gives 10% less acetate with every FE unchanged.",
++        "Synthetic 3-run pairing demo (not paper data): mean J ratio 1 > 1501/1603, yet mean j_acetate "
++        f"moves {demo['ph_6.8']['mean_j_acetate_over_15000']} -> "
++        f"{demo['ph_7.5_falling_pairing']['mean_j_acetate_over_15000']} (J=1.5,1,0.5) or "
++        f"{demo['ph_7.5_rising_pairing']['mean_j_acetate_over_15000']} (J=0.5,1,1.5) at identical means.",
+         "", "Prospective tests for these witnesses",
+     ])
+     for name, probe in probes["mechanism"].items():
+@@ -720,5 +783,5 @@ def main(argv: list[str] | None = None) -> int:
+ 
+ 
+ if __name__ == "__main__":
+-    sys.stdout.reconfigure(encoding="utf-8")
++    sys.stdout.reconfigure(encoding="utf-8", newline="\n")
+     raise SystemExit(main())
+diff --git a/tools/parallel_model_boundaries.py b/tools/parallel_model_boundaries.py
+index 84cd33be3ecf70d0c7d70159668f211d7a716367..33c164ec4956eec7fe87b524b5f1b6306ba8536e 100644
+--- a/tools/parallel_model_boundaries.py
++++ b/tools/parallel_model_boundaries.py
+@@ -785,8 +785,6 @@ def main(argv: list[str] | None = None) -> int:
+     parser = argparse.ArgumentParser(description=__doc__)
+     parser.add_argument("--json", action="store_true", help="emit deterministic JSON report")
+     args = parser.parse_args(argv)
+-    if hasattr(sys.stdout, "reconfigure"):
+-        sys.stdout.reconfigure(encoding="utf-8", newline="\n")
+     report = build_report()
+     if args.json:
+         sys.stdout.write(json.dumps(report, indent=2, sort_keys=True, ensure_ascii=False) + "\n")
+@@ -796,4 +794,5 @@ def main(argv: list[str] | None = None) -> int:
+ 
+ 
+ if __name__ == "__main__":
++    sys.stdout.reconfigure(encoding="utf-8", newline="\n")
+     raise SystemExit(main())
+diff --git a/tools/spring_compose_boundaries.py b/tools/spring_compose_boundaries.py
+index 4c1b65cf3f6069c986100b101e0c21782fa9d005..d03b6e458df9b61d2a5c2873c460e635e2c5a442 100644
+--- a/tools/spring_compose_boundaries.py
++++ b/tools/spring_compose_boundaries.py
+@@ -828,11 +828,9 @@ def format_text(report: dict[str, Any]) -> str:
+ 
+ 
+ def main(argv: list[str] | None = None) -> int:
+-    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
++    parser = argparse.ArgumentParser(description="Exact checks for Featured Issue #19 (spring-compose).")
+     parser.add_argument("--json", action="store_true", help="emit deterministic UTF-8 JSON")
+     args = parser.parse_args(argv)
+-    if hasattr(sys.stdout, "reconfigure"):
+-        sys.stdout.reconfigure(encoding="utf-8", newline="\n")
+     report = build_report()
+     if args.json:
+         sys.stdout.write(json.dumps(report, indent=2, ensure_ascii=False) + "\n")
+@@ -842,4 +840,5 @@ def main(argv: list[str] | None = None) -> int:
+ 
+ 
+ if __name__ == "__main__":
++    sys.stdout.reconfigure(encoding="utf-8", newline="\n")
+     raise SystemExit(main())

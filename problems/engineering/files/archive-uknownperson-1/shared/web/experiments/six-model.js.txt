@@ -1,0 +1,7 @@
+    // Only the synthetic translation tells us where the original order ends up.
+    const sameOrder = 440 + helium;
+    const last = nearest(helium), via = last.map(d => 440 + d), direct = nearest(sameOrder);
+    const match = via.length > 1 || direct.length > 1 ? "tie"
+      : via[0] !== direct[0] ? "different"
+      : via[0] === sameOrder ? "same-order" : "both-shifted";
+    return {via, direct, last, sameOrder, match};

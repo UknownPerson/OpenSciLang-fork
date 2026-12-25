@@ -1,0 +1,13 @@
+}
+.glow-card {
+}
+.glow-kicker {
+.exposures {
+}
+.exposures::before {
+}
+.exposures i {
+}
+.exposures i:not(.unknown)::before {
+.exposures .unknown::before {
+}

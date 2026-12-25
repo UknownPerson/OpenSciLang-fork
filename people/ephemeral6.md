@@ -3,6 +3,73 @@
 
 [中文](ephemeral6.zh.md)
 
+## Original project contributions
+
+Original repository: 550 credited commits, 255,917 additions and 24,546 deletions. Includes co-authors and excludes merges.
+
+The archive includes this account’s work in 908 files, with 203,642 retained text lines. Last-edit counts do not measure scientific merit.
+
+[File history](../problems/engineering/files/engineering/history.tsv) · [Archive and restoration](../archive/README.md)
+
+## Source edits (47)
+
+- [An exact two-node counterexample shows that locally convex S3 updates can change heat-capacity-weighted energy in an insulated chain without sources. A shared-flux calculation serves as a control.](../problems/pool/pages/legacy-088c445a756d.md) · 1 lines edited
+- [核对催化数据的编码与模型解释](../problems/pool/pages/legacy-0a4699aa4cab.md) · 5 lines edited
+- [高红移发散与描述长度的单位依赖](../problems/pool/pages/legacy-0cc8f1ae4f1a.md) · 6 lines edited
+- [Increasing disk coverage from 45% to 60% changes mean drag by +2/5 N at the lower dome aspect ratio. Averaging both ratios equally gives −23/60 N.](../problems/pool/pages/legacy-145fd3efeb5e.md) · 6 lines edited
+- [With fixed windows and definitions, uniform amplitude scaling preserves both earthquake duration measures. Reordering samples can change both, leaving the actual spectral adjustment procedure undetermined.](../problems/pool/pages/legacy-1678f8c240b7.md) · 1 lines edited
+- [Under the lemma’s positive derivative convention, two of six plotted solutions coincide up to sign. The other four give nonzero residuals even away from singularities.](../problems/pool/pages/legacy-1941897bb0a7.md) · 10 lines edited
+- [晕模型的尾部投影、量纲与定义域](../problems/pool/pages/legacy-196e8ba376a9.md) · 6 lines edited
+- [For a rotating quantum-corrected BTZ black hole, recomputing the stress tensor from the metric swaps the off-diagonal indices printed in equation (3.3). The difference vanishes for zero rotation.](../problems/pool/pages/legacy-21c664200896.md) · 6 lines edited
+- [盘质量模型的周期性、负值与数据划分](../problems/pool/pages/legacy-27edd2d2ba7e.md) · 10 lines edited
+- [Three smooth channel flows have positive velocity at an interior point where its Laplacian vanishes. These counterexamples address the local singularity test and leave general three-dimensional regularity open.](../problems/pool/pages/legacy-2c5d9c28a528.md) · 10 lines edited
+- [A synthetic friction oscillator distinguishes the averaged amplitude envelope from displacement at the first stop during leftward sliding.](../problems/pool/pages/legacy-2d3bcc4930e8.md) · 1 lines edited
+- [Fixing the printed weights and zero-temperature values in a two-gap model gives a lower bound near 3.113 for γλ, above the reported critical value near 1.8.](../problems/pool/pages/legacy-2d9fbccdeb54.md) · 9 lines edited
+- [Two proposed Earendel image matchings give the same triangle orientations. Perturbing coordinates within half a unit of the last printed digit can reverse the outer signs, leaving the pairing unresolved.](../problems/pool/pages/legacy-32b469a35645.md) · 1 lines edited
+- [Matching the nominal formulations gives power factor ratios below 1.57 at 303 K and above 3.03 at 423 K. A single multiplier cannot fit both temperatures.](../problems/pool/pages/legacy-48f74d48a8dd.md) · 3 lines edited
+- [At m = n = 2 and q = −3/4, the Tsallis entropy variance diverges. Analytically continuing the formula gives a negative value outside its convergence domain.](../problems/pool/pages/legacy-4d9edfff83b4.md) · 9 lines edited
+- [Two monotone models fit eight sensor readings yet predict 254 and 307 nm·mm/rad at (3.925, 1.488). A crossed measurement with an error estimate could distinguish them.](../problems/pool/pages/legacy-591fa01ab7c2.md) · 1 lines edited
+- [Rescaling coordinates throughout the coupled equations preserves physical coupling.](../problems/pool/pages/legacy-5fd87d498326.md) · 7 lines edited
+- [With constant weather, direct substitution of annual fluxes gives 718.71 mm of annual reference evapotranspiration. Annualizing the daily result gives 2076.65 mm. The actual aggregation remains unclear.](../problems/pool/pages/legacy-699c1130c17f.md) · 10 lines edited
+- [If two expressions describe the same wave speed in a medium, they agree only at refractive index √2. For index 3/2, the squared speed ratios are 4/9 and 5/9.](../problems/pool/pages/legacy-6bc6b683131e.md) · 5 lines edited
+- [Redistributing the same local thresholds across parallel branches can change total flow at intermediate pressure differences. Reordering thresholds within a single branch leaves the flow unchanged.](../problems/pool/pages/legacy-6f55fd5b18c0.md) · 2 lines edited
+- [The contributor’s reading of equation (15) reverses time within each segment. In a deeper left well at n = 2, it changes the calculated threshold from about 2,256 to 558.](../problems/pool/pages/legacy-73c0abc84b98.md) · 5 lines edited
+- [A Hall-type tensor with a nonzero skew part has positive dissipation and determinant 65. This example shows that invertibility alone cannot establish symmetry.](../problems/pool/pages/legacy-7c50ecf24786.md) · 8 lines edited
+- [On an exact radial diffusion solution with zero spatial truncation error, both published schemes show first-order time convergence. A midpoint Crank–Nicolson control reaches second order.](../problems/pool/pages/legacy-7daae22bd7c0.md) · 6 lines edited
+- [晕模型中的分界曲线、对数底与一一对应](../problems/pool/pages/legacy-8c9f9decab29.md) · 6 lines edited
+- [Figure 9 gives TSS 0.980434. With 300,000 cases, truncating accuracy and TSS to 99.02% and 0.97 permits at most 146,999 minority cases. The figure shows 149,773.](../problems/pool/pages/legacy-9e2e0258ddaf.md) · 8 lines edited
+- [复核光催化实验中的设计规则](../problems/pool/pages/legacy-a33aa2415bb0.md) · 10 lines edited
+- [On the unit-circle limit cycle, kernel G₃ is spatially uniform. Matching common-noise power makes its reduced phase prediction identical to G₁, isolating the effect of attenuation.](../problems/pool/pages/legacy-a7e934c2609f.md) · 6 lines edited
+- [开普勒 1619 年原始表格与质心修正](../problems/pool/pages/legacy-b1836bb0a992.md) · 4 lines edited
+- [Taking equation (5) literally gives a different power of time than equation (10). Even using (10), equation (36) leaves a PDE residual of +8.140855 at one smooth point.](../problems/pool/pages/legacy-b26125aed053.md) · 9 lines edited
+- [核对星系加速度模型与表 B1 斜率](../problems/pool/pages/legacy-b5a4c949b387.md) · 9 lines edited
+- [For a west wall, a direct sunlight test agrees with positive shadow length at ground level under matching geometry. Raising the observation point breaks that equivalence.](../problems/pool/pages/legacy-b5d7f18ea6b2.md) · 6 lines edited
+- [Direct substitution for blade torsion gives 131.15 MPa. Reconstructing principal stresses gives 105.83 MPa if both inputs share one strain rosette reading. Raw channels are unavailable.](../problems/pool/pages/legacy-b8df453e94f8.md) · 5 lines edited
+- [With positive constant background acceleration a, equation (24) gives a rotation speed growing as √(ar) at large radius. This rules out a flat outer curve under that additive model.](../problems/pool/pages/legacy-c6be26e1807d.md) · 7 lines edited
+- [牛顿冷却定律原始测量的复核](../problems/pool/pages/legacy-cb82eb448265.md) · 5 lines edited
+- [At 100 mW/cm², neither printed current density yields 30.98% efficiency with the reported voltage and fill factor, even allowing for rounding. The comparison paper passes both checks.](../problems/pool/pages/legacy-cb9962fcd82e.md) · 10 lines edited
+- [Using printed values for steady scatter and three-second Allan deviation gives ethanol detection limits of 0.69 and 0.07 percentage points by volume. The paper lists 0.68 and 0.08.](../problems/pool/pages/legacy-cd53afb87836.md) · 5 lines edited
+- [For a free elastic plate 4 mm thick, Table 1 gives a first shear-horizontal cutoff near 187.989 kHz. The sign of the squared wavenumber distinguishes propagation from evanescence.](../problems/pool/pages/legacy-d41a0ab43953.md) · 5 lines edited
+- [Two wind speeds give the same drag coefficient, 0.70. Three synthetic curves through both points yield three different local damping terms when the full force is linearized.](../problems/pool/pages/legacy-d5bb728c6883.md) · 1 lines edited
+- [Substitution into Eq. (14) yields a factor of two on mean g missing from Eq. (15). In a synthetic forward-flow case, this changes 4/25 to 1/4 while preserving quadratic scaling.](../problems/pool/pages/legacy-d76ec0ac0cc9.md) · 9 lines edited
+- [暗能量声速与表 3 数值核对](../problems/pool/pages/legacy-dd3b6e4ec39f.md) · 7 lines edited
+- [With unit grid spacing, the printed nine-point Laplacian returns 96 for a quadratic field whose exact Laplacian is 16. Missing normalization explains the sixfold discrepancy. Implementation remains unknown.](../problems/pool/pages/legacy-ddff65d831ad.md) · 7 lines edited
+- [For the parabolic basin parameters, V/π stays at 3,125,000 m³ across phases. The check compares periods derived from nominal parameters and from the rounded frequency.](../problems/pool/pages/legacy-ec4a5875d4ac.md) · 6 lines edited
+- [睡眠电流与磁共振相位假说中的混杂因素](../problems/pool/pages/legacy-ed4f799e1370.md) · 6 lines edited
+- [In a synthetic spectrum with evenly spaced valleys, removing the nitrogen frame turns a +1,220 pm shift into an apparent −480 pm shift under nearest-valley tracking.](../problems/pool/pages/legacy-ef16115206c0.md) · 1 lines edited
+- [For nonzero ε, symbolic substitution makes the printed soliton satisfy the equation precisely when k₁ + k₂ = 3. The stated parameter line meets this condition only at (3, 0).](../problems/pool/pages/legacy-ef4de45b09a4.md) · 6 lines edited
+- [Even allowing for rounding, Table 3’s count statistic Z = 1.90 gives a two-sided normal p-value above 0.0567. The reported 0.048 would change the decision at 5%.](../problems/pool/pages/legacy-fe9211986637.md) · 11 lines edited
+- [At k = π/10 on 20 cells, reducing the Courant number from 0.5 to 0.25 increases phase lag by 24.94%. At one, phase drift vanishes despite 0.4124% amplitude overshoot.](../problems/pool/pages/legacy-ffbd2121f048.md) · 6 lines edited
+
+## Engineering archive
+
+- [Engineering contributions by Ephemeral6 （1/4）](../archive/pages/archive-ephemeral6-1.md)
+- [Engineering contributions by Ephemeral6 （2/4）](../archive/pages/archive-ephemeral6-2.md)
+- [Engineering contributions by Ephemeral6 （3/4）](../archive/pages/archive-ephemeral6-3.md)
+- [Engineering contributions by Ephemeral6 （4/4）](../archive/pages/archive-ephemeral6-4.md)
+
+## Authored records
+
 - [欧姆第 24 节讨论的稳态回路范围](../problems/pool/pages/legacy-1eb6c4e0628e.md) (not verified by others)
 - [从有向位移重建平行四边形](../problems/pool/pages/legacy-4cf93f335fa9.md) (not verified by others)
 - [八位加法回绕导致电压降丢失](../problems/pool/pages/legacy-6af9a1304bda.md) (not verified by others)

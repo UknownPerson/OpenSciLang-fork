@@ -1,0 +1,20 @@
+    # On Windows a reader can briefly prevent replacement of a checkpoint.
+    # Keep the previous file intact and retry only the rename after 10, 20, 40, 80 ms.
+    for attempt in range(5):
+        try:
+            pending.replace(path)
+            return
+        except PermissionError as exc:
+            if getattr(exc, "winerror", None) != 5 or attempt == 4:
+                raise
+            time.sleep(0.01 * 2**attempt)
+def execute(req, run_dir, agent, timeout, prior_runs, tag):
+    for prior in prior_runs:
+        cache = prior / f"draft-{key}.json"
+    # A linked root makes every draft look like a miss. Stop before invoking
+    # a possibly billable worker or writing a new run through that link.
+    if reuse and is_link(output):
+        raise ValueError("--reuse requires a real run directory, not a symlink or junction")
+    # Snapshot the root once. A failed listing must surface before scheduling.
+    prior_runs = tuple(output.iterdir()) if reuse else ()
+                active[pool.submit(execute, req, folder, agent, timeout, prior_runs, tag)] = key

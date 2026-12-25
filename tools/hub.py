@@ -29,7 +29,7 @@ import argparse, hashlib, json, os, re, secrets, shutil, subprocess, sys, time
 from datetime import datetime, timezone
 import check as checker
 import methods, replay
-from lib import ROOT, CONFIG, REASONS, UNVERIFIED, LANGS, attached, hide, problems, saved, size_text, tr, use, word, world
+from lib import archived, ROOT, CONFIG, REASONS, UNVERIFIED, LANGS, attached, hide, problems, saved, size_text, tr, use, word, world
 
 UP = CONFIG["repo"]
 ENGLISH = """Command-line tool for taking part in the research. Each command ends by stating the next step.
@@ -191,8 +191,10 @@ def cmd_look(a):
     w, me = world(), (login() or "guest").lower()
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     where, do = get("where"), get("do")
-    if where:
-        need(w, where)
+    if where and archived(need(w, where).problem):
+        put("where", "")
+        print(tr("该资料已归档。请查看 archive/README.zh.md。", "Archived material. See archive/README.md."))
+        return
     tops = [where] if where else sorted(problems(), key=lambda p: bool(w.entries[p].get("pool")))
     for top in tops:
         inside = [w.entries[x] for x in w.under(top)]
@@ -276,6 +278,10 @@ def show_item(w, x):
 def cmd_read(a):
     w = world()
     x = need(w, a.id)
+    if archived(x.problem):
+        print(tr("该资料已归档。请查看 archive/README.zh.md。", "Archived material. See archive/README.md."))
+        print(x.path)
+        return
     new = w.latest(x.id)
     if new != x.id:
         print(tr(f"作者已发布更新版本 {new}，以下显示更新版本。\n", f"The author has published an updated version, {new}, shown below.\n"))
@@ -478,6 +484,8 @@ def cmd_write(a):
         sys.exit(tr("请指定 --about 编号（验证）、--from 编号（后续研究）或 --new 编号（新课题）中的一项", "Specify one of --about ID (verify), --from ID (follow-up research) or --new ID (new topic)"))
     w = world()
     target = need(w, w.latest(a.about or a.up))
+    if archived(target.problem):
+        sys.exit(tr("归档资料不接受研究投稿。请在活跃课题下引用原文。", "This archive is read-only. Cite it in an active topic."))
     if target.id not in seen():
         cmd_read(argparse.Namespace(id=target.id))
         sys.exit(tr(f"\n未创建文件。此记录尚未阅读，内容见上。完成研究后请重新运行该命令", "\nNo file was created. You had not read this record yet; it is shown above. Run the command again after completing the research"))

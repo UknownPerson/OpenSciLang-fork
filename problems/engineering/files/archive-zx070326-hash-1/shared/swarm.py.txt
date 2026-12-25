@@ -1,0 +1,11 @@
+    follow = commands.add_parser("follow", help="continue a pinned submission or conjecture with a review trail")
+    follow.add_argument("id", help="note/TASK/NAME or a conjecture ID")
+    follow.add_argument("--limitation", type=int, help="one-based starting limitation in a submission")
+    follow.add_argument("--trail", type=Path, help="previously exported JSON trail")
+    follow.add_argument("--return-from", type=Path, help="browser handoff extending --trail")
+    follow.add_argument("--rounds", type=int, default=1, help="at most 1–8 new worker calls")
+    follow.add_argument("--timeout", type=float, default=180)
+    follow.add_argument("--agent", nargs=argparse.REMAINDER, help="trusted local worker and arguments, last")
+        if args.action == "follow":
+            from tools import followup
+            return followup.run(args, tasks, sources)

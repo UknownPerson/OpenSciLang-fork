@@ -1,0 +1,11 @@
+.welcome {padding:var(--page-start,64px) 0 34px}
+.welcome p:last-child {font-size:clamp(16px,1.5vw,19px);max-width:80ch;color:var(--ink-soft);text-wrap:pretty}
+article.active {border-color:var(--accent);box-shadow:inset 0 3px var(--accent)}
+.problem {color:var(--ink-soft);margin-bottom:auto;font-size:16px}
+.active .btn {background:var(--accent);border-color:var(--accent);color:white}
+.active .btn:hover {background:var(--accent-hover);border-color:var(--accent-hover)}
+.format label:has(:checked) {background:var(--accent-soft);border-color:var(--accent)}
+.format input {width:16px;height:16px;margin:0;accent-color:var(--accent)}
+.filename input,textarea {resize:vertical;background:var(--paper);border:1px solid var(--edge-strong);border-radius:4px;font-size:16px;line-height:1.5;padding:10px 14px}
+#error:not(:empty) {color:var(--err);margin-bottom:10px}
+#json,#note {background:var(--plate-dark);color:#f3f2ed;padding:18px;font:14px/1.6 var(--mono);margin:0;scrollbar-color:#888 transparent}

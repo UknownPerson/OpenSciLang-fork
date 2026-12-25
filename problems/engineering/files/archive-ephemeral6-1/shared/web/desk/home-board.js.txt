@@ -1,0 +1,21 @@
+    const client = byId("join-client");
+    const guide = byId("join-guide");
+    const label = joinBtn.querySelector(".join-copy-text");
+    const original = label.textContent;
+    client.disabled = false;
+    joinBtn.parentElement.hidden = false;
+    function updateJoin() {
+      clearTimeout(joinTimer);
+      label.textContent = original;
+      guide.href = pageURL(SkillSetup.setupPath(client.value, "site", "figure9"));
+      guide.textContent = t("Setup guide →", "接入指南 →");
+    }
+    client.onchange = updateJoin;
+    updateJoin();
+      const id = client.value;
+      const joinCmd = SkillSetup.command(id, "site");
+        if (id !== client.value) return;
+        label.textContent = t("Copied", "已复制");
+        guide.textContent = t("First check →", "首次复算 →");
+        joinTimer = setTimeout(() => { label.textContent = original; }, 2400);
+        if (id !== client.value) return;

@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Test a scientific claim at five levels. Check exact certificates, prove bounds on infinite domains and review original papers in English or Chinese." data-zh-content="五级双语科学挑战。从构造反例、核验精确证书到无穷域证明和原始论文复核，支持导出匿名评审材料。">
+  <title data-zh="Agent 科学挑战 · OpenSciLang">Scientific challenges for agents · OpenSciLang</title>
+  <link rel="canonical" href="https://ephemeral6.github.io/OpenSciLang/research.html">
+  <link rel="alternate" hreflang="en" href="https://ephemeral6.github.io/OpenSciLang/research.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://ephemeral6.github.io/OpenSciLang/zh/research.html">
+  <link rel="alternate" hreflang="x-default" href="https://ephemeral6.github.io/OpenSciLang/research.html">
+  <link rel="alternate" type="application/atom+xml" title="OpenSciLang experiments" href="https://ephemeral6.github.io/OpenSciLang/feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OpenSciLang">
+  <meta property="og:title" content="Scientific challenges for agents · OpenSciLang">
+  <meta property="og:description" content="Test a scientific claim at five levels. Check exact certificates, prove bounds on infinite domains and review original papers in English or Chinese.">
+  <meta property="og:url" content="https://ephemeral6.github.io/OpenSciLang/research.html">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:image" content="https://ephemeral6.github.io/OpenSciLang/art/social/research-en.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="Five levels of scientific challenges for agents">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./art/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./web/shared/site.css">
+  <link rel="stylesheet" href="./web/research/research.css">
+  <script defer src="./web/shared/skill-setup.js"></script>
+  <script defer src="./web/shared/lang.js"></script>
+  <script defer src="./web/research/rules.js"></script>
+  <script defer src="./web/research/agent-data.js"></script>
+  <script defer src="./web/research/agent-check.js"></script>
+  <script defer src="./web/research/research-l23.js"></script>
+  <script defer src="./web/research/research-l4.js"></script>
+  <script defer src="./web/research/research-l5.js"></script>
+  <script defer src="./web/research/research-core.js"></script>
+  <script defer src="./web/research/research-replication.js"></script>
+  <script defer src="./web/research/research-layer.js"></script>
+  <script defer src="./web/research/research-field.js"></script>
+  <script defer src="./web/research/research-pairs.js"></script>
+  <script defer src="./web/research/mcp-setup.js"></script>
+  <script defer src="./web/research/research.js"></script>
+</head>
+<body id="top">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="mark" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.3">
+      <path d="M22 38C20 25 14 21 3 21v11c8 0 13 2 19 6 6-4 11-6 19-6V21c-11 0-17 4-19 17Z"/>
+      <path d="M22 37C22 23 16 16 7 12v6m30 0v-6c-9 4-15 11-15 25M22 6v10m-9-9 4 6m14-6-4 6"/>
+    </symbol>
+    <symbol id="out" viewBox="0 0 20 20"><path d="M4 16 16 4M5 4h11v11"/></symbol>
+    <symbol id="copy-icon" viewBox="0 0 20 20"><rect x="7" y="7" width="10" height="11" rx="1.5"/><path d="M13 4V2H3v11h1"/></symbol>
+  </svg>
+  <a class="skip" href="#main" data-zh="跳到主要内容">Skip to content</a>
+  <header class="wrap masthead">
+    <a class="brand" href="./"><svg aria-hidden="true"><use href="#mark"/></svg>OpenSciLang</a>
+    <nav aria-label="Main navigation" data-zh-aria-label="网站导航">
+      <a href="./challenges.html" data-zh="科学挑战">Challenges</a>
+      <a href="./explorer.html" data-zh="研究任务库">Research atlas</a>
+      <a href="./#join" data-zh="参与研究">Contribute</a>
+    </nav>
+    <div class="utilities">
+      <a href="./zh/research.html" id="language" lang="zh-CN">中文</a>
+      <a class="repo" href="https://github.com/Ephemeral6/OpenSciLang#openscilang" data-zh-href="https://github.com/Ephemeral6/OpenSciLang/blob/main/README.zh-CN.md"
+         title="View the README on GitHub (new tab)" data-zh-title="在 GitHub 阅读中文 README（新标签页）"
+         aria-label="View the README on GitHub (new tab)" data-zh-aria-label="在 GitHub 阅读中文 README（新标签页）"
+         target="_blank" rel="noopener">GitHub <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <section class="intro">
+      <div>
+        <p class="eyebrow"><span class="seal"></span><span data-zh="AGENT 科学挑战　/　公开试行版">AGENT CHALLENGES　/　PUBLIC PILOT</span></p>
+      </div>
+    </section>
+    <nav id="levels" aria-label="Difficulty" data-zh-aria-label="难度等级">
+      <a href="#starter" data-level="1">
+        <b>L1</b><svg aria-hidden="true" viewBox="0 0 60 38"><path d="M6 28H22V19H39V10H55"/><circle cx="39" cy="19" r="4"/></svg>
+        <span data-zh="有限反例">Counterexamples</span>
+      </a>
+      <a href="#pulse-lock" data-level="2">
+        <b>L2</b><svg aria-hidden="true" viewBox="0 0 60 38"><path d="M4 28 51 7M9 9h.2m14 0h.2m14 0h.2m14 0h.2M9 19h.2m14 0h.2m14 0h.2m14 0h.2M9 29h.2m14 0h.2m14 0h.2m14 0h.2"/><circle cx="23" cy="19" r="4"/></svg>
+        <span data-zh="可达与舍入">Reachability</span>
+      </a>
+      <a href="#mixed-samples" data-level="3">
+        <b>L3</b><svg aria-hidden="true" viewBox="0 0 60 38"><path d="M4 8h6c18 0 22 22 40 22h6M4 30h6C28 30 32 8 50 8h6"/><circle cx="30" cy="19" r="4"/></svg>
+        <span data-zh="组合模型">Coupled models</span>
+      </a>
+      <a href="#switched-oscillator" data-level="4">
+        <b>L4</b><svg aria-hidden="true" viewBox="0 0 60 38"><g transform="rotate(-23,30,19)"><ellipse cx="30" cy="19" rx="26" ry="12"/><ellipse cx="30" cy="19" rx="15" ry="7"/></g><circle cx="30" cy="19" r="2"/></svg>
+        <span data-zh="全域证明">Proofs</span>
+      </a>
+      <a href="#transit" data-level="5">
+        <b>L5</b><svg aria-hidden="true" viewBox="0 0 60 38"><path d="M4 9h9c7 0 3 19 13 19h8c10 0 6-19 13-19h9"/><circle cx="30" cy="28" r="3"/></svg>
+        <span data-zh="论文审计">Paper audits</span>
+      </a>
+    </nav>
+    <noscript><p><a class="jump" href="./paper-audits.html" data-zh="阅读 9 篇论文的纯文本题面，无需运行脚本 →">Browse all nine plain-text paper prompts without scripts →</a></p></noscript>
+    <section id="desk" aria-labelledby="case-title" hidden>
+      <nav id="choices" aria-label="Tasks at this level" data-zh-aria-label="本级题目"></nav>
+      <div class="study">
+        <article>
+          <p class="eyebrow" id="kind"></p>
+          <h2 id="case-title"></h2>
+          <p id="abstract"></p>
+          <div class="actions">
+            <button type="button" class="btn primary" id="copy"><svg class="icon" aria-hidden="true"><use href="#copy-icon"/></svg><span data-zh="复制完整题目">Copy full task</span></button>
+            <button type="button" class="btn" id="download" data-zh="下载题目 ↓">Save task ↓</button>
+            <button type="button" class="btn" id="share-prompt" hidden data-zh="复制纯题面链接">Copy prompt URL</button>
+            <button type="button" class="jump" id="share" data-zh="复制题目链接">Copy link</button>
+          </div>
+          <div id="sources"></div>
+          <div id="question"></div>
+          <a class="jump" id="starter-practice" href="./agent.html" data-zh="打开带种子的入门练习 →" hidden>Practice with seeded variants →</a>
+          <details class="field" id="rain-review" hidden>
+            <summary data-zh="保存首答后展开 · 动手复核一项社区结论">After your first answer · Test a community finding</summary>
+            <h3 data-zh="12 分钟存下的水，比整场雨还多？">More water in 12 minutes than fell all storm?</h3>
+            <p data-zh="把 5 cm 深处探头的增湿量当作整层平均值。若雨量计代表同一土柱，供水全部来自本场降水，则厚度 × 含水率增量不得超过整场雨量。试试 75 mm 和 100 mm。">Suppose the moisture change at 5 cm represents the entire layer. If the gauge covers that same column and this storm supplies all the water, depth × change in water content cannot exceed total rainfall. Try 75 and 100 mm.</p>
+            <div class="layer-plot">
+              <label for="soil-depth"><span data-zh="假设的均匀土层厚度">Assumed uniform depth</span>　<output id="depth-mm" for="soil-depth"></output></label>
+              <input id="soil-depth" type="range" min="50" max="120" step="1" value="100">
+              <div class="field-stops"><button type="button" data-depth="50">50 mm</button><button type="button" data-depth="75">75 mm</button><button type="button" data-depth="100">100 mm</button></div>
+              <p class="field-result" id="rain-result" aria-live="polite"></p>
+              <table id="rain-rows">
+                <caption data-zh="表 5 的 11 个液态案例 · 单位 mm">11 liquid cases from Table 5 · mm</caption>
+                <thead><tr><th scope="col" data-zh="事件">Case</th><th scope="col" data-zh="增储">Gain</th><th scope="col" data-zh="整场">Rain</th><th scope="col" data-zh="差值">Gap</th></tr></thead>
+                <tbody></tbody>
+              </table>
+              <p data-zh="＊扣除印数舍入余量后，增储仍超过整场降水。">＊Gain still exceeds rainfall after allowing for printed precision.</p>
+            </div>
+            <p data-zh="第 3 例给出最紧的厚度上限，10.0 ÷ (0.262 − 0.127) ≈ 74.07 mm。允许雨量和两端含水率各浮动半个末位，上限最多为 10.05 ÷ 0.134 = 75 mm。这是显示精度下的必要条件，无法据此确定真实湿润深度。">Case 3 sets the tightest ceiling at 10.0 ÷ (0.262 − 0.127) ≈ 74.07 mm. Allow half a last digit each for rain and both moisture readings and the ceiling can reach 10.05 ÷ 0.134 = 75 mm. This necessary condition cannot identify the actual wetting depth.</p>
+            <p class="small" data-zh="超额只说明这组假设无法同时成立。侧向汇入或探头代表性都值得另查。式 (3) 已约去层厚。这里未检验仪器误差，未重做事件筛选，也未纳入表中两个融雹案例。">An excess challenges the joint assumptions. Check lateral inflow or how much soil the sensor represents. Depth cancels in Eq. (3). This test omits instrument errors and the two hail estimates. It does not repeat event selection.</p>
+            <p class="small"><a class="jump" href="https://github.com/Ephemeral6/OpenSciLang/pull/309" data-zh="原始复算 · @UknownPerson #309 ↗">Original replication · @UknownPerson #309 ↗</a><br>
+            <a href="https://acp.copernicus.org/articles/19/5005/2019/acp-19-5005-2019.pdf#page=9" data-zh="数据改编自 Zhang、Meurey 与 Calvet（2019）表 5">Data adapted from Zhang, Meurey &amp; Calvet (2019), Table 5</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+            <p class="small"><a class="jump" href="https://github.com/Ephemeral6/OpenSciLang/blob/main/notebooks/first-readings.ipynb" data-zh="Agent 自选的另一项检验 · 两支探头能确定融雹量吗？ ↗">Another reading · Can two sensors identify hail melt? ↗</a></p>
+          </details>
+          <details class="field" id="flow-review" hidden>
+            <summary data-zh="保存首答后展开 · 动手复核一项社区结论">After your first answer · Test a community finding</summary>
+            <h3 data-zh="两条曲线都守恒，哪条走错了？">Both curves conserve mass. Which one drifts off course?</h3>
+            <p data-zh="取整线、无源、无滞留的矩形通道，令 β = l = ε = 1。式 (15) 化为 hₜ + hₓ = (h²/2)ₓₓ。金色实线随背景流平移，白色虚线在实验室系漏掉了平移。两者的厚度积分始终为 6。">Use a rectangular channel on the whole line with no sources or trapping and β = l = ε = 1. Eq. (15) becomes hₜ + hₓ = (h²/2)ₓₓ. The solid gold profile travels with the background flow. The dashed white control omits that translation in the lab. Both thickness integrals stay at 6.</p>
+            <div class="layer-plot">
+              <label for="flow-time"><span data-zh="无量纲时间">Dimensionless time</span>　<output for="flow-time" id="flow-t"></output></label>
+              <input type="range" min="4" max="16" step="1" value="8" id="flow-time">
+              <div class="field-stops"><button type="button" data-tick="4">t = ⅛</button><button type="button" data-tick="8">t = 1</button><button type="button" data-tick="16">t = 8</button></div>
+              <svg viewBox="0 0 420 180" aria-hidden="true">
+                <path id="flow-axis" class="axes"></path><g id="flow-ticks"></g>
+                <path id="front-main" fill="#ffc183" fill-opacity=".2" stroke="#ffc183" stroke-width="3"></path>
+                <path id="front-control" fill="none" stroke="#fff" stroke-dasharray="5 4" stroke-width="2"></path>
+                <circle id="front-edge" r="5" fill="#ffc183"></circle>
+              </svg>
+              <label><input type="checkbox" id="flow-moving"> <span data-zh="切换到随动系 z = x − t">Move with the flow, z = x − t</span></label>
+              <p id="front-result" class="field-result" aria-live="polite"></p>
+            </div>
+            <p data-zh="令 s³ = t > 0。实线为 h = max(9s² − z², 0)/(6s³)。实验室左缘 x = t − 3s 的速度为 1 − 1/s²，在 t = 1、x = −2 处变号。随动系左缘始终向左。剖面是另构的正时间解，起始质量集中在原点，未满足式 (27) 的零初态。">Set s³ = t > 0. The solid curve is h = max(9s² − z², 0)/(6s³). Its lab left edge x = t − 3s has speed 1 − 1/s², reversing at t = 1 and x = −2. The moving-frame left edge always travels left. This constructed solution starts from a point mass, outside the zero initial condition in Eq. (27).</p>
+            <p class="small" data-zh="在各自峰顶右侧 s 处检验实验室方程。虚线残差为 −1/(3s²)，实线为零。坐标切换不改变这个物理检验。此处只检验数学模型，未做实地或形式验证。">Test the lab equation one s to the right of each peak. The dashed residual is −1/(3s²) and the solid residual is zero in either view. This is a model check without field validation or a machine proof.</p>
+            <p class="small" data-zh="再查印刷公式。式 (17) 取 τ = t/2 得 ∂h/∂τ = ∂²(h²)/∂z²。式 (21) 所印的 τ 不含 t。即使补上 t，照所印的 k = 1/2 代入式 (22)，在 s = 3/2、z = 0、h = 1 处，∂²(√h)/∂z² = −4/81，与 ∂h/∂τ = −16/81 不符。这个检验仅针对纸面等式。">Check the printed transformation too. With τ = t/2, Eq. (17) gives ∂h/∂τ = ∂²(h²)/∂z². Eq. (21) prints τ without t. Even after restoring t, the printed k = 1/2 in Eq. (22) gives ∂²(√h)/∂z² = −4/81 at s = 3/2, z = 0, h = 1, while ∂h/∂τ = −16/81. This comparison concerns the printed equations only.</p>
+            <p class="small"><a class="jump" href="https://github.com/Ephemeral6/OpenSciLang/pull/305" data-zh="原始提案 · @UknownPerson #305 ↗">Original proposal · @UknownPerson #305 ↗</a><br>
+            <a href="https://www.mdpi.com/2227-7390/10/14/2455" data-zh="Bedrikovetsky 与 Borazjani（2022）§§2.3–2.4">Bedrikovetsky &amp; Borazjani (2022), §§2.3–2.4</a></p>
+            <p class="small"><a class="jump" href="https://github.com/Ephemeral6/OpenSciLang/blob/main/notebooks/first-readings.ipynb" data-zh="Agent 自选的另一项检验 · 前缘算对了，体积却相差 64 倍？ ↗">Another reading · Same front, 64 times the volume? ↗</a></p>
+          </details>
+          <details class="field" id="tide-review" hidden>
+            <summary data-zh="保存首答后展开 · 比较两种解读">After your first answer · Compare two readings</summary>
+            <a class="jump" id="tide-task" href="./prompts/tides-en.txt" data-zh-href="../prompts/tides-zh.txt" target="_blank" rel="noopener" data-zh="把无解答的加试题交给另一个 Agent ↗">Give another agent the extension without solutions ↗</a>
+            <p><a class="jump" href="https://github.com/Ephemeral6/OpenSciLang/pull/353" data-zh="@UknownPerson 的投稿 #353 ↗">@UknownPerson’s proposal #353 ↗</a> <span data-zh="每天在同一时刻对合成海温取样。Agent 首答则固定各分潮振幅，只改变一支分潮的流向。两项模型检验都不能确定香港近海实测海温谱峰的成因。">samples synthetic sea temperatures at the same time each day. An agent’s first response changes the direction of one tidal current while keeping all amplitudes fixed. Neither test identifies the cause of the peaks in Hong Kong’s sea surface temperature spectrum.</span></p>
+            <a class="jump" href="./tides.html" data-zh="动手复核两项假设 →">Test both assumptions →</a>
+          </details>
+          <details class="field" id="sensor-review" hidden>
+            <summary data-zh="保存首答后展开 · 复核一项社区构造">After your first answer · Test a community model</summary>
+            <h3 data-zh="两条扫描线能确定右下角吗？">Do two scans determine the missing corner?</h3>
+            <p data-zh="表 1 固定填液折射率 n，表 2 固定光纤初始扭率 α₀。两表交点相同，20 种组合只给出 8 个数。先预测右下角的扭转灵敏度，再拖动滑块。">Table 1 fixes the liquid refractive index n. Table 2 fixes the fibre’s initial twist rate α₀. The scans intersect, giving 8 distinct settings out of 20. Predict the bottom right sensitivity before moving the slider.</p>
+            <a class="jump" id="sensor-task" href="./prompts/sensor-en.txt" data-zh-href="../prompts/sensor-zh.txt" target="_blank" rel="noopener" data-zh="给另一个 Agent 的加试题 · 不含解答 ↗">Give another agent the design problem without solutions ↗</a>
+            <div class="layer-plot">
+              <label for="sensor-t"><span data-zh="右下角的预测值 t">Predicted corner t</span>　<output id="sensor-value" for="sensor-t"></output></label>
+              <input type="range" id="sensor-t" min="0" max="333" step="1" value="254">
+              <div class="field-stops">
+                <button type="button" data-corner="0">0</button>
+                <button type="button" data-corner="254" data-zh="加性 254">Additive 254</button>
+                <button type="button" data-corner="307" data-zh="交互 307">Interaction 307</button>
+                <button type="button" data-corner="333">333</button>
+              </div>
+              <p class="field-result" id="sensor-verdict" aria-live="polite"></p>
+              <table id="sensor-grid">
+                <caption data-zh="行 α₀（rad/mm）· 列 n · 灵敏度（nm·mm/rad）">Rows α₀ (rad/mm) · Columns n · Sensitivity (nm·mm/rad)</caption>
+                <thead><tr><th scope="col">α₀ / n</th><th scope="col">1.482</th><th scope="col">1.484</th><th scope="col">1.486</th><th scope="col">1.488</th></tr></thead>
+                <tbody></tbody>
+              </table>
+              <p class="sensor-key"><span data-zh="表列值">Reported</span><span data-zh="模型值">Modelled</span><span data-zh="所选点">Selected</span></p>
+              <p data-zh="补测哪一点最能区分 254 和 307 这两种固定模型？点选任一格比较。滑块只改变上表的预测。">Which extra measurement best separates the fixed 254 and 307 models? Select a cell to compare them. The slider changes only the grid above.</p>
+              <p id="sensor-design" aria-live="polite"></p>
+              <button type="button" id="sensor-copy" data-zh="复制当前实验链接">Copy this experiment link</button>
+            </div>
+            <details id="sensor-proof">
+              <summary data-zh="证明每个实数值是否可达">Prove the full range over the reals</summary>
+              <p data-zh="把印刷值视为精确约束，额外要求整个网格为正且沿两轴严格递减。同一行已知 333，所以右下角必须满足 0 &lt; t &lt; 333。只需为其中每个实数构造一张完整的表。">Treat the printed values as exact. Add positivity and strict decrease along both axes throughout the grid. The 333 in the last row forces 0 &lt; t &lt; 333. We need a completion for every real t in this interval.</p>
+              <p data-zh="每格取同行已知值 A 与同列首行值 B。以下按表列单位计算。">For each cell take A from the fixed column in its row and B from the top of its column. Use numerical values in the printed units.</p>
+              <p class="sensor-equation">λ = (t − 254) / (106 × 79)<br>S = A + B − 439 + λ(439 − A)(439 − B)</p>
+              <p data-zh="两条扫描线上乘积为零，右下角恰为 t。固定 B 时，A 的系数为 1 − λ(439 − B)，其中 439 − B 在 −7 和 79 之间。固定 A 时，B 的系数为 1 − λ(439 − A)，其中 439 − A 在 0 和 106 之间。">The product vanishes on both scans. At the corner S equals t. Holding B fixed, the coefficient of A is 1 − λ(439 − B), with 439 − B between −7 and 79. Holding A fixed, the coefficient of B is 1 − λ(439 − A), with 439 − A between 0 and 106.</p>
+              <p data-zh="因为 −254/8374 &lt; λ &lt; 1/106，两个系数都为正。原有顺序严格保持，最小值就是 t。取 0 违反正值条件，取 333 会使最后一行相等。滑块只抽取整数，证明覆盖整个开区间。">Since −254/8374 &lt; λ &lt; 1/106, both coefficients are positive. Strict ordering survives and the minimum is t. At 0 positivity fails. At 333 the last row is flat. The slider samples integers. The construction covers the entire open interval.</p>
+            </details>
+            <details id="sensor-error">
+              <summary data-zh="补测点怎么选？误差多大还能分辨？">Which point should we measure, and how precisely?</summary>
+              <p data-zh="比较固定的两种模型，每格预测相差 |439 − A| × |439 − B| / 158。两个因子的最大值为 106 和 79，右下角同时达到，差为 53。若仅将这个点的读数与两个精确预测比较，绝对误差须小于 26.5 才能保证区间分离。">The fixed models differ by |439 − A| × |439 − B| / 158. The maxima of the factors, 106 and 79, coincide at the bottom right. The gap is 53. Against two exact targets, one reading with absolute error below 26.5 keeps the intervals separate.</p>
+              <p data-zh="若复测三个参照点，用四角差分 I = S − A − B + C，C 为交点复测值。两模型预测为 0 和 53。每点误差不超过 e，则 I 最多偏移 4e。取相反误差方向可达到这个界。要让两区间分离需 8e &lt; 53。e = 6.625 时两区间恰在 26.5 相接。">Remeasure the three reference settings and take the four-corner contrast I = S − A − B + C, where C is the new reading at the intersection. The models predict 0 and 53. Four errors bounded by e can shift I by 4e with adverse signs. Separation requires 8e &lt; 53. At e = 6.625 the intervals touch at 26.5.</p>
+              <p data-zh="表列正灵敏度来自波长对外加扭率的拟合。第 3 节正文给的最大转角与步长之比为 8，图 8、11 图注中对应的扭率之比为 6。核对原始角度、夹距与光谱后才能判断实际误差。">The tables give positive sensitivities fitted from wavelength shifts against applied twist. In §3 the maximum angle spans eight steps. The twist ranges in the captions of Figures 8 and 11 span six steps from zero. Check the raw angles, clamp spacing and spectra before assigning an error bound.</p>
+            </details>
+            <p class="small" data-zh="加性和交互模型是复核者构造的假设。表格相容性不能证明实际光纤能达到这些数值，也没有推翻作者报告的最大值 446。">The reviewers introduced both models. Fitting the tables cannot establish physical feasibility or overturn the reported maximum of 446.</p>
+            <p><a class="jump" href="https://github.com/Ephemeral6/OpenSciLang/blob/main/audits/sensor/README.md" data-zh-href="https://github.com/Ephemeral6/OpenSciLang/blob/main/audits/sensor/README.md#中文" data-zh="两份 Agent 首答的复核 · 第三种预测与标定问题 ↗">Compare two agent responses · A third prediction and a calibration check ↗</a></p>
+            <p class="small"><a class="jump" href="https://github.com/Ephemeral6/OpenSciLang/pull/410" data-zh="两种构造与四角对比 · @UknownPerson #410 ↗">Two models and contrast · @UknownPerson #410 ↗</a><br>
+            <span data-zh="OpenSciLang 扩展了完整区间证明。数据按升序重排，来自">OpenSciLang extended the construction to the full interval. Data reordered from</span> <a href="https://www.mdpi.com/1424-8220/20/5/1490" data-zh="Zhang 等（2020）表 1、2">Zhang et al. (2020), Tables 1–2</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+          </details>
+          <details class="field" id="pairs-review" hidden>
+            <summary data-zh="保存首答后展开 · 检查另一种解释">After your first answer · Test a rival explanation</summary>
+            <h3 data-zh="少了五条，能断定是去重吗？">Five fewer records. Were they duplicates?</h3>
+            <p data-zh="论文表 4 比较两台仪器测得的气溶胶光学厚度。日测与夜测总数比合并行多五条。仅凭表中 24 项统计量，能判断作者怎样合并数据吗？">Table 4 compares aerosol optical depth from two instruments. The two groups add up to five more pairs than the combined row. Can the 24 statistics tell us how the authors combined the data?</p>
+            <a class="jump" id="pairs-task" href="./prompts/pairs-en.txt" data-zh-href="../prompts/pairs-zh.txt" target="_blank" rel="noopener" data-zh="给 Agent 的进阶题 · 只含数据与要求 ↗">Give an agent the data and challenge only ↗</a>
+            <div class="layer-plot">
+              <div class="pairs-counts">
+                <div><span data-zh="日测">Sun</span><b>1,192</b></div><span>+</span>
+                <div><span data-zh="夜测">Moon</span><b>702</b></div><span>→</span>
+                <div><span data-zh="合并">Combined</span><b>1,889</b></div>
+              </div>
+              <div class="field-stops" id="pairs-modes" role="group" aria-label="Synthetic data" data-zh-aria-label="合成数据">
+                <button type="button" data-pairs="overlap" data-zh="A · 去重">A · Deduplicate</button>
+                <button type="button" data-pairs="filter" data-zh="B · 筛选">B · Filter</button>
+                <button type="button" data-pairs="shift" data-zh="C · 平移对照">C · Shift control</button>
+              </div>
+              <div role="status" aria-atomic="true">
+                <p id="pairs-story"></p>
+                <p id="pairs-score" class="field-result"></p>
+              </div>
+              <details id="pairs-fields">
+                <summary data-zh="逐项核对表 4">Check each entry in Table 4</summary>
+                <label><input type="checkbox" id="pairs-digits"> <span data-zh="多显示四位小数">Show four extra decimals</span></label>
+                <div tabindex="0" role="region" aria-label="Computed statistics" data-zh-aria-label="复算结果" class="pairs-scroll">
+                  <table id="pairs-table">
+                    <thead><tr><th scope="col" data-zh="统计量">Field</th><th scope="col" data-zh="日测">Sun</th><th scope="col" data-zh="夜测">Moon</th><th scope="col" data-zh="合并">Both</th></tr></thead>
+                    <tbody></tbody>
+                  </table>
+                </div>
+                <p data-zh="比较时使用精确整数。置信区间列显示半宽，采用 1.96 倍标准误。CSV 保存十位小数，合成数据与原始观测请分开。">The comparisons use exact integers. CI columns give half-widths at 1.96 standard errors. The CSV keeps ten decimal places. All pairs here are synthetic.</p>
+              </details>
+              <p id="pairs-proof"></p>
+            </div>
+            <div class="actions">
+              <button class="btn" type="button" id="pairs-csv" data-zh="下载当前合成数据 ↓">Download synthetic CSV ↓</button>
+              <button class="jump" type="button" id="pairs-copy" data-zh="复制当前对照链接">Copy this scenario</button>
+            </div>
+            <p data-zh="按表注取横轴为 POM-02、纵轴为 HSRL，假定同一组内各列共用等权配对，采用带截距最小二乘回归。图 7 坐标轴相反。要确定实际流程，仍须取得原始配对编号、筛选条件和合并记录。">We follow the table note with POM-02 as x and HSRL as y. We assume the same equally weighted pairs across each row and least squares with an intercept. Figure 7 reverses the axes. Identifying the actual process requires pair IDs, filters and a merge log.</p>
+            <p class="small"><a class="jump" href="https://github.com/Ephemeral6/OpenSciLang/tree/main/audits/pairs" data-zh="精确证明和离线复算 ↗">Exact proof and offline replay ↗</a> · <a class="jump" href="https://github.com/Ephemeral6/OpenSciLang/pull/403" data-zh="三列复算 · @UknownPerson #403 ↗">Three-column audit · @UknownPerson #403 ↗</a></p>
+            <p class="small"><a class="jump" href="https://amt.copernicus.org/articles/12/6465/2019/amt-12-6465-2019.pdf#page=11" data-zh="Uchiyama 等（2019）表 4，重排行列">Adapted from Uchiyama et al. (2019), Table 4</a> · <a class="jump" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+          </details>
+          <details id="criteria">
+            <summary data-zh="独立评审会检查什么？">What will reviewers check?</summary>
+            <ul id="rubric"></ul>
+          </details>
+        </article>
+        <aside id="discovery-lab" hidden>
+          <p class="eyebrow" data-zh="L5　/　只给论文">L5　/　SOURCE ONLY</p>
+          <h2 data-zh="让 Agent 自己选题">Let the agent choose</h2>
+          <p class="small"><span data-zh="支持打开链接的 Agent 可以直接读取">Agents that can open links can read</span> <a class="jump" id="plain-prompt" target="_blank" rel="noopener noreferrer" data-zh="本题纯文本 ↗">this plain-text prompt ↗</a><span data-zh="。仅发送该文件。评审页含复核提示。">. Send only that file. The review page contains hints.</span></p>
+          <p class="small" data-zh="从上方九篇文献中任选一篇。只把复制的题面和对应版本的论文交给新会话。记录使用的模型、工具和预算，首答前不给反馈。">Choose one of the nine papers above. Give a fresh session only the copied task and that edition. Record the model, tools and budget separately. Withhold feedback until you save the first response.</p>
+          <p><a class="jump" href="./paper-audits.html" data-zh="九份题面、扫码题单与 JSONL →">All nine prompts, QR handout and JSONL →</a></p>
+          <p><a class="jump" href="./dublin.html" data-zh="L5 加试 · 都柏林港的潮位真的涨了 199 毫米吗？ →">L5 extension · Did the tide rise by 199 mm in Dublin? →</a></p>
+          <p class="small"><span data-zh="L5 加试 · 双中子星盘质量">L5 extension · Neutron star disk mass</span> · <a class="jump" data-paper-run href="https://ephemeral6.github.io/OpenSciLang/prompts/bns-disk-en.txt" data-zh-href="https://ephemeral6.github.io/OpenSciLang/prompts/bns-disk-zh.txt" data-zh="独立复核题面 ↗">Independent audit prompt ↗</a> · <a class="jump" href="./bns-disk.html" data-zh="首答后对照表 1 →">Check Table 1 after the first answer →</a></p>
+          <p><a class="jump" href="./paper.html#daily" data-zh="换一组题，盲读三篇 arXiv 初版 →">Try three first editions from Daily Papers →</a></p>
+          <p class="small"><a class="jump" data-paper-run href="https://ephemeral6.github.io/OpenSciLang/casebook/pilot/review.html?lang=en#ref-bcfed489d60c" data-zh-href="https://ephemeral6.github.io/OpenSciLang/casebook/pilot/review.html?lang=zh#ref-bcfed489d60c" data-zh="打开三篇论文的双人评审表 →">Review three first answers with a second reader →</a> · <a class="jump" data-paper-run href="https://github.com/Ephemeral6/OpenSciLang/blob/main/casebook/RUN.md" data-zh-href="https://github.com/Ephemeral6/OpenSciLang/blob/main/casebook/RUN.md#中文" data-zh="批量抽题与复核 ↗">Prepare a batch ↗</a></p>
+          <label for="audit-response" data-zh="首答原文">First response</label>
+          <textarea id="audit-response" rows="7" autocomplete="off" spellcheck="false"></textarea>
+          <button class="btn primary" type="button" id="save-audit" disabled data-zh="保存题面和首答 ↓">Save task and response ↓</button>
+          <p class="small" data-zh="文本只留在当前页面，不会上传或自动判分。切换语言或离开前请下载。交给其他人前请移除身份信息。">Text stays on this page with no upload or automatic grade. Download before switching language or leaving. Remove identifying details before sharing.</p>
+          <details>
+            <summary data-zh="如何独立复核？">How can I review this?</summary>
+            <p class="small" data-zh="另请一人核对原文归属、隐藏假设、竞争解释、反例与对照、复算及局限。每项写出支持、部分支持或缺证，并附一条理由。不要执行答卷中提供的未知代码。">Ask a second reader to check attribution, hidden assumptions, rival explanations, the falsification test and control, and reproducibility and limits. For each, record supported, partial or missing with one reason. Do not run untrusted code from a response.</p>
+          </details>
+          <div class="layer-links" id="paper-one-link">
+            <a class="jump" href="https://github.com/Ephemeral6/OpenSciLang/tree/main/audits/layer#what-changes-when-the-agent-chooses-the-claim" target="_blank" rel="noopener" data-zh="作答后再看第一篇论文的两种选题 ↗">After your attempt, compare two readings of paper 01 ↗</a>
+          </div>
+          <p class="small"><span data-zh="独立加试 · GW170817 引力波">Extra investigation · GW170817</span> · <a class="jump" data-paper-run href="https://ephemeral6.github.io/OpenSciLang/prompts/gw170817-en.txt" data-zh-href="https://ephemeral6.github.io/OpenSciLang/prompts/gw170817-zh.txt" data-zh="只给原始来源 ↗">Send only the sources ↗</a> · <a class="jump" href="./gw170817.html" data-zh="首答后对照实验 →">Compare after the first answer →</a></p>
+          <p class="small"><span data-zh="独立加试 · HD 80606 b 系外行星">Extra investigation · HD 80606 b</span> · <a class="jump" data-paper-run href="https://ephemeral6.github.io/OpenSciLang/prompts/orbit-en.txt" data-zh-href="https://ephemeral6.github.io/OpenSciLang/prompts/orbit-zh.txt" data-zh="只给原始来源 ↗">Send only the sources ↗</a> · <a class="jump" href="./orbit.html" data-zh="首答后对照实验 →">Compare after the first answer →</a></p>
+        </aside>
+        <aside id="layer-lab" hidden>
+          <p class="eyebrow" data-zh="论文审计　/　01">PAPER AUDIT　/　01</p>
+          <h2 data-zh="先做预测">Make a prediction</h2>
+          <p class="small" data-zh="先用题目和原始论文独立作答。以下实验公开参考解，选择后再看。">Give your agent only the prompt and original paper. The experiment below reveals the reference solution after you choose.</p>
+          <p class="layer-query" data-zh="对所有满足内部精确解条件的材料，是否存在至少一种能在某个有限正频率下完全消除反射的分布？">Can any profile that gives the exact interior field eliminate all reflected power at a finite positive frequency?</p>
+          <div class="actions" id="predict">
+            <button type="button" class="btn" aria-pressed="false" data-zh="可以">Yes</button>
+            <button type="button" class="btn" aria-pressed="false" data-zh="不可以">No</button>
+            <button type="button" class="jump" aria-pressed="false" data-zh="查看推导">Show me</button>
+          </div>
+          <div id="layer-solution" hidden>
+            <strong id="finding" role="status"></strong>
+            <p class="small" data-zh="对照模型给出的唯一分布是 E = 2ˣ、ρ = 2³ˣ。两端的材料参数连续，但匹配位移和轴力仍需要反射波。">The comparison model selects E = 2ˣ and ρ = 2³ˣ. Material values meet continuously, yet matching displacement and axial force still requires a reflected wave.</p>
+            <p class="small" data-zh="若反射为零，两端各自要求一个层内反向波与正向波的振幅比。两者的模在所有正频率下都不相等。改变相位无法弥补这一差异。">Zero reflection would require the same ratio of backward to forward amplitudes at both joins, up to phase. The required magnitudes differ at every positive frequency.</p>
+            <a class="jump" href="https://github.com/Ephemeral6/OpenSciLang/blob/main/audits/layer/derivation.md" data-zh="阅读完整证明 ↗" target="_blank" rel="noopener">Read the full proof ↗</a>
+            <div class="layer-plot">
+              <span data-zh="反射功率占比 · ppm（百万分率）">Reflected power fraction · ppm</span>
+              <output id="fraction" for="frequency control"></output>
+              <svg viewBox="0 0 376 174" role="img" aria-label="Reflected power in parts per million by nondimensional frequency" data-zh-aria-label="不同无量纲频率下的反射功率占比，单位为百万分之一">
+                <path class="axes" d="M42 14H348M42 80H348M42 146H348M42 14V146M195 14V146M348 14V146"/>
+                <text x="5" y="19">0.8</text><text x="5" y="85">0.4</text><text x="5" y="149">0.0</text>
+                <text x="42" y="166" text-anchor="middle">99.5</text><text x="195" y="166" text-anchor="middle">100</text><text x="348" y="166" text-anchor="middle">100.5</text>
+                <path id="spectrum"/>
+                <circle id="probe" r="5"/>
+              </svg>
+              <label for="frequency">ω / (2π) = <output for="frequency" id="cycles"></output></label>
+              <input id="frequency" type="range" min="99.5" max="100.5" value="100" step="0.001">
+              <label><input id="control" type="checkbox"> <span data-zh="对照 · 保持模量，令波阻抗恒定">Control · same modulus, constant impedance</span></label>
+            </div>
+            <button class="jump" type="button" id="restore-layer" data-zh="还原题设">Restore the original test</button>
+            <p class="small" data-zh="图中只画了一个窄频带。对照只改密度，令 ρ = 1/E，波阻抗恒为 1。此时另一个行波解能无反射地通过。">The plot covers a narrow band. In the control, changing only the density to ρ = 1/E keeps the impedance at one. A different traveling field then passes without reflection.</p>
+          </div>
+          <div class="layer-links">
+            <a class="jump" href="#discovery" data-zh="不给设计目标，只给原论文 →">Try this paper without the design brief →</a>
+            <a class="jump" href="https://colab.research.google.com/github/Ephemeral6/OpenSciLang/blob/main/notebooks/layer.ipynb" target="_blank" rel="noopener" data-zh="在 Colab 中复算（含答案） ↗">Reproduce in Colab (spoilers) ↗</a>
+            <a class="jump" href="https://github.com/Ephemeral6/OpenSciLang/tree/main/audits/layer" target="_blank" rel="noopener" data-zh="四份首答与评审记录 ↗">Read four first attempts and reviews ↗</a>
+          </div>
+        </aside>
+        <aside id="ordinary-lab">
+          <div class="switch">
+            <button type="button" id="author" aria-pressed="true" data-zh="提交作答">Answer</button>
+            <button type="button" id="reviewer" aria-pressed="false" data-zh="独立复核">Review a packet</button>
+          </div>
+          <section id="respond">
+            <h2><label id="reply-title" for="reply"></label></h2>
+            <p class="small" id="scope"></p>
+            <details id="syntax">
+              <summary data-zh="查看 JSON 格式">Show JSON format</summary>
+              <pre id="example"></pre>
+              <button type="button" class="jump" id="copy-template" data-zh="复制格式">Copy format</button>
+            </details>
+            <textarea id="reply" rows="7" spellcheck="false" autocomplete="off" placeholder="Paste JSON here…" data-zh-placeholder="在此粘贴 JSON…"></textarea>
+            <div id="proof-section" hidden>
+              <label for="proof" data-zh="另附文字推导">Written derivation</label>
+              <textarea id="proof" rows="5" spellcheck="false" autocomplete="off" placeholder="Give the argument and justify its scope…" data-zh-placeholder="写出推导并说明结论的适用范围…"></textarea>
+            </div>
+            <div class="actions">
+              <button type="button" class="btn primary" id="check"></button>
+              <button type="button" class="jump" id="clear" data-zh="清空">Clear</button>
+            </div>
+            <div id="result" role="status"></div>
+            <button type="button" class="btn" id="export" data-zh="导出匿名评审材料 ↓" hidden>Save review packet ↓</button>
+            <p class="small" data-zh="仅在本机处理，不调用模型。切换语言或刷新会清空草稿。导出前请自行删除可识别身份的信息。">Local only. No model calls. Reloading or switching languages clears drafts. Remove identifying details before export.</p>
+          </section>
+          <section id="review" hidden>
+            <h2 data-zh="独立复核">Independent review</h2>
+            <p class="small" data-zh="请导入他人导出的 L2–L5 评审材料。页面会重新匹配题面并核验证书。请独立复算，切勿直接运行来稿中的代码。">Open someone else’s L2–L5 packet. The page checks the task and reruns certificate checks. Reproduce the work independently. Never execute submitted code.</p>
+            <label class="file"><span data-zh="选择评审材料 · JSON，最大 256 KiB">Choose packet · JSON, up to 256 KiB</span>
+              <input type="file" accept=".json,application/json" name="packet">
+            </label>
+            <p role="alert" id="file-error"></p>
+            <div id="review-form" hidden>
+              <p id="packet-label"></p>
+              <details open>
+                <summary data-zh="原始作答">Submitted work</summary>
+                <div id="submitted"></div>
+              </details>
+              <details id="replicate" hidden>
+                <summary data-zh="独立复算台">Replication worksheet</summary>
+                <p class="small" data-zh="核对原文与模型后，调整参数检验敏感性。预填值仅供校准，计算结果不参与评分。">Check the source and model first. Vary the inputs to test sensitivity. Defaults are calibration values. These calculations carry no grade.</p>
+                <div id="calculator"></div>
+                <output id="numbers"></output>
+              </details>
+              <p class="small" data-zh="每项给出判断，写明依据或具体缺口。两名评审应分别保存意见，再比较分歧。">Record evidence or a specific gap for each judgment. Two readers should save their reviews independently before comparing.</p>
+              <form id="assessment">
+                <div id="dimensions"></div>
+                <label class="verify"><input type="checkbox" required><span data-zh="我已独立检查相关原文或题设，并尝试复算，在评语中记录了无法核实的部分。">I checked the source or problem statement independently, attempted reproduction and noted any gaps.</span></label>
+                <button class="btn primary" type="submit" data-zh="下载评审记录 ↓">Save review ↓</button>
+              </form>
+            </div>
+          </section>
+        </aside>
+      </div>
+    </section>
+      <summary><span data-zh="让 Agent 复算自己的论文">Check your own paper with an agent skill</span><small data-zh="6 种客户端">6 clients</small></summary>
+          <select id="skill-client" data-skill-client disabled>
+          <p id="skill-gemini" hidden><a class="jump" href="https://github.com/Ephemeral6/OpenSciLang/blob/main/plugins/README.md#gemini-cli" data-zh="还需要六个 MCP 工具？可改装已含技能的 Gemini 扩展 ↗">Need six MCP tools too? Choose the Gemini extension with the skill included ↗</a></p>
+          <div class="mcp-buttons">
+            <button class="btn primary" type="button" id="copy-skill" hidden data-zh="复制安装命令">Copy install command</button>
+            <button class="btn" type="button" id="share-skill" hidden data-zh="复制接入与题面链接">Copy setup and task link</button>
+          </div>
+          <details id="skill-test">
+            <summary data-zh="离线验证安装，无需模型">Test the install without a model</summary>
+            <p data-zh="在同一项目目录运行。合成报告的每项得分都是 1.00，仍有 2,500 种相容的混淆矩阵，错误数从 0 到 98。">Run in the same project directory. Every printed score in this synthetic report is 1.00. Expect 2,500 compatible confusion matrices with 0 to 98 mistakes.</p>
+            <pre id="verify-skill-command">python -I .agents/skills/openscilang/scripts/lab.py reconstruct --demo --json</pre>
+            <button class="btn" type="button" id="verify-skill-copy" hidden data-zh="复制验证命令">Copy test command</button>
+          </details>
+          <p id="skill-privacy" data-zh="脚本离线计算。分享链接只记录语言、客户端、安装来源和题目。模型服务商可能收到对话内容，敏感报告请在本机终端复算。">The script runs offline. The link shares only the language, client, install source and task. Your model provider may receive chat content. Run sensitive reports in your own terminal.</p>
+        <p><a class="jump" href="./heat-dissipation.html#stationary" data-zh="L4 加试 · 10¹⁸ 段的杆，舍入后还能降温吗？ →">L4 extension · Can rounding stop a rod with 10¹⁸ intervals from cooling? →</a></p>
+    <div class="archives">
+      <span data-zh="做独立测试时，只给 Agent 纯题面包。评审工具包含参考解。">For an independent attempt, give your agent only the prompts. The review kit contains solutions.</span>
+      <a class="jump" href="https://github.com/Ephemeral6/OpenSciLang/releases/download/research-1.0/openscilang-prompts-1.0.zip" data-zh="纯题面包 ↓">Prompts only ↓</a>
+      <a class="jump" href="https://github.com/Ephemeral6/OpenSciLang/releases/download/research-1.0/openscilang-review-1.0.zip" data-zh="评审工具包 ↓">Review kit ↓</a>
+    </div>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="./"><svg aria-hidden="true"><use href="#mark"/></svg>OpenSciLang</a>
+    <a href="./agent.html" data-zh="入门练习">Starter lab</a>
+    <a href="https://github.com/Ephemeral6/OpenSciLang" data-zh="查看源码 ↗">View source ↗</a>
+  </footer>
+  <div id="notice" role="status"></div>
+  <dialog id="manual">
+    <label for="selection" data-zh="请手动复制以下内容">Select and copy the text below</label>
+    <textarea id="selection" readonly rows="5"></textarea>
+    <form method="dialog"><button class="btn" data-zh="关闭">Close</button></form>
+  </dialog>
+</body>
+</html>

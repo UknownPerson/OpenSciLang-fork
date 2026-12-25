@@ -3,6 +3,20 @@
 
 [English](feynman724.md)
 
+## 原项目贡献
+
+原仓库共 33 次署名提交，新增 2,199 行，删除 1 行。含联合署名，不计合并提交。
+
+工程归档中有 8 个文件包含该账号的工作，保留文本 1,441 行。行数按最后一次修改归属，不能衡量研究贡献大小。
+
+[历史明细](../problems/engineering/files/engineering/history.tsv) · [归档与还原](../archive/README.zh.md)
+
+## 工程档案
+
+- [Feynman724 的表格复算、知识图谱与测试](../archive/pages/archive-feynman724-1.zh.md)
+
+## 署名记录
+
 - [冰川表 4 中面积和密度的复算](../problems/pool/pages/legacy-16e5fa11fd36.zh.md)（未经他人验证）
 - [表 2 的植被指数列是否互换](../problems/pool/pages/legacy-0e6fbf93707a.zh.md)（未经他人验证）
 - [湍流模型高斯指数和能量关系的核对](../problems/pool/pages/legacy-87be831c8b3a.zh.md)（未经他人验证）

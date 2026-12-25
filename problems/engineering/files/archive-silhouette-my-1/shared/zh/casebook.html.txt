@@ -1,0 +1,3 @@
+    <section class="shelf archive-intro" aria-labelledby="heading">
+    <section id="collection" class="archive-library" hidden aria-label="检索投稿">
+      <form id="query" class="archive-search" role="search">

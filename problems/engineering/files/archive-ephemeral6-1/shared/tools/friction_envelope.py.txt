@@ -1,0 +1,4 @@
+        # Use time remaining even in the pure Coulomb limit. Near the
+        # returned zero, b*t can round to x0 one float too early.
+    if a==0:
+        return max(0.,x0-b*t)

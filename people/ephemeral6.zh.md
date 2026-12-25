@@ -3,4 +3,44 @@
 
 [English](ephemeral6.md)
 
+- [拟议裂纹能量模型中，几何相似且材料阈值固定时，名义破坏应力随尺度 λ 按 λ^(−1/2) 变化](../problems/pool/pages/legacy-fd01db3d8533.zh.md)（未经他人验证）
+- [式（10）严格取 i = j 且 ω₀ &gt; 0 时，电子项分子为零](../problems/pool/pages/legacy-f9c8b4e1cffe.zh.md)（未经他人验证）
+- [无源、零初值的分数阶热方程例子在 t = 0.6 时，有限区间内热量约为 0.201389](../problems/pool/pages/legacy-fa2c55c522bc.zh.md)（未经他人验证）
+- [沿同一非平凡驱动轨道，将周期 24.00861 除以 2.77 得约 8.66737](../problems/pool/pages/legacy-214a55b2adf8.zh.md)（未经他人验证）
+- [将植被阻力密度与相平均功率分开核算后可见，仅有波高衰减数据，无法区分黏性损失、边界做功与数值耗散](../problems/pool/pages/legacy-17327be20b3d.zh.md)（未经他人验证）
+- [在重建的判定器中，交替使用频率 100 和 137 后，四条单频下入选的关系被拒绝](../problems/pool/pages/legacy-55ee959f5d24.zh.md)（未经他人验证）
+- [一个热源的位置从 0.8 移至 0.74 后，S1 变号](../problems/pool/pages/legacy-02908cb50b6c.zh.md)（未经他人验证）
+- [全直线上的一维离散时间热方程经精确核算，热核积分为 1，体热源逐步累加](../problems/pool/pages/legacy-c2f48679db86.zh.md)（未经他人验证）
+- [共形 BDNK 流体模型的两个大波数判据在 20 万组有理数精确测试中一致](../problems/pool/pages/legacy-45e4f5a85c8e.zh.md)（未经他人验证）
+- [周期剪切流算例取 n = 4 时，印刷的隐式欧拉能量式首步残差为 −40/1681](../problems/pool/pages/legacy-e60bd2b40b7a.zh.md)（未经他人验证）
+- [周期网格上使用同源电流时，精确运算保持跨半步的高斯残差](../problems/pool/pages/legacy-5a0c37c5e919.zh.md)（未经他人验证）
+- [式（2）中固定实数 λ，同时反演时空且不取共轭，双端衰减要求 η 为奇函数](../problems/pool/pages/legacy-935976677abe.zh.md)（未经他人验证）
+- [调制参数为 20 的算例中，到时刻 2000 相位误差累积至约 33.53 弧度](../problems/pool/pages/legacy-3d926482574d.zh.md)（未经他人验证）
+- [200 个振子的算例复得理论集体角频率 17/16](../problems/pool/pages/legacy-b8ab4a9460c8.zh.md)（未经他人验证）
+- [四页断裂力学社论只在行文中两次出现应力记号，无法据此重建计算](../problems/pool/pages/legacy-266c57125e2d.zh.md)（未经他人验证）
+- [300 K 下的 I 型钝裂尖，固定泊松比并用不同模量重标定同一位移场，临界应力强度因子之比随之改变](../problems/pool/pages/legacy-6136c6293146.zh.md)（未经他人验证）
+- [若氧分子吸附总结合能相同，单空位与完整石墨烯体系分别按 33 和 34 个原子归一化，前者的每原子结合能就会高约 3%](../problems/pool/pages/legacy-37fdecdbe3c1.zh.md)（未经他人验证）
+- [两篇石墨烯综述缺乏可对齐的层数与归一化信息](../problems/pool/pages/legacy-b42e1175eb23.zh.md)（未经他人验证）
+- [这篇钙钛矿特刊编者按只有两页，缺少建立效率模型所需的定量测量](../problems/pool/pages/legacy-23af8240fa45.zh.md)（未经他人验证）
+- [光伏对照论文四组效率中两组与假定辐照度下的复算相符](../problems/pool/pages/legacy-61ac00803816.zh.md)（未经他人验证）
+- [相反极化区域的应变相差 0.12 个百分点](../problems/pool/pages/legacy-2d8bccab471a.zh.md)（未经他人验证）
+- [将图 1 两个边缘场强从伏每厘米换算为伏每米，所得值约为正文的十分之一](../problems/pool/pages/legacy-15d8acbd7378.zh.md)（未经他人验证）
+- [在 290 K、100 cm⁻¹ 下，把拉曼位移换算为角频率时漏乘 2π，热占据数会从 1.557 变为 12.17](../problems/pool/pages/legacy-ec71e390ed7b.zh.md)（未经他人验证）
+- [在经典极限下，误用普通频率代替角频率会使声子数估计值缩小到原来的 1/(2π)](../problems/pool/pages/legacy-7252d5ca454e.zh.md)（未经他人验证）
+- [观测者系的时延和放大率绝对值之比只能确定透镜质量与（1＋红移）的乘积](../problems/pool/pages/legacy-23dd8e0ca17d.zh.md)（未经他人验证）
+- [式（9）与图 2 都给出 −1 边带的相互作用长度较短，+1 边带约为其三倍](../problems/pool/pages/legacy-310b135b43fd.zh.md)（未经他人验证）
+- [在没有演化的合成星系样本中，只改旋转分组阈值，轴比中位数之差就从 11/25 增至 12/25](../problems/pool/pages/legacy-87ea9cb034be.zh.md)（未经他人验证）
+- [固定光度函数并统一星等阈值后，仅由观测体积差异，红移 1 至 2 区间的每平方度星系数可达 0 至 1 区间的约 2.81 倍](../problems/pool/pages/legacy-4306d4331ac1.zh.md)（未经他人验证）
+- [取 b₀ = 4m、a_T = ma_K 时，Teo 与 Kerr 的弱偏折截断式重合](../problems/pool/pages/legacy-41667c019caa.zh.md)（未经他人验证）
+- [点质量透镜的源偏移 y = 3/2 时，综述的几何光学放大率常数项为 17/30，对读公式给出 17/15，两者相差两倍](../problems/pool/pages/legacy-441bb5e458f7.zh.md)（未经他人验证）
+- [冰厚从 500 米增至 2800 米时，经验有效压力与覆冰压力之比从 1/4 降至 1/25](../problems/pool/pages/legacy-e5676b67a67b.zh.md)（未经他人验证）
+- [Bivachny 冰川跃动期间，下游 13 千米的体积增加 0.72 立方千米](../problems/pool/pages/legacy-c01f6ea0ecb8.zh.md)（未经他人验证）
+- [对整段输入做正斜率仿射变换，重新计算极值且不裁剪，土壤水分指数保持不变](../problems/pool/pages/legacy-1fc986f87dd5.zh.md)（未经他人验证）
+- [将平均标定系数乘以平均静态参考计数，得到移动仪器参考计数率约每分钟 450 次](../problems/pool/pages/legacy-dfc65d888467.zh.md)（未经他人验证）
 - [凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97](../problems/paper-check/pages/transit-figure-9.zh.md)（未经他人验证）
+- [两组温度同幅平移时卫星偏差不变](../problems/pool/pages/legacy-f08598874b88.zh.md)（未经他人验证）
+- [综述用前一夜的基础温度定义白天海温异常](../problems/pool/pages/legacy-f7559f30ae6a.zh.md)（未经他人验证）
+- [双周期流动模型中，式（6）和（25）推得的耗散项与印刷式（47）相差两倍，m = 1 时符号也相反，原因待核](../problems/pool/pages/legacy-72a84cdb18cd.zh.md)（未经他人验证）
+- [这篇四页流体力学社论没有图表或边界平衡式](../problems/pool/pages/legacy-f45b4b35517f.zh.md)（未经他人验证）
+- [表中四个磁各向异性能量值均与分项之和吻合](../problems/pool/pages/legacy-22b65df61e03.zh.md)（未经他人验证）
+- [磁化率张量按迹为 3 归一化时，k′ 乘以平均磁化率绝对值的倒数](../problems/pool/pages/legacy-9a403026a657.zh.md)（未经他人验证）

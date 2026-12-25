@@ -19,42 +19,63 @@ This record is written in Chinese. Original title: 经典著作、模型与科�
 
 | Paper | Record | Type | Status | Original author |
 |---|---|---|---|---|
+| [A collagen derivative as a candidate substrate for E. coli Ebg](https://conjectures.claude.com/genome-gazing/32) | [候选底物假说的出处与解释范围](legacy-dc594828bef7.md) | proposal | not verified by others | GavinNull |
 | [A. Einstein · On the Electrodynamics of Moving Bodies](https://en.wikisource.org/wiki/On_the_Electrodynamics_of_Moving_Bodies) | [相对论速度合成的 Rattle 表述](legacy-501600add533.md) | proposal | not verified by others | Monkeypox966 |
+| [Animal inteins and mobile polymerase genes](https://conjectures.claude.com/genome-gazing/34) | [动物内含肽起源假说的证据核查](legacy-357922b9f835.md) | proposal | not verified by others | GavinNull |
+| [Bacterial enzyme relatives in reef-building corals](https://conjectures.claude.com/genome-gazing/33) | [珊瑚中酶同源关系的出处核查](legacy-4da07f5d7443.md) | proposal | not verified by others | GavinNull |
 | [C.-A. Coulomb · Premier Mémoire sur l'Électricité et le Magnétisme](https://archive.org/details/mmoiressurllectr00coul) | [库仑扭秤反平方关系的 Rattle 表述](legacy-6bdb1ee8edbb.md) | proposal | not verified by others | Monkeypox966 |
+|  | [由原版扫描件检查库仑定律与模型假设](legacy-9f8a40efb840.md) | counterexample | not verified by others | GavinNull |
 |  | [多种条件下库仑定律的适用边界](legacy-9e8d3602bf9c.md) | counterexample | not verified by others | Feynman724 |
 | [Can a CO–CH₂ pathway through ketene explain acetate selectivity?](https://arxiv.org/abs/2607.08003) | [核对反应路径与实验覆盖范围](legacy-f94a0f9eb8ed.md) | counterexample | not verified by others | Monkeypox966 |
 |  | [二氧化碳还原路径模型的假设与比较](legacy-308469b14ccf.md) | counterexample | not verified by others | Agonionce |
 | [Can coordination and electron withdrawal jointly explain high yield?](https://pmc.ncbi.nlm.nih.gov/articles/PMC12291106/) | [核对催化数据的编码与模型解释](legacy-0a4699aa4cab.md) | counterexample | not verified by others | Monkeypox966 |
 | [Carbonyl groups and a lower HOMO–LUMO gap](https://arxiv.org/pdf/2601.17084v1#page=8) | [核对 ChemNav 的六条设计规则](legacy-97973bd791cd.md) | replication | not verified by others | Agonionce |
+| [Could GPR139-like proteins account for most shark smell receptors?](https://conjectures.claude.com/genome-gazing/22) | [鲨鱼嗅觉受体假说的文献出处](legacy-c1f7bc387921.md) | proposal | not verified by others | GavinNull |
 | [Could sleep currents shift the phase of human MRI signals?](https://conjectures.claude.com/genome-gazing/233) | [睡眠电流与磁共振相位假说中的混杂因素](legacy-ed4f799e1370.md) | proposal | not verified by others | Monkeypox966 |
+| [Cross-chromosome RNA joins in spiders and horseshoe crabs](https://conjectures.claude.com/genome-gazing/297) | [节肢动物跨染色体转录假说的来源](legacy-57a9773d2e05.md) | proposal | not verified by others | GavinNull |
 | [Dark energy density · A / (Da − ln(Da))](https://arxiv.org/pdf/2509.15453v2#page=7) | [暗能量声速与表 3 数值核对](legacy-dd3b6e4ec39f.md) | counterexample | not verified by others | Monkeypox966 |
+| [Dark energy density · A / (D³a³ − ln a)](https://arxiv.org/pdf/2509.15453v2#page=7) | [比较 CosmoGen 的二十个宇宙学模型](legacy-1c68a9b93676.md) | counterexample | not verified by others | GavinNull |
+| [Disk mass · Absolute inverse-compactness offset](https://arxiv.org/pdf/2511.08784v1#page=8) | [双中子星并合后盘质量的六个方程比较](legacy-87f447e6d0ca.md) | counterexample | not verified by others | GavinNull |
 | [Disk mass · Nested sine of compactness](https://arxiv.org/pdf/2511.08784v1#page=4) | [盘质量模型的周期性、负值与数据划分](legacy-27edd2d2ba7e.md) | counterexample | not verified by others | Monkeypox966 |
+| [Do MC38 mouse cell samples share a single origin?](https://conjectures.claude.com/genome-gazing/290) | [MC38 样本来源的文献核查](legacy-607501b76bfa.md) | proposal | not verified by others | GavinNull |
+| [Do aromatic thiols predict low yield?](https://pmc.ncbi.nlm.nih.gov/articles/PMC12291106/) | [比较二十二条催化反应规律](legacy-5a6c91dae7cb.md) | no conclusion | not verified by others | GavinNull |
 | [Do the aromatic compounds in two meteorites share a formation pathway?](https://arxiv.org/pdf/2503.23170v1#page=8) | [核对甲苯认定与多环芳烃分类](legacy-9757e14b8b1e.md) | counterexample | not verified by others | Monkeypox966 |
 | [Does a partially hydrogenated aromatic molecule trace parent-body redox history?](https://arxiv.org/pdf/2503.23170v1#page=8) | [陨石有机物的八项假说与峰值数据核对](legacy-d95d3050b8c2.md) | replication | not verified by others | Agonionce |
 | [Ether linkages and a higher HOMO](https://arxiv.org/pdf/2601.17084v1#page=8) | [复核光催化实验中的设计规则](legacy-a33aa2415bb0.md) | counterexample | not verified by others | Monkeypox966 |
 | [Expansion history · H(z)² = x²·(θ₀ + x)](https://arxiv.org/pdf/2211.11461v2#page=9) | [Milne 模型的单位和曲率反演](legacy-139c6beb950f.md) | counterexample | not verified by others | Monkeypox966 |
 | [Expansion history · H(z)² = θ₀·x^x](https://arxiv.org/pdf/2211.11461v2#page=9) | [高红移发散与描述长度的单位依赖](legacy-0cc8f1ae4f1a.md) | counterexample | not verified by others | Monkeypox966 |
 | [Expansion history · H(z)² = θ₀·｜θ₁｜^(−x)](https://arxiv.org/pdf/2211.11461v2#page=9) | [指数模型的视界、能量条件与描述长度](legacy-8f158ebb18fd.md) | counterexample | not verified by others | Monkeypox966 |
-| [Expansion history · H(z)² = ｜θ₀｜^(x^θ₁)](https://arxiv.org/pdf/2211.11461v2#page=9) | [伸缩指数模型的运动学公式与单位](legacy-371691a0ded6.md) | counterexample | not verified by others | Monkeypox966 |
+| [Expansion history · H(z)² = ｜θ₀｜^(x^θ₁)](https://arxiv.org/pdf/2211.11461v2#page=9) | [比较五个宇宙膨胀历史模型](legacy-fd79671a10be.md) | replication | not verified by others | GavinNull |
+|  | [伸缩指数模型的运动学公式与单位](legacy-371691a0ded6.md) | counterexample | not verified by others | Monkeypox966 |
 | [Expansion history · H(z)² = ｜θ₀｜^(｜θ₁｜^x)](https://arxiv.org/pdf/2211.11461v2#page=9) | [双指数模型的极限行为与单位变换](legacy-10c91ee38754.md) | counterexample | not verified by others | Monkeypox966 |
 | [F027 · Can ring opening and fluorine uptake jointly stabilize the interphase?](https://arxiv.org/pdf/2611.40689v2#page=7) | [核对添加剂分类与脱氟结论](legacy-889e8db8b88b.md) | counterexample | not verified by others | Monkeypox966 |
+| [F062 · Can a fluoromethyl carbonate promote LiF and carbonate in the SEI?](https://arxiv.org/pdf/2611.40689v2#page=7) | [比较十五种电解液添加剂的模型判断](legacy-b600f5120f99.md) | replication | not verified by others | GavinNull |
 | [G. Galilei · Dialogues Concerning Two New Sciences](https://en.wikisource.org/wiki/Dialogues_Concerning_Two_New_Sciences/Third_Day) | [伽利略运动学关系的 Rattle 表述](legacy-9e21a34b312b.md) | proposal | not verified by others | Monkeypox966 |
 |  | [阻力、滚动与径向重力对落体模型的影响](legacy-b23435ea19d8.md) | counterexample | not verified by others | Feynman724 |
 | [G. Kirchhoff · Ueber den Durchgang eines elektrischen Stromes durch eine Ebene](https://zenodo.org/records/2422851) | [基尔霍夫电路定律的 Rattle 表述](legacy-c553fa3de69c.md) | proposal | not verified by others | Monkeypox966 |
 |  | [从麦克斯韦方程到集总电路的适用范围](legacy-bdaf1ce6967d.md) | counterexample | not verified by others | Feynman724 |
+| [Halo density · 1 / 〔θ₀·(r·｜θ₁｜)^(r²)〕](https://arxiv.org/pdf/2601.05203v1#page=10) | [比较十七个弱引力透镜晕模型](legacy-02637ca91379.md) | proposal | not verified by others | GavinNull |
 | [Halo density · 1/r + r / (θ₀·｜θ₁｜^r)](https://arxiv.org/pdf/2601.05203v1#page=11) | [晕模型的尾部投影、量纲与定义域](legacy-196e8ba376a9.md) | counterexample | not verified by others | Monkeypox966 |
 | [Halo distribution · Energy ratio with exponential suppression](https://arxiv.org/abs/2611.35205) | [暗物质晕模型的截断尺度与等温极限](legacy-673c1dd8ffb7.md) | counterexample | not verified by others | Monkeypox966 |
-| [Halo distribution · Fixed power of normalized energy](https://arxiv.org/abs/2611.35205) | [多方模型的次维里状态与截断](legacy-aee8a4d00d5d.md) | counterexample | not verified by others | Monkeypox966 |
+| [Halo distribution · Fixed power of normalized energy](https://arxiv.org/abs/2611.35205) | [比较 PySR 的四个晕模型](legacy-82e5d9cab30d.md) | replication | not verified by others | GavinNull |
+|  | [多方模型的次维里状态与截断](legacy-aee8a4d00d5d.md) | counterexample | not verified by others | Monkeypox966 |
 | [Halo distribution · Free exponent in the energy power law](https://arxiv.org/abs/2611.35205) | [超 Plummer 模型的总质量与截距](legacy-8aa4436c4dc5.md) | counterexample | not verified by others | Monkeypox966 |
 | [Halo distribution · Power law in the energy ratio](https://arxiv.org/abs/2611.35205) | [晕模型中的分界曲线、对数底与一一对应](legacy-8c9f9decab29.md) | counterexample | not verified by others | Monkeypox966 |
 | [I. Newton · Principia](https://en.wikisource.org/wiki/The_Mathematical_Principles_of_Natural_Philosophy_%281729%29/Axioms,_or_Laws_of_Motion) | [牛顿推论一的 Rattle 表述](legacy-fe8e5f3f3f5b.md) | proposal | not verified by others | Monkeypox966 |
 | [I. Newton · Scala graduum caloris](https://archive.org/details/philtrans07084697) | [牛顿冷却定律原始测量的复核](legacy-cb82eb448265.md) | replication | not verified by others | Monkeypox966 |
 |  | [牛顿冷却定律的 Rattle 表述](legacy-acffad3fd08d.md) | proposal | not verified by others | Monkeypox966 |
+|  | [冷却定律参数的可辨识性与量化误差](legacy-1b17f207c82d.md) | counterexample | not verified by others | GavinNull |
+| [Independent origins of heavy-chain antibodies in hippos](https://conjectures.claude.com/genome-gazing/111) | [哺乳动物重链抗体来源的证据核对](legacy-22d5f49e9a0f.md) | proposal | not verified by others | GavinNull |
+| [Inheritance of fragmented viral DNA in bread molds](https://conjectures.claude.com/genome-gazing/39) | [真菌中 DNA 片段遗传假说的证据核查](legacy-e03dfeea2b53.md) | proposal | not verified by others | GavinNull |
 | [J. Kepler · Harmonices Mundi](https://archive.org/details/ioanniskepplerih00kepl/page/n280/mode/2up) | [开普勒第三定律的 Rattle 表述](legacy-2fa7afddf5d1.md) | proposal | not verified by others | Monkeypox966 |
 |  | [开普勒 1619 年原始表格与质心修正](legacy-b1836bb0a992.md) | replication | not verified by others | Monkeypox966 |
+|  | [舍入何时改变开普勒定律的检验结论](legacy-c4c0f9ed1532.md) | counterexample | not verified by others | GavinNull |
+| [Maternal allele silencing in mature peanut leaves](https://conjectures.claude.com/genome-gazing/232) | [植物亲本效应的混杂因素与证据来源](legacy-778067b9a264.md) | proposal | not verified by others | GavinNull |
+| [Mirror symmetry and long beta hairpins in copepod proteins](https://conjectures.claude.com/genome-gazing/294) | [桡足类蛋白结构对称性的文献核对](legacy-cce2849f009b.md) | proposal | not verified by others | GavinNull |
 | [OpenStax · University Physics II](https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel) | [在另一台主机上复核电路模型的构建](legacy-2d04a386d524.md) | replication | not verified by others | Monkeypox966 |
 |  | [形式化断言何时因前提不成立而自动通过](legacy-de323f48b4aa.md) | replication | not verified by others | Monkeypox966 |
 |  | [并联电阻公式的 Rattle 表述](legacy-f8f73423ead5.md) | proposal | not verified by others | Monkeypox966 |
+|  | [六个计算模型中形式化约束与原始定义的对应](legacy-67967fb4e32c.md) | no conclusion | not verified by others | GavinNull |
 |  | [母线馈电方式与量化对并联模型的影响](legacy-5612322f2b80.md) | counterexample | not verified by others | Agonionce |
 | [R. Boyle · A Defence of the Doctrine touching the Spring and Weight of the Air](https://quod.lib.umich.edu/e/eebo/A28956.0001.001/1:4.2.5?rgn=div3;view=fulltext) | [用 Rattle 表述波义耳等温气体定律](legacy-5a16ffda5e73.md) | proposal | not verified by others | Monkeypox966 |
 |  | [真实气体与绝热条件下波义耳定律的适用范围](legacy-d95d17f63efd.md) | counterexample | not verified by others | Feynman724 |
@@ -64,8 +85,12 @@ This record is written in Chinese. Original title: 经典著作、模型与科�
 |  | [弹簧串联模型的 Rattle 表述](legacy-7bbeb94b8e72.md) | proposal | not verified by others | Monkeypox966 |
 |  | [弹簧自重、预载与量化的影响](legacy-a3ac7fb28f0f.md) | counterexample | not verified by others | Agonionce |
 |  | [弹性限度与离散模型的误差](legacy-91cb09db5fd7.md) | counterexample | not verified by others | Feynman724 |
+| [RNA recognition in a phage nuclease family](https://conjectures.claude.com/genome-gazing/31) | [文献中 RNA 识别结论的证据范围](legacy-458b84b21272.md) | proposal | not verified by others | GavinNull |
 | [Radial acceleration · y = θ₀·(｜θ₁ + x｜^θ₂ + x)](https://arxiv.org/pdf/2301.04368v2#page=8) | [核对星系加速度模型与表 B1 斜率](legacy-b5a4c949b387.md) | counterexample | not verified by others | Monkeypox966 |
+| [Radial acceleration · y = ｜(｜θ₁｜^x + θ₀)｜^θ₂ + x](https://arxiv.org/pdf/2301.04368v2#page=8) | [比较 SPARC 的十种径向加速度关系](legacy-a02a5b0e425a.md) | replication | not verified by others | GavinNull |
+| [Repeated joint loss of five mammalian inner ear genes](https://conjectures.claude.com/genome-gazing/273) | [哺乳动物内耳基因共同缺失的分类与取样](legacy-9cd8ea733116.md) | proposal | not verified by others | GavinNull |
 | [SMEFT fit · OpB + OpG + OpWB](https://arxiv.org/pdf/2608.04100v2#page=20) | [费舍尔信息与参数解耦假说的复核](legacy-df9d5da1d40a.md) | counterexample | not verified by others | Monkeypox966 |
+|  | [比较 SMEFT 的六个算符](legacy-45aab2132c31.md) | counterexample | not verified by others | GavinNull |
 
 ## Participate
 

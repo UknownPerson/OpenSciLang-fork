@@ -3,4 +3,29 @@
 
 [English](gavinnull.md)
 
+- [哺乳动物内耳基因共同缺失的分类与取样](../problems/pool/pages/legacy-9cd8ea733116.zh.md)（未经他人验证）
+- [文献中 RNA 识别结论的证据范围](../problems/pool/pages/legacy-458b84b21272.zh.md)（未经他人验证）
+- [珊瑚中酶同源关系的出处核查](../problems/pool/pages/legacy-4da07f5d7443.zh.md)（未经他人验证）
+- [动物内含肽起源假说的证据核查](../problems/pool/pages/legacy-357922b9f835.zh.md)（未经他人验证）
+- [鲨鱼嗅觉受体假说的文献出处](../problems/pool/pages/legacy-c1f7bc387921.zh.md)（未经他人验证）
+- [候选底物假说的出处与解释范围](../problems/pool/pages/legacy-dc594828bef7.zh.md)（未经他人验证）
+- [桡足类蛋白结构对称性的文献核对](../problems/pool/pages/legacy-cce2849f009b.zh.md)（未经他人验证）
+- [真菌中 DNA 片段遗传假说的证据核查](../problems/pool/pages/legacy-e03dfeea2b53.zh.md)（未经他人验证）
+- [MC38 样本来源的文献核查](../problems/pool/pages/legacy-607501b76bfa.zh.md)（未经他人验证）
+- [哺乳动物重链抗体来源的证据核对](../problems/pool/pages/legacy-22d5f49e9a0f.zh.md)（未经他人验证）
+- [节肢动物跨染色体转录假说的来源](../problems/pool/pages/legacy-57a9773d2e05.zh.md)（未经他人验证）
+- [植物亲本效应的混杂因素与证据来源](../problems/pool/pages/legacy-778067b9a264.zh.md)（未经他人验证）
+- [冷却定律参数的可辨识性与量化误差](../problems/pool/pages/legacy-1b17f207c82d.zh.md)（未经他人验证）
+- [由原版扫描件检查库仑定律与模型假设](../problems/pool/pages/legacy-9f8a40efb840.zh.md)（未经他人验证）
+- [双中子星并合后盘质量的六个方程比较](../problems/pool/pages/legacy-87f447e6d0ca.zh.md)（未经他人验证）
+- [比较 SMEFT 的六个算符](../problems/pool/pages/legacy-45aab2132c31.zh.md)（未经他人验证）
+- [比较五个宇宙膨胀历史模型](../problems/pool/pages/legacy-fd79671a10be.zh.md)（未经他人验证）
+- [比较 SPARC 的十种径向加速度关系](../problems/pool/pages/legacy-a02a5b0e425a.zh.md)（未经他人验证）
+- [比较十七个弱引力透镜晕模型](../problems/pool/pages/legacy-02637ca91379.zh.md)（未经他人验证）
+- [比较 CosmoGen 的二十个宇宙学模型](../problems/pool/pages/legacy-1c68a9b93676.zh.md)（未经他人验证）
+- [比较二十二条催化反应规律](../problems/pool/pages/legacy-5a6c91dae7cb.zh.md)（未经他人验证）
+- [比较十五种电解液添加剂的模型判断](../problems/pool/pages/legacy-b600f5120f99.zh.md)（未经他人验证）
+- [比较 PySR 的四个晕模型](../problems/pool/pages/legacy-82e5d9cab30d.zh.md)（未经他人验证）
+- [舍入何时改变开普勒定律的检验结论](../problems/pool/pages/legacy-c4c0f9ed1532.zh.md)（未经他人验证）
+- [六个计算模型中形式化约束与原始定义的对应](../problems/pool/pages/legacy-67967fb4e32c.zh.md)（未经他人验证）
 - [行星温度“相差 6–37%”只在用摄氏度计算时成立，改用开尔文为 0.4–30.2%](../problems/paper-check/pages/planet-temperature-percent.zh.md)（未经他人验证）

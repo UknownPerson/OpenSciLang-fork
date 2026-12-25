@@ -1,4 +1,5 @@
 # 检查 PR，通过后自动合并。PR 有新的推送（见 arrive.yml）或新评论时立即运行，另外每 15 分钟运行一次。
+# 首次投稿者的工作流需要维护者批准，此时只有 requested 事件。
 # 此工作流有写权限，只能运行 main 上的程序，不得检出或运行 PR 中的代码。
 name: Submission check
 
@@ -7,7 +8,7 @@ on:
     types: [created]
   workflow_run:
     workflows: [Pull request received]
-    types: [completed]
+    types: [requested, completed]
   schedule:
     - cron: "3,18,33,48 * * * *"
   workflow_dispatch:

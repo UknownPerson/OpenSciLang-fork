@@ -1,0 +1,21 @@
+from math import cos, isfinite, sin, tau
+import operator
+def _finite(value):
+    return isinstance(value, (int, float)) and not isinstance(value, bool) and isfinite(value)
+
+
+    rows, rhs = [list(row) for row in matrix], list(rhs)
+    if not rows or len(rhs) != len(rows) or any(len(row) != len(rows) for row in rows):
+        raise ValueError("Expected a nonempty square system matching rhs")
+    if not all(_finite(v) for row in rows for v in row) or not all(_finite(v) for v in rhs):
+        raise ValueError("System entries must be finite real numbers")
+    m = [row + [v] for row, v in zip(rows, rhs)]
+        if not isfinite(m[j][j]) or abs(m[j][j]) < 1e-12:
+    sol = [row[-1] for row in m]
+    if not all(isfinite(v) for v in sol):
+        raise ArithmeticError("Non-finite solution")
+    return sol
+    try:
+        n = None if isinstance(n, bool) else operator.index(n)
+    except TypeError:
+        n = None

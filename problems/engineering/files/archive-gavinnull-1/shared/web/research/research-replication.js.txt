@@ -1,0 +1,11 @@
+  const finite = (...xs) => xs.every(Number.isFinite);
+        if (!finite(m, r, rp, a, i) || !(m > 0 && r > rp && rp > 0 && a > r + rp && i > 0 && i <= 90)) return;
+        if (!(k*k > 0 && tF > 0 && tF < tT && tT < period / 2 && finite(period, k*k, tT, tF, b))) return;
+        if (!finite(a, sa, b, sb, delay, ppm, time) || sa < 0 || sb < 0 || time < 0 || time > 0.6) return;
+        const diff = a - b, sigma = Math.hypot(sa, sb), shift = -delay + ppm * (1000 * time);
+        if (!finite(diff, sigma, shift)) return;
+        return {"A − B (ns)": diff, "σ(A − B) (ns)": sigma, "Δδt (ns)": shift};
+        if (!finite(m1, m2, p, e, obs, gal) || m1 <= 0 || m2 <= 0 || p <= 0 || e < 0 || e >= 1) return;
+        const intrinsic = obs - gal, ratio = intrinsic / rate;
+        if (!(rate < 0 && finite(rate, intrinsic, ratio))) return;
+        return {"ṖGR": rate, "Ṗobs − Ṗgal": intrinsic, "(Ṗobs − Ṗgal) / ṖGR": ratio};

@@ -1,0 +1,10 @@
+if __package__:
+    from .export_inspect import ROOT, VERSION, export, line, questions
+    from .inspect_task import run
+else:
+    from export_inspect import ROOT, VERSION, export, line, questions
+    from inspect_task import run
+        bad_dir = self.folder / "invalid-model"
+        with self.assertRaises(ValueError):
+            run("en", bad_dir, "mockllm/a,mockllm/b")
+        self.assertFalse(bad_dir.exists())

@@ -1,0 +1,8 @@
+    if not isinstance(task_id, str) or task_id not in tasks or record["task"] != task_id:
+    if swarm.is_link(path) or not path.is_file() or path.stat().st_size > 131072:
+    if not isinstance(raw, dict) or raw.get("mode") != "external" or raw.get("status") != "draft":
+    if not all(key in raw for key in ("task", "source", "draft")):
+        raise ValueError("expected task, source and draft in external draft")
+    if swarm.is_link(directory) or swarm.is_link(directory.parent):
+    if swarm.is_link(base):
+        if swarm.is_link(file):

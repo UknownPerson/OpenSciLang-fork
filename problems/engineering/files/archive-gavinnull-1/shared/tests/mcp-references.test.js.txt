@@ -1,0 +1,14 @@
+const {spawnSync} = require("node:child_process");
+
+test("build-readings rejects unrecognized flags instead of overwriting readings.json", () => {
+  const script = path.join(__dirname, "..", "mcp", "build-readings.cjs");
+  const readings = path.join(__dirname, "..", "mcp", "readings.json");
+  const before = fs.readFileSync(readings);
+  for (const args of [["--help"], ["--chek"], ["--check", "extra"]]) {
+    const r = spawnSync(process.execPath, [script, ...args], {encoding: "utf8", windowsHide: true});
+    assert.equal(r.status, 2);
+    assert.equal(r.stdout, "");
+    assert.match(r.stderr, /build-readings\.cjs \[--check\]/);
+  }
+  assert.deepEqual(fs.readFileSync(readings), before);
+});

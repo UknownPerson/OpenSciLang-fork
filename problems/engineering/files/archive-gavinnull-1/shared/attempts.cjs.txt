@@ -1,0 +1,6 @@
+  if (!((command === "tasks" && n === 2) || (command === "check" && n === 3) || (command === "packet" && n === 4))) {
+    throw Error(["node attempts.cjs tasks en|zh", "node attempts.cjs check en|zh FILE.jsonl",
+      "node attempts.cjs packet en|zh FILE.jsonl TASK"].join("\n"));
+  }
+  if (command === "tasks") {
+  } else {

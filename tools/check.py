@@ -2,12 +2,13 @@
 import importlib.util, re, subprocess, unicodedata
 from datetime import datetime, timedelta, timezone
 from pathlib import PurePosixPath
-from lib import CONFIG, ROOT, RESULTS, REASONS, DECIDED, ENTRY_PATH, FILE_PATH, STAMPED, World, hidden_file, hide, language, parse, read_files, tr, word
+from lib import CONFIG, ROOT, RESULTS, REASONS, DECIDED, KINDS, ENTRY_PATH, FILE_PATH, STAMPED, World, hidden_file, hide, language, parse, read_files, tr, word
 
 MAX_FILES, MAX_BYTES = 40, 100_000
 MAX_ATTACHED, ATTACHED_BYTES = 1000, CONFIG["files_mb"] * 1_000_000  # 每次提交的附件数量和总大小
 GENERATED = re.compile(r"state\.json|people/.+|problems/[a-z0-9-]+/README(\.zh)?\.md|problems/[a-z0-9-]+/pages/.+")
-FIELDS = {"by", "ai", "decided", "at", "from", "uses", "skips", "about", "result", "redid", "call", "until", "handover", "check", "sign", "title_en", "title_zh"}
+FIELDS = {"by", "ai", "decided", "at", "from", "uses", "skips", "about", "result", "redid", "call", "until", "handover", "check", "sign", "title_en", "title_zh", "moved_by", "source", "paper", "kind", "pool"}
+LINK = re.compile(r"https://[^\s<>()\[\]|\"'`]+")  # 会直接写入页面的链接
 SECRETS = [
     (r"gh[pousr]_[A-Za-z0-9]{20,}|github_pat_\w{20,}|\bsk-[A-Za-z0-9_-]{16,}|AKIA[0-9A-Z]{16}|xox[abpr]-\S{10,}|-----BEGIN [A-Z ]*PRIVATE KEY", ("疑似密钥", "what appears to be a secret key")),
     (r"(?:/home/|/Users/|/root/|/tmp/|/mnt/|[A-Za-z]:\\)[^\s，。；、）)`]+", ("本机路径", "a local file path")),
@@ -40,8 +41,8 @@ def changes(base, head=None):
     return mb, out
 
 
-def history(mb, head, paths, author):
-    """合并后每个提交都会公开，因此逐个检查作者、删除过的文件和密钥。"""
+def history(mb, head, paths, author, moved):
+    """合并后每个提交都会公开，因此逐个检查作者、删除过的文件和密钥。moved 为 {原作者: 代为搬入的记录编号}。"""
     out, again = [], tr("请运行 python3 tools/hub.py submit，它会将改动合并为一个提交后重新推送", "Run python3 tools/hub.py submit, which combines the changes into one commit and pushes again")
     commits = git("rev-list", f"{mb}..{head}").split()
     size = int(git("rev-list", "--disk-usage", "--objects", f"{mb}..{head}"))
@@ -52,7 +53,7 @@ def history(mb, head, paths, author):
         if len(parents.split()) > 1:
             out.append(tr(f"包含合并提交。{again}", f"The branch contains a merge commit. {again}"))
             continue
-        for m in mails:
+        for m in mails[1:] if moved_commit(c, mails, author, moved) else mails:
             who = re.fullmatch(r"(?:\d+\+)?([^@+]+)@users\.noreply\.github\.com", m)
             if who and author and who[1].lower() != author.lower():
                 out.append(tr(f"有提交使用了其他账号。{again}", f"A commit was made with another account. {again}"))
@@ -66,6 +67,16 @@ def history(mb, head, paths, author):
             if re.search(pat, text):
                 out.append(tr(f"有提交的内容或说明包含{tr(*what)}，删除后仍会保留在公开历史中。{again}", f"The content or message of a commit contains {tr(*what)}, which would remain in the public history even if deleted. {again}"))
     return list(dict.fromkeys(out))
+
+
+def moved_commit(c, mails, author, moved):
+    """代为搬入的提交：作者是原作者，提交者是搬入的人，且只新增原作者的记录和附件。"""
+    who = [re.fullmatch(r"(?:\d+\+)?([^@+]+)@users\.noreply\.github\.com", m) for m in mails]
+    if not all(who) or not author or who[1][1].lower() != author.lower():
+        return False
+    ids = moved.get(who[0][1].lower(), set())
+    names = [p for p in git("diff-tree", "-r", "--no-commit-id", "--name-only", "-z", c).split("\0") if p]
+    return bool(names) and all((m := ENTRY_PATH.fullmatch(p) or FILE_PATH.fullmatch(p)) and m[2] in ids for p in names)
 
 
 def bad_name(path):
@@ -175,8 +186,6 @@ def run(base, head=None, author=None, mine=False):
     if len(diff) > MAX_FILES:
         errors.append(tr(f"每次最多提交 {MAX_FILES} 个文件（不含附件），当前为 {len(diff)} 个，请分批提交", f"A submission may contain at most {MAX_FILES} files, not counting attachments; this one has {len(diff)}. Split it into several submissions"))
         diff = diff[:MAX_FILES]
-    for m in [] if mine else history(mb, head or "HEAD", paths, author):
-        errors.append(m)
     sizes = {}
     for st, path in files:
         back = tr("撤销修改：", "To undo the change: ") + f"git checkout {mb[:10]} -- {path}"
@@ -216,6 +225,16 @@ def run(base, head=None, author=None, mine=False):
             errors.append(at(path, tr("附件应存放在 problems/课题/files/记录编号/ 目录中", "attachments belong in problems/TOPIC/files/RECORD-ID/")))
         else:
             human.append(at(path, tr("不是研究记录，需要维护者审核。如果并非有意修改，请撤销", "not a record, so review by a maintainer is required. If the change was not intended, undo it")))
+    moved = {}
+    for path, t in new.items():
+        try:
+            h = parse(t)[0]
+        except ValueError:
+            continue
+        if h.get("moved_by"):
+            moved.setdefault(str(h.get("by")).lower(), set()).add(ENTRY_PATH.fullmatch(path)[2])
+    for m in [] if mine else history(mb, head or "HEAD", paths, author, moved):
+        errors.append(m)
     e, warned = attachments(sizes, lambda p: git("cat-file", "blob", f"{head}:{p}", binary=True) if head else (ROOT / p).read_bytes(), new)
     errors += e
     if not head:
@@ -258,8 +277,20 @@ def check_entry(w, x, say, human, warn, author, system):
     by = x.get("by")
     if not by:
         say(tr("by 应填写提交者的 GitHub 账号", "by must be the GitHub username of the submitter"))
+    elif x.get("moved_by"):
+        if author and x.get("moved_by").lower() != author.lower():
+            say(tr("moved_by 必须是提交账号", "moved_by must be the submitting account"))
+        if not LINK.fullmatch(x.get("source")):
+            say(tr("代为搬入的记录需要在 source 中填写以 https:// 开头的原链接，其中的括号写成 %28 和 %29", "a moved record needs the original link, starting with https://, in source; write parentheses in it as %28 and %29"))
+        human(tr("代为搬入他人的记录，需要维护者审核", "moves a record on behalf of its author; review by a maintainer is required"))
     elif author and by.lower() != author.lower():
         say(tr(f"by 填写的是 {by}，但提交账号是 {author}，两者必须一致", f"by is {by}, but the submitting account is {author}; they must match"))
+    if x.get("paper") and not LINK.fullmatch(x.get("paper").rpartition(" | ")[2]):
+        say(tr("paper 的格式为“论文标题 | 链接”，链接中的括号写成 %28 和 %29", "paper must be written as “title | link”; write parentheses in the link as %28 and %29"))
+    if x.get("kind") and x.get("kind") not in KINDS:
+        say(tr(f"kind 只能是：{'、'.join(KINDS)}", f"kind must be one of: {', '.join(KINDS)}"))
+    if x.get("pool"):
+        human(tr("题库的分组，需要维护者审核", "a group of the question pool; review by a maintainer is required"))
     if STAMPED.fullmatch(x.id) and x.login != by.lower():
         say(tr("文件名中的账号与 by 不一致，请使用 python3 tools/hub.py write 创建文件", "the username in the file name does not match by; create the file with python3 tools/hub.py write"))
     if not re.fullmatch(r"\d{8}-\d{6}", x.at):

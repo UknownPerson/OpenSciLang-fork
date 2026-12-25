@@ -2,7 +2,7 @@
 import importlib.util, re, subprocess, unicodedata
 from datetime import datetime, timedelta, timezone
 from pathlib import PurePosixPath
-from lib import CONFIG, ROOT, RESULTS, DECIDED, ENTRY_PATH, FILE_PATH, STAMPED, World, read_files
+from lib import CONFIG, ROOT, RESULTS, DECIDED, ENTRY_PATH, FILE_PATH, STAMPED, World, read_files, REASONS, hidden_file, hide, parse
 
 MAX_FILES, MAX_BYTES = 40, 100_000
 MAX_ATTACHED, ATTACHED_BYTES = 1000, CONFIG["files_mb"] * 1_000_000  # 每次提交的附件数量和总大小
@@ -72,11 +72,30 @@ def bad_name(path):
             return f"文件名“{name}”在 Windows 上无法使用，请改名"
         if re.fullmatch(r"__pycache__|.*\.py[co]", name, re.I):
             return f"“{name}”是 Python 编译后的文件，内容无法查看，请删除并只提交源代码"
+        if name.lower().endswith(".hidden"):
+            return "扩展名 .hidden 用于标记已隐藏的附件，请改名"
         if name.startswith("."):
             return f"“{name}”以点开头，可能被当作配置文件，请改名或删除"
         if re.fullmatch(r"(agents|claude|gemini)(\..*)?\.md", name, re.I):
             return f"“{name}”会被 AI 工具当作指令读取，请改名"
     return ""
+
+
+def hidden_attachments(mb, head, diff):
+    """维护者隐藏的附件：所属记录已隐藏，或原处保留了“文件名.hidden”。返回涉及的路径和说明。"""
+    text = lambda p: git("show", f"{head}:{p}") if head else (ROOT / p).read_text(encoding="utf-8", errors="replace")
+    done, says, state = set(), [], {p: st for st, p in diff}
+    for path, st in state.items():
+        m = FILE_PATH.fullmatch(path)
+        if not m or st != "D":
+            continue
+        record, mark = f"problems/{m[1]}/entries/{m[2]}.md", path + ".hidden"
+        if state.get(record) == "M" and is_hiding(mb, head, record):
+            done.add(path)
+        elif state.get(mark) == "A" and hidden_file(text(mark)):
+            done |= {path, mark}
+            says.append(f"{path}：隐藏附件，需要维护者审核")
+    return done, says
 
 
 def attachments(sizes, read, records):
@@ -112,6 +131,17 @@ def attachments(sizes, read, records):
     return errors, warns
 
 
+def is_hiding(mb, head, path):
+    """改动是否只是隐藏这条记录，与 hide 命令的结果完全一致。"""
+    old = git("show", f"{mb}:{path}")
+    new = git("show", f"{head}:{path}") if head else (ROOT / path).read_text(encoding="utf-8", errors="replace")
+    try:
+        h = parse(new)[0]
+        return h.get("hidden") in REASONS and bool(re.fullmatch(r"\d{8}-\d{6}", str(h.get("hidden_at")))) and new.replace("\r\n", "\n") == hide(old, h["hidden"], h["hidden_at"])
+    except ValueError:
+        return False
+
+
 def run_check(problem, name, entry):
     """运行课题指定的检查程序，只使用主仓库中的版本。"""
     f = ROOT / "problems" / problem / "tools" / name
@@ -131,8 +161,10 @@ def run(base, head=None, author=None, mine=False):
     if not diff:
         return dict(errors=["没有检测到改动"], human=[], warns=[], added=[], files=0)
     paths = {p for _, p in diff}
-    files = [(st, p) for st, p in diff if FILE_PATH.fullmatch(p)]
-    diff = [d for d in diff if d not in files]
+    done, says = hidden_attachments(mb, head, diff)
+    human += says
+    files = [(st, p) for st, p in diff if FILE_PATH.fullmatch(p) and p not in done]
+    diff = [(st, p) for st, p in diff if not FILE_PATH.fullmatch(p)]
     if len(diff) > MAX_FILES:
         errors.append(f"每次最多提交 {MAX_FILES} 个文件（不含附件），当前为 {len(diff)} 个，请分批提交")
         diff = diff[:MAX_FILES]
@@ -154,6 +186,11 @@ def run(base, head=None, author=None, mine=False):
             errors.append(f"{path}：不支持符号链接和嵌套的 Git 仓库")
         elif GENERATED.fullmatch(path):
             errors.append(f"{path}：此文件由程序自动生成，请勿修改。{back}（新文件请直接删除）")
+        elif ENTRY_PATH.fullmatch(path) and st == "M" and is_hiding(mb, head, path):
+            human.append(f"{path}：隐藏记录，需要维护者审核")
+            folder = path.replace("/entries/", "/files/")[:-3]
+            if git("ls-tree", "-r", "--name-only", head, "--", folder) if head else (ROOT / folder).exists():
+                errors.append(f"{folder}/：记录已隐藏，附件需要一并删除。请使用 python3 tools/hub.py hide")
         elif ENTRY_PATH.fullmatch(path) and st != "A":
             errors.append(f"{path}：已发布的记录不能修改或删除。补充或更正请提交新记录。{back}")
         elif ENTRY_PATH.fullmatch(path):
@@ -259,6 +296,9 @@ def check_entry(w, x, say, human, warn, author, system):
             say(f"skips 中的 {s} 不在上级记录的范围内")
     if x.list("skips") and len(x.parts.get("排除的记录", "")) < 8:
         say("使用 skips 时，需要在“排除的记录”一节说明原因")
+    for k in dict.fromkeys([up, x.get("about"), *x.list("uses")]):
+        if k in w.entries and w.entries[k].hidden:
+            say(f"{k} 已由维护者隐藏，不能引用、验证或继续研究")
     # 引用
     for u in x.list("uses"):
         if u not in w.entries:

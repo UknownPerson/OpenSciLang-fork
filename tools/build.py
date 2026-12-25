@@ -174,6 +174,21 @@ def original(x):
     return [note + (tr("原标题：", " Original title: ") + safe(x.title) if x.name() != x.title else ""), ""]
 
 
+def paper_links(w, here):
+    """首页与课题页共用同一份统计，文献条目不充当研究记录。"""
+    total = len(w.topic_records("paper-check")) - 1
+    migrated = len(w.paper_imports)
+    direct = total - migrated
+    base = os.path.relpath("problems/paper-check", os.path.dirname(here) or ".").replace(os.sep, "/")
+    def nav(path, zh, en):
+        return f"[{tr(zh, en)}]({base}/{local(path)})"
+    return [tr(f"共 **{total} 条相关记录**，其中本课题 {direct} 条，另有 {migrated} 条来自待验证题库。",
+               f"**{total} related records** including {direct} in this topic and {migrated} from the verification pool."), "",
+            " · ".join([nav("pages/catalog/records.md", "查看全部记录", "All records"),
+                        nav("pages/catalog/index.md", "候选论文库（10,000 篇）", "10,000 candidate papers"),
+                        nav("READING.md", "盲读与独立作答", "Blind reading")]), ""]
+
+
 def entry_page(w, x):
     here = page(x)
     top = x.id == x.problem
@@ -194,6 +209,11 @@ def entry_page(w, x):
             # Only immutable package attachments live under the old path.
             out = [s.replace("](../files/", f"](../../problems/{x.problem}/files/") for s in out]
         return here, "\n".join(out)
+    if top and x.problem == "paper-check" and not x.hidden:
+        out += paper_links(w, here)
+    elif x.id in w.paper_imports and "paper-check" in w.entries:
+        out += [tr("[论文复核](../../paper-check/README.zh.md) · [全部论文记录](../../paper-check/pages/catalog/records.zh.md) · [盲读说明](../../paper-check/READING.zh.md)",
+                   "[Paper checks](../../paper-check/README.md) · [All paper records](../../paper-check/pages/catalog/records.md) · [Blind reading](../../paper-check/READING.md)"), ""]
     up = w.chain(x.id)[:-1]
     if up:
         out += [tr("所属：", "Part of: ") + " → ".join(link(w.entries[u], here) for u in up), ""]
@@ -234,7 +254,8 @@ def entry_page(w, x):
     if x.get("pool"):
         out += [tr("## 论文和记录", "## Papers and records"), "", *(pool_top if top else pool_group)(w, x, here), ""]
     if top and not x.get("pool"):
-        out += [tr("## 研究进展", "## Progress"), "", tr("箭头指向后续研究。橙色边框表示依据待复查。", "Arrows point to follow-up research. An orange border means that the evidence needs review."), "", tree(w, x.id), ""]
+        heading = tr("## 本课题直接提交的记录", "## Records submitted directly to this topic") if x.id == "paper-check" else tr("## 研究进展", "## Progress")
+        out += [heading, "", tr("箭头指向后续研究。橙色边框表示依据待复查。", "Arrows point to follow-up research. An orange border means that the evidence needs review."), "", tree(w, x.id), ""]
         needed = most_needed(w, x.id)
         if needed:
             out += [tr("## 优先验证", "## Verification needed most"), "", tr("以下结果已被其他记录引用，但未经他人验证。", "The following results are cited by other records but have not been verified by others."), "",
@@ -312,6 +333,9 @@ def front(w):
             continue
         top, inside = w.entries[p], w.under(p)
         about = safe(top.sections().get("背景", "").strip().split("\n\n")[0], tr(200, 400))
+        if p == "paper-check":
+            lines += [f"### {link(top, here)}", "", about, "", *paper_links(w, here)]
+            continue
         more = link(top, here, tr("查看课题和全部记录", "View the topic and all records"))
         lines += [f"### {link(top, here)}", "", *([about, ""] if about else []),
                   tr(f"目前有 {len(inside) - 1} 条记录。{more}", f"Records: {len(inside) - 1}. {more}"), ""]
@@ -335,6 +359,13 @@ def build():
                 out[old] = NOTE + tr("资料已归档。", "Archived package. ") + link(x, old)
         out.update([*people_pages(w), front(w)])
     use(before)
+    if "paper-check" in w.entries and not w.entries["paper-check"].hidden:
+        sys.path.insert(0, str(ROOT / "problems/paper-check/tools"))
+        try:
+            import paper_pages
+            out.update(paper_pages.pages(w, NOTE))
+        finally:
+            sys.path.pop(0)
     out["state.json"] = json.dumps([dict(id=x.id, problem=x.problem, title=x.title, titles={} if x.hidden else {k: v[0] for k, v in x.other.items()}, by=x.get("by"), ai=x.get("ai"), decided=x.get("decided"), at=x.at, up=x.get("from") or None, uses=x.list("uses"), about=x.get("about") or None, result=x.get("result") or None,
                                          status=w.status(x.id), unchecked=len(w.unchecked(x.id)), files=[name for name, _ in attached(x) if not name.endswith(".hidden")], leaning=w.leaning(x.id), path=x.path) for x in sorted(w.entries.values(), key=lambda x: (x.at, x.id)) if not archived(x.problem)], ensure_ascii=False, indent=1)
     for d in [ROOT / "people", ROOT / "archive/pages", *(ROOT / "problems").glob("*/pages")]:

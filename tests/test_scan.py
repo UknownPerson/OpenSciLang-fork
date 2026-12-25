@@ -23,7 +23,7 @@ class Scan(unittest.TestCase):
         pages = lambda path: prs if "/pulls?" in path else marks.get(path.split("/")[-2], [])
         with mock.patch.object(scan, "pages", pages), mock.patch.object(scan, "look", look), \
                 mock.patch.object(scan, "api", lambda p, m="GET", **b: posted.append((p.split("/")[-1], b["state"]))), \
-                mock.patch.dict(os.environ, {"GITHUB_OUTPUT": out.name}):
+                mock.patch.object(scan.os, "environ", {**os.environ, "GITHUB_OUTPUT": out.name}):
             scan.main()
         return posted, out.read()
 

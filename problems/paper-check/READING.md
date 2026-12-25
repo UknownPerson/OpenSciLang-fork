@@ -4,6 +4,17 @@
 
 [All paper records](pages/catalog/records.md) includes direct submissions and pool records whose primary link identifies a journal article or preprint via DOI, arXiv or PMC. Each record ID counts once. Editorial checks are listed separately. Books and standalone conjectures stay in the pool. Candidate papers and private answers never add to the record count.
 
+## Find records awaiting independent checks
+
+Use `--pending` to list the latest visible version of each original study. Checks of earlier versions do not carry over. The queue omits records with a current check by another account. Replace LOGIN with your GitHub username to exclude your own work.
+
+```sh
+python3 tools/hub.py papers --pending --limit 40
+python3 tools/hub.py papers --pending --reviewer LOGIN --limit 40 --json
+```
+
+Output contains only record IDs and document identifiers. Give readers only the identifiers. Compare by record ID after saving first answers. Use `--offset 40` for the next batch at the same revision. Restart at offset zero after merges because the queue changes. One paper can have multiple records.
+
 ## Start with one paper
 
 Run this in the repository root. On Windows you can use `python`.

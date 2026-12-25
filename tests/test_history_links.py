@@ -1,12 +1,16 @@
 """Historical mentions are navigation, separate from live verification."""
 from pathlib import Path
 import sys
+import argparse
+import contextlib
+import io
+import json
 import tempfile
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "tools"), str(ROOT / "problems/paper-check/tools")]
-import build, history_links, lib, paper_pages
+import build, history_links, lib, paper_pages, papers
 
 
 def record(xid, name, extra="", text="evidence"):
@@ -94,3 +98,41 @@ class History(unittest.TestCase):
         self.assertIn("more", text)
         self.assertNotIn("own.md", text)
         self.assertNotIn("hidden.md", text)
+
+    def test_queue_uses_latest_version_and_never_counts_replies_as_targets(self):
+        files = [record("old", "ann"), record("same", "bob"), record("done", "bob"),
+                 record("new", "ann", "about: old\nresult: replaces\n"),
+                 record("check", "cc", "about: done\nresult: holds\n"),
+                 record("prior", "cc", "about: old\nresult: holds\n"),
+                 record("hidden", "bob", "hidden: 隐私\n")]
+        w = lib.World(dict(files))
+        w.entries["paper-check"] = lib.Entry("problems/paper-check/entries/paper-check.md",
+                                            "---\nby: ann\n---\n# Topic")
+        result = papers.checks_by_target(w, list(w.entries.values()))
+        self.assertEqual(set(result), {"new", "same", "done"})
+        self.assertEqual(result["new"][1], [])
+        self.assertEqual(result["done"][1][0].id, "check")
+        parser = argparse.ArgumentParser()
+        papers.configure(parser)
+
+        def run(*args):
+            with contextlib.redirect_stdout(io.StringIO()) as buf:
+                papers.pending(w, parser.parse_args(["--pending", "--json", *args]))
+            return json.loads(buf.getvalue())
+
+        page = run("--limit", "1", "--offset", "1")
+        self.assertEqual(page, {"total": 2, "items": [{"record": "same", "sources": ["10.1234/example"]}]})
+        self.assertEqual(run("--reviewer", "BOB")["items"], [{"record": "new", "sources": ["10.1234/example"]}])
+        with self.assertRaises(ValueError):
+            run("--track", "elastic")
+
+    def test_pool_verifications_without_paper_are_counted_once(self):
+        first = record("one", "ann")
+        review = record("reply", "bob", "about: one\nresult: holds\n")
+        other = record("another", "cc", "about: one\nresult: holds\nhidden: 隐私\n")
+        files = {p: s if p == first[0] else s.replace("paper: Example | https://doi.org/10.1234/example\n", "")
+                 for p, s in [first, review, other]}
+        w = lib.World(files)
+        self.assertEqual(set(w.paper_imports), {"one", "reply"})
+        self.assertEqual(w.entries["reply"].get("from"), "pool")
+        self.assertEqual(list(papers.checks_by_target(w, w.paper_imports.values())), ["one"])

@@ -247,6 +247,12 @@ class World:
             url = x.get("paper").rpartition(" | ")[2]
             if re.match(r"https?://(?:(?:dx\.)?doi\.org/10\.|arxiv\.org/(?:abs|pdf)/|pmc\.ncbi\.nlm\.nih\.gov/articles/PMC)", url, re.I):
                 out[x.id] = x
+        # Verifications filed under a pool group can have no paper field.
+        # Follow the explicit target only, preserving the real parent.
+        for xid in list(out):
+            for reply in self.replies.get(xid, []):
+                if reply.problem == "pool" and not reply.hidden and reply.claim:
+                    out[reply.id] = reply
         return out
 
     def topic_records(self, top):

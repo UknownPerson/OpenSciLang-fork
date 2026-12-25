@@ -106,6 +106,45 @@ def record_keys(x):
             continue
 
 
+def checks_by_target(w, records):
+    """One current version per original claim. Replies never become new targets."""
+    targets = {}
+    for x in records:
+        if not x.claim or x.hidden or x.get("about"):
+            continue
+        current = w.entries[w.latest(x.id)]
+        if current.hidden or not current.claim:
+            continue
+        others = [r for r in w.valid_replies(current.id)
+                  if r.get("by").lower() != current.get("by").lower() and w.latest(r.id) == r.id]
+        targets[current.id] = current, others
+    return targets
+
+
+def pending(w, a):
+    if a.query or a.status != "all" or a.include_flagged or any(
+            k is not None for k in (a.field, a.track, a.year, a.role, a.reading_list, a.seed)):
+        raise ValueError(tr("待复核队列只支持 --reviewer、--limit、--offset、--json",
+                            "The review queue accepts only --reviewer, --limit, --offset and --json"))
+    records = (w.entries[k] for k in w.topic_records("paper-check") if k != "paper-check")
+    rows = []
+    for xid, (x, replies) in sorted(checks_by_target(w, records).items()):
+        if replies or (a.reviewer and x.get("by").lower() == a.reviewer.lower()):
+            continue
+        # Multiple records can address one source. Keep all IDs and source keys.
+        keys = list(dict.fromkeys(record_keys(x)))
+        rows.append(dict(record=xid, sources=keys))
+    page = rows[a.offset:a.offset + a.limit]
+    if a.json:
+        print(json.dumps(dict(total=len(rows), items=page), ensure_ascii=False, indent=2))
+        return
+    print(tr(f"待独立复核 {len(rows)} 条", f"{len(rows)} records awaiting independent checks"))
+    for row in page:
+        print(row["record"], " ".join(row["sources"]) or "—")
+    print(tr("给独立读者只发送论文标识符。先保存首答，再按记录编号比较。",
+             "Give readers only the paper identifiers. Save first answers before comparing by record ID."))
+
+
 def related(w):
     records = defaultdict(list)
     for x in w.entries.values():
@@ -237,6 +276,8 @@ def configure(parser):
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--show", metavar="ID")
     mode.add_argument("--tracks", action="store_true")
+    mode.add_argument("--pending", action="store_true", help=tr("按记录列出待独立复核的原始研究", "List records awaiting independent checks"))
+    parser.add_argument("--reviewer", help=tr("从待复核队列排除该作者的研究", "Exclude this author's records from the queue"))
     mode.add_argument("--random", metavar="N", type=int)
     parser.add_argument("--limit", type=int, default=10)
     parser.add_argument("--offset", type=int, default=0)
@@ -246,6 +287,12 @@ def configure(parser):
 
 def run(a):
     from lib import world
+    if a.offset < 0 or not 1 <= a.limit <= 1000:
+        raise ValueError(tr("偏移量须非负，每页 1 至 1000 项", "Use a nonnegative offset and limit of 1 to 1000"))
+    if a.pending:
+        return pending(world(), a)
+    if a.reviewer is not None:
+        raise ValueError(tr("--reviewer 需要 --pending", "--reviewer requires --pending"))
     cat = Catalog(world())
     if (a.show or a.tracks) and a.seed is not None:
         raise ValueError(tr("--seed 用于随机抽取", "--seed requires --random"))
@@ -261,8 +308,6 @@ def run(a):
         for match in item["related"]:
             print(f"{match['title']} [{match['id']}] · {match['status']} · {match['by']}\n{match['url']}")
         return
-    if a.offset < 0 or not 1 <= a.limit <= 1000:
-        raise ValueError(tr("偏移量须非负，每页 1 至 1000 篇", "Use a nonnegative offset and limit of 1 to 1000"))
     keys, imported = cat.select(a)
     seed = None
     if a.tracks:

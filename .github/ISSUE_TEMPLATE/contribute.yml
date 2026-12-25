@@ -43,7 +43,7 @@ body:
     id: proof
     attributes:
       label: 依据
-      description: 支持结论的原文、数据或链接。
+      description: 支持结论的原文、数据或链接。图片、CSV 等文件可以拖入文本框，将作为附件发布，合计不超过 10 MB。
     validations:
       required: true
   - type: textarea

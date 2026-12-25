@@ -1,5 +1,5 @@
 """在临时仓库中测试提交、引用关系、验证状态和各类错误输入。运行：python3 -m unittest discover tests"""
-import os, re, shutil, subprocess, sys, tempfile, unittest
+import os, re, shutil, subprocess, sys, tempfile, time, unittest
 from pathlib import Path
 
 SRC = Path(__file__).resolve().parent.parent
@@ -42,6 +42,7 @@ class Flow(unittest.TestCase):
     def setUp(self):
         shutil.rmtree(ROOT / ".git", ignore_errors=True)
         shutil.rmtree(ROOT / E, ignore_errors=True)
+        shutil.rmtree(ROOT / "problems/oracle-bones/files", ignore_errors=True)
         git("init", "-q", "-b", "main")
         ask(TOP, up="", more="check: evidence.py\n")
         ask("way")
@@ -244,9 +245,9 @@ class Flow(unittest.TestCase):
         for page in ("README.md", f"pages/{x}.md"):
             text = (ROOT / "problems/oracle-bones" / page).read_text(encoding="utf-8")
             shown = text.split("<details>")[0]  # 折叠部分位于代码块内，保留原文
-            for w in ("@someone", "<img", "](http://evil", "</details>"):
+            for w in ("@someone", "<img", "](http://evil"):
                 self.assertNotIn(w, shown)
-        self.assertEqual(shown.count("~~~"), 2)  # 未闭合的代码块会自动闭合
+        self.assertIn("\n~~~\n</details>\n~~~\n", shown)  # 未闭合的代码块会自动闭合，其中的内容不生效
 
     def test_headings_in_code(self):
         """代码块中以 # 或 ## 开头的行不是标题。"""
@@ -269,7 +270,76 @@ class Flow(unittest.TestCase):
         code = "```python\n@cache\ndef f(a):\n    return a < 1\n```"
         text = build.clean(f"询问 @ann <b>\n{code}\n使用 `a < b` 和 @bob")
         self.assertEqual(text, f"询问 ＠ann &lt;b>\n{code}\n使用 `a < b` 和 ＠bob")
-        self.assertEqual(build.clean("- ```\n  <b>"), "- ```\n  &lt;b>\n  ```")
+        # 列表或引用中的代码块改为顶格书写，没有结束的补上结束行
+        for t in ("- ```\n  <b>\n  ```\n后", "> ```\n> <b>\n> ```\n后", "    ```\n<b>\n```\n后"):
+            self.assertEqual(build.clean(t), "```\n<b>\n```\n后")
+        self.assertEqual(build.clean("- ```\n  <b>"), "```\n<b>\n```")
+        self.assertEqual(build.clean("`List<int>`"), "<code>List&#60;int&#62;</code>")
+        self.assertFalse(lib.FENCE.match(build.clean("``` 一 `<b>`")))
+        self.assertNotIn("<b>", build.clean("https://a.cn`<b>` 一 `\n二 ` <b> `三`"))
+
+    def test_many_unclosed_code(self):
+        """大量没有结束的代码块不会使程序变慢。"""
+        begin = time.time()
+        for t in ("```a\n" * 20000, "~~~a\n```a\n" * 10000, "<!--" * 25000):
+            lib.parse(f"---\nby: a\n---\n{t}"); build.clean(t)
+        self.assertLess(time.time() - begin, 5)
+
+    def attach(self, xid, name="a.csv", data=b"1,2\r\n"):
+        f = ROOT / f"problems/oracle-bones/files/{xid}/{name}"
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_bytes(data)
+        return f
+
+    def test_attachments(self):
+        """附件随记录自动发布，内容不变，并显示在页面上。"""
+        x = claim(2, by="bob", extra="\n![图](../files/20260101-000002-bob-0002/图%201.png)")
+        self.attach(x); self.attach(x, "图 1.png", b"\x89PNG\0"); self.attach(x, "code/run.py", b"open('/home/bob/x')\n")
+        r = self.check()
+        self.assertEqual((r["errors"], r["human"], r["files"]), ([], [], 3))
+        self.assertIn("本机路径", "".join(r["warns"]))
+        self.assertEqual(subprocess.run(["git", "show", f"pr:problems/oracle-bones/files/{x}/a.csv"], cwd=ROOT, capture_output=True).stdout, b"1,2\r\n")
+        git("merge", "-q", "pr")
+        build.build()
+        page = (ROOT / f"problems/oracle-bones/pages/{x}.md").read_text(encoding="utf-8")
+        self.assertIn(f"- [a.csv](../files/{x}/a.csv)，5 字节", page)
+        self.assertEqual(page.split("<details>")[0].count(f"](../files/{x}/%E5%9B%BE%201.png)"), 2)
+        # 发布后不能修改、删除或补充
+        for change in (lambda: self.attach(x, data=b"3"), lambda: self.attach(x).unlink()):
+            change()
+            self.assertIn("已发布的附件不能修改或删除", "".join(check.run("main", None, "bob")["errors"]))
+            git("checkout", "-q", "--", "problems")
+        self.attach(x, "b.csv")
+        self.assertIn("一起提交", "".join(check.run("main", None, "bob")["errors"]))
+
+    def test_attachment_names(self):
+        x = claim(2, by="bob")
+        for name, why in [("a:b.csv", "Windows"), ("con.txt", "Windows"), (".gitattributes", "以点开头"), ("code/CLAUDE.md", "当作指令"), ("AGENTS.md", "当作指令"), ("c/__pycache__/a.cpython-312.pyc", "编译后"), ("a" * 150, "过长")]:
+            self.assertIn(why, check.bad_name(f"problems/oracle-bones/files/{x}/{name}"), name)
+        folder = f"problems/oracle-bones/files/{x}"
+        for a, b in (("a.csv", "A.csv"), ("data", "Data/x.csv"), ("d/a", "D/b")):  # 部分系统无法同时创建，直接检查
+            self.assertIn("仅大小写不同", "".join(check.attachments({f"{folder}/{a}": 1, f"{folder}/{b}": 1}, lambda p: b"", [f"{E}/{x}.md"])[0]))
+        self.attach(x, "CON.md.txt" if os.name != "nt" else "AGENTS.md"); self.attach(x, "x.pyc"); self.attach(x, "k.txt", b"ghp_" + b"a" * 30)
+        self.attach(x, "repo/a.txt"); subprocess.run(["git", "init", "-q", ROOT / folder / "repo"], check=True)
+        self.attach("way"); put("problems/oracle-bones/files/z.txt", "1")
+        errs = "".join(check.run("main", None, "bob")["errors"])
+        for why in ("请改名", "嵌套的 Git 仓库", "忽略规则", "疑似密钥", "files/way/：附件需要与所属的记录一起提交", "目录中"):
+            self.assertIn(why, errs)
+
+    def test_attachment_size(self):
+        x = claim(2, by="bob")
+        self.attach(x, "a.bin", bytes(6_000_000)); self.attach(x, "b.bin", bytes(6_000_000))
+        self.bad("附件合计 12.0 MB，上限为 10 MB")
+
+    def test_attachment_old_version(self):
+        """提交过程中的旧版本也会公开，需要合并为一个提交。"""
+        x = claim(2, by="bob")
+        git("checkout", "-q", "-b", "pr")
+        for data in (os.urandom(15_000_000), None, b"1"):
+            self.attach(x, data=data) if data else (ROOT / f"problems/oracle-bones/files/{x}/a.csv").unlink()
+            git("add", "-A"); git("commit", "-q", "-m", "y")
+        git("checkout", "-q", "main")
+        self.assertIn("提交历史合计", "".join(check.run("main", "pr", "bob")["errors"]))
 
 
 FORM = {"相关记录编号": "way", "提交类型": "后续研究的结果", "结论": "[7b9lf] 的用法统计", "研究过程": "统计了全部用例", "依据": GOOD, "不确定之处": "_No response_", "待解决": "_No response_", "使用的 AI": "_No response_"}
@@ -323,6 +393,24 @@ class Web(unittest.TestCase):
         self.assertEqual((errors, x.parts["研究过程"]), ([], f"＃ 说明\n{code}"))
         x, errors = self.form(研究过程="统计如下\n```\nx = 1", 待解决="增加用例\n```\ny = 2")
         self.assertEqual((errors, list(x.parts)), ([], ["研究过程", "依据", "不确定之处", "待解决"]))
+
+    def test_form_files(self):
+        """表单中上传的文件保存为附件，正文中的链接改为仓库内的位置。"""
+        up = "https://github.com/user-attachments/"
+        img, csv, odd = up + "assets/" + "0" * 8 + "-0000-4000-8000-" + "0" * 12, up + "files/123/default.csv", up + "files/124/AGENTS.md"
+        text = f'---\nby: Eve\nai: {csv}\n---\n\n# 一\n\n<img width="5" alt="图" src="{img}" />\n![图]({img})\n[用例 表.csv]({csv})\n{odd}\nhttps://example.com/a.png'
+        store = {img: (b"p", "image/png"), csv: (b"c", "text/csv"), odd: (b"o", "text/plain")}
+        out, files, errors = webform.take_files(f"{E}/x-1.md", text, {}, store.get)
+        self.assertEqual((errors, files), ([], {f"problems/oracle-bones/files/x-1/{k}": v for k, v in [("file-1.png", b"p"), ("用例-表.csv", b"c"), ("file-3.md", b"o")]}))
+        self.assertEqual(out.split("\n")[2], f"ai: {csv}")
+        self.assertEqual(out.split("\n")[7:], ["![file-1.png](../files/x-1/file-1.png)"] * 2 + ["[用例-表.csv](../files/x-1/%E7%94%A8%E4%BE%8B-%E8%A1%A8.csv)", "[file-3.md](../files/x-1/file-3.md)", "https://example.com/a.png"])
+
+        two = webform.take_files(f"{E}/x-1.md", "---\n---\n" + "\n".join(f"[{n}]({up}files/{i}/x.csv)" for i, n in enumerate(("file-2.csv", "file-2.csv", "FILE-2.csv"))), {}, lambda u: (u.encode(), "text/csv"))[1]
+        self.assertEqual([p.split("/")[-1] for p in two], ["file-2.csv", "file-2-2.csv", "FILE-2-3.csv"])
+
+        def fail(url):
+            raise OSError
+        self.assertIn("下载失败", "".join(webform.take_files(f"{E}/x-1.md", text, {}, fail)[2]))
 
     def test_form_errors(self):
         self.assertIn("没有「王大勝」", "".join(self.form(依据=GOOD + "\n- H7008「王大勝」：不存在")[1]))

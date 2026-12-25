@@ -3,10 +3,14 @@
 表单内容只作为文字处理，不会运行。作者固定为提交表单的 GitHub 账号。
 """
 import json, os, re, subprocess, sys
+from http.client import HTTPException
+from pathlib import PurePosixPath
+from urllib.parse import quote, unquote
+from urllib.request import Request, urlopen
 from common import REPO, ROOT, api, bullets, notify, say, url
 import check as checker
 from build import safe
-from lib import World, code_lines, read_files, world
+from lib import IMAGES, World, code_lines, read_files, world
 
 FIELDS = {"相关记录编号": "target", "提交类型": "how", "结论": "title", "研究过程": "did", "依据": "proof", "不确定之处": "unsure", "待解决": "gap", "使用的 AI": "ai",
           "问题": "title", "问题说明": "gap"}
@@ -72,6 +76,57 @@ def to_entry(form, issue, w):
     return f"problems/{x.problem}/entries/{xid}.md", text, []
 
 
+# 拖入文本框的文件由 GitHub 保存，表单中只有链接。图片链接有 Markdown 和 HTML 两种写法
+UPLOAD = r"https://github\.com/user-attachments/(?:assets/[0-9a-f-]{36}|files/\d+/[^\s()<>\[\]\"']+)"
+UPLOADED = re.compile(rf"""<img\b[^<>]*?\bsrc="(?P<a>{UPLOAD})"[^<>]*>|!?\[(?P<label>[^\[\]\n]*)\]\((?P<b>{UPLOAD})\)|(?P<c>{UPLOAD})""")
+SUFFIX = {"image/png": ".png", "image/jpeg": ".jpg", "image/gif": ".gif", "image/webp": ".webp", "image/svg+xml": ".svg", "video/mp4": ".mp4", "video/quicktime": ".mov"}
+
+
+def download(url):
+    """返回 (内容, 类型)。最多读取到附件的上限。"""
+    with urlopen(Request(url, headers={"User-Agent": "OpenSciLang"}), timeout=60) as r:
+        return r.read(checker.ATTACHED_BYTES + 1), r.headers.get_content_type()
+
+
+def take_files(path, text, got, fetch=download):
+    """将表单中上传的文件保存为记录的附件，并把链接改为仓库内的位置。got 保存已下载的内容。返回 (正文, {路径: 内容}, 错误)。"""
+    xid, folder = PurePosixPath(path).stem, path.replace("/entries/", "/files/")[:-3]
+    names, files = {}, {}
+    head, text = text.split("\n---\n", 1)  # 字段中的链接不处理
+    head += "\n---\n"
+    for m in UPLOADED.finditer(text):
+        url = m["a"] or m["b"] or m["c"]
+        if url in names:
+            continue
+        if sum(map(len, files.values())) > checker.ATTACHED_BYTES:
+            break  # 已超过上限，由后续检查说明
+        try:
+            data, kind = got[url] = got.get(url) or fetch(url)
+        except (OSError, HTTPException):
+            return head + text, {}, [f"附件 {url} 下载失败。请稍后编辑此 Issue 并保存，以重新检查；仍然失败时请重新上传文件"]
+        tail = unquote(url.rsplit("/", 1)[1])
+        if "/assets/" in url:
+            name = f"file-{len(names) + 1}{SUFFIX.get(kind, '.bin')}"
+        else:  # GitHub 会改动网址中的文件名，优先使用链接文字中的原名
+            label = (m["label"] or "").strip()
+            same = PurePosixPath(label).suffix.lower() == PurePosixPath(tail).suffix.lower() != ""
+            name = re.sub(r"[\s\\/:*?\"<>|\x00-\x1f]+", "-", label if same else tail).strip("-. ")[-60:].lstrip("-. ")
+            if not name or checker.bad_name(f"{folder}/{name}"):
+                name = f"file-{len(names) + 1}{PurePosixPath(name).suffix}"
+        stem, end, used, k = PurePosixPath(name).stem, PurePosixPath(name).suffix, [n.casefold() for n in names.values()], 2
+        while name.casefold() in used:
+            name, k = f"{stem}-{k}{end}", k + 1
+        names[url] = name
+        files[f"{folder}/{name}"] = data
+
+    def swap(m):
+        name = names.get(m["a"] or m["b"] or m["c"])
+        if not name:
+            return m[0]
+        return f"{'!' if PurePosixPath(name).suffix.lower() in IMAGES else ''}[{name}](../files/{xid}/{quote(name)})"
+    return head + UPLOADED.sub(swap, text), files, []
+
+
 def git(*a):
     return subprocess.run(["git", *a], cwd=ROOT, check=True, capture_output=True, text=True).stdout
 
@@ -84,6 +139,7 @@ def main():
         return print("不是研究记录表单，跳过")
     if event["sender"]["login"] != issue["user"]["login"] or issue["user"]["type"] != "User":
         return print("只处理提交者本人的填写和修改")
+    got = {}
     for _ in range(3):
         git("fetch", "-q", "origin", "main")
         git("reset", "-q", "--hard", "origin/main")
@@ -92,9 +148,12 @@ def main():
         if any(x.get("issue") == str(n) for x in w.entries.values()):
             return print("该表单已处理")
         path, text, errors = to_entry(form, issue, w)
-        human = []
+        human, uploads = [], {}
+        if not errors:
+            text, uploads, errors = take_files(path, text, got)
         if not errors:
             errors, human, _, added = checker.entries(files, {path: text}, issue["user"]["login"], ("issue",))
+            errors += checker.attachments({p: len(d) for p, d in uploads.items()}, uploads.get, [path])[0]
             errors = [e.replace(f"{path}：", "") for e in errors]
             human = [e.replace(f"{path}：", "") for e in human]
         if errors:
@@ -103,7 +162,10 @@ def main():
         if human:
             return say(n, f"**检查未发现错误，以下情况需要维护者审核：**\n\n{bullets(human)}")
         (ROOT / path).write_text(text, encoding="utf-8")
-        git("add", "--", path)
+        for p, data in uploads.items():
+            (ROOT / p).parent.mkdir(parents=True, exist_ok=True)
+            (ROOT / p).write_bytes(data)
+        git("add", "-f", "--", path, *uploads)
         u = issue["user"]
         title = safe(world().entries[added[0]["id"]].title, 100)
         git("commit", "-q", f"--author={u['login']} <{u['id']}+{u['login']}@users.noreply.github.com>", "-m", f"{title} (#{n})")

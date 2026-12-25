@@ -1,6 +1,6 @@
 """读取研究记录，计算记录之间的关系和验证状态。只使用 Python 标准库。
 
-每条记录是一个文件：problems/课题/entries/编号.md。
+每条记录是一个文件：problems/课题/entries/编号.md，附件位于 problems/课题/files/编号/。
 记录之间有三种关系：from（后续研究）、uses（引用）、about + result（验证）。
 """
 import json, re, subprocess
@@ -24,6 +24,8 @@ WORDS = {"结果一致": "results agree", "结果不一致": "results disagree",
 LANGS = ("zh", "en")
 _lang = "en"
 ENTRY_PATH = re.compile(r"problems/([a-z0-9-]+)/entries/([a-z0-9][a-z0-9-]{1,90})\.md")
+FILE_PATH = re.compile(r"problems/([a-z0-9-]+)/files/([^/]+)/(.+)", re.S)
+IMAGES = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg"}
 STAMPED = re.compile(r"(\d{8}-\d{6})-([a-z0-9-]+?)-[0-9a-f]{4}")
 
 
@@ -64,23 +66,33 @@ def language(text):
 FENCE = re.compile(r"((?:\s|>|[-*+]\s|\d+[.)]\s)*)(`{3,}(?=[^`]*$)|~{3,})")
 
 
+def code_blocks(text):
+    """按代码块切分，返回 [(起始行的匹配结果, 各行, 是否有结束行)]。普通文字的匹配结果为 None。"""
+    lines, out, i, never = text.split("\n"), [], 0, {}
+    while i < len(lines):
+        m, stop = FENCE.match(lines[i]), None
+        # 某种标记已确定没有结束行时，后面同样或更长的标记也没有，不再重复查找
+        if m and len(m[2]) < never.get(m[2][0], 10**9):
+            end = re.compile(rf"[\s>]*{re.escape(m[2][0])}{{{len(m[2])},}}[ \t]*")
+            stop = next((j for j in range(i + 1, len(lines)) if end.fullmatch(lines[j])), None)
+            if not stop:
+                never[m[2][0]] = len(m[2])
+        if m:
+            out.append((m, lines[i:stop + 1] if stop else [lines[i]], bool(stop)))
+        elif out and not out[-1][0]:
+            out[-1][1].append(lines[i])
+        else:
+            out.append((None, [lines[i]], False))
+        i = stop + 1 if stop else i + 1
+    return out
+
+
 def code_lines(text):
     """逐行标明是否属于代码块（含首尾的标记行）。返回 ([(行, 是否代码)], 补上的结束行)。
     没有结束的代码块按普通文字处理，并给出结束行；其他情况结束行为空。"""
-    lines, out, i, end = text.split("\n"), [], 0, ""
-    while i < len(lines):
-        m = FENCE.match(lines[i])
-        stop = m and next((j for j in range(i + 1, len(lines))
-                           if re.fullmatch(rf"[\s>]*{re.escape(m[2][0])}{{{len(m[2])},}}\s*", lines[j])), None)
-        if stop:
-            out += [(x, True) for x in lines[i:stop + 1]]
-            i = stop + 1
-            continue
-        if m and not end:
-            end = re.sub(r"[^\s>]", " ", m[1]) + m[2]
-        out.append((lines[i], False))
-        i += 1
-    return out, end
+    blocks = code_blocks(text)
+    first = next((m for m, _, closed in blocks if m and not closed), None)
+    return [(x, closed) for _, lines, closed in blocks for x in lines], re.sub(r"[^\s>]", " ", first[1]) + first[2] if first else ""
 
 
 def parse(text):
@@ -102,7 +114,8 @@ def parse(text):
                 raise ValueError(f"{k.strip()} 的方括号没有闭合")
             v = [x.strip().strip("\"'") for x in v[1:-1].split(",") if x.strip()]
         head[k.strip()] = v
-    body = re.sub(r"<!--.*?-->", "", m[2], flags=re.S).replace("\r\n", "\n").strip()
+    noted, end, rest = m[2].rpartition("-->")  # 只在最后一个注释结束之前查找，避免反复搜索没有结束的注释
+    body = (re.sub(r"<!--.*?-->", "", noted + end, flags=re.S) + rest).replace("\r\n", "\n").strip()
     title, name, parts = "", None, OrderedDict()
     for line, code in code_lines(body)[0]:
         if not code and not title and (t := re.match(r"# +(.+)", line)):
@@ -346,6 +359,16 @@ def translate(w, root=ROOT):
             _, title, parts = parse("---\nlang: " + m[2] + "\n---\n" + p.read_text(encoding="utf-8"))
             w.entries[m[1]].other[m[2]] = (title, parts)
     return w
+
+
+def attached(x, root=ROOT):
+    """一条记录的附件：[(目录内的路径, 字节数)]。"""
+    d = root / "problems" / x.problem / "files" / x.id
+    return sorted((p.relative_to(d).as_posix(), p.stat().st_size) for p in d.rglob("*") if p.is_file())
+
+
+def size_text(n):
+    return tr(f"{n} 字节", f"{n} bytes") if n < 1000 else f"{n / 1000:.0f} KB" if n < 1_000_000 else f"{n / 1_000_000:.1f} MB"
 
 
 def world(root=ROOT):

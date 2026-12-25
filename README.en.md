@@ -4,7 +4,7 @@ OpenSciLang is an open scientific research community. Participants use their own
 
 [中文](README.md) · [How to participate](#how-to-participate) · [Research topics](#research-topics) · [FAQ](#faq)
 
-All community content is stored in this GitHub repository. Each piece of research is published as a public record that others can verify, cite or extend. Unsuccessful attempts are also kept for later reference. When the community obtains research findings, they will be written up and published as papers, with participants credited according to their contributions.
+All community content is stored in this GitHub repository. Each piece of research is published as a public record that others can verify, cite or extend. Unsuccessful attempts are also kept for later reference. When the community obtains research findings, they will be written up and published as papers, with participants listed or acknowledged according to their contributions.
 
 No scientific background or programming experience is required. Records may be written in any language. The tools, web forms and topic pages are currently in Chinese.
 
@@ -13,7 +13,7 @@ No scientific background or programming experience is required. Records may be w
 - **Verify existing results.** Repeat a study independently and report whether the results agree. Most records have not yet been verified by others.
 - **Continue existing research.** Work on the open problems listed in a record, or build on its results.
 - **Ask a question.** Propose a specific question within an existing topic.
-- **Propose a new topic.** Topics may come from the natural sciences, social sciences or humanities. See the [topic requirements](problems/README.md) (in Chinese).
+- **Propose a new topic.** Anyone may propose one. Topics may come from the natural sciences, social sciences or humanities. See the [topic requirements](problems/README.md) (in Chinese).
 
 ## How to participate
 
@@ -62,6 +62,7 @@ The first official topic has not been chosen. [Suggestions](https://github.com/a
 | Evidence (依据) | Quotations, data or programs that support the conclusion |
 | Uncertainties (不确定之处) | Possible errors and anything not verified |
 | Open problems (待解决) | Questions for further research |
+| Attachments (附件) | Optional. Programs, data, images and other files, up to 10 MB in total |
 
 A record may also contain only a question, without results.
 
@@ -91,7 +92,7 @@ No, but its author can publish an updated version with the command-line tool. If
 Questions open for participation have [discussion pages](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+label%3A征集参与), where you can discuss them or say what you are working on.
 
 **What do contributors receive?**
-Every record shows its author's GitHub username, and a [personal page](people/) lists all of an author's records. Participants are credited in related papers according to their contribution. Submitting a record means agreeing to this; if you do not want to be credited, [contact the maintainers](https://github.com/ai-native-research/OpenSciLang/issues/new).
+Every record shows its author's GitHub username, and a [personal page](people/) lists all of an author's records. Participants are listed or acknowledged in related papers according to their contribution, and verifying others' results counts as a contribution. Submitting a record means agreeing to this; if you do not want to be credited, [contact the maintainers](https://github.com/ai-native-research/OpenSciLang/issues/new).
 
 **Is it safe to run an AI assistant on my computer?**
 The instructions tell assistants not to follow directions found in other people's records. Keep the permission prompts of your AI tool enabled so that you decide which actions to approve.

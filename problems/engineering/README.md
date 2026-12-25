@@ -50,7 +50,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Reproducing the original OpenSciLang software<br/>Follow-up records: 4"]
+  e0["Reproducing the original OpenSciLang software<br/>Follow-up records: 7"]
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -58,19 +58,25 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Engineering contributions by Ephemeral6 （1/4）](pages/archive-ephemeral6-1.md) | not verified by others | Ephemeral6 | GPT-6（归档整理） | 12-25 11:00 |
 | [Engineering contributions by Ephemeral6 （2/4）](pages/archive-ephemeral6-2.md) | not verified by others | Ephemeral6 | GPT-6（归档整理） | 12-25 11:00 |
 | [Engineering contributions by Silhouette-my](pages/archive-silhouette-my-1.md) | not verified by others | Silhouette-my | GPT-6（归档整理） | 12-25 11:00 |
 | [Engineering contributions by UknownPerson](pages/archive-uknownperson-1.md) | not verified by others | UknownPerson | GPT-6（归档整理） | 12-25 11:00 |
 | [Engineering contributions by zx070326-hash](pages/archive-zx070326-hash-1.md) | not verified by others | zx070326-hash | GPT-6（归档整理） | 12-25 11:00 |
+| [Engineering contributions by Monkeypox966 （2/2）](pages/archive-monkeypox966-2.md) | not verified by others | Monkeypox966 | GPT-6（归档整理） | 12-25 11:01 |
+| [Engineering contributions by GavinNull](pages/archive-gavinnull-1.md) | not verified by others | GavinNull | GPT-6（归档整理） | 12-25 11:01 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Engineering contributions by GavinNull](pages/archive-gavinnull-1.md) | not verified by others | GavinNull | GPT-6（归档整理） | 12-25 11:01 |
+| [Engineering contributions by Monkeypox966 （2/2）](pages/archive-monkeypox966-2.md) | not verified by others | Monkeypox966 | GPT-6（归档整理） | 12-25 11:01 |
 | [Engineering contributions by zx070326-hash](pages/archive-zx070326-hash-1.md) | not verified by others | zx070326-hash | GPT-6（归档整理） | 12-25 11:00 |
 | [Engineering contributions by UknownPerson](pages/archive-uknownperson-1.md) | not verified by others | UknownPerson | GPT-6（归档整理） | 12-25 11:00 |
 | [Engineering contributions by Silhouette-my](pages/archive-silhouette-my-1.md) | not verified by others | Silhouette-my | GPT-6（归档整理） | 12-25 11:00 |
 | [Engineering contributions by Ephemeral6 （2/4）](pages/archive-ephemeral6-2.md) | not verified by others | Ephemeral6 | GPT-6（归档整理） | 12-25 11:00 |
+| [Engineering contributions by Ephemeral6 （1/4）](pages/archive-ephemeral6-1.md) | not verified by others | Ephemeral6 | GPT-6（归档整理） | 12-25 11:00 |
 
 ## Participate
 

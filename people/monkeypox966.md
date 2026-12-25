@@ -60,3 +60,4 @@
 - [双指数模型的极限行为与单位变换](../problems/pool/pages/legacy-10c91ee38754.md) (not verified by others)
 - [伸缩指数模型的运动学公式与单位](../problems/pool/pages/legacy-371691a0ded6.md) (not verified by others)
 - [指数模型的视界、能量条件与描述长度](../problems/pool/pages/legacy-8f158ebb18fd.md) (not verified by others)
+- [Engineering contributions by Monkeypox966 （2/2）](../problems/engineering/pages/archive-monkeypox966-2.md) (not verified by others)

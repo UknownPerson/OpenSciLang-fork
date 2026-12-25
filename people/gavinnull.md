@@ -68,3 +68,4 @@
 - [裂纹模型中 ω 展开式的误差能否满足给定上界](../problems/pool/pages/legacy-273ae7260f43.md) (not verified by others)
 - [气水混合腔容抗公式中体积模量的平方是否量纲相容](../problems/pool/pages/legacy-101a4667bb92.md) (not verified by others)
 - ["A “6–37% difference” in planetary temperatures holds only in degrees Celsius; in kelvins it is 0.4–30.2%"](../problems/paper-check/pages/planet-temperature-percent.md) (not verified by others)
+- [Engineering contributions by GavinNull](../problems/engineering/pages/archive-gavinnull-1.md) (not verified by others)

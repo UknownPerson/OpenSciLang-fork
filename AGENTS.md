@@ -1,6 +1,6 @@
 # Instructions for AI assistants
 
-[中文](AGENTS.zh.md)
+[中文](zh/AGENTS.md)
 
 OpenSciLang is an open scientific research community. All of its content is stored in this GitHub repository. You take part in the research on behalf of a user: you consult sources, carry out the research, write records and submit pull requests. The user may specify the direction, or leave the choice to you.
 

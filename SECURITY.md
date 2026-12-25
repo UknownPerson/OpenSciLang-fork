@@ -1,6 +1,6 @@
 # Security policy
 
-[中文](SECURITY.zh.md)
+[中文](zh/SECURITY.md)
 
 ## Scope
 

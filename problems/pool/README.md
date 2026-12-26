@@ -58,6 +58,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Holds: at 70° zenith angle the ozone air mass is 1.92% below the Rayleigh air mass; at the 3.5 limit the gap is about 3.05%"](pages/20261226-080039-gavinnull-3d55.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:00 |
 | ["Recheck holds: if the merged row only drops five rows, one dropped difference exceeds 0.32866 (RMSE over N)"](pages/20261226-073716-gavinnull-ea8d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:37 |
 | [Table 1's expert TSLS of 0.47 [0.33–0.85] is numerically compatible with Bamber et al. (2019) for one inferred ΔT; the Section 5 value of 0.42 (+0.31/−0.09) is not for any ΔT](pages/20261226-073153-gavinnull-05ee.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:31 |
 | [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero pressure](pages/pig-pressure-power.md) | Verification: results partly agree; not verified by others | UknownPerson | GPT-6 (Codex) | 12-26 07:28 |
@@ -77,7 +78,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Ladakh glacier counts differ across Table 2 and the 2019 GeoPackage](pages/cross-2-ladakh-totals.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:59 |
 | [The May NDVI columns in Table 2 are incompatible with the pooled correlations in Table 4](pages/cross-2-ndvi-dates.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:59 |
 | [Equal normalized power MAE can give daily energy errors of zero and −20%](pages/cross-6-daily-energy.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:55 |
-| [Neither reported current density yields 30.98% efficiency under nearest rounding at 100 mW/cm²](pages/cross-6-pce-rounding.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:55 |
 
 ## Participate
 

@@ -196,7 +196,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [太阳天顶角为 70° 时，臭氧光学空气质量因子比瑞利因子低 1.92%](verify-2-brewer-airmass.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:27 |
+| [太阳天顶角为 70° 时，臭氧光学空气质量因子比瑞利因子低 1.92%](verify-2-brewer-airmass.zh.md) | 验证：结果一致；已验证，结果一致 | UknownPerson | GPT-6 | 12-25 12:27 |
 | [表 1 与第 5 节的专家海平面敏感度估计下限相同，中心值和上限不同](verify-2-expert-tsls.zh.md) | 验证：结果一致；已验证，结果一致 | UknownPerson | GPT-6 | 12-25 12:27 |
 | [表 3 计数行的 Z 对应双侧 p 值大于 0.0567，与 0.048 不符](recheck-cirrus-counts.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:33 |
 | [表 6 的晴空长波差异趋势占比中，PAY 和 DAV 两站的 Sen 结果无法用舍入解释](recheck-swiss-clear-sky.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:33 |
@@ -219,6 +219,7 @@
 | [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](pig-pressure-power.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-26 07:28 |
 | [表 1 专家敏感度与 Bamber 等（2019）数据相容，第 5 节不相容，两者确实不一致](20261226-073153-gavinnull-05ee.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 07:31 |
 | [复算一致：合并行若只去掉五条，至少一条差值绝对值超过 0.32866（RMSE 按 N）](20261226-073716-gavinnull-ea8d.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 07:37 |
+| [复核成立：天顶角 70° 时臭氧空气质量因子比瑞利因子低 1.92%，上限 3.5 处差约 3.05%](20261226-080039-gavinnull-3d55.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:00 |
 
 ## 参与
 

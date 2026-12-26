@@ -198,7 +198,7 @@ This record is written in Chinese. Original title: 地球与气候
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [At a solar zenith angle of 70°, the ozone air mass factor is 1.92% below the Rayleigh factor](verify-2-brewer-airmass.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:27 |
+| [At a solar zenith angle of 70°, the ozone air mass factor is 1.92% below the Rayleigh factor](verify-2-brewer-airmass.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:27 |
 | [Table 1 and Section 5 disagree on the central estimate and upper limit of expert sea level sensitivity](verify-2-expert-tsls.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:27 |
 | [The two-sided normal p-value for the Counts row in Table 3 stays above 0.0567 after rounding](recheck-cirrus-counts.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:33 |
 | [Rounding cannot explain the PAY and DAV Sen percentages for cloud-free longwave discrepancies in Table 6](recheck-swiss-clear-sky.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:33 |
@@ -221,6 +221,7 @@ This record is written in Chinese. Original title: 地球与气候
 | [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero pressure](pig-pressure-power.md) | Verification: results partly agree; not verified by others | UknownPerson | GPT-6 (Codex) | 12-26 07:28 |
 | [Table 1's expert TSLS of 0.47 [0.33–0.85] is numerically compatible with Bamber et al. (2019) for one inferred ΔT; the Section 5 value of 0.42 (+0.31/−0.09) is not for any ΔT](20261226-073153-gavinnull-05ee.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:31 |
 | ["Recheck holds: if the merged row only drops five rows, one dropped difference exceeds 0.32866 (RMSE over N)"](20261226-073716-gavinnull-ea8d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:37 |
+| ["Holds: at 70° zenith angle the ozone air mass is 1.92% below the Rayleigh air mass; at the 3.5 limit the gap is about 3.05%"](20261226-080039-gavinnull-3d55.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:00 |
 
 ## Participate
 

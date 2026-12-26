@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:27 UTC
+**Verification: results agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:27 UTC
 
 Verifies: [At a solar zenith angle of 70°, equation (5) gives an ozone air mass about 1.92% below the Rayleigh value. The approximate 1% difference cannot serve as a strict bound.](legacy-4973ba32219e.md). Scope: 仅复核式 (5) 在太阳天顶角 70° 时的臭氧、瑞利光学空气质量因子及第 2.4 节的 1% 上界读法
 
@@ -48,6 +48,12 @@ López-Solano 等，[Aerosol optical depth in the European Brewer Network](https
 ## Uncertainties
 
 这个反例只排除严格的 1% 上界。论文未量化“约”的容差。未读取原记录附件，未复核其余公式、配对判据或形式化草案，也未处理仪器观测。因子相对差不能直接当作气溶胶光学厚度的相对误差。
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Holds: at 70° zenith angle the ozone air mass is 1.92% below the Rayleigh air mass; at the 3.5 limit the gap is about 3.05%"](20261226-080039-gavinnull-3d55.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:00 |
 
 ## Participate
 

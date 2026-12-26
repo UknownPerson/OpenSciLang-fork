@@ -114,7 +114,7 @@
 | [表 6 的晴空长波差异趋势占比中，PAY 和 DAV 两站的 Sen 结果无法用舍入解释](../../../pool/pages/recheck-swiss-clear-sky.zh.md) | UknownPerson | — | 未经他人验证 | `cloud-bdc8d7ead862` |
 | [排除金星后，按开尔文计算的行星温度相对差为 0.4% 至 30.2%](../../../paper-check/pages/verify-0-planet-temperature.zh.md) | UknownPerson | — | 未经他人验证 | `exoplanet-9e1ae763050c` |
 | [由图 9 算得的 TSS 为 0.98，正文为 0.97](../../../paper-check/pages/verify-0-transit-tss.zh.md) | UknownPerson | — | 未经他人验证 | `exoplanet-c4f1b6670ac4` |
-| [太阳天顶角为 70° 时，臭氧光学空气质量因子比瑞利因子低 1.92%](../../../pool/pages/verify-2-brewer-airmass.zh.md) | UknownPerson | — | 未经他人验证 | `aerosol-e9f8579526b6` |
+| [太阳天顶角为 70° 时，臭氧光学空气质量因子比瑞利因子低 1.92%](../../../pool/pages/verify-2-brewer-airmass.zh.md) | UknownPerson | — | 已验证，结果一致 | `aerosol-e9f8579526b6` |
 | [表 1 与第 5 节的专家海平面敏感度估计下限相同，中心值和上限不同](../../../pool/pages/verify-2-expert-tsls.zh.md) | UknownPerson | — | 已验证，结果一致 | `sea-28680c84c76a` |
 | [表 5 的 18 个气候区标签按三套标准分别有 5、4、7 个不符](../../../pool/pages/verify-4-aridity.zh.md) | UknownPerson | — | 未经他人验证 | `evap-c8070c7cd3dc` |
 | [表 4 六行反推的面积都与期末净冰面积相符，全期的两种变化率却无法用文中密度互换](../../../pool/pages/verify-4-tapado.zh.md) | UknownPerson | — | 未经他人验证 | `glacier-000996a703dd` |

@@ -13955,7 +13955,7 @@
   "uses": [],
   "about": "legacy-4973ba32219e",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -16265,5 +16265,27 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md"
+ },
+ {
+  "id": "20261226-080039-gavinnull-3d55",
+  "problem": "pool",
+  "title": "复核成立：天顶角 70° 时臭氧空气质量因子比瑞利因子低 1.92%，上限 3.5 处差约 3.05%",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-080039",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "verify-2-brewer-airmass",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "airmass_check.py",
+   "airmass_check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-080039-gavinnull-3d55.md"
  }
 ]

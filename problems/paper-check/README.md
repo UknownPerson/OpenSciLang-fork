@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**587 related records** including 17 in this topic and 570 from the verification pool.
+**588 related records** including 17 in this topic and 571 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 

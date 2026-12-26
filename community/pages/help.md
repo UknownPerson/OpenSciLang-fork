@@ -32,7 +32,7 @@ python3 tools/hub.py assist --minutes 30
   - Trace one affected citation and test whether the inference survives without it.
 - [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · UknownPerson
   - Repeat one disputed step independently, then compare both sets of assumptions and results.
-- [Audit of Hank et al. (2026) TC BASLI-VGS Pine Island Glacier: 1/293 likelihood tempering rank reversal, Eq.](../../problems/pool/pages/legacy-914daa779fb4.md) · Feynman724
+- [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../../problems/pool/pages/legacy-033313c2ccbe.md) · Feynman724
   - Repeat one disputed step independently, then compare both sets of assumptions and results.
 
 **What to share**　The discrepancy, evidence and effect on the conclusion.

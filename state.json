@@ -13104,7 +13104,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -17377,5 +17377,35 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261226-103154-gavinnull-4b8e.md"
+ },
+ {
+  "id": "kmec-bottom-balance",
+  "problem": "pool",
+  "title": "Kmec 等图 4 的末行收支能解释储水差额，排水机制仍待确认",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "GPT-6.3 Astra (Codex, gpt-6.3-astra)",
+  "decided": "ai",
+  "at": "20261226-103949",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-033313c2ccbe",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "budget_slices.zip",
+   "claim.json",
+   "kmec_82.py",
+   "kmec_budget.py",
+   "kmec_data.py",
+   "kmec_extra.py",
+   "kmec_labels.py",
+   "minutes.csv",
+   "ranges.tsv",
+   "review_checks.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/kmec-bottom-balance.md"
  }
 ]

@@ -38,6 +38,7 @@ Attachments are provided by participants and are not checked for security. Read 
 ## Reusable methods
 
 - 区间位移的年率范围能否与印刷区间相交 · [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs from Table 6](pages/agua-negra-dod.md)
+- 单位厚度水量收支残差 · [The bottom-row balance accounts for the storage deficit in Kmec et al. without identifying the drainage mechanism](pages/kmec-bottom-balance.md)
 - solar-wind-stretched-wave · [Solar wind spectra checked — a peak coefficient of 1/8 and an initial rise with both frequency shifts](pages/solarwind-sweeping.md)
 
 ## Historical relationships
@@ -53,7 +54,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 22 |
 | [Earth and climate](pages/pool-earth.md) | 174 | 174 | 146 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 38 |
-| [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 62 |
+| [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 61 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 29 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 35 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 22 |
@@ -63,6 +64,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [The bottom-row balance accounts for the storage deficit in Kmec et al. without identifying the drainage mechanism](pages/kmec-bottom-balance.md) | Verification: results partly agree; not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:39 |
 | ["Holds: at N = 20 and k = π/10, lowering the Courant number from 0.5 to 0.25 increases the accumulated phase lag at fixed time by 24.93% (record states 24.94%, a last-digit rounding difference)"](pages/20261226-095708-gavinnull-6def.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:57 |
 | [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs from Table 6](pages/agua-negra-dod.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 09:39 |
 | ["Geibel et al. (2022) point mass balance audit: most r2021 findings reproduce; the claim that all 109 Unteraar rows are inflated ~9.5x does not"](pages/20261226-092808-gavinnull-67d5.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:28 |
@@ -82,7 +84,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | ["Holds: three smooth exact channel flows with ∇²u = 0 and u ＞ 0 at an interior point refute Dou's (2022) single-point singularity criterion"](pages/20261226-082322-gavinnull-bd4f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:23 |
 | [All 48 HVG λ values in Table 1 of Koikkalainen et al. (2025) reproduce from the public data and equal 9/10 of the k=4–13 slope; the checked complexity numbers also agree](pages/20261226-081539-gavinnull-545c.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:15 |
 | ["Independent recomputation: the alternative scheme and the standard scheme with corrected axis equation are first order in time, midpoint Crank–Nicolson second order"](pages/20261226-080234-gavinnull-dde7.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:02 |
-| ["Holds: at 70° zenith angle the ozone air mass is 1.92% below the Rayleigh air mass; at the 3.5 limit the gap is about 3.05%"](pages/20261226-080039-gavinnull-3d55.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:00 |
 
 ## Participate
 

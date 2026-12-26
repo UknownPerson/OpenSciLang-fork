@@ -51,6 +51,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 - [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.md) · verified, results agree
 - ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab giant pulses may be swapped"](../../../problems/paper-check/pages/crab-pulses-swapped-columns.md) · verified, results agree
+- [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../../../problems/pool/pages/legacy-033313c2ccbe.md) · verified, conclusions differ
 - [Audit of Hank et al. (2026) TC BASLI-VGS Pine Island Glacier: 1/293 likelihood tempering rank reversal, Eq.](../../../problems/pool/pages/legacy-914daa779fb4.md) · verified, conclusions differ
 - [Falsified whole-TP p＆lt;0.05 trends, conflicting East-West partitions, 496 vs 515 mm mass contradiction, SEBS Eqs. (2)/(6)/(8) bugs, and ERA5 cross-paper audit of Han et…](../../../problems/pool/pages/legacy-be0220429f34.md) · verified, conclusions differ
 - [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied Eq. (1)/539 Density Model, 10x Unteraar Unit Corruption ＆ UG1 Cross-Paper Contr…](../../../problems/pool/pages/legacy-71e3eaaafc0d.md) · verified, conclusions differ
@@ -85,8 +86,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [The bottom-row balance accounts for the storage deficit in Kmec et al. without identifying the drainage mechanism](../../../problems/pool/pages/kmec-bottom-balance.md) · Verification: results partly agree; not verified by others
 - [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](../../../problems/paper-check/pages/20261226-102204-gavinnull-5730.md) · Verification: results agree; not verified by others
 - ["Verified: the 13.08% in the 2018 source is the share of 5,411 breast cancer patients who died of breast cancer, not a share of cancer deaths"](../../../problems/paper-check/pages/20261226-102005-gavinnull-44cf.md) · Verification: results agree; not verified by others
 - [Independent check confirms that two equal halves can average to 0.97 only if one half has at most 58795 transit curves (about 39.2%)](../../../problems/paper-check/pages/20261226-100741-gavinnull-604a.md) · Verification: results agree; not verified by others
 - ["Holds: at N = 20 and k = π/10, lowering the Courant number from 0.5 to 0.25 increases the accumulated phase lag at fixed time by 24.93% (record states 24.94%, a last-di…](../../../problems/pool/pages/20261226-095708-gavinnull-6def.md) · Verification: results agree; not verified by others
-- [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs from Table 6](../../../problems/pool/pages/agua-negra-dod.md) · Verification: results agree; not verified by others

@@ -20,7 +20,6 @@
 | 2025 | [Numerical simulation study of porous media heat exchangers based on the porous media substitution model](https://doi.org/10.1088/1742-6596/3041/1/012020)  | `porous-abbffd43c7f3` | [1](../../../pool/pages/legacy-182150597cbf.zh.md) |
 | 2024 | [Experimental investigation of the interplay between transverse mixing and pH reaction in porous media](https://doi.org/10.5194/hess-28-4755-2024)  | `porous-236c338041ec` | [1](../../../pool/pages/legacy-e463023b61a1.zh.md) |
 | 2024 | [Modeling 2D gravity-driven flow in unsaturated porous media for different infiltration rates](https://doi.org/10.5194/hess-28-4947-2024)  | `porous-ccb457f1afa7` | [1](../../../pool/pages/legacy-f33ab5bd585d.zh.md) |
-| 2023 | [Semi-continuum modeling of unsaturated porous media flow to explain Bauters' paradox](https://doi.org/10.5194/hess-27-1279-2023)  | `porous-cfc9d73bb55e` | [1](../../../pool/pages/legacy-033313c2ccbe.zh.md) |
 | 2022 | [Exact Solutions for Gravity-Segregated Flows in Porous Media](https://doi.org/10.3390/math10142455)  | `porous-664d11b70093` | [1](../../../pool/pages/legacy-d725221dc91f.zh.md) |
 | 2021 | [Asymmetric invasion in anisotropic porous media](https://doi.org/10.1103/physreve.104.045103)  | `porous-d41d197acf69` | [1](../../../pool/pages/legacy-e9153f230291.zh.md) |
 | 2021 | [Effects of Velocity and Permeability on Tracer Dispersion in Porous Media](https://doi.org/10.3390/app11104411)  | `porous-2adf13e29d5e` | [1](../../../pool/pages/legacy-c2f83264f1dd.zh.md) |
@@ -157,6 +156,7 @@
 | 2023 | [Parameters Estimation in a Time-Fractiona Parabolic System of Porous Media](https://doi.org/10.3390/fractalfract7060443)  | `porous-38730140e47d` | — |
 | 2023 | [Salt Polygons and Porous Media Convection](https://doi.org/10.1103/physrevx.13.011025)  | `porous-b01d430aee8f` | — |
 | 2023 | [Seismoelectric Effect of Oil-Wetted Porous Media Containing Two-Phase Flow](https://doi.org/10.3390/electronics12020346)  | `porous-448978f5634a` | — |
+| 2023 | [Semi-continuum modeling of unsaturated porous media flow to explain Bauters' paradox](https://doi.org/10.5194/hess-27-1279-2023)  | `porous-cfc9d73bb55e` | [1](../../../pool/pages/legacy-033313c2ccbe.zh.md) |
 | 2023 | [Snap-Off during Imbibition in Porous Media: Mechanisms, Influencing Factors, and Impacts](https://doi.org/10.3390/eng4040163)  | `porous-f0d667537204` | — |
 | 2023 | [Status of Foam as a Liquid Blocking Agent in Porous Media: A Review](https://doi.org/10.3390/en16135063)  | `porous-86a015c0158b` | — |
 | 2023 | [Suppressing Viscous Fingering in Porous Media with Wetting Gradient](https://doi.org/10.3390/ma16072601)  | `porous-cc0075751526` | — |

@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [流体力学](pool-fluids.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 05:11 UTC
+**已验证，结论有分歧** · Feynman724 · 12-25 05:11 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/26c337efaf594f9427c75fe82010b39af680a853/contributions/porous-cfc9d73bb55e/semi-continuum-units-hysteresis-table2-audit.json)。
 
@@ -38,6 +38,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-033313c2ccbe/original.json)，59 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [Kmec 等图 4 的末行收支能解释储水差额，排水机制仍待确认](kmec-bottom-balance.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:39 |
 
 ## 参与
 

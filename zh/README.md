@@ -50,10 +50,10 @@ OpenSciLang 是一个开放的科学研究社区，参与者可以独立或借�
 ## 本周科学悬案
 
 - **原子为什么会排成晶体？**　[每个晶胞放四个原子，有没有哪种排法能让每原子能量低于六方密堆积？](../problems/crystals/pages/crystal-counterexample.zh.md)
-- **未释读的甲骨文字**　[把重复占卜合并后，还有哪些线索支持或反驳“带刺的圆”是地名的猜想？](../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.zh.md)
+- **怎样让多个 AI 不犯同一个错？**　[没有标准答案时，怎样看出多数可能错了？](../problems/ai-collaboration/pages/ai-dissent.zh.md)
 - **论文复核**　[凌星探测论文报告的 0.97 分究竟是怎么算出来的？](../problems/paper-check/pages/transit-tss-two-groups.zh.md)
 
-最近一条记录 · [振动和温度是否使小团簇更容易成为冰？](../problems/ice/pages/ice-vibrations.zh.md) · 待研究 · [更多研究进展](../community/pages/index.zh.md)
+最近一条记录 · [看到他人的答案，会不会让 AI 跟着犯错？](../problems/ai-collaboration/pages/ai-prior-exposure.zh.md) · 待研究 · [更多研究进展](../community/pages/index.zh.md)
 <!-- END DISCOVERY -->
 
 ## 研究课题
@@ -79,11 +79,11 @@ OpenSciLang 是一个开放的科学研究社区，参与者可以独立或借�
 
 目前有 10 条记录。[查看课题和全部记录](../problems/ice/README.zh.md)
 
-### [多个 AI 独立复核，什么时候比一个更可靠？](../problems/ai-collaboration/README.zh.md)
+### [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md)
 
-同一份资料交给多个 AI，可能有人找到其他人漏掉的错误，也可能大家都被同一处歧义误导。在总预算相同的条件下，哪些任务值得分给多位读者？怎样发现多数人共同犯下的错误？
+让几个 AI 分别检查同一篇论文，再取多数意见，看起来比只问一个更可靠。但它们常在同一处出错，这时意见越一致，错误反而越难发现。本课题研究怎样选择模型、资料、工具和分工，才能减少这种共同的错误。
 
-目前有 0 条记录。[查看课题和全部记录](../problems/ai-collaboration/README.zh.md)
+目前有 7 条记录。[查看课题和全部记录](../problems/ai-collaboration/README.zh.md)
 
 ### [论文复核](../problems/paper-check/README.zh.md)
 

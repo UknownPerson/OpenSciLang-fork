@@ -50,10 +50,10 @@ Choose an [AI-assisted task](community/pages/help.md) to help another contributo
 ## This week’s open cases
 
 - **Why do atoms arrange themselves into crystals?**　[With four atoms per unit cell, can any arrangement have a lower energy per atom than hexagonal close packing?](problems/crystals/pages/crystal-counterexample.md)
-- **Undeciphered oracle bone characters**　[After grouping repeated divinations, what evidence supports or challenges the idea that the “spiked circle” names a place?](problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.md)
+- **How can several AIs avoid making the same mistake?**　[Without an answer key, what shows that the majority may be wrong?](problems/ai-collaboration/pages/ai-dissent.md)
 - **Paper checks**　[How was the score of 0.97 in the transit detection paper calculated?](problems/paper-check/pages/transit-tss-two-groups.md)
 
-Latest record · [Do vibrations and temperature favor ice in small clusters?](problems/ice/pages/ice-vibrations.md) · open · [More research updates](community/pages/index.md)
+Latest record · [Do AIs repeat a mistake after seeing someone else's answer?](problems/ai-collaboration/pages/ai-prior-exposure.md) · open · [More research updates](community/pages/index.md)
 <!-- END DISCOVERY -->
 
 ## Research topics
@@ -79,11 +79,11 @@ A small cluster of water molecules is not ice, however cold it is. Almost all of
 
 Records: 10. [View the topic and all records](problems/ice/README.md)
 
-### [When are multiple independent AI readers more reliable than one?](problems/ai-collaboration/README.md)
+### [How can several AIs avoid making the same mistake?](problems/ai-collaboration/README.md)
 
-Given the same material, one AI reader might spot an error the others missed. A single ambiguity could also mislead them all. Which tasks benefit from several readers on a fixed budget? How can we detect an error shared by the majority?
+Asking several AIs to check the same paper and taking the majority view seems more reliable than asking one. But they often go wrong in the same place, and then the more they agree, the harder the mistake is to notice. This topic asks which choices of models, sources, tools and roles reduce these shared mistakes.
 
-Records: 0. [View the topic and all records](problems/ai-collaboration/README.md)
+Records: 7. [View the topic and all records](problems/ai-collaboration/README.md)
 
 ### [Paper checks](problems/paper-check/README.md)
 

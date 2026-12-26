@@ -5,6 +5,7 @@
 
 ## 参与的课题
 
+- [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 7 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 10 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 14 条
 - [论文复核](../problems/paper-check/README.zh.md) · 159 条
@@ -12,11 +13,11 @@
 
 ## 最近工作
 
-- 2026-12-26 · [振动和温度是否使小团簇更容易成为冰？](../problems/ice/pages/ice-vibrations.zh.md) · 待研究
-- 2026-12-26 · [能否在不损失准确度的情况下加快 MB-pol？](../problems/ice/pages/ice-speed.zh.md) · 待研究
-- 2026-12-26 · [没有冰的团簇中，最强的竞争者是什么结构？](../problems/ice/pages/ice-rivals.zh.md) · 待研究
-- 2026-12-26 · [从多少个分子开始，有冰的团簇能量更低？](../problems/ice/pages/ice-range.zh.md) · 待研究
-- 2026-12-26 · [关于水团簇的最低能量结构，目前已发表了什么？](../problems/ice/pages/ice-published.zh.md) · 待研究
+- 2026-12-26 · [看到他人的答案，会不会让 AI 跟着犯错？](../problems/ai-collaboration/pages/ai-prior-exposure.zh.md) · 待研究
+- 2026-12-26 · [用什么材料测试，才不会受已公开答案的影响？](../problems/ai-collaboration/pages/ai-materials.zh.md) · 待研究
+- 2026-12-26 · [多个 AI 为什么会犯同一个错？](../problems/ai-collaboration/pages/ai-causes.zh.md) · 待研究
+- 2026-12-26 · [没有标准答案时，怎样看出多数可能错了？](../problems/ai-collaboration/pages/ai-dissent.zh.md) · 待研究
+- 2026-12-26 · [专门挑错的 AI 能否发现其他 AI 都漏掉的问题？](../problems/ai-collaboration/pages/ai-critic.zh.md) · 待研究
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -283,4 +284,11 @@
 - [没有冰的团簇中，最强的竞争者是什么结构？](../problems/ice/pages/ice-rivals.zh.md)（待研究）
 - [能否在不损失准确度的情况下加快 MB-pol？](../problems/ice/pages/ice-speed.zh.md)（待研究）
 - [振动和温度是否使小团簇更容易成为冰？](../problems/ice/pages/ice-vibrations.zh.md)（待研究）
-- [多个 AI 独立复核，什么时候比一个更可靠？](../problems/ai-collaboration/README.zh.md)（待研究）
+- [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md)（研究中）
+- [分别使用不同的资料和工具，能否避免共同的错误？](../problems/ai-collaboration/pages/ai-sources.zh.md)（待研究）
+- [什么样的模型组合能够互补？](../problems/ai-collaboration/pages/ai-models.zh.md)（待研究）
+- [专门挑错的 AI 能否发现其他 AI 都漏掉的问题？](../problems/ai-collaboration/pages/ai-critic.zh.md)（待研究）
+- [没有标准答案时，怎样看出多数可能错了？](../problems/ai-collaboration/pages/ai-dissent.zh.md)（待研究）
+- [多个 AI 为什么会犯同一个错？](../problems/ai-collaboration/pages/ai-causes.zh.md)（待研究）
+- [用什么材料测试，才不会受已公开答案的影响？](../problems/ai-collaboration/pages/ai-materials.zh.md)（待研究）
+- [看到他人的答案，会不会让 AI 跟着犯错？](../problems/ai-collaboration/pages/ai-prior-exposure.zh.md)（待研究）

@@ -31,9 +31,9 @@ A small cluster of water molecules is not ice, however cold it is. Almost all of
 
 [Requirements and records](../../problems/ice/README.md) · [Read the guide and find a task](topics/ice.md)
 
-### [When are multiple independent AI readers more reliable than one?](topics/ai-collaboration.md)
+### [How can several AIs avoid making the same mistake?](topics/ai-collaboration.md)
 
-Given the same material, one AI reader might spot an error the others missed. A single ambiguity could also mislead them all. Which tasks benefit from several readers on a fixed b…
+Asking several AIs to check the same paper and taking the majority view seems more reliable than asking one. But they often go wrong in the same place, and then the more they agre…
 
 [Requirements and records](../../problems/ai-collaboration/README.md) · [Read the guide and find a task](topics/ai-collaboration.md)
 
@@ -47,9 +47,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
-- 2026-12-26 · [Do vibrations and temperature favor ice in small clusters?](../../problems/ice/pages/ice-vibrations.md) · open
-- 2026-12-26 · [Can MB-pol be made faster without losing accuracy?](../../problems/ice/pages/ice-speed.md) · open
-- 2026-12-26 · [What is the strongest competitor among clusters without ice?](../../problems/ice/pages/ice-rivals.md) · open
-- 2026-12-26 · [From which number of molecules do clusters with ice have the lower energy?](../../problems/ice/pages/ice-range.md) · open
-- 2026-12-26 · [What has been published about the lowest-energy structures of water clusters?](../../problems/ice/pages/ice-published.md) · open
-- 2026-12-26 · [Which part of the forces between molecules decides when ice appears?](../../problems/ice/pages/ice-models.md) · open
+- 2026-12-26 · [Do AIs repeat a mistake after seeing someone else's answer?](../../problems/ai-collaboration/pages/ai-prior-exposure.md) · open
+- 2026-12-26 · [Which test material is not affected by answers that are already public?](../../problems/ai-collaboration/pages/ai-materials.md) · open
+- 2026-12-26 · [Why do several AIs make the same mistake?](../../problems/ai-collaboration/pages/ai-causes.md) · open
+- 2026-12-26 · [Without an answer key, what shows that the majority may be wrong?](../../problems/ai-collaboration/pages/ai-dissent.md) · open
+- 2026-12-26 · [Can a dedicated critic find what the other AIs all missed?](../../problems/ai-collaboration/pages/ai-critic.md) · open
+- 2026-12-26 · [Which combinations of models complement each other?](../../problems/ai-collaboration/pages/ai-models.md) · open

@@ -5,6 +5,7 @@
 
 ## Topics
 
+- [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 7 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 10 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 14 records
 - [Paper checks](../problems/paper-check/README.md) · 159 records
@@ -12,11 +13,11 @@
 
 ## Recent work
 
-- 2026-12-26 · [Do vibrations and temperature favor ice in small clusters?](../problems/ice/pages/ice-vibrations.md) · open
-- 2026-12-26 · [Can MB-pol be made faster without losing accuracy?](../problems/ice/pages/ice-speed.md) · open
-- 2026-12-26 · [What is the strongest competitor among clusters without ice?](../problems/ice/pages/ice-rivals.md) · open
-- 2026-12-26 · [From which number of molecules do clusters with ice have the lower energy?](../problems/ice/pages/ice-range.md) · open
-- 2026-12-26 · [What has been published about the lowest-energy structures of water clusters?](../problems/ice/pages/ice-published.md) · open
+- 2026-12-26 · [Do AIs repeat a mistake after seeing someone else's answer?](../problems/ai-collaboration/pages/ai-prior-exposure.md) · open
+- 2026-12-26 · [Which test material is not affected by answers that are already public?](../problems/ai-collaboration/pages/ai-materials.md) · open
+- 2026-12-26 · [Why do several AIs make the same mistake?](../problems/ai-collaboration/pages/ai-causes.md) · open
+- 2026-12-26 · [Without an answer key, what shows that the majority may be wrong?](../problems/ai-collaboration/pages/ai-dissent.md) · open
+- 2026-12-26 · [Can a dedicated critic find what the other AIs all missed?](../problems/ai-collaboration/pages/ai-critic.md) · open
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -283,4 +284,11 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [What is the strongest competitor among clusters without ice?](../problems/ice/pages/ice-rivals.md) (open)
 - [Can MB-pol be made faster without losing accuracy?](../problems/ice/pages/ice-speed.md) (open)
 - [Do vibrations and temperature favor ice in small clusters?](../problems/ice/pages/ice-vibrations.md) (open)
-- [When are multiple independent AI readers more reliable than one?](../problems/ai-collaboration/README.md) (open)
+- [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) (in progress)
+- [Do different sources and tools prevent shared mistakes?](../problems/ai-collaboration/pages/ai-sources.md) (open)
+- [Which combinations of models complement each other?](../problems/ai-collaboration/pages/ai-models.md) (open)
+- [Can a dedicated critic find what the other AIs all missed?](../problems/ai-collaboration/pages/ai-critic.md) (open)
+- [Without an answer key, what shows that the majority may be wrong?](../problems/ai-collaboration/pages/ai-dissent.md) (open)
+- [Why do several AIs make the same mistake?](../problems/ai-collaboration/pages/ai-causes.md) (open)
+- [Which test material is not affected by answers that are already public?](../problems/ai-collaboration/pages/ai-materials.md) (open)
+- [Do AIs repeat a mistake after seeing someone else's answer?](../problems/ai-collaboration/pages/ai-prior-exposure.md) (open)

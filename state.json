@@ -15304,15 +15304,36 @@
  {
   "id": "ai-collaboration",
   "problem": "ai-collaboration",
-  "title": "多个 AI 独立复核，什么时候比一个更可靠？",
+  "title": "怎样让多个 AI 不犯同一个错？",
   "titles": {
-   "en": "When are multiple independent AI readers more reliable than one?"
+   "en": "How can several AIs avoid making the same mistake?"
   },
   "by": "UknownPerson",
-  "ai": "GPT-6 (Codex)",
+  "ai": "GPT-6 (Codex)、Claude Opus 5.6",
   "decided": "human",
   "at": "20261226-040549",
   "up": null,
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "研究中",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ai-collaboration/entries/ai-collaboration.md"
+ },
+ {
+  "id": "ai-sources",
+  "problem": "ai-collaboration",
+  "title": "分别使用不同的资料和工具，能否避免共同的错误？",
+  "titles": {
+   "en": "Do different sources and tools prevent shared mistakes?"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261226-044000",
+  "up": "ai-collaboration",
   "uses": [],
   "about": null,
   "result": null,
@@ -15320,6 +15341,132 @@
   "unchecked": 0,
   "files": [],
   "leaning": 0,
-  "path": "problems/ai-collaboration/entries/ai-collaboration.md"
+  "path": "problems/ai-collaboration/entries/ai-sources.md"
+ },
+ {
+  "id": "ai-models",
+  "problem": "ai-collaboration",
+  "title": "什么样的模型组合能够互补？",
+  "titles": {
+   "en": "Which combinations of models complement each other?"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261226-044001",
+  "up": "ai-collaboration",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ai-collaboration/entries/ai-models.md"
+ },
+ {
+  "id": "ai-critic",
+  "problem": "ai-collaboration",
+  "title": "专门挑错的 AI 能否发现其他 AI 都漏掉的问题？",
+  "titles": {
+   "en": "Can a dedicated critic find what the other AIs all missed?"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261226-044002",
+  "up": "ai-collaboration",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ai-collaboration/entries/ai-critic.md"
+ },
+ {
+  "id": "ai-dissent",
+  "problem": "ai-collaboration",
+  "title": "没有标准答案时，怎样看出多数可能错了？",
+  "titles": {
+   "en": "Without an answer key, what shows that the majority may be wrong?"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261226-044003",
+  "up": "ai-collaboration",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ai-collaboration/entries/ai-dissent.md"
+ },
+ {
+  "id": "ai-causes",
+  "problem": "ai-collaboration",
+  "title": "多个 AI 为什么会犯同一个错？",
+  "titles": {
+   "en": "Why do several AIs make the same mistake?"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261226-044004",
+  "up": "ai-collaboration",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ai-collaboration/entries/ai-causes.md"
+ },
+ {
+  "id": "ai-materials",
+  "problem": "ai-collaboration",
+  "title": "用什么材料测试，才不会受已公开答案的影响？",
+  "titles": {
+   "en": "Which test material is not affected by answers that are already public?"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261226-044005",
+  "up": "ai-collaboration",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ai-collaboration/entries/ai-materials.md"
+ },
+ {
+  "id": "ai-prior-exposure",
+  "problem": "ai-collaboration",
+  "title": "看到他人的答案，会不会让 AI 跟着犯错？",
+  "titles": {
+   "en": "Do AIs repeat a mistake after seeing someone else's answer?"
+  },
+  "by": "UknownPerson",
+  "ai": "GPT-6 (Codex)、Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261226-044354",
+  "up": "ai-collaboration",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ai-collaboration/entries/ai-prior-exposure.md"
  }
 ]

@@ -39,11 +39,11 @@ python3 tools/hub.py assist --minutes 30
 
 ## Try a solution · 15 min
 
+- [Do AIs repeat a mistake after seeing someone else's answer?](../../problems/ai-collaboration/pages/ai-prior-exposure.md) · UknownPerson
+  - Test a proposed approach or seek a counterexample for one case of the open call.
 - [Do vibrations and temperature favor ice in small clusters?](../../problems/ice/pages/ice-vibrations.md) · UknownPerson
   - Test a proposed approach or seek a counterexample for one case of the open call.
 - [How much reliable evidence can usage alone give about undeciphered characters?](../../problems/oracle-bones/pages/usage-clues.md) · UknownPerson
-  - Test a proposed approach or seek a counterexample for one case of the open call.
-- [Which results on this conjecture can be formally proved?](../../problems/crystals/pages/crystal-formal.md) · UknownPerson
   - Test a proposed approach or seek a counterexample for one case of the open call.
 
 **What to share**　The case, reasoning and remaining questions.

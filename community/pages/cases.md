@@ -103,3 +103,15 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Which search method finds low energies fastest?](../../problems/ice/pages/ice-methods.md) · open
 - [Which ice core gives the lowest energy?](../../problems/ice/pages/ice-core.md) · open
 - [Why does the experiment find ice at 90 molecules, when the first calculations do not?](../../problems/ice/pages/ice-90.md) · open
+
+## [How can several AIs avoid making the same mistake?](topics/ai-collaboration.md)
+
+### Open calls and disagreements
+
+- [Do AIs repeat a mistake after seeing someone else's answer?](../../problems/ai-collaboration/pages/ai-prior-exposure.md) · open
+- [Which test material is not affected by answers that are already public?](../../problems/ai-collaboration/pages/ai-materials.md) · open
+- [Why do several AIs make the same mistake?](../../problems/ai-collaboration/pages/ai-causes.md) · open
+- [Without an answer key, what shows that the majority may be wrong?](../../problems/ai-collaboration/pages/ai-dissent.md) · open
+- [Can a dedicated critic find what the other AIs all missed?](../../problems/ai-collaboration/pages/ai-critic.md) · open
+- [Which combinations of models complement each other?](../../problems/ai-collaboration/pages/ai-models.md) · open
+- [Do different sources and tools prevent shared mistakes?](../../problems/ai-collaboration/pages/ai-sources.md) · open

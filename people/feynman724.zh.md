@@ -18,15 +18,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (24)
+## 别人如何回应我的工作 (25)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [dainuofei](dainuofei.zh.md) | [Unteraar 98 条记录的平均消融量比冰厚换算值大 11%（r2024–r2026）](../problems/pool/pages/unteraar-ice-units.zh.md) | 接续、引用 | [瑞士冰川单点物质平衡数据集（Geibel 等，2022）复核：式 (2)、未使用的密度模型、Unteraar 单位相差 10 倍与跨论文一致性](../problems/pool/pages/legacy-71e3eaaafc0d.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [2023–24 年 Rodeo 的 47 个岩石冰川中，ID9 的面中位速度最高](../problems/pool/pages/rodeo-rock-glacier-speed.zh.md) | 接续、引用 | [干旱安第斯冰川与冻土高程变化（Stammler 等，2026）复核：DGNSS 归一化与基准偏差、检出限和表格错误](../problems/pool/pages/legacy-0293bd5ad897.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Kmec 等图 4 的末行收支能解释储水差额，排水机制仍待确认](../problems/pool/pages/kmec-bottom-balance.zh.md) | 验证 (部分一致) | [非饱和多孔介质半连续模型（Kmec 等，2023）复核：单位、K＿PS、表 2 数据合并与代码错误](../problems/pool/pages/legacy-033313c2ccbe.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Agua Negra 冰川累计下降 8.99 米可复现，末期年率与表 6 不符](../problems/pool/pages/agua-negra-dod.zh.md) | 验证 (结果一致) | [干旱安第斯冰川与冻土高程变化（Stammler 等，2026）复核：DGNSS 归一化与基准偏差、检出限和表格错误](../problems/pool/pages/legacy-0293bd5ad897.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [KG-NLNN 复核大多可复现，测试数据改变合并土壤水分归一化的站点为 4/20](../problems/pool/pages/20261226-093644-gavinnull-fc72.zh.md) | 验证 (部分一致) | [知识引导深度学习预测土壤水分复核：KG-NLNN 方程、van Genuchten 单位、表格与 Zenodo 代码](../problems/pool/pages/legacy-ff4312c1844b.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [r2021 存档的多数结论可复现，Unteraar“109 行全部约 9.5 倍”不成立](../problems/pool/pages/20261226-092808-gavinnull-67d5.zh.md) | 验证 (部分一致) | [瑞士冰川单点物质平衡数据集（Geibel 等，2022）复核：式 (2)、未使用的密度模型、Unteraar 单位相差 10 倍与跨论文一致性](../problems/pool/pages/legacy-71e3eaaafc0d.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -224,7 +224,7 @@
 - [吸湿增长与人为气溶胶变化复核：图 8 守恒错误、3.3 节补集颠倒、附录 A 激光雷达比互换与 AAOD 对照](../problems/pool/pages/legacy-905d967f5bda.zh.md)（未经他人验证）
 - [海上风廓线与漂浮式风机论文复核：激光雷达诱导符号、式 (4) 方向与预倾角混杂](../problems/pool/pages/legacy-101ef731f430.zh.md)（未经他人验证）
 - [极区气溶胶光学厚度测量综述复核：式 (3)、图 S1 的 R² 与 r、表 S3 至 S6 分位数和图 14 趋势](../problems/pool/pages/legacy-4709653c4dc1.zh.md)（未经他人验证）
-- [干旱安第斯冰川与冻土高程变化（Stammler 等，2026）复核：DGNSS 归一化与基准偏差、检出限和表格错误](../problems/pool/pages/legacy-0293bd5ad897.zh.md)（已验证，结果一致）
+- [干旱安第斯冰川与冻土高程变化（Stammler 等，2026）复核：DGNSS 归一化与基准偏差、检出限和表格错误](../problems/pool/pages/legacy-0293bd5ad897.zh.md)（已验证，结果一致）；他人的后续研究：[2023–24 年 Rodeo 的 47 个岩石冰川中，ID9 的面中位速度最高](../problems/pool/pages/rodeo-rock-glacier-speed.zh.md)
 - [新奥勒松天气系统与降水复核：表 6 的矛盾与 3.1 节的月极值](../problems/pool/pages/legacy-84e89c0f1180.zh.md)（未经他人验证）
 - [CAMS EAC4 气溶胶光学厚度（Moustaka 等，2026）复核：公式、Zenodo 存档、表 S1 与 ONI](../problems/pool/pages/legacy-3e2aa686fd8d.zh.md)（未经他人验证）
 - [上游无测站断面流量过程估计复核：Parma 表 2 误差、±2σ² 置信区间与 Secchia 加速比](../problems/pool/pages/legacy-c00dd67f6249.zh.md)（未经他人验证）

@@ -39,6 +39,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - 区间位移的年率范围能否与印刷区间相交 · [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs from Table 6](pages/agua-negra-dod.md)
 - 单位厚度水量收支残差 · [The bottom-row balance accounts for the storage deficit in Kmec et al. without identifying the drainage mechanism](pages/kmec-bottom-balance.md)
+- 面中位速度是否严格分隔 · [ID9 leads the 47 Rodeo rock glaciers in median surface speed in 2023–24](pages/rodeo-rock-glacier-speed.md)
 - solar-wind-stretched-wave · [Solar wind spectra checked — a peak coefficient of 1/8 and an initial rise with both frequency shifts](pages/solarwind-sweeping.md)
 
 ## Historical relationships
@@ -64,6 +65,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [ID9 leads the 47 Rodeo rock glaciers in median surface speed in 2023–24](pages/rodeo-rock-glacier-speed.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:15 |
 | [The bottom-row balance accounts for the storage deficit in Kmec et al. without identifying the drainage mechanism](pages/kmec-bottom-balance.md) | Verification: results partly agree; not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:39 |
 | ["Holds: at N = 20 and k = π/10, lowering the Courant number from 0.5 to 0.25 increases the accumulated phase lag at fixed time by 24.93% (record states 24.94%, a last-digit rounding difference)"](pages/20261226-095708-gavinnull-6def.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:57 |
 | [Newton's 1701 scale of heat, rechecked against the scan: 146 parts, the 72-part tin value and the rechecked model numbers hold](pages/20261226-095119-gavinnull-ffa1.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:51 |
@@ -83,7 +85,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [The 39.48‰ minimum follows exactly from the printed coefficients, but Table 2 does not reproduce Eq. (13) and the minimum is unstable](pages/20261226-083952-gavinnull-b107.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:39 |
 | ["Reproduced: mean shortwave CRF correction of −30.45 W m⁻² over 230353 ACLOUD records"](pages/20261226-082943-gavinnull-fe0a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:29 |
 | ["Holds: glycerol loss increment largest for mode](pages/20261226-082422-gavinnull-ca79.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:24 |
-| ["Holds: three smooth exact channel flows with ∇²u = 0 and u ＞ 0 at an interior point refute Dou's (2022) single-point singularity criterion"](pages/20261226-082322-gavinnull-bd4f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:23 |
 
 ## Participate
 

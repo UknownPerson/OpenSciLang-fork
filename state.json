@@ -13270,7 +13270,7 @@
   "files": [
    "original.json"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/pool/entries/legacy-0293bd5ad897.md"
  },
  {
@@ -17551,6 +17551,56 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/zhou-bu-rong.md"
+ },
+ {
+  "id": "rodeo-rock-glacier-speed",
+  "problem": "pool",
+  "title": "2023–24 年 Rodeo 的 47 个岩石冰川中，ID9 的面中位速度最高",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "GPT-6.3 Astra (Codex, gpt-6.3-astra)",
+  "decided": "ai",
+  "at": "20261226-111506",
+  "up": "legacy-0293bd5ad897",
+  "uses": [
+   "legacy-0293bd5ad897",
+   "agua-negra-dod"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "RUN.md",
+   "analyze.py",
+   "audit.csv",
+   "audit.py",
+   "audit_stdlib.py",
+   "claim.json",
+   "cohort.csv",
+   "inputs.csv",
+   "legacy_check.py",
+   "limits.csv",
+   "limits.py",
+   "profile_s5.py",
+   "rank.csv",
+   "recheck.py",
+   "residuals.md",
+   "results.csv",
+   "s2.csv",
+   "s5.csv",
+   "scale.csv",
+   "scale.py",
+   "sources.py",
+   "subsets.py",
+   "t5.csv",
+   "t7.csv",
+   "threshold.csv",
+   "threshold.py",
+   "verify_inputs.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/rodeo-rock-glacier-speed.md"
  },
  {
   "id": "unteraar-ice-units",

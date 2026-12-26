@@ -83,6 +83,10 @@ Agua Negra 在 2024–2025 年 T 片的整格内部有效观测固定时，即�
 
 `python3 tools/hub.py replay agua-negra-dod`
 
+## Cited by
+
+- [ID9 leads the 47 Rodeo rock glaciers in median surface speed in 2023–24](rodeo-rock-glacier-speed.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

@@ -43,6 +43,12 @@
 |---|---|---|---|---|
 | [Agua Negra 冰川累计下降 8.99 米可复现，末期年率与表 6 不符](agua-negra-dod.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 09:39 |
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [2023–24 年 Rodeo 的 47 个岩石冰川中，ID9 的面中位速度最高](rodeo-rock-glacier-speed.zh.md) | 未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:15 |
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

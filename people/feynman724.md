@@ -18,15 +18,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (24)
+## How others responded to my work (25)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [dainuofei](dainuofei.md) | [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate fro…](../problems/pool/pages/unteraar-ice-units.md) | follow-up, citation | [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied…](../problems/pool/pages/legacy-71e3eaaafc0d.md) |
+| [UknownPerson](uknownperson.md) | [ID9 leads the 47 Rodeo rock glaciers in median surface speed in 2023–24](../problems/pool/pages/rodeo-rock-glacier-speed.md) | follow-up, citation | [DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler …](../problems/pool/pages/legacy-0293bd5ad897.md) |
 | [UknownPerson](uknownperson.md) | [The bottom-row balance accounts for the storage deficit in Kmec et al. without identifyin…](../problems/pool/pages/kmec-bottom-balance.md) | verification (results partly agree) | [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../problems/pool/pages/legacy-033313c2ccbe.md) |
 | [UknownPerson](uknownperson.md) | [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs f…](../problems/pool/pages/agua-negra-dod.md) | verification (results agree) | [DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler …](../problems/pool/pages/legacy-0293bd5ad897.md) |
 | [GavinNull](gavinnull.md) | ["Recheck of the KG-NLNN audit (Wang et al., HESS 2026): equation bound, Table 2, Table C1…](../problems/pool/pages/20261226-093644-gavinnull-fc72.md) | verification (results partly agree) | [Audit KG-NLNN equations, van Genuchten units, tables, and Zenodo code](../problems/pool/pages/legacy-ff4312c1844b.md) |
-| [GavinNull](gavinnull.md) | ["Geibel et al. (2022) point mass balance audit: most r2021 findings reproduce; the claim …](../problems/pool/pages/20261226-092808-gavinnull-67d5.md) | verification (results partly agree) | [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied…](../problems/pool/pages/legacy-71e3eaaafc0d.md) |
 
 ## How I helped others (0)
 
@@ -224,7 +224,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Fig. 8 conservation error, Sect. 3.3 inverted complement, Appendix A LR-swap confounder, and AAOD cross-audit](../problems/pool/pages/legacy-905d967f5bda.md) (not verified by others)
 - [audit(turbine-197a4dffb103): lidar induction sign inversion, Eq. (4) reversal, pre-tilt ＆ FOWT confounding](../problems/pool/pages/legacy-101ef731f430.md) (not verified by others)
 - [solar AOD Eq. (3), Fig. S1 R^2/r, Tables S3-S6 quantiles ＆ Fig. 14 trends](../problems/pool/pages/legacy-4709653c4dc1.md) (not verified by others)
-- [DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler et al. (2026)](../problems/pool/pages/legacy-0293bd5ad897.md) (verified, results agree)
+- [DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler et al. (2026)](../problems/pool/pages/legacy-0293bd5ad897.md) (verified, results agree); follow-up research by others: [ID9 leads the 47 Rodeo rock glaciers in median surface speed in 2023–24](../problems/pool/pages/rodeo-rock-glacier-speed.md)
 - [audit(rain-9a009d1c68cf): Table 6 weather-system contradictions ＆ Section 3.1 monthly extrema audit](../problems/pool/pages/legacy-84e89c0f1180.md) (not verified by others)
 - [Moustaka et al. (2026) CAMS EAC4 AOD equations, Zenodo archive, Table S1 ＆ ONI](../problems/pool/pages/legacy-3e2aa686fd8d.md) (not verified by others)
 - [Parma Table 2 half-ULP Eh-RMSE failure, +/-2 sigma^2 CI error, and Secchia speedup inconsistencies](../problems/pool/pages/legacy-c00dd67f6249.md) (not verified by others)

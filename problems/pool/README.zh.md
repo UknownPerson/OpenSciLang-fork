@@ -39,6 +39,7 @@
 
 - 区间位移的年率范围能否与印刷区间相交 · [Agua Negra 冰川累计下降 8.99 米可复现，末期年率与表 6 不符](pages/agua-negra-dod.zh.md)
 - 单位厚度水量收支残差 · [Kmec 等图 4 的末行收支能解释储水差额，排水机制仍待确认](pages/kmec-bottom-balance.zh.md)
+- 面中位速度是否严格分隔 · [2023–24 年 Rodeo 的 47 个岩石冰川中，ID9 的面中位速度最高](pages/rodeo-rock-glacier-speed.zh.md)
 - solar-wind-stretched-wave · [太阳风密度谱复核一致：峰频系数为 1/8，保留频移后低频段可以先上升](pages/solarwind-sweeping.zh.md)
 
 ## 历史关系
@@ -64,6 +65,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [2023–24 年 Rodeo 的 47 个岩石冰川中，ID9 的面中位速度最高](pages/rodeo-rock-glacier-speed.zh.md) | 未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:15 |
 | [Kmec 等图 4 的末行收支能解释储水差额，排水机制仍待确认](pages/kmec-bottom-balance.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:39 |
 | [复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）](pages/20261226-095708-gavinnull-6def.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:57 |
 | [对照 1701 年原刊扫描，146 份、72 份差异和冷却模型数值均成立](pages/20261226-095119-gavinnull-ffa1.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:51 |
@@ -83,7 +85,6 @@
 | [39.48‰ 由印刷系数精确得出，但表 2 重拟合不能重现式 (13)，极小点不稳](pages/20261226-083952-gavinnull-b107.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:39 |
 | [复算一致：ACLOUD 230353 条记录的短波订正均值为 −30.45 W m⁻²](pages/20261226-082943-gavinnull-fe0a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:29 |
 | [复核成立：甘油插损增量 #4 最大，按接触长度折算 #9 最大；图 6 标注与表 2 不符](pages/20261226-082422-gavinnull-ca79.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:24 |
-| [复核成立：三组光滑槽道精确解在内点有 ∇²u = 0 且 u ＞ 0，推翻 Dou（2022）的单点奇点判据](pages/20261226-082322-gavinnull-bd4f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:23 |
 
 ## 参与
 

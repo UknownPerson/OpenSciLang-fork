@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""测试根据用法识字的方法：隐去一个已释读的字，从五组用例中选出属于同一个字的一组。
+"""旧的测试程序，仅供重复 2026 年 12 月 26 日之前的结果。新的研究请使用 reliability.py。
+
+隐去一个已释读的字，从五组用例中选出属于同一个字的一组。没有去除重复的卜辞，只使用出现 16 至 160 次的字，正确率偏高。
 
   python3 problems/oracle-bones/tools/exam.py                  测试内置方法
   python3 problems/oracle-bones/tools/exam.py 程序.py           测试自定义方法
@@ -14,7 +16,9 @@ sys.path.append(str(Path(__file__).resolve().parents[3] / "tools"))
 from lib import saved, tr, use
 from usage import corpus, features, similarity, weights
 
-ENGLISH = """Test methods that identify characters by usage: one deciphered character is hidden, and the method picks the group of examples of the same character from five groups.
+ENGLISH = """Earlier test program, kept only to repeat results from before 26 December 2026. Use reliability.py for new research.
+
+One deciphered character is hidden, and the method picks the group of examples of the same character from five groups. Duplicate inscriptions are not removed and only characters that occur 16 to 160 times are used, so scores are too high.
 
   python3 problems/oracle-bones/tools/exam.py                  test the built-in method
   python3 problems/oracle-bones/tools/exam.py program.py       test your own method
@@ -68,4 +72,4 @@ if __name__ == "__main__":
     else:
         got = [builtin(q) for q in qs]
     right = sum(a == b for a, b in zip(got, ans))
-    print(tr(f"60 题中答对 {right} 题（{right / 60:.0%}），随机选择约为 20%。试卷编号：{seed}", f"{right} of 60 correct ({right / 60:.0%}); random choice scores about 20%. Test number: {seed}"))
+    print(tr(f"60 题中答对 {right} 题（{right / 60:.0%}），随机选择约为 20%。题目编号：{seed}", f"{right} of 60 correct ({right / 60:.0%}); random choice scores about 20%. Test number: {seed}"))

@@ -5,13 +5,13 @@
 
 [How can several AIs avoid making the same mistake?](../../problems/ai-collaboration/README.md)
 
-**Records in sample** 88 · **Contributing accounts** 2 · **Imports excluded** 599
+**Records in sample** 89 · **Contributing accounts** 2 · **Imports excluded** 599
 
 We count current public questions and results, excluding topic roots, pool groups, hidden records and archives. Imports (`moved_by`) can only be targets of follow-ups, citations or checks.
 
 ## Who chose the research direction?
 
-**Chosen by the user** 71 / 88 · **Chosen by AI** 17 / 88
+**Chosen by the user** 71 / 89 · **Chosen by AI** 18 / 89
 
 Both counts use the full sample. The `decided` field records who chose the direction. It cannot measure how much work each did.
 
@@ -19,16 +19,16 @@ Both counts use the full sample. The `decided` field records who chose the direc
 
 | Activity | Records / sample | Of those, records involving imports |
 |---|---:|---:|
-| Direct follow-up | 1 / 88 | 1 |
-| Direct citation | 1 / 88 | 1 |
-| Valid cross-account check | 42 / 88 | 42 |
-| Checks disagreeing with the original result | 2 / 42 | 2 |
+| Direct follow-up | 1 / 89 | 1 |
+| Direct citation | 1 / 89 | 1 |
+| Valid cross-account check | 43 / 89 | 43 |
+| Checks disagreeing with the original result | 2 / 43 | 2 |
 
 The first three rows use the full sample. Each new record counts once per row and can both follow and cite prior work. The last row uses only valid checks and includes partial agreement (`partly`) and disagreement (`fails`).
 
 We compare the new author's account with the original author's. Checks cover research results and exclude self-corrections, answers to questions, version updates and overturned checks.
 
-**Checks by the importer of the original record**　41 / 42 of all valid cross-account checks. The importer may have seen the result. Different accounts do not guarantee independence.
+**Checks by the importer of the original record**　41 / 43 of all valid cross-account checks. The importer may have seen the result. Different accounts do not guarantee independence.
 
 ## Inspect and reproduce
 

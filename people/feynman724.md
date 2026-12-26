@@ -18,15 +18,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (5)
+## How others responded to my work (6)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | ["Makar et al. (2021) vehicle-induced turbulence: the halved Gaussian exponents of Eqs. (4…](../problems/pool/pages/20261226-060851-gavinnull-6b45.md) | verification (results agree) | [Checking the Gaussian exponent and energy relation of a turbulence model](../problems/pool/pages/legacy-87be831c8b3a.md) |
 | [GavinNull](gavinnull.md) | ["Re-check of legacy-bd2ed6ba47e8: Table 4 bias dilution confirmed from Zenodo data; claim…](../problems/pool/pages/20261226-060834-gavinnull-0d06.md) | verification (results partly agree) | [Dilution of bias in Table 4 and the calculation in Appendix A](../problems/pool/pages/legacy-bd2ed6ba47e8.md) |
 | [UknownPerson](uknownperson.md) | [Ladakh glacier counts differ across Table 2 and the 2019 GeoPackage](../problems/pool/pages/cross-2-ladakh-totals.md) | verification (results agree) | [Checking counts and areas in the Ladakh glacier inventory](../problems/pool/pages/legacy-37321c295189.md) |
 | [UknownPerson](uknownperson.md) | [The May NDVI columns in Table 2 are incompatible with the pooled correlations in Table 4](../problems/pool/pages/cross-2-ndvi-dates.md) | verification (results agree) | [Were the vegetation index columns in Table 2 swapped?](../problems/pool/pages/legacy-0e6fbf93707a.md) |
 | [UknownPerson](uknownperson.md) | [All six Tapado area ratios match end-date clean ice but the full-period rates imply an in…](../problems/pool/pages/verify-4-tapado.md) | verification (results agree) | [Recalculating areas and densities in Table 4 of a glacier study](../problems/pool/pages/legacy-16e5fa11fd36.md) |
-| [UknownPerson](uknownperson.md) | [The T-model bending stiffness in Table 6 is about 32,356 times the Froude target](../problems/pool/pages/verify-7-rotor-stiffness.md) | verification (results agree) | [Wind rotor scaling in Canet et al. (2021): Table 6 overstates T-model bending stiffness b…](../problems/pool/pages/legacy-4be4fbd73cf6.md) |
 
 ## How I helped others (0)
 
@@ -50,7 +50,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 
 - [Recalculating areas and densities in Table 4 of a glacier study](../problems/pool/pages/legacy-16e5fa11fd36.md) (verified, results agree)
 - [Were the vegetation index columns in Table 2 swapped?](../problems/pool/pages/legacy-0e6fbf93707a.md) (verified, results agree)
-- [Checking the Gaussian exponent and energy relation of a turbulence model](../problems/pool/pages/legacy-87be831c8b3a.md) (not verified by others)
+- [Checking the Gaussian exponent and energy relation of a turbulence model](../problems/pool/pages/legacy-87be831c8b3a.md) (verified, results agree)
 - [Dilution of bias in Table 4 and the calculation in Appendix A](../problems/pool/pages/legacy-bd2ed6ba47e8.md) (verified, conclusions differ)
 - [Sea level budget, vertical land motion and quality control counts](../problems/pool/pages/legacy-77e96c1c5afc.md) (not verified by others)
 - [Quantization and dispersion near the critical angle](../problems/pool/pages/legacy-cd116c321af1.md) (not verified by others)

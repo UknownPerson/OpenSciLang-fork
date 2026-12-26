@@ -81,7 +81,7 @@
 | [Turbulence modulation in particle-laden stationary homogeneous isotropic turbulence using one-dimensional turbulence](https://doi.org/10.1103/physrevfluids.5.044308) | [Reλ = 70 的湍流谱图未给出拟合指数和区间](legacy-87cb5e4e1a4a.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
 | [Two-Dimensional Shallow Water Equations: A Comparative Study of Modern Approaches](https://doi.org/10.5772/geet.20260020) | [重建的中心差分格式可保持平底静水 20 步不变](legacy-f86ca6245087.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 | [Use of simple analytical solutions in the calibration of shallow water equation debris flow models](https://doi.org/10.5194/esurf-13-665-2025) | [浅水模型校准中的解析解（Bonomelli 等，2025）复核：Sobol 式 (8) 颠倒、Bingham 式 (21) 符号、陡坡极限与表 3、表 5](legacy-58ff110f978e.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [Vehicle-induced turbulence and atmospheric pollution](https://doi.org/10.5194/acp-21-12291-2021) | [湍流模型高斯指数和能量关系的核对](legacy-87be831c8b3a.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Vehicle-induced turbulence and atmospheric pollution](https://doi.org/10.5194/acp-21-12291-2021) | [湍流模型高斯指数和能量关系的核对](legacy-87be831c8b3a.zh.md) | 反例 | 已验证，结果一致 | Feynman724 |
 | [Wind Reversal in Bubbly Natural Convection](https://doi.org/10.3390/app10228242) | [固定瑞利数与普朗特数时，加入蒸汽气泡使平均努塞尔数升至约 2.78 倍](legacy-a8e20d975bf8.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 
 ## 后续研究
@@ -90,6 +90,7 @@
 |---|---|---|---|---|
 | [按论文标注的单位，泵功率密度应为式（14）计算值的 100 倍](recheck-pump-power-units.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:33 |
 | [采用表 4 物性，适用范围内 70 个努塞尔数有 7 个预测误差超过 15%](recheck-fin-tube-nusselt.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:33 |
+| [式 (4)/(8) 指数确为式 (3) 值的一半，计入平方根后图 4(b) 也用了减半指数](20261226-060851-gavinnull-6b45.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
 
 ## 参与
 

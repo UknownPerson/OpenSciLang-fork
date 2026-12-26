@@ -24,7 +24,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Improving on Atmospheric Turbulence Profiles Derived from Dual Beacon Hartmann Turbulence Sensor Measurements](https://doi.org/10.3390/app12125822)  | `turbulence-b47234a77831` | [1](../../../pool/pages/legacy-e3c8b6d8c140.md) |
 | 2021 | [On turbulence models and lidar measurements for wind turbine control](https://doi.org/10.5194/wes-6-1491-2021)  | `turbulence-da033816af5d` | [1](../../../pool/pages/legacy-3292398fa71a.md) |
 | 2021 | [Simplified Transition and Turbulence Modeling for Oscillatory Pipe Flows](https://doi.org/10.3390/en14051410)  | `turbulence-22e2e951a389` | [1](../../../pool/pages/legacy-c0e9a32ab98e.md) |
-| 2021 | [Vehicle-induced turbulence and atmospheric pollution](https://doi.org/10.5194/acp-21-12291-2021)  | `turbulence-b7b8d8d8d698` | [1](../../../pool/pages/legacy-87be831c8b3a.md) |
 | 2020 | [Turbulence modulation in particle-laden stationary homogeneous isotropic turbulence using one-dimensional turbulence](https://doi.org/10.1103/physrevfluids.5.044308)  | `turbulence-bf66a1f72d6d` | [1](../../../pool/pages/legacy-87cb5e4e1a4a.md) |
 
 ## Other candidates
@@ -180,6 +179,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2021 | [Turbulence Intensity Modulation by Micropolar Fluids](https://doi.org/10.3390/fluids6060195)  | `turbulence-3f370fb20c21` | — |
 | 2021 | [Universal Return to Isotropy of Inhomogeneous Atmospheric Boundary Layer Turbulence](https://doi.org/10.1103/physrevlett.126.194501)  | `turbulence-ab8beab1a49e` | — |
 | 2021 | [Unraveling the Secrets of Turbulence in a Fluid Puff](https://doi.org/10.1103/physrevlett.127.094501)  | `turbulence-49dd8daae180` | — |
+| 2021 | [Vehicle-induced turbulence and atmospheric pollution](https://doi.org/10.5194/acp-21-12291-2021)  | `turbulence-b7b8d8d8d698` | [1](../../../pool/pages/legacy-87be831c8b3a.md) |
 | 2020 | [Atmospheric Turbulence Study with Deep Machine Learning of Intensity Scintillation Patterns](https://doi.org/10.3390/app10228136)  | `turbulence-1e9bebcea6d2` | — |
 | 2020 | [Binary Neutron Star Merger Simulations with a Calibrated Turbulence Model](https://doi.org/10.3390/sym12081249)  | `turbulence-42d0f7a2c772` | — |
 | 2020 | [Capturing Velocity Gradients and Particle Rotation Rates in Turbulence](https://doi.org/10.1103/physrevlett.125.224501)  | `turbulence-2603f16df77c` | — |

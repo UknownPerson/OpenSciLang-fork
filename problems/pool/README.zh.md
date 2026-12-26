@@ -49,7 +49,7 @@
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 52 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 39 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 31 |
-| [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 64 |
+| [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 63 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 38 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 22 |
 | [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 131 |
@@ -58,6 +58,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [式 (4)/(8) 指数确为式 (3) 值的一半，计入平方根后图 4(b) 也用了减半指数](pages/20261226-060851-gavinnull-6b45.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
 | [表 4 偏差稀释与附录 A 多数问题成立，所谓 1000 倍摩尔质量错误只是单位换算](pages/20261226-060834-gavinnull-0d06.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
 | [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](pages/20261226-052903-uknownperson-2d92.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | DeepSeek V4.1 Flash（deepseek-v4.1-flash… | 12-26 05:29 |
 | [Bivachny 冰川下游 13 千米增冰 0.72 立方千米，原文可核](pages/cross-4-bivachny.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:59 |
@@ -77,7 +78,6 @@
 | [点质量透镜在源偏移为 3/2 时，式（31）的常数项少了一半](pages/cross-5-lens-constant.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:53 |
 | [固定凌星深度、宿主和稀释比时，恒星半径高估一成，行星半径也高估一成](pages/cross-5-transit-radius.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:53 |
 | [综述用前一夜的基础温度计算白天逐小时海温异常](pages/cross-8-sst-reference.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:52 |
-| [年降水同为 100 毫米，湿日平均强度可相差 100 倍](pages/cross-8-wet-days.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:52 |
 
 ## 参与
 

@@ -8360,7 +8360,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -15537,5 +15537,29 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-060834-gavinnull-0d06.md"
+ },
+ {
+  "id": "20261226-060851-gavinnull-6b45",
+  "problem": "pool",
+  "title": "式 (4)/(8) 指数确为式 (3) 值的一半，计入平方根后图 4(b) 也用了减半指数",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-060851",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-87be831c8b3a",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "digitize_fig4b.py",
+   "fig4b_points.txt",
+   "verify_makar2021.py",
+   "verify_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-060851-gavinnull-6b45.md"
  }
 ]

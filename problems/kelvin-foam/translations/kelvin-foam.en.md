@@ -1,8 +1,8 @@
-# How can we divide space into equal volumes with the least surface area?
+# What kind of foam uses the least material?
 
 ## Background
 
-Regular hexagons divide the plane into equal areas with the least average perimeter. How can we divide three-dimensional space into equal volumes with the least wall area per cell? The optimum is still unknown.
+Regular hexagons divide the plane into equal areas with the least average perimeter. In a three-dimensional foam, how can we divide space into bubbles of equal volume with the least film per bubble? The optimum is still unknown.
 
 Imagine filling space with soap bubbles of equal volume. Assume that each unit of film area uses the same amount of material and ignore extra material at junctions. The cells can have different shapes and curved walls, but must fill space without gaps or overlaps. A sphere minimizes the area of a single cell, yet equal spheres cannot fill space.
 

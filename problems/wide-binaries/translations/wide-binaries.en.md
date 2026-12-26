@@ -1,4 +1,4 @@
-# Do widely separated binary stars move as Newtonian gravity predicts?
+# Does Newton's law of gravity still hold where gravity is extremely weak?
 
 ## Trial status
 
@@ -6,7 +6,7 @@ This topic is in a trial phase. Its content and rules may change.
 
 ## Background
 
-Some pairs of stars are more than ten thousand Earth–Sun distances apart. Gravity between them is weak. If they move faster than expected, does gravity behave differently there, or does one star have a hidden companion?
+Some orbiting pairs of stars are over ten thousand Earth–Sun distances apart, so gravity between them is extremely weak. If they move faster than expected, does gravity behave differently there, or does one star have a hidden companion?
 
 Using Gaia measurements at low accelerations, [Chae](https://arxiv.org/abs/2402.05720) reported an anomaly in normalized velocities, while [Banik and colleagues](https://arxiv.org/abs/2311.03436) found support for Newtonian predictions. [Pittordis and colleagues](https://arxiv.org/abs/2504.07569) modeled triples, flybys and chance alignments together. The samples and statistics differ. Changing one choice at a time on a common set of candidates can reveal where the estimates diverge.
 

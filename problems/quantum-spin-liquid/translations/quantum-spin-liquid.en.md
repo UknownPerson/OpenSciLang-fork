@@ -1,4 +1,4 @@
-# Is there a quantum spin liquid on the square lattice?
+# At absolute zero, can spins on a square grid stay disordered like a liquid?
 
 ## Trial status
 
@@ -6,7 +6,7 @@ This topic is in a trial phase. Its content and rules may change.
 
 ## Background
 
-Magnetic moments on a square grid cannot point opposite to all their nearest and diagonal neighbors at once. As the balance changes, do they pass through a quantum spin liquid between two ordered phases?
+Spins act like tiny magnets that usually form a fixed pattern when cold. On a square grid, they cannot oppose all nearest and diagonal neighbors at once. As the balance shifts, is there a patternless quantum spin liquid between two ordered phases? Or does one order give way directly to the other?
 
 Study the spin-½ square-lattice Heisenberg model at zero temperature and zero field. Each edge contributes $J_1\,\mathbf S_i\cdot\mathbf S_j$ and each diagonal of an elementary square contributes $J_2\,\mathbf S_i\cdot\mathbf S_j$. Count each pair once. Set $J_1=1$ as the energy unit and write $g=J_2/J_1\ge 0$.
 

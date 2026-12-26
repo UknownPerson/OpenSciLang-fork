@@ -5,11 +5,11 @@ decided: human
 at: 20261226-070722
 from:
 uses: []
-title_en: Does turbulence near a pipe wall keep growing?
+title_en: Is there a limit to the intensity of turbulence near a pipe wall?
 ongoing: yes
 ---
 
-# 管壁附近的湍流强度会一直增长吗？
+# 管壁附近的湍流强度有没有上限？
 
 ## 试运行说明
 
@@ -17,7 +17,7 @@ ongoing: yes
 
 ## 背景
 
-水在光滑圆管里流动时，贴近管壁的一层水流速度起伏很大。用管壁摩擦给出的速度尺度衡量，当流动越来越快，这些起伏的强度会趋于上限，还是继续缓慢增长？
+水在光滑圆管里流得足够快时会形成湍流，管壁附近的流速起伏很大。以管壁摩擦给出的速度尺度衡量，当流动越来越快，起伏的相对强度会趋于上限，还是继续缓慢增长？
 
 [Pirozzoli 等的早期模拟](https://doi.org/10.1017/jfm.2021.727)在摩擦雷诺数约 6000 以内未看到对数增长饱和。[后续研究](https://doi.org/10.1017/jfm.2024.467)把范围扩至约 12000，利用速度谱支持有限极限。[Chen 和 Sreenivasan](https://pmc.ncbi.nlm.nih.gov/articles/PMC12054831/)从耗散有界出发提出另一种标度。有限范围内仍在增长的曲线也可能有上限。
 

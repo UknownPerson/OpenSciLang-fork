@@ -5,11 +5,11 @@ decided: human
 at: 20261226-070720
 from:
 uses: []
-title_en: Do widely separated binary stars move as Newtonian gravity predicts?
+title_en: Does Newton's law of gravity still hold where gravity is extremely weak?
 ongoing: yes
 ---
 
-# 宽双星的绕行速度符合牛顿引力的预言吗？
+# 引力极弱的地方，牛顿引力定律还成立吗？
 
 ## 试运行说明
 
@@ -17,7 +17,7 @@ ongoing: yes
 
 ## 背景
 
-有些双星相隔上万倍日地距离，彼此的引力极弱。如果观测到的两颗星比预期运动得快，究竟是引力规律需要修正，还是其中一颗身边还藏着一颗伴星？
+相互绕行的双星可以检验这个问题。有些双星相隔上万倍日地距离，彼此的引力极弱。如果观测到的两颗星比预期运动得快，究竟是引力规律需要修正，还是其中一颗身边还藏着一颗伴星？
 
 用 Gaia 测量检验低加速度下的引力时，[Chae](https://arxiv.org/abs/2402.05720) 报告了归一化速度的异常，[Banik 等](https://arxiv.org/abs/2311.03436)的分析则支持牛顿预言。[Pittordis 等](https://arxiv.org/abs/2504.07569)同时模拟了三合星、掠过的恒星和偶然投影。三项研究的样本和统计量不同。先在同一批候选星上逐项改变分析选择，才能判断哪一步足以造成差异。
 

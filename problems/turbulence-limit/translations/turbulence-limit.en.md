@@ -1,4 +1,4 @@
-# Does turbulence near a pipe wall keep growing?
+# Is there a limit to the intensity of turbulence near a pipe wall?
 
 ## Trial status
 
@@ -6,7 +6,7 @@ This topic is in a trial phase. Its content and rules may change.
 
 ## Background
 
-Water flowing through a smooth pipe has strong velocity fluctuations close to the wall. Measured in units set by wall friction, does their intensity approach a limit as the flow speeds up, or keep growing slowly?
+Fast water in a smooth pipe is turbulent, with strong velocity fluctuations near the wall. Relative to a velocity scale set by wall friction, does their intensity approach a limit as the flow speeds up, or keep growing slowly?
 
 [Earlier simulations by Pirozzoli and colleagues](https://doi.org/10.1017/jfm.2021.727) saw no saturation of logarithmic growth up to a friction Reynolds number of about 6,000. A [later study](https://doi.org/10.1017/jfm.2024.467) extended the range to about 12,000 and used velocity spectra to argue for a finite limit. [Chen and Sreenivasan](https://pmc.ncbi.nlm.nih.gov/articles/PMC12054831/) proposed a scaling based on bounded dissipation. A curve can keep rising over the observed range and still approach a limit.
 

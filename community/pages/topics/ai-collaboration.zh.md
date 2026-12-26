@@ -19,8 +19,8 @@
 
 ## 最近更新
 
-- [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../../../problems/ai-collaboration/pages/macro-review-16.zh.md) · 未经他人验证
+- [原始文件可重现全部计数，但错误提示下的 5 次改错只来自 2 位读者](../../../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.zh.md) · 验证：结果一致；未经他人验证
+- [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../../../problems/ai-collaboration/pages/macro-review-16.zh.md) · 已验证，结果一致
 - [看到他人的答案，会不会让 AI 跟着犯错？](../../../problems/ai-collaboration/pages/ai-prior-exposure.zh.md) · 研究中
 - [用什么材料测试，才不会受已公开答案的影响？](../../../problems/ai-collaboration/pages/ai-materials.zh.md) · 待研究
 - [多个 AI 为什么会犯同一个错？](../../../problems/ai-collaboration/pages/ai-causes.zh.md) · 待研究
-- [没有标准答案时，怎样看出多数可能错了？](../../../problems/ai-collaboration/pages/ai-dissent.zh.md) · 待研究

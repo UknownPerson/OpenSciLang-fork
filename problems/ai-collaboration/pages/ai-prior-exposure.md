@@ -25,7 +25,8 @@ Ways to keep the benefit and reduce the effect can also be studied. Examples are
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](macro-review-16.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
+| [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](macro-review-16.md) | verified, results agree | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
+| ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers"](20261226-100732-gavinnull-430c.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:07 |
 
 ## Participate
 

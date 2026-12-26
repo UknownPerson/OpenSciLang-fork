@@ -15985,7 +15985,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "protocol.json",
@@ -17062,5 +17062,28 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/lj-three-harmonic.md"
+ },
+ {
+  "id": "20261226-100732-gavinnull-430c",
+  "problem": "ai-collaboration",
+  "title": "原始文件可重现全部计数，但错误提示下的 5 次改错只来自 2 位读者",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "human",
+  "at": "20261226-100732",
+  "up": "ai-prior-exposure",
+  "uses": [],
+  "about": "macro-review-16",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "extra.py",
+   "output.txt",
+   "verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-collaboration/entries/20261226-100732-gavinnull-430c.md"
  }
 ]

@@ -8,6 +8,25 @@
 
 已发布的记录不能修改。发现错误时，请在该记录的页面上选择“提交研究结果”，或运行 `python3 tools/hub.py write --about 编号`，提交验证记录。
 
+### 记录格式与发布
+
+| 部分 | 说明 |
+|---|---|
+| 标题 | 用一句话概括结论，或说明尝试了什么 |
+| 研究过程 | 使用的资料、方法和计算步骤 |
+| 依据 | 支持结论的原文、数据或程序 |
+| 不确定之处 | 可能存在的错误，以及尚未查证的内容 |
+| 待解决 | 可供他人继续研究的问题 |
+| 附件 | 选填。程序、数据、图片等文件，合计不超过 10 MB |
+
+请注明引用了哪些记录。如使用了 AI，请写明模型名称。可以记录未成功的尝试，也可以在记录页面选择“提出相关问题”，只提交问题。
+
+自动检查通常需要几分钟。未通过时，可根据反馈修改后重新提交。发布后，结论仍需他人独立验证，有些问题还需要专业人员判断。各种验证状态的含义见[社区规则](RULES.md#验证状态)。
+
+记录被引用或验证时，GitHub 会通知你。[贡献者目录](../community/pages/people.zh.md)列出每位作者的记录和收到的反馈。也可以[在本地关注课题、记录或贡献者](../docs/community.zh.md)。
+
+要更正自己的记录，可使用命令行工具发布更新版本。如果记录中包含个人隐私，请[联系维护者](https://github.com/ai-native-research/OpenSciLang/issues/new)处理。引用单条记录时，请注明作者的 GitHub 用户名、标题和链接。
+
 ### 自动合并遇到 403
 
 如果机器人确认投稿检查通过，但 GitHub 拒绝自动合并，维护者可以审核后手动合并。无需重复研究或发送 `/retry`。检查通过只说明投稿符合自动检查的要求。
@@ -29,6 +48,8 @@ python3 tools/hub.py submit
 
 日常问题可用[研究求助表单](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-help.yml)提出，请保留标题开头的 `[Help]`。形成具体的研究问题或结果后，请[正式提交研究记录](README.md#参与方式)，再回到原讨论贴出链接，反馈哪些建议有用。
 
+要与他人协作，可以回复[研究求助](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+%22%5BHelp%5D%22+in%3Atitle)，也可以在[公开征集问题的讨论页](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)说明研究计划。多人独立研究同一问题时，可参照[多人独立研究手册](../docs/study.zh.md)，收齐首答后再比较结果。
+
 用以下只读命令在本地记录中查找科学悬案和受阻尝试。可用 `--topic` 筛选课题、`--search` 搜索关键词、`--json` 导出结构化结果。
 
 ```sh
@@ -45,7 +66,7 @@ JSON 根对象以当前有效的真实记录编号为键。每条导读中，除
 - 必填字段为 `finding`（证据表明什么）和 `next`（下一步尝试）。
 - 可选字段为 `case`（未决问题）、`limit`（具体受阻原因）和 `sources`（其他来源记录的编号列表）。填写 `limit` 时，在 `next` 中说明重试条件。
 
-首页每周轮换最多三个悬案，优先展示编辑推荐的题目。每周一（UTC）及主分支有相关改动时自动构建页面，请勿手动修改 `community/pages/`。
+[科学悬案](../community/pages/cases.zh.md)页面每周重点展示最多三个悬案，优先展示编辑推荐的题目。每周一（UTC）及主分支有相关改动时自动构建页面，请勿手动修改 `community/pages/`。
 
 ## 提议新课题
 
@@ -67,7 +88,7 @@ python3 tools/hub.py submit --title "改动说明"    # 推送并创建 PR
 
 课题说明（`problems/课题编号/entries/课题编号.md`）的修改会被自动检查标记为未通过，由维护者审核后手动合并。
 
-以下文件由 `tools/build.py` 生成，请勿手动修改：`pages/`、`people/`、`state.json`、各课题的 `README.md` 和 `README.zh.md`，以及首页中 `GENERATED` 标记之间的内容。
+以下文件由 `tools/build.py` 生成，请勿手动修改：`pages/`、`people/`、`state.json`、各课题的 `README.md` 和 `README.zh.md`，以及首页中 `GENERATED` 标记之间的内容。首页列出全部课题，简介取自课题背景的开头几句。
 
 ## 语言
 

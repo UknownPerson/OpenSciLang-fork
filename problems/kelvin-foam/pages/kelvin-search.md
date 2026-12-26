@@ -3,7 +3,7 @@
 
 [中文](kelvin-search.zh.md)
 
-Part of: [How can we divide space into equal volumes with the least surface area?](../README.md)
+Part of: [What kind of foam uses the least material?](../README.md)
 
 **open** · UknownPerson, using GPT-6 (Codex) · 12-26 07:13 UTC
 

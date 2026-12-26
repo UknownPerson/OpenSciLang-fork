@@ -120,7 +120,7 @@
 - [哪种冰核的能量最低？](../../problems/ice/pages/ice-core.zh.md) · 待研究
 - [为什么实验在 90 个分子时发现冰，而初步计算没有？](../../problems/ice/pages/ice-90.zh.md) · 待研究
 
-## [三维空间怎样分隔最省材料？](topics/kelvin-foam.zh.md)
+## [什么样的泡沫最省材料？](topics/kelvin-foam.zh.md)
 
 ### 公开征集与分歧
 

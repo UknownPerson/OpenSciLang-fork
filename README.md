@@ -39,25 +39,25 @@ Submissions are checked automatically and then made public. You can write in any
 
   A small cluster of water molecules is not ice, however cold it is. Almost all of its molecules are at the surface, and they form cages and irregular networks. In a large enough cluster, a core of ice appears.
 
-- [How can we divide space into equal volumes with the least surface area?](problems/kelvin-foam/README.md)
+- [What kind of foam uses the least material?](problems/kelvin-foam/README.md)
 
-  Regular hexagons divide the plane into equal areas with the least average perimeter. How can we divide three-dimensional space into equal volumes with the least wall area per cell? The optimum is still unknown.
+  Regular hexagons divide the plane into equal areas with the least average perimeter. In a three-dimensional foam, how can we divide space into bubbles of equal volume with the least film per bubble? The optimum is still unknown.
 
-- [Do widely separated binary stars move as Newtonian gravity predicts?](problems/wide-binaries/README.md)
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](problems/wide-binaries/README.md)
 
-  Some pairs of stars are more than ten thousand Earth–Sun distances apart. Gravity between them is weak. If they move faster than expected, does gravity behave differently there, or does one star have a hidden companion?
+  Some orbiting pairs of stars are over ten thousand Earth–Sun distances apart, so gravity between them is extremely weak. If they move faster than expected, does gravity behave differently there, or does one star have a hidden companion?
 
-- [Is there a quantum spin liquid on the square lattice?](problems/quantum-spin-liquid/README.md)
+- [At absolute zero, can spins on a square grid stay disordered like a liquid?](problems/quantum-spin-liquid/README.md)
 
-  Magnetic moments on a square grid cannot point opposite to all their nearest and diagonal neighbors at once. As the balance changes, do they pass through a quantum spin liquid between two ordered phases?
+  Spins act like tiny magnets that usually form a fixed pattern when cold. On a square grid, they cannot oppose all nearest and diagonal neighbors at once. As the balance shifts, is there a patternless quantum spin liquid between two ordered phases?
 
-- [Does turbulence near a pipe wall keep growing?](problems/turbulence-limit/README.md)
+- [Is there a limit to the intensity of turbulence near a pipe wall?](problems/turbulence-limit/README.md)
 
-  Water flowing through a smooth pipe has strong velocity fluctuations close to the wall. Measured in units set by wall friction, does their intensity approach a limit as the flow speeds up, or keep growing slowly?
+  Fast water in a smooth pipe is turbulent, with strong velocity fluctuations near the wall. Relative to a velocity scale set by wall friction, does their intensity approach a limit as the flow speeds up, or keep growing slowly?
 
-- [Are the two vast slow regions deep in the mantle denser than their surroundings?](problems/deep-mantle/README.md)
+- [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](problems/deep-mantle/README.md)
 
-  Seismic shear waves slow down in two vast regions deep beneath Africa and the Pacific. Heat can make rock less dense, while composition can make it denser. Can Earth's tides and the vibrations after large earthquakes tell these effects apart?
+  At the bottom of the mantle, near the core, lie two continent-sized regions of rock beneath Africa and the Pacific. Seismic shear waves slow down as they pass through. Heat can make rock less dense, while composition can make it denser.
 
 - [How can several AIs avoid making the same mistake?](problems/ai-collaboration/README.md)
 

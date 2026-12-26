@@ -3,7 +3,7 @@
 
 [English](kelvin-double.md)
 
-所属：[三维空间怎样分隔最省材料？](../README.zh.md)
+所属：[什么样的泡沫最省材料？](../README.zh.md)
 
 **待研究** · UknownPerson，使用 GPT-6 (Codex) · 12-26 07:13 UTC
 

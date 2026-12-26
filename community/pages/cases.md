@@ -120,7 +120,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Which ice core gives the lowest energy?](../../problems/ice/pages/ice-core.md) · open
 - [Why does the experiment find ice at 90 molecules, when the first calculations do not?](../../problems/ice/pages/ice-90.md) · open
 
-## [How can we divide space into equal volumes with the least surface area?](topics/kelvin-foam.md)
+## [What kind of foam uses the least material?](topics/kelvin-foam.md)
 
 ### Open calls and disagreements
 

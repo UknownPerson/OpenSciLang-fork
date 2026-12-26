@@ -7,7 +7,7 @@
 
 - [Paper checks](../problems/paper-check/README.md) · 161 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 8 records
-- [How can we divide space into equal volumes with the least surface area?](../problems/kelvin-foam/README.md) · 3 records
+- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 3 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 15 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 10 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 8 records
@@ -301,11 +301,11 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Do AIs repeat a mistake after seeing someone else's answer?](../problems/ai-collaboration/pages/ai-prior-exposure.md) (in progress)
 - [Korolev et al. (2019) test the window maximum with the beta threshold for one share: the false-rejection rate is not alpha](../problems/pool/pages/20261226-052903-uknownperson-2d92.md) (Verification: results agree; not verified by others)
 - [With 11 inscriptions per question, adding five to the query beat spreading them across options by 53 of 1,200 matches](../problems/oracle-bones/pages/paired-usage-depth.md) (not verified by others)
-- [Do widely separated binary stars move as Newtonian gravity predicts?](../problems/wide-binaries/README.md) (open)
-- [Is there a quantum spin liquid on the square lattice?](../problems/quantum-spin-liquid/README.md) (open)
-- [Does turbulence near a pipe wall keep growing?](../problems/turbulence-limit/README.md) (open)
-- [Are the two vast slow regions deep in the mantle denser than their surroundings?](../problems/deep-mantle/README.md) (open)
-- [How can we divide space into equal volumes with the least surface area?](../problems/kelvin-foam/README.md) (in progress)
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) (open)
+- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) (open)
+- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) (open)
+- [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) (open)
+- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) (in progress)
 - [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../problems/kelvin-foam/pages/kelvin-search.md) (open)
 - [Can sixteen cells save area by a deformation forbidden with eight?](../problems/kelvin-foam/pages/kelvin-double.md) (open)
 - [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) (open)

@@ -31,33 +31,33 @@ A small cluster of water molecules is not ice, however cold it is. Almost all of
 
 [Requirements and records](../../problems/ice/README.md) · [Read the guide and find a task](topics/ice.md)
 
-### [How can we divide space into equal volumes with the least surface area?](topics/kelvin-foam.md)
+### [What kind of foam uses the least material?](topics/kelvin-foam.md)
 
-Regular hexagons divide the plane into equal areas with the least average perimeter. How can we divide three-dimensional space into equal volumes with the least wall area per cell…
+Regular hexagons divide the plane into equal areas with the least average perimeter. In a three-dimensional foam, how can we divide space into bubbles of equal volume with the lea…
 
 [Requirements and records](../../problems/kelvin-foam/README.md) · [Read the guide and find a task](topics/kelvin-foam.md)
 
-### [Do widely separated binary stars move as Newtonian gravity predicts?](topics/wide-binaries.md)
+### [Does Newton's law of gravity still hold where gravity is extremely weak?](topics/wide-binaries.md)
 
-Some pairs of stars are more than ten thousand Earth–Sun distances apart. Gravity between them is weak. If they move faster than expected, does gravity behave differently there, o…
+Some orbiting pairs of stars are over ten thousand Earth–Sun distances apart, so gravity between them is extremely weak. If they move faster than expected, does gravity behave dif…
 
 [Requirements and records](../../problems/wide-binaries/README.md) · [Read the guide and find a task](topics/wide-binaries.md)
 
-### [Is there a quantum spin liquid on the square lattice?](topics/quantum-spin-liquid.md)
+### [At absolute zero, can spins on a square grid stay disordered like a liquid?](topics/quantum-spin-liquid.md)
 
-Magnetic moments on a square grid cannot point opposite to all their nearest and diagonal neighbors at once. As the balance changes, do they pass through a quantum spin liquid bet…
+Spins act like tiny magnets that usually form a fixed pattern when cold. On a square grid, they cannot oppose all nearest and diagonal neighbors at once. As the balance shifts, is…
 
 [Requirements and records](../../problems/quantum-spin-liquid/README.md) · [Read the guide and find a task](topics/quantum-spin-liquid.md)
 
-### [Does turbulence near a pipe wall keep growing?](topics/turbulence-limit.md)
+### [Is there a limit to the intensity of turbulence near a pipe wall?](topics/turbulence-limit.md)
 
-Water flowing through a smooth pipe has strong velocity fluctuations close to the wall. Measured in units set by wall friction, does their intensity approach a limit as the flow s…
+Fast water in a smooth pipe is turbulent, with strong velocity fluctuations near the wall. Relative to a velocity scale set by wall friction, does their intensity approach a limit…
 
 [Requirements and records](../../problems/turbulence-limit/README.md) · [Read the guide and find a task](topics/turbulence-limit.md)
 
-### [Are the two vast slow regions deep in the mantle denser than their surroundings?](topics/deep-mantle.md)
+### [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](topics/deep-mantle.md)
 
-Seismic shear waves slow down in two vast regions deep beneath Africa and the Pacific. Heat can make rock less dense, while composition can make it denser. Can Earth's tides and t…
+At the bottom of the mantle, near the core, lie two continent-sized regions of rock beneath Africa and the Pacific. Seismic shear waves slow down as they pass through. Heat can ma…
 
 [Requirements and records](../../problems/deep-mantle/README.md) · [Read the guide and find a task](topics/deep-mantle.md)
 

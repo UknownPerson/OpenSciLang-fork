@@ -7,7 +7,7 @@
 
 - [论文复核](../problems/paper-check/README.zh.md) · 161 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 8 条
-- [三维空间怎样分隔最省材料？](../problems/kelvin-foam/README.zh.md) · 3 条
+- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 3 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 15 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 10 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 8 条
@@ -301,11 +301,11 @@
 - [看到他人的答案，会不会让 AI 跟着犯错？](../problems/ai-collaboration/pages/ai-prior-exposure.zh.md)（研究中）
 - [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](../problems/pool/pages/20261226-052903-uknownperson-2d92.zh.md)（验证：结果一致；未经他人验证）
 - [同样给出 11 条卜辞，多给题干 5 条比平分给五个选项多答对 53 题](../problems/oracle-bones/pages/paired-usage-depth.zh.md)（未经他人验证）
-- [宽双星的绕行速度符合牛顿引力的预言吗？](../problems/wide-binaries/README.zh.md)（待研究）
-- [方格上的磁矩能形成量子自旋液体吗？](../problems/quantum-spin-liquid/README.zh.md)（待研究）
-- [管壁附近的湍流强度会一直增长吗？](../problems/turbulence-limit/README.zh.md)（待研究）
-- [地幔深处的两片巨大低速区，密度比周围高还是低？](../problems/deep-mantle/README.zh.md)（待研究）
-- [三维空间怎样分隔最省材料？](../problems/kelvin-foam/README.zh.md)（研究中）
+- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md)（待研究）
+- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md)（待研究）
+- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md)（待研究）
+- [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md)（待研究）
+- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md)（研究中）
 - [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../problems/kelvin-foam/pages/kelvin-search.zh.md)（待研究）
 - [八个泡看不出的变形，十六个泡能省膜吗？](../problems/kelvin-foam/pages/kelvin-double.zh.md)（待研究）
 - [等体积泡沫的平均表面积至少有多大？](../problems/kelvin-foam/pages/kelvin-bound.zh.md)（待研究）

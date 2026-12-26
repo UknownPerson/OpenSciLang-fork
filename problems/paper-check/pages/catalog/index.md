@@ -84,7 +84,7 @@ Papers **10,000** · Papers linked to records **467** · Excluded from default s
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
 | [Sea level](sea.md) | 286 | 17 | [15](sea.md#pending) |
-| [Glaciers](glacier.md) | 286 | 37 | [34](glacier.md#pending) |
+| [Glaciers](glacier.md) | 286 | 37 | [33](glacier.md#pending) |
 | [Soil moisture](moisture.md) | 286 | 15 | [13](moisture.md#pending) |
 | [Precipitation](rain.md) | 238 | 17 | [15](rain.md#pending) |
 | [Evapotranspiration](evap.md) | 286 | 23 | [21](evap.md#pending) |

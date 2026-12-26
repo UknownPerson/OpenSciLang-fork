@@ -5,20 +5,20 @@
 
 ## Topics
 
+- [Paper checks](../problems/paper-check/README.md) · 161 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 8 records
 - [How can we divide space into equal volumes with the least surface area?](../problems/kelvin-foam/README.md) · 3 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 15 records
-- [Paper checks](../problems/paper-check/README.md) · 160 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 10 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 8 records
 
 ## Recent work
 
+- 2026-12-26 · [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero pressure](../problems/pool/pages/pig-pressure-power.md) · Verification: results partly agree; not verified by others
 - 2026-12-26 · [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](../problems/ai-collaboration/pages/macro-review-16.md) · not verified by others
 - 2026-12-26 · [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) · open
 - 2026-12-26 · [Can sixteen cells save area by a deformation forbidden with eight?](../problems/kelvin-foam/pages/kelvin-double.md) · open
 - 2026-12-26 · [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../problems/kelvin-foam/pages/kelvin-search.md) · open
-- 2026-12-26 · [With 11 inscriptions per question, adding five to the query beat spreading them across options by 53 of 1,200 matches](../problems/oracle-bones/pages/paired-usage-depth.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -32,15 +32,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduc…](../problems/ice/pages/ice-baseline-tip4p-check.md) | verification (results agree) | [First comparison in four water models: clusters without ice are lower up to 123 molecules…](../problems/ice/pages/ice-baseline.md) |
 | [GavinNull](gavinnull.md) | [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on …](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md) | verification (results partly agree) | [On four pieces about warfare, 7b9lf (“big mouth”) always stands for one of the opposing s…](../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.md) |
 
-## How I helped others (42)
+## How I helped others (43)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Feynman724](feynman724.md) | [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero press…](../problems/pool/pages/pig-pressure-power.md) | verification (results partly agree) | [Audit of Hank et al. (2026) TC BASLI-VGS Pine Island Glacier: 1/293 likelihood tempering …](../problems/pool/pages/legacy-914daa779fb4.md) |
 | [GavinNull](gavinnull.md) | [Korolev et al. (2019) test the window maximum with the beta threshold for one share: the …](../problems/pool/pages/20261226-052903-uknownperson-2d92.md) | verification (results agree) | [Can a threshold for the share of wet-period total precipitation be applied to a single pr…](../problems/pool/pages/legacy-776d820d5a87.md) |
 | [Ephemeral6](ephemeral6.md) | [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../problems/paper-check/pages/transit-tss-two-groups.md) | follow-up, citation | [The counts in Figure 9 of a transit-detection paper give a TSS of 0.98, while the text re…](../problems/paper-check/pages/transit-figure-9.md) |
 | [Ephemeral6](ephemeral6.md) | [Wendt et al. report a gain of 0.72 cubic kilometres in the lower 13 km of Bivachny Glacier](../problems/pool/pages/cross-4-bivachny.md) | verification (results agree) | [During the Bivachny surge, the lower 13 km gained 0.72 km³ of ice. Estimating whole-glaci…](../problems/pool/pages/legacy-c01f6ea0ecb8.md) |
 | [Ephemeral6](ephemeral6.md) | [Multiplying the mean scale factor by the mean static reference rate gives about 450 count…](../problems/pool/pages/cross-2-rover-rate.md) | verification (results agree) | [Multiplying mean calibration factors and counts gives a rover reference rate near 450 cou…](../problems/pool/pages/legacy-dfc65d888467.md) |
-| [Feynman724](feynman724.md) | [Ladakh glacier counts differ across Table 2 and the 2019 GeoPackage](../problems/pool/pages/cross-2-ladakh-totals.md) | verification (results agree) | [Checking counts and areas in the Ladakh glacier inventory](../problems/pool/pages/legacy-37321c295189.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -310,3 +310,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Can sixteen cells save area by a deformation forbidden with eight?](../problems/kelvin-foam/pages/kelvin-double.md) (open)
 - [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) (open)
 - [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](../problems/ai-collaboration/pages/macro-review-16.md) (not verified by others)
+- [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero pressure](../problems/pool/pages/pig-pressure-power.md) (Verification: results partly agree; not verified by others)

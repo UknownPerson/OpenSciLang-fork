@@ -95,6 +95,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
+- [Audit of Hank et al. (2026) TC BASLI-VGS Pine Island Glacier: 1/293 likelihood tempering rank reversal, Eq.](../../problems/pool/pages/legacy-914daa779fb4.md) · verified, conclusions differ
+  - Compare the record and its verification. Where do the results first diverge?
 - [Direction of regression between daily energy of each photovoltaic configuration in Table 4 and the reference](../../problems/pool/pages/legacy-1bf947d3cd92.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
 - [Sea level budget, vertical land motion and quality control counts](../../problems/pool/pages/legacy-77e96c1c5afc.md) · verified, conclusions differ

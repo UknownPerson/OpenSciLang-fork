@@ -12558,7 +12558,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -15994,5 +15994,26 @@
   ],
   "leaning": 0,
   "path": "problems/ai-collaboration/entries/macro-review-16.md"
+ },
+ {
+  "id": "pig-pressure-power",
+  "problem": "pool",
+  "title": "松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261226-072852",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-914daa779fb4",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "pressure.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/pig-pressure-power.md"
  }
 ]

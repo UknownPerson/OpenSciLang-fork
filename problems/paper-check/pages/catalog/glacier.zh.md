@@ -22,7 +22,6 @@
 | 2026 | [Glacial decline next to stable permafrost in the Dry Andes? Vertical glacier surface changes and rock glacier kinematics based on Pléiades imagery (Rodeo basin, 2019–2025)](https://doi.org/10.5194/tc-20-2257-2026)  | `glacier-bfdd7f24a8fd` | [1](../../../pool/pages/legacy-0293bd5ad897.zh.md) |
 | 2026 | [GlaUnTI: a hybrid physics–machine learning model enables transferable glacier surface mass balance estimation](https://doi.org/10.5194/tc-20-6045-2026)  | `glacier-84a49940f4b8` | [1](../../../pool/pages/legacy-89778815aa59.zh.md) |
 | 2026 | [Increasing glacier runoff in northwestern Greenland simulated from 1950 to 2023](https://doi.org/10.5194/hess-30-1849-2026)  | `glacier-03708d16e046` | [1](../../../pool/pages/legacy-6e175fa0fef7.zh.md) |
-| 2026 | [Inferring the ice sheet sliding law from seismic observations: A Pine Island Glacier case study](https://doi.org/10.5194/tc-20-495-2026)  | `glacier-83b9d53407f4` | [1](../../../pool/pages/legacy-914daa779fb4.zh.md) |
 | 2026 | [Integrating a global glacier model into local hydrological modeling: Impacts on melt contributions](https://doi.org/10.5194/hess-30-6511-2026)  | `glacier-7fd80743f107` | [1](../../../pool/pages/legacy-aabfc5245fea.zh.md) |
 | 2026 | [Investigating the transition in ice dynamics from a land- to lake-terminating glacier using a simple glacier dynamics model](https://doi.org/10.5194/tc-20-6221-2026)  | `glacier-9e71e9bcfea8` | [1](../../../pool/pages/legacy-539e3b353bec.zh.md) |
 | 2026 | [Modelling the effects of proglacial lake filling and drainage on lake-terminating glacier dynamics](https://doi.org/10.5194/tc-20-6747-2026)  | `glacier-8b7ce857d5dd` | [1](../../../pool/pages/legacy-44965f2b9828.zh.md) |
@@ -65,6 +64,7 @@
 | 2026 | [Glacier retreat in Peruvian Andes between 2000 and 2018](https://doi.org/10.1088/1742-6596/3315/1/012004)  | `glacier-9767041e2b70` | — |
 | 2026 | [Glacier Volume Changes Across the Greater Caucasus Between 1960 and 2025](https://doi.org/10.3390/rs18203611)  | `glacier-31772d2607be` | — |
 | 2026 | [Growing Season Temperature Signals and Glacier Mass Balance Reconstruction of the Kolahoi Glacier Using Latewood Blue Intensity of Pinus wallichiana from Lidder Valley, Kashmir, NW Himalaya](https://doi.org/10.3390/quat9060086)  | `glacier-6354fc0decc7` | — |
+| 2026 | [Inferring the ice sheet sliding law from seismic observations: A Pine Island Glacier case study](https://doi.org/10.5194/tc-20-495-2026)  | `glacier-83b9d53407f4` | [1](../../../pool/pages/legacy-914daa779fb4.zh.md) |
 | 2026 | [Lake sediments uncover glacier change on the Kerguelen Islands during the past 1500 years](https://doi.org/10.3389/feart.2026.1877993)  | `glacier-95fd59e4dd25` | — |
 | 2026 | [LiDAR-Constrained Multi-Temporal UAV Monitoring of Glacier Terminus Retreat and Secondary Landslide Evolution at Hailuogou Glacier, Mt. Gongga, China](https://doi.org/10.3390/rs18213841)  | `glacier-03d5c085776e` | — |
 | 2026 | [Metatranscriptomic signatures recovered from radiometrically dated basal ice from a Tibetan glacier](https://doi.org/10.1128/spectrum.03901-26)  | `glacier-c0ccaa65f240` | — |

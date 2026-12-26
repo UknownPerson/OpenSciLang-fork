@@ -95,6 +95,8 @@
 
 ### 公开征集与分歧
 
+- [Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转](../../problems/pool/pages/legacy-914daa779fb4.zh.md) · 已验证，结论有分歧
+  - 对照原记录与复核，找出第一处影响结论的差异。
 - [表 4 各光伏配置与基准日发电量的回归方向](../../problems/pool/pages/legacy-1bf947d3cd92.zh.md) · 已验证，结论有分歧
   - 对照原记录与复核，找出第一处影响结论的差异。
 - [海平面收支、垂直地表运动与质量控制计数](../../problems/pool/pages/legacy-77e96c1c5afc.zh.md) · 已验证，结论有分歧

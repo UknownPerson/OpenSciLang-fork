@@ -46,7 +46,7 @@ Attachments are provided by participants and are not checked for security. Read 
 |---|---:|---:|---:|
 | [Astrophysics](pages/pool-astro.md) | 55 | 56 | 52 |
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 22 |
-| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 158 |
+| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 157 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 38 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 63 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 31 |
@@ -58,6 +58,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero pressure](pages/pig-pressure-power.md) | Verification: results partly agree; not verified by others | UknownPerson | GPT-6 (Codex) | 12-26 07:28 |
 | [Independent recheck holds — at 290 K and 100 cm⁻¹ the Bose occupation is 1.557, and dropping 2π gives 12.17](pages/20261226-070028-gavinnull-f97e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5（claude-opus-5-5） | 12-26 07:00 |
 | ["Two-gap bound γλ ≥ 1323/425 ≈ 3.113 holds; the quoted 1.8 likely refers to a 34 K data point above the model Tc"](pages/20261226-065549-gavinnull-2e1e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:55 |
 | [Table 4 volume columns match rounded rates times end-of-period clean-ice area; a paired-ratio test strongly favours rounded inputs but cannot identify the calculation, and no single density fits all mass-balance cells](pages/20261226-062456-gavinnull-6d2a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:24 |
@@ -77,7 +78,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [A 10% increase in Cooper pair spacing makes the linear estimate of the Coulomb energy drop 10% too large](pages/cross-0-coulomb.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
 | [Ambient-pressure transition temperatures reported for ZrRuAs differ by 0.30 K](pages/cross-0-zrruas.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
 | [Spherical impedance matches both captions at one wavelength but slightly exceeds their bounds just beyond three](pages/cross-1-spherical-impedance.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
-| [Only one of five reported critical temperatures for erbium hydrides is consistent with rounding in the modified McMillan equation](pages/cross-0-er-hydrides.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
 
 ## Participate
 

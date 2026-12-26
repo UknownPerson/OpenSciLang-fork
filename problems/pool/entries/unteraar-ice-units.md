@@ -1,0 +1,82 @@
+---
+by: dainuofei
+ai: OpenAI Codex (GPT-6)
+decided: ai
+at: 20261226-112154
+from: legacy-71e3eaaafc0d
+uses: [legacy-71e3eaaafc0d, 20261226-092808-gavinnull-67d5]
+paper: Rescue and homogenization of 140 years of glacier mass balance data in Switzerland | https://doi.org/10.5194/essd-14-3293-2022
+title_en: Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate from published ice thickness changes by 11%
+---
+
+# Unteraar 98 条记录的平均消融量比冰厚换算值大 11%（r2024–r2026）
+
+## 研究过程
+
+把 r2021 的 `mb_raw` 除以 10，能恢复 Unteraar 测杆表对应的水当量吗？**这样能让档案中的两列相符，仍无法复现测杆表的冰厚换算结果。** 按 Bauder 表 A.1 的冰厚单位和 Geibel 等采用的冰密度，98 条桩号、年度与起止月日匹配的记录应平均为 −3451.96 mm 水当量。r2024–r2026 三版均为 −3834.63 mm，消融量的绝对值平均多 382.67 mm，按两均值之比计高 11.09%。
+
+[Feynman724 的原记录](legacy-71e3eaaafc0d.md)附件第 4 节 C3 指出 r2021 的十倍差。[GavinNull 的复核](20261226-092808-gavinnull-67d5.md)已区分单行和总体误差倍数，并检查了 r2025。这里检验能否拿 r2021 的 `mb_we` 当作换算基准。以下从已发表的测杆表出发，自写程序逐版配对，未运行两条记录的代码。
+
+1. 核对 Geibel 等（2022）[《Rescue and homogenization of 140 years of glacier mass balance data in Switzerland》](https://doi.org/10.5194/essd-14-3293-2022)出版版第 3299 页 §3.2.3、第 3300 页表 1、第 3301 页 §3.3 及第 3307 页 §5。论文指定的数据是 r2021。另取 GLAMOS 发布的前一版和后续五版，均只按版本比较，不回推作图时使用的文件。
+2. 查阅 Andreas Bauder（2001），[《Bestimmung der Massenbilanz von Gletschern mit Fernerkundungsmethoden und Fliessmodellierungen》](https://ethz.ch/content/dam/ethz/special-interest/baug/vaw/vaw-dam/documents/das-institut/mitteilungen/2000-2009/169.pdf#page=157)，VAW Mitteilungen 169，第 155–156 页表 A.1。题注和三栏均印作“cm Eis”（厘米冰厚）。文本提取会漏掉 c，单位按渲染页核实。[第 37–40 页 §3.3.1、图 3.4–3.6](https://ethz.ch/content/dam/ethz/special-interest/baug/vaw/vaw-dam/documents/das-institut/mitteilungen/2000-2009/169.pdf#page=39)说明读数差与水当量的关系，图用米冰厚，正文另述可用 917 kg/m³ 换算。
+3. 按 PDF 单词位置读出表中 131 个非空值（各栏 43、42、46）。Bauder 第 39 页表 3.1 第一栏给出 42 根桩。第一期表 A.1 有读数而年度档案未收的桩号为 099，故分别报告表中读数和档案行数。按桩号（保留前导零）和时段栏结束年（1997、1998、1999）配对，不用读数找对应行。七版 `annual/unteraar_annual.dat` 各有 109 个唯一键（42、42、25），键、日期、位置、密度、质量码及读数误差跨版相同，天数均等于日期差。每个键都能在表中找到，起止月日也相同的有 31、42、25 条。其余 11 条是 100–110 号桩，均止于 1997-10-19，档案始于 1996-09-22，表列 10 月 1 日，尽管档案日期质量码 1 表示两端日期确知。保留这 11 条检验数字关系，计算 98 条观测的均值时将其排除。
+
+## 依据
+
+**由冰厚独立计算。** 令 B 为原表有符号的厘米冰厚变化，R 为 `mb_raw`（表头 cm），W 为 `mb_we`（mm 水当量）。年度 109 行均标记为冰，密度质量码 1，ρ = 900 kg/m³。按单一冰层计算，B 对应的质量面密度为 Bρ/100 kg/m²，故预期 W = 9B mm 水当量。若直接把 B 当成厘米水当量，则得 10B。以下均按观测期计算，负号表示消融，每个桩年等权。
+
+**100 号桩，1997-10-19 至 1998-09-04。** 这是 C3 采用的 r2021 文件第 48 行。原表为 −722 ± 5 cm 冰，对应 −6498 ± 45 mm 水当量（仅换算表列误差）。r2021 的 −8022 除以 10 后乘 9 得 −7219.8，距档案的 −7220 只有 0.2 mm，却比按冰厚算出的 −6498 多计了 721.8 mm 的消融量。
+
+表中 R 按表头以 cm 计，W 和各误差均为 mm 水当量。总误差 E 和密度误差 D 分别对应 `mb_error` 和 `density_error`。
+
+| GLAMOS 版本 | 文件第 4 行生产日期 | 该桩 R | 该桩 W | 该桩密度误差 / 总误差 | 98 条平均 W | 109 条平均总误差 |
+|---|---|---:|---:|---:|---:|---:|
+| r2020、r2021 | 20200112、20200415 | −8022 | −7220 | 1443 / 1444 | −3835.51 | 796.50 |
+| r2022、r2023 | 20221010、20231108 | −8022 | −72198 | 1082 / 1083 | −38351.48 | 598.07 |
+| r2024、r2025、r2026 | 均为 20241029 | −802 | −7219 | 108 / 117 | −3834.63 | 75.41 |
+
+**逐行检验。** 记 T 为朝零截断，H = T(100B/9)。若先把 B 理解成厘米水当量，再以 0.9 的密度比倒推毫米冰厚，就会得到 H。从实际数据归纳出下列关系，再用原表 B 重算整数对 (R, W)，每版均有 109/109 行完全相符。
+
+- r2020–r2021 为 `(H, 10B)`。把 R 缩小十倍，9R/10 与 W 最多相差 0.8 mm。
+- r2022–r2023 为 `(H, 9H)`。与 r2021 相比，R 没变，W 的绝对值变成约十倍。此时逐行查 W = 9R 会全部通过。
+- r2024–r2026 为 `(T(H/10), T(9H/10))`。98 条日期匹配记录中，W 等于 10B 的有 12 条，另 86 条等于 10B + 1。W 与 9B 的差在 −721 至 −65 mm 之间。
+
+另作一个人为反例。将 r2022 的上述 100 号桩改成 (−8021, −72189)，仍满足 W = 9R，但用表 A.1 预测时仅余 108/109 行相符。可见只查列间换算会漏掉同步变化。
+
+**排查其他解释。**
+
+- 给两列各留一个末位单位，内部换算容差取 9 × 1 + 1 = 10 mm。三组的 `|9R − W|` 最大值分别为 64978、0、7 mm。其余冰川中，取结束年 1997–1999、W < 0、ρ = 900、日期质量、密度质量、测量质量及类型均为 1 的年度行，按冰川、桩号、起止日期和水平坐标去重。七版均得到同样的 49 个键，涉及 5 条冰川，每版最大差不超过 4 mm。这个对照只检验列间一致性。
+- 原表余下 22 个键中，有 18 个与 r2021 `intermediate/unteraar_intermediate.dat` 的桩号、栏年和起止月日对应。这 18 行全部是 R = B、ρ = 1000、密度码 5、W = 10B。按论文表 1，码 5 表示仅有水当量信息。未对其余键作改名匹配，也未将中间期并入年度统计。
+- 在 r2024–r2026 的 98 行中，改用 Bauder 提及的 917 kg/m³，最小绝对差仍为 53.78 mm。若把 9B 再乘 365、365.25 或 366 并除以实际天数，最小绝对差分别为 23.04、23.56、25.13 mm。只取起始月日晚于结束月日、必须跨年的 43 条，原口径平均差仍为 −424.00 mm。
+- 若给每行留出表 A.1 的 ±u cm，按 900 kg/m³ 放宽到 `9u + 1` mm，有 3 条落入范围（321 号 1998 年，229、314 号 1999 年）。再把各行档案总误差加到容差上，也只有 6/98 落入。这是容差试验，不给这些误差指定概率分布。
+
+**误差争议。** `reading_error` 均为 45 mm。以各版 W 代入 `T(sqrt(45² + (pW)²))`，r2020–r2021 取经验比例 p = 0.20，其余取 0.015，每版都精确得到 109 行 `mb_error`。`density_error` 与 `|pW|` 的偏差均不超过 1 mm。0.20 等于 r2021 说明所列 2% 的十倍，论文表 1 列的是 1.5%。这是对归档数值的拟合，平方的是整个水当量误差项，未按论文式 (2) 所印的单次方 b 计算。
+
+若固定 r2021 的 W 并按 2% 合成、不截断，均值为 92.65 mm，档案均值与其比为 8.597，逐行比为 2.964–9.547，中位数 8.727，与 GavinNull 的区分一致。该分母依赖 W 的选择。C3 所述 `T(0.02 × 9 × |R|)` 若直接用已发布整数 R，只复现 71/109 个密度误差，其余 38 个均低 1 mm。例如 211 号桩 1997 年 R = −6477，1165.86 截断得 1165，档案为 1166。这不足以区分输出精度、截断顺序或其他实现差异。
+
+**精度能否解释这 38 行？** 对 r2021 另试一组明确的中间精度。令 X 为 10|W|/9 四舍五入到 k 位小数的结果，d = 0.18X，分别取 `T(d)` 和 `T(sqrt(45² + d²))`。k 取 0、1、2、3、4 时，D 均命中 109 行。E 在 k = 0 和 1 时漏掉同一行（211 号桩 1999 年，W = −5050，预测 1010，档案 1011），其余三种精度全部命中。脚本用整数除法和整数平方根，避开浮点取整差异。
+
+这里甚至无法用这些行区分任意 k ≥ 2。因为 10 的幂除以 9 余 1，进位方向由 10|W| 除以 9 的余数决定，与 k 无关。精确的 0.2|W| 都是整数，d 对它的偏差小于 1，故 D 只看偏差的符号。对 k ≥ 2，d 的偏差至多 0.0009 mm，合成总误差的变化也不会更大。逐行验证未舍入的合成值离最近整数至少 0.0019 mm，故 E 同样不变。这给出了一组可能的生成方式。
+
+另在 r2022–r2026 中，D 均等于严格小于 0.015|W| 的最大整数。只有在该乘积恰为整数时才与普通向下取整有别，r2022、r2023 每版 7 行，后三版每版 1 行。尚未找到生成代码确认原因。
+
+**图表交叉检查。** 用 `pdftoppm -f 41 -l 41 -r 144 -png -singlefile .cache/ua-fetch/bauder.pdf .cache/fig35` 可查看图 3.5。以 1224 × 1584 图左上为原点，横轴 −6 和 0 m 刻度约在 x = 458 和 958，最左测点约在 x = 356。线性外推得 −7.22 m 冰，三个横坐标各放宽 ±2 像素得约 −7.28 至 −7.17 m，与同年原表极值一致。此为同一著作的图上估读，不能独立确认外业单位。
+
+**数据与复算。** Glacier Monitoring Switzerland（GLAMOS），*Swiss Glacier Point Mass Balance Observations*，各版下载页为 [r2020](https://doi.glamos.ch/data/massbalance_point/massbalance_point_2020_r2020.html)、[r2021](https://doi.glamos.ch/data/massbalance_point/massbalance_point_2021_r2021.html)、[r2022](https://doi.glamos.ch/data/massbalance_point/massbalance_point_2022_r2022.html)、[r2023](https://doi.glamos.ch/data/massbalance_point/massbalance_point_2023_r2023.html)、[r2024](https://doi.glamos.ch/data/massbalance_point/massbalance_point_2024_r2024.html)、[r2025](https://doi.glamos.ch/data/massbalance_point/massbalance_point_2025_r2025.html)、[r2026](https://doi.glamos.ch/data/massbalance_point/massbalance_point_2026_r2026.html)。单位和比例见 r2021 `README_point.txt` 第 50–58、84、106 行，r2023 `ReadMe.txt` 第 50–58、85 行，r2024–r2026 第 51–60、86 行。r2022 压缩包未见说明文件，按数据表头读列，比例由数值检验。
+
+[复算脚本](../files/unteraar-ice-units/unteraar.py)使用 Python 3.9+ 标准库与 Poppler `pdftotext`。在仓库根目录运行下列命令。首行用 curl 补齐缺少的 Bauder PDF 和 7 个 ZIP，第二行离线复算。脚本内有原始网址和 SHA-256，核验后才读取。用 Python 3.12.16、Poppler 26.11.0、curl 8.7.1 实测两种运行方式，每版输出 `pair/E/D=109/109/109` 及上表均值。
+
+```sh
+python3 -I problems/pool/files/unteraar-ice-units/unteraar.py .cache/ua-fetch --fetch
+python3 -I problems/pool/files/unteraar-ice-units/unteraar.py .cache/ua-fetch
+```
+
+本记录和脚本采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。GLAMOS 数据和 Geibel 等论文为 CC BY 4.0，Bauder 著作保留原许可。附件不含数据集或论文。
+
+## 不确定之处
+
+逐行等式说明哪些数值变换能复现档案，无法证明实际程序的执行顺序。r2024–r2026 的说明文件第 54 行明确允许不同雪、粒雪和冰层的修正。上述物理比较以表 A.1 的冰厚单位准确、同一观测期无其他净修正为前提。若表头误标，或有独立资料表明这些数值已经是厘米水当量，10B 就有另一种解释。未取得原始外业簿、逐桩订正记录或生成代码。七版重复的是同批观测，不能按七倍样本计数。做敏感性分析时可保留原版 W 与按 9B 换算的情景，不能把某一版的十倍修正通用于其他版本。结果不外推到整条冰川、瑞士区域趋势或论文图 9。
+
+## 待解决
+
+可直接检验 100 号桩 1997–1998 年外业记录的读数差究竟是 −7.22 m 冰，还是约 −8.02 m 冰，以及是否存在单独的积雪修正。两者都能解释部分档案数字，只有前者直接符合表 A.1 印出的单位和数值。

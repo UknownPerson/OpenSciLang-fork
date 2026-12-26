@@ -1,0 +1,312 @@
+{
+  "version": 1,
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/6d1ca9d19ef6ddbf77fc9246d416115f815f6118/problems/crystals/entries/20261226-111829-gavinnull-2c6a.md#L58-L75",
+    "version": "GavinNull, OpenSciLang PR 230, 6d1ca9d19ef6ddbf77fc9246d416115f815f6118, CC BY 4.0",
+    "locator": "原表两行 E0 与 L(d)/2；本记录第 1、5 节、extension.md 的 480 分段比较和弱界对照。"
+  },
+  "statement": "给定全体点对最短距离平方的下端和向外舍入的能量端点，认证间距至少为 d 且中心半和严格低于标准 HCP。原间距 0.98 证书和延伸到参考半径 480 的新证书均通过，但后者若只给 −8.611072 的粗下界则不获认证。",
+  "assumptions": [
+    "势阱位置、深度均归一化。每无序对一次，原始整和只含一端为指定中心的边，新增两项已按一半计。",
+    "所有点含新增点必须满足给出的间距下端。HCP 参照下端限于标准双参数 ABAB。"
+  ],
+  "falsifier": "以相同端点独立交叉相乘，若间距不足或半和上端不严格低于参照下端而算法仍返回真，即反驳该判据的实现。",
+  "limitations": [
+    "假表示当前证据不能认证，不推出实际能量一定更高。",
+    "只重放末步的间距与半和比较，不生成坐标，不证明 HCP 下界、补项、可行性或任意删点最优性。"
+  ],
+  "method": {
+    "name": "最小间距与单中心半和的端点认证",
+    "description": "用分数比较间距平方，原中心整和除二，加入有符号半和上端并扣去保证下降量，再同参照下端严格比较。",
+    "variables": {
+      "s2": {
+        "type": "rational",
+        "unit": "1",
+        "description": "完整构造的最短距离平方下端"
+      },
+      "d": {
+        "type": "rational",
+        "unit": "1",
+        "description": "要求的最小间距"
+      },
+      "whole": {
+        "type": "rational",
+        "unit": "1",
+        "description": "原有限部分中心整和上端"
+      },
+      "added": {
+        "type": "rational",
+        "unit": "1",
+        "description": "显式新增壳层的半和上端，非正"
+      },
+      "drop": {
+        "type": "rational",
+        "unit": "1",
+        "description": "其余有限外壳保证的半和下降量下端，非负"
+      },
+      "ref": {
+        "type": "rational",
+        "unit": "1",
+        "description": "参照能量的下端"
+      }
+    },
+    "domain": "s2 > 0 and d > 0 and added <= 0 and drop >= 0",
+    "expression": "s2 >= d**2 and whole/2 + added - drop < ref",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "原始 0.9712",
+      "kind": "example",
+      "inputs": {
+        "s2": "0.943231325845094781",
+        "d": "0.9712",
+        "whole": "-17.468806976",
+        "added": 0,
+        "drop": 0,
+        "ref": "-8.6110704593715"
+      },
+      "expected": true
+    },
+    {
+      "name": "原始 0.98",
+      "kind": "positive",
+      "inputs": {
+        "s2": "0.960401920308153130",
+        "d": "0.98",
+        "whole": "-17.266600601",
+        "added": 0,
+        "drop": 0,
+        "ref": "-8.6110704593715"
+      },
+      "expected": true
+    },
+    {
+      "name": "只收紧间距",
+      "kind": "negative",
+      "inputs": {
+        "s2": "0.960401920308153130",
+        "d": "0.9801",
+        "whole": "-17.266600601",
+        "added": 0,
+        "drop": 0,
+        "ref": "-8.6110704593715"
+      },
+      "expected": false
+    },
+    {
+      "name": "未移的有限对照",
+      "kind": "negative",
+      "inputs": {
+        "s2": "0.943196362344409396",
+        "d": "0.971182",
+        "whole": "-17.217437657",
+        "added": 0,
+        "drop": 0,
+        "ref": "-8.6110704593715"
+      },
+      "expected": false
+    },
+    {
+      "name": "只做外移的有限对照",
+      "kind": "positive",
+      "inputs": {
+        "s2": "0.943196362344409396",
+        "d": "0.971182",
+        "whole": "-17.303650535",
+        "added": 0,
+        "drop": 0,
+        "ref": "-8.6110704593715"
+      },
+      "expected": true
+    },
+    {
+      "name": "原点 171846",
+      "kind": "negative",
+      "inputs": {
+        "s2": "0.96471685711212530225",
+        "d": "0.9822",
+        "whole": "-17.222140916701063030",
+        "added": 0,
+        "drop": 0,
+        "ref": "-8.6110704593715"
+      },
+      "expected": false
+    },
+    {
+      "name": "原点 171847",
+      "kind": "positive",
+      "inputs": {
+        "s2": "0.96471685711212530225",
+        "d": "0.9822",
+        "whole": "-17.222140919348334736",
+        "added": 0,
+        "drop": 0,
+        "ref": "-8.6110704593715"
+      },
+      "expected": true
+    },
+    {
+      "name": "移心 171844",
+      "kind": "negative",
+      "inputs": {
+        "s2": "0.96471685711212530225",
+        "d": "0.9822",
+        "whole": "-17.222140917983749034",
+        "added": 0,
+        "drop": 0,
+        "ref": "-8.6110704593715"
+      },
+      "expected": false
+    },
+    {
+      "name": "移心 171845 任取临界壳的 23 项",
+      "kind": "positive",
+      "inputs": {
+        "s2": "0.96471685711212530225",
+        "d": "0.9822",
+        "whole": "-17.222140920631019270",
+        "added": 0,
+        "drop": 0,
+        "ref": "-8.6110704593715"
+      },
+      "expected": true
+    },
+    {
+      "name": "480 本稿独立下端",
+      "kind": "positive",
+      "inputs": {
+        "s2": "0.964752199524",
+        "d": "0.982218",
+        "whole": "-17.222137887715592034",
+        "added": "-0.000000785648297574",
+        "drop": "0.000000739399377353",
+        "ref": "-8.6110704593715"
+      },
+      "expected": true
+    },
+    {
+      "name": "480 公开精细下端",
+      "kind": "positive",
+      "inputs": {
+        "s2": "0.964752199524",
+        "d": "0.982218",
+        "whole": "-17.222137887715592034",
+        "added": "-0.000000785648297574",
+        "drop": "0.000000739399377353",
+        "ref": "-8.611070459371385605"
+      },
+      "expected": true
+    },
+    {
+      "name": "480 旧粗界不够",
+      "kind": "negative",
+      "inputs": {
+        "s2": "0.964752199524",
+        "d": "0.982218",
+        "whole": "-17.222137887715592034",
+        "added": "-0.000000785648297574",
+        "drop": "0.000000739399377353",
+        "ref": "-8.611072"
+      },
+      "expected": false
+    },
+    {
+      "name": "等距且能量相等",
+      "kind": "boundary",
+      "inputs": {
+        "s2": 1,
+        "d": 1,
+        "whole": -2,
+        "added": 0,
+        "drop": 0,
+        "ref": -1
+      },
+      "expected": false
+    },
+    {
+      "name": "合成等距可行",
+      "kind": "positive",
+      "inputs": {
+        "s2": 1,
+        "d": 1,
+        "whole": -2,
+        "added": 0,
+        "drop": 0,
+        "ref": "-0.9"
+      },
+      "expected": true
+    },
+    {
+      "name": "合成间距平方与长度不可混用",
+      "kind": "positive",
+      "inputs": {
+        "s2": "0.81",
+        "d": "0.85",
+        "whole": -2,
+        "added": 0,
+        "drop": 0,
+        "ref": "-0.9"
+      },
+      "expected": true
+    },
+    {
+      "name": "合成重复计数反控",
+      "kind": "negative",
+      "inputs": {
+        "s2": 1,
+        "d": 1,
+        "whole": -1,
+        "added": 0,
+        "drop": 0,
+        "ref": "-0.75"
+      },
+      "expected": false
+    },
+    {
+      "name": "非正间距",
+      "kind": "invalid",
+      "inputs": {
+        "s2": 1,
+        "d": 0,
+        "whole": -2,
+        "added": 0,
+        "drop": 0,
+        "ref": "-8.6110704593715"
+      }
+    },
+    {
+      "name": "下降量符号错误",
+      "kind": "invalid",
+      "inputs": {
+        "s2": 1,
+        "d": 1,
+        "whole": -2,
+        "added": 0,
+        "drop": "-0.01",
+        "ref": "-8.6110704593715"
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "整和未折半",
+      "expression": "s2 >= d**2 and whole + added - drop < ref"
+    },
+    {
+      "name": "误把半和增量再除二",
+      "expression": "s2 >= d**2 and (whole+added-drop)/2 < ref"
+    },
+    {
+      "name": "漏算剩余下降量",
+      "expression": "s2 >= d**2 and whole/2 + added < ref"
+    },
+    {
+      "name": "间距遗漏平方",
+      "expression": "s2 >= d and whole/2 + added - drop < ref"
+    }
+  ]
+}

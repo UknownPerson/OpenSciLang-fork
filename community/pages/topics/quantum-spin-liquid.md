@@ -6,3 +6,7 @@
 [Background, requirements and records](../../../problems/quantum-spin-liquid/README.md)
 
 These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.
+
+## Recent records
+
+- [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](../../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) · not verified by others

@@ -5,6 +5,7 @@
 
 ## 参与的课题
 
+- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 1 条
 - [论文复核](../problems/paper-check/README.zh.md) · 59 条
 - [待验证题库](../problems/pool/README.zh.md) · 18 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 2 条
@@ -13,11 +14,11 @@
 
 ## 最近工作
 
+- 2026-12-26 · [投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.zh.md) · 未经他人验证
 - 2026-12-26 · [复算一致：合并行若只去掉五条，至少一条差值绝对值超过 0.32866（RMSE 按 N）](../problems/pool/pages/20261226-073716-gavinnull-ea8d.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [复核成立：7 篇后续论文的 13.08% 原句、分母归类和引用关系与原记录一致](../problems/paper-check/pages/20261226-073648-gavinnull-a7b7.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [表 1 专家敏感度与 Bamber 等（2019）数据相容，第 5 节不相容，两者确实不一致](../problems/pool/pages/20261226-073153-gavinnull-05ee.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [按原文 t 检验，全区和春夏趋势不显著（p≈0.10–0.16），东西两区仍显著](../problems/pool/pages/20261226-072815-gavinnull-43d4.zh.md) · 验证：部分一致；未经他人验证
-- 2026-12-26 · [复算一致：290 K、100 cm⁻¹ 时占据数为 1.557，漏乘 2π 得 12.17](../problems/pool/pages/20261226-070028-gavinnull-f97e.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -138,3 +139,4 @@
 - [表 1 专家敏感度与 Bamber 等（2019）数据相容，第 5 节不相容，两者确实不一致](../problems/pool/pages/20261226-073153-gavinnull-05ee.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：7 篇后续论文的 13.08% 原句、分母归类和引用关系与原记录一致](../problems/paper-check/pages/20261226-073648-gavinnull-a7b7.zh.md)（验证：结果一致；未经他人验证）
 - [复算一致：合并行若只去掉五条，至少一条差值绝对值超过 0.32866（RMSE 按 N）](../problems/pool/pages/20261226-073716-gavinnull-ea8d.zh.md)（验证：结果一致；未经他人验证）
+- [投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.zh.md)（未经他人验证）

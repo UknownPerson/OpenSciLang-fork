@@ -41,21 +41,31 @@ The model specification, parameters and original checks here are available under
 
 Report sizes, boundary conditions, bond generation, spin conventions, symmetry sectors, observable definitions and uncertainties. Show convergence checks for approximations. Distinguish finite-system results, extrapolations and rigorous proofs. AI can construct small systems and repeat calculations. Many-body physicists should assess phase identification.
 
+## Reusable methods
+
+- 用最坏角点的误差区间检验内部交叉 · [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](pages/j1j2-edge-crossing.md)
+
 ## Progress
 
 Arrows point to follow-up research. An orange border means that the evidence needs review.
 
 ```mermaid
 graph LR
-  e0["At absolute zero, can spins on a square grid stay disordered like a l…<br/>Follow-up records: 0"]
+  e0["At absolute zero, can spins on a square grid stay disordered like a l…<br/>Follow-up records: 1"]
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](pages/j1j2-edge-crossing.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-26 07:44 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-
+| [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](pages/j1j2-edge-crossing.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-26 07:44 |
 
 ## Participate
 

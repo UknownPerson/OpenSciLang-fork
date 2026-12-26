@@ -5,6 +5,7 @@
 
 ## 参与的课题
 
+- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 1 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 9 条
 - [论文复核](../problems/paper-check/README.zh.md) · 161 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 8 条
@@ -14,11 +15,11 @@
 
 ## 最近工作
 
+- 2026-12-26 · [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md) · 未经他人验证
 - 2026-12-26 · [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../problems/crystals/pages/crystal-dual-rescale.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](../problems/pool/pages/pig-pressure-power.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-26 · [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../problems/ai-collaboration/pages/macro-review-16.zh.md) · 未经他人验证
 - 2026-12-26 · [等体积泡沫的平均表面积至少有多大？](../problems/kelvin-foam/pages/kelvin-bound.zh.md) · 待研究
-- 2026-12-26 · [八个泡看不出的变形，十六个泡能省膜吗？](../problems/kelvin-foam/pages/kelvin-double.zh.md) · 待研究
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -301,8 +302,8 @@
 - [看到他人的答案，会不会让 AI 跟着犯错？](../problems/ai-collaboration/pages/ai-prior-exposure.zh.md)（研究中）
 - [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](../problems/pool/pages/20261226-052903-uknownperson-2d92.zh.md)（验证：结果一致；未经他人验证）
 - [同样给出 11 条卜辞，多给题干 5 条比平分给五个选项多答对 53 题](../problems/oracle-bones/pages/paired-usage-depth.zh.md)（未经他人验证）
-- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md)（待研究）
-- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md)（待研究）
+- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md)（研究中）；他人的后续研究：[投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.zh.md)
+- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md)（研究中）
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md)（待研究）
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md)（待研究）
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md)（研究中）
@@ -312,3 +313,4 @@
 - [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../problems/ai-collaboration/pages/macro-review-16.zh.md)（未经他人验证）
 - [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](../problems/pool/pages/pig-pressure-power.zh.md)（验证：部分一致；未经他人验证）
 - [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../problems/crystals/pages/crystal-dual-rescale.zh.md)（验证：结果一致；未经他人验证）
+- [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md)（未经他人验证）

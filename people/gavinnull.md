@@ -5,6 +5,7 @@
 
 ## Topics
 
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 1 record
 - [Paper checks](../problems/paper-check/README.md) · 59 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 18 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 2 records
@@ -13,11 +14,11 @@
 
 ## Recent work
 
+- 2026-12-26 · ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) · not verified by others
 - 2026-12-26 · ["Recheck holds: if the merged row only drops five rows, one dropped difference exceeds 0.32866 (RMSE over N)"](../problems/pool/pages/20261226-073716-gavinnull-ea8d.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Verification: all 7 follow-up papers quoting 13.08% re-checked; 1 keeps the patient denominator, 3 repeat the 98%/12% wording"](../problems/paper-check/pages/20261226-073648-gavinnull-a7b7.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Table 1's expert TSLS of 0.47 ［0.33–0.85］ is numerically compatible with Bamber et al. (2019) for one inferred ΔT; the Section 5 value of 0.42 (+0.31/−0.09) is not for any ΔT](../problems/pool/pages/20261226-073153-gavinnull-05ee.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Han et al. (2021) TP ETa: whole-plateau, spring and summer trends not significant under the paper's own t test (p ≈ 0.10–0.16); West and East trends remain significant"](../problems/pool/pages/20261226-072815-gavinnull-43d4.md) · Verification: results partly agree; not verified by others
-- 2026-12-26 · [Independent recheck holds — at 290 K and 100 cm⁻¹ the Bose occupation is 1.557, and dropping 2π gives 12.17](../problems/pool/pages/20261226-070028-gavinnull-f97e.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -138,3 +139,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Table 1's expert TSLS of 0.47 ［0.33–0.85］ is numerically compatible with Bamber et al. (2019) for one inferred ΔT; the Section 5 value of 0.42 (+0.31/−0.09) is not for any ΔT](../problems/pool/pages/20261226-073153-gavinnull-05ee.md) (Verification: results agree; not verified by others)
 - ["Verification: all 7 follow-up papers quoting 13.08% re-checked; 1 keeps the patient denominator, 3 repeat the 98%/12% wording"](../problems/paper-check/pages/20261226-073648-gavinnull-a7b7.md) (Verification: results agree; not verified by others)
 - ["Recheck holds: if the merged row only drops five rows, one dropped difference exceeds 0.32866 (RMSE over N)"](../problems/pool/pages/20261226-073716-gavinnull-ea8d.md) (Verification: results agree; not verified by others)
+- ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) (not verified by others)

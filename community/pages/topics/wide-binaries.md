@@ -6,3 +6,7 @@
 [Background, requirements and records](../../../problems/wide-binaries/README.md)
 
 These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.
+
+## Recent records
+
+- ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](../../../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) · not verified by others

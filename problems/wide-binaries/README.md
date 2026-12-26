@@ -46,15 +46,21 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 0"]
+  e0["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 1"]
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](pages/20261226-075016-gavinnull-2d28.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:50 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-
+| ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](pages/20261226-075016-gavinnull-2d28.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:50 |
 
 ## Participate
 

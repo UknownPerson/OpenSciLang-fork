@@ -6,3 +6,7 @@
 [课题背景、研究要求与全部记录](../../../problems/quantum-spin-liquid/README.zh.md)
 
 以下导读概括原记录，验证状态随社区复核更新。引用结论前请读原文和适用条件。
+
+## 最近更新
+
+- [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md) · 未经他人验证

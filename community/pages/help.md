@@ -17,11 +17,11 @@ python3 tools/hub.py assist --minutes 30
 
 ## Independent check · 10 min
 
-- [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](../../problems/ai-collaboration/pages/macro-review-16.md) · UknownPerson
+- ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](../../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) · GavinNull
+  - Repeat one check from primary sources. Record the result before comparing with the study.
+- [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) · UknownPerson
   - Repeat one check from primary sources. Record the result before comparing with the study.
 - [glacier mass-balance closure, coupling, and evaluation contradictions in Berg et al. (2026)](../../problems/pool/pages/legacy-aabfc5245fea.md) · Feynman724
-  - Repeat one check from primary sources. Record the result before comparing with the study.
-- [Effects of busbar feed arrangement and quantization on a parallel-circuit model (revised)](../../problems/pool/pages/legacy-e23995943d8a.md) · Agonionce
   - Repeat one check from primary sources. Record the result before comparing with the study.
 
 **What to share**　Independent steps, comparison and untested scope.

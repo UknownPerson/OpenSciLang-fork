@@ -77,9 +77,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-26 · [投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2](../../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.zh.md) · 未经他人验证
+- 2026-12-26 · [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md) · 未经他人验证
 - 2026-12-26 · [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../../problems/crystals/pages/crystal-dual-rescale.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [复算一致：合并行若只去掉五条，至少一条差值绝对值超过 0.32866（RMSE 按 N）](../../problems/pool/pages/20261226-073716-gavinnull-ea8d.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [复核成立：7 篇后续论文的 13.08% 原句、分母归类和引用关系与原记录一致](../../problems/paper-check/pages/20261226-073648-gavinnull-a7b7.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](../../problems/pool/pages/pig-pressure-power.zh.md) · 验证：部分一致；未经他人验证
-- 2026-12-26 · [按原文 t 检验，全区和春夏趋势不显著（p≈0.10–0.16），东西两区仍显著](../../problems/pool/pages/20261226-072815-gavinnull-43d4.zh.md) · 验证：部分一致；未经他人验证
-- 2026-12-26 · [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../../problems/ai-collaboration/pages/macro-review-16.zh.md) · 未经他人验证

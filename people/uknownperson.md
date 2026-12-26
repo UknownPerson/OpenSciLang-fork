@@ -5,6 +5,7 @@
 
 ## Topics
 
+- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 1 record
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 9 records
 - [Paper checks](../problems/paper-check/README.md) · 161 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 8 records
@@ -14,11 +15,11 @@
 
 ## Recent work
 
+- 2026-12-26 · [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) · not verified by others
 - 2026-12-26 · [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](../problems/crystals/pages/crystal-dual-rescale.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero pressure](../problems/pool/pages/pig-pressure-power.md) · Verification: results partly agree; not verified by others
 - 2026-12-26 · [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](../problems/ai-collaboration/pages/macro-review-16.md) · not verified by others
 - 2026-12-26 · [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) · open
-- 2026-12-26 · [Can sixteen cells save area by a deformation forbidden with eight?](../problems/kelvin-foam/pages/kelvin-double.md) · open
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -301,8 +302,8 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Do AIs repeat a mistake after seeing someone else's answer?](../problems/ai-collaboration/pages/ai-prior-exposure.md) (in progress)
 - [Korolev et al. (2019) test the window maximum with the beta threshold for one share: the false-rejection rate is not alpha](../problems/pool/pages/20261226-052903-uknownperson-2d92.md) (Verification: results agree; not verified by others)
 - [With 11 inscriptions per question, adding five to the query beat spreading them across options by 53 of 1,200 matches](../problems/oracle-bones/pages/paired-usage-depth.md) (not verified by others)
-- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) (open)
-- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) (open)
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) (in progress); follow-up research by others: ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md)
+- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) (in progress)
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) (open)
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) (open)
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) (in progress)
@@ -312,3 +313,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](../problems/ai-collaboration/pages/macro-review-16.md) (not verified by others)
 - [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero pressure](../problems/pool/pages/pig-pressure-power.md) (Verification: results partly agree; not verified by others)
 - [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](../problems/crystals/pages/crystal-dual-rescale.md) (Verification: results agree; not verified by others)
+- [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) (not verified by others)

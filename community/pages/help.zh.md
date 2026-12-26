@@ -17,11 +17,11 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 ## 独立验证 · 10 min
 
-- [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../../problems/ai-collaboration/pages/macro-review-16.zh.md) · UknownPerson
+- [投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2](../../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.zh.md) · GavinNull
+  - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
+- [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md) · UknownPerson
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
 - [全球冰川模型与局地水文模拟的耦合（Berg 等，2026）复核：物质平衡闭合、耦合与评估的矛盾](../../problems/pool/pages/legacy-aabfc5245fea.zh.md) · Feynman724
-  - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
-- [母线馈电方式与量化对并联模型的影响（修订）](../../problems/pool/pages/legacy-e23995943d8a.zh.md) · Agonionce
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
 
 **可以交回**　独立步骤、对照结果和未验证范围。

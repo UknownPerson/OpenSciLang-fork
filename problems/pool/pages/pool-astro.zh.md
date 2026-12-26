@@ -36,7 +36,7 @@
 | [Gravitational Lensing of Continuous Gravitational Waves](https://doi.org/10.3390/universe7120502) | [观测者系的时延和放大率绝对值之比只能确定透镜质量与（1＋红移）的乘积](legacy-23dd8e0ca17d.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Gravitational lensing by rotating wormholes](https://doi.org/10.1103/physrevd.97.024042) | [取 b₀ = 4m、a_T = ma_K 时，Teo 与 Kerr 的弱偏折截断式重合](legacy-41667c019caa.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Gravity-darkening Exponents for MESA Stellar Evolution Models](https://doi.org/10.3847/2515-5172/ae244d) | [机读表 1 能否按年龄还原恒星参数 β](legacy-6968db49bd6a.zh.md) | 反例 | 未经他人验证 | GavinNull |
-| [Identifying Companions in Pulsar Binary Systems via Gaia Data](https://doi.org/10.3390/universe11110358) | [假设误差独立，仅换用 Gaia DR3 自行标准误，J0437−4715 的赤纬方向偏差就从 8.951σ 降至 1.181σ，不能据此否定伴星身份](legacy-dc7f1bb922b0.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [Identifying Companions in Pulsar Binary Systems via Gaia Data](https://doi.org/10.3390/universe11110358) | [假设误差独立，仅换用 Gaia DR3 自行标准误，J0437−4715 的赤纬方向偏差就从 8.951σ 降至 1.181σ，不能据此否定伴星身份](legacy-dc7f1bb922b0.zh.md) | 提案 | 已验证，结果一致 | UknownPerson |
 | [Impact of black hole spin on low-mass black hole–neutron star mergers](https://doi.org/10.1093/mnras/stag652) | [在 DD2 模拟中，去掉零自旋点后，快速抛射质量与自旋的线性拟合 R² 从 0.1588 升至 0.6387](legacy-8100ad84c01e.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 | [Is Earendel a Star? Investigating the Sunrise Arc Using JWST Strong and Weak Gravitational Lensing Analyses](https://doi.org/10.3847/1538-4357/ae07da) | [Earendel 的两种候选配对给出相同的三角形朝向序列](legacy-32b469a35645.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Looking for timing variations in the transits of 16 exoplanets](https://doi.org/10.1093/mnras/stae854) | [GJ 1214 b 的三次凌星相对旧星历都偏晚](legacy-a7cd8d38fa0e.zh.md) | 反例 | 未经他人验证 | UknownPerson |
@@ -83,6 +83,7 @@
 | [固定凌星深度、宿主和稀释比时，恒星半径高估一成，行星半径也高估一成](cross-5-transit-radius.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:53 |
 | [点质量透镜在源偏移为 3/2 时，式（31）的常数项少了一半](cross-5-lens-constant.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:53 |
 | [表 1 的 48 个 HVG λ 均可重现，且都是 k=4–13 斜率的 9/10；复杂度数值也一致](20261226-081539-gavinnull-545c.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:15 |
+| [复核成立：换用 Gaia DR3 标准误后，J0437−4715 赤纬自行差由 8.951σ 降至 1.181σ](20261226-084241-gavinnull-64c7.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:42 |
 | [复算一致：HD 80606 b 两种轨道的投影质量与速度极值间隔](20261226-084309-gavinnull-b245.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 | [太阳风密度谱复核一致：峰频系数为 1/8，保留频移后低频段可以先上升](solarwind-sweeping.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 09:01 |
 

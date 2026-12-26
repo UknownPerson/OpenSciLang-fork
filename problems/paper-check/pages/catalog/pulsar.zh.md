@@ -18,7 +18,6 @@
 | 2026 | [A Massive and Eccentric Binary Millisecond Pulsar in the Globular Cluster M10](https://doi.org/10.3847/1538-4357/aea6af)  | `pulsar-ff6ea610fd04` | [1](../../../pool/pages/legacy-59448e00469e.zh.md) |
 | 2026 | [Observations of Crab Pulsar Giant Pulses with the Murriyang Ultra-Wideband Low-Frequency (UWL) Receiver](https://doi.org/10.3390/universe12070209)  | `pulsar-310fb1461e77` | [1](../../../paper-check/pages/20261226-084343-gavinnull-74bb.zh.md) [2](../../../paper-check/pages/crab-pulses-swapped-columns.zh.md) |
 | 2026 | [Revisiting wideband pulsar timing measurements](https://doi.org/10.1093/mnras/stag444)  | `pulsar-225330b9e0b0` | [1](../../../pool/pages/legacy-a65ae5aa799c.zh.md) |
-| 2025 | [Identifying Companions in Pulsar Binary Systems via Gaia Data](https://doi.org/10.3390/universe11110358)  | `pulsar-89983e3da5f2` | [1](../../../pool/pages/legacy-dc7f1bb922b0.zh.md) |
 | 2025 | [Polarized Multiwavelength Emission from Pulsar Wind—Accretion Disk Interaction in a Transitional Millisecond Pulsar](https://doi.org/10.3847/2041-8213/add7d2)  | `pulsar-a3972f4a25b1` | [1](../../../pool/pages/legacy-f0af94331486.zh.md) |
 | 2025 | [PSR J1947−1120: A New Huntsman Millisecond Pulsar Binary](https://doi.org/10.3847/1538-4357/ada897)  | `pulsar-79e9e045961b` | [1](../../../pool/pages/legacy-c2b674968557.zh.md) |
 
@@ -148,6 +147,7 @@
 | 2025 | [Globular Clusters GMRT Pulsar Search (GCGPS). I. Survey Description, Discovery and Timing of the First Pulsar in NGC6093 (M80)](https://doi.org/10.3847/1538-4357/ade052)  | `pulsar-24982c7b45db` | — |
 | 2025 | [High-energy Neutrino Signatures from Pulsar Remnants of Binary Neutron-star Mergers: Coincident Detection Prospects with Gravitational Waves](https://doi.org/10.3847/1538-4357/adc913)  | `pulsar-71621a83ba02` | — |
 | 2025 | [High-resolution Radio Study of Pulsar Wind Nebula MSH 15–52 and Supernova Remnant RCW 89](https://doi.org/10.3847/1538-4357/adf333)  | `pulsar-14d53f20817a` | — |
+| 2025 | [Identifying Companions in Pulsar Binary Systems via Gaia Data](https://doi.org/10.3390/universe11110358)  | `pulsar-89983e3da5f2` | [1](../../../pool/pages/legacy-dc7f1bb922b0.zh.md) |
 | 2025 | [Improving Pulsar Timing Precision with Single Pulse Fluence Clustering](https://doi.org/10.3847/1538-4357/adc1c2)  | `pulsar-1dd1452d98a6` | — |
 | 2025 | [Investigation of Interstellar Scintillation of the Millisecond Pulsar B1937+21 with the FAST](https://doi.org/10.3847/1538-4357/ae0452)  | `pulsar-a59f1d3162fa` | — |
 | 2025 | [Measuring scattering variations in pulsar timing observations: a test of the fidelity of current methods](https://doi.org/10.1093/mnras/staf1930)  | `pulsar-bf7f398d13a1` | — |

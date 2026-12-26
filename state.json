@@ -6048,7 +6048,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -16523,6 +16523,30 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-083952-gavinnull-b107.md"
+ },
+ {
+  "id": "20261226-084241-gavinnull-64c7",
+  "problem": "pool",
+  "title": "复核成立：换用 Gaia DR3 标准误后，J0437−4715 赤纬自行差由 8.951σ 降至 1.181σ",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-084241",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-dc7f1bb922b0",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py",
+   "gaia_dr3.csv",
+   "output.txt",
+   "table1.tsv"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-084241-gavinnull-64c7.md"
  },
  {
   "id": "20261226-084309-gavinnull-b245",

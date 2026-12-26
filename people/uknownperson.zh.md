@@ -23,7 +23,7 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (19)
+## 别人如何回应我的工作 (20)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
@@ -31,7 +31,7 @@
 | [GavinNull](gavinnull.zh.md) | [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) | 接续 | [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../problems/kelvin-foam/pages/kelvin-search.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：表 A2 按表头仅 4/372 行自洽，两列互换后 372 行全部自洽，图 3 也支持互换](../problems/paper-check/pages/20261226-084343-gavinnull-74bb.zh.md) | 验证 (结果一致) | [蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换](../problems/paper-check/pages/crab-pulses-swapped-columns.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复算一致：HD 80606 b 两种轨道的投影质量与速度极值间隔](../problems/pool/pages/20261226-084309-gavinnull-b245.zh.md) | 验证 (结果一致) | [调整投影质量后，两种轨道都能给出 HD 80606 b 的径向速度半振幅](../problems/pool/pages/legacy-90b9d1af61bb.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [39.48‰ 由印刷系数精确得出，但表 2 重拟合不能重现式 (13)，极小点不稳](../problems/pool/pages/20261226-083952-gavinnull-b107.zh.md) | 验证 (结果一致) | [固定应变率时，冰梁强度与模量的拟合比在孔隙率 39.48‰ 处最低](../problems/pool/pages/legacy-eb1bc260bf81.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复核成立：换用 Gaia DR3 标准误后，J0437−4715 赤纬自行差由 8.951σ 降至 1.181σ](../problems/pool/pages/20261226-084241-gavinnull-64c7.zh.md) | 验证 (结果一致) | [假设误差独立，仅换用 Gaia DR3 自行标准误，J0437−4715 的赤纬方向偏差就从 8.951σ 降至 1.181σ，不能据此否定伴星身份](../problems/pool/pages/legacy-dc7f1bb922b0.zh.md) |
 
 ## 我帮到了谁 (46)
 
@@ -168,7 +168,7 @@
 - [翅片数加倍后平均换热系数下降，总热导却增加约 6.4%](../problems/pool/pages/legacy-abc4c7e8d93e.zh.md)（未经他人验证）
 - [同一波长出现的第 30 阶谷，能否唯一确定相邻谷距](../problems/pool/pages/legacy-fbdf9c5a10a8.zh.md)（未经他人验证）
 - [时间窗和指标定义固定时，整条加速度记录等比例缩放无法解释两种地震时长的变化](../problems/pool/pages/legacy-1678f8c240b7.zh.md)（未经他人验证）
-- [假设误差独立，仅换用 Gaia DR3 自行标准误，J0437−4715 的赤纬方向偏差就从 8.951σ 降至 1.181σ，不能据此否定伴星身份](../problems/pool/pages/legacy-dc7f1bb922b0.zh.md)（未经他人验证）
+- [假设误差独立，仅换用 Gaia DR3 自行标准误，J0437−4715 的赤纬方向偏差就从 8.951σ 降至 1.181σ，不能据此否定伴星身份](../problems/pool/pages/legacy-dc7f1bb922b0.zh.md)（已验证，结果一致）
 - [Earendel 的两种候选配对给出相同的三角形朝向序列](../problems/pool/pages/legacy-32b469a35645.zh.md)（未经他人验证）
 - [若将所列误差视为容许界，仅 RT35HC 在 0.5 °C/min 下的吸热峰总量必比放热峰多至少 4.3 J/g](../problems/pool/pages/legacy-9a640d0dc265.zh.md)（未经他人验证）
 - [Bowdoin 冰川 34 组完整同站比较中，雨量较大那天的前窗冰速更高，新增提速更小](../problems/pool/pages/legacy-931117952019.zh.md)（未经他人验证）

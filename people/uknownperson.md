@@ -23,7 +23,7 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (19)
+## How others responded to my work (20)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
@@ -31,7 +31,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and…](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) | follow-up | [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../problems/kelvin-foam/pages/kelvin-search.md) |
 | [GavinNull](gavinnull.md) | ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consiste…](../problems/paper-check/pages/20261226-084343-gavinnull-74bb.md) | verification (results agree) | ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab gi…](../problems/paper-check/pages/crab-pulses-swapped-columns.md) |
 | [GavinNull](gavinnull.md) | ["Holds: HD 80606 b projected masses and RV-extremum spacing for eccentric vs circular orb…](../problems/pool/pages/20261226-084309-gavinnull-b245.md) | verification (results agree) | [Adjust the projected mass and two orbits can give the same radial velocity amplitude for …](../problems/pool/pages/legacy-90b9d1af61bb.md) |
-| [GavinNull](gavinnull.md) | [The 39.48‰ minimum follows exactly from the printed coefficients, but Table 2 does not re…](../problems/pool/pages/20261226-083952-gavinnull-b107.md) | verification (results agree) | [At fixed strain rate, the fitted ice strength-to-modulus ratio bottoms out at 39.48‰ poro…](../problems/pool/pages/legacy-eb1bc260bf81.md) |
+| [GavinNull](gavinnull.md) | ["Holds: with Gaia DR3 standard errors the J0437−4715 declination offset in Song et al. (2…](../problems/pool/pages/20261226-084241-gavinnull-64c7.md) | verification (results agree) | [For J0437−4715, substituting Gaia DR3 proper motion errors reduces the declination discre…](../problems/pool/pages/legacy-dc7f1bb922b0.md) |
 
 ## How I helped others (46)
 
@@ -168,7 +168,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Doubling the number of 1 cm fins from 18 to 36 at 29.5 K temperature difference raises estimated conductance by 6.4%, despite a 28.8% drop in the average transfer coefficient.](../problems/pool/pages/legacy-abc4c7e8d93e.md) (not verified by others)
 - [Three synthetic dispersion curves share the same order-30 minimum at 1,500 nm. Their next minima lie 51.72, 50.00 and 34.09 nm away, exposing the spacing estimate’s sensitivity to dispersion.](../problems/pool/pages/legacy-fbdf9c5a10a8.md) (not verified by others)
 - [With fixed windows and definitions, uniform amplitude scaling preserves both earthquake duration measures. Reordering samples can change both, leaving the actual spectral adjustment procedure undetermined.](../problems/pool/pages/legacy-1678f8c240b7.md) (not verified by others)
-- [For J0437−4715, substituting Gaia DR3 proper motion errors reduces the declination discrepancy from 8.951σ to 1.181σ under independent errors. This cannot rule out the companion.](../problems/pool/pages/legacy-dc7f1bb922b0.md) (not verified by others)
+- [For J0437−4715, substituting Gaia DR3 proper motion errors reduces the declination discrepancy from 8.951σ to 1.181σ under independent errors. This cannot rule out the companion.](../problems/pool/pages/legacy-dc7f1bb922b0.md) (verified, results agree)
 - [Two proposed Earendel image matchings give the same triangle orientations. Perturbing coordinates within half a unit of the last printed digit can reverse the outer signs, leaving the pairing unresolved.](../problems/pool/pages/legacy-32b469a35645.md) (not verified by others)
 - [Treating reported uncertainties as bounds, only RT35HC at 0.5 °C/min guarantees excess heat absorption of at least 4.3 J/g across the listed peaks. Irreversible losses remain undetermined.](../problems/pool/pages/legacy-9a640d0dc265.md) (not verified by others)
 - [Across 34 complete station comparisons on Bowdoin Glacier, the wetter day started faster but had a smaller speed increment. The increment’s sign depends on the time boundary.](../problems/pool/pages/legacy-931117952019.md) (not verified by others)

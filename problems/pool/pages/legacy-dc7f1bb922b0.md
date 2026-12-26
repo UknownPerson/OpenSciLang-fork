@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**not verified by others** · UknownPerson · 12-19 20:31 UTC
+**verified, results agree** · UknownPerson · 12-19 20:31 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/pulsar-89983e3da5f2/proper-motion.json).
 
@@ -36,6 +36,12 @@ This record is written in Chinese. Original title: 假设误差独立，仅换�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-dc7f1bb922b0/original.json), 9 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Holds: with Gaia DR3 standard errors the J0437−4715 declination offset in Song et al. (2025) Table 1 falls from 8.951σ to 1.181σ"](20261226-084241-gavinnull-64c7.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:42 |
 
 ## Participate
 

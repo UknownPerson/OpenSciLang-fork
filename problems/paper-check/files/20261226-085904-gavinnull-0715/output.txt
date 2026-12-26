@@ -1,0 +1,46 @@
+== 1. T length, v3.0.1 vs v3.1.0 (all IDs whose value changed)
+2085 '2688' -> '2.688' ratio 999.9999999999999
+2086 '2940' -> '2.940' ratio 1000.0
+2087 '7618' -> '7.618' ratio 1000.0
+2088 '4485' -> '4.485' ratio 999.9999999999999
+2089 '3133' -> '3.133' ratio 1000.0
+2240 '' -> '6.4' ratio None
+changed IDs: [2085, 2086, 2087, 2088, 2089, 2240]
+2085-2089: old == 1000 * new exactly; N, P, area, mean thickness, date unchanged
+v3.1.0 tokens with >2 decimals in TOTAL_LENGTH_OF_SURVEY_PROFILES : [(2085, '2.688'), (2086, '2.940'), (2087, '7.618'), (2088, '4.485'), (2089, '3.133')]
+== 2. v3.1.0 TTT coordinate tracks for 2085-2089
+2085 TTT points 675 PROFILE_ID labels 1 | T N=675 P=3 L=2.688 km | track 4.543 km, mean step 6.74 m, max step 1012 m, T/track 0.592
+     step median 4.00 m; PROFILE_ID is one label per branch, so split at jumps:
+     jump > 30 m: 3 segments, within-segment length 2.722 km, T/that 0.987
+     jump > 50 m: 3 segments, within-segment length 2.722 km, T/that 0.987
+     jump > 100 m: 3 segments, within-segment length 2.722 km, T/that 0.987
+     jump > 200 m: 3 segments, within-segment length 2.722 km, T/that 0.987
+2086 TTT points 624 PROFILE_ID labels 1 | T N=624 P=5 L=2.940 km | track 5.930 km, mean step 9.52 m, max step 1212 m, T/track 0.496
+     step median 4.63 m; PROFILE_ID is one label per branch, so split at jumps:
+     jump > 30 m: 5 segments, within-segment length 2.942 km, T/that 0.999
+     jump > 50 m: 5 segments, within-segment length 2.942 km, T/that 0.999
+     jump > 100 m: 5 segments, within-segment length 2.942 km, T/that 0.999
+     jump > 200 m: 5 segments, within-segment length 2.942 km, T/that 0.999
+2087 TTT points 0 PROFILE_ID labels 0 | T N=679 P=18 L=7.618 km | track 0.000 km, mean step nan m, max step 0 m, T/track nan
+2088 TTT points 423 PROFILE_ID labels 1 | T N=423 P=9 L=4.485 km | track 6.622 km, mean step 15.69 m, max step 461 m, T/track 0.677
+     step median 10.65 m; PROFILE_ID is one label per branch, so split at jumps:
+     jump > 30 m: 9 segments, within-segment length 4.484 km, T/that 1.000
+     jump > 50 m: 9 segments, within-segment length 4.484 km, T/that 1.000
+     jump > 100 m: 9 segments, within-segment length 4.484 km, T/that 1.000
+     jump > 200 m: 4 segments, within-segment length 5.332 km, T/that 0.841
+2089 TTT points 256 PROFILE_ID labels 1 | T N=256 P=9 L=3.133 km | track 5.498 km, mean step 21.56 m, max step 442 m, T/track 0.570
+     step median 12.81 m; PROFILE_ID is one label per branch, so split at jumps:
+     jump > 30 m: 9 segments, within-segment length 3.133 km, T/that 1.000
+     jump > 50 m: 9 segments, within-segment length 3.133 km, T/that 1.000
+     jump > 100 m: 9 segments, within-segment length 3.133 km, T/that 1.000
+     jump > 200 m: 6 segments, within-segment length 3.611 km, T/that 0.868
+2087 has no TTT rows; 2088+2089 points: 679 tracks: 12.121 km
+== 3. Screen: T length (km) / coordinate track length, all surveys with TTT points
+v3.0.1 surveys compared: 49 flagged (ratio >30 or <1/30):
+   (2085, '2688', 4.543, 591.7, 675, 1)
+   (2086, '2940', 5.93, 495.76, 624, 1)
+   (2088, '4485', 6.622, 677.25, 423, 1)
+   (2089, '3133', 5.498, 569.79, 256, 1)
+   (2109, '7.6', 269.618, 0.03, 3512, 1)
+v3.1.0 surveys compared: 50 flagged (ratio >30 or <1/30):
+   (2109, '7.6', 269.618, 0.03, 3512, 1)

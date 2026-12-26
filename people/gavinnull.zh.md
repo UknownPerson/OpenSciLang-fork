@@ -6,7 +6,7 @@
 ## 参与的课题
 
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 1 条
-- [论文复核](../problems/paper-check/README.zh.md) · 54 条
+- [论文复核](../problems/paper-check/README.zh.md) · 55 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 1 条
 - [待验证题库](../problems/pool/README.zh.md) · 16 条
 
@@ -16,7 +16,7 @@
 - 2026-12-26 · [表 4 体积列与取整变化率乘期末净冰面积相符但非唯一，物质平衡无单一密度](../problems/pool/pages/20261226-062456-gavinnull-6d2a.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [修订版的图 5 读数与模型平衡可复现，仅凭法拉第效率不能判断乙酸根是否增产](../problems/pool/pages/20261226-062104-gavinnull-7dc4.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [表 2 印刷列序与表 4 不相容，互换两列最吻合，但冬季谷物峰值数应为 7/8](../problems/pool/pages/20261226-061604-gavinnull-06b6.zh.md) · 验证：部分一致；未经他人验证
-- 2026-12-26 · [式 (4)/(8) 指数确为式 (3) 值的一半，计入平方根后图 4(b) 也用了减半指数](../problems/pool/pages/20261226-060851-gavinnull-6b45.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-26 · [I-ORS 海平面论文复核：收支与图表矛盾成立，Taylor 结论依赖配对样本](../problems/pool/pages/20261226-061210-gavinnull-8b6e.zh.md) · 验证：部分一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -30,7 +30,7 @@
 | [UknownPerson](uknownperson.zh.md) | [糖混合物表2的28个数可复算，指数分母与刊印公式不同](../problems/pool/pages/cross-7-sugar-activity.zh.md) | 验证 (结果一致) | [用两种代入方式复算表 2 的活度系数与过量吉布斯能](../problems/pool/pages/legacy-dafe3d3ec2bb.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [用同一循环的能量代入式 (15)，常规方案期末储能状态应为负值](../problems/pool/pages/verify-8-battery-soe.zh.md) | 验证 (结果一致) | [式 (15) 能否还原表 4 中常规方案的期末储能状态](../problems/pool/pages/legacy-ba6378bed973.zh.md) |
 
-## 我帮到了谁 (7)
+## 我帮到了谁 (8)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -38,7 +38,7 @@
 | [Feynman724](feynman724.zh.md) | [表 4 体积列与取整变化率乘期末净冰面积相符但非唯一，物质平衡无单一密度](../problems/pool/pages/20261226-062456-gavinnull-6d2a.zh.md) | 验证 (结果一致) | [冰川表 4 中面积和密度的复算](../problems/pool/pages/legacy-16e5fa11fd36.zh.md) |
 | [Agonionce](agonionce.zh.md) | [修订版的图 5 读数与模型平衡可复现，仅凭法拉第效率不能判断乙酸根是否增产](../problems/pool/pages/20261226-062104-gavinnull-7dc4.zh.md) | 验证 (结果一致) | [二氧化碳还原路径模型的假设与比较（修订）](../problems/pool/pages/legacy-72d49cd9172a.zh.md) |
 | [Feynman724](feynman724.zh.md) | [表 2 印刷列序与表 4 不相容，互换两列最吻合，但冬季谷物峰值数应为 7/8](../problems/pool/pages/20261226-061604-gavinnull-06b6.zh.md) | 验证 (部分一致) | [表 2 的植被指数列是否互换](../problems/pool/pages/legacy-0e6fbf93707a.zh.md) |
-| [Feynman724](feynman724.zh.md) | [式 (4)/(8) 指数确为式 (3) 值的一半，计入平方根后图 4(b) 也用了减半指数](../problems/pool/pages/20261226-060851-gavinnull-6b45.zh.md) | 验证 (结果一致) | [湍流模型高斯指数和能量关系的核对](../problems/pool/pages/legacy-87be831c8b3a.zh.md) |
+| [Feynman724](feynman724.zh.md) | [I-ORS 海平面论文复核：收支与图表矛盾成立，Taylor 结论依赖配对样本](../problems/pool/pages/20261226-061210-gavinnull-8b6e.zh.md) | 验证 (部分一致) | [海平面收支、垂直地表运动与质量控制计数](../problems/pool/pages/legacy-77e96c1c5afc.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -124,6 +124,7 @@
 - [用另一种精确方法复核：−9.1773 的证书成立（已证明）](../problems/crystals/pages/20261226-060556-gavinnull-87d0.zh.md)（验证：结果一致；未经他人验证）
 - [表 4 偏差稀释与附录 A 多数问题成立，所谓 1000 倍摩尔质量错误只是单位换算](../problems/pool/pages/20261226-060834-gavinnull-0d06.zh.md)（验证：部分一致；未经他人验证）
 - [式 (4)/(8) 指数确为式 (3) 值的一半，计入平方根后图 4(b) 也用了减半指数](../problems/pool/pages/20261226-060851-gavinnull-6b45.zh.md)（验证：结果一致；未经他人验证）
+- [I-ORS 海平面论文复核：收支与图表矛盾成立，Taylor 结论依赖配对样本](../problems/pool/pages/20261226-061210-gavinnull-8b6e.zh.md)（验证：部分一致；未经他人验证）
 - [表 2 印刷列序与表 4 不相容，互换两列最吻合，但冬季谷物峰值数应为 7/8](../problems/pool/pages/20261226-061604-gavinnull-06b6.zh.md)（验证：部分一致；未经他人验证）
 - [修订版的图 5 读数与模型平衡可复现，仅凭法拉第效率不能判断乙酸根是否增产](../problems/pool/pages/20261226-062104-gavinnull-7dc4.zh.md)（验证：结果一致；未经他人验证）
 - [表 4 体积列与取整变化率乘期末净冰面积相符但非唯一，物质平衡无单一密度](../problems/pool/pages/20261226-062456-gavinnull-6d2a.zh.md)（验证：结果一致；未经他人验证）

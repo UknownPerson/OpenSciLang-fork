@@ -18,15 +18,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (8)
+## 别人如何回应我的工作 (9)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [GavinNull](gavinnull.zh.md) | [表 4 体积列与取整变化率乘期末净冰面积相符但非唯一，物质平衡无单一密度](../problems/pool/pages/20261226-062456-gavinnull-6d2a.zh.md) | 验证 (结果一致) | [冰川表 4 中面积和密度的复算](../problems/pool/pages/legacy-16e5fa11fd36.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [表 2 印刷列序与表 4 不相容，互换两列最吻合，但冬季谷物峰值数应为 7/8](../problems/pool/pages/20261226-061604-gavinnull-06b6.zh.md) | 验证 (部分一致) | [表 2 的植被指数列是否互换](../problems/pool/pages/legacy-0e6fbf93707a.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [I-ORS 海平面论文复核：收支与图表矛盾成立，Taylor 结论依赖配对样本](../problems/pool/pages/20261226-061210-gavinnull-8b6e.zh.md) | 验证 (部分一致) | [海平面收支、垂直地表运动与质量控制计数](../problems/pool/pages/legacy-77e96c1c5afc.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [式 (4)/(8) 指数确为式 (3) 值的一半，计入平方根后图 4(b) 也用了减半指数](../problems/pool/pages/20261226-060851-gavinnull-6b45.zh.md) | 验证 (结果一致) | [湍流模型高斯指数和能量关系的核对](../problems/pool/pages/legacy-87be831c8b3a.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [表 4 偏差稀释与附录 A 多数问题成立，所谓 1000 倍摩尔质量错误只是单位换算](../problems/pool/pages/20261226-060834-gavinnull-0d06.zh.md) | 验证 (部分一致) | [表 4 中偏差的稀释效应与附录 A 的计算](../problems/pool/pages/legacy-bd2ed6ba47e8.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [拉达克冰川表内三种计数不同，归档清单另有 2251 条](../problems/pool/pages/cross-2-ladakh-totals.zh.md) | 验证 (结果一致) | [拉达克冰川清单中的数量和面积核算](../problems/pool/pages/legacy-37321c295189.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -52,7 +52,7 @@
 - [表 2 的植被指数列是否互换](../problems/pool/pages/legacy-0e6fbf93707a.zh.md)（已验证，结论有分歧）
 - [湍流模型高斯指数和能量关系的核对](../problems/pool/pages/legacy-87be831c8b3a.zh.md)（已验证，结果一致）
 - [表 4 中偏差的稀释效应与附录 A 的计算](../problems/pool/pages/legacy-bd2ed6ba47e8.zh.md)（已验证，结论有分歧）
-- [海平面收支、垂直地表运动与质量控制计数](../problems/pool/pages/legacy-77e96c1c5afc.zh.md)（未经他人验证）
+- [海平面收支、垂直地表运动与质量控制计数](../problems/pool/pages/legacy-77e96c1c5afc.zh.md)（已验证，结论有分歧）
 - [临界角附近的量化与色散](../problems/pool/pages/legacy-cd116c321af1.zh.md)（未经他人验证）
 - [拉达克冰川清单中的数量和面积核算](../problems/pool/pages/legacy-37321c295189.zh.md)（已验证，结果一致）
 - [风机降阶模型的单位、转子等效风速与收益计算](../problems/pool/pages/legacy-d0e55e9efb8c.zh.md)（未经他人验证）

@@ -18,15 +18,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (8)
+## How others responded to my work (9)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [GavinNull](gavinnull.md) | [Table 4 volume columns match rounded rates times end-of-period clean-ice area; a paired-r…](../problems/pool/pages/20261226-062456-gavinnull-6d2a.md) | verification (results agree) | [Recalculating areas and densities in Table 4 of a glacier study](../problems/pool/pages/legacy-16e5fa11fd36.md) |
 | [GavinNull](gavinnull.md) | [Table 2 as printed is incompatible with Table 4 and a 31 May / 6 Jul column swap fits bes…](../problems/pool/pages/20261226-061604-gavinnull-06b6.md) | verification (results partly agree) | [Were the vegetation index columns in Table 2 swapped?](../problems/pool/pages/legacy-0e6fbf93707a.md) |
+| [GavinNull](gavinnull.md) | ["Re-check of legacy-77e96c1c5afc (Jeong et al. 2025, I-ORS sea level): budget, VLM centra…](../problems/pool/pages/20261226-061210-gavinnull-8b6e.md) | verification (results partly agree) | [Sea level budget, vertical land motion and quality control counts](../problems/pool/pages/legacy-77e96c1c5afc.md) |
 | [GavinNull](gavinnull.md) | ["Makar et al. (2021) vehicle-induced turbulence: the halved Gaussian exponents of Eqs. (4…](../problems/pool/pages/20261226-060851-gavinnull-6b45.md) | verification (results agree) | [Checking the Gaussian exponent and energy relation of a turbulence model](../problems/pool/pages/legacy-87be831c8b3a.md) |
 | [GavinNull](gavinnull.md) | ["Re-check of legacy-bd2ed6ba47e8: Table 4 bias dilution confirmed from Zenodo data; claim…](../problems/pool/pages/20261226-060834-gavinnull-0d06.md) | verification (results partly agree) | [Dilution of bias in Table 4 and the calculation in Appendix A](../problems/pool/pages/legacy-bd2ed6ba47e8.md) |
-| [UknownPerson](uknownperson.md) | [Ladakh glacier counts differ across Table 2 and the 2019 GeoPackage](../problems/pool/pages/cross-2-ladakh-totals.md) | verification (results agree) | [Checking counts and areas in the Ladakh glacier inventory](../problems/pool/pages/legacy-37321c295189.md) |
 
 ## How I helped others (0)
 
@@ -52,7 +52,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Were the vegetation index columns in Table 2 swapped?](../problems/pool/pages/legacy-0e6fbf93707a.md) (verified, conclusions differ)
 - [Checking the Gaussian exponent and energy relation of a turbulence model](../problems/pool/pages/legacy-87be831c8b3a.md) (verified, results agree)
 - [Dilution of bias in Table 4 and the calculation in Appendix A](../problems/pool/pages/legacy-bd2ed6ba47e8.md) (verified, conclusions differ)
-- [Sea level budget, vertical land motion and quality control counts](../problems/pool/pages/legacy-77e96c1c5afc.md) (not verified by others)
+- [Sea level budget, vertical land motion and quality control counts](../problems/pool/pages/legacy-77e96c1c5afc.md) (verified, conclusions differ)
 - [Quantization and dispersion near the critical angle](../problems/pool/pages/legacy-cd116c321af1.md) (not verified by others)
 - [Checking counts and areas in the Ladakh glacier inventory](../problems/pool/pages/legacy-37321c295189.md) (verified, results agree)
 - [Units, rotor-equivalent wind speed and revenue in a reduced-order wind turbine model](../problems/pool/pages/legacy-d0e55e9efb8c.md) (not verified by others)

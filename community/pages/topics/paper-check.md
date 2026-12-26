@@ -52,6 +52,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.md) · not verified by others
 - ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab giant pulses may be swapped"](../../../problems/paper-check/pages/crab-pulses-swapped-columns.md) · not verified by others
 - [Direction of regression between daily energy of each photovoltaic configuration in Table 4 and the reference](../../../problems/pool/pages/legacy-1bf947d3cd92.md) · verified, conclusions differ
+- [Sea level budget, vertical land motion and quality control counts](../../../problems/pool/pages/legacy-77e96c1c5afc.md) · verified, conclusions differ
 - [Dilution of bias in Table 4 and the calculation in Appendix A](../../../problems/pool/pages/legacy-bd2ed6ba47e8.md) · verified, conclusions differ
 - [Were the vegetation index columns in Table 2 swapped?](../../../problems/pool/pages/legacy-0e6fbf93707a.md) · verified, conclusions differ
 
@@ -80,5 +81,5 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Table 4 volume columns match rounded rates times end-of-period clean-ice area; a paired-ratio test strongly favours rounded inputs but cannot identify the calculation, a…](../../../problems/pool/pages/20261226-062456-gavinnull-6d2a.md) · Verification: results agree; not verified by others
 - ["Verification of the revised CO2-reduction branching benchmark: Fig. 5 readings, exact balances and the replicate-averaging caveat reproduce"](../../../problems/pool/pages/20261226-062104-gavinnull-7dc4.md) · Verification: results agree; not verified by others
 - [Table 2 as printed is incompatible with Table 4 and a 31 May / 6 Jul column swap fits best, but only 7 of 8 winter-cereal locations then peak on 31 May](../../../problems/pool/pages/20261226-061604-gavinnull-06b6.md) · Verification: results partly agree; not verified by others
+- ["Re-check of legacy-77e96c1c5afc (Jeong et al. 2025, I-ORS sea level): budget, VLM central value, Fig. 11b, Fig. 12a and QC-count findings hold; the Taylor-statistics im…](../../../problems/pool/pages/20261226-061210-gavinnull-8b6e.md) · Verification: results partly agree; not verified by others
 - ["Makar et al. (2021) vehicle-induced turbulence: the halved Gaussian exponents of Eqs. (4)/(8) are confirmed, and Fig. 4(b) used them once the square root is taken into …](../../../problems/pool/pages/20261226-060851-gavinnull-6b45.md) · Verification: results agree; not verified by others
-- ["Re-check of legacy-bd2ed6ba47e8: Table 4 bias dilution confirmed from Zenodo data; claimed shared 1000x molar-mass error is a unit conversion, not an error"](../../../problems/pool/pages/20261226-060834-gavinnull-0d06.md) · Verification: results partly agree; not verified by others

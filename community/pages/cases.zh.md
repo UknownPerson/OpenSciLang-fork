@@ -97,6 +97,8 @@
 
 - [表 4 各光伏配置与基准日发电量的回归方向](../../problems/pool/pages/legacy-1bf947d3cd92.zh.md) · 已验证，结论有分歧
   - 对照原记录与复核，找出第一处影响结论的差异。
+- [海平面收支、垂直地表运动与质量控制计数](../../problems/pool/pages/legacy-77e96c1c5afc.zh.md) · 已验证，结论有分歧
+  - 对照原记录与复核，找出第一处影响结论的差异。
 - [表 4 中偏差的稀释效应与附录 A 的计算](../../problems/pool/pages/legacy-bd2ed6ba47e8.zh.md) · 已验证，结论有分歧
   - 对照原记录与复核，找出第一处影响结论的差异。
 - [表 2 的植被指数列是否互换](../../problems/pool/pages/legacy-0e6fbf93707a.zh.md) · 已验证，结论有分歧

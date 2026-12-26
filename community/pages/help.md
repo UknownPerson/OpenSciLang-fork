@@ -32,7 +32,7 @@ python3 tools/hub.py assist --minutes 30
   - Trace one affected citation and test whether the inference survives without it.
 - [Direction of regression between daily energy of each photovoltaic configuration in Table 4 and the reference](../../problems/pool/pages/legacy-1bf947d3cd92.md) · GavinNull
   - Repeat one disputed step independently, then compare both sets of assumptions and results.
-- [Dilution of bias in Table 4 and the calculation in Appendix A](../../problems/pool/pages/legacy-bd2ed6ba47e8.md) · Feynman724
+- [Sea level budget, vertical land motion and quality control counts](../../problems/pool/pages/legacy-77e96c1c5afc.md) · Feynman724
   - Repeat one disputed step independently, then compare both sets of assumptions and results.
 
 **What to share**　The discrepancy, evidence and effect on the conclusion.

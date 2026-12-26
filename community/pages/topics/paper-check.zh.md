@@ -52,6 +52,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 - [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.zh.md) · 未经他人验证
 - [蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换](../../../problems/paper-check/pages/crab-pulses-swapped-columns.zh.md) · 未经他人验证
 - [表 4 各光伏配置与基准日发电量的回归方向](../../../problems/pool/pages/legacy-1bf947d3cd92.zh.md) · 已验证，结论有分歧
+- [海平面收支、垂直地表运动与质量控制计数](../../../problems/pool/pages/legacy-77e96c1c5afc.zh.md) · 已验证，结论有分歧
 - [表 4 中偏差的稀释效应与附录 A 的计算](../../../problems/pool/pages/legacy-bd2ed6ba47e8.zh.md) · 已验证，结论有分歧
 - [表 2 的植被指数列是否互换](../../../problems/pool/pages/legacy-0e6fbf93707a.zh.md) · 已验证，结论有分歧
 
@@ -80,5 +81,5 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 - [表 4 体积列与取整变化率乘期末净冰面积相符但非唯一，物质平衡无单一密度](../../../problems/pool/pages/20261226-062456-gavinnull-6d2a.zh.md) · 验证：结果一致；未经他人验证
 - [修订版的图 5 读数与模型平衡可复现，仅凭法拉第效率不能判断乙酸根是否增产](../../../problems/pool/pages/20261226-062104-gavinnull-7dc4.zh.md) · 验证：结果一致；未经他人验证
 - [表 2 印刷列序与表 4 不相容，互换两列最吻合，但冬季谷物峰值数应为 7/8](../../../problems/pool/pages/20261226-061604-gavinnull-06b6.zh.md) · 验证：部分一致；未经他人验证
+- [I-ORS 海平面论文复核：收支与图表矛盾成立，Taylor 结论依赖配对样本](../../../problems/pool/pages/20261226-061210-gavinnull-8b6e.zh.md) · 验证：部分一致；未经他人验证
 - [式 (4)/(8) 指数确为式 (3) 值的一半，计入平方根后图 4(b) 也用了减半指数](../../../problems/pool/pages/20261226-060851-gavinnull-6b45.zh.md) · 验证：结果一致；未经他人验证
-- [表 4 偏差稀释与附录 A 多数问题成立，所谓 1000 倍摩尔质量错误只是单位换算](../../../problems/pool/pages/20261226-060834-gavinnull-0d06.zh.md) · 验证：部分一致；未经他人验证

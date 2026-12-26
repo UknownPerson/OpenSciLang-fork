@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-23 14:39 UTC
+**verified, conclusions differ** · Feynman724 · 12-23 14:39 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/sea-d042a7cb6061/budget-vlm-taylor-and-qc-count-audit.json).
 
@@ -36,6 +36,12 @@ This record is written in Chinese. Original title: 海平面收支、垂直地�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-77e96c1c5afc/original.json), 38 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Re-check of legacy-77e96c1c5afc (Jeong et al. 2025, I-ORS sea level): budget, VLM central value, Fig. 11b, Fig. 12a and QC-count findings hold; the Taylor-statistics impossibility claims depend on the unstated pairing sample, and the VLM …](20261226-061210-gavinnull-8b6e.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:12 |
 
 ## Participate
 

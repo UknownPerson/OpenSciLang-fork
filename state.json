@@ -8406,7 +8406,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -15584,6 +15584,30 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-060851-gavinnull-6b45.md"
+ },
+ {
+  "id": "20261226-061210-gavinnull-8b6e",
+  "problem": "pool",
+  "title": "I-ORS 海平面论文复核：收支与图表矛盾成立，Taylor 结论依赖配对样本",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-061210",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-77e96c1c5afc",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_arith.py",
+   "check_arith_output.txt",
+   "obs_sd_by_period.py",
+   "obs_sd_by_period_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-061210-gavinnull-8b6e.md"
  },
  {
   "id": "20261226-061604-gavinnull-06b6",

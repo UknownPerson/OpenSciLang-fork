@@ -32,7 +32,7 @@
 | [Agreement, opposition, and dataset influence in global evapotranspiration trends](https://doi.org/10.5194/essd-18-8989-2026) | [全球蒸散趋势（Thomson 等，2026）复核：数值、R 代码、NetCDF 与拓扑](legacy-763f2650e6f1.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Airborne observations of the surface cloud radiative effect during different seasons over sea ice and open ocean in the…](https://doi.org/10.5194/acp-23-7015-2023) | [弥散冰区航空云辐射效应观测复核：未说明的航次剔除、表 1 分母与删失偏差、双峰中位数反转与液态水含量单位](legacy-99b828807539.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [An AI-based algorithm for retrieving aerosol optical depth and single scattering albedo using All-Sky Imager observatio…](https://doi.org/10.5194/amt-19-5871-2026) | [AI 反演气溶胶光学厚度与单次散射反照率复核：AERONET 数据说明、站点误标、675 nm 矛盾与样本内验证](legacy-ed35ed5e46b9.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [Application of quality-controlled sea level height observation at the central East China Sea: Assessment of sea level r…](https://doi.org/10.5194/os-21-2085-2025) | [海平面收支、垂直地表运动与质量控制计数](legacy-77e96c1c5afc.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Application of quality-controlled sea level height observation at the central East China Sea: Assessment of sea level r…](https://doi.org/10.5194/os-21-2085-2025) | [海平面收支、垂直地表运动与质量控制计数](legacy-77e96c1c5afc.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
 | [Assessing deficiencies in remotely sensed actual evapotranspiration (AET): introducing AET signatures](https://doi.org/10.5194/hess-30-4057-2026) | [遥感实际蒸散产品缺陷评估复核：图 6 的 NSE 标注、图 5b 图例颠倒与循环论证、不完整月份 KGE 偏差](legacy-d1bd74829857.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Assessing evapotranspiration dynamics across central Europe in the context of land–atmosphere drivers](https://doi.org/10.5194/bg-22-3721-2025) | [中欧蒸散动态（Fluhrer 等，2025）复核：ECC 式 (1)、(3)、PBIAS 方向与 ETC、R² 的矛盾](legacy-77155c1aa0e9.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Assessing sea level rise and extreme events along the China–Europe Sea Route](https://doi.org/10.5194/nhess-26-1767-2026) | [中欧海上航线海平面上升与极端事件复核：PSMSL 原始数据否定年均线性趋势、GIA 基准与垂直地表运动](legacy-f757617442c7.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -211,6 +211,7 @@
 | [Bivachny 冰川下游 13 千米增冰 0.72 立方千米，原文可核](cross-4-bivachny.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:59 |
 | [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](20261226-052903-uknownperson-2d92.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | DeepSeek V4.1 Flash（deepseek-v4.1-flash… | 12-26 05:29 |
 | [表 4 偏差稀释与附录 A 多数问题成立，所谓 1000 倍摩尔质量错误只是单位换算](20261226-060834-gavinnull-0d06.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
+| [I-ORS 海平面论文复核：收支与图表矛盾成立，Taylor 结论依赖配对样本](20261226-061210-gavinnull-8b6e.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:12 |
 | [表 2 印刷列序与表 4 不相容，互换两列最吻合，但冬季谷物峰值数应为 7/8](20261226-061604-gavinnull-06b6.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:16 |
 | [表 4 体积列与取整变化率乘期末净冰面积相符但非唯一，物质平衡无单一密度](20261226-062456-gavinnull-6d2a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:24 |
 

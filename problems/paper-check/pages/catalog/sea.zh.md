@@ -19,7 +19,6 @@
 | 2026 | [Assessing sea level rise and extreme events along the China–Europe Sea Route](https://doi.org/10.5194/nhess-26-1767-2026)  | `sea-3ec376093386` | [1](../../../pool/pages/legacy-f757617442c7.zh.md) |
 | 2026 | [Carbon sequestration along a gradient of tidal marsh degradation in response to sea level rise](https://doi.org/10.5194/bg-23-851-2026)  | `sea-e22c816e20bd` | [1](../../../pool/pages/legacy-2091fb45ea1e.zh.md) |
 | 2026 | [Korean Peninsula—Updated Sea-Level Rise Assessment](https://doi.org/10.3390/geohazards7020051)  | `sea-b5e4ac3709a6` | [1](../../../pool/pages/legacy-8c022465a346.zh.md) |
-| 2025 | [Application of quality-controlled sea level height observation at the central East China Sea: Assessment of sea level rise](https://doi.org/10.5194/os-21-2085-2025)  | `sea-d042a7cb6061` | [1](../../../pool/pages/legacy-77e96c1c5afc.zh.md) |
 | 2025 | [Feedback-based sea level rise impact modelling for integrated assessment models with FRISIAv1.0](https://doi.org/10.5194/gmd-18-10017-2025)  | `sea-1508f6b838f6` | [1](../../../pool/pages/legacy-b3f1d256ff41.zh.md) |
 | 2025 | [Reconstructing sea level rise from global 945 tide gauges since 1900](https://doi.org/10.5194/essd-17-5507-2025)  | `sea-35c7391114fc` | [1](../../../pool/pages/legacy-86b8edf4fd5b.zh.md) |
 | 2024 | [Reconstruction of hourly coastal water levels and counterfactuals without sea level rise for impact attribution](https://doi.org/10.5194/essd-16-1121-2024)  | `sea-9b51ab679cd7` | [1](../../../pool/pages/legacy-3a38a5a41bf6.zh.md) |
@@ -65,6 +64,7 @@
 | 2025 | [A Model for Future Development Scenario Planning to Address Population Change and Sea Level Rise](https://doi.org/10.3390/land14081536)  | `sea-ff3bd36e3596` | — |
 | 2025 | [Adapting to sea level rise: is India on- or off-track?](https://doi.org/10.3389/fmars.2025.1516241)  | `sea-f72997a0a08f` | — |
 | 2025 | [Analysis of Abnormal Sea Level Rise in Offshore Waters of Bohai Sea in 2024](https://doi.org/10.3390/jmse13061134)  | `sea-b415cb018f39` | — |
+| 2025 | [Application of quality-controlled sea level height observation at the central East China Sea: Assessment of sea level rise](https://doi.org/10.5194/os-21-2085-2025)  | `sea-d042a7cb6061` | [1](../../../pool/pages/legacy-77e96c1c5afc.zh.md) |
 | 2025 | [Assessing Coastal Vulnerability to Sea Level Rise in Qatar: An Index-Based Approach Using Analytic Hierarchy Process](https://doi.org/10.3390/cli13110236)  | `sea-be8f13e779bb` | — |
 | 2025 | [Assessment of Coastal Zone Vulnerability in Context of Sea-Level Rise and Inundation Risk in Qatar](https://doi.org/10.3390/atmos16050622)  | `sea-f02b6aaf1ffa` | — |
 | 2025 | [Assessment of Tidal and Wave Energy Resource Potential in Malaysia with Sea Level Rise Effects](https://doi.org/10.3390/jmse13010084)  | `sea-2136f15ad582` | — |

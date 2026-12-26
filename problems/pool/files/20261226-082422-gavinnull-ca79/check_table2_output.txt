@@ -1,0 +1,28 @@
+max D: #4 29.3 dB; runner-up #9 25.0 dB
+max D/L: #9 1.5625 dB/mm; runner-up #8 1.3875 dB/mm
+max printed Delta-alpha: #9 8/5; runner-up #8 7/5
+# 1 D/L=0.1778 printed= 0.18 ok
+# 2 D/L=0.4375 printed= 0.44 ok
+# 3 D/L=0.7937 printed=  0.8 ok
+# 4 D/L=0.7919 printed=  0.8 ok
+# 5 D/L=0.5000 printed=  0.5 ok
+# 6 D/L=0.5000 printed=  0.5 ok
+# 7 D/L=1.0938 printed=  1.1 ok
+# 8 D/L=1.3875 printed=  1.4 ok
+# 9 D/L=1.5625 printed=  1.6 ok
+#10 D/L=1.1250 printed= 1.13 ok
+#11 D/L=0.4946 printed=  0.5 ok
+#4: S12^H2O = S12^Gly - D = 45.7 dB
+#9: S12^H2O = S12^Gly - D = 36.0 dB
+e=0.1 dB: raw margin #4 = 4.10 dB, per-mm margin #9 = 0.1625 dB/mm
+e=0.2 dB: raw margin #4 = 3.90 dB, per-mm margin #9 = 0.1500 dB/mm
+e=1.0 dB: raw margin #4 = 2.30 dB, per-mm margin #9 = 0.0500 dB/mm
+raw: #4 loses first place when e > 2.15 dB
+per-mm: #9 loses first place when e > 1.400 dB
+per-mm tie with #8 needs L9 = 18.02 mm (+12.6 %)
+raw tie needs D9 = 29.3, i.e. +4.3 dB
+Fig6 #9 marker lines: H2O -34.5, glycerol -60.4, difference 25.9 dB
+Fig6 #9 curves at 57.5 MHz: H2O -34.8, glycerol -60.1, difference 25.3 dB
+Fig7 #4 marker lines: H2O -47.3, glycerol -74.2, difference 27.0 dB
+Fig7 #4 curves at 49.5 MHz: H2O -47.3, glycerol -76.4, difference 29.1 dB
+Fig 6 and Fig 7 both carry the printed label 'Delta S12 = 29.3 dB'

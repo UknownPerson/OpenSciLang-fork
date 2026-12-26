@@ -1,0 +1,165 @@
+# python recheck.py ccd <CCD dir>   (TIP4P-2..21.xyz from www-wales.ch.cam.ac.uk/~wales/CCD/TIP4P/xyz/)
+N= 2  E_ccd=    -26.087572  dE(KE=1389.35457)=-0.00005  dE(KE=1389.352)=+0.00001  dE(332.17752 kcal)=-0.01160
+N= 3  E_ccd=    -69.993866  dE(KE=1389.35457)=-0.00015  dE(KE=1389.352)=+0.00002  dE(332.17752 kcal)=-0.03137
+N= 4  E_ccd=   -116.590419  dE(KE=1389.35457)=-0.00022  dE(KE=1389.352)=+0.00006  dE(332.17752 kcal)=-0.05194
+N= 5  E_ccd=   -152.109002  dE(KE=1389.35457)=-0.00028  dE(KE=1389.352)=+0.00009  dE(332.17752 kcal)=-0.06721
+N= 6  E_ccd=   -197.780526  dE(KE=1389.35457)=-0.00042  dE(KE=1389.352)=+0.00005  dE(332.17752 kcal)=-0.08750
+N= 7  E_ccd=   -243.572397  dE(KE=1389.35457)=-0.00054  dE(KE=1389.352)=+0.00004  dE(332.17752 kcal)=-0.10748
+N= 8  E_ccd=   -305.518322  dE(KE=1389.35457)=-0.00061  dE(KE=1389.352)=+0.00012  dE(332.17752 kcal)=-0.13552
+N= 9  E_ccd=   -344.435209  dE(KE=1389.35457)=-0.00072  dE(KE=1389.352)=+0.00009  dE(332.17752 kcal)=-0.15204
+N=10  E_ccd=   -391.022684  dE(KE=1389.35457)=-0.00078  dE(KE=1389.352)=+0.00014  dE(332.17752 kcal)=-0.17270
+N=11  E_ccd=   -431.489072  dE(KE=1389.35457)=-0.00095  dE(KE=1389.352)=+0.00007  dE(332.17752 kcal)=-0.18981
+N=12  E_ccd=   -492.908236  dE(KE=1389.35457)=-0.00112  dE(KE=1389.352)=+0.00005  dE(332.17752 kcal)=-0.21749
+N=13  E_ccd=   -532.970536  dE(KE=1389.35457)=-0.00119  dE(KE=1389.352)=+0.00008  dE(332.17752 kcal)=-0.23556
+N=14  E_ccd=   -582.991104  dE(KE=1389.35457)=-0.00125  dE(KE=1389.352)=+0.00013  dE(332.17752 kcal)=-0.25671
+N=15  E_ccd=   -628.372253  dE(KE=1389.35457)=-0.00135  dE(KE=1389.352)=+0.00014  dE(332.17752 kcal)=-0.27593
+N=16  E_ccd=   -681.192595  dE(KE=1389.35457)=-0.00153  dE(KE=1389.352)=+0.00007  dE(332.17752 kcal)=-0.29973
+N=17  E_ccd=   -723.807753  dE(KE=1389.35457)=-0.00163  dE(KE=1389.352)=+0.00009  dE(332.17752 kcal)=-0.31880
+N=18  E_ccd=   -773.231869  dE(KE=1389.35457)=-0.00168  dE(KE=1389.352)=+0.00014  dE(332.17752 kcal)=-0.34010
+N=19  E_ccd=   -821.036919  dE(KE=1389.35457)=-0.00177  dE(KE=1389.352)=+0.00016  dE(332.17752 kcal)=-0.35982
+N=20  E_ccd=   -872.988754  dE(KE=1389.35457)=-0.00188  dE(KE=1389.352)=+0.00018  dE(332.17752 kcal)=-0.38361
+N=21  E_ccd=   -916.707430  dE(KE=1389.35457)=-0.00213  dE(KE=1389.352)=+0.00004  dE(332.17752 kcal)=-0.40320
+
+# python recheck.py baseline problems/ice/files/ice-baseline
+ice-core columns: Ic+Ih+int@3.3/3.5/3.7, Ic+Ih@3.5, Ic+Ih@3.5-nearest4
+mb-pol-n123-ice      core=[22, 16, 14, 7, 12]
+mb-pol-n123          core=[3, 3, 3, 2, 1]
+mb-pol-n150-ice      core=[36, 34, 27, 12, 15]
+mb-pol-n150          core=[8, 5, 1, 2, 1]
+mb-pol-n175-ice      core=[48, 48, 34, 21, 21]
+mb-pol-n175          core=[1, 0, 1, 0, 0]
+mb-pol-n200-ice      core=[61, 61, 52, 32, 32]
+mb-pol-n200          core=[4, 5, 2, 1, 1]
+mb-pol-n293-ice      core=[126, 123, 107, 81, 84]
+mb-pol-n293          core=[3, 3, 1, 0, 0]
+mb-pol-n90-ice       core=[18, 18, 11, 10, 10]
+mb-pol-n90           core=[2, 1, 1, 0, 0]
+n12                  core=[0, 0, 0, 0, 0]  E(tip4p)=-492.9091  E-header=-0.0009  max|F|=1.2e-04 max|T|=7.6e-06
+n20                  core=[0, 0, 0, 0, 0]  E(tip4p)=-872.9903  E-header=-0.0016  max|F|=1.1e-04 max|T|=5.6e-06
+n6                   core=[0, 0, 0, 0, 0]  E(tip4p)=-197.7809  E-header=-0.0004  max|F|=1.3e-04 max|T|=1.1e-05
+tip4p-2005-n123-ice  core=[17, 16, 9, 7, 10]  E(tip4p-2005)=-6632.5312  E-header=-0.0118  max|F|=8.8e-04 max|T|=8.1e-04
+tip4p-2005-n123      core=[1, 1, 0, 0, 0]  E(tip4p-2005)=-6660.4626  E-header=-0.0118  max|F|=6.3e-04 max|T|=4.6e-04
+tip4p-2005-n150-ice  core=[30, 29, 16, 11, 14]  E(tip4p-2005)=-8155.6371  E-header=-0.0145  max|F|=1.1e-03 max|T|=1.1e-03
+tip4p-2005-n150      core=[3, 2, 1, 0, 0]  E(tip4p-2005)=-8165.8251  E-header=-0.0145  max|F|=5.5e-04 max|T|=1.1e-03
+tip4p-2005-n175-ice  core=[56, 54, 36, 29, 32]  E(tip4p-2005)=-9612.2454  E-header=-0.0172  max|F|=6.4e-04 max|T|=6.4e-04
+tip4p-2005-n175      core=[2, 1, 0, 0, 1]  E(tip4p-2005)=-9574.7192  E-header=-0.0169  max|F|=1.0e-03 max|T|=1.1e-03
+tip4p-2005-n200-ice  core=[56, 50, 43, 30, 33]  E(tip4p-2005)=-11019.8977  E-header=-0.0196  max|F|=6.8e-04 max|T|=7.0e-04
+tip4p-2005-n200      core=[1, 1, 0, 0, 0]  E(tip4p-2005)=-10972.4261  E-header=-0.0193  max|F|=8.4e-04 max|T|=5.7e-04
+tip4p-2005-n293-ice  core=[120, 113, 84, 74, 80]  E(tip4p-2005)=-16419.6942  E-header=-0.0293  max|F|=5.7e-04 max|T|=6.4e-04
+tip4p-2005-n293      core=[2, 2, 2, 0, 0]  E(tip4p-2005)=-16128.9681  E-header=-0.0283  max|F|=1.2e-03 max|T|=8.7e-04
+tip4p-2005-n90-ice   core=[18, 18, 8, 12, 12]  E(tip4p-2005)=-4792.2458  E-header=-0.0086  max|F|=1.3e-03 max|T|=7.2e-04
+tip4p-2005-n90       core=[2, 1, 0, 0, 0]  E(tip4p-2005)=-4856.2656  E-header=-0.0086  max|F|=7.8e-04 max|T|=5.6e-04
+tip4p-ice-n123-ice   core=[17, 16, 9, 7, 10]  E(tip4p-ice)=-7251.5823  E-header=-0.0129  max|F|=6.6e-04 max|T|=5.9e-04
+tip4p-ice-n123       core=[1, 1, 0, 0, 0]  E(tip4p-ice)=-7284.7293  E-header=-0.0128  max|F|=1.1e-03 max|T|=1.1e-03
+tip4p-ice-n150-ice   core=[34, 30, 18, 10, 12]  E(tip4p-ice)=-8921.5937  E-header=-0.0158  max|F|=1.4e-04 max|T|=4.1e-06
+tip4p-ice-n150       core=[2, 2, 1, 0, 0]  E(tip4p-ice)=-8949.6822  E-header=-0.0158  max|F|=1.4e-04 max|T|=8.6e-06
+tip4p-ice-n175-ice   core=[41, 40, 28, 21, 22]  E(tip4p-ice)=-10518.9090  E-header=-0.0186  max|F|=1.3e-04 max|T|=5.7e-06
+tip4p-ice-n175       core=[1, 1, 0, 0, 0]  E(tip4p-ice)=-10478.2826  E-header=-0.0185  max|F|=1.5e-04 max|T|=8.9e-06
+tip4p-ice-n200-ice   core=[56, 51, 45, 31, 33]  E(tip4p-ice)=-12047.7497  E-header=-0.0214  max|F|=8.0e-04 max|T|=8.5e-04
+tip4p-ice-n200       core=[1, 1, 0, 0, 0]  E(tip4p-ice)=-12001.3060  E-header=-0.0210  max|F|=1.0e-03 max|T|=8.4e-04
+tip4p-ice-n293-ice   core=[120, 115, 86, 75, 80]  E(tip4p-ice)=-17950.5089  E-header=-0.0319  max|F|=1.3e-03 max|T|=8.6e-04
+tip4p-ice-n293       core=[2, 2, 2, 0, 0]  E(tip4p-ice)=-17643.8484  E-header=-0.0308  max|F|=8.6e-04 max|T|=4.4e-04
+tip4p-ice-n90-ice    core=[18, 18, 9, 12, 12]  E(tip4p-ice)=-5238.2742  E-header=-0.0093  max|F|=8.8e-04 max|T|=6.0e-04
+tip4p-ice-n90        core=[2, 1, 1, 0, 0]  E(tip4p-ice)=-5310.5847  E-header=-0.0094  max|F|=5.4e-04 max|T|=5.8e-04
+tip4p-n123-ice       core=[22, 19, 9, 8, 12]  E(tip4p)=-6006.9076  E-header=-0.0108  max|F|=1.2e-04 max|T|=4.8e-06
+tip4p-n123           core=[1, 1, 0, 0, 0]  E(tip4p)=-6028.1628  E-header=-0.0107  max|F|=1.2e-04 max|T|=9.2e-06
+tip4p-n150-ice       core=[30, 29, 15, 11, 14]  E(tip4p)=-7387.4993  E-header=-0.0133  max|F|=1.2e-04 max|T|=8.5e-06
+tip4p-n150           core=[3, 2, 1, 0, 0]  E(tip4p)=-7393.3068  E-header=-0.0132  max|F|=1.4e-04 max|T|=7.1e-06
+tip4p-n175-ice       core=[56, 51, 35, 28, 32]  E(tip4p)=-8707.4363  E-header=-0.0157  max|F|=1.1e-04 max|T|=6.2e-06
+tip4p-n175           core=[2, 1, 0, 0, 1]  E(tip4p)=-8666.7899  E-header=-0.0155  max|F|=1.2e-04 max|T|=5.5e-06
+tip4p-n200-ice       core=[56, 50, 38, 30, 33]  E(tip4p)=-9981.7639  E-header=-0.0179  max|F|=1.1e-04 max|T|=5.4e-06
+tip4p-n200           core=[1, 1, 0, 0, 0]  E(tip4p)=-9929.6335  E-header=-0.0177  max|F|=1.3e-04 max|T|=5.8e-06
+tip4p-n293-ice       core=[119, 111, 81, 73, 80]  E(tip4p)=-14873.9281  E-header=-0.0267  max|F|=4.6e-04 max|T|=8.2e-05
+tip4p-n293           core=[2, 2, 1, 0, 0]  E(tip4p)=-14593.0318  E-header=-0.0259  max|F|=1.3e-03 max|T|=1.5e-04
+tip4p-n90-earlier    core=[1, 1, 1, 0, 0]  E(tip4p)=-4387.6063  E-header=-0.0078  max|F|=1.6e-05 max|T|=3.2e-06
+tip4p-n90-ice        core=[18, 17, 7, 11, 12]  E(tip4p)=-4342.2596  E-header=-0.0078  max|F|=1.4e-04 max|T|=8.1e-06
+tip4p-n90            core=[2, 1, 0, 0, 0]  E(tip4p)=-4396.6040  E-header=-0.0079  max|F|=1.2e-04 max|T|=1.0e-05
+
+# python recheck.py cross problems/ice/files/ice-baseline 90,123,150,175,200,293 OUTDIR
+n= 90 -    tip4p      -> tip4p-2005 E_relaxed=-4856.2656  max|grad|=5.2e-04  core=[2, 1, 0, 0, 0]  same as baseline tip4p-2005-n90
+n= 90 -    tip4p      -> tip4p-ice  E_relaxed=-5310.5847  max|grad|=8.9e-04  core=[2, 1, 1, 0, 0]  same as baseline tip4p-ice-n90
+n= 90 -    tip4p-2005 -> tip4p      E_relaxed=-4396.6040  max|grad|=5.2e-04  core=[2, 1, 0, 0, 0]  same as baseline tip4p-n90
+n= 90 -    tip4p-2005 -> tip4p-ice  E_relaxed=-5310.5847  max|grad|=4.6e-04  core=[2, 1, 1, 0, 0]  same as baseline tip4p-ice-n90
+n= 90 -    tip4p-ice  -> tip4p      E_relaxed=-4396.6040  max|grad|=6.6e-04  core=[2, 1, 0, 0, 0]  same as baseline tip4p-n90
+n= 90 -    tip4p-ice  -> tip4p-2005 E_relaxed=-4856.2656  max|grad|=7.1e-04  core=[2, 1, 0, 0, 0]  same as baseline tip4p-2005-n90
+n= 90 -ice tip4p      -> tip4p-2005 E_relaxed=-4792.2459  max|grad|=8.9e-04  core=[18, 18, 8, 12, 12]  same as baseline tip4p-2005-n90-ice
+n= 90 -ice tip4p      -> tip4p-ice  E_relaxed=-5238.2742  max|grad|=9.1e-04  core=[18, 18, 9, 12, 12]  same as baseline tip4p-ice-n90-ice
+n= 90 -ice tip4p-2005 -> tip4p      E_relaxed=-4342.2596  max|grad|=6.8e-04  core=[18, 17, 7, 11, 12]  same as baseline tip4p-n90-ice
+n= 90 -ice tip4p-2005 -> tip4p-ice  E_relaxed=-5238.2742  max|grad|=9.2e-04  core=[18, 18, 9, 12, 12]  same as baseline tip4p-ice-n90-ice
+n= 90 -ice tip4p-ice  -> tip4p      E_relaxed=-4342.2596  max|grad|=9.2e-04  core=[18, 17, 7, 11, 12]  same as baseline tip4p-n90-ice
+n= 90 -ice tip4p-ice  -> tip4p-2005 E_relaxed=-4792.2458  max|grad|=5.6e-04  core=[18, 18, 8, 12, 12]  same as baseline tip4p-2005-n90-ice
+n=123 -    tip4p      -> tip4p-2005 E_relaxed=-6660.4626  max|grad|=8.2e-04  core=[1, 1, 0, 0, 0]  same as baseline tip4p-2005-n123
+n=123 -    tip4p      -> tip4p-ice  E_relaxed=-7284.7293  max|grad|=7.4e-04  core=[1, 1, 0, 0, 0]  same as baseline tip4p-ice-n123
+n=123 -    tip4p-2005 -> tip4p      E_relaxed=-6028.1628  max|grad|=9.3e-04  core=[1, 1, 0, 0, 0]  same as baseline tip4p-n123
+n=123 -    tip4p-2005 -> tip4p-ice  E_relaxed=-7284.7293  max|grad|=8.0e-04  core=[1, 1, 0, 0, 0]  same as baseline tip4p-ice-n123
+n=123 -    tip4p-ice  -> tip4p      E_relaxed=-6028.1628  max|grad|=8.9e-04  core=[1, 1, 0, 0, 0]  same as baseline tip4p-n123
+n=123 -    tip4p-ice  -> tip4p-2005 E_relaxed=-6660.4626  max|grad|=9.8e-04  core=[1, 1, 0, 0, 0]  same as baseline tip4p-2005-n123
+n=123 -ice tip4p      -> tip4p-2005 E_relaxed=-6632.5312  max|grad|=9.9e-04  core=[17, 16, 9, 7, 10]  same as baseline tip4p-2005-n123-ice
+n=123 -ice tip4p      -> tip4p-ice  E_relaxed=-7251.5823  max|grad|=6.4e-04  core=[17, 16, 9, 7, 10]  same as baseline tip4p-ice-n123-ice
+n=123 -ice tip4p-2005 -> tip4p      E_relaxed=-6006.9076  max|grad|=9.9e-04  core=[22, 19, 9, 8, 12]  same as baseline tip4p-n123-ice
+n=123 -ice tip4p-2005 -> tip4p-ice  E_relaxed=-7251.5823  max|grad|=9.2e-04  core=[17, 16, 9, 7, 10]  same as baseline tip4p-ice-n123-ice
+n=123 -ice tip4p-ice  -> tip4p      E_relaxed=-6006.9076  max|grad|=1.0e-03  core=[22, 19, 9, 8, 12]  same as baseline tip4p-n123-ice
+n=123 -ice tip4p-ice  -> tip4p-2005 E_relaxed=-6632.5312  max|grad|=6.7e-04  core=[17, 16, 9, 7, 10]  same as baseline tip4p-2005-n123-ice
+n=150 -    tip4p      -> tip4p-2005 E_relaxed=-8165.8251  max|grad|=9.7e-04  core=[3, 2, 1, 0, 0]  same as baseline tip4p-2005-n150
+n=150 -    tip4p      -> tip4p-ice  E_relaxed=-8929.4569  max|grad|=9.8e-04  core=[3, 2, 1, 0, 0]  new: tip4p-ice-n150-from-tip4p.xyz
+n=150 -    tip4p-2005 -> tip4p      E_relaxed=-7393.3068  max|grad|=8.2e-04  core=[3, 2, 1, 0, 0]  same as baseline tip4p-n150
+n=150 -    tip4p-2005 -> tip4p-ice  E_relaxed=-8929.4569  max|grad|=9.9e-04  core=[3, 2, 1, 0, 0]  same as tip4p-ice-n150-from-tip4p.xyz
+n=150 -    tip4p-ice  -> tip4p      E_relaxed=-7408.2354  max|grad|=7.9e-04  core=[3, 2, 1, 0, 1]  new: tip4p-n150-from-tip4p-ice.xyz
+n=150 -    tip4p-ice  -> tip4p-2005 E_relaxed=-8183.6557  max|grad|=9.9e-04  core=[2, 2, 1, 0, 0]  new: tip4p-2005-n150-from-tip4p-ice.xyz
+n=150 -ice tip4p      -> tip4p-2005 E_relaxed=-8155.6371  max|grad|=1.0e-03  core=[30, 29, 16, 11, 14]  same as baseline tip4p-2005-n150-ice
+n=150 -ice tip4p      -> tip4p-ice  E_relaxed=-8916.1561  max|grad|=9.7e-04  core=[28, 27, 17, 10, 13]  new: tip4p-ice-n150-ice-from-tip4p.xyz
+n=150 -ice tip4p-2005 -> tip4p      E_relaxed=-7387.4993  max|grad|=8.9e-04  core=[30, 29, 15, 11, 14]  same as baseline tip4p-n150-ice
+n=150 -ice tip4p-2005 -> tip4p-ice  E_relaxed=-8916.1561  max|grad|=9.2e-04  core=[28, 27, 17, 10, 13]  same as tip4p-ice-n150-ice-from-tip4p.xyz
+n=150 -ice tip4p-ice  -> tip4p      E_relaxed=-7391.5332  max|grad|=9.1e-04  core=[34, 26, 15, 8, 12]  new: tip4p-n150-ice-from-tip4p-ice.xyz
+n=150 -ice tip4p-ice  -> tip4p-2005 E_relaxed=-8160.4433  max|grad|=7.6e-04  core=[34, 30, 17, 9, 12]  new: tip4p-2005-n150-ice-from-tip4p-ice.xyz
+n=175 -    tip4p      -> tip4p-2005 E_relaxed=-9574.7192  max|grad|=8.2e-04  core=[2, 1, 0, 0, 1]  same as baseline tip4p-2005-n175
+n=175 -    tip4p      -> tip4p-ice  E_relaxed=-10471.5103  max|grad|=8.4e-04  core=[2, 1, 0, 0, 1]  new: tip4p-ice-n175-from-tip4p.xyz
+n=175 -    tip4p-2005 -> tip4p      E_relaxed=-8666.7899  max|grad|=7.6e-04  core=[2, 1, 0, 0, 1]  same as baseline tip4p-n175
+n=175 -    tip4p-2005 -> tip4p-ice  E_relaxed=-10471.5103  max|grad|=9.5e-04  core=[2, 1, 0, 0, 1]  same as tip4p-ice-n175-from-tip4p.xyz
+n=175 -    tip4p-ice  -> tip4p      E_relaxed=-8671.6239  max|grad|=1.0e-03  core=[1, 1, 1, 0, 0]  new: tip4p-n175-from-tip4p-ice.xyz
+n=175 -    tip4p-ice  -> tip4p-2005 E_relaxed=-9580.6500  max|grad|=1.0e-03  core=[1, 1, 0, 0, 0]  new: tip4p-2005-n175-from-tip4p-ice.xyz
+n=175 -ice tip4p      -> tip4p-2005 E_relaxed=-9612.2454  max|grad|=6.8e-04  core=[56, 54, 36, 29, 32]  same as baseline tip4p-2005-n175-ice
+n=175 -ice tip4p      -> tip4p-ice  E_relaxed=-10508.2387  max|grad|=7.1e-04  core=[56, 55, 39, 30, 32]  new: tip4p-ice-n175-ice-from-tip4p.xyz
+n=175 -ice tip4p-2005 -> tip4p      E_relaxed=-8707.4363  max|grad|=7.2e-04  core=[56, 51, 35, 28, 32]  same as baseline tip4p-n175-ice
+n=175 -ice tip4p-2005 -> tip4p-ice  E_relaxed=-10508.2387  max|grad|=7.9e-04  core=[56, 55, 39, 30, 32]  same as tip4p-ice-n175-ice-from-tip4p.xyz
+n=175 -ice tip4p-ice  -> tip4p      E_relaxed=-8714.1243  max|grad|=9.9e-04  core=[46, 43, 23, 21, 23]  new: tip4p-n175-ice-from-tip4p-ice.xyz
+n=175 -ice tip4p-ice  -> tip4p-2005 E_relaxed=-9621.1876  max|grad|=6.8e-04  core=[41, 40, 27, 21, 22]  new: tip4p-2005-n175-ice-from-tip4p-ice.xyz
+n=200 -    tip4p      -> tip4p-2005 E_relaxed=-10972.4261  max|grad|=6.6e-04  core=[1, 1, 0, 0, 0]  same as baseline tip4p-2005-n200
+n=200 -    tip4p      -> tip4p-ice  E_relaxed=-12001.3060  max|grad|=7.5e-04  core=[1, 1, 0, 0, 0]  same as baseline tip4p-ice-n200
+n=200 -    tip4p-2005 -> tip4p      E_relaxed=-9930.1187  max|grad|=8.6e-04  core=[1, 1, 0, 0, 0]  new: tip4p-n200-from-tip4p-2005.xyz
+n=200 -    tip4p-2005 -> tip4p-ice  E_relaxed=-12001.3060  max|grad|=9.8e-04  core=[1, 1, 0, 0, 0]  same as baseline tip4p-ice-n200
+n=200 -    tip4p-ice  -> tip4p      E_relaxed=-9930.1187  max|grad|=7.1e-04  core=[1, 1, 0, 0, 0]  same as tip4p-n200-from-tip4p-2005.xyz
+n=200 -    tip4p-ice  -> tip4p-2005 E_relaxed=-10972.4260  max|grad|=8.6e-04  core=[1, 1, 0, 0, 0]  same as baseline tip4p-2005-n200
+n=200 -ice tip4p      -> tip4p-2005 E_relaxed=-11019.8977  max|grad|=6.7e-04  core=[56, 50, 43, 30, 33]  same as baseline tip4p-2005-n200-ice
+n=200 -ice tip4p      -> tip4p-ice  E_relaxed=-12047.7497  max|grad|=8.8e-04  core=[56, 51, 45, 31, 33]  same as baseline tip4p-ice-n200-ice
+n=200 -ice tip4p-2005 -> tip4p      E_relaxed=-9981.7639  max|grad|=5.4e-04  core=[56, 50, 38, 30, 33]  same as baseline tip4p-n200-ice
+n=200 -ice tip4p-2005 -> tip4p-ice  E_relaxed=-12047.7497  max|grad|=8.3e-04  core=[56, 51, 45, 31, 33]  same as baseline tip4p-ice-n200-ice
+n=200 -ice tip4p-ice  -> tip4p      E_relaxed=-9981.7639  max|grad|=7.2e-04  core=[56, 50, 38, 30, 33]  same as baseline tip4p-n200-ice
+n=200 -ice tip4p-ice  -> tip4p-2005 E_relaxed=-11019.8977  max|grad|=7.2e-04  core=[56, 50, 43, 30, 33]  same as baseline tip4p-2005-n200-ice
+n=293 -    tip4p      -> tip4p-2005 E_relaxed=-16128.9681  max|grad|=5.8e-04  core=[2, 2, 2, 0, 0]  same as baseline tip4p-2005-n293
+n=293 -    tip4p      -> tip4p-ice  E_relaxed=-17643.8484  max|grad|=4.7e-04  core=[2, 2, 2, 0, 0]  same as baseline tip4p-ice-n293
+n=293 -    tip4p-2005 -> tip4p      E_relaxed=-14593.0318  max|grad|=8.1e-04  core=[2, 2, 1, 0, 0]  same as baseline tip4p-n293
+n=293 -    tip4p-2005 -> tip4p-ice  E_relaxed=-17643.8484  max|grad|=7.2e-04  core=[2, 2, 2, 0, 0]  same as baseline tip4p-ice-n293
+n=293 -    tip4p-ice  -> tip4p      E_relaxed=-14593.0318  max|grad|=5.4e-04  core=[2, 2, 1, 0, 0]  same as baseline tip4p-n293
+n=293 -    tip4p-ice  -> tip4p-2005 E_relaxed=-16128.9681  max|grad|=5.9e-04  core=[2, 2, 2, 0, 0]  same as baseline tip4p-2005-n293
+n=293 -ice tip4p      -> tip4p-2005 E_relaxed=-16419.6942  max|grad|=8.3e-04  core=[120, 113, 84, 74, 80]  same as baseline tip4p-2005-n293-ice
+n=293 -ice tip4p      -> tip4p-ice  E_relaxed=-17950.5089  max|grad|=8.5e-04  core=[120, 115, 86, 75, 80]  same as baseline tip4p-ice-n293-ice
+n=293 -ice tip4p-2005 -> tip4p      E_relaxed=-14873.9281  max|grad|=1.0e-03  core=[119, 111, 81, 73, 80]  same as baseline tip4p-n293-ice
+n=293 -ice tip4p-2005 -> tip4p-ice  E_relaxed=-17950.5089  max|grad|=5.1e-04  core=[120, 115, 86, 75, 80]  same as baseline tip4p-ice-n293-ice
+n=293 -ice tip4p-ice  -> tip4p      E_relaxed=-14873.9281  max|grad|=8.5e-04  core=[119, 111, 81, 73, 80]  same as baseline tip4p-n293-ice
+n=293 -ice tip4p-ice  -> tip4p-2005 E_relaxed=-16419.6942  max|grad|=7.7e-04  core=[120, 113, 84, 74, 80]  same as baseline tip4p-2005-n293-ice
+
+# python problems/ice/tools/water.py check problems/ice/files/ice-baseline-tip4p-check/*.xyz
+problems/ice/files/ice-baseline-tip4p-check/tip4p-2005-n150-from-tip4p-ice.xyz: tip4p-2005  n = 150  E = -8183.6412 kJ/mol  per molecule -54.5576  hydrogen bonds 284  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-baseline-tip4p-check/tip4p-2005-n150-ice-from-tip4p-ice.xyz: tip4p-2005  n = 150  E = -8160.4288 kJ/mol  per molecule -54.4029  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+problems/ice/files/ice-baseline-tip4p-check/tip4p-2005-n175-from-tip4p-ice.xyz: tip4p-2005  n = 175  E = -9580.6330 kJ/mol  per molecule -54.7465  hydrogen bonds 329  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-baseline-tip4p-check/tip4p-2005-n175-ice-from-tip4p-ice.xyz: tip4p-2005  n = 175  E = -9621.1705 kJ/mol  per molecule -54.9781  hydrogen bonds 328  Ih 23  Ic 0  largest group 22  ice core: yes
+problems/ice/files/ice-baseline-tip4p-check/tip4p-ice-n150-from-tip4p.xyz: tip4p-ice  n = 150  E = -8929.4411 kJ/mol  per molecule -59.5296  hydrogen bonds 281  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-baseline-tip4p-check/tip4p-ice-n150-ice-from-tip4p.xyz: tip4p-ice  n = 150  E = -8916.1402 kJ/mol  per molecule -59.4409  hydrogen bonds 277  Ih 15  Ic 0  largest group 13  ice core: yes
+problems/ice/files/ice-baseline-tip4p-check/tip4p-ice-n175-from-tip4p.xyz: tip4p-ice  n = 175  E = -10471.4918 kJ/mol  per molecule -59.8371  hydrogen bonds 326  Ih 1  Ic 0  largest group 1  ice core: no
+problems/ice/files/ice-baseline-tip4p-check/tip4p-ice-n175-ice-from-tip4p.xyz: tip4p-ice  n = 175  E = -10508.2200 kJ/mol  per molecule -60.0470  hydrogen bonds 326  Ih 32  Ic 0  largest group 32  ice core: yes
+problems/ice/files/ice-baseline-tip4p-check/tip4p-n150-from-tip4p-ice.xyz: tip4p  n = 150  E = -7408.2222 kJ/mol  per molecule -49.3881  hydrogen bonds 284  Ih 1  Ic 0  largest group 1  ice core: no
+problems/ice/files/ice-baseline-tip4p-check/tip4p-n150-ice-from-tip4p-ice.xyz: tip4p  n = 150  E = -7391.5200 kJ/mol  per molecule -49.2768  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+problems/ice/files/ice-baseline-tip4p-check/tip4p-n175-from-tip4p-ice.xyz: tip4p  n = 175  E = -8671.6084 kJ/mol  per molecule -49.5520  hydrogen bonds 329  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-baseline-tip4p-check/tip4p-n175-ice-from-tip4p-ice.xyz: tip4p  n = 175  E = -8714.1086 kJ/mol  per molecule -49.7949  hydrogen bonds 328  Ih 24  Ic 1  largest group 23  ice core: yes
+problems/ice/files/ice-baseline-tip4p-check/tip4p-n200-from-tip4p-2005.xyz: tip4p  n = 200  E = -9930.1010 kJ/mol  per molecule -49.6505  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no

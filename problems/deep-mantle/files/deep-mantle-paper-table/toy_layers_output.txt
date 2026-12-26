@@ -1,0 +1,35 @@
+python 3.11.9
+A. Specified cases (topic gap 2)
+case        upper    bottom   w_bottom  average
+layered    -0.20 %  +0.60 %   0.10    -0.1200 %  (= -3/25 %)
+layered    -0.20 %  +0.60 %   0.75    +0.4000 %  (= 2/5 %)
+control    -0.20 %  -0.20 %   0.10    -0.2000 %  (= -1/5 %)
+control    -0.20 %  -0.20 %   0.75    -0.2000 %  (= -1/5 %)
+
+B. Bottom weight at which the layered average changes sign
+w* = -upper/(bottom - upper) = 1/4 = 0.2500
+  w = 0.00  average = -0.2000 %
+  w = 0.10  average = -0.1200 %
+  w = 0.20  average = -0.0400 %
+  w = 0.25  average = +0.0000 %
+  w = 0.30  average = +0.0400 %
+  w = 0.50  average = +0.2000 %
+  w = 0.75  average = +0.4000 %
+  w = 1.00  average = +0.6000 %
+
+C. Bottom anomaly needed to reach a zero average for a given weight (upper fixed at -0.2 %)
+  w = 0.10  bottom_zero = +1.8000 %
+  w = 0.75  bottom_zero = +0.0667 %
+
+D. Geometric fractions only (NOT kernel weights): 100 km base layer
+  column 0-391 km above CMB (Koelemeijer et al. 2017: below 2,500 km depth)
+    thickness fraction = 0.2558, shell-volume fraction = 0.2357
+  column 0-891 km above CMB (Richards et al. 2023: below 2,000 km depth)
+    thickness fraction = 0.1122, shell-volume fraction = 0.0904
+
+E. Arithmetic on two descriptions of Lau et al. 2017 (same lateral mask assumed)
+  0.5 % over 0-667 km : 1.4579e+08  (units: fractional anomaly x (4/3)pi km^3)
+  1.0 % over 0-350 km : 1.4038e+08
+  ratio (Richards description / abstract) = 0.963
+  (geometric proxy; equals an excess-mass ratio only for constant reference density)
+  ratio if reference density is 10 % higher below 350 km = 1.011

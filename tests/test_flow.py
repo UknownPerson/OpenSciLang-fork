@@ -657,10 +657,18 @@ class Languages(unittest.TestCase):
 
     def test_documents(self):
         """中文和英文文档的标题层级、列表、表格、命令和链接一一对应。"""
+        main = f"https://github.com/{lib.CONFIG['repo']}/blob/main/"
+
         def target(doc, url):
-            if url.startswith("https://"):
+            # 课题页也用指向本仓库的绝对链接。先检查实际目标，再按相对链接的规则比较译本。
+            if url.startswith(main):
+                path = Path(url[len(main):])
+                self.assertFalse(path.anchor or ".." in path.parts, url)
+                self.assertTrue((SRC / path).is_file(), f"{doc.name}: {url}")
+            elif url.startswith("https://"):
                 return url.replace("template=zh-", "template=").replace("/deed.zh-hans", "/")
-            path = Path(os.path.normpath(doc.parent / url)).relative_to(SRC)
+            else:
+                path = Path(os.path.normpath(doc.parent / url)).relative_to(SRC)
             return path.as_posix().removeprefix("zh/").replace(".zh.md", ".md")
 
         def shape(path):

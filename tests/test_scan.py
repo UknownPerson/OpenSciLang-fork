@@ -56,11 +56,50 @@ class Scan(unittest.TestCase):
         self.assertEqual(out, "")
 
     def test_result_codes(self):
-        for code, want in [(0, "success"), (3, "failure"), (4, "pending"), (1, None)]:
+        for code, want in [(0, "success"), (3, "failure"), (4, "pending"), (6, "pending"), (1, None)]:
             with mock.patch.object(scan, "git", lambda *a: mock.Mock(returncode=0, stdout=A)), \
                     mock.patch.object(scan.subprocess, "run", lambda *a, **k: mock.Mock(returncode=code)):
                 got = scan.look(pr(1, A))
             self.assertEqual(got and got[0], want)
+            if code == 6:
+                self.assertEqual(got, scan.DENIED)
+
+    def test_denied_merge_waits_for_a_maintainer(self):
+        for changed in (True, False):
+            with mock.patch.object(scan, "git", return_value=mock.Mock(returncode=int(changed))) as git:
+                posted, out = self.run_main([pr(109, A), pr(110, B)], {},
+                                            lambda p: scan.DENIED if p["number"] == 109 else scan.PASSED)
+                self.assertEqual(posted, [(A, "pending"), (B, "success")])
+                self.assertEqual(out, "merged=true\n")
+                git.assert_called_once_with("diff", "--quiet", "--no-ext-diff", "--no-textconv", "HEAD", A,
+                                            "--", ".github/workflows")
+                self.say.assert_called_once()
+                text = self.say.call_args.args[1]
+                self.assertIn(f"{A} pending", text)
+                self.assertIn("投稿检查已通过", text)
+                self.assertIn("403", text)
+                self.assertEqual("变基" in text, changed)
+                self.assertNotIn("/retry", text)
+        for target in ("", "109"):
+            posted, out = self.run_main([pr(109, A)], {A: [status("pending", description=submission.MERGE_DENIED)]},
+                                        lambda p: self.fail("pending PR retried"), target)
+            self.assertEqual((posted, out), ([], ""))
+
+    def test_denial_after_remote_changes(self):
+        for current, want in [(pr(1, B), scan.STALE), (pr(1, A, draft=True), scan.STALE),
+                              (dict(pr(1, A), state="closed"), scan.STALE),
+                              (dict(pr(1, A), merged=True), scan.PASSED)]:
+            with mock.patch.object(scan, "pull", return_value=current), mock.patch.object(scan, "say") as say:
+                self.assertEqual(scan.interrupted(pr(1, A), 1, denied=True), want)
+                say.assert_not_called()
+
+    def test_failed_permission_notice_preserves_status(self):
+        with mock.patch.object(scan, "pull", return_value=dict(pr(1, A), title="Audit report")), \
+                mock.patch.object(scan, "git", side_effect=subprocess.TimeoutExpired("git", 1)), \
+                mock.patch.object(scan, "say", side_effect=RuntimeError("no comments")) as say, \
+                mock.patch.object(scan, "print", create=True):
+            self.assertEqual(scan.interrupted(pr(1, A), 1, denied=True), scan.DENIED)
+            self.assertIn("Submission checks passed", say.call_args.args[1])
 
     def test_retry_only_target(self):
         for state in ("failure", "pending", "success"):

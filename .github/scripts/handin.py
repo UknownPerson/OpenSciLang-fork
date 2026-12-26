@@ -6,7 +6,16 @@ from page_parts import safe
 from lib import tr, use
 from submission import message
 
-FAILED, HUMAN, STALE = 3, 4, 5  # 返回给 scan.py 的结果，其他非零值表示程序出错
+FAILED, HUMAN, STALE, DENIED = 3, 4, 5, 6  # 返回给 scan.py 的结果，其他非零值表示程序出错
+
+
+def merge_permission_error(error):
+    """只识别合并接口的明确权限错误。限流也可能返回 403。"""
+    text = str(error).lower()
+    return ("http 403" in text and "rate limit" not in text
+            and ("resource not accessible by integration" in text
+                 or "resource not accessible by personal access token" in text
+                 or "without `workflows` permission" in text))
 
 
 def main(n, sha, author):
@@ -28,7 +37,13 @@ def main(n, sha, author):
         sys.exit(HUMAN)
     # 用普通合并，保留作者原来的提交
     # 带上 sha：检查后如有新的推送，GitHub 会拒绝合并
-    result = api(f"repos/{REPO}/pulls/{n}/merge", "PUT", sha=sha, merge_method="merge", commit_title=f"{safe(title, 100)} (#{n})", commit_message="")
+    try:
+        result = api(f"repos/{REPO}/pulls/{n}/merge", "PUT", sha=sha, merge_method="merge",
+                     commit_title=f"{safe(title, 100)} (#{n})", commit_message="")
+    except RuntimeError as exc:
+        if merge_permission_error(exc):
+            sys.exit(DENIED)
+        raise
     if not result.get("merged"):
         sys.exit(1)  # 请求未完成，交由扫描器重试
     subprocess.run(["git", "pull", "-q", "--ff-only", "origin", "main"], cwd=ROOT, check=True)

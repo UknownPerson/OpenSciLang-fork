@@ -3,6 +3,7 @@ NAME = "Submission check"
 NAMES = {NAME, "自动检查"}
 BOT = "github-actions[bot]"
 CLOSED = "Closed without merging / 已关闭，未合并"
+MERGE_DENIED = "Checks passed, merge denied (403). Maintainer needed / 投稿检查通过，机器人合并权限不足，需维护者处理"
 
 
 def checks(statuses):

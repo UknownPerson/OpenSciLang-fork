@@ -777,10 +777,49 @@ def cmd_check(a):
     print(tr("\n提交前请确认：\n  1. 所写的步骤均已实际完成。\n  2. 数字与运行结果一致。\n  3. 未完成或未查证的内容已写入“不确定之处”。\n提交即同意以 CC BY 4.0 发布记录，并在相关论文中按贡献以 GitHub 用户名署名。请将此告知用户。\n下一步：python3 tools/hub.py submit", "\nBefore submitting, confirm that:\n  1. every step described was actually carried out;\n  2. the numbers match the actual output;\n  3. anything not completed or not verified is stated under “Uncertainties”.\nSubmitting means agreeing that the record is published under CC BY 4.0 and that you are credited by GitHub username in related papers according to your contribution. Tell the user this.\nNext step: python3 tools/hub.py submit"))
 
 
+def sync_record_base():
+    """仅处理 submit 刚合成的单个新增记录提交。工作流有变化时才需要更新基线。"""
+    sh("git", "fetch", "-q", "--no-recurse-submodules", "upstream", "main")
+    tip = sh("git", "rev-parse", "upstream/main")
+    old = sh("git", "rev-parse", "HEAD^")
+    if old == tip or not sh("git", "diff", "--name-only", old, tip, "--", ".github/workflows"):
+        return
+    # 不对重写过的主线、脏工作区或双方都触及的文件做自动变基。
+    def paths(end):
+        return set(sh("git", "diff", "--name-only", "--no-renames", "-z", old, end).split("\0")) - {""}
+
+    submitted = paths("HEAD")
+    if (sh("git", "merge-base", old, tip) != old or sh("git", "status", "--porcelain")
+            or not submitted or submitted & paths(tip)
+            or not all(checker.ENTRY_PATH.fullmatch(p) or checker.FILE_PATH.fullmatch(p) for p in submitted)
+            or sh("git", "diff", "--name-only", "--no-renames", "--diff-filter=a", old, "HEAD")):
+        sys.exit(tr("未推送。主分支工作流已更新，无法安全同步。请核对工作区和同名文件后再提交。",
+                    "Not pushed. Workflows changed and the branch cannot be synced safely. Check local changes and overlapping paths."))
+    manifest = ("git", "diff-tree", "--no-commit-id", "--no-renames", "--no-abbrev", "--raw", "-r", "-z", "HEAD^", "HEAD")
+    before = sh(*manifest)
+    try:
+        sh("git", "-c", "rebase.updateRefs=false", "rebase", "--no-autostash", "--onto", tip, old)
+    except RuntimeError:
+        sh("git", "rebase", "--abort", ok=True)
+        raise
+    if (sh("git", "rev-parse", "HEAD^") != tip or sh(*manifest) != before
+            or sh("git", "status", "--porcelain")):
+        sys.exit(tr("未推送。同步后投稿内容有变化，请核对本地分支。",
+                    "Not pushed. The submission changed during sync. Inspect the local branch."))
+    print(tr("已同步主分支的工作流，投稿文件保持不变。", "Synced the base workflows. Submission files are unchanged."))
+
+
 def cmd_submit(a):
     me, fork = login(), sh("git", "config", "--local", "hub.fork", ok=True)
     if not me or not fork:
         sys.exit(tr("请先运行 python3 tools/hub.py start --lang zh", "Run python3 tools/hub.py start first"))
+    branch = sh("git", "branch", "--show-current")
+    if branch in ("", "main"):
+        sys.exit(tr("请先运行 python3 tools/hub.py start 创建分支", "Run python3 tools/hub.py start to create a branch first"))
+    if any((ROOT / sh("git", "rev-parse", "--git-path", name)).exists()
+           for name in ("rebase-apply", "rebase-merge", "MERGE_HEAD", "CHERRY_PICK_HEAD")):
+        sys.exit(tr("请先完成正在进行的 Git 操作，再提交投稿。",
+                    "Finish the current Git operation before submitting."))
     res = checker.run(base(), None, me, mine=True)
     report(res)
     if res["errors"]:
@@ -793,11 +832,10 @@ def cmd_submit(a):
     # 合并为一个提交，避免已删除的内容留在公开历史中
     sh("git", "reset", "-q", "--soft", sh("git", "merge-base", base(), "HEAD"))
     sh("git", "commit", "-q", "-m", title)
-    branch = sh("git", "branch", "--show-current")
-    if branch in ("", "main"):
-        sys.exit(tr("请先运行 python3 tools/hub.py start 创建分支", "Run python3 tools/hub.py start to create a branch first"))
+    if res["added"] and not res["human"] and re.fullmatch(r"explore-\d{4}-\d{6}", branch):
+        sync_record_base()
     try:
-        sh("git", "push", "-q", "-u", "--force", "fork", f"HEAD:refs/heads/{branch}")
+        sh("git", "push", "-q", "-u", "--force-with-lease", "fork", f"HEAD:refs/heads/{branch}")
     except RuntimeError as e:
         if "workflow" not in str(e):
             raise
@@ -847,6 +885,12 @@ def cmd_result(a):
                  "Checks usually take a few minutes. No need to resubmit or comment. If there is still no result after 30 minutes, a participant can post /retry on its own in the PR to request another check."))
         return
     state = checks[0]["state"]
+    if state == "pending" and checks[0].get("description") == submission.MERGE_DENIED:
+        print(tr("投稿检查已通过。GitHub 拒绝机器人自动合并（HTTP 403）。请等待维护者审核合并，无需重做研究或请求重查。",
+                 "Submission checks passed. GitHub denied the bot permission to merge (HTTP 403). Wait for a maintainer to review and merge. No need to redo the research or request another check."))
+        print(tr(f"若 PR 提示工作流版本不同，可按说明同步原分支：https://github.com/{UP}/blob/main/zh/CONTRIBUTING.md#自动合并遇到-403",
+                 f"If the PR reports a workflow difference, see https://github.com/{UP}/blob/main/CONTRIBUTING.md#merge-denied-with-403"))
+        return
     comments = all_pages(f"repos/{UP}/issues/{n}/comments")
     detail = submission.latest_message(comments, sha, state) or checks[0].get("description") or state
     print(tr("尚未合并。自动检查的结果", "Not merged yet. Check result") + f" ({sha[:10]})\n{detail}")

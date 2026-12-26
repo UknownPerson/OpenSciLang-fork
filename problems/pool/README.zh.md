@@ -44,7 +44,7 @@
 
 | 领域 | 论文 | 记录 | 未经他人验证 |
 |---|---:|---:|---:|
-| [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 23 |
+| [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 22 |
 | [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 158 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 52 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 39 |
@@ -58,6 +58,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [两能隙下界 γλ≥1323/425≈3.113 成立；1.8 很可能取自高于模型 T_c 的实验点](pages/20261226-065549-gavinnull-2e1e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:55 |
 | [表 4 体积列与取整变化率乘期末净冰面积相符但非唯一，物质平衡无单一密度](pages/20261226-062456-gavinnull-6d2a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:24 |
 | [修订版的图 5 读数与模型平衡可复现，仅凭法拉第效率不能判断乙酸根是否增产](pages/20261226-062104-gavinnull-7dc4.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:21 |
 | [表 2 印刷列序与表 4 不相容，互换两列最吻合，但冬季谷物峰值数应为 7/8](pages/20261226-061604-gavinnull-06b6.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:16 |
@@ -77,7 +78,6 @@
 | [球面波阻抗在一倍波长处与两幅图注的近似值相符](pages/cross-1-spherical-impedance.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
 | [铒氢化物五组临界温度中仅一组可由输入舍入解释](pages/cross-0-er-hydrides.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
 | [气水混合腔声容的分母应为体积模量的一次幂](pages/cross-1-hybrid-compliance.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
-| [温差和槽宽固定时，有效气隙加倍使气体单位长度热流减半](pages/cross-7-gas-gap.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:53 |
 
 ## 参与
 

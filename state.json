@@ -4997,7 +4997,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -15694,6 +15694,28 @@
   "files": [],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261226-063733-gavinnull-7084.md"
+ },
+ {
+  "id": "20261226-065549-gavinnull-2e1e",
+  "problem": "pool",
+  "title": "两能隙下界 γλ≥1323/425≈3.113 成立；1.8 很可能取自高于模型 T_c 的实验点",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-065549",
+  "up": "pool-matter",
+  "uses": [],
+  "about": "legacy-2d9fbccdeb54",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_gupta2020.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-065549-gavinnull-2e1e.md"
  },
  {
   "id": "wide-binaries",

@@ -52,7 +52,7 @@ Papers **10,000** · Papers linked to records **467** · Excluded from default s
 
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
-| [Superconductivity](superconductivity.md) | 210 | 5 | [2](superconductivity.md#pending) |
+| [Superconductivity](superconductivity.md) | 210 | 5 | [1](superconductivity.md#pending) |
 | [Ferroelectricity](ferro.md) | 181 | 4 | [3](ferro.md#pending) |
 | [Phonons](phonon.md) | 286 | 6 | [5](phonon.md#pending) |
 | [Entanglement entropy](entropy.md) | 141 | 4 | [4](entropy.md#pending) |

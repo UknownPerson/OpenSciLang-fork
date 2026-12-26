@@ -45,7 +45,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Field | Papers | Records | Not verified by others |
 |---|---:|---:|---:|
 | [Astrophysics](pages/pool-astro.md) | 55 | 56 | 52 |
-| [Condensed matter](pages/pool-matter.md) | 30 | 30 | 23 |
+| [Condensed matter](pages/pool-matter.md) | 30 | 30 | 22 |
 | [Earth and climate](pages/pool-earth.md) | 174 | 174 | 158 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 38 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 63 |
@@ -58,6 +58,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Two-gap bound γλ ≥ 1323/425 ≈ 3.113 holds; the quoted 1.8 likely refers to a 34 K data point above the model Tc"](pages/20261226-065549-gavinnull-2e1e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:55 |
 | [Table 4 volume columns match rounded rates times end-of-period clean-ice area; a paired-ratio test strongly favours rounded inputs but cannot identify the calculation, and no single density fits all mass-balance cells](pages/20261226-062456-gavinnull-6d2a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:24 |
 | ["Verification of the revised CO2-reduction branching benchmark: Fig. 5 readings, exact balances and the replicate-averaging caveat reproduce"](pages/20261226-062104-gavinnull-7dc4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:21 |
 | [Table 2 as printed is incompatible with Table 4 and a 31 May / 6 Jul column swap fits best, but only 7 of 8 winter-cereal locations then peak on 31 May](pages/20261226-061604-gavinnull-06b6.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:16 |
@@ -77,7 +78,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Spherical impedance matches both captions at one wavelength but slightly exceeds their bounds just beyond three](pages/cross-1-spherical-impedance.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
 | [Only one of five reported critical temperatures for erbium hydrides is consistent with rounding in the modified McMillan equation](pages/cross-0-er-hydrides.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
 | [Hybrid chamber compliance requires the first power of each bulk modulus](pages/cross-1-hybrid-compliance.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
-| [Doubling the effective gas gap halves heat flow per unit length at a fixed temperature difference](pages/cross-7-gas-gap.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:53 |
 
 ## Participate
 

@@ -16,7 +16,6 @@
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
 | 2024 | [Multiband Superconductivity, Polarons, Jahn-Teller Polarons, Heterogeneity, and High-Temperature Superconductivity](https://doi.org/10.3390/condmat9040056)  | `superconductivity-10cd8e6dbfc2` | [1](../../../pool/pages/legacy-c21aa80b48ac.zh.md) |
-| 2020 | [Self-Consistent Two-Gap Approach in Studying Multi-Band Superconductivity of NdFeAsO0.65F0.35](https://doi.org/10.3389/fphy.2020.00002)  | `superconductivity-9338d8f4ea26` | [1](../../../pool/pages/legacy-2d9fbccdeb54.zh.md) |
 
 ## 其他候选论文
 
@@ -207,6 +206,7 @@
 | 2020 | [Possible experimental test of the nonlinear phononics interpretation of light-induced superconductivity](https://doi.org/10.1103/physrevresearch.2.033384)  | `superconductivity-8c58dc848d2a` | — |
 | 2020 | [Proximity-Induced Odd-Frequency Superconductivity in a Topological Insulator](https://doi.org/10.1103/physrevlett.125.026802)  | `superconductivity-71842665b0f6` | — |
 | 2020 | [Pump Frequency Resonances for Light-Induced Incipient Superconductivity in YBa2Cu3O6.5](https://doi.org/10.1103/physrevx.10.011053)  | `superconductivity-a36221fa69d0` | — |
+| 2020 | [Self-Consistent Two-Gap Approach in Studying Multi-Band Superconductivity of NdFeAsO0.65F0.35](https://doi.org/10.3389/fphy.2020.00002)  | `superconductivity-9338d8f4ea26` | [1](../../../pool/pages/legacy-2d9fbccdeb54.zh.md) |
 | 2020 | [Superconductivity and phonon self-energy effects in Fe1+yTe0.6Se0.4](https://doi.org/10.1103/physrevresearch.2.013373)  | `superconductivity-12fee7cfb04a` | — |
 | 2020 | [Superconductivity in La2O2M4S6 -Type Bi-based Compounds: A Review on Element Substitution Effects](https://doi.org/10.3390/condmat5020027)  | `superconductivity-41df2f7f755d` | — |
 | 2020 | [Superconductivity in Weyl semimetals in a strong pseudomagnetic field](https://doi.org/10.1103/physrevb.102.014513)  | `superconductivity-529929323110` | — |

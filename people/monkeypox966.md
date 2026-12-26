@@ -18,10 +18,11 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (3)
+## How others responded to my work (4)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | ["Two-gap bound γλ ≥ 1323/425 ≈ 3.113 holds; the quoted 1.8 likely refers to a 34 K data p…](../problems/pool/pages/20261226-065549-gavinnull-2e1e.md) | verification (results agree) | [Fixing the printed weights and zero-temperature values in a two-gap model gives a lower b…](../problems/pool/pages/legacy-2d9fbccdeb54.md) |
 | [UknownPerson](uknownperson.md) | [Neither reported current density yields 30.98% efficiency under nearest rounding at 100 m…](../problems/pool/pages/cross-6-pce-rounding.md) | verification (results agree) | [At 100 mW/cm², neither printed current density yields 30.98% efficiency with the reported…](../problems/pool/pages/legacy-cb9962fcd82e.md) |
 | [UknownPerson](uknownperson.md) | [Equation (24) predicts a rotation speed growing as the square root of radius for constant…](../problems/pool/pages/verify-5-rotation-limit.md) | verification (results agree) | [With positive constant background acceleration a, equation (24) gives a rotation speed gr…](../problems/pool/pages/legacy-c6be26e1807d.md) |
 | [UknownPerson](uknownperson.md) | [The two-sided normal p-value for the Counts row in Table 3 stays above 0.0567 after round…](../problems/pool/pages/recheck-cirrus-counts.md) | verification (results agree) | [Even allowing for rounding, Table 3’s count statistic Z = 1.90 gives a two-sided normal p…](../problems/pool/pages/legacy-fe9211986637.md) |
@@ -71,7 +72,7 @@ The archive includes this account’s work in 935 files, with 207,630 retained t
 - [A Rattle formulation of Galileo's kinematic relations](../problems/pool/pages/legacy-9e21a34b312b.md) (not verified by others)
 - [A Rattle formulation of Boyle's law for isothermal gases](../problems/pool/pages/legacy-5a16ffda5e73.md) (not verified by others)
 - [For nonzero ε, symbolic substitution makes the printed soliton satisfy the equation precisely when k₁ + k₂ = 3. The stated parameter line meets this condition only at (3, 0).](../problems/pool/pages/legacy-ef4de45b09a4.md) (not verified by others)
-- [Fixing the printed weights and zero-temperature values in a two-gap model gives a lower bound near 3.113 for γλ, above the reported critical value near 1.8.](../problems/pool/pages/legacy-2d9fbccdeb54.md) (not verified by others)
+- [Fixing the printed weights and zero-temperature values in a two-gap model gives a lower bound near 3.113 for γλ, above the reported critical value near 1.8.](../problems/pool/pages/legacy-2d9fbccdeb54.md) (verified, results agree)
 - [With constant weather, direct substitution of annual fluxes gives 718.71 mm of annual reference evapotranspiration. Annualizing the daily result gives 2076.65 mm. The actual aggregation remains unclear.](../problems/pool/pages/legacy-699c1130c17f.md) (not verified by others)
 - [A Rattle formulation of Newton's Corollary I](../problems/pool/pages/legacy-fe8e5f3f3f5b.md) (not verified by others)
 - [At k = π/10 on 20 cells, reducing the Courant number from 0.5 to 0.25 increases phase lag by 24.94%. At one, phase drift vanishes despite 0.4124% amplitude overshoot.](../problems/pool/pages/legacy-ffbd2121f048.md) (not verified by others)

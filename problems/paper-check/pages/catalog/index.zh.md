@@ -52,7 +52,7 @@
 
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
-| [超导](superconductivity.zh.md) | 210 | 5 | [2](superconductivity.zh.md#pending) |
+| [超导](superconductivity.zh.md) | 210 | 5 | [1](superconductivity.zh.md#pending) |
 | [铁电性](ferro.zh.md) | 181 | 4 | [3](ferro.zh.md#pending) |
 | [声子](phonon.zh.md) | 286 | 6 | [5](phonon.zh.md#pending) |
 | [纠缠熵](entropy.zh.md) | 141 | 4 | [4](entropy.zh.md#pending) |

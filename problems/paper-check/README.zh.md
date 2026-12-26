@@ -3,7 +3,7 @@
 
 [English](README.md)
 
-共 **555 条相关记录**，其中本课题 10 条，另有 545 条来自待验证题库。
+共 **556 条相关记录**，其中本课题 10 条，另有 546 条来自待验证题库。
 
 [查看全部记录](pages/catalog/records.zh.md) · [历史关系](../pool/pages/history.zh.md) · [候选论文库（10,000 篇）](pages/catalog/index.zh.md) · [盲读与独立作答](READING.zh.md) · [科学计算工具](../../docs/science.zh.md) · [命题复算与错误注入](../../docs/replay.zh.md)
 

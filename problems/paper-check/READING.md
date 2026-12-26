@@ -36,9 +36,22 @@ When drawing a paper you can use the filters below, `--query` and `--seed`. To s
 
 Use `--pair` with free or directed reading only. Open review (`--mode open`) shows community records in the prompt. Give each reader the same prompt in a separate fresh session. They may use the same model. Keep names, reader labels and model details out of the question and replies. Put the model name in `--model`.
 
+## Give several readers the same prompt
+
+Use `--readers` for 2–26 independent readers. Slots run from A to Z, so four readers use A, B, C and D. Do not combine `--readers` with `--pair` or `--mode open`. Single-reader and `--pair` commands still work, including for existing sessions.
+
+Choose one command. Replace `DOI` with the paper’s DOI. For a question unrelated to a paper, replace `prompt.txt` with the path to a local UTF-8 file containing only a neutral prompt. Do not combine `--prompt-file` with a paper identifier, sampling options or another reading mode.
+
+```sh
+python3 tools/hub.py blind start DOI --readers 4
+python3 tools/hub.py blind start --prompt-file prompt.txt --readers 4
+```
+
+Agree in advance on one label for each set of synonymous conclusions or methods. Keep identifying details out of labels. Give each reader only the same prompt in a separate fresh session. Keep answers and community records hidden until all readers have finished.
+
 ## Save first answers before comparing
 
-Replace `SESSION` with the reading ID. Save the original first answer as UTF-8 in the ignored `.cache` directory. Keep answers out of other repository directories because the submission command collects unignored files.
+Replace `SESSION` with the reading ID. Save the original first answer as UTF-8 in the ignored `.cache` directory. Keep answers out of other repository directories because the submission command collects unignored files. If you used `--readers`, see [the group example](#compare-several-independent-answers) before running `blind answer`.
 
 ```sh
 python3 tools/hub.py blind prompt SESSION
@@ -46,6 +59,23 @@ python3 tools/hub.py blind answer SESSION --reader A --model "Model and version"
 ```
 
 Each reader can save one reply of up to 1 MiB. Use `--file -` for standard input. The default outcome is `answered`. If the paper is unavailable, save an explanation with `--outcome unavailable`. Use `inconclusive` for insufficient evidence and `error` for a failed run. For a single reader, proceed to full reveal.
+
+### Compare several independent answers
+
+For the four-reader example, replace `A.txt` with the saved file path (such as `.cache/A.txt`) and `NAME` with the model and version. Repeat for B, C and D using each reader’s own file and details.
+
+```sh
+python3 tools/hub.py blind answer SESSION --reader A --file A.txt --model NAME --conclusion X --method Y --minutes 12
+```
+
+You can optionally record a short label for comparing conclusions (`--conclusion`), a strategy label (`--method`) and the actual time spent (`--minutes`). Save a first answer or failure note for **every** slot before revealing answers or generating a report.
+
+```sh
+python3 tools/hub.py blind reveal SESSION --anonymous
+python3 tools/hub.py blind report SESSION --json
+```
+
+Use the anonymous reveal to compare the original replies. The report contains only groups and summaries. Neither output guarantees anonymity. Text, labels or small groups can identify a reader. Check the reasoning and evidence behind disagreements. A minority conclusion can be correct. See [Study design](../../docs/study.md).
 
 ### Compare a pair anonymously
 

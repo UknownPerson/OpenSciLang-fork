@@ -7,7 +7,9 @@ import json, os, re, shutil, sys
 import methods
 import history_links
 from urllib.parse import quote
-from credits import profile_credit, record_credit
+from credits import record_credit
+from community.activity import Activity
+from community import profiles, study, tasks
 from lib import archived, ROOT, CONFIG, IMAGES, LANGS, UNVERIFIED, attached, hidden_file, language, size_text, tr, use, word, world
 from page_parts import NOTE, URL, clean, link, local, page, safe, same_language, state_of, switch, table, when
 from discovery.catalog import Catalog
@@ -306,24 +308,6 @@ def entry_page(w, x, index=None, unavailable=(), pages=frozenset()):
     return here, "\n".join(out)
 
 
-def people_pages(w):
-    who = {}
-    for x in sorted((x for x in w.entries.values() if not x.get("pool")), key=lambda x: x.at):
-        who.setdefault(re.sub(r"[^a-z0-9-]", "", x.get("by").lower()), []).append(x)
-    for login, items in who.items():
-        here = local(f"people/{login}.md")
-        out = [NOTE + f"# {safe(items[0].get('by'), 40)}", "", switch(f"{login}.md"), ""]
-        out += profile_credit(w, login, here, link, local)
-        for x in items:
-            if archived(x.problem):
-                continue
-            used = [u for u in w.users.get(x.id, []) + w.children(x.id) if u.get("by") != x.get("by")]
-            used = list({u.id: u for u in used}.values())
-            more = tr("；他人的后续研究：", "; follow-up research by others: ") + tr("、", ", ").join(link(u, here) for u in used[:5]) if used else ""
-            out.append(f"- {link(x, here)}" + tr(f"（{state_of(w, x)}）", f" ({state_of(w, x)})") + more)
-        yield here, "\n".join(out)
-
-
 def pool_top(w, x, here):
     """题库首页：各分组的论文和记录数量。"""
     out = [tr("| 领域 | 论文 | 记录 | 未经他人验证 |", "| Field | Papers | Records | Not verified by others |"), "|---|---:|---:|---:|"]
@@ -377,6 +361,7 @@ def front(w, catalog=None):
 def build():
     w = world()
     catalog = Catalog(w)
+    activity = Activity(catalog)
     index, unavailable = methods.catalog(w)
     out, before = {}, tr(*LANGS)
     for lang in LANGS:
@@ -390,7 +375,8 @@ def build():
         if "pool" in w.entries and not w.entries["pool"].hidden:
             out.update([history_page(w)])
         out.update(discovery.pages(catalog))
-        out.update([*people_pages(w), front(w, catalog)])
+        out.update(profiles.pages(activity))
+        out.update([study.page(activity), tasks.page(activity), front(w, catalog)])
     use(before)
     if "paper-check" in w.entries and not w.entries["paper-check"].hidden:
         sys.path.insert(0, str(ROOT / "problems/paper-check/tools"))

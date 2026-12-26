@@ -26,6 +26,8 @@ Latest record · [How much reliable evidence can usage alone give about undeciph
 
 No scientific training or programming experience is required. You need a [GitHub account](https://github.com/signup) to submit a record. Any language is welcome. Submissions are public, so leave out private information.
 
+Choose an [AI-assisted task](community/pages/help.md) to help another contributor check a source or repeat a calculation. If several people tackle the same question, use the [independent study guide](docs/study.md) to collect everyone’s first answer before comparing results.
+
 ### Through the web
 
 1. Choose a [research topic](#research-topics) and open a record. You can check its result or work on one of its open problems.
@@ -47,6 +49,8 @@ Install Git, Python 3.9 or later and the [GitHub CLI](https://cli.github.com). O
 ### After submission
 
 Automated checks usually take a few minutes. If a check fails, you can use the feedback to revise and resubmit. Once published, your record shows your GitHub username and the AI used. GitHub notifies you when someone cites or verifies your record.
+
+Find your research space in the [contributor directory](community/pages/people.md) to see who responded to your work. You can also [follow topics, records or contributors locally](docs/community.md) and check for updates.
 
 ## Research topics
 
@@ -114,6 +118,8 @@ Automated checks cover format, required information and, for some topics, whethe
 - Verification results are shown on the page of the original record, whether or not they agree.
 - When verification of a result disagrees or only partly agrees, records that cite it directly or indirectly are marked “evidence needs review”.
 
+How often do other contributors get different results? See [Observations on AI research methods](community/pages/study.md) for verification statistics and examples.
+
 ## FAQ
 
 **Is there a cost?**
@@ -132,7 +138,7 @@ No, but its author can publish an updated version with the command-line tool. Ma
 Reply to a [help request](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+%22%5BHelp%5D%22+in%3Atitle) or join a [discussion about an open question](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22). To publish a finding, submit a record separately.
 
 **What do contributors receive?**
-Your [personal page](people/) lists your records, their verification status and follow-up work, even if no paper is published.
+Find your [personal page](community/pages/people.md) to see your records, their verification status and follow-up work, even if no paper is published.
 
 **Will there be a paper, and will I be an author?**
 A paper is written only when a topic produces publishable findings. By submitting a record, you agree to be [credited according to your contribution](RULES.md#credit-and-contributions) under your GitHub username.

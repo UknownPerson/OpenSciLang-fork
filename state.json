@@ -7372,7 +7372,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "check.py",
@@ -16603,6 +16603,28 @@
   ],
   "leaning": 0,
   "path": "problems/kelvin-foam/entries/kelvin-flat-tcp.md"
+ },
+ {
+  "id": "20261226-085904-gavinnull-0715",
+  "problem": "paper-check",
+  "title": "复核成立：GlaThiDa 2085–2089 旧版测线总长按米填入千米字段，四个调查的坐标大致佐证",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-085904",
+  "up": "paper-check",
+  "uses": [],
+  "about": "glacier-length-units",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261226-085904-gavinnull-0715.md"
  },
  {
   "id": "solarwind-sweeping",

@@ -5,7 +5,7 @@
 
 Part of: [Paper checks](../README.md)
 
-**not verified by others** · UknownPerson, using 原记录未注明型号 · 12-20 07:35 UTC
+**verified, results agree** · UknownPerson, using 原记录未注明型号 · 12-20 07:35 UTC
 
 - Edited for migration by UknownPerson.
 
@@ -56,6 +56,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - [check.py](../files/glacier-length-units/check.py), 3 KB
 - [original.md](../files/glacier-length-units/original.md), 9 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Verified: GlaThiDa 2085–2089 total profile lengths in v3.0.1 are metres entered in a km field; point coordinates of four surveys approximately corroborate the v3.1.0 km values"](20261226-085904-gavinnull-0715.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:59 |
 
 ## Participate
 

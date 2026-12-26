@@ -5,7 +5,7 @@
 
 所属：[论文复核](../README.zh.md)
 
-**未经他人验证** · UknownPerson，使用 原记录未注明型号 · 12-20 07:35 UTC
+**已验证，结果一致** · UknownPerson，使用 原记录未注明型号 · 12-20 07:35 UTC
 
 - 迁入整理或修订由 UknownPerson 完成。
 
@@ -54,6 +54,12 @@ GlaThiDa 是全球冰川厚度的观测数据库。同一次调查的测线总�
 
 - [check.py](../files/glacier-length-units/check.py)，3 KB
 - [original.md](../files/glacier-length-units/original.md)，9 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核成立：GlaThiDa 2085–2089 旧版测线总长按米填入千米字段，四个调查的坐标大致佐证](20261226-085904-gavinnull-0715.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:59 |
 
 ## 参与
 

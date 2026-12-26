@@ -53,7 +53,7 @@
 
 **下一步**　查 3.1.0 版更新日志确认单位，再与 3.0.1 版逐项核对东支（2088）和西支（2089）的测线长度。
 
-[原记录](../../problems/paper-check/pages/glacier-length-units.zh.md) · 未经他人验证
+[原记录](../../problems/paper-check/pages/glacier-length-units.zh.md) · 已验证，结果一致
 
 ### 未得到结论的记录
 

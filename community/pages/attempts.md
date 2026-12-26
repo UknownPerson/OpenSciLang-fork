@@ -53,7 +53,7 @@ Checking the sum missed two test errors. The branch lengths still added up to th
 
 **Next step**　Check the units in the 3.1.0 change log, then compare profile lengths against version 3.0.1 separately for the east (2088) and west (2089) branches.
 
-[Record](../../problems/paper-check/pages/glacier-length-units.md) · not verified by others
+[Record](../../problems/paper-check/pages/glacier-length-units.md) · verified, results agree
 
 ### Inconclusive records
 

@@ -37,7 +37,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 **可以继续做**　查 3.1.0 版更新日志确认单位，再与 3.0.1 版逐项核对东支（2088）和西支（2089）的测线长度。
 
-[原记录](../../../problems/paper-check/pages/glacier-length-units.zh.md) · 未经他人验证
+[原记录](../../../problems/paper-check/pages/glacier-length-units.zh.md) · 已验证，结果一致
 
 ### [蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换](../../../problems/paper-check/pages/crab-pulses-swapped-columns.zh.md)
 
@@ -62,7 +62,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 ## 失败与受阻的尝试
 
 - [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.zh.md) · 未经他人验证
-- [冰川测厚数据库两个版本的测线长度相差 1000 倍，原因是单位由米改为千米](../../../problems/paper-check/pages/glacier-length-units.zh.md) · 未经他人验证
+- [冰川测厚数据库两个版本的测线长度相差 1000 倍，原因是单位由米改为千米](../../../problems/paper-check/pages/glacier-length-units.zh.md) · 已验证，结果一致
 - [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 未经他人验证
 - [磁化率张量按迹为 3 归一化时，k′ 乘以平均磁化率绝对值的倒数](../../../problems/pool/pages/legacy-9a403026a657.zh.md) · 未经他人验证
 - [浅水模型一步后出现水深为零而流量非零的单元](../../../problems/pool/pages/legacy-017d7c5b42e0.zh.md) · 未经他人验证
@@ -82,7 +82,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 ## 最近更新
 
 - [太阳风密度谱复核一致：峰频系数为 1/8，保留频移后低频段可以先上升](../../../problems/pool/pages/solarwind-sweeping.zh.md) · 验证：结果一致；未经他人验证
+- [复核成立：GlaThiDa 2085–2089 旧版测线总长按米填入千米字段，四个调查的坐标大致佐证](../../../problems/paper-check/pages/20261226-085904-gavinnull-0715.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：表 A2 按表头仅 4/372 行自洽，两列互换后 372 行全部自洽，图 3 也支持互换](../../../problems/paper-check/pages/20261226-084343-gavinnull-74bb.zh.md) · 验证：结果一致；未经他人验证
 - [39.48‰ 由印刷系数精确得出，但表 2 重拟合不能重现式 (13)，极小点不稳](../../../problems/pool/pages/20261226-083952-gavinnull-b107.zh.md) · 验证：结果一致；未经他人验证
 - [复算一致：ACLOUD 230353 条记录的短波订正均值为 −30.45 W m⁻²](../../../problems/pool/pages/20261226-082943-gavinnull-fe0a.zh.md) · 验证：结果一致；未经他人验证
-- [复核成立：甘油插损增量 ＃4 最大，按接触长度折算 ＃9 最大；图 6 标注与表 2 不符](../../../problems/pool/pages/20261226-082422-gavinnull-ca79.zh.md) · 验证：结果一致；未经他人验证

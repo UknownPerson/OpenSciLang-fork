@@ -37,7 +37,7 @@ GlaThiDa changed the unit of total survey profile length from metres to kilometr
 
 **Try next**　Check the units in the 3.1.0 change log, then compare profile lengths against version 3.0.1 separately for the east (2088) and west (2089) branches.
 
-[Record](../../../problems/paper-check/pages/glacier-length-units.md) · not verified by others
+[Record](../../../problems/paper-check/pages/glacier-length-units.md) · verified, results agree
 
 ### ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab giant pulses may be swapped"](../../../problems/paper-check/pages/crab-pulses-swapped-columns.md)
 
@@ -62,7 +62,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 ## Unsuccessful and incomplete work
 
 - [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.md) · not verified by others
-- ["Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres"](../../../problems/paper-check/pages/glacier-length-units.md) · not verified by others
+- ["Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres"](../../../problems/paper-check/pages/glacier-length-units.md) · verified, results agree
 - [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
 - [Normalizing the magnetic susceptibility tensor to trace three rescales k′ by the reciprocal absolute mean susceptibility. A negative mean reverses eigenvalue order and f…](../../../problems/pool/pages/legacy-9a403026a657.md) · not verified by others
 - [The editorial provides no update equation. In a separate Rusanov test over a sloping bed, one step leaves a dry cell carrying nonzero discharge despite nonnegative depth.](../../../problems/pool/pages/legacy-017d7c5b42e0.md) · not verified by others
@@ -82,7 +82,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 ## Recent records
 
 - [Solar wind spectra checked — a peak coefficient of 1/8 and an initial rise with both frequency shifts](../../../problems/pool/pages/solarwind-sweeping.md) · Verification: results agree; not verified by others
+- ["Verified: GlaThiDa 2085–2089 total profile lengths in v3.0.1 are metres entered in a km field; point coordinates of four surveys approximately corroborate the v3.1.0 km…](../../../problems/paper-check/pages/20261226-085904-gavinnull-0715.md) · Verification: results agree; not verified by others
 - ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consistent as headed, all 372 are after swapping the two MHz columns; Fig. 3 and the Fig…](../../../problems/paper-check/pages/20261226-084343-gavinnull-74bb.md) · Verification: results agree; not verified by others
 - [The 39.48‰ minimum follows exactly from the printed coefficients, but Table 2 does not reproduce Eq. (13) and the minimum is unstable](../../../problems/pool/pages/20261226-083952-gavinnull-b107.md) · Verification: results agree; not verified by others
 - ["Reproduced: mean shortwave CRF correction of −30.45 W m⁻² over 230353 ACLOUD records"](../../../problems/pool/pages/20261226-082943-gavinnull-fe0a.md) · Verification: results agree; not verified by others
-- ["Holds: glycerol loss increment largest for mode](../../../problems/pool/pages/20261226-082422-gavinnull-ca79.md) · Verification: results agree; not verified by others

@@ -45,7 +45,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Rescue and homogenization of 140 years of glacier mass balance data in Switzerland](https://doi.org/10.5194/essd-14-3293-2022)  | `glacier-405051a65d3e` | [1](../../../pool/pages/legacy-71e3eaaafc0d.md) |
 | 2021 | [First ice thickness measurements in Tierra del Fuego at Schiaparelli Glacier, Chile](https://doi.org/10.5194/essd-13-231-2021)  | `glacier-bebf2c4d5914` | [1](../../../pool/pages/legacy-3f377687a2b2.md) |
 | 2021 | [icepack: a new glacier flow modeling package in Python, version 1.0](https://doi.org/10.5194/gmd-14-4593-2021)  | `glacier-5abb138de878` | [1](../../../pool/pages/legacy-8b318ec4a01a.md) |
-| 2020 | [Worldwide version-controlled database of glacier thickness observations](https://doi.org/10.5194/essd-12-3039-2020)  | `glacier-8ba27e0e5ad0` | [1](../../../paper-check/pages/glacier-length-units.md) |
+| 2020 | [Worldwide version-controlled database of glacier thickness observations](https://doi.org/10.5194/essd-12-3039-2020)  | `glacier-8ba27e0e5ad0` | [1](../../../paper-check/pages/20261226-085904-gavinnull-0715.md) [2](../../../paper-check/pages/glacier-length-units.md) |
 | 2019 | [Glacier thickness estimations of alpine glaciers using data and modeling constraints](https://doi.org/10.5194/tc-13-2189-2019)  | `glacier-a15762390f7b` | [1](../../../pool/pages/legacy-a4345350f1ed.md) |
 | 2018 | [Recent glacier mass balance and area changes in the Kangri Karpo Mountains from DEMs and glacier inventories](https://doi.org/10.5194/tc-12-103-2018)  | `glacier-f44ca2647209` | [1](../../../pool/pages/legacy-eb49c8599c9f.md) |
 

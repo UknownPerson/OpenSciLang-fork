@@ -1,0 +1,6 @@
+# Positive control: TIP4P global minima from the Cambridge Cluster Database
+# Source: https://www-wales.ch.cam.ac.uk/~wales/CCD/TIP4P-water.html (files TIP4P/xyz/TIP4P-20.xyz, TIP4P-21.xyz)
+# Published energies on that page: n=20 -872.98875 kJ/mol, n=21 -916.70743 kJ/mol
+# Command: python problems/ice/tools/water.py check TIP4P-20.xyz TIP4P-21.xyz
+TIP4P-20.xyz: tip4p  n = 20  E = -872.9887 kJ/mol  per molecule -43.6494  hydrogen bonds 34  Ih 0  Ic 0  largest group 0  ice core: no
+TIP4P-21.xyz: tip4p  n = 21  E = -916.7075 kJ/mol  per molecule -43.6527  hydrogen bonds 37  Ih 0  Ic 0  largest group 0  ice core: no

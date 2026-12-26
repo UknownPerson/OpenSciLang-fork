@@ -1,0 +1,57 @@
+# certify.py on a remote Linux server (Intel Xeon Gold 6530, Python 3.12.3, mpmath), run from the repository root
+
+$ python -B problems/crystals/files/20261226-111958-gavinnull-627b/certify.py problems/crystals/files/20261226-111958-gavinnull-627b/cap_K10_r1.044.json
+shells 56  cap: lam*mass(|x|<=261/250) = 10.000000000 <= K = 10 : True
+F(0) = 0.289886101  target = 0.000e+00  |F''| <= 219.280240
+tail k >= 400: F >= 0.407203465 : True
+covered [0, 400]: 27389 evaluation nodes, max depth 4, min certified lower bound [0.00000148803578722701411733576529403256, 0.00000148803578722701411733576529403256] near k=2.1484
+VALID. ceiling = lam*(A12 - 2*A6)/2 <= -8.707190613
+
+$ python -B problems/crystals/files/20261226-111958-gavinnull-627b/certify.py problems/crystals/files/20261226-111958-gavinnull-627b/cap_K12_r1.05.json
+shells 57  cap: lam*mass(|x|<=21/20) = 12.000000000 <= K = 12 : True
+F(0) = 0.464044852  target = 0.000e+00  |F''| <= 218.118854
+tail k >= 400: F >= 0.390072775 : True
+covered [0, 400]: 27175 evaluation nodes, max depth 6, min certified lower bound [0.00000122396416321398079581043733899261, 0.00000122396416321398079581043733899261] near k=10.7256
+VALID. ceiling = lam*(A12 - 2*A6)/2 <= -8.824300960
+
+$ python -B problems/crystals/files/20261226-111958-gavinnull-627b/certify.py problems/crystals/files/20261226-111958-gavinnull-627b/cap_K12_r1.2.json
+shells 59  cap: lam*mass(|x|<=6/5) = 12.000000000 <= K = 12 : True
+F(0) = 0.300956745  target = 0.000e+00  |F''| <= 218.740691
+tail k >= 400: F >= 0.395806570 : True
+covered [0, 400]: 27545 evaluation nodes, max depth 5, min certified lower bound [0.000000440565689520160229778611914846107, 0.000000440565689520160229778611914846107] near k=2.1113
+VALID. ceiling = lam*(A12 - 2*A6)/2 <= -8.705884964
+
+$ python -B problems/crystals/files/20261226-111958-gavinnull-627b/certify.py problems/crystals/files/20261226-111958-gavinnull-627b/cap_K12_r1.3.json
+shells 57  cap: lam*mass(|x|<=13/10) = 12.000000000 <= K = 12 : True
+F(0) = 0.346780025  target = 0.000e+00  |F''| <= 213.100009
+tail k >= 400: F >= 0.398345339 : True
+covered [0, 400]: 27248 evaluation nodes, max depth 6, min certified lower bound [0.00000045873855230478689119996023768651, 0.00000045873855230478689119996023768651] near k=55.0703
+VALID. ceiling = lam*(A12 - 2*A6)/2 <= -8.644253056
+
+# positive control: dual-R5.json of crystal-two-point-limit (CC BY 4.0, GavinNull) rewritten with lam=1, cap_radius=6/5, K=13
+shells 48  cap: lam*mass(|x|<=6/5) = 12.824265103 <= K = 13 : True
+F(0) = 0.574424878  target = 0.000e+00  |F''| <= 218.465933
+tail k >= 400: F >= 0.387381026 : True
+covered [0, 400]: 25988 evaluation nodes, max depth 1, min certified lower bound [0.0000196691118526932909073798328777331, 0.0000196691118526932909073798328777331] near k=12.6719
+VALID. ceiling = lam*(A12 - 2*A6)/2 <= -8.847483574
+
+# local cross-check (Windows, Python 3.11.9, mpmath 1.3.0): cap_K12_r1.3.json
+shells 57  cap: lam*mass(|x|<=13/10) = 12.000000000 <= K = 12 : True
+F(0) = 0.346780025  target = 0.000e+00  |F''| <= 213.100009
+tail k >= 400: F >= 0.398345339 : True
+covered [0, 400]: 27248 evaluation nodes, max depth 6, min certified lower bound [0.00000045873855230478689119996023768651, 0.00000045873855230478689119996023768651] near k=55.0703
+VALID. ceiling = lam*(A12 - 2*A6)/2 <= -8.644253056
+
+# negative control 1: all shell weights of the positive control multiplied by 101/100
+shells 48  cap: lam*mass(|x|<=6/5) = 12.952507754 <= K = 13 : True
+F(0) = 8.835479693  target = 0.000e+00  |F''| <= 235.868799
+tail k >= 400: F >= 0.381261038 : True
+FAILED near k = 0.9218749999999929
+
+# negative control 2: positive control with K = 64/5 (below the actual mass 12.824...)
+shells 48  cap: lam*mass(|x|<=6/5) = 12.824265103 <= K = 64/5 : False
+AssertionError
+
+$ python -B problems/crystals/files/20261226-111958-gavinnull-627b/hcp_lower.py
+c in [1.6, 1.67]: 62 intervals, R = 12, tail <= 0.006783
+HCP energy per atom > -8.642701983 > target -8.644253056 : True (every scale)

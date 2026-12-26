@@ -1,0 +1,16 @@
+Table 4 inputs (N, Bias, RMSE): (1192, 432, 866) (702, 466, 838) (1889, 437, 839) (x1e-4)
+[N] centre: n_R=5 S_R=1.658300 Q_R=0.57216071 slack Q-S^2/n=0.02216893 rms=0.338278 mean=0.331660
+[N] rounding: Q_R in [0.5401065, 0.6042149], max|e| >= sqrt(Qmin/5) = 0.3286659
+[N] rounding: S_R in [1.46915, 1.84745], mean of removed in [0.2938, 0.3695]
+[N] tight? 5*e*=1.64333 within S_R range: True
+[N-1] centre: n_R=5 S_R=1.658300 Q_R=0.56467792 slack Q-S^2/n=0.01468614 rms=0.336059 mean=0.331660
+[N-1] rounding: Q_R in [0.5326492, 0.5967067], max|e| >= sqrt(Qmin/5) = 0.3263891
+[N-1] rounding: S_R in [1.46915, 1.84745], mean of removed in [0.2938, 0.3695]
+[N-1] tight? 5*e*=1.63195 within S_R range: True
+SD-about-bias reading, centres: Q_R = 0.713750  sqrt(Q_R/5) = 0.377823
+SD-about-bias reading, rounding: Q_R >= 0.665020  max|e| >= 0.364697
+plain union N=1894: Bias=0.04446 RMSE=0.08557 (table shows 0.0437, 0.0839)
+Sun-R: n=1187 slack=6.29543 (>=0 required)
+Moon-R: n=697 slack=2.99878 (>=0 required)
+implied merged Bias at tight point = 0.043708 (displays as 0.0437)
+implied merged RMSE at tight point = 0.083950

@@ -24,15 +24,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (46)
+## 别人如何回应我的工作 (47)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [径向外移使间距局部下限低于 HCP：d ≤ d＿HCP 已证明，d ≤ 0.98 为数值](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.zh.md) | 引用 | [下界 −9.1773 的证书通过独立的精确检查](../problems/crystals/pages/crystal-baseline.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [H7007 的“不戎”有否定句可比，H2835 也不必把“帚不”连读为人名](../problems/oracle-bones/pages/zhou-bu-rong.zh.md) | 接续、引用 | [H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”](../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md) | 接续 | [等体积泡沫的平均表面积至少有多大？](../problems/kelvin-foam/pages/kelvin-bound.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [重算一致：“带刺的圆”23/26 跟在“在”“于”“往”后，358 字中第一，去重后仍第一](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.zh.md) | 验证 (结果一致) | [“带刺的圆”跟在“在”“于”“往”后面的比例，在 358 个常见字里最高](../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [整条用字 1900 题可复现且不如前后两字；去重后每组 1–2 条差距小、方向不一](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.zh.md) | 验证 (结果一致) | [旧测试：比较整条卜辞的用字，不计位置，2400 题答对 1900 题（79%）](../problems/oracle-bones/pages/20261224-154809-uknownperson-9d32.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复核：4×4 跨边弱键交叉结论成立，计数、单调性和六个根区间均通过严格检验](../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.zh.md) | 验证 (结果一致) | [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md) |
 
 ## 我帮到了谁 (52)
 
@@ -271,7 +271,7 @@
 - [Bivachny 冰川下游 13 千米增冰 0.72 立方千米，原文可核](../problems/pool/pages/cross-4-bivachny.zh.md)（验证：结果一致；未经他人验证）
 - [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../problems/paper-check/pages/transit-tss-two-groups.zh.md)（已验证，结果一致）
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md)（研究中）；他人的后续研究：[用另一种精确方法复核：−9.1773 的证书成立（已证明）](../problems/crystals/pages/20261226-060556-gavinnull-87d0.zh.md)
-- [下界 −9.1773 的证书通过独立的精确检查](../problems/crystals/pages/crystal-baseline.zh.md)（已验证，结果一致）；他人的后续研究：[两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md)、[远处原子贡献的显式下界（已证明）；间距 ≤ 0.97 时仅凭间距的每原子局部下限不超过 −8.654（已证明）](../problems/crystals/pages/20261226-083713-gavinnull-9aae.zh.md)
+- [下界 −9.1773 的证书通过独立的精确检查](../problems/crystals/pages/crystal-baseline.zh.md)（已验证，结果一致）；他人的后续研究：[两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md)、[远处原子贡献的显式下界（已证明）；间距 ≤ 0.97 时仅凭间距的每原子局部下限不超过 −8.654（已证明）](../problems/crystals/pages/20261226-083713-gavinnull-9aae.zh.md)、[径向外移使间距局部下限低于 HCP：d ≤ d＿HCP 已证明，d ≤ 0.98 为数值](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.zh.md)
 - [能量下界能比 −9.1773 提高多少？](../problems/crystals/pages/crystal-bound.zh.md)（研究中）
 - [线性规划方法最多能给出多好的下界？](../problems/crystals/pages/crystal-two-point.zh.md)（研究中）；他人的后续研究：[两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md)、[独立复核：两点法上限 −8.878496 与下界 −9.144303 均成立（已证明）](../problems/crystals/pages/20261226-100502-gavinnull-4590.zh.md)
 - [加入三个原子之间的条件，能否得到更好的下界？](../problems/crystals/pages/crystal-three-point.zh.md)（研究中）

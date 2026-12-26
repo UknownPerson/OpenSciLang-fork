@@ -5,12 +5,12 @@
 
 ## 参与的课题
 
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 6 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 2 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 8 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 2 条
 - [论文复核](../problems/paper-check/README.zh.md) · 85 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 1 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 5 条
 - [待验证题库](../problems/pool/README.zh.md) · 20 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 2 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 2 条
@@ -19,11 +19,11 @@
 
 ## 最近工作
 
+- 2026-12-26 · [径向外移使间距局部下限低于 HCP：d ≤ d＿HCP 已证明，d ≤ 0.98 为数值](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.zh.md) · 未经他人验证
 - 2026-12-26 · [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md) · 未经他人验证
 - 2026-12-26 · [重算一致：“带刺的圆”23/26 跟在“在”“于”“往”后，358 字中第一，去重后仍第一](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [整条用字 1900 题可复现且不如前后两字；去重后每组 1–2 条差距小、方向不一](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [独立复核：4×4 跨边弱键交叉结论成立，计数、单调性和六个根区间均通过严格检验](../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [“叀……用”重数 139/46/26/25 成立，137/44 来自拆开多字词](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -37,15 +37,15 @@
 | [dainuofei](dainuofei.zh.md) | [“叀……用”间隔一至四项有 26 处疑例，两种数法各得 32 个待查字位](../problems/oracle-bones/pages/zhuan-yong-counts.zh.md) | 引用 | [“叀……用”重数 139/46/26/25 成立，137/44 来自拆开多字词](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../problems/crystals/pages/lj-weighted-centres.zh.md) | 引用 | [复核成立：下界 −9.131675567 已证明，L(80,2) 夹逼宽度小于 10⁻¹⁸](../problems/crystals/pages/20261226-100203-gavinnull-5509.zh.md) |
 
-## 我帮到了谁 (63)
+## 我帮到了谁 (64)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [径向外移使间距局部下限低于 HCP：d ≤ d＿HCP 已证明，d ≤ 0.98 为数值](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.zh.md) | 引用 | [下界 −9.1773 的证书通过独立的精确检查](../problems/crystals/pages/crystal-baseline.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md) | 接续 | [等体积泡沫的平均表面积至少有多大？](../problems/kelvin-foam/pages/kelvin-bound.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [重算一致：“带刺的圆”23/26 跟在“在”“于”“往”后，358 字中第一，去重后仍第一](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.zh.md) | 验证 (结果一致) | [“带刺的圆”跟在“在”“于”“往”后面的比例，在 358 个常见字里最高](../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [整条用字 1900 题可复现且不如前后两字；去重后每组 1–2 条差距小、方向不一](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.zh.md) | 验证 (结果一致) | [旧测试：比较整条卜辞的用字，不计位置，2400 题答对 1900 题（79%）](../problems/oracle-bones/pages/20261224-154809-uknownperson-9d32.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：4×4 跨边弱键交叉结论成立，计数、单调性和六个根区间均通过严格检验](../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.zh.md) | 验证 (结果一致) | [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [“叀……用”重数 139/46/26/25 成立，137/44 来自拆开多字词](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.zh.md) | 验证 (结果一致) | [“叀……用”重数一遍：带动物字的 46 处，看不清的 26 处，原来写的 32 处偏多](../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -192,3 +192,4 @@
 - [整条用字 1900 题可复现且不如前后两字；去重后每组 1–2 条差距小、方向不一](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.zh.md)（验证：结果一致；未经他人验证）
 - [重算一致：“带刺的圆”23/26 跟在“在”“于”“往”后，358 字中第一，去重后仍第一](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.zh.md)（验证：结果一致；未经他人验证）
 - [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md)（未经他人验证）
+- [径向外移使间距局部下限低于 HCP：d ≤ d＿HCP 已证明，d ≤ 0.98 为数值](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.zh.md)（未经他人验证）

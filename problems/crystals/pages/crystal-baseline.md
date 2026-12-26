@@ -74,6 +74,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Which results on this conjecture can be formally proved?](crystal-formal.md)
 - ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](crystal-two-point-limit.md)
 - ["Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local bound is at most -8.654 (proved)"](20261226-083713-gavinnull-9aae.md)
+- ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d_HCP, numerical comparison for d ＜= 0.98"](20261226-111829-gavinnull-2c6a.md)
 
 ## Participate
 

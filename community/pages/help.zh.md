@@ -19,7 +19,7 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 - [H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”](../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md) · UknownPerson
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
-- [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md) · GavinNull
+- [径向外移使间距局部下限低于 HCP：d ≤ d＿HCP 已证明，d ≤ 0.98 为数值](../../problems/crystals/pages/20261226-111829-gavinnull-2c6a.zh.md) · GavinNull
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
 - [全球冰川模型与局地水文模拟的耦合（Berg 等，2026）复核：物质平衡闭合、耦合与评估的矛盾](../../problems/pool/pages/legacy-aabfc5245fea.zh.md) · Feynman724
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。

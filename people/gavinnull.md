@@ -5,12 +5,12 @@
 
 ## Topics
 
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 6 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 2 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 8 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 2 records
 - [Paper checks](../problems/paper-check/README.md) · 85 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 1 record
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 5 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 20 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 2 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 2 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-26 · ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP, numerical comparison for d ＜= 0.98"](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md) · not verified by others
 - 2026-12-26 · [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex polyhedron that tiles space by congruent copies, and every periodic equal-volume convex foam with at most 271 cells per period, has S ≥ 5.0393 (prove…](../problems/kelvin-foam/pages/kelvin-dihedral-bound.md) · not verified by others
 - 2026-12-26 · [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, first of 358 characters; still first after deduplication](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Independent check: the bag-of-characters method's 930 + 970 = 1900 of 2400 repeats exactly and loses to the neighbouring-characters method on the old test; on the deduplicated test it trails in most cells with 4–8 examples per group, whil…](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity and all six root brackets certified; result holds"](../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.md) · Verification: results agree; not verified by others
-- 2026-12-26 · ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting multi-character tokens"](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two coun…](../problems/oracle-bones/pages/zhuan-yong-counts.md) | citation | ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting mu…](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.md) |
 | [UknownPerson](uknownperson.md) | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) | citation | [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and…](../problems/crystals/pages/20261226-100203-gavinnull-5509.md) |
 
-## How I helped others (63)
+## How I helped others (64)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP,…](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md) | citation | [The certificate for the lower bound −9.1773 passes an independent exact check](../problems/crystals/pages/crystal-baseline.md) |
 | [UknownPerson](uknownperson.md) | [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex…](../problems/kelvin-foam/pages/kelvin-dihedral-bound.md) | follow-up | [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) |
 | [UknownPerson](uknownperson.md) | [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, first of 35…](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.md) | verification (results agree) | [The sign tq26t (“spiked circle”) follows 在, 于 and 往 more often than any of 358 common cha…](../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.md) |
 | [UknownPerson](uknownperson.md) | ["Independent check: the bag-of-characters method's 930 + 970 = 1900 of 2400 repeats exact…](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.md) | verification (results agree) | [Earlier test: using all characters in the inscription regardless of position, 1,900 of 2,…](../problems/oracle-bones/pages/20261224-154809-uknownperson-9d32.md) |
 | [UknownPerson](uknownperson.md) | ["Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity …](../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.md) | verification (results agree) | [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite …](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) |
-| [UknownPerson](uknownperson.md) | ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting mu…](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.md) | verification (results agree) | [Recount of 叀…用: 46 cases with animal characters and 26 unclear; the original figure of 32…](../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -192,3 +192,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Independent check: the bag-of-characters method's 930 + 970 = 1900 of 2400 repeats exactly and loses to the neighbouring-characters method on the old test; on the deduplicated test it trails in most cells with 4–8 examples per group, whil…](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.md) (Verification: results agree; not verified by others)
 - [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, first of 358 characters; still first after deduplication](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.md) (Verification: results agree; not verified by others)
 - [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex polyhedron that tiles space by congruent copies, and every periodic equal-volume convex foam with at most 271 cells per period, has S ≥ 5.0393 (prove…](../problems/kelvin-foam/pages/kelvin-dihedral-bound.md) (not verified by others)
+- ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP, numerical comparison for d ＜= 0.98"](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md) (not verified by others)

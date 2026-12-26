@@ -92,25 +92,27 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 10"]
-  e1["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 0"]
-  e2["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 0"]
-  e3["Which results on this conjecture can be formally proved?<br/>Follow-up records: 0"]
-  e4["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 2"]
-  e5["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 3"]
-  e6["What is the best lower bound that linear programming can give?<br/>Follow-up records: 5"]
-  e7["The two-point LP method is limited to between −9.1443 and −8.8475 an…<br/>Follow-up records: 2"]
-  e8["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 19"]
-  e9["A lower bound of −9.115582910 per atom from common-neighbor geometry …<br/>Follow-up records: 1"]
-  e8 --> e0
-  e8 --> e1
-  e8 --> e2
-  e8 --> e3
-  e8 --> e4
-  e0 --> e5
-  e0 --> e6
-  e6 --> e7
-  e5 --> e9
+  e0["Explicit bound on far atoms proved for spacing ＜= 0.97 a spacing-…<br/>Follow-up records: 1"]
+  e1["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 10"]
+  e2["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 0"]
+  e3["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 0"]
+  e4["Which results on this conjecture can be formally proved?<br/>Follow-up records: 0"]
+  e5["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 3"]
+  e6["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 3"]
+  e7["What is the best lower bound that linear programming can give?<br/>Follow-up records: 5"]
+  e8["The two-point LP method is limited to between −9.1443 and −8.8475 an…<br/>Follow-up records: 2"]
+  e9["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 20"]
+  e10["A lower bound of −9.115582910 per atom from common-neighbor geometry …<br/>Follow-up records: 1"]
+  e5 --> e0
+  e9 --> e1
+  e9 --> e2
+  e9 --> e3
+  e9 --> e4
+  e9 --> e5
+  e1 --> e6
+  e1 --> e7
+  e7 --> e8
+  e6 --> e10
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -136,6 +138,7 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d_HCP, numerical comparison for d ＜= 0.98"](pages/20261226-111829-gavinnull-2c6a.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:18 |
 | [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](pages/20261226-105642-uknownperson-6cd9.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:56 |
 | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](pages/lj-weighted-centres.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:27 |
 | [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](pages/lj-three-harmonic.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:06 |

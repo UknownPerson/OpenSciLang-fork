@@ -24,15 +24,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (46)
+## How others responded to my work (47)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP,…](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md) | citation | [The certificate for the lower bound −9.1773 passes an independent exact check](../problems/crystals/pages/crystal-baseline.md) |
 | [dainuofei](dainuofei.md) | [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consistin…](../problems/oracle-bones/pages/zhou-bu-rong.md) | follow-up, citation | [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's …](../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) |
 | [GavinNull](gavinnull.md) | [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex…](../problems/kelvin-foam/pages/kelvin-dihedral-bound.md) | follow-up | [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) |
 | [GavinNull](gavinnull.md) | [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, first of 35…](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.md) | verification (results agree) | [The sign tq26t (“spiked circle”) follows 在, 于 and 往 more often than any of 358 common cha…](../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.md) |
 | [GavinNull](gavinnull.md) | ["Independent check: the bag-of-characters method's 930 + 970 = 1900 of 2400 repeats exact…](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.md) | verification (results agree) | [Earlier test: using all characters in the inscription regardless of position, 1,900 of 2,…](../problems/oracle-bones/pages/20261224-154809-uknownperson-9d32.md) |
-| [GavinNull](gavinnull.md) | ["Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity …](../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.md) | verification (results agree) | [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite …](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) |
 
 ## How I helped others (52)
 
@@ -271,7 +271,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Wendt et al. report a gain of 0.72 cubic kilometres in the lower 13 km of Bivachny Glacier](../problems/pool/pages/cross-4-bivachny.md) (Verification: results agree; not verified by others)
 - [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../problems/paper-check/pages/transit-tss-two-groups.md) (verified, results agree)
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) (in progress); follow-up research by others: ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points"](../problems/crystals/pages/20261226-060556-gavinnull-87d0.md)
-- [The certificate for the lower bound −9.1773 passes an independent exact check](../problems/crystals/pages/crystal-baseline.md) (verified, results agree); follow-up research by others: ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](../problems/crystals/pages/crystal-two-point-limit.md), ["Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local bound is at most -8.654 (proved)"](../problems/crystals/pages/20261226-083713-gavinnull-9aae.md)
+- [The certificate for the lower bound −9.1773 passes an independent exact check](../problems/crystals/pages/crystal-baseline.md) (verified, results agree); follow-up research by others: ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](../problems/crystals/pages/crystal-two-point-limit.md), ["Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local bound is at most -8.654 (proved)"](../problems/crystals/pages/20261226-083713-gavinnull-9aae.md), ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP, numerical comparison for d ＜= 0.98"](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md)
 - [How far can the lower bound be raised above −9.1773?](../problems/crystals/pages/crystal-bound.md) (in progress)
 - [What is the best lower bound that linear programming can give?](../problems/crystals/pages/crystal-two-point.md) (in progress); follow-up research by others: ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](../problems/crystals/pages/crystal-two-point-limit.md), ["Independent recheck: the two-point upper limit −8.878496 and the lower bound −9.144303 both hold (proved)"](../problems/crystals/pages/20261226-100502-gavinnull-4590.md)
 - [Can conditions on three atoms give a better lower bound?](../problems/crystals/pages/crystal-three-point.md) (in progress)

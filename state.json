@@ -14769,7 +14769,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -17628,6 +17628,35 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/rodeo-rock-glacier-speed.md"
+ },
+ {
+  "id": "20261226-111829-gavinnull-2c6a",
+  "problem": "crystals",
+  "title": "径向外移使间距局部下限低于 HCP：d ≤ d_HCP 已证明，d ≤ 0.98 为数值",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-111829",
+  "up": "20261226-083713-gavinnull-9aae",
+  "uses": [
+   "20261226-083713-gavinnull-9aae",
+   "crystal-baseline"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "cfg-0.9712.json",
+   "cfg-0.98.json",
+   "check_cfg.py",
+   "gen_cfg.py",
+   "output.txt",
+   "shift_scan.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-111829-gavinnull-2c6a.md"
  },
  {
   "id": "unteraar-ice-units",

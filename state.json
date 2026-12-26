@@ -15779,7 +15779,7 @@
    "scan.txt",
    "verify_dual.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/crystal-two-point-limit.md"
  },
  {
@@ -17093,7 +17093,7 @@
    "check.py",
    "output.txt"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/20261226-100203-gavinnull-5509.md"
  },
  {
@@ -17712,7 +17712,7 @@
    "output.txt",
    "ten.cpp"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261226-112017-gavinnull-d223.md"
  },
  {
@@ -17897,5 +17897,35 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/lj-four.md"
+ },
+ {
+  "id": "lj-nine-directions",
+  "problem": "crystals",
+  "title": "近角 57.995°–62.030°、远角至少 95.970° 的九点锐界（已证明）",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "GPT-6.3 Astra (Codex, gpt-6.3-astra)",
+  "decided": "ai",
+  "at": "20261226-115059",
+  "up": "lj-neighbor-shell",
+  "uses": [
+   "lj-neighbor-shell",
+   "20261226-112017-gavinnull-d223",
+   "lj-weighted-centres"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 4,
+  "files": [
+   "cartesian.py",
+   "claim.json",
+   "cuts.py",
+   "directions.py",
+   "polar.cpp",
+   "shell_witness.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/lj-nine-directions.md"
  }
 ]

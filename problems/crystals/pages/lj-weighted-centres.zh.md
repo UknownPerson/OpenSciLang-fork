@@ -313,6 +313,10 @@ python tools/hub.py replay lj-weighted-centres --strict --auto-mutate
 
 直接和间接引用的结果中，有 2 条未经他人验证。
 
+## 被引用
+
+- [近角 57.995°–62.030°、远角至少 95.970° 的九点锐界（已证明）](lj-nine-directions.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

@@ -5,19 +5,19 @@
 
 ## 参与的课题
 
+- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 15 条
 - [论文复核](../problems/paper-check/README.zh.md) · 160 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 7 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 10 条
-- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 14 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 8 条
 
 ## 最近工作
 
+- 2026-12-26 · [同样给出 11 条卜辞，多给题干 5 条比平分给五个选项多答对 53 题](../problems/oracle-bones/pages/paired-usage-depth.zh.md) · 未经他人验证
 - 2026-12-26 · [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](../problems/pool/pages/20261226-052903-uknownperson-2d92.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [看到他人的答案，会不会让 AI 跟着犯错？](../problems/ai-collaboration/pages/ai-prior-exposure.zh.md) · 待研究
 - 2026-12-26 · [用什么材料测试，才不会受已公开答案的影响？](../problems/ai-collaboration/pages/ai-materials.zh.md) · 待研究
 - 2026-12-26 · [多个 AI 为什么会犯同一个错？](../problems/ai-collaboration/pages/ai-causes.zh.md) · 待研究
-- 2026-12-26 · [没有标准答案时，怎样看出多数可能错了？](../problems/ai-collaboration/pages/ai-dissent.zh.md) · 待研究
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -293,3 +293,4 @@
 - [用什么材料测试，才不会受已公开答案的影响？](../problems/ai-collaboration/pages/ai-materials.zh.md)（待研究）
 - [看到他人的答案，会不会让 AI 跟着犯错？](../problems/ai-collaboration/pages/ai-prior-exposure.zh.md)（待研究）
 - [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](../problems/pool/pages/20261226-052903-uknownperson-2d92.zh.md)（验证：结果一致；未经他人验证）
+- [同样给出 11 条卜辞，多给题干 5 条比平分给五个选项多答对 53 题](../problems/oracle-bones/pages/paired-usage-depth.zh.md)（未经他人验证）

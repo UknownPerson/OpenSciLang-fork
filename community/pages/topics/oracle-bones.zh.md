@@ -62,8 +62,8 @@
 
 ## 最近更新
 
+- [同样给出 11 条卜辞，多给题干 5 条比平分给五个选项多答对 53 题](../../../problems/oracle-bones/pages/paired-usage-depth.zh.md) · 未经他人验证
 - [仅凭用法，能为未释读的字提供多少可靠的线索？](../../../problems/oracle-bones/pages/usage-clues.zh.md) · 研究中
 - [用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%](../../../problems/oracle-bones/pages/usage-by-frequency.zh.md) · 未经他人验证
 - [组合方法的 2148 题结果重复一致；去除重复卜辞后正确率由 88.2% 降至 83.3%](../../../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.zh.md) · 验证：结果一致；未经他人验证
 - [结合两种方法分析 7b9lf，仍不能确定它与哪个字的用法最接近](../../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.zh.md) · 未经他人验证
-- [“叀……用”重数一遍：带动物字的 46 处，看不清的 26 处，原来写的 32 处偏多](../../../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.zh.md) · 验证：部分一致；未经他人验证

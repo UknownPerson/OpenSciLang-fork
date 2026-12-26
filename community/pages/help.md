@@ -17,7 +17,7 @@ python3 tools/hub.py assist --minutes 30
 
 ## Independent check · 10 min
 
-- [First comparison in four water models: clusters without ice are lower up to 123 molecules, clusters with ice from 175](../../problems/ice/pages/ice-baseline.md) · UknownPerson
+- [With 11 inscriptions per question, adding five to the query beat spreading them across options by 53 of 1,200 matches](../../problems/oracle-bones/pages/paired-usage-depth.md) · UknownPerson
   - Repeat one check from primary sources. Record the result before comparing with the study.
 - [glacier mass-balance closure, coupling, and evaluation contradictions in Berg et al. (2026)](../../problems/pool/pages/legacy-aabfc5245fea.md) · Feynman724
   - Repeat one check from primary sources. Record the result before comparing with the study.

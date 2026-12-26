@@ -62,8 +62,8 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 
 ## Recent records
 
+- [With 11 inscriptions per question, adding five to the query beat spreading them across options by 53 of 1,200 matches](../../../problems/oracle-bones/pages/paired-usage-depth.md) · not verified by others
 - [How much reliable evidence can usage alone give about undeciphered characters?](../../../problems/oracle-bones/pages/usage-clues.md) · in progress
 - [Usage alone is weak evidence for rare characters: with one example per group, the same character is recognized 38% of the time](../../../problems/oracle-bones/pages/usage-by-frequency.md) · not verified by others
 - [The combined method's result of 2,148 was reproduced; without duplicate inscriptions, accuracy falls from 88.2% to 83.3%](../../../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.md) · Verification: results agree; not verified by others
 - [Combining the two methods does not show which character 7b9lf most resembles in usage](../../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.md) · not verified by others
-- [Recount of 叀…用: 46 cases with animal characters and 26 unclear; the original figure of 32 was too high](../../../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.md) · Verification: results partly agree; not verified by others

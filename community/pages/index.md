@@ -47,9 +47,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-26 · [With 11 inscriptions per question, adding five to the query beat spreading them across options by 53 of 1,200 matches](../../problems/oracle-bones/pages/paired-usage-depth.md) · not verified by others
 - 2026-12-26 · [Korolev et al. (2019) test the window maximum with the beta threshold for one share: the false-rejection rate is not alpha](../../problems/pool/pages/20261226-052903-uknownperson-2d92.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Do AIs repeat a mistake after seeing someone else's answer?](../../problems/ai-collaboration/pages/ai-prior-exposure.md) · open
 - 2026-12-26 · [Which test material is not affected by answers that are already public?](../../problems/ai-collaboration/pages/ai-materials.md) · open
 - 2026-12-26 · [Why do several AIs make the same mistake?](../../problems/ai-collaboration/pages/ai-causes.md) · open
 - 2026-12-26 · [Without an answer key, what shows that the majority may be wrong?](../../problems/ai-collaboration/pages/ai-dissent.md) · open
-- 2026-12-26 · [Can a dedicated critic find what the other AIs all missed?](../../problems/ai-collaboration/pages/ai-critic.md) · open

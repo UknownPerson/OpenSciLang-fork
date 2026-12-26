@@ -15490,5 +15490,30 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-052903-uknownperson-2d92.md"
+ },
+ {
+  "id": "paired-usage-depth",
+  "problem": "oracle-bones",
+  "title": "同样给出 11 条卜辞，多给题干 5 条比平分给五个选项多答对 53 题",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-054313",
+  "up": "usage-by-frequency",
+  "uses": [
+   "usage-by-frequency"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 4,
+  "files": [
+   "paired.py",
+   "set1.json",
+   "set2.json"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/paired-usage-depth.md"
  }
 ]

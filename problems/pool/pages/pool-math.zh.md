@@ -40,7 +40,7 @@
 | [Ion acoustic waves near a comet nucleus: Rosetta observations at comet 67P/Churyumov–Gerasimenko](https://doi.org/10.5194/angeo-39-53-2021) | [Rosetta 彗星离子声波（Gunell 等，2021）复核：双群体电子温度、外向极点阶数、旋度计算与 Landau 阻尼长度](legacy-75f95ba3e765.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Long-Term Residual Stress Monitoring via Surface Acoustic Waves Using Piezoelectric Patch Transducers](https://doi.org/10.3390/app152011132) | [钢材载荷与应力对应 100 mm²](legacy-b139045a4671.zh.md) | 复核 | 未经他人验证 | UknownPerson |
 | [Lorentz Transformation in Maxwell Equations for Slowly Moving Media](https://doi.org/10.3390/sym14081641) | [先将场变换到介质共动系，应用本构关系再变回实验室系](legacy-eb0363e24647.zh.md) | 提案 | 未经他人验证 | UknownPerson |
-| [Low-Complexity Numerical Approach for the Diffusion Equation with Variable Diffusion Coefficient](https://doi.org/10.3390/math14020285) | [在空间截断误差为零的径向扩散精确解上，两种刊出格式的时间收敛阶均为一阶，中点 Crank–Nicolson 对照达到二阶](legacy-7daae22bd7c0.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
+| [Low-Complexity Numerical Approach for the Diffusion Equation with Variable Diffusion Coefficient](https://doi.org/10.3390/math14020285) | [在空间截断误差为零的径向扩散精确解上，两种刊出格式的时间收敛阶均为一阶，中点 Crank–Nicolson 对照达到二阶](legacy-7daae22bd7c0.zh.md) | 反例 | 已验证，结果一致 | Monkeypox966 |
 | [Maximizing the symmetry of Maxwell’s equations](https://doi.org/10.3389/fphy.2024.1388397) | [若两式描述同一介质波速，仅在折射率为 √2 时相容](legacy-6bc6b683131e.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Modulation of Surface Elastic Waves and Surface Acoustic Waves by Acoustic–Elastic Metamaterials](https://doi.org/10.3390/cryst14110997) | [归一化测点信号不足以检验能流守恒](legacy-b7313845244b.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [New Stable, Explicit, Shifted-Hopscotch Algorithms for the Heat Equation](https://doi.org/10.3390/mca26030061) | [精确的双节点反例表明，五阶段 S3 的局部凸更新仍可改变绝热无源链的热容加权能量](legacy-088c445a756d.zh.md) | 反例 | 未经他人验证 | UknownPerson |
@@ -67,6 +67,7 @@
 | [气水混合腔声容的分母应为体积模量的一次幂](cross-1-hybrid-compliance.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
 | [球面波阻抗在一倍波长处与两幅图注的近似值相符](cross-1-spherical-impedance.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
 | [沿用同一有符号波速，非零振幅和频率的行波不满足式（10）](cross-1-wave-residual.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
+| [独立复算：替代格式与修正轴心式后的标准格式时间一阶，中点 CN 二阶](20261226-080234-gavinnull-dde7.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:02 |
 
 ## 参与
 

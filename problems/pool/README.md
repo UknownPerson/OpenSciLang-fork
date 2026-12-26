@@ -50,7 +50,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 38 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 63 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 31 |
-| [Mathematical physics](pages/pool-math.md) | 41 | 42 | 39 |
+| [Mathematical physics](pages/pool-math.md) | 41 | 42 | 38 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 22 |
 | [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 130 |
 
@@ -58,6 +58,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Independent recomputation: the alternative scheme and the standard scheme with corrected axis equation are first order in time, midpoint Crank–Nicolson second order"](pages/20261226-080234-gavinnull-dde7.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:02 |
 | ["Holds: at 70° zenith angle the ozone air mass is 1.92% below the Rayleigh air mass; at the 3.5 limit the gap is about 3.05%"](pages/20261226-080039-gavinnull-3d55.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:00 |
 | ["CAMELE metric audit holds: abstract RMSE is the MAE, Eq. (27) lacks the bias term, Fig. 8 errors confirmed"](pages/20261226-073840-gavinnull-e8bc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:38 |
 | ["Recheck holds: if the merged row only drops five rows, one dropped difference exceeds 0.32866 (RMSE over N)"](pages/20261226-073716-gavinnull-ea8d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:37 |
@@ -77,7 +78,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Wendt et al. report a gain of 0.72 cubic kilometres in the lower 13 km of Bivachny Glacier](pages/cross-4-bivachny.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:59 |
 | [Multiplying the mean scale factor by the mean static reference rate gives about 450 counts per minute](pages/cross-2-rover-rate.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:59 |
 | [Ladakh glacier counts differ across Table 2 and the 2019 GeoPackage](pages/cross-2-ladakh-totals.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:59 |
-| [The May NDVI columns in Table 2 are incompatible with the pooled correlations in Table 4](pages/cross-2-ndvi-dates.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:59 |
 
 ## Participate
 

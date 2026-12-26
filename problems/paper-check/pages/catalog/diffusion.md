@@ -15,7 +15,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
-| 2026 | [Low-Complexity Numerical Approach for the Diffusion Equation with Variable Diffusion Coefficient](https://doi.org/10.3390/math14020285)  | `diffusion-9357f7dc33a5` | [1](../../../pool/pages/legacy-7daae22bd7c0.md) |
 | 2026 | [The Boundary Layer Dispersion and Footprint Model: a fast numerical solver of the Eulerian steady-state advection-diffusion equation](https://doi.org/10.5194/gmd-19-6259-2026)  | `diffusion-f15cb9009b49` | [1](../../../pool/pages/legacy-10a86f24f99b.md) |
 | 2023 | [A Generalized Diffusion Equation: Solutions and Anomalous Diffusion](https://doi.org/10.3390/fluids8020034)  | `diffusion-613d92747a35` | [1](../../../pool/pages/legacy-1d46be014109.md) |
 | 2023 | [A solution for the neutron diffusion equation in the spherical and hemispherical reactors using the residual power series](https://doi.org/10.3389/fphy.2023.1229142)  | `diffusion-9c1c38bf4841` | [1](../../../pool/pages/legacy-f3f16658bb67.md) |
@@ -47,6 +46,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2026 | [GNADET: A geospatial neural advection–diffusion equation framework with graph transformer for surface temperature forecasting](https://doi.org/10.1088/2632-2153/ae2f8b)  | `diffusion-18b4f8a79892` | — |
 | 2026 | [INVERSE PROBLEM FOR FRACTIONAL ORDER SUBDIFFUSION EQUATION](https://doi.org/10.70413/yoitj-v03-i03-s86621)  | `diffusion-213fa5ad0d3a` | — |
 | 2026 | [Kalman Filter Method with Iterative Sparse Regularization and Its Application to the Retrieval of the Initial Field for the Convection–Diffusion Equation](https://doi.org/10.3390/math14091483)  | `diffusion-4b0a8c7581bf` | — |
+| 2026 | [Low-Complexity Numerical Approach for the Diffusion Equation with Variable Diffusion Coefficient](https://doi.org/10.3390/math14020285)  | `diffusion-9357f7dc33a5` | [1](../../../pool/pages/legacy-7daae22bd7c0.md) |
 | 2026 | [NONLOCAL PROBLEMS FOR SUB-DIFFUSION EQUATION IN A RECTANGULAR DOMAIN](https://doi.org/10.56292/sjfsu/vol32_iss5/a631)  | `diffusion-b6048848f087` | — |
 | 2026 | [Observations on Recurrent Loss in the Neural Network Model of a Partial Differential Equation: The Advection–Diffusion Equation](https://doi.org/10.3390/math14142577)  | `diffusion-f85feebf878c` | — |
 | 2026 | [Symmetries and Self-Similar Solutions for a Generalized 2D Reaction–Diffusion Equation with Time-Dependent Coefficients](https://doi.org/10.3390/sym18071070)  | `diffusion-78e4ef098b36` | — |

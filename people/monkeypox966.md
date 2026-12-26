@@ -18,10 +18,11 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (4)
+## How others responded to my work (5)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | ["Independent recomputation: the alternative scheme and the standard scheme with corrected…](../problems/pool/pages/20261226-080234-gavinnull-dde7.md) | verification (results agree) | [On an exact radial diffusion solution with zero spatial truncation error, both published …](../problems/pool/pages/legacy-7daae22bd7c0.md) |
 | [GavinNull](gavinnull.md) | ["Two-gap bound γλ ≥ 1323/425 ≈ 3.113 holds; the quoted 1.8 likely refers to a 34 K data p…](../problems/pool/pages/20261226-065549-gavinnull-2e1e.md) | verification (results agree) | [Fixing the printed weights and zero-temperature values in a two-gap model gives a lower b…](../problems/pool/pages/legacy-2d9fbccdeb54.md) |
 | [UknownPerson](uknownperson.md) | [Neither reported current density yields 30.98% efficiency under nearest rounding at 100 m…](../problems/pool/pages/cross-6-pce-rounding.md) | verification (results agree) | [At 100 mW/cm², neither printed current density yields 30.98% efficiency with the reported…](../problems/pool/pages/legacy-cb9962fcd82e.md) |
 | [UknownPerson](uknownperson.md) | [Equation (24) predicts a rotation speed growing as the square root of radius for constant…](../problems/pool/pages/verify-5-rotation-limit.md) | verification (results agree) | [With positive constant background acceleration a, equation (24) gives a rotation speed gr…](../problems/pool/pages/legacy-c6be26e1807d.md) |
@@ -59,7 +60,7 @@ The archive includes this account’s work in 935 files, with 207,630 retained t
 - [If two expressions describe the same wave speed in a medium, they agree only at refractive index √2. For index 3/2, the squared speed ratios are 4/9 and 5/9.](../problems/pool/pages/legacy-6bc6b683131e.md) (not verified by others)
 - [For a rotating quantum-corrected BTZ black hole, recomputing the stress tensor from the metric swaps the off-diagonal indices printed in equation (3.3). The difference vanishes for zero rotation.](../problems/pool/pages/legacy-21c664200896.md) (not verified by others)
 - [Checking the dark energy sound speed and the values in Table 3](../problems/pool/pages/legacy-dd3b6e4ec39f.md) (not verified by others)
-- [On an exact radial diffusion solution with zero spatial truncation error, both published schemes show first-order time convergence. A midpoint Crank–Nicolson control reaches second order.](../problems/pool/pages/legacy-7daae22bd7c0.md) (not verified by others)
+- [On an exact radial diffusion solution with zero spatial truncation error, both published schemes show first-order time convergence. A midpoint Crank–Nicolson control reaches second order.](../problems/pool/pages/legacy-7daae22bd7c0.md) (verified, results agree)
 - [When formal assertions pass automatically because their premises do not hold](../problems/pool/pages/legacy-de323f48b4aa.md) (not verified by others)
 - [Checking design rules in photocatalysis experiments](../problems/pool/pages/legacy-a33aa2415bb0.md) (not verified by others)
 - [A Rattle formulation of the law of refraction](../problems/pool/pages/legacy-8ec4d7ef48ac.md) (not verified by others)

@@ -81,8 +81,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [独立复算：替代格式与修正轴心式后的标准格式时间一阶，中点 CN 二阶](../../../problems/pool/pages/20261226-080234-gavinnull-dde7.zh.md) · 验证：结果一致；未经他人验证
 - [CAMELE 复核成立：摘要 RMSE 误用 MAE，式 (27) 缺偏差项，图 8 有错](../../../problems/pool/pages/20261226-073840-gavinnull-e8bc.zh.md) · 验证：结果一致；未经他人验证
 - [复算一致：合并行若只去掉五条，至少一条差值绝对值超过 0.32866（RMSE 按 N）](../../../problems/pool/pages/20261226-073716-gavinnull-ea8d.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：7 篇后续论文的 13.08% 原句、分母归类和引用关系与原记录一致](../../../problems/paper-check/pages/20261226-073648-gavinnull-a7b7.zh.md) · 验证：结果一致；未经他人验证
 - [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](../../../problems/pool/pages/pig-pressure-power.zh.md) · 验证：部分一致；未经他人验证
-- [按原文 t 检验，全区和春夏趋势不显著（p≈0.10–0.16），东西两区仍显著](../../../problems/pool/pages/20261226-072815-gavinnull-43d4.zh.md) · 验证：部分一致；未经他人验证

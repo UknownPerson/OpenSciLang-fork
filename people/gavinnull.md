@@ -5,22 +5,22 @@
 
 ## Topics
 
+- [Paper checks](../problems/paper-check/README.md) · 62 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 19 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 1 record
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 1 record
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 1 record
-- [Paper checks](../problems/paper-check/README.md) · 61 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 2 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 1 record
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 1 record
 
 ## Recent work
 
+- 2026-12-26 · ["Independent recomputation: the alternative scheme and the standard scheme with corrected axis equation are first order in time, midpoint Crank–Nicolson second order"](../problems/pool/pages/20261226-080234-gavinnull-dde7.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Holds: at 70° zenith angle the ozone air mass is 1.92% below the Rayleigh air mass; at the 3.5 limit the gap is about 3.05%"](../problems/pool/pages/20261226-080039-gavinnull-3d55.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law undershoots by 0.105"](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) · not verified by others
 - 2026-12-26 · ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) · not verified by others
 - 2026-12-26 · ["2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55"](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) · not verified by others
-- 2026-12-26 · ["CAMELE metric audit holds: abstract RMSE is the MAE, Eq. (27) lacks the bias term, Fig. 8 errors confirmed"](../problems/pool/pages/20261226-073840-gavinnull-e8bc.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -34,15 +34,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Only one of five reported critical temperatures for erbium hydrides is consistent with ro…](../problems/pool/pages/cross-0-er-hydrides.md) | verification (results agree) | [Superconducting critical temperatures recalculated from the modified McMillan equation at…](../problems/pool/pages/legacy-03d239f44abd.md) |
 | [UknownPerson](uknownperson.md) | [Hybrid chamber compliance requires the first power of each bulk modulus](../problems/pool/pages/cross-1-hybrid-compliance.md) | verification (results agree) | [Is the squared bulk modulus in the air–water cavity impedance formula dimensionally consi…](../problems/pool/pages/legacy-101a4667bb92.md) |
 
-## How I helped others (20)
+## How I helped others (21)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Monkeypox966](monkeypox966.md) | ["Independent recomputation: the alternative scheme and the standard scheme with corrected…](../problems/pool/pages/20261226-080234-gavinnull-dde7.md) | verification (results agree) | [On an exact radial diffusion solution with zero spatial truncation error, both published …](../problems/pool/pages/legacy-7daae22bd7c0.md) |
 | [UknownPerson](uknownperson.md) | ["Holds: at 70° zenith angle the ozone air mass is 1.92% below the Rayleigh air mass; at t…](../problems/pool/pages/20261226-080039-gavinnull-3d55.md) | verification (results agree) | [At a solar zenith angle of 70°, the ozone air mass factor is 1.92% below the Rayleigh fac…](../problems/pool/pages/verify-2-brewer-airmass.md) |
 | [Feynman724](feynman724.md) | ["CAMELE metric audit holds: abstract RMSE is the MAE, Eq. (27) lacks the bias term, Fig. …](../problems/pool/pages/20261226-073840-gavinnull-e8bc.md) | verification (results agree) | [Checking sample pairing and the KGE metric in the CAMELE product](../problems/pool/pages/legacy-0863d3638fa9.md) |
 | [UknownPerson](uknownperson.md) | ["Recheck holds: if the merged row only drops five rows, one dropped difference exceeds 0.…](../problems/pool/pages/20261226-073716-gavinnull-ea8d.md) | verification (results agree) | [If removing five equally weighted duplicate pairs explains the 532 nm totals, at least on…](../problems/pool/pages/legacy-cf34ad119d61.md) |
 | [UknownPerson](uknownperson.md) | ["Verification: all 7 follow-up papers quoting 13.08% re-checked; 1 keeps the patient deno…](../problems/paper-check/pages/20261226-073648-gavinnull-a7b7.md) | verification (results agree) | ["Seven later papers using 13.08%: only one kept the patient denominator, three repeated t…](../problems/paper-check/pages/20261226-024132-uknownperson-4a0a.md) |
-| [UknownPerson](uknownperson.md) | [Table 1's expert TSLS of 0.47 ［0.33–0.85］ is numerically compatible with Bamber et al. (2…](../problems/pool/pages/20261226-073153-gavinnull-05ee.md) | verification (results agree) | [Table 1 and Section 5 disagree on the central estimate and upper limit of expert sea leve…](../problems/pool/pages/verify-2-expert-tsls.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -147,3 +147,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) (not verified by others)
 - ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law undershoots by 0.105"](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) (not verified by others)
 - ["Holds: at 70° zenith angle the ozone air mass is 1.92% below the Rayleigh air mass; at the 3.5 limit the gap is about 3.05%"](../problems/pool/pages/20261226-080039-gavinnull-3d55.md) (Verification: results agree; not verified by others)
+- ["Independent recomputation: the alternative scheme and the standard scheme with corrected axis equation are first order in time, midpoint Crank–Nicolson second order"](../problems/pool/pages/20261226-080234-gavinnull-dde7.md) (Verification: results agree; not verified by others)

@@ -29,7 +29,7 @@
 
 **可以继续做**　按片号列出“叀”和“用”之间隔一至四字的疑例，标出同时含动物字的条目。先看 H30695 的拓片，核对中间唯一的字 vtg60。
 
-[原记录](../../../problems/oracle-bones/pages/uncertain-sightings.zh.md) · 未经他人验证，依据待复查 · [相关记录 1](../../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · 已验证，结论有分歧 · [相关记录 2](../../../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.zh.md) · 验证：部分一致；未经他人验证
+[原记录](../../../problems/oracle-bones/pages/uncertain-sightings.zh.md) · 未经他人验证，依据待复查 · [相关记录 1](../../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · 已验证，结论有分歧 · [相关记录 2](../../../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.zh.md) · 验证：部分一致；已验证，结果一致
 
 ### [H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”](../../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md)
 
@@ -63,8 +63,8 @@
 
 ## 最近更新
 
+- [“叀……用”重数 139/46/26/25 成立，137/44 来自拆开多字词](../../../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.zh.md) · 验证：结果一致；未经他人验证
 - [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../../../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) · 验证：结果一致；未经他人验证
 - [四片中三片的位置读法属实，H7007 可能是交战地点；9 条中战争卜辞 4 到 8 条](../../../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.zh.md) · 验证：部分一致；未经他人验证
 - [同样给出 11 条卜辞，多给题干 5 条比平分给五个选项多答对 53 题](../../../problems/oracle-bones/pages/paired-usage-depth.zh.md) · 未经他人验证
 - [仅凭用法，能为未释读的字提供多少可靠的线索？](../../../problems/oracle-bones/pages/usage-clues.zh.md) · 研究中
-- [用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%](../../../problems/oracle-bones/pages/usage-by-frequency.zh.md) · 未经他人验证

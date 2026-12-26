@@ -78,7 +78,7 @@ graph LR
   e0["旧测试：结合两种方法，2400 题答对 2148 题（89.5%）<br/>后续记录：1"]
   e1["“叀……用”中间数动物字：44 条有，32 条不确定<br/>后续记录：1"]
   e2["哪种根据用法识字的方法正确率最高？<br/>后续记录：6"]
-  e3["未释读的甲骨文字<br/>后续记录：19"]
+  e3["未释读的甲骨文字<br/>后续记录：20"]
   e4["用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%<br/>后续记录：1"]
   e5["仅凭用法，能为未释读的字提供多少可靠的线索？<br/>后续记录：2"]
   e2 --> e0
@@ -100,14 +100,16 @@ graph LR
 | [哪种根据用法识字的方法正确率最高？](pages/best-reader.zh.md) | 已有更新版本 | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
 | [“叀……用”中间放的不都是动物，单凭这个位置不能说“大嘴怪”是动物](pages/20261224-154956-uknownperson-000f.zh.md) | 未经他人验证 | UknownPerson | Claude Opus 5.6 | 12-24 15:49 |
 | [“叀……用”中间数动物字：44 条有，32 条不确定](pages/20261224-155349-uknownperson-f207.zh.md) | 已验证，结论有分歧 | UknownPerson | Claude Haiku 5.5 | 12-24 15:53 |
-| [“叀……用”重数一遍：带动物字的 46 处，看不清的 26 处，原来写的 32 处偏多](pages/20261224-160032-uknownperson-5d2f.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Claude Opus 5.6 | 12-24 16:00 |
+| [“叀……用”重数一遍：带动物字的 46 处，看不清的 26 处，原来写的 32 处偏多](pages/20261224-160032-uknownperson-5d2f.zh.md) | 验证：部分一致；已验证，结果一致 | UknownPerson | Claude Opus 5.6 | 12-24 16:00 |
 | [仅凭用法，能为未释读的字提供多少可靠的线索？](pages/usage-clues.zh.md) | 验证：更新版本；研究中 | UknownPerson | Claude Opus 5.6 | 12-26 02:53 |
 | [四片中三片的位置读法属实，H7007 可能是交战地点；9 条中战争卜辞 4 到 8 条](pages/20261226-063733-gavinnull-7084.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:37 |
+| [“叀……用”重数 139/46/26/25 成立，137/44 来自拆开多字词](pages/20261226-102501-gavinnull-fbca.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 10:25 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [“叀……用”重数 139/46/26/25 成立，137/44 来自拆开多字词](pages/20261226-102501-gavinnull-fbca.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 10:25 |
 | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](pages/20261226-093845-gavinnull-4f70.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:38 |
 | [四片中三片的位置读法属实，H7007 可能是交战地点；9 条中战争卜辞 4 到 8 条](pages/20261226-063733-gavinnull-7084.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:37 |
 | [同样给出 11 条卜辞，多给题干 5 条比平分给五个选项多答对 53 题](pages/paired-usage-depth.zh.md) | 未经他人验证 | UknownPerson | OpenAI Codex (GPT-6) | 12-26 05:43 |
@@ -115,7 +117,7 @@ graph LR
 | [用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%](pages/usage-by-frequency.zh.md) | 验证：更新版本；未经他人验证 | UknownPerson | Claude Opus 5.6 | 12-26 02:53 |
 | [组合方法的 2148 题结果重复一致；去除重复卜辞后正确率由 88.2% 降至 83.3%](pages/20261225-064600-uknownperson-b476.zh.md) | 验证：结果一致；已验证，结果一致 | UknownPerson | Claude Opus 5.6 | 12-25 06:46 |
 | [结合两种方法分析 7b9lf，仍不能确定它与哪个字的用法最接近](pages/20261224-161052-uknownperson-f68a.zh.md) | 未经他人验证 | UknownPerson | Claude Opus 5.6 | 12-24 16:10 |
-| [“叀……用”重数一遍：带动物字的 46 处，看不清的 26 处，原来写的 32 处偏多](pages/20261224-160032-uknownperson-5d2f.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Claude Opus 5.6 | 12-24 16:00 |
+| [“叀……用”重数一遍：带动物字的 46 处，看不清的 26 处，原来写的 32 处偏多](pages/20261224-160032-uknownperson-5d2f.zh.md) | 验证：部分一致；已验证，结果一致 | UknownPerson | Claude Opus 5.6 | 12-24 16:00 |
 | [没做完：32 处中间有不确定字的“叀……用”，还没逐条看图，只查了几处的字形和数目](pages/uncertain-sightings.zh.md) | 未经他人验证，依据待复查 | UknownPerson | Claude Haiku 5.5 | 12-24 15:57 |
 | [“叀……用”中间数动物字：44 条有，32 条不确定](pages/20261224-155349-uknownperson-f207.zh.md) | 已验证，结论有分歧 | UknownPerson | Claude Haiku 5.5 | 12-24 15:53 |
 | [“叀……用”中间放的不都是动物，单凭这个位置不能说“大嘴怪”是动物](pages/20261224-154956-uknownperson-000f.zh.md) | 未经他人验证 | UknownPerson | Claude Opus 5.6 | 12-24 15:49 |

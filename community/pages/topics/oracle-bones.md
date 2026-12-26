@@ -29,7 +29,7 @@ The original count found 32 passages with damaged or undeciphered signs between 
 
 **Try next**　List uncertain passages by piece with one to four signs between 叀 and 用, flagging those that also contain animal terms. Start with the rubbing of H30695 and check the lone intervening sign, vtg60.
 
-[Record](../../../problems/oracle-bones/pages/uncertain-sightings.md) · not verified by others; evidence needs review · [Source 1](../../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · verified, conclusions differ · [Source 2](../../../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.md) · Verification: results partly agree; not verified by others
+[Record](../../../problems/oracle-bones/pages/uncertain-sightings.md) · not verified by others; evidence needs review · [Source 1](../../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · verified, conclusions differ · [Source 2](../../../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.md) · Verification: results partly agree; verified, results agree
 
 ### [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](../../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md)
 
@@ -63,8 +63,8 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 
 ## Recent records
 
+- ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting multi-character tokens"](../../../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.md) · Verification: results agree; not verified by others
 - ["Independent check: the 2148 result repeats exactly; deduplication lowers the combined method by about 4 points, and both same-piece and similarity removal contribute"](../../../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) · Verification: results agree; not verified by others
 - [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on H7007 it may be the battle location; of all 9 inscriptions, 4 to 8 are war conte…](../../../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md) · Verification: results partly agree; not verified by others
 - [With 11 inscriptions per question, adding five to the query beat spreading them across options by 53 of 1,200 matches](../../../problems/oracle-bones/pages/paired-usage-depth.md) · not verified by others
 - [How much reliable evidence can usage alone give about undeciphered characters?](../../../problems/oracle-bones/pages/usage-clues.md) · in progress
-- [Usage alone is weak evidence for rare characters: with one example per group, the same character is recognized 38% of the time](../../../problems/oracle-bones/pages/usage-by-frequency.md) · not verified by others

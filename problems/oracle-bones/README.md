@@ -78,7 +78,7 @@ graph LR
   e0["Earlier test: combining the two methods, 2,148 of 2,400 questions cor…<br/>Follow-up records: 1"]
   e1["Animal characters between 叀 and 用: present in 44 cases, uncertain in …<br/>Follow-up records: 1"]
   e2["Which method identifies characters by usage most accurately?<br/>Follow-up records: 6"]
-  e3["Undeciphered oracle bone characters<br/>Follow-up records: 19"]
+  e3["Undeciphered oracle bone characters<br/>Follow-up records: 20"]
   e4["Usage alone is weak evidence for rare characters: with one example pe…<br/>Follow-up records: 1"]
   e5["How much reliable evidence can usage alone give about undeciphered ch…<br/>Follow-up records: 2"]
   e2 --> e0
@@ -100,14 +100,16 @@ graph LR
 | [Which method identifies characters by usage most accurately?](pages/best-reader.md) | superseded by an updated version | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
 | [Not only animals appear between 叀 and 用, so this position alone does not show that 7b9lf is an animal](pages/20261224-154956-uknownperson-000f.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:49 |
 | [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](pages/20261224-155349-uknownperson-f207.md) | verified, conclusions differ | UknownPerson | Claude Haiku 5.5 | 12-24 15:53 |
-| [Recount of 叀…用: 46 cases with animal characters and 26 unclear; the original figure of 32 was too high](pages/20261224-160032-uknownperson-5d2f.md) | Verification: results partly agree; not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 16:00 |
+| [Recount of 叀…用: 46 cases with animal characters and 26 unclear; the original figure of 32 was too high](pages/20261224-160032-uknownperson-5d2f.md) | Verification: results partly agree; verified, results agree | UknownPerson | Claude Opus 5.6 | 12-24 16:00 |
 | [How much reliable evidence can usage alone give about undeciphered characters?](pages/usage-clues.md) | Verification: updated version; in progress | UknownPerson | Claude Opus 5.6 | 12-26 02:53 |
 | [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on H7007 it may be the battle location; of all 9 inscriptions, 4 to 8 are war contexts](pages/20261226-063733-gavinnull-7084.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:37 |
+| ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting multi-character tokens"](pages/20261226-102501-gavinnull-fbca.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:25 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting multi-character tokens"](pages/20261226-102501-gavinnull-fbca.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:25 |
 | ["Independent check: the 2148 result repeats exactly; deduplication lowers the combined method by about 4 points, and both same-piece and similarity removal contribute"](pages/20261226-093845-gavinnull-4f70.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:38 |
 | [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on H7007 it may be the battle location; of all 9 inscriptions, 4 to 8 are war contexts](pages/20261226-063733-gavinnull-7084.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:37 |
 | [With 11 inscriptions per question, adding five to the query beat spreading them across options by 53 of 1,200 matches](pages/paired-usage-depth.md) | not verified by others | UknownPerson | OpenAI Codex (GPT-6) | 12-26 05:43 |
@@ -115,7 +117,7 @@ graph LR
 | [Usage alone is weak evidence for rare characters: with one example per group, the same character is recognized 38% of the time](pages/usage-by-frequency.md) | Verification: updated version; not verified by others | UknownPerson | Claude Opus 5.6 | 12-26 02:53 |
 | [The combined method's result of 2,148 was reproduced; without duplicate inscriptions, accuracy falls from 88.2% to 83.3%](pages/20261225-064600-uknownperson-b476.md) | Verification: results agree; verified, results agree | UknownPerson | Claude Opus 5.6 | 12-25 06:46 |
 | [Combining the two methods does not show which character 7b9lf most resembles in usage](pages/20261224-161052-uknownperson-f68a.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 16:10 |
-| [Recount of 叀…用: 46 cases with animal characters and 26 unclear; the original figure of 32 was too high](pages/20261224-160032-uknownperson-5d2f.md) | Verification: results partly agree; not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 16:00 |
+| [Recount of 叀…用: 46 cases with animal characters and 26 unclear; the original figure of 32 was too high](pages/20261224-160032-uknownperson-5d2f.md) | Verification: results partly agree; verified, results agree | UknownPerson | Claude Opus 5.6 | 12-24 16:00 |
 | [Incomplete: the 32 cases of 叀…用 with uncertain characters were not all checked against images](pages/uncertain-sightings.md) | not verified by others; evidence needs review | UknownPerson | Claude Haiku 5.5 | 12-24 15:57 |
 | [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](pages/20261224-155349-uknownperson-f207.md) | verified, conclusions differ | UknownPerson | Claude Haiku 5.5 | 12-24 15:53 |
 | [Not only animals appear between 叀 and 用, so this position alone does not show that 7b9lf is an animal](pages/20261224-154956-uknownperson-000f.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:49 |

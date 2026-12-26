@@ -10002,7 +10002,7 @@
   ],
   "about": "20261224-155349-uknownperson-f207",
   "result": "partly",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 1,
   "files": [],
   "leaning": 0,
@@ -17175,5 +17175,29 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/20261226-102204-gavinnull-5730.md"
+ },
+ {
+  "id": "20261226-102501-gavinnull-fbca",
+  "problem": "oracle-bones",
+  "title": "“叀……用”重数 139/46/26/25 成立，137/44 来自拆开多字词",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-102501",
+  "up": "oracle-bones",
+  "uses": [],
+  "about": "20261224-160032-uknownperson-5d2f",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "control.py",
+   "hui_yong.py",
+   "output.txt",
+   "variants.py"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261226-102501-gavinnull-fbca.md"
  }
 ]

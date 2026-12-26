@@ -49,7 +49,7 @@ The original count found 32 passages with damaged or undeciphered signs between 
 
 **Next step**　List uncertain passages by piece with one to four signs between 叀 and 用, flagging those that also contain animal terms. Start with the rubbing of H30695 and check the lone intervening sign, vtg60.
 
-[Record](../../problems/oracle-bones/pages/uncertain-sightings.md) · not verified by others; evidence needs review · [Source 1](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · verified, conclusions differ · [Source 2](../../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.md) · Verification: results partly agree; not verified by others
+[Record](../../problems/oracle-bones/pages/uncertain-sightings.md) · not verified by others; evidence needs review · [Source 1](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · verified, conclusions differ · [Source 2](../../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.md) · Verification: results partly agree; verified, results agree
 
 ### How should 帚不戎 on H7007 be divided? Does 不 belong to a name or negate the act of fighting?
 

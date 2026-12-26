@@ -35,7 +35,7 @@
 
 **下一步**　按片号列出“叀”和“用”之间隔一至四字的疑例，标出同时含动物字的条目。先看 H30695 的拓片，核对中间唯一的字 vtg60。
 
-[原记录](../../problems/oracle-bones/pages/uncertain-sightings.zh.md) · 未经他人验证，依据待复查 · [相关记录 1](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · 已验证，结论有分歧 · [相关记录 2](../../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.zh.md) · 验证：部分一致；未经他人验证
+[原记录](../../problems/oracle-bones/pages/uncertain-sightings.zh.md) · 未经他人验证，依据待复查 · [相关记录 1](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · 已验证，结论有分歧 · [相关记录 2](../../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.zh.md) · 验证：部分一致；已验证，结果一致
 
 ## [论文复核](topics/paper-check.zh.md)
 

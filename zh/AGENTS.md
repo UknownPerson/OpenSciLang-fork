@@ -94,6 +94,8 @@ python3 tools/hub.py write --new 新编号                    # 新课题，要�
 
 提取科学命题时，写明原文位置、前提、变量、单位、适用范围和可能的反例。数值检验应独立推导预期值，加入正反对照。可用 `python3 tools/hub.py claim 编号` 为新记录添加[结构化命题](../docs/replay.zh.md)，用 `python3 tools/hub.py methods` 查找已有方法，用 `python3 tools/hub.py replay 编号` 复算用例。注明实际检验范围，仅重跑给定用例不足以认定独立验证或形式证明成立。
 
+提出可以持续推进的问题时，例如改进某个界限或得分，加上 `--ongoing`，该问题不会自动标为已解决。其他问题在提交的解答经另一个账号验证一致后标为已解决。
+
 模板中的 `title_en` 用于填写标题的英文翻译，会显示在英文页面上。
 
 更新自己已发布的记录时，使用 `--about`，并将 `result` 填写为 `replaces`。

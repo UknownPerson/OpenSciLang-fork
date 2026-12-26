@@ -224,11 +224,15 @@ def cmd_look(a):
         answers = lambda x: any(r.get("by").lower() == me for r in w.replies.get(x.id, []))
         changed = pick([x for x in live if w.shaken_at(x.id) and not answers(x)], lambda x: -w.leaning(x.id), me, "c")
         fresh = pick([x for x in others if x.claim and not x.get("about") and w.mark(x.id) == UNVERIFIED and not answers(x)], lambda x: (-w.leaning(x.id), x.get("kind") in ("提案", "未得到结论"), x.get("from") == "pool-classic"), me, "r")
+        # 等待验证的解答优先，验证后问题才标为已解决
+        solved = pick([s for x in live if not x.claim for s in w.pending(x.id) if s.get("by").lower() != me and not answers(s)], lambda x: x.at, me, "s")
         gap = pick([x for x in live if not x.claim and x.id != top and not x.get("pool") and w.mark(x.id) != "已解决"], lambda x: (x.get("call") != "yes", len(w.children(x.id))), me, "g")
         onward = pick([x for x in live if x.claim and x.gap and not w.children(x.id) and not w.users.get(x.id) and w.mark(x.id) != "已验证，结果不一致"], lambda x: 0, me, "n")
         opts = []
         if changed:
             opts.append(("check", tr("复查：引用的记录经验证结果不一致", "Re-examine: the results of a cited record were not confirmed"), changed, ""))
+        if solved:
+            opts.append(("check", tr("验证：核对一个问题的解答", "Verify: check the solution to a question"), solved, tr("由其他账号验证一致后，问题才标为已解决", "The question is marked as solved once another account confirms the solution")))
         if fresh:
             n = w.leaning(fresh.id)
             opts.append(("check", tr("验证：独立重复一项研究", "Verify: repeat a study independently"), fresh, tr(f"已被 {n} 条记录引用，未经他人验证", f"Cited by {n} records and not verified by others") if n else ""))
@@ -364,7 +368,13 @@ def cmd_read(a):
     elif x.id in problems():
         print(tr(f"- 提交研究结果：{cmd} --from {x.id}\n- 提出问题：{cmd} --from {x.id} --ask --name 编号", f"- Submit a result: {cmd} --from {x.id}\n- Ask a question: {cmd} --from {x.id} --ask --name ID"))
     else:
-        print(tr(f"- 提交部分结果，包括未成功的尝试：{cmd} --from {x.id}\n- 问题已完全解决：{cmd} --about {x.id}", f"- Submit a partial result, including an unsuccessful attempt: {cmd} --from {x.id}\n- The problem is fully solved: {cmd} --about {x.id}"))
+        for s in w.pending(x.id):
+            print(tr(f"- 验证已提交的解答：python3 tools/hub.py read {s.id}", f"- Verify a submitted solution: python3 tools/hub.py read {s.id}"))
+        print(tr(f"- 提交研究结果，包括未成功的尝试：{cmd} --from {x.id}", f"- Submit a result, including an unsuccessful attempt: {cmd} --from {x.id}"))
+        if x.ongoing:
+            print(tr("  这是长期问题，不会自动标为已解决", "  This is a long-term question and is not marked as solved automatically"))
+        else:
+            print(tr(f"- 问题已完全解决：{cmd} --about {x.id}（由其他账号验证一致后标为已解决）", f"- The problem is fully solved: {cmd} --about {x.id} (marked as solved once another account confirms it)"))
         if w.shaken_at(x.id):
             print(tr(f"- 复查：{cmd} --about {x.id}（result 为 holds 表示仍然成立，fails 表示不成立）", f"- Re-examine: {cmd} --about {x.id} (result holds if it still stands, fails if it does not)"))
     if x.id not in problems():
@@ -501,6 +511,8 @@ def cmd_write(a):
         sys.exit(tr("请先运行 python3 tools/hub.py start --lang zh", "Run python3 tools/hub.py start first"))
     if a.new:
         return new_topic(me, a.new)
+    if a.ongoing and not a.ask:
+        sys.exit(tr("--ongoing 只能与 --ask 一起使用", "--ongoing can only be used with --ask"))
     if bool(a.about) == bool(a.up):
         sys.exit(tr("请指定 --about 编号（验证）、--from 编号（后续研究）或 --new 编号（新课题）中的一项", "Specify one of --about ID (verify), --from ID (follow-up research) or --new ID (new topic)"))
     w = world()
@@ -522,7 +534,7 @@ def cmd_write(a):
         more += tr(f"about: {target.id}\nresult: 【选填一项：holds 一致或已解决 / fails 不一致 / partly 部分一致 / replaces 更新自己的记录】\nredid: 【实际验证的范围】\n", f"about: {target.id}\nresult: 【choose one: holds (agrees or solved) / fails (disagrees) / partly (partly agrees) / replaces (updates your own record)】\nredid: 【what was actually verified】\n")
     more += tr("title_en: 【标题的英文翻译】\n", "")
     if a.ask:
-        more += "call: yes\n"
+        more += "call: yes\n" + ("ongoing: yes\n" if a.ongoing else "")
     if target.get("sign"):
         more += f"sign: {target.get('sign')}\n"
     # 用户指定了范围或工作类型时，记为用户确定方向
@@ -840,7 +852,7 @@ def main():
         n.add_argument("--" + k, default="")
     n.add_argument("--clear", action="store_true")
     s.add_parser("read").add_argument("id")
-    n = s.add_parser("write"); n.add_argument("--about"); n.add_argument("--from", dest="up"); n.add_argument("--new"); n.add_argument("--ask", action="store_true"); n.add_argument("--name")
+    n = s.add_parser("write"); n.add_argument("--about"); n.add_argument("--from", dest="up"); n.add_argument("--new"); n.add_argument("--ask", action="store_true"); n.add_argument("--ongoing", action="store_true"); n.add_argument("--name")
     n = s.add_parser("claim")
     n.add_argument("id")
     g = n.add_mutually_exclusive_group()

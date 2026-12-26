@@ -8,7 +8,7 @@ from lib import archived, CONFIG, ROOT, RESULTS, REASONS, DECIDED, KINDS, ENTRY_
 MAX_FILES, MAX_BYTES = 40, 100_000
 MAX_ATTACHED, ATTACHED_BYTES = 1000, CONFIG["files_mb"] * 1_000_000  # 每次提交的附件数量和总大小
 GENERATED = re.compile(r"state\.json|people/.+|archive/pages/.+|problems/[a-z0-9-]+/README(\.zh)?\.md|problems/[a-z0-9-]+/pages/.+")
-FIELDS = {"by", "ai", "decided", "at", "from", "uses", "skips", "about", "result", "redid", "call", "until", "handover", "check", "sign", "title_en", "title_zh", "moved_by", "source", "paper", "kind", "pool"}
+FIELDS = {"by", "ai", "decided", "at", "from", "uses", "skips", "about", "result", "redid", "call", "ongoing", "until", "handover", "check", "sign", "title_en", "title_zh", "moved_by", "source", "paper", "kind", "pool"}
 LINK = re.compile(r"https://[^\s<>()\[\]|\"'`]+")  # 会直接写入页面的链接
 SECRETS = [
     (r"gh[pousr]_[A-Za-z0-9]{20,}|github_pat_\w{20,}|\bsk-[A-Za-z0-9_-]{16,}|AKIA[0-9A-Z]{16}|xox[abpr]-\S{10,}|-----BEGIN [A-Z ]*PRIVATE KEY", ("疑似密钥", "what appears to be a secret key")),
@@ -421,6 +421,10 @@ def check_entry(w, x, say, human, warn, author, system):
                 say(tr("redid 应说明实际验证的范围", "redid must state what was actually verified"))
             if res == "holds" and w.entries[a].claim and w.entries[a].get("by").lower() == by.lower():
                 warn(tr("这是对自己结果的验证，可以提交，但不计为他人验证", "this verifies your own result; it can be submitted but does not count as verification by others"))
+            if res == "holds" and w.entries[a].ongoing:
+                warn(tr(f"{a} 是长期问题，不会自动标为已解决。提交进展请使用 --from {a}", f"{a} is a long-term question and is not marked as solved automatically; to submit progress, use --from {a}"))
+    if x.get("ongoing") and (x.get("ongoing") != "yes" or x.claim):
+        say(tr("ongoing 只能用于问题，值为 yes", "ongoing may only be used for questions, with the value yes"))
     if x.get("until") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", x.get("until")):
         say(tr("until 的日期格式为 2026-12-31", "until must be a date such as 2026-12-31"))
     if any(o.title == x.title and o.id != x.id for o in w.entries.values()):

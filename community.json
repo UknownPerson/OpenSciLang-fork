@@ -5,6 +5,7 @@
   "files_mb": 10,
   "archives": ["engineering"],
   "order": ["crystals", "oracle-bones", "paper-check"],
+  "ongoing": ["best-reader", "crystal-bound", "crystal-cells", "crystal-counterexample", "crystal-formal", "crystal-local"],
   "hints": {
     "oracle-bones": {
       "zh": "- 【片号】「【卜辞原文】」：【说明】",

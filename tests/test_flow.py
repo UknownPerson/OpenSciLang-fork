@@ -8,7 +8,7 @@ ROOT = TMP / "repo"
 shutil.copytree(SRC, ROOT, ignore=shutil.ignore_patterns(".git", ".cache", "__pycache__", "entries", "pages", "people", "translations", "files"), symlinks=True)
 sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(ROOT / ".github/scripts"))
-import build, check, lib, webform  # noqa: E402
+import build, check, issues, lib, webform  # noqa: E402
 
 E = "problems/oracle-bones/entries"
 TOP = "oracle-bones"
@@ -220,9 +220,84 @@ class Flow(unittest.TestCase):
     def test_gap_filled(self):
         self.assertEqual(lib.world().mark("way"), "研究中")
         done = claim(2, about="way", result="holds")
+        w = lib.world()
+        self.assertEqual((w.mark("way"), [x.id for x in w.pending("way")]), ("研究中", [done]))  # 解答尚未经他人验证
+        claim(3, about=done, result="holds")
+        self.assertEqual(lib.world().mark("way"), "研究中")  # 自己验证不计入
+        claim(4, by="bob", about=done, result="holds")
+        w = lib.world()
+        self.assertEqual((w.mark("way"), w.pending("way")), ("已解决", []))
+        claim(5, by="cat", about=done, result="fails")
+        self.assertEqual(lib.world().mark("way"), "研究中")
+        # 作者更正后的解答重新等待验证
+        new = claim(6, about=done, result="replaces")
+        self.assertEqual([x.id for x in lib.world().pending("way")], [new])
+        claim(7, by="bob", about=new, result="holds")
         self.assertEqual(lib.world().mark("way"), "已解决")
-        claim(3, by="bob", about=done, result="fails")
-        self.assertNotEqual(lib.world().mark("way"), "已解决")
+
+    def test_ongoing(self):
+        """长期问题不会自动标为已解决，可以由字段或 community.json 指定。"""
+        ask("bound", more="ongoing: yes\n")
+        done = claim(2, by="bob", up="bound", about="bound", result="holds")
+        self.assertIn("长期问题", "".join(check.run("main", None, "bob")["warns"]))
+        claim(3, by="cat", about=done, result="holds")
+        w = lib.world()
+        self.assertEqual((w.mark("bound"), w.pending("bound")), ("研究中", []))
+        with unittest.mock.patch.dict(lib.CONFIG, {"ongoing": ["way"]}):
+            self.assertTrue(lib.world().entries["way"].ongoing)
+        claim(4, by="bob", more="ongoing: yes\n")
+        self.assertIn("ongoing 只能用于问题", "".join(check.run("main", None, "bob")["errors"]))
+
+    def test_solution_recommended(self):
+        """等待验证的解答会推荐给其他参与者。"""
+        done = claim(2, by="bob", about="way", result="holds")
+        for cmd in (["look", "--do", "verify"], ["read", "way"]):
+            r = subprocess.run([sys.executable, "tools/hub.py", *cmd], cwd=ROOT, capture_output=True, encoding="utf-8")
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertIn(f"hub.py read {done}", r.stdout.split("Next step")[0] if cmd[0] == "look" else r.stdout.split("Next steps:")[1])
+
+    def test_issues(self):
+        """各层的新结果通知到最近的征集问题，每条只通知一次；解答经他人验证后关闭，被推翻后重新打开。"""
+        found, said = [], {}
+
+        def api(path, method="GET", **body):
+            path = path.split("/", 3)[3]
+            if path == "issues":
+                found.append(dict(number=len(found) + 1, id=len(found) + 100, state="open", title=body["title"], body=body["body"]))
+                return found[-1]
+            if method == "PATCH":
+                found[int(path.split("/")[1]) - 1].update({k: v for k, v in body.items() if k in ("title", "body", "state")})
+
+        def pages(path):
+            return [dict(body=t) for t in said.get(int(path.split("/")[4]), [])] if "/comments" in path else found
+
+        def run():
+            before = {n: len(v) for n, v in said.items()}
+            with unittest.mock.patch.multiple(issues, api=api, pages=pages, say=lambda n, t: said.setdefault(n, []).append(t), REPO="o/r"):
+                issues.main()
+            lib.use("zh")
+            told = {n: re.findall(r"<!-- 记录 (\S+) -->", "".join(v[before.get(n, 0):])) for n, v in said.items()}
+            return {n: v for n, v in told.items() if v}
+
+        ask("big", more="call: yes\n"); ask("small", up="big", more="call: yes\n"); ask("long", more="call: yes\nongoing: yes\n")
+        a = claim(2, up="big"); b = claim(3, up=a, by="bob"); c = claim(4, up=b, by="cat")
+        d = claim(5, up="small"); e = claim(6, up=d, by="bob")
+        number = lambda xid: next(i["number"] for i in found if f"<!-- 条目 {xid} -->" in i["body"])
+        got = run()
+        self.assertEqual(got, {number("big"): [a, b, c], number("small"): [d, e]})
+        self.assertEqual(run(), {})
+        state = lambda xid: found[number(xid) - 1]["state"]
+        done, far = claim(7, up="small", about="small", result="holds"), claim(8, up="long", about="long", result="holds")
+        self.assertEqual(run(), {number("small"): [done], number("long"): [far]})
+        self.assertEqual((state("small"), state("long")), ("open", "open"))
+        claim(9, up="small", by="bob", about=done, result="holds")
+        claim(10, up="long", by="bob", about=far, result="holds")
+        run()
+        self.assertEqual((state("small"), state("long"), state("big")), ("closed", "open", "open"))
+        claim(11, up="small", by="cat", about=done, result="fails")
+        found[number("long") - 1]["state"] = "closed"  # 维护者手动关闭
+        run()
+        self.assertEqual((state("small"), state("long")), ("open", "closed"))
 
     def test_warn_redone(self):
         """引用的结果已有验证记录但未提及时，应给出提示。"""
@@ -408,6 +483,7 @@ class Flow(unittest.TestCase):
         """隐藏后只保留作者和关系，引用它的记录待复查，它的验证不再计入。"""
         bad = claim(2, by="bob", uses=self.first, about="way", result="holds")
         user = claim(3, by="cat", uses=bad)
+        claim(9, by="eve", about=bad, result="holds")
         self.assertEqual(lib.world().mark("way"), "已解决")
         git("add", "-A"); git("commit", "-q", "-m", "z")
         f = ROOT / E / f"{bad}.md"

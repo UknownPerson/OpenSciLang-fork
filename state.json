@@ -16187,6 +16187,32 @@
   "path": "problems/quantum-spin-liquid/entries/j1j2-edge-crossing.md"
  },
  {
+  "id": "qsl-ed-2x2-4x4-open",
+  "problem": "quantum-spin-liquid",
+  "title": "2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-074631",
+  "up": "quantum-spin-liquid",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "bonds_4x4.csv",
+   "check_2x2.py",
+   "corr_4x4.csv",
+   "ed_4x4.py",
+   "out_2x2.txt",
+   "out_4x4.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/qsl-ed-2x2-4x4-open.md"
+ },
+ {
   "id": "20261226-075016-gavinnull-2d28",
   "problem": "wide-binaries",
   "title": "投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2",

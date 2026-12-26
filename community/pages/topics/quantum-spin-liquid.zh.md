@@ -9,4 +9,5 @@
 
 ## 最近更新
 
+- [2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值](../../../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.zh.md) · 未经他人验证
 - [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md) · 未经他人验证

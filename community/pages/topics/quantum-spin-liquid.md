@@ -9,4 +9,5 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- ["2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55"](../../../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) · not verified by others
 - [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](../../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) · not verified by others

@@ -51,7 +51,7 @@
 
 ```mermaid
 graph LR
-  e0["冷到绝对零度，方格上的磁矩还能像液体一样无序吗？<br/>后续记录：1"]
+  e0["冷到绝对零度，方格上的磁矩还能像液体一样无序吗？<br/>后续记录：2"]
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -60,11 +60,13 @@ graph LR
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](pages/j1j2-edge-crossing.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-26 07:44 |
+| [2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值](pages/qsl-ed-2x2-4x4-open.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 07:46 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值](pages/qsl-ed-2x2-4x4-open.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 07:46 |
 | [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](pages/j1j2-edge-crossing.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-26 07:44 |
 
 ## 参与

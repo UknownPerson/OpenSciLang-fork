@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [数学物理](pool-math.zh.md)
 
-**未经他人验证** · Monkeypox966 · 12-19 17:50 UTC
+**已验证，结果一致** · Monkeypox966 · 12-19 17:50 UTC
 
 原作者 Monkeypox966，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/wave-5000d702a817/lsdyna-damping-and-dispersion-audit.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-ffbd2121f048/original.json)，36 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）](20261226-095708-gavinnull-6def.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:57 |
 
 ## 参与
 

@@ -15,7 +15,6 @@
 
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
-| 2026 | [Analytical Benchmark Verification of Central Difference Time Integration and Explicit FEM Models for the One-Dimensional Wave Equation](https://doi.org/10.3390/math14173124)  | `wave-5000d702a817` | [1](../../../pool/pages/legacy-ffbd2121f048.zh.md) |
 | 2022 | [Existence and Uniqueness Theorem for Uncertain Wave Equation](https://doi.org/10.3390/sym14020191)  | `wave-80d07db4aaf1` | [1](../../../pool/pages/legacy-20c01e9c2f1d.zh.md) |
 | 2020 | [On the Fractional Wave Equation](https://doi.org/10.3390/math8060874)  | `wave-6fda25e2f20d` | [1](../../../pool/pages/legacy-cbfcd8035d93.zh.md) |
 
@@ -27,6 +26,7 @@
 | 2026 | [A New Method of Solving the Time-Fractional Mixed Nonlinear Diffusion and Diffusion-Wave Equation](https://doi.org/10.3390/fractalfract10090614)  | `wave-29401e62d49d` | — |
 | 2026 | [A new shifted Laplacian preconditioner for solving the Helmholtz wave equation](https://doi.org/10.3389/feart.2026.1831702)  | `wave-57f3ebc1442d` | — |
 | 2026 | [An L1–Extended Cubic B-Spline Collocation Method for the Time-Fractional Regularized Long-Wave Equation: Accuracy and Stability](https://doi.org/10.3390/math14244660)  | `wave-f87596e1e050` | — |
+| 2026 | [Analytical Benchmark Verification of Central Difference Time Integration and Explicit FEM Models for the One-Dimensional Wave Equation](https://doi.org/10.3390/math14173124)  | `wave-5000d702a817` | [1](../../../pool/pages/legacy-ffbd2121f048.zh.md) |
 | 2026 | [Benchmark Problems for the One-Dimensional Wave Equation Under Mixed Boundary Conditions: Initial-Value and Two-Time Specifications](https://doi.org/10.3390/app16083755)  | `wave-c14a3a3f4641` | — |
 | 2026 | [Bifurcation, chaotic behavior, sensitivity analysis, and optical soliton solutions to the time-fractional symmetric regularised-long-wave equation](https://doi.org/10.3389/fphy.2026.1941838)  | `wave-61a323a536e0` | — |
 | 2026 | [Conservation Laws, Symmetry Reduction and Solutions for the 2D Nonlinear Wave Equation](https://doi.org/10.3390/sym18101598)  | `wave-bd3a1c820385` | — |

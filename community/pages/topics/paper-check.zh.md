@@ -84,8 +84,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）](../../../problems/pool/pages/20261226-095708-gavinnull-6def.zh.md) · 验证：结果一致；未经他人验证
 - [Agua Negra 冰川累计下降 8.99 米可复现，末期年率与表 6 不符](../../../problems/pool/pages/agua-negra-dod.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：表 1 五个载荷均值为 1308.61 N，不是表中的 1228.79 N](../../../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.zh.md) · 验证：结果一致；未经他人验证
 - [r2021 存档的多数结论可复现，Unteraar“109 行全部约 9.5 倍”不成立](../../../problems/pool/pages/20261226-092808-gavinnull-67d5.zh.md) · 验证：部分一致；未经他人验证
 - [图 8 的西北地中海通量距平约 96 W m⁻²，正文写 125；多数表文矛盾成立](../../../problems/pool/pages/20261226-092155-gavinnull-f04d.zh.md) · 验证：部分一致；未经他人验证
-- [BHE6 数值复算一致，但 BHE5、7 也有偏差，不能据此区分额定功率与实测均值](../../../problems/pool/pages/20261226-091848-gavinnull-18ab.zh.md) · 验证：部分一致；未经他人验证

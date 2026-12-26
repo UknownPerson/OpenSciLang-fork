@@ -5,8 +5,8 @@
 
 ## Topics
 
+- [Paper checks](../problems/paper-check/README.md) · 80 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 2 records
-- [Paper checks](../problems/paper-check/README.md) · 79 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 1 record
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 2 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 3 records
@@ -18,11 +18,11 @@
 
 ## Recent work
 
+- 2026-12-26 · ["Holds: at N = 20 and k = π/10, lowering the Courant number from 0.5 to 0.25 increases the accumulated phase lag at fixed time by 24.93% (record states 24.94%, a last-digit rounding difference)"](../problems/pool/pages/20261226-095708-gavinnull-6def.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Independent check: the 2148 result repeats exactly; deduplication lowers the combined method by about 4 points, and both same-piece and similarity removal contribute"](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed loads (1308.61 N); width average is also inconsistent"](../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Geibel et al. (2022) point mass balance audit: most r2021 findings reproduce; the claim that all 109 Unteraar rows are inflated ～9.5x does not"](../problems/pool/pages/20261226-092808-gavinnull-67d5.md) · Verification: results partly agree; not verified by others
 - 2026-12-26 · [Fig. 8 shows a ～96 W m-2 NWM flux anomaly versus 125 in the text; most table-text inconsistencies hold](../problems/pool/pages/20261226-092155-gavinnull-f04d.md) · Verification: results partly agree; not verified by others
-- 2026-12-26 · ["BHE6 numbers reproduce, but BHE5 and BHE7 show similar gaps, so the row cannot separate rated from mean power"](../problems/pool/pages/20261226-091848-gavinnull-18ab.md) · Verification: results partly agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -36,15 +36,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Only one of five reported critical temperatures for erbium hydrides is consistent with ro…](../problems/pool/pages/cross-0-er-hydrides.md) | verification (results agree) | [Superconducting critical temperatures recalculated from the modified McMillan equation at…](../problems/pool/pages/legacy-03d239f44abd.md) |
 | [UknownPerson](uknownperson.md) | [Hybrid chamber compliance requires the first power of each bulk modulus](../problems/pool/pages/cross-1-hybrid-compliance.md) | verification (results agree) | [Is the squared bulk modulus in the air–water cavity impedance formula dimensionally consi…](../problems/pool/pages/legacy-101a4667bb92.md) |
 
-## How I helped others (44)
+## How I helped others (45)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Monkeypox966](monkeypox966.md) | ["Holds: at N = 20 and k = π/10, lowering the Courant number from 0.5 to 0.25 increases th…](../problems/pool/pages/20261226-095708-gavinnull-6def.md) | verification (results agree) | [At k = π/10 on 20 cells, reducing the Courant number from 0.5 to 0.25 increases phase lag…](../problems/pool/pages/legacy-ffbd2121f048.md) |
 | [UknownPerson](uknownperson.md) | ["Independent check: the 2148 result repeats exactly; deduplication lowers the combined me…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) | verification (results agree) | [The combined method's result of 2,148 was reproduced; without duplicate inscriptions, acc…](../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.md) |
 | [UknownPerson](uknownperson.md) | ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed lo…](../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.md) | verification (results agree) | ["The average failure load of five specimens should be 1308.61 N, while the table gives 12…](../problems/paper-check/pages/five-specimen-average.md) |
 | [Feynman724](feynman724.md) | ["Geibel et al. (2022) point mass balance audit: most r2021 findings reproduce; the claim …](../problems/pool/pages/20261226-092808-gavinnull-67d5.md) | verification (results partly agree) | [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied…](../problems/pool/pages/legacy-71e3eaaafc0d.md) |
 | [Feynman724](feynman724.md) | [Fig. 8 shows a ～96 W m-2 NWM flux anomaly versus 125 in the text; most table-text inconsi…](../problems/pool/pages/20261226-092155-gavinnull-f04d.md) | verification (results partly agree) | [Checking a table of air–sea fluxes against climatological means](../problems/pool/pages/legacy-6fca9b24ab07.md) |
-| [UknownPerson](uknownperson.md) | ["BHE6 numbers reproduce, but BHE5 and BHE7 show similar gaps, so the row cannot separate …](../problems/pool/pages/20261226-091848-gavinnull-18ab.md) | verification (results partly agree) | [Separating fluid power, the logarithmic fit slope and effective conductivity lets one doc…](../problems/pool/pages/legacy-a79afc9cf9e2.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -173,3 +173,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Geibel et al. (2022) point mass balance audit: most r2021 findings reproduce; the claim that all 109 Unteraar rows are inflated ～9.5x does not"](../problems/pool/pages/20261226-092808-gavinnull-67d5.md) (Verification: results partly agree; not verified by others)
 - ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed loads (1308.61 N); width average is also inconsistent"](../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.md) (Verification: results agree; not verified by others)
 - ["Independent check: the 2148 result repeats exactly; deduplication lowers the combined method by about 4 points, and both same-piece and similarity removal contribute"](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) (Verification: results agree; not verified by others)
+- ["Holds: at N = 20 and k = π/10, lowering the Courant number from 0.5 to 0.25 increases the accumulated phase lag at fixed time by 24.93% (record states 24.94%, a last-digit rounding difference)"](../problems/pool/pages/20261226-095708-gavinnull-6def.md) (Verification: results agree; not verified by others)

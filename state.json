@@ -5083,7 +5083,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -16984,5 +16984,27 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/agua-negra-dod.md"
+ },
+ {
+  "id": "20261226-095708-gavinnull-6def",
+  "problem": "pool",
+  "title": "复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-095708",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-ffbd2121f048",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "phase_lag_check.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-095708-gavinnull-6def.md"
  }
 ]

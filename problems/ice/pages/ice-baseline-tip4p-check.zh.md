@@ -98,6 +98,10 @@
 - [tip4p-n175-ice-from-tip4p-ice.xyz](../files/ice-baseline-tip4p-check/tip4p-n175-ice-from-tip4p-ice.xyz)，22 KB
 - [tip4p-n200-from-tip4p-2005.xyz](../files/ice-baseline-tip4p-check/tip4p-n200-from-tip4p-2005.xyz)，26 KB
 
+## 被引用
+
+- [已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](20261226-082525-gavinnull-4894.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

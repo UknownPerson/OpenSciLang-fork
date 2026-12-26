@@ -17,7 +17,7 @@ python3 tools/hub.py assist --minutes 30
 
 ## Independent check · 10 min
 
-- ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](../../problems/deep-mantle/pages/deep-mantle-paper-table.md) · GavinNull
+- ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates fo…](../../problems/ice/pages/20261226-082525-gavinnull-4894.md) · GavinNull
   - Repeat one check from primary sources. Record the result before comparing with the study.
 - [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed to within 10⁻¹⁸ (proved)](../../problems/crystals/pages/lj-fixed-80.md) · UknownPerson
   - Repeat one check from primary sources. Record the result before comparing with the study.

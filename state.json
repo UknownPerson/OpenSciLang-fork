@@ -15093,7 +15093,7 @@
    "tip4p-n90-ice.xyz",
    "tip4p-n90.xyz"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/ice/entries/ice-baseline.md"
  },
  {
@@ -15203,7 +15203,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -16452,6 +16452,30 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-082422-gavinnull-ca79.md"
+ },
+ {
+  "id": "20261226-082525-gavinnull-4894",
+  "problem": "ice",
+  "title": "已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-082525",
+  "up": "ice-published",
+  "uses": [
+   "ice-baseline",
+   "ice-baseline-tip4p-check"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "ccd-check.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ice/entries/20261226-082525-gavinnull-4894.md"
  },
  {
   "id": "20261226-082943-gavinnull-fe0a",

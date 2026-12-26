@@ -13,7 +13,7 @@
 - [能否在不损失准确度的情况下加快 MB-pol？](../../../problems/ice/pages/ice-speed.zh.md) · 待研究
 - [没有冰的团簇中，最强的竞争者是什么结构？](../../../problems/ice/pages/ice-rivals.zh.md) · 待研究
 - [从多少个分子开始，有冰的团簇能量更低？](../../../problems/ice/pages/ice-range.zh.md) · 待研究
-- [关于水团簇的最低能量结构，目前已发表了什么？](../../../problems/ice/pages/ice-published.zh.md) · 待研究
+- [关于水团簇的最低能量结构，目前已发表了什么？](../../../problems/ice/pages/ice-published.zh.md) · 研究中
 - [分子之间作用力的哪一部分决定冰何时出现？](../../../problems/ice/pages/ice-models.zh.md) · 待研究
 - [哪种搜索方法能最快找到低能量结构？](../../../problems/ice/pages/ice-methods.zh.md) · 待研究
 - [哪种冰核的能量最低？](../../../problems/ice/pages/ice-core.zh.md) · 待研究
@@ -21,8 +21,8 @@
 
 ## 最近更新
 
+- [已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](../../../problems/ice/pages/20261226-082525-gavinnull-4894.zh.md) · 未经他人验证
 - [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](../../../problems/ice/pages/ice-baseline-tip4p-check.zh.md) · 验证：结果一致；未经他人验证
 - [振动和温度是否使小团簇更容易成为冰？](../../../problems/ice/pages/ice-vibrations.zh.md) · 待研究
 - [能否在不损失准确度的情况下加快 MB-pol？](../../../problems/ice/pages/ice-speed.zh.md) · 待研究
 - [没有冰的团簇中，最强的竞争者是什么结构？](../../../problems/ice/pages/ice-rivals.zh.md) · 待研究
-- [从多少个分子开始，有冰的团簇能量更低？](../../../problems/ice/pages/ice-range.zh.md) · 待研究

@@ -129,6 +129,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [What is the strongest competitor among clusters without ice?](ice-rivals.md)
 - [Can MB-pol be made faster without losing accuracy?](ice-speed.md)
 - [Do vibrations and temperature favor ice in small clusters?](ice-vibrations.md)
+- ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates found"](20261226-082525-gavinnull-4894.md)
 
 ## Participate
 

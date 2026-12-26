@@ -6,22 +6,22 @@
 ## Topics
 
 - [Paper checks](../problems/paper-check/README.md) · 66 records
+- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 2 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 1 record
 - [Records awaiting independent verification](../problems/pool/README.md) · 19 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 1 record
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 1 record
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 1 record
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 2 records
-- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 1 record
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 1 record
 
 ## Recent work
 
 - 2026-12-26 · ["Reproduced: mean shortwave CRF correction of −30.45 W m⁻² over 230353 ACLOUD records"](../problems/pool/pages/20261226-082943-gavinnull-fe0a.md) · Verification: results agree; not verified by others
+- 2026-12-26 · ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates found"](../problems/ice/pages/20261226-082525-gavinnull-4894.md) · not verified by others
 - 2026-12-26 · ["Holds: glycerol loss increment largest for mode](../problems/pool/pages/20261226-082422-gavinnull-ca79.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Holds: three smooth exact channel flows with ∇²u = 0 and u ＞ 0 at an interior point refute Dou's (2022) single-point singularity criterion"](../problems/pool/pages/20261226-082322-gavinnull-bd4f.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [All 48 HVG λ values in Table 1 of Koikkalainen et al. (2025) reproduce from the public data and equal 9/10 of the k=4–13 slope; the checked complexity numbers also agree](../problems/pool/pages/20261226-081539-gavinnull-545c.md) · Verification: results agree; not verified by others
-- 2026-12-26 · ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](../problems/deep-mantle/pages/deep-mantle-paper-table.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -35,15 +35,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Only one of five reported critical temperatures for erbium hydrides is consistent with ro…](../problems/pool/pages/cross-0-er-hydrides.md) | verification (results agree) | [Superconducting critical temperatures recalculated from the modified McMillan equation at…](../problems/pool/pages/legacy-03d239f44abd.md) |
 | [UknownPerson](uknownperson.md) | [Hybrid chamber compliance requires the first power of each bulk modulus](../problems/pool/pages/cross-1-hybrid-compliance.md) | verification (results agree) | [Is the squared bulk modulus in the air–water cavity impedance formula dimensionally consi…](../problems/pool/pages/legacy-101a4667bb92.md) |
 
-## How I helped others (25)
+## How I helped others (27)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | ["Reproduced: mean shortwave CRF correction of −30.45 W m⁻² over 230353 ACLOUD records"](../problems/pool/pages/20261226-082943-gavinnull-fe0a.md) | verification (results agree) | [Across 230,353 cloudy ACLOUD observations with high ice cover, the mean shortwave correct…](../problems/pool/pages/legacy-0e192bbe4026.md) |
+| [UknownPerson](uknownperson.md) | ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecu…](../problems/ice/pages/20261226-082525-gavinnull-4894.md) | follow-up | [What has been published about the lowest-energy structures of water clusters?](../problems/ice/pages/ice-published.md) |
+| [UknownPerson](uknownperson.md) | ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecu…](../problems/ice/pages/20261226-082525-gavinnull-4894.md) | citation | [First comparison in four water models: clusters without ice are lower up to 123 molecules…](../problems/ice/pages/ice-baseline.md) |
 | [UknownPerson](uknownperson.md) | ["Holds: glycerol loss increment largest for mode](../problems/pool/pages/20261226-082422-gavinnull-ca79.md) | verification (results agree) | [At 20 °C, mode 4 leads in extra insertion loss and mode 9 per unit contact length. With l…](../problems/pool/pages/legacy-6a6e2e92988d.md) |
 | [Monkeypox966](monkeypox966.md) | ["Holds: three smooth exact channel flows with ∇²u = 0 and u ＞ 0 at an interior point refu…](../problems/pool/pages/20261226-082322-gavinnull-bd4f.md) | verification (results agree) | [Three smooth channel flows have positive velocity at an interior point where its Laplacia…](../problems/pool/pages/legacy-2c5d9c28a528.md) |
-| [Feynman724](feynman724.md) | [All 48 HVG λ values in Table 1 of Koikkalainen et al. (2025) reproduce from the public da…](../problems/pool/pages/20261226-081539-gavinnull-545c.md) | verification (results agree) | [Checking horizontal visibility graph exponents and complexity of solar activity series](../problems/pool/pages/legacy-594ae19f61b6.md) |
-| [Monkeypox966](monkeypox966.md) | ["Independent recomputation: the alternative scheme and the standard scheme with corrected…](../problems/pool/pages/20261226-080234-gavinnull-dde7.md) | verification (results agree) | [On an exact radial diffusion solution with zero spatial truncation error, both published …](../problems/pool/pages/legacy-7daae22bd7c0.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -153,4 +153,5 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [All 48 HVG λ values in Table 1 of Koikkalainen et al. (2025) reproduce from the public data and equal 9/10 of the k=4–13 slope; the checked complexity numbers also agree](../problems/pool/pages/20261226-081539-gavinnull-545c.md) (Verification: results agree; not verified by others)
 - ["Holds: three smooth exact channel flows with ∇²u = 0 and u ＞ 0 at an interior point refute Dou's (2022) single-point singularity criterion"](../problems/pool/pages/20261226-082322-gavinnull-bd4f.md) (Verification: results agree; not verified by others)
 - ["Holds: glycerol loss increment largest for mode](../problems/pool/pages/20261226-082422-gavinnull-ca79.md) (Verification: results agree; not verified by others)
+- ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates found"](../problems/ice/pages/20261226-082525-gavinnull-4894.md) (not verified by others)
 - ["Reproduced: mean shortwave CRF correction of −30.45 W m⁻² over 230353 ACLOUD records"](../problems/pool/pages/20261226-082943-gavinnull-fe0a.md) (Verification: results agree; not verified by others)

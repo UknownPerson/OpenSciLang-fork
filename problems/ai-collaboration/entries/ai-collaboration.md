@@ -58,6 +58,7 @@ ongoing: yes
 | [不同的模型](../pages/ai-models.md) | 什么样的模型组合能够互补？ |
 | [专门挑错](../pages/ai-critic.md) | 让一个 AI 专门反驳其他 AI，能否发现它们都漏掉的问题？ |
 | [少数意见](../pages/ai-dissent.md) | 没有标准答案时，怎样看出多数可能错了？ |
+| [他人答案的影响](../pages/ai-prior-exposure.md) | 看到他人的答案，会不会跟着犯错？ |
 | [错误的来源](../pages/ai-causes.md) | 它们为什么会犯同一个错？ |
 | [测试材料](../pages/ai-materials.md) | 用什么材料测试，才不会受已公开答案的影响？ |
 

@@ -47,6 +47,7 @@ All of these are preprints. Their tasks differ, so the numbers cannot be compare
 | [Different models](../pages/ai-models.md) | Which combinations of models complement each other? |
 | [A dedicated critic](../pages/ai-critic.md) | Can an AI that argues against the others find what they all missed? |
 | [Minority views](../pages/ai-dissent.md) | Without an answer key, what shows that the majority may be wrong? |
+| [Seeing other answers](../pages/ai-prior-exposure.md) | Do readers repeat a mistake after seeing someone else's answer? |
 | [Causes](../pages/ai-causes.md) | Why do they make the same mistake? |
 | [Test material](../pages/ai-materials.md) | Which material is not affected by answers that are already public? |
 

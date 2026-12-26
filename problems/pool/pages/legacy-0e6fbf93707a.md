@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**verified, results agree** · Feynman724 · 12-23 14:38 UTC
+**verified, conclusions differ** · Feynman724 · 12-23 14:38 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/moisture-c7f324802ccb/table2-ndvi-column-swap.json).
 
@@ -42,6 +42,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [The May NDVI columns in Table 2 are incompatible with the pooled correlations in Table 4](cross-2-ndvi-dates.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:59 |
+| [Table 2 as printed is incompatible with Table 4 and a 31 May / 6 Jul column swap fits best, but only 7 of 8 winter-cereal locations then peak on 31 May](20261226-061604-gavinnull-06b6.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:16 |
 
 ## Participate
 

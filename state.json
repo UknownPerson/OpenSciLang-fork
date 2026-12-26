@@ -8337,7 +8337,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "已验证，结果一致",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -15584,5 +15584,27 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-060851-gavinnull-6b45.md"
+ },
+ {
+  "id": "20261226-061604-gavinnull-06b6",
+  "problem": "pool",
+  "title": "表 2 印刷列序与表 4 不相容，互换两列最吻合，但冬季谷物峰值数应为 7/8",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-061604",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-0e6fbf93707a",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_table2.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-061604-gavinnull-06b6.md"
  }
 ]

@@ -5,17 +5,17 @@
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 51 records
+- [Paper checks](../problems/paper-check/README.md) · 52 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 1 record
 - [Records awaiting independent verification](../problems/pool/README.md) · 16 records
 
 ## Recent work
 
+- 2026-12-26 · [Table 2 as printed is incompatible with Table 4 and a 31 May / 6 Jul column swap fits best, but only 7 of 8 winter-cereal locations then peak on 31 May](../problems/pool/pages/20261226-061604-gavinnull-06b6.md) · Verification: results partly agree; not verified by others
 - 2026-12-26 · ["Makar et al. (2021) vehicle-induced turbulence: the halved Gaussian exponents of Eqs. (4)/(8) are confirmed, and Fig. 4(b) used them once the square root is taken into account"](../problems/pool/pages/20261226-060851-gavinnull-6b45.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Re-check of legacy-bd2ed6ba47e8: Table 4 bias dilution confirmed from Zenodo data; claimed shared 1000x molar-mass error is a unit conversion, not an error"](../problems/pool/pages/20261226-060834-gavinnull-0d06.md) · Verification: results partly agree; not verified by others
 - 2026-12-26 · ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points"](../problems/crystals/pages/20261226-060556-gavinnull-87d0.md) · Verification: results agree; not verified by others
 - 2026-12-24 · ["A “6–37% difference” in planetary temperatures holds only in degrees Celsius; in kelvins it is 0.4–30.2%"](../problems/paper-check/pages/planet-temperature-percent.md) · verified, results agree
-- 2026-12-24 · [Is the squared bulk modulus in the air–water cavity impedance formula dimensionally consistent?](../problems/pool/pages/legacy-101a4667bb92.md) · verified, results agree
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -29,10 +29,11 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Reproducing all 28 values in Table 2 requires a different temperature denominator among t…](../problems/pool/pages/cross-7-sugar-activity.md) | verification (results agree) | [Activity coefficients and excess Gibbs energy in Table 2 recalculated with two substituti…](../problems/pool/pages/legacy-dafe3d3ec2bb.md) |
 | [UknownPerson](uknownperson.md) | [Equation (15) implies a negative final state of energy for the conventional method at bot…](../problems/pool/pages/verify-8-battery-soe.md) | verification (results agree) | [Can Eq. (15) recover the final stored energy of the conventional scheme in Table 4?](../problems/pool/pages/legacy-ba6378bed973.md) |
 
-## How I helped others (3)
+## How I helped others (4)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Feynman724](feynman724.md) | [Table 2 as printed is incompatible with Table 4 and a 31 May / 6 Jul column swap fits bes…](../problems/pool/pages/20261226-061604-gavinnull-06b6.md) | verification (results partly agree) | [Were the vegetation index columns in Table 2 swapped?](../problems/pool/pages/legacy-0e6fbf93707a.md) |
 | [Feynman724](feynman724.md) | ["Makar et al. (2021) vehicle-induced turbulence: the halved Gaussian exponents of Eqs. (4…](../problems/pool/pages/20261226-060851-gavinnull-6b45.md) | verification (results agree) | [Checking the Gaussian exponent and energy relation of a turbulence model](../problems/pool/pages/legacy-87be831c8b3a.md) |
 | [Feynman724](feynman724.md) | ["Re-check of legacy-bd2ed6ba47e8: Table 4 bias dilution confirmed from Zenodo data; claim…](../problems/pool/pages/20261226-060834-gavinnull-0d06.md) | verification (results partly agree) | [Dilution of bias in Table 4 and the calculation in Appendix A](../problems/pool/pages/legacy-bd2ed6ba47e8.md) |
 | [UknownPerson](uknownperson.md) | ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -…](../problems/crystals/pages/20261226-060556-gavinnull-87d0.md) | verification (results agree) | [The certificate for the lower bound −9.1773 passes an independent exact check](../problems/crystals/pages/crystal-baseline.md) |
@@ -121,3 +122,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points"](../problems/crystals/pages/20261226-060556-gavinnull-87d0.md) (Verification: results agree; not verified by others)
 - ["Re-check of legacy-bd2ed6ba47e8: Table 4 bias dilution confirmed from Zenodo data; claimed shared 1000x molar-mass error is a unit conversion, not an error"](../problems/pool/pages/20261226-060834-gavinnull-0d06.md) (Verification: results partly agree; not verified by others)
 - ["Makar et al. (2021) vehicle-induced turbulence: the halved Gaussian exponents of Eqs. (4)/(8) are confirmed, and Fig. 4(b) used them once the square root is taken into account"](../problems/pool/pages/20261226-060851-gavinnull-6b45.md) (Verification: results agree; not verified by others)
+- [Table 2 as printed is incompatible with Table 4 and a 31 May / 6 Jul column swap fits best, but only 7 of 8 winter-cereal locations then peak on 31 May](../problems/pool/pages/20261226-061604-gavinnull-06b6.md) (Verification: results partly agree; not verified by others)

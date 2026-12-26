@@ -18,15 +18,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (6)
+## 别人如何回应我的工作 (7)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [表 2 印刷列序与表 4 不相容，互换两列最吻合，但冬季谷物峰值数应为 7/8](../problems/pool/pages/20261226-061604-gavinnull-06b6.zh.md) | 验证 (部分一致) | [表 2 的植被指数列是否互换](../problems/pool/pages/legacy-0e6fbf93707a.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [式 (4)/(8) 指数确为式 (3) 值的一半，计入平方根后图 4(b) 也用了减半指数](../problems/pool/pages/20261226-060851-gavinnull-6b45.zh.md) | 验证 (结果一致) | [湍流模型高斯指数和能量关系的核对](../problems/pool/pages/legacy-87be831c8b3a.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [表 4 偏差稀释与附录 A 多数问题成立，所谓 1000 倍摩尔质量错误只是单位换算](../problems/pool/pages/20261226-060834-gavinnull-0d06.zh.md) | 验证 (部分一致) | [表 4 中偏差的稀释效应与附录 A 的计算](../problems/pool/pages/legacy-bd2ed6ba47e8.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [拉达克冰川表内三种计数不同，归档清单另有 2251 条](../problems/pool/pages/cross-2-ladakh-totals.zh.md) | 验证 (结果一致) | [拉达克冰川清单中的数量和面积核算](../problems/pool/pages/legacy-37321c295189.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [表 2 两列五月植被指数与表 4 的全深度相关系数不相容](../problems/pool/pages/cross-2-ndvi-dates.zh.md) | 验证 (结果一致) | [表 2 的植被指数列是否互换](../problems/pool/pages/legacy-0e6fbf93707a.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [表 4 六行反推的面积都与期末净冰面积相符，全期的两种变化率却无法用文中密度互换](../problems/pool/pages/verify-4-tapado.zh.md) | 验证 (结果一致) | [冰川表 4 中面积和密度的复算](../problems/pool/pages/legacy-16e5fa11fd36.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -49,7 +49,7 @@
 ## 署名记录
 
 - [冰川表 4 中面积和密度的复算](../problems/pool/pages/legacy-16e5fa11fd36.zh.md)（已验证，结果一致）
-- [表 2 的植被指数列是否互换](../problems/pool/pages/legacy-0e6fbf93707a.zh.md)（已验证，结果一致）
+- [表 2 的植被指数列是否互换](../problems/pool/pages/legacy-0e6fbf93707a.zh.md)（已验证，结论有分歧）
 - [湍流模型高斯指数和能量关系的核对](../problems/pool/pages/legacy-87be831c8b3a.zh.md)（已验证，结果一致）
 - [表 4 中偏差的稀释效应与附录 A 的计算](../problems/pool/pages/legacy-bd2ed6ba47e8.zh.md)（已验证，结论有分歧）
 - [海平面收支、垂直地表运动与质量控制计数](../problems/pool/pages/legacy-77e96c1c5afc.zh.md)（未经他人验证）

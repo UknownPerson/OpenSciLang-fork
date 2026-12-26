@@ -56,7 +56,7 @@
 | [DSCIM-Coastal v1.1: an open-source modeling platform for global impacts of sea level rise](https://doi.org/10.5194/gmd-16-4331-2023) | [DSCIM-Coastal v1.1（Depsky 等，2023）与 Guaraglia 等（2026）复核：海堤地租相差 1000 倍、GDP 与迁移系数、查找表和基准面](legacy-fbc70d004797.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Daytime and nighttime aerosol optical depth implementation in CÆLIS](https://doi.org/10.5194/gi-9-417-2020) | [CAELIS 气溶胶光学厚度、水汽含量和矩阵运算的核对](legacy-d8df68f2ccc5.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Deep Neural Networks for Aerosol Optical Depth Retrieval](https://doi.org/10.3390/atmos13010101) | [气溶胶光学厚度研究未明确目标波长和随机留出的分组单位](legacy-88e7ad42f9a7.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
-| [Differentiating between crop and soil effects on soil moisture dynamics](https://doi.org/10.5194/hess-28-2401-2024) | [表 2 的植被指数列是否互换](legacy-0e6fbf93707a.zh.md) | 反例 | 已验证，结果一致 | Feynman724 |
+| [Differentiating between crop and soil effects on soil moisture dynamics](https://doi.org/10.5194/hess-28-2401-2024) | [表 2 的植被指数列是否互换](legacy-0e6fbf93707a.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
 | [Directional amplification and ground motion polarization in Casamicciola area (Ischia volcanic island) after the 21 Aug…](https://doi.org/10.3389/feart.2022.999222) | [伊斯基亚岛 ESI21 站三条低频主轴的两两最大夹角为 37°，各轴与等权平均轴的最大夹角约为 25.55°](legacy-18a28fa03094.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [ENSO Influence on Rainy Season Precipitation over the Yangtze River Basin](https://doi.org/10.3390/w9070469) | [14 个暖事件年中两片海区的温度距平差随季节改变](legacy-de0b707e0ac0.zh.md) | 反例 | 未经他人验证 | UknownPerson |
 | [EURO-SUPREME: sub-daily precipitation extremes in the EURO-CORDEX ensemble](https://doi.org/10.5194/essd-17-6747-2025) | [EURO-SUPREME 次日降水极值复核：方差分解、图 7 的平均符号与英国 ARF 重复计入](legacy-1d31852d6324.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -211,6 +211,7 @@
 | [Bivachny 冰川下游 13 千米增冰 0.72 立方千米，原文可核](cross-4-bivachny.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:59 |
 | [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](20261226-052903-uknownperson-2d92.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | DeepSeek V4.1 Flash（deepseek-v4.1-flash… | 12-26 05:29 |
 | [表 4 偏差稀释与附录 A 多数问题成立，所谓 1000 倍摩尔质量错误只是单位换算](20261226-060834-gavinnull-0d06.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
+| [表 2 印刷列序与表 4 不相容，互换两列最吻合，但冬季谷物峰值数应为 7/8](20261226-061604-gavinnull-06b6.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:16 |
 
 ## 参与
 

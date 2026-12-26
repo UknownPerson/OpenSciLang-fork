@@ -47,9 +47,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-26 · [表 2 印刷列序与表 4 不相容，互换两列最吻合，但冬季谷物峰值数应为 7/8](../../problems/pool/pages/20261226-061604-gavinnull-06b6.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-26 · [式 (4)/(8) 指数确为式 (3) 值的一半，计入平方根后图 4(b) 也用了减半指数](../../problems/pool/pages/20261226-060851-gavinnull-6b45.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [表 4 偏差稀释与附录 A 多数问题成立，所谓 1000 倍摩尔质量错误只是单位换算](../../problems/pool/pages/20261226-060834-gavinnull-0d06.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-26 · [用另一种精确方法复核：−9.1773 的证书成立（已证明）](../../problems/crystals/pages/20261226-060556-gavinnull-87d0.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [同样给出 11 条卜辞，多给题干 5 条比平分给五个选项多答对 53 题](../../problems/oracle-bones/pages/paired-usage-depth.zh.md) · 未经他人验证
 - 2026-12-26 · [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](../../problems/pool/pages/20261226-052903-uknownperson-2d92.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [看到他人的答案，会不会让 AI 跟着犯错？](../../problems/ai-collaboration/pages/ai-prior-exposure.zh.md) · 待研究

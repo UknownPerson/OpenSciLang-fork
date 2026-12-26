@@ -97,6 +97,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
   - Compare the record and its verification. Where do the results first diverge?
 - [Dilution of bias in Table 4 and the calculation in Appendix A](../../problems/pool/pages/legacy-bd2ed6ba47e8.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
+- [Were the vegetation index columns in Table 2 swapped?](../../problems/pool/pages/legacy-0e6fbf93707a.md) · verified, conclusions differ
+  - Compare the record and its verification. Where do the results first diverge?
 
 ## [How many water molecules make the first piece of ice, and what decides it?](topics/ice.md)
 

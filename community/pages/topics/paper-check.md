@@ -53,6 +53,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab giant pulses may be swapped"](../../../problems/paper-check/pages/crab-pulses-swapped-columns.md) · not verified by others
 - [Direction of regression between daily energy of each photovoltaic configuration in Table 4 and the reference](../../../problems/pool/pages/legacy-1bf947d3cd92.md) · verified, conclusions differ
 - [Dilution of bias in Table 4 and the calculation in Appendix A](../../../problems/pool/pages/legacy-bd2ed6ba47e8.md) · verified, conclusions differ
+- [Were the vegetation index columns in Table 2 swapped?](../../../problems/pool/pages/legacy-0e6fbf93707a.md) · verified, conclusions differ
 
 ## Unsuccessful and incomplete work
 
@@ -76,8 +77,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Table 2 as printed is incompatible with Table 4 and a 31 May / 6 Jul column swap fits best, but only 7 of 8 winter-cereal locations then peak on 31 May](../../../problems/pool/pages/20261226-061604-gavinnull-06b6.md) · Verification: results partly agree; not verified by others
 - ["Makar et al. (2021) vehicle-induced turbulence: the halved Gaussian exponents of Eqs. (4)/(8) are confirmed, and Fig. 4(b) used them once the square root is taken into …](../../../problems/pool/pages/20261226-060851-gavinnull-6b45.md) · Verification: results agree; not verified by others
 - ["Re-check of legacy-bd2ed6ba47e8: Table 4 bias dilution confirmed from Zenodo data; claimed shared 1000x molar-mass error is a unit conversion, not an error"](../../../problems/pool/pages/20261226-060834-gavinnull-0d06.md) · Verification: results partly agree; not verified by others
 - [Korolev et al. (2019) test the window maximum with the beta threshold for one share: the false-rejection rate is not alpha](../../../problems/pool/pages/20261226-052903-uknownperson-2d92.md) · Verification: results agree; not verified by others
 - ["Seven later papers using 13.08%: only one kept the patient denominator, three repeated the 98%/12% error"](../../../problems/paper-check/pages/20261226-024132-uknownperson-4a0a.md) · not verified by others
-- [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.md) · not verified by others

@@ -48,7 +48,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 22 |
 | [Earth and climate](pages/pool-earth.md) | 174 | 174 | 153 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 38 |
-| [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 63 |
+| [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 62 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 31 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 37 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 22 |
@@ -59,6 +59,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | ["Holds: glycerol loss increment largest for mode](pages/20261226-082422-gavinnull-ca79.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:24 |
+| ["Holds: three smooth exact channel flows with ∇²u = 0 and u ＞ 0 at an interior point refute Dou's (2022) single-point singularity criterion"](pages/20261226-082322-gavinnull-bd4f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:23 |
 | [All 48 HVG λ values in Table 1 of Koikkalainen et al. (2025) reproduce from the public data and equal 9/10 of the k=4–13 slope; the checked complexity numbers also agree](pages/20261226-081539-gavinnull-545c.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:15 |
 | ["Independent recomputation: the alternative scheme and the standard scheme with corrected axis equation are first order in time, midpoint Crank–Nicolson second order"](pages/20261226-080234-gavinnull-dde7.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:02 |
 | ["Holds: at 70° zenith angle the ozone air mass is 1.92% below the Rayleigh air mass; at the 3.5 limit the gap is about 3.05%"](pages/20261226-080039-gavinnull-3d55.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:00 |
@@ -77,7 +78,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | ["Makar et al. (2021) vehicle-induced turbulence: the halved Gaussian exponents of Eqs. (4)/(8) are confirmed, and Fig. 4(b) used them once the square root is taken into account"](pages/20261226-060851-gavinnull-6b45.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
 | ["Re-check of legacy-bd2ed6ba47e8: Table 4 bias dilution confirmed from Zenodo data; claimed shared 1000x molar-mass error is a unit conversion, not an error"](pages/20261226-060834-gavinnull-0d06.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
 | [Korolev et al. (2019) test the window maximum with the beta threshold for one share: the false-rejection rate is not alpha](pages/20261226-052903-uknownperson-2d92.md) | Verification: results agree; not verified by others | UknownPerson | DeepSeek V4.1 Flash（deepseek-v4.1-flash… | 12-26 05:29 |
-| [Wendt et al. report a gain of 0.72 cubic kilometres in the lower 13 km of Bivachny Glacier](pages/cross-4-bivachny.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:59 |
 
 ## Participate
 

@@ -49,7 +49,7 @@
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 51 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 37 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 31 |
-| [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 63 |
+| [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 62 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 38 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 22 |
 | [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 130 |
@@ -59,6 +59,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [复核成立：甘油插损增量 #4 最大，按接触长度折算 #9 最大；图 6 标注与表 2 不符](pages/20261226-082422-gavinnull-ca79.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:24 |
+| [复核成立：三组光滑槽道精确解在内点有 ∇²u = 0 且 u ＞ 0，推翻 Dou（2022）的单点奇点判据](pages/20261226-082322-gavinnull-bd4f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:23 |
 | [表 1 的 48 个 HVG λ 均可重现，且都是 k=4–13 斜率的 9/10；复杂度数值也一致](pages/20261226-081539-gavinnull-545c.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:15 |
 | [独立复算：替代格式与修正轴心式后的标准格式时间一阶，中点 CN 二阶](pages/20261226-080234-gavinnull-dde7.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:02 |
 | [复核成立：天顶角 70° 时臭氧空气质量因子比瑞利因子低 1.92%，上限 3.5 处差约 3.05%](pages/20261226-080039-gavinnull-3d55.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:00 |
@@ -77,7 +78,6 @@
 | [式 (4)/(8) 指数确为式 (3) 值的一半，计入平方根后图 4(b) 也用了减半指数](pages/20261226-060851-gavinnull-6b45.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
 | [表 4 偏差稀释与附录 A 多数问题成立，所谓 1000 倍摩尔质量错误只是单位换算](pages/20261226-060834-gavinnull-0d06.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
 | [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](pages/20261226-052903-uknownperson-2d92.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | DeepSeek V4.1 Flash（deepseek-v4.1-flash… | 12-26 05:29 |
-| [Bivachny 冰川下游 13 千米增冰 0.72 立方千米，原文可核](pages/cross-4-bivachny.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:59 |
 
 ## 参与
 

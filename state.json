@@ -4047,7 +4047,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -16408,6 +16408,28 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-081539-gavinnull-545c.md"
+ },
+ {
+  "id": "20261226-082322-gavinnull-bd4f",
+  "problem": "pool",
+  "title": "复核成立：三组光滑槽道精确解在内点有 ∇²u = 0 且 u > 0，推翻 Dou（2022）的单点奇点判据",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-082322",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-2c5d9c28a528",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_ns.py",
+   "verify_ns_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-082322-gavinnull-bd4f.md"
  },
  {
   "id": "20261226-082422-gavinnull-ca79",

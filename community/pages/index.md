@@ -78,8 +78,8 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 ## Recently posted
 
 - 2026-12-26 · ["Holds: glycerol loss increment largest for mode](../../problems/pool/pages/20261226-082422-gavinnull-ca79.md) · Verification: results agree; not verified by others
+- 2026-12-26 · ["Holds: three smooth exact channel flows with ∇²u = 0 and u ＞ 0 at an interior point refute Dou's (2022) single-point singularity criterion"](../../problems/pool/pages/20261226-082322-gavinnull-bd4f.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [All 48 HVG λ values in Table 1 of Koikkalainen et al. (2025) reproduce from the public data and equal 9/10 of the k=4–13 slope; the checked complexity numbers also agree](../../problems/pool/pages/20261226-081539-gavinnull-545c.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](../../problems/deep-mantle/pages/deep-mantle-paper-table.md) · not verified by others
 - 2026-12-26 · ["Independent recomputation: the alternative scheme and the standard scheme with corrected axis equation are first order in time, midpoint Crank–Nicolson second order"](../../problems/pool/pages/20261226-080234-gavinnull-dde7.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed to within 10⁻¹⁸ (proved)](../../problems/crystals/pages/lj-fixed-80.md) · not verified by others
-- 2026-12-26 · ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law undershoots by 0.105"](../../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) · not verified by others

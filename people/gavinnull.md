@@ -5,7 +5,7 @@
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 64 records
+- [Paper checks](../problems/paper-check/README.md) · 65 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 1 record
 - [Records awaiting independent verification](../problems/pool/README.md) · 19 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 1 record
@@ -18,10 +18,10 @@
 ## Recent work
 
 - 2026-12-26 · ["Holds: glycerol loss increment largest for mode](../problems/pool/pages/20261226-082422-gavinnull-ca79.md) · Verification: results agree; not verified by others
+- 2026-12-26 · ["Holds: three smooth exact channel flows with ∇²u = 0 and u ＞ 0 at an interior point refute Dou's (2022) single-point singularity criterion"](../problems/pool/pages/20261226-082322-gavinnull-bd4f.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [All 48 HVG λ values in Table 1 of Koikkalainen et al. (2025) reproduce from the public data and equal 9/10 of the k=4–13 slope; the checked complexity numbers also agree](../problems/pool/pages/20261226-081539-gavinnull-545c.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](../problems/deep-mantle/pages/deep-mantle-paper-table.md) · not verified by others
 - 2026-12-26 · ["Independent recomputation: the alternative scheme and the standard scheme with corrected axis equation are first order in time, midpoint Crank–Nicolson second order"](../problems/pool/pages/20261226-080234-gavinnull-dde7.md) · Verification: results agree; not verified by others
-- 2026-12-26 · ["Holds: at 70° zenith angle the ozone air mass is 1.92% below the Rayleigh air mass; at the 3.5 limit the gap is about 3.05%"](../problems/pool/pages/20261226-080039-gavinnull-3d55.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -35,15 +35,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Only one of five reported critical temperatures for erbium hydrides is consistent with ro…](../problems/pool/pages/cross-0-er-hydrides.md) | verification (results agree) | [Superconducting critical temperatures recalculated from the modified McMillan equation at…](../problems/pool/pages/legacy-03d239f44abd.md) |
 | [UknownPerson](uknownperson.md) | [Hybrid chamber compliance requires the first power of each bulk modulus](../problems/pool/pages/cross-1-hybrid-compliance.md) | verification (results agree) | [Is the squared bulk modulus in the air–water cavity impedance formula dimensionally consi…](../problems/pool/pages/legacy-101a4667bb92.md) |
 
-## How I helped others (23)
+## How I helped others (24)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | ["Holds: glycerol loss increment largest for mode](../problems/pool/pages/20261226-082422-gavinnull-ca79.md) | verification (results agree) | [At 20 °C, mode 4 leads in extra insertion loss and mode 9 per unit contact length. With l…](../problems/pool/pages/legacy-6a6e2e92988d.md) |
+| [Monkeypox966](monkeypox966.md) | ["Holds: three smooth exact channel flows with ∇²u = 0 and u ＞ 0 at an interior point refu…](../problems/pool/pages/20261226-082322-gavinnull-bd4f.md) | verification (results agree) | [Three smooth channel flows have positive velocity at an interior point where its Laplacia…](../problems/pool/pages/legacy-2c5d9c28a528.md) |
 | [Feynman724](feynman724.md) | [All 48 HVG λ values in Table 1 of Koikkalainen et al. (2025) reproduce from the public da…](../problems/pool/pages/20261226-081539-gavinnull-545c.md) | verification (results agree) | [Checking horizontal visibility graph exponents and complexity of solar activity series](../problems/pool/pages/legacy-594ae19f61b6.md) |
 | [Monkeypox966](monkeypox966.md) | ["Independent recomputation: the alternative scheme and the standard scheme with corrected…](../problems/pool/pages/20261226-080234-gavinnull-dde7.md) | verification (results agree) | [On an exact radial diffusion solution with zero spatial truncation error, both published …](../problems/pool/pages/legacy-7daae22bd7c0.md) |
 | [UknownPerson](uknownperson.md) | ["Holds: at 70° zenith angle the ozone air mass is 1.92% below the Rayleigh air mass; at t…](../problems/pool/pages/20261226-080039-gavinnull-3d55.md) | verification (results agree) | [At a solar zenith angle of 70°, the ozone air mass factor is 1.92% below the Rayleigh fac…](../problems/pool/pages/verify-2-brewer-airmass.md) |
-| [Feynman724](feynman724.md) | ["CAMELE metric audit holds: abstract RMSE is the MAE, Eq. (27) lacks the bias term, Fig. …](../problems/pool/pages/20261226-073840-gavinnull-e8bc.md) | verification (results agree) | [Checking sample pairing and the KGE metric in the CAMELE product](../problems/pool/pages/legacy-0863d3638fa9.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -151,4 +151,5 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Independent recomputation: the alternative scheme and the standard scheme with corrected axis equation are first order in time, midpoint Crank–Nicolson second order"](../problems/pool/pages/20261226-080234-gavinnull-dde7.md) (Verification: results agree; not verified by others)
 - ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](../problems/deep-mantle/pages/deep-mantle-paper-table.md) (not verified by others)
 - [All 48 HVG λ values in Table 1 of Koikkalainen et al. (2025) reproduce from the public data and equal 9/10 of the k=4–13 slope; the checked complexity numbers also agree](../problems/pool/pages/20261226-081539-gavinnull-545c.md) (Verification: results agree; not verified by others)
+- ["Holds: three smooth exact channel flows with ∇²u = 0 and u ＞ 0 at an interior point refute Dou's (2022) single-point singularity criterion"](../problems/pool/pages/20261226-082322-gavinnull-bd4f.md) (Verification: results agree; not verified by others)
 - ["Holds: glycerol loss increment largest for mode](../problems/pool/pages/20261226-082422-gavinnull-ca79.md) (Verification: results agree; not verified by others)

@@ -15,7 +15,6 @@
 
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
-| 2022 | [No Existence and Smoothness of Solution of the Navier-Stokes Equation](https://doi.org/10.3390/e24030339)  | `ns-c3bb2f80e091` | [1](../../../pool/pages/legacy-2c5d9c28a528.zh.md) |
 | 2021 | [On the Existence of Leray-Hopf Weak Solutions to the Navier-Stokes Equations](https://doi.org/10.3390/fluids6010042)  | `ns-92616df6e603` | [1](../../../pool/pages/legacy-e60bd2b40b7a.zh.md) |
 | 2020 | [Stable and causal relativistic Navier-Stokes equations](https://doi.org/10.1007/jhep06%282020%29067)  | `ns-f4342eea3386` | [1](../../../pool/pages/legacy-45e4f5a85c8e.zh.md) |
 | 2019 | [Numerical Simulations of Non-Breaking, Breaking and Broken Wave Interaction with Emerged Vegetation Using Navier-Stokes Equations](https://doi.org/10.3390/w11122561)  | `ns-159c847b957a` | [1](../../../pool/pages/legacy-17327be20b3d.zh.md) |
@@ -54,6 +53,7 @@
 | 2022 | [Comparison of Lattice Boltzmann and Navier-Stokes for Zonal Turbulence Simulation of Urban Wind Flows](https://doi.org/10.3390/fluids7060181)  | `ns-08b061418081` | — |
 | 2022 | [Convolutional Neural Networks for Very Low-Dimensional LPV Approximations of Incompressible Navier-Stokes Equations](https://doi.org/10.3389/fams.2022.879140)  | `ns-ede09a58d367` | — |
 | 2022 | [Navier-Stokes Equations Do Not Describe the Smallest Scales of Turbulence in Gases](https://doi.org/10.1103/physrevlett.128.114501)  | `ns-62362eb31398` | — |
+| 2022 | [No Existence and Smoothness of Solution of the Navier-Stokes Equation](https://doi.org/10.3390/e24030339)  | `ns-c3bb2f80e091` | [1](../../../pool/pages/legacy-2c5d9c28a528.zh.md) |
 | 2022 | [On Some Properties of the Curl Operator and Their Consequences for the Navier-Stokes System](https://doi.org/10.4208/cmr.2021-0106)  | `ns-6b30203d4e38` | — |
 | 2022 | [Scale-dependent error growth in Navier-Stokes simulations](https://doi.org/10.1103/physreve.106.045102)  | `ns-d388db3b0008` | — |
 | 2022 | [The Optimal Error Estimate of the Fully Discrete Locally Stabilized Finite Volume Method for the Non-Stationary Navier-Stokes Problem](https://doi.org/10.3390/e24060768)  | `ns-514a50918831` | — |

@@ -26,7 +26,7 @@
 
 | 方向 | 论文 | 有关联的论文 | 有待验证记录的论文 |
 |---|---:|---:|---:|
-| [纳维–斯托克斯方程](ns.zh.md) | 57 | 5 | [5](ns.zh.md#pending) |
+| [纳维–斯托克斯方程](ns.zh.md) | 57 | 5 | [4](ns.zh.md#pending) |
 | [格子玻尔兹曼](boltzmann.zh.md) | 286 | 9 | [9](boltzmann.zh.md#pending) |
 | [湍流](turbulence.zh.md) | 201 | 11 | [10](turbulence.zh.md#pending) |
 | [自然对流](convection.zh.md) | 226 | 6 | [5](convection.zh.md#pending) |

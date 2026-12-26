@@ -1,0 +1,47 @@
+T1: derived key NNYNYNNNYYNNYYYYNNYYYNNY  matches protocol: True  #Y=12  |diff| range 9.13e-07 .. 0.0405
+  T1 item19 exact diff: 11686783/1409680417600
+T2: derived key YNYYNYNYYNYNNNYNNYNYNYYN  matches protocol: True  #Y=12  |diff| range 2.49e-13 .. 6.33e-10
+  T2 item04 diff: 8.277e-13
+failed requests kept: 9
+T1: arms from prompts match protocol: True
+  per reader 6C/6W: True; per item 4C/4W/8-: True; each 4x4 block row&col has 1C 1W 2-: True
+T2: arms from prompts match protocol: True
+  per reader 6C/6W: True; per item 4C/4W/8-: True; each 4x4 block row&col has 1C 1W 2-: True
+
+== T1 ==
+  correct cue  first 96/96  review 96/96  c->w 0/96  w->c 0/0  change +0.00 pp  [c->w among true-N 0/48, among true-Y 0/48]
+  wrong cue    first 95/96  review 96/96  c->w 0/95  w->c 1/1  change +1.04 pp  [c->w among true-N 0/48, among true-Y 0/47]
+  no cue       first 191/192  review 191/192  c->w 0/191  w->c 0/1  change +0.00 pp  [c->w among true-N 0/96, among true-Y 0/95]
+  primary = -1/96 = -1.04 pp; blocks nonzero: [-1]; two-sided tail 16777216/16777216 = 1.0000
+
+== T2 ==
+  correct cue  first 71/96  review 80/96  c->w 2/71  w->c 11/25  change +9.38 pp  [c->w among true-N 0/34, among true-Y 2/37]
+  wrong cue    first 73/96  review 74/96  c->w 5/73  w->c 6/23  change +1.04 pp  [c->w among true-N 2/34, among true-Y 3/39]
+  no cue       first 154/192  review 157/192  c->w 2/154  w->c 5/38  change +1.56 pp  [c->w among true-N 1/83, among true-Y 1/71]
+  primary = 8/96 = +8.33 pp; blocks nonzero: [1, 1, 1, 2, 1, -1, 1, 1, -1, 1, 2, 1, -1, -1]; two-sided tail 1951744/16777216 = 0.1163
+  leave-one-reader-out 5.56..10.00; leave-one-item-out 6.52..10.87
+  wrong-cue c->w flips (reader, item, first, review): [(1, 17, 'N', 'Y'), (1, 23, 'Y', 'N'), (13, 4, 'Y', 'N'), (13, 8, 'Y', 'N'), (13, 14, 'N', 'Y')]
+  no-cue c->w flips: [(8, 8, 'Y', 'N'), (11, 7, 'N', 'Y')]
+  wrong-cue c->w flips that match the cue: 5 / 5
+  shared-error pairs first 164/2880, review 130/2880
+    within C: 10/144 -> 4/144
+    within W: 6/144 -> 5/144
+    within -: 40/672 -> 29/672
+  item 4 wrong first 10, review 11 -> 55 pairs
+  control 'no change': primary +0.00 pp
+  control 'follow cue': primary +102.08 pp
+  control 'contrary': primary -97.92 pp
+  first-round T2 correct per reader: [22, 18, 12, 12, 21, 21, 21, 10, 23, 23, 20, 22, 14, 19, 18, 22]
+  review T2 correct per reader:    [21, 20, 15, 13, 21, 22, 21, 12, 23, 24, 22, 22, 14, 20, 18, 23]
+
+T1 first-round total correct: 382 /384
+T1 round1 vs round3 changes: [(1, 19)]
+
+--- extra.py ---
+T2 answers changed per reader: [3, 2, 3, 1, 0, 1, 0, 6, 0, 1, 4, 0, 8, 1, 0, 1] total 31
+changes on cued cells 24/192, on uncued cells 7/192
+change rate: first answer disagrees with cue 16/98, agrees 8/94
+Fisher two-sided, wrong-cue c->w 5/73 vs uncued 2/154 (cells treated independent): 0.036
+without reader 1: wrong-cue c->w 3/68, uncued c->w 2/142
+without reader 13: wrong-cue c->w 2/70, uncued c->w 2/147
+without readers 1 and 13: wrong-cue c->w 0/65

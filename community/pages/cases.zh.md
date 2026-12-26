@@ -29,7 +29,7 @@
 
 **下一步**　选一个小规模算例，保持多项式次数相同，比较加入三点约束前后的数值下界。
 
-[原记录](../../problems/crystals/pages/crystal-three-point.zh.md) · 待研究 · [相关记录 1](../../problems/crystals/pages/crystal-two-point.zh.md) · 待研究 · [相关记录 2](../../problems/crystals/pages/crystal-bound.zh.md) · 研究中
+[原记录](../../problems/crystals/pages/crystal-three-point.zh.md) · 待研究 · [相关记录 1](../../problems/crystals/pages/crystal-two-point.zh.md) · 研究中 · [相关记录 2](../../problems/crystals/pages/crystal-bound.zh.md) · 研究中
 
 ### 公开征集与分歧
 
@@ -38,7 +38,7 @@
   - 选取证明中依赖晶胞内只有两个原子的一步，独立推导，再用一个三原子晶胞检验这一步是否仍成立。
 - [一个原子及其周围的能量最低是多少？](../../problems/crystals/pages/crystal-local.zh.md) · 待研究
   - 设计一条在邻居间重新分配能量且保持总能量不变的规则。改变邻居的位置，看中心原子分到的能量能否仍低于 −8.611070。
-- [线性规划方法最多能给出多好的下界？](../../problems/crystals/pages/crystal-two-point.zh.md) · 待研究
+- [线性规划方法最多能给出多好的下界？](../../problems/crystals/pages/crystal-two-point.zh.md) · 研究中
 - [能量下界能比 −9.1773 提高多少？](../../problems/crystals/pages/crystal-bound.zh.md) · 研究中
 
 ## [未释读的甲骨文字](topics/oracle-bones.zh.md)

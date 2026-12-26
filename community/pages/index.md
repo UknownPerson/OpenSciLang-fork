@@ -81,5 +81,5 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 - 2026-12-26 · [How small can the mean surface area of equal-volume cells be?](../../problems/kelvin-foam/pages/kelvin-bound.md) · open
 - 2026-12-26 · [Can sixteen cells save area by a deformation forbidden with eight?](../../problems/kelvin-foam/pages/kelvin-double.md) · open
 - 2026-12-26 · [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../../problems/kelvin-foam/pages/kelvin-search.md) · open
+- 2026-12-26 · ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](../../problems/crystals/pages/crystal-two-point-limit.md) · not verified by others
 - 2026-12-26 · ["Two-gap bound γλ ≥ 1323/425 ≈ 3.113 holds; the quoted 1.8 likely refers to a 34 K data point above the model Tc"](../../problems/pool/pages/20261226-065549-gavinnull-2e1e.md) · Verification: results agree; not verified by others
-- 2026-12-26 · [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on H7007 it may be the battle location; of all 9 inscriptions, 4 to 8 are war conte…](../../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md) · Verification: results partly agree; not verified by others

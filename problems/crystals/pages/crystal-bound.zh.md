@@ -33,7 +33,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [线性规划方法最多能给出多好的下界？](crystal-two-point.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-25 16:31 |
+| [线性规划方法最多能给出多好的下界？](crystal-two-point.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-25 16:31 |
 | [加入三个原子之间的条件，能否得到更好的下界？](crystal-three-point.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-25 16:32 |
 
 ## 参与

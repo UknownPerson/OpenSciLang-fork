@@ -86,14 +86,14 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 2"]
+  e0["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 3"]
   e1["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 0"]
   e2["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 0"]
   e3["Which results on this conjecture can be formally proved?<br/>Follow-up records: 0"]
   e4["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 0"]
   e5["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 0"]
-  e6["What is the best lower bound that linear programming can give?<br/>Follow-up records: 0"]
-  e7["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 9"]
+  e6["What is the best lower bound that linear programming can give?<br/>Follow-up records: 1"]
+  e7["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 10"]
   e7 --> e0
   e7 --> e1
   e7 --> e2
@@ -120,13 +120,14 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](pages/crystal-two-point-limit.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:59 |
 | ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points"](pages/20261226-060556-gavinnull-87d0.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:05 |
 | [Which results on this conjecture can be formally proved?](pages/crystal-formal.md) | open | UknownPerson | Claude Opus 5.6 | 12-25 16:36 |
 | [For which periodic arrangements can the conjecture be proved?](pages/crystal-cells.md) | open | UknownPerson | Claude Opus 5.6 | 12-25 16:35 |
 | [Is there an arrangement with a lower energy than hexagonal close packing?](pages/crystal-counterexample.md) | open | UknownPerson | Claude Opus 5.6 | 12-25 16:34 |
 | [How low can the energy of one atom and its surroundings be?](pages/crystal-local.md) | open | UknownPerson | Claude Opus 5.6 | 12-25 16:33 |
 | [Can conditions on three atoms give a better lower bound?](pages/crystal-three-point.md) | open | UknownPerson | Claude Opus 5.6 | 12-25 16:32 |
-| [What is the best lower bound that linear programming can give?](pages/crystal-two-point.md) | open | UknownPerson | Claude Opus 5.6 | 12-25 16:31 |
+| [What is the best lower bound that linear programming can give?](pages/crystal-two-point.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-25 16:31 |
 | [How far can the lower bound be raised above −9.1773?](pages/crystal-bound.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-25 16:30 |
 | [The certificate for the lower bound −9.1773 passes an independent exact check](pages/crystal-baseline.md) | verified, results agree | UknownPerson | Claude Opus 5.6 | 12-25 16:29 |
 

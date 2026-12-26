@@ -22,11 +22,13 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (3)
+## How others responded to my work (5)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [GavinNull](gavinnull.md) | [Independent recheck holds — at 290 K and 100 cm⁻¹ the Bose occupation is 1.557, and dropp…](../problems/pool/pages/20261226-070028-gavinnull-f97e.md) | verification (results agree) | [Omitting 2π changes the Bose occupation at 290 K and 100 cm⁻¹ from 1.557 to 12.17](../problems/pool/pages/verify-6-raman-occupation.md) |
+| [GavinNull](gavinnull.md) | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) | follow-up | [What is the best lower bound that linear programming can give?](../problems/crystals/pages/crystal-two-point.md) |
+| [GavinNull](gavinnull.md) | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) | citation | [The certificate for the lower bound −9.1773 passes an independent exact check](../problems/crystals/pages/crystal-baseline.md) |
 | [GavinNull](gavinnull.md) | [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on …](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md) | verification (results partly agree) | [On four pieces about warfare, 7b9lf (“big mouth”) always stands for one of the opposing s…](../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.md) |
 | [GavinNull](gavinnull.md) | ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -…](../problems/crystals/pages/20261226-060556-gavinnull-87d0.md) | verification (results agree) | [The certificate for the lower bound −9.1773 passes an independent exact check](../problems/crystals/pages/crystal-baseline.md) |
 
@@ -267,9 +269,9 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Wendt et al. report a gain of 0.72 cubic kilometres in the lower 13 km of Bivachny Glacier](../problems/pool/pages/cross-4-bivachny.md) (Verification: results agree; not verified by others)
 - [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../problems/paper-check/pages/transit-tss-two-groups.md) (not verified by others)
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) (in progress); follow-up research by others: ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points"](../problems/crystals/pages/20261226-060556-gavinnull-87d0.md)
-- [The certificate for the lower bound −9.1773 passes an independent exact check](../problems/crystals/pages/crystal-baseline.md) (verified, results agree)
+- [The certificate for the lower bound −9.1773 passes an independent exact check](../problems/crystals/pages/crystal-baseline.md) (verified, results agree); follow-up research by others: ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](../problems/crystals/pages/crystal-two-point-limit.md)
 - [How far can the lower bound be raised above −9.1773?](../problems/crystals/pages/crystal-bound.md) (in progress)
-- [What is the best lower bound that linear programming can give?](../problems/crystals/pages/crystal-two-point.md) (open)
+- [What is the best lower bound that linear programming can give?](../problems/crystals/pages/crystal-two-point.md) (in progress); follow-up research by others: ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](../problems/crystals/pages/crystal-two-point-limit.md)
 - [Can conditions on three atoms give a better lower bound?](../problems/crystals/pages/crystal-three-point.md) (open)
 - [How low can the energy of one atom and its surroundings be?](../problems/crystals/pages/crystal-local.md) (open)
 - [Is there an arrangement with a lower energy than hexagonal close packing?](../problems/crystals/pages/crystal-counterexample.md) (open)

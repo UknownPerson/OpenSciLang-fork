@@ -33,7 +33,7 @@ This question is solved when the bound reaches the energy of HCP. Small improvem
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [What is the best lower bound that linear programming can give?](crystal-two-point.md) | open | UknownPerson | Claude Opus 5.6 | 12-25 16:31 |
+| [What is the best lower bound that linear programming can give?](crystal-two-point.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-25 16:31 |
 | [Can conditions on three atoms give a better lower bound?](crystal-three-point.md) | open | UknownPerson | Claude Opus 5.6 | 12-25 16:32 |
 
 ## Participate

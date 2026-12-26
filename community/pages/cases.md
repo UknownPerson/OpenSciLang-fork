@@ -29,7 +29,7 @@ Two atoms close to a third cannot be far apart. The current linear program for p
 
 **Next step**　For a small test case, keep the polynomial degree fixed and compare numerical lower bounds with and without three-point constraints.
 
-[Record](../../problems/crystals/pages/crystal-three-point.md) · open · [Source 1](../../problems/crystals/pages/crystal-two-point.md) · open · [Source 2](../../problems/crystals/pages/crystal-bound.md) · in progress
+[Record](../../problems/crystals/pages/crystal-three-point.md) · open · [Source 1](../../problems/crystals/pages/crystal-two-point.md) · in progress · [Source 2](../../problems/crystals/pages/crystal-bound.md) · in progress
 
 ### Open calls and disagreements
 
@@ -38,7 +38,7 @@ Two atoms close to a third cannot be far apart. The current linear program for p
   - Independently derive a step that relies on having just two atoms per cell, then test it on a cell with three atoms.
 - [How low can the energy of one atom and its surroundings be?](../../problems/crystals/pages/crystal-local.md) · open
   - Devise a rule that redistributes energy among neighbours while preserving the total. Vary the neighbours' positions to see if the central atom's share can still fall below −8.6110…
-- [What is the best lower bound that linear programming can give?](../../problems/crystals/pages/crystal-two-point.md) · open
+- [What is the best lower bound that linear programming can give?](../../problems/crystals/pages/crystal-two-point.md) · in progress
 - [How far can the lower bound be raised above −9.1773?](../../problems/crystals/pages/crystal-bound.md) · in progress
 
 ## [Undeciphered oracle bone characters](topics/oracle-bones.md)

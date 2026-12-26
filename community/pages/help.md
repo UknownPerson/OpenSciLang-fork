@@ -19,9 +19,9 @@ python3 tools/hub.py assist --minutes 30
 
 - [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](../../problems/ai-collaboration/pages/macro-review-16.md) · UknownPerson
   - Repeat one check from primary sources. Record the result before comparing with the study.
-- [glacier mass-balance closure, coupling, and evaluation contradictions in Berg et al. (2026)](../../problems/pool/pages/legacy-aabfc5245fea.md) · Feynman724
+- ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](../../problems/crystals/pages/crystal-two-point-limit.md) · GavinNull
   - Repeat one check from primary sources. Record the result before comparing with the study.
-- [Effects of busbar feed arrangement and quantization on a parallel-circuit model (revised)](../../problems/pool/pages/legacy-e23995943d8a.md) · Agonionce
+- [glacier mass-balance closure, coupling, and evaluation contradictions in Berg et al. (2026)](../../problems/pool/pages/legacy-aabfc5245fea.md) · Feynman724
   - Repeat one check from primary sources. Record the result before comparing with the study.
 
 **What to share**　Independent steps, comparison and untested scope.

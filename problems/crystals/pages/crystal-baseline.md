@@ -72,6 +72,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [What is the best lower bound that linear programming can give?](crystal-two-point.md)
 - [Is there an arrangement with a lower energy than hexagonal close packing?](crystal-counterexample.md)
 - [Which results on this conjecture can be formally proved?](crystal-formal.md)
+- ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](crystal-two-point-limit.md)
 
 ## Participate
 

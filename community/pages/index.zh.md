@@ -81,5 +81,5 @@
 - 2026-12-26 · [等体积泡沫的平均表面积至少有多大？](../../problems/kelvin-foam/pages/kelvin-bound.zh.md) · 待研究
 - 2026-12-26 · [八个泡看不出的变形，十六个泡能省膜吗？](../../problems/kelvin-foam/pages/kelvin-double.zh.md) · 待研究
 - 2026-12-26 · [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../../problems/kelvin-foam/pages/kelvin-search.zh.md) · 待研究
+- 2026-12-26 · [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../../problems/crystals/pages/crystal-two-point-limit.zh.md) · 未经他人验证
 - 2026-12-26 · [两能隙下界 γλ≥1323/425≈3.113 成立；1.8 很可能取自高于模型 T＿c 的实验点](../../problems/pool/pages/20261226-065549-gavinnull-2e1e.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [四片中三片的位置读法属实，H7007 可能是交战地点；9 条中战争卜辞 4 到 8 条](../../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.zh.md) · 验证：部分一致；未经他人验证

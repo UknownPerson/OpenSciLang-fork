@@ -14769,7 +14769,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -14812,7 +14812,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -15716,6 +15716,36 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-065549-gavinnull-2e1e.md"
+ },
+ {
+  "id": "crystal-two-point-limit",
+  "problem": "crystals",
+  "title": "两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-065942",
+  "up": "crystal-two-point",
+  "uses": [
+   "crystal-baseline"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "dual-R5.json",
+   "dual.py",
+   "lp2.py",
+   "make_dual.py",
+   "make_primal.py",
+   "primal-d26.json",
+   "scan.txt",
+   "verify_dual.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/crystal-two-point-limit.md"
  },
  {
   "id": "20261226-070028-gavinnull-f97e",

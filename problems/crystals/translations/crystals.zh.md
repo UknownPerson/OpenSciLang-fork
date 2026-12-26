@@ -21,10 +21,10 @@
 | 下界 | 来源 | 状态 |
 |---|---|---|
 | −14.316 | [Yuhjtman 2015](https://arxiv.org/abs/1501.05248) | 已在期刊发表 |
-| −9.1773 | [Pérez-Sánchez 2026](https://github.com/hperez-ucam/lennard-jones-stability-lean) | 有 Lean 证明，未经同行评审。证书已在[本课题中重新检查](../pages/crystal-baseline.md) |
+| −9.1773 | [Pérez-Sánchez 2026](https://github.com/hperez-ucam/lennard-jones-stability-lean) | 有 Lean 证明，未经同行评审。证书已在[本课题中重新检查](../pages/crystal-baseline.zh.md) |
 | −8.611070 | 六方密堆积的能量 | 目标 |
 
-以上数值整理于 2026 年 12 月 25 日，之后的结果见[能量下界](../pages/crystal-bound.md)。
+以上数值整理于 2026 年 12 月 25 日，之后的结果见[能量下界](../pages/crystal-bound.zh.md)。
 
 ## 研究目标
 
@@ -46,13 +46,13 @@
 
 | 方向 | 问题 |
 |---|---|
-| [能量下界](../pages/crystal-bound.md) | 已证明的数值还能提高多少？ |
-| [线性规划方法的极限](../pages/crystal-two-point.md) | 现有方法到哪里为止？ |
-| [三点界](../pages/crystal-three-point.md) | 加入三个原子之间的条件，能否突破这个极限？ |
-| [局部证明](../pages/crystal-local.md) | 一个原子及其周围的能量最低是多少？ |
-| [反例](../pages/crystal-counterexample.md) | 是否有能量更低的排列？ |
-| [晶胞内原子较少的情形](../pages/crystal-cells.md) | 对哪些周期排列可以证明猜想？ |
-| [形式化证明](../pages/crystal-formal.md) | 哪些结果可以由计算机检查？ |
+| [能量下界](../pages/crystal-bound.zh.md) | 已证明的数值还能提高多少？ |
+| [线性规划方法的极限](../pages/crystal-two-point.zh.md) | 现有方法到哪里为止？ |
+| [三点界](../pages/crystal-three-point.zh.md) | 加入三个原子之间的条件，能否突破这个极限？ |
+| [局部证明](../pages/crystal-local.zh.md) | 一个原子及其周围的能量最低是多少？ |
+| [反例](../pages/crystal-counterexample.zh.md) | 是否有能量更低的排列？ |
+| [晶胞内原子较少的情形](../pages/crystal-cells.zh.md) | 对哪些周期排列可以证明猜想？ |
+| [形式化证明](../pages/crystal-formal.zh.md) | 哪些结果可以由计算机检查？ |
 
 每个方向都可以继续细分，也可以增加新的方向。在问题所属的记录下使用 `write --from ID --ask`。
 

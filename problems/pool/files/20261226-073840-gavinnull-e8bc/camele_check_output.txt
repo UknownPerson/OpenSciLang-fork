@@ -1,0 +1,48 @@
+== 1. Abstract / Sect. 7 vs Table 3 and Fig. 6 (CAMELE) ==
+  0.1 deg: abstract RMSE^2-ubRMSE^2 = -0.7839, max over rounding = -0.7638  (must be >= 0)
+     abstract vs Table3: {'RMSE': ('0.81', '1.21'), 'KGE': ('0.60', '0.61')}
+     abstract RMSE == Table3 MAE? True
+  0.25 deg: abstract RMSE^2-ubRMSE^2 = -0.5487, max over rounding = -0.5310  (must be >= 0)
+     abstract vs Table3: {'RMSE': ('0.73', '1.06'), 'R': ('0.65', '0.68')}
+     abstract RMSE == Table3 MAE? True
+
+== 2. KGE variants (Eq. 27 as printed vs Gupta 2009 vs Kling 2012) ==
+  sim = obs + 1000 (mu_o=2, s_o=1): Gupta=-499.000000 Kling=-499.000996 Eq27=+0.001996
+  sim = obs + 2    (mu_o=2, s_o=1): Gupta=+0.000000 Kling=-0.118034 Eq27=+0.500000
+  sim = 0.5 obs + 1 (mean kept): Gupta=+0.500000 Kling=+0.500000 Eq27=+0.292893
+  sim = 2 obs      (scaled x2): Gupta=-0.414214 Kling=+0.000000 Eq27=+0.000000
+  mean-flow benchmark: Gupta=-0.414214 Kling=-0.414214 Eq27=-0.732051 (1-sqrt2=-0.414214)
+
+== 3. Eq. (13) as printed, Eq. (22) weights ==
+  printed Eq13 rhs1 = 1 (true beta_j^2 sT^2 = 4); printed rhs2 = -1/4 (true sigma_ej^2 = 1)
+  ECC_ij=0 only: sigma_ij*sqrt(L_jj/L_ii) = 4; sigma_j^2 - that = 1
+  ECC_ij=1/4: printed rhs1 = 9/8, rhs2 = -1/8; ECC_ij=0 form gives 1/2 (truth 1)
+  via k: sigma_jk*sqrt(L_jj/L_kk) = 4; sigma_j^2 - that = 1
+  Eq22 with var=(4,1,1), cov12=1.2 (corr 0.6, det=64/25): w=-5/129, 70/129, 64/129
+
+== 4. IVD_example.m L119-127 on a population AR(1) case ==
+  Eq.(11): eX2=1/5, eY2=2  (truth 1/5, 2)
+  code L122-123: EeeT11=4/5, EeeT22=-2/5
+  code L126-127: rho2=(1/5, -14/5); true R^2=(5/6, 2/3)
+  code L124-125 with E11=E22=1, s=2: weights sum = 4/3
+
+== 5. EIVD_example.m L109-157, population limit ==
+  TC-rescaled slopes = [1.0, 0.90566, 0.90566] (truth 1,1,1 after ideal rescaling)
+  centred L: err var=[0.5, 0.11392, 0.256319] ECC23=0.500000 w=[0.1801, 0.7027, 0.1171]
+  mu=0.0: uncentred L: err var=[0.5, 0.11392, 0.256319] cov23=0.085440 ECC23=0.500000 w=[0.1801, 0.7027, 0.1171]
+  mu=1.0: uncentred L: err var=[0.555834, 0.065415, 0.207814] cov23=0.036935 ECC23=0.316784 w=[0.0994, 0.7719, 0.1287]
+  mu=3.0: uncentred L: err var=[0.58762, 0.03515, 0.17755] cov23=0.006670 ECC23=0.084434 w=[0.0502, 0.8141, 0.1357]
+  Monte Carlo n=400000, mu=3 (code port): err var=[0.5857, 0.0355, 0.1769] ECC23=0.0845
+
+== 6. Fig. 8 heat maps vs Table 4 ==
+  rows sharing identical values: ['DNF', 'ENF', 'OSH', 'SAV', 'WSA'] (78 sites), ['DBF', 'MF', 'SNO'] (36 sites)
+  ubRMSE > RMSE + 0.01: 8 cells ['WET']
+  MAE > RMSE + 0.01: 11 cells; by column: {'C01': 1, 'SA01': 1, 'PMLV2': 9}
+  RMSE: site-weighted Fig.8 mean - Table 4: max |diff| 0.3390 at ERA5L (1.3890 vs 1.05); mean |diff| 0.1506
+  ubRMSE: site-weighted Fig.8 mean - Table 4: max |diff| 0.2193 at ERA5L (1.1593 vs 0.94); mean |diff| 0.1067
+  MAE: site-weighted Fig.8 mean - Table 4: max |diff| 0.2633 at ERA5L (1.0833 vs 0.82); mean |diff| 0.1146
+  -- FluxCom/PMLV2 MAE column-swap hypothesis --
+  Table 4 MAE/RMSE: {'C01': 0.771, 'C025': 0.728, 'SA01': 0.781, 'SA025': 0.825, 'ERA5L': 0.781, 'FluxCom': 0.598, 'PMLV2': 1.0, 'REA': 0.784, 'GLDAS21': 0.755, 'GLEAM': 0.767}
+  swapped: FluxCom 0.785, PMLV2 0.762
+  Fig. 8 MAE > RMSE + 0.01 after swapping the two MAE columns: 2 cells [('GRA', 'SA01'), ('WET', 'C01')]
+  Table 3 (pooled) MAE/RMSE: FluxCom 0.1 0.670, PMLv2 0.1 0.660

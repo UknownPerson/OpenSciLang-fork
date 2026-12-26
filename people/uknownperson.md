@@ -19,19 +19,19 @@
 - 2026-12-26 · [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs from Table 6](../problems/pool/pages/agua-negra-dod.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Solar wind spectra checked — a peak coefficient of 1/8 and an initial rise with both frequency shifts](../problems/pool/pages/solarwind-sweeping.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) · not verified by others
-- 2026-12-26 · [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed to within 10⁻¹⁸ (proved)](../problems/crystals/pages/lj-fixed-80.md) · not verified by others
+- 2026-12-26 · [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed to within 10⁻¹⁸ (proved)](../problems/crystals/pages/lj-fixed-80.md) · verified, results agree
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (28)
+## How others responded to my work (29)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [GavinNull](gavinnull.md) | ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come f…](../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.md) | verification (results agree) | [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it…](../problems/ai-collaboration/pages/macro-review-16.md) |
+| [GavinNull](gavinnull.md) | [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and…](../problems/crystals/pages/20261226-100203-gavinnull-5509.md) | verification (results agree) | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 | [GavinNull](gavinnull.md) | ["Independent check: the 2148 result repeats exactly; deduplication lowers the combined me…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) | verification (results agree) | [The combined method's result of 2,148 was reproduced; without duplicate inscriptions, acc…](../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.md) |
 | [GavinNull](gavinnull.md) | ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed lo…](../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.md) | verification (results agree) | ["The average failure load of five specimens should be 1308.61 N, while the table gives 12…](../problems/paper-check/pages/five-specimen-average.md) |
 | [GavinNull](gavinnull.md) | ["BHE6 numbers reproduce, but BHE5 and BHE7 show similar gaps, so the row cannot separate …](../problems/pool/pages/20261226-091848-gavinnull-18ab.md) | verification (results partly agree) | [Separating fluid power, the logarithmic fit slope and effective conductivity lets one doc…](../problems/pool/pages/legacy-a79afc9cf9e2.md) |
-| [GavinNull](gavinnull.md) | ["Verification: within the stated windows, only the same-type end conditions (free-free or…](../problems/pool/pages/20261226-091629-gavinnull-6dae.md) | verification (results agree) | [Within the stated tolerances, two Pine Island Ice Shelf peaks fit either two free or two …](../problems/pool/pages/legacy-7df4941b1718.md) |
 
 ## How I helped others (48)
 
@@ -314,7 +314,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero pressure](../problems/pool/pages/pig-pressure-power.md) (Verification: results partly agree; not verified by others)
 - [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](../problems/crystals/pages/crystal-dual-rescale.md) (Verification: results agree; not verified by others)
 - [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) (not verified by others)
-- [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed to within 10⁻¹⁸ (proved)](../problems/crystals/pages/lj-fixed-80.md) (not verified by others)
+- [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed to within 10⁻¹⁸ (proved)](../problems/crystals/pages/lj-fixed-80.md) (verified, results agree)
 - [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) (not verified by others)
 - [Solar wind spectra checked — a peak coefficient of 1/8 and an initial rise with both frequency shifts](../problems/pool/pages/solarwind-sweeping.md) (Verification: results agree; not verified by others)
 - [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs from Table 6](../problems/pool/pages/agua-negra-dod.md) (Verification: results agree; not verified by others)

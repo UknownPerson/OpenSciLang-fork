@@ -6,11 +6,11 @@
 ## Topics
 
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 1 record
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 4 records
 - [Paper checks](../problems/paper-check/README.md) · 81 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 2 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 1 record
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 2 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 3 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 2 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 1 record
 - [Records awaiting independent verification](../problems/pool/README.md) · 19 records
@@ -20,10 +20,10 @@
 ## Recent work
 
 - 2026-12-26 · ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers"](../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.md) · Verification: results agree; not verified by others
+- 2026-12-26 · [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and L(80,2) is pinned within 1e-18](../problems/crystals/pages/20261226-100203-gavinnull-5509.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Holds: at N = 20 and k = π/10, lowering the Courant number from 0.5 to 0.25 increases the accumulated phase lag at fixed time by 24.93% (record states 24.94%, a last-digit rounding difference)"](../problems/pool/pages/20261226-095708-gavinnull-6def.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Independent check: the 2148 result repeats exactly; deduplication lowers the combined method by about 4 points, and both same-piece and similarity removal contribute"](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed loads (1308.61 N); width average is also inconsistent"](../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.md) · Verification: results agree; not verified by others
-- 2026-12-26 · ["Geibel et al. (2022) point mass balance audit: most r2021 findings reproduce; the claim that all 109 Unteraar rows are inflated ～9.5x does not"](../problems/pool/pages/20261226-092808-gavinnull-67d5.md) · Verification: results partly agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Korolev et al. (2019) test the window maximum with the beta threshold for one share: the …](../problems/pool/pages/20261226-052903-uknownperson-2d92.md) | verification (results agree) | [Can a threshold for the share of wet-period total precipitation be applied to a single pr…](../problems/pool/pages/legacy-776d820d5a87.md) |
 | [UknownPerson](uknownperson.md) | [Only one of five reported critical temperatures for erbium hydrides is consistent with ro…](../problems/pool/pages/cross-0-er-hydrides.md) | verification (results agree) | [Superconducting critical temperatures recalculated from the modified McMillan equation at…](../problems/pool/pages/legacy-03d239f44abd.md) |
 
-## How I helped others (47)
+## How I helped others (48)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come f…](../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.md) | verification (results agree) | [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it…](../problems/ai-collaboration/pages/macro-review-16.md) |
+| [UknownPerson](uknownperson.md) | [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and…](../problems/crystals/pages/20261226-100203-gavinnull-5509.md) | verification (results agree) | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 | [Monkeypox966](monkeypox966.md) | ["Holds: at N = 20 and k = π/10, lowering the Courant number from 0.5 to 0.25 increases th…](../problems/pool/pages/20261226-095708-gavinnull-6def.md) | verification (results agree) | [At k = π/10 on 20 cells, reducing the Courant number from 0.5 to 0.25 increases phase lag…](../problems/pool/pages/legacy-ffbd2121f048.md) |
 | [UknownPerson](uknownperson.md) | ["Independent check: the 2148 result repeats exactly; deduplication lowers the combined me…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) | verification (results agree) | [The combined method's result of 2,148 was reproduced; without duplicate inscriptions, acc…](../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.md) |
 | [UknownPerson](uknownperson.md) | ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed lo…](../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.md) | verification (results agree) | ["The average failure load of five specimens should be 1308.61 N, while the table gives 12…](../problems/paper-check/pages/five-specimen-average.md) |
-| [Feynman724](feynman724.md) | ["Geibel et al. (2022) point mass balance audit: most r2021 findings reproduce; the claim …](../problems/pool/pages/20261226-092808-gavinnull-67d5.md) | verification (results partly agree) | [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied…](../problems/pool/pages/legacy-71e3eaaafc0d.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -176,4 +176,5 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed loads (1308.61 N); width average is also inconsistent"](../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.md) (Verification: results agree; not verified by others)
 - ["Independent check: the 2148 result repeats exactly; deduplication lowers the combined method by about 4 points, and both same-piece and similarity removal contribute"](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) (Verification: results agree; not verified by others)
 - ["Holds: at N = 20 and k = π/10, lowering the Courant number from 0.5 to 0.25 increases the accumulated phase lag at fixed time by 24.93% (record states 24.94%, a last-digit rounding difference)"](../problems/pool/pages/20261226-095708-gavinnull-6def.md) (Verification: results agree; not verified by others)
+- [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and L(80,2) is pinned within 1e-18](../problems/crystals/pages/20261226-100203-gavinnull-5509.md) (Verification: results agree; not verified by others)
 - ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers"](../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.md) (Verification: results agree; not verified by others)

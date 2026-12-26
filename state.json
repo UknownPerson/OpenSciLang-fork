@@ -16304,7 +16304,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 1,
   "files": [
    "lower.json",
@@ -16688,7 +16688,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 2,
+  "unchecked": 1,
   "files": [
    "angles.cpp",
    "data.json",
@@ -17030,6 +17030,28 @@
   "path": "problems/pool/entries/20261226-095708-gavinnull-6def.md"
  },
  {
+  "id": "20261226-100203-gavinnull-5509",
+  "problem": "crystals",
+  "title": "复核成立：下界 −9.131675567 已证明，L(80,2) 夹逼宽度小于 10⁻¹⁸",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-100203",
+  "up": "crystal-two-point-limit",
+  "uses": [],
+  "about": "lj-fixed-80",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-100203-gavinnull-5509.md"
+ },
+ {
   "id": "lj-three-harmonic",
   "problem": "crystals",
   "title": "三点角矩和删点法给出每原子能量下界 −9.128074639674（已证明）",
@@ -17048,7 +17070,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "audit.py",
    "certificate.json",

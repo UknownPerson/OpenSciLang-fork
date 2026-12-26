@@ -181,7 +181,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed to within 10⁻¹⁸ (proved)](lj-fixed-80.md)
 
-Results cited directly or indirectly that have not been verified by others: 2.
+Results cited directly or indirectly that have not been verified by others: 1.
 
 ## Cited by
 

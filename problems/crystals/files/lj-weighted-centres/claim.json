@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "statement": "在同一十方向计数前提下，把两份证书的精确成本换算为每粒子下界，向下取 12 位分别为 −9.109474014954 与 −9.109469743212。任一值上调 10⁻¹² 都超过其证书能推出的值。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/ef0fcfa6a045e676a4d664c32179e02e6b751b8d/problems/crystals/entries/lj-neighbor-shell.md#L21-L33",
+    "version": "ef0fcfa6a045e676a4d664c32179e02e6b751b8d",
+    "locator": "UknownPerson，lj-neighbor-shell 研究过程中的有序对求和与下界公式，CC BY 4.0。本记录第 1、6 节及随附的 solution.json、solution96.json 提供新输入。"
+  },
+  "assumptions": [
+    "三维 V(r)=r^-12−2r^-6，势阱深度为 1，每无序对计一次。每层有序对修正和至多 10N，乘子非负。",
+    "本回放假定完整谱、几何与空间不等式已另行证明。输入和比较均用有理数，无容差。"
+  ],
+  "falsifier": "若任一向下取整的数大于相应精确负成本，或增加最后一位后仍不大于它，则所报取整结论有误。",
+  "limitations": [
+    "仅测试从 h(0)、乘子总和和给定候选下界到布尔判定的一步。反对照只是这份证书达不到该数值，不能反驳更强的能量下界。",
+    "未由回放验证抽样几何、十方向引理、频率和空间正性或两个输入的提取。这些检查见正文和 check.py。"
+  ],
+  "method": {
+    "name": "十方向有序修正的能量下界取整检验",
+    "description": "当且仅当给定下界不超过精确负成本时返回真。先乘 2，将正定函数对角项与有序修正项相加。",
+    "variables": {
+      "h0": {
+        "type": "rational",
+        "unit": "1",
+        "description": "正定函数的 h(0)，未除以 2。"
+      },
+      "mass": {
+        "type": "rational",
+        "unit": "1",
+        "description": "各层非负乘子之和。"
+      },
+      "bound": {
+        "type": "rational",
+        "unit": "1",
+        "description": "以势阱深度为单位的每粒子候选下界，带符号。"
+      }
+    },
+    "domain": "h0 >= 0 and mass >= 0",
+    "expression": "h0 + 10 * mass + 2 * bound <= 0",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "80-safe",
+      "kind": "positive",
+      "inputs": {
+        "h0": "318166664669535/17592186044416",
+        "mass": "15004535079293/1125899906842624",
+        "bound": "-9.109474014954"
+      },
+      "expected": true
+    },
+    {
+      "name": "80-too-high",
+      "kind": "negative",
+      "inputs": {
+        "h0": "318166664669535/17592186044416",
+        "mass": "15004535079293/1125899906842624",
+        "bound": "-9.109474014953"
+      },
+      "expected": false
+    },
+    {
+      "name": "80-exact",
+      "kind": "boundary",
+      "inputs": {
+        "h0": "318166664669535/17592186044416",
+        "mass": "15004535079293/1125899906842624",
+        "bound": "-10256355944821585/1125899906842624"
+      },
+      "expected": true
+    },
+    {
+      "name": "96-safe",
+      "kind": "positive",
+      "inputs": {
+        "h0": "2545332267102065/140737488355328",
+        "mass": "468887917867/35184372088832",
+        "bound": "-9.109469743212"
+      },
+      "expected": true
+    },
+    {
+      "name": "96-too-high",
+      "kind": "negative",
+      "inputs": {
+        "h0": "2545332267102065/140737488355328",
+        "mass": "468887917867/35184372088832",
+        "bound": "-9.109469743211"
+      },
+      "expected": false
+    },
+    {
+      "name": "96-exact",
+      "kind": "boundary",
+      "inputs": {
+        "h0": "2545332267102065/140737488355328",
+        "mass": "468887917867/35184372088832",
+        "bound": "-2564087783816745/281474976710656"
+      },
+      "expected": true
+    },
+    {
+      "name": "unit-credit",
+      "kind": "example",
+      "inputs": {
+        "h0": "2",
+        "mass": "1/5",
+        "bound": "-2"
+      },
+      "expected": true
+    },
+    {
+      "name": "wrong-unit-price",
+      "kind": "negative",
+      "inputs": {
+        "h0": "2",
+        "mass": "1/5",
+        "bound": "-3/2"
+      },
+      "expected": false
+    },
+    {
+      "name": "negative-spectrum-at-origin",
+      "kind": "invalid",
+      "inputs": {
+        "h0": "-1",
+        "mass": "1",
+        "bound": "-1"
+      }
+    },
+    {
+      "name": "negative-multiplier-total",
+      "kind": "invalid",
+      "inputs": {
+        "h0": "1",
+        "mass": "-1",
+        "bound": "-1"
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "half-correction",
+      "expression": "h0 + 5 * mass + 2 * bound <= 0"
+    },
+    {
+      "name": "double-correction",
+      "expression": "h0 + 20 * mass + 2 * bound <= 0"
+    },
+    {
+      "name": "double-diagonal",
+      "expression": "2 * h0 + 10 * mass + 2 * bound <= 0"
+    }
+  ]
+}

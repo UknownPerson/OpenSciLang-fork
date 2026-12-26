@@ -1,0 +1,39 @@
+1) |det| at kh = n*pi and (n-1/2)*pi, n=1..3 (zero => eigenvalue):
+   NN: kh=n*pi [True, True, True]  kh=(n-1/2)*pi [False, False, False]
+   DD: kh=n*pi [True, True, True]  kh=(n-1/2)*pi [False, False, False]
+   ND: kh=n*pi [False, False, False]  kh=(n-1/2)*pi [True, True, True]
+   DN: kh=n*pi [False, False, False]  kh=(n-1/2)*pi [True, True, True]
+   NN eigenfunction cos(kz): bottom/top ratio cos(n pi) = [-1, 1, -1]
+   DD eigenfunction sin(kz): X(0), X(h) = [(0.0, 0.0), (0.0, -0.0)]
+
+2) Eq.(1) checks, Vs = 1900 m/s
+   h from F2=2.2 Hz as n=1: 431.8181818181818
+   h from F1=4.3 Hz as n=2: 441.86046511627904
+   h=440: f1, f2 = 2.159090909090909 4.318181818181818
+   2*2.2-4.3 = 0.1
+   Sec.5.2 text: f0=Vs/4h, 'f1=f0/2=Vs/2h' -> (Vs/2h)/(Vs/4h) = 2
+
+3) Q = [0.73052, 1.54272] Hz
+   exact 2.2/4.3 : none
+   +/-0.05 Hz    : [('same', 2, 4, '1.07500', '1.08750')]
+      implied h range for Vs 1800-1950: 413.8-453.5 m
+   +/-4 %        : [('same', 2, 4, '1.05600', '1.11800')]
+      implied h range for Vs 1800-1950: 402.5-461.6 m
+   +/-2 %        : [('same', 2, 4, '1.07800', '1.09650')]
+      implied h range for Vs 1800-1950: 410.4-452.2 m
+
+4) minimal symmetric relative tolerance, all same-parity pairs i<j<=12 (with Q):
+   same: (2,4) 1.15%, (2,6) 21.10%, (4,6) 32.82%, (2,8) 35.91%, (4,8) 35.91%, (2,10) 69.89%, (4,10) 69.89%, (6,8) 99.23%, (6,10) 99.23%, (2,12) 103.87%, (4,12) 103.87%, (6,12) 103.87%, (8,10) 165.64%, (8,12) 165.64%, (10,12) 232.05%
+   mixed: (3,5) 7.95%, (3,7) 18.92%, (1,3) 29.88%, (1,5) 43.79%, (3,9) 52.90%, (1,7) 56.35%, (1,9) 64.32%, (5,7) 66.03%, (5,9) 66.03%, (1,11) 86.88%, (3,11) 86.88%, (5,11) 86.88%, (7,9) 132.44%, (7,11) 132.44%, (9,11) 198.85%
+   best mixed pair: (3,5) d_min = 19/239 = 7.9498 %
+   (2,4) minimal absolute half-width: 1/30 Hz = 0.0333
+
+5) controls
+   synthetic 1.0/3.0 Hz exact, with Q: [('mixed', 1, 3)]
+   synthetic 1.0/3.0 Hz exact, no Q limit: [('mixed', 1, 3), ('same', 2, 6), ('mixed', 3, 9), ('same', 4, 12)]
+   synthetic 2.2/4.4 Hz exact: [('same', 2, 4)]
+   mixed 2.2/3 and 4.3/5 in Q? True True equal? False
+   no thickness prior, h=880: 4q, 8q = 2.159090909090909 4.318181818181818 | Table 1 bedrock top = 870 m
+
+6) Table 1 Vp/Vs = 2 -> Vp/(2h) at h=440: 4.3182 Hz = S n=2 4.3182 Hz
+   ice/water P impedance ratio: 2.274

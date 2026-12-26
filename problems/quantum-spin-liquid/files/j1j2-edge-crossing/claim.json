@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "statement": "4×4 方格上，若最低激发单重态与三重态能差 F 随 g 连续严格递减，且随 a 递增、随 b 递减，则仅凭给定的两个角点数值及共同绝对误差界，能保证每对固定跨边比例都有内部唯一交叉，当且仅当左端最小值的下界严格为正且右端最大值的上界严格为负。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/j1j2-edge-crossing.md",
+    "version": "2026-12-26, j1j2-edge-crossing",
+    "locator": "依据中的最坏角点判据与能差表，附录 bounds.md 和 certify.py 的 summary、secants"
+  },
+  "assumptions": [
+    "g 从 0.50 扫到 0.55。a 和 b 各在给定的闭区间内，区间都包含于 [0,0.1]，每次扫描固定 a,b。F=Es−Et，总能量单位为 J1。",
+    "端点误差按最坏情况处理，两个角点的闭误差区间分别作为唯一的符号信息。示例数值取自 certify.py 的有理数包围结果，展示到小数点后 12 位，逐个核验误差小于 10 的负 12 次方。",
+    "严格单调性和能级标识来自研究中的矩阵检验。本式只做最后的符号推断。"
+  ],
+  "falsifier": "在连续性、单调性和输入误差界成立时，若判据通过却有允许的固定比例使端点同号、端点简并或出现多个内部零点，可推翻充分性。若判据未通过，但对两个闭误差区间允许的每对值仍必有左正右负，可推翻区间判号的必要性。",
+  "limitations": [
+    "假值表示这两条带误差的数据无法给出保证。误差区间触及零时，真实能差仍可能有严格符号。",
+    "复算不会重建矩阵或检查能级完整性。参数随 g 改变、更多格点或其它边界键均在范围外。"
+  ],
+  "method": {
+    "name": "用最坏角点的误差区间检验内部交叉",
+    "description": "F 随 g 和 b 递减、随 a 递增。左端取最小 a 与最大 b，右端取最大 a 与最小 b。两个能差的闭误差区间必须分别在零点两侧。",
+    "variables": {
+      "left": {
+        "type": "rational",
+        "unit": "J1",
+        "description": "g=0.50 时 F 最小角点的近似值"
+      },
+      "right": {
+        "type": "rational",
+        "unit": "J1",
+        "description": "g=0.55 时 F 最大角点的近似值"
+      },
+      "err": {
+        "type": "rational",
+        "unit": "J1",
+        "description": "每个 F 的绝对误差上界，含显示舍入"
+      }
+    },
+    "domain": "err >= 0",
+    "expression": "left - err > 0 and right + err < 0",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "开边界",
+      "kind": "example",
+      "inputs": {
+        "left": "0.040520018833",
+        "right": "-0.047352900169",
+        "err": "0.000000000001"
+      },
+      "expected": true
+    },
+    {
+      "name": "两类各不超过百分之二",
+      "kind": "positive",
+      "inputs": {
+        "left": "0.015991389790",
+        "right": "-0.032847570603",
+        "err": "0.000000000001"
+      },
+      "expected": true
+    },
+    {
+      "name": "两类各不超过百分之十",
+      "kind": "negative",
+      "inputs": {
+        "left": "-0.082172658683",
+        "right": "0.028116445463",
+        "err": "0.000000000001"
+      },
+      "expected": false
+    },
+    {
+      "name": "只允许最近邻恢复至多一成",
+      "kind": "negative",
+      "inputs": {
+        "left": "0.040520018833",
+        "right": "0.028116445463",
+        "err": "0.000000000001"
+      },
+      "expected": false
+    },
+    {
+      "name": "只允许对角恢复至多一成",
+      "kind": "negative",
+      "inputs": {
+        "left": "-0.082172658683",
+        "right": "-0.047352900169",
+        "err": "0.000000000001"
+      },
+      "expected": false
+    },
+    {
+      "name": "合成对照，左端下界等于零",
+      "kind": "boundary",
+      "inputs": {
+        "left": "0.01",
+        "right": "-0.03",
+        "err": "0.01"
+      },
+      "expected": false
+    },
+    {
+      "name": "合成对照，右端上界等于零",
+      "kind": "boundary",
+      "inputs": {
+        "left": "0.03",
+        "right": "-0.01",
+        "err": "0.01"
+      },
+      "expected": false
+    },
+    {
+      "name": "合成对照，左端误差跨零",
+      "kind": "negative",
+      "inputs": {
+        "left": "0.005",
+        "right": "-0.03",
+        "err": "0.01"
+      },
+      "expected": false
+    },
+    {
+      "name": "合成对照，右端误差跨零",
+      "kind": "negative",
+      "inputs": {
+        "left": "0.03",
+        "right": "-0.005",
+        "err": "0.01"
+      },
+      "expected": false
+    },
+    {
+      "name": "合成对照，零误差异号",
+      "kind": "positive",
+      "inputs": {
+        "left": "1/200",
+        "right": "-1/400",
+        "err": 0
+      },
+      "expected": true
+    },
+    {
+      "name": "合成对照，误差不能为负",
+      "kind": "invalid",
+      "inputs": {
+        "left": 1,
+        "right": -1,
+        "err": -1
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "忽略误差界",
+      "expression": "left > 0 and right < 0"
+    },
+    {
+      "name": "只要求名义端点异号",
+      "expression": "left * right < 0"
+    },
+    {
+      "name": "只看左端",
+      "expression": "left - err > 0"
+    },
+    {
+      "name": "只看右端",
+      "expression": "right + err < 0"
+    }
+  ]
+}

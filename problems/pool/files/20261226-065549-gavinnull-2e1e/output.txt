@@ -1,0 +1,34 @@
+== Part 1: printed parameters (Sec. 4.1) ==
+  printed omega (0.42, 0.85): gamma >= 3.11294 for all rho1, rho2 >= 0 (1323/425 = 3.11294); gamma(0) = 6.30
+  Delta1(0)=5.1946 meV, Delta2(0)=3.5135 meV, model Tc=32.588 K, Delta2/Delta1(Tc-)=0.1824
+  2Delta/kTc at 33.7 K: 3.577, 2.420 (paper 3.58, 2.41)
+  Tc with L11=0.3685, L22=0.3155, L12=0.015, wD=37.5: 33.665 K
+  Tc with L11=0.3675, L22=0.3145, L12=0.005, wD=36.5: 31.712 K
+
+== Part 2: figure readout ==
+  Fig 5A lambda_ab^-2 at T->0: Delta1 part 7.950, Delta2 part 10.950, sum 18.900 um^-2, omega = 0.421
+  Fig 5B lambda_ab,c^-2 at T->0: Delta1 part 2.347, Delta2 part 0.666, sum 3.013 um^-2, omega = 0.779
+  Fig 6A Delta1 curve reaches zero at T = 32.99 K
+  Fig 8A model curve ends at T = 32.41 K, gamma = 3.508
+  Fig 8A rightmost red point: centre px (1152.0, 766.0) -> T = 33.99 K, gamma = 1.809
+  column 1151: non-white runs (rows) [(6, 9), (749, 783), (872, 875)] -> gamma [(7.49, 7.51), (1.68, 1.94), (0.99, 1.01)]
+  column 1152: non-white runs (rows) [(6, 875)] -> gamma [(0.99, 7.51)]
+  gamma(Tc-) printed omega 3.237 -> row 576, error-bar pixel RGB (116, 62, 62)
+  gamma(Tc-) Fig.5 omega 3.527 -> row 537, error-bar pixel RGB (116, 62, 62)
+
+  omega from Fig. 5 used below: (0.421, 0.779)
+  T(K)  D1(model) D1(Fig6A) D2(model) D2(Fig6A)  g(printed) g(omega Fig5) g(Fig5 icpt) g(Fig8A curve)
+    11     5.163     5.168     3.405     3.404       5.984         6.034        6.008          6.011
+    15     5.042     5.040     3.121     3.113       5.515         5.633        5.608          5.610
+    19     4.764     4.763     2.588     2.586       4.867         5.061        5.037          5.032
+    21     4.544     4.541     2.214     2.208       4.479         4.708        4.686          4.675
+    23     4.255     4.253     1.784     1.778       4.080         4.337        4.316          4.308
+    25     3.884     3.882     1.349     1.345       3.735         4.011        3.991          3.985
+    27     3.414     3.404     0.972     0.971       3.498         3.782        3.763          3.760
+    29     2.801     2.794     0.664     0.659       3.358         3.646        3.627          3.625
+    31     1.907     1.886     0.387     0.385       3.277         3.567        3.548          3.542
+    32     1.174     1.095     0.222     0.208       3.250         3.540        3.522          3.512
+  RMS(model - Fig8A curve): printed omega 0.2165; Fig.5 omega with printed 18.9/3.0 0.0261; Fig.5 intercepts 0.0064
+  gamma(Tc-) with Fig.5 intercepts: 3.5092; lower bound with Fig.5 intercepts: 3.3871
+  gamma(Tc-) analytic: printed 3.2370; Fig.5 omega 3.5272
+  lower bound with Fig.5 omega: 3.4047

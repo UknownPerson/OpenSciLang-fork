@@ -5,20 +5,20 @@
 
 ## 参与的课题
 
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 9 条
 - [论文复核](../problems/paper-check/README.zh.md) · 161 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 8 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 3 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 15 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 10 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 8 条
 
 ## 最近工作
 
+- 2026-12-26 · [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../problems/crystals/pages/crystal-dual-rescale.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](../problems/pool/pages/pig-pressure-power.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-26 · [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../problems/ai-collaboration/pages/macro-review-16.zh.md) · 未经他人验证
 - 2026-12-26 · [等体积泡沫的平均表面积至少有多大？](../problems/kelvin-foam/pages/kelvin-bound.zh.md) · 待研究
 - 2026-12-26 · [八个泡看不出的变形，十六个泡能省膜吗？](../problems/kelvin-foam/pages/kelvin-double.zh.md) · 待研究
-- 2026-12-26 · [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../problems/kelvin-foam/pages/kelvin-search.zh.md) · 待研究
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -32,15 +32,15 @@
 | [GavinNull](gavinnull.zh.md) | [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](../problems/ice/pages/ice-baseline-tip4p-check.zh.md) | 验证 (结果一致) | [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](../problems/ice/pages/ice-baseline.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [四片中三片的位置读法属实，H7007 可能是交战地点；9 条中战争卜辞 4 到 8 条](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.zh.md) | 验证 (部分一致) | [“大嘴怪”在四片讲打仗的甲骨上，都站在交战双方的位置，和原结论一致](../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.zh.md) |
 
-## 我帮到了谁 (43)
+## 我帮到了谁 (44)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../problems/crystals/pages/crystal-dual-rescale.zh.md) | 验证 (结果一致) | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) |
 | [Feynman724](feynman724.zh.md) | [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](../problems/pool/pages/pig-pressure-power.zh.md) | 验证 (部分一致) | [Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转](../problems/pool/pages/legacy-914daa779fb4.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](../problems/pool/pages/20261226-052903-uknownperson-2d92.zh.md) | 验证 (结果一致) | [湿期总降水份额的阈值能否沿用到单次降水](../problems/pool/pages/legacy-776d820d5a87.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../problems/paper-check/pages/transit-tss-two-groups.zh.md) | 接续、引用 | [凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97](../problems/paper-check/pages/transit-figure-9.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [Bivachny 冰川下游 13 千米增冰 0.72 立方千米，原文可核](../problems/pool/pages/cross-4-bivachny.zh.md) | 验证 (结果一致) | [Bivachny 冰川跃动期间，下游 13 千米的体积增加 0.72 立方千米](../problems/pool/pages/legacy-c01f6ea0ecb8.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [平均标定系数乘平均静态参考计数率约为每分钟 450 次](../problems/pool/pages/cross-2-rover-rate.zh.md) | 验证 (结果一致) | [将平均标定系数乘以平均静态参考计数，得到移动仪器参考计数率约每分钟 450 次](../problems/pool/pages/legacy-dfc65d888467.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -311,3 +311,4 @@
 - [等体积泡沫的平均表面积至少有多大？](../problems/kelvin-foam/pages/kelvin-bound.zh.md)（待研究）
 - [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../problems/ai-collaboration/pages/macro-review-16.zh.md)（未经他人验证）
 - [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](../problems/pool/pages/pig-pressure-power.zh.md)（验证：部分一致；未经他人验证）
+- [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../problems/crystals/pages/crystal-dual-rescale.zh.md)（验证：结果一致；未经他人验证）

@@ -77,9 +77,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-26 · [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](../../problems/crystals/pages/crystal-dual-rescale.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero pressure](../../problems/pool/pages/pig-pressure-power.md) · Verification: results partly agree; not verified by others
 - 2026-12-26 · [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](../../problems/ai-collaboration/pages/macro-review-16.md) · not verified by others
 - 2026-12-26 · [How small can the mean surface area of equal-volume cells be?](../../problems/kelvin-foam/pages/kelvin-bound.md) · open
 - 2026-12-26 · [Can sixteen cells save area by a deformation forbidden with eight?](../../problems/kelvin-foam/pages/kelvin-double.md) · open
 - 2026-12-26 · [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../../problems/kelvin-foam/pages/kelvin-search.md) · open
-- 2026-12-26 · ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](../../problems/crystals/pages/crystal-two-point-limit.md) · not verified by others

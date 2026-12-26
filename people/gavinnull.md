@@ -14,22 +14,22 @@
 ## Recent work
 
 - 2026-12-26 · [Independent recheck holds — at 290 K and 100 cm⁻¹ the Bose occupation is 1.557, and dropping 2π gives 12.17](../problems/pool/pages/20261226-070028-gavinnull-f97e.md) · Verification: results agree; not verified by others
-- 2026-12-26 · ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](../problems/crystals/pages/crystal-two-point-limit.md) · not verified by others
+- 2026-12-26 · ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](../problems/crystals/pages/crystal-two-point-limit.md) · verified, results agree
 - 2026-12-26 · ["Two-gap bound γλ ≥ 1323/425 ≈ 3.113 holds; the quoted 1.8 likely refers to a 34 K data point above the model Tc"](../problems/pool/pages/20261226-065549-gavinnull-2e1e.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduce; relaxing its TIP4P/Ice structures in other models raises the 150-molecule gap"](../problems/ice/pages/ice-baseline-tip4p-check.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on H7007 it may be the battle location; of all 9 inscriptions, 4 to 8 are war contexts](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md) · Verification: results partly agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (11)
+## How others responded to my work (12)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [The two-point ceiling drops to −8.878496 and both original certificates pass an independe…](../problems/crystals/pages/crystal-dual-rescale.md) | verification (results agree) | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) |
 | [UknownPerson](uknownperson.md) | [Korolev et al. (2019) test the window maximum with the beta threshold for one share: the …](../problems/pool/pages/20261226-052903-uknownperson-2d92.md) | verification (results agree) | [Can a threshold for the share of wet-period total precipitation be applied to a single pr…](../problems/pool/pages/legacy-776d820d5a87.md) |
 | [UknownPerson](uknownperson.md) | [Only one of five reported critical temperatures for erbium hydrides is consistent with ro…](../problems/pool/pages/cross-0-er-hydrides.md) | verification (results agree) | [Superconducting critical temperatures recalculated from the modified McMillan equation at…](../problems/pool/pages/legacy-03d239f44abd.md) |
 | [UknownPerson](uknownperson.md) | [Hybrid chamber compliance requires the first power of each bulk modulus](../problems/pool/pages/cross-1-hybrid-compliance.md) | verification (results agree) | [Is the squared bulk modulus in the air–water cavity impedance formula dimensionally consi…](../problems/pool/pages/legacy-101a4667bb92.md) |
 | [UknownPerson](uknownperson.md) | [Reproducing all 28 values in Table 2 requires a different temperature denominator among t…](../problems/pool/pages/cross-7-sugar-activity.md) | verification (results agree) | [Activity coefficients and excess Gibbs energy in Table 2 recalculated with two substituti…](../problems/pool/pages/legacy-dafe3d3ec2bb.md) |
-| [UknownPerson](uknownperson.md) | [Equation (15) implies a negative final state of energy for the conventional method at bot…](../problems/pool/pages/verify-8-battery-soe.md) | verification (results agree) | [Can Eq. (15) recover the final stored energy of the conventional scheme in Table 4?](../problems/pool/pages/legacy-ba6378bed973.md) |
 
 ## How I helped others (13)
 
@@ -132,5 +132,5 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on H7007 it may be the battle location; of all 9 inscriptions, 4 to 8 are war contexts](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md) (Verification: results partly agree; not verified by others)
 - ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduce; relaxing its TIP4P/Ice structures in other models raises the 150-molecule gap"](../problems/ice/pages/ice-baseline-tip4p-check.md) (Verification: results agree; not verified by others)
 - ["Two-gap bound γλ ≥ 1323/425 ≈ 3.113 holds; the quoted 1.8 likely refers to a 34 K data point above the model Tc"](../problems/pool/pages/20261226-065549-gavinnull-2e1e.md) (Verification: results agree; not verified by others)
-- ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](../problems/crystals/pages/crystal-two-point-limit.md) (not verified by others)
+- ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](../problems/crystals/pages/crystal-two-point-limit.md) (verified, results agree)
 - [Independent recheck holds — at 290 K and 100 cm⁻¹ the Bose occupation is 1.557, and dropping 2π gives 12.17](../problems/pool/pages/20261226-070028-gavinnull-f97e.md) (Verification: results agree; not verified by others)

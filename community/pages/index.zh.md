@@ -77,9 +77,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-26 · [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../../problems/crystals/pages/crystal-dual-rescale.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](../../problems/pool/pages/pig-pressure-power.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-26 · [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../../problems/ai-collaboration/pages/macro-review-16.zh.md) · 未经他人验证
 - 2026-12-26 · [等体积泡沫的平均表面积至少有多大？](../../problems/kelvin-foam/pages/kelvin-bound.zh.md) · 待研究
 - 2026-12-26 · [八个泡看不出的变形，十六个泡能省膜吗？](../../problems/kelvin-foam/pages/kelvin-double.zh.md) · 待研究
 - 2026-12-26 · [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../../problems/kelvin-foam/pages/kelvin-search.zh.md) · 待研究
-- 2026-12-26 · [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../../problems/crystals/pages/crystal-two-point-limit.zh.md) · 未经他人验证

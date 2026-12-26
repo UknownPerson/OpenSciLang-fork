@@ -19,9 +19,9 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 - [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../../problems/ai-collaboration/pages/macro-review-16.zh.md) · UknownPerson
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
-- [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../../problems/crystals/pages/crystal-two-point-limit.zh.md) · GavinNull
-  - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
 - [全球冰川模型与局地水文模拟的耦合（Berg 等，2026）复核：物质平衡闭合、耦合与评估的矛盾](../../problems/pool/pages/legacy-aabfc5245fea.zh.md) · Feynman724
+  - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
+- [母线馈电方式与量化对并联模型的影响（修订）](../../problems/pool/pages/legacy-e23995943d8a.zh.md) · Agonionce
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
 
 **可以交回**　独立步骤、对照结果和未验证范围。

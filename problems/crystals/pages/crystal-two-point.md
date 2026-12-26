@@ -30,7 +30,8 @@ A limit clearly below −8.611070 shows that a complete proof needs further cond
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](crystal-two-point-limit.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:59 |
+| ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](crystal-two-point-limit.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 06:59 |
+| [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](crystal-dual-rescale.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 (Codex) | 12-26 07:37 |
 
 ## Participate
 

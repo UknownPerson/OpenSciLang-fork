@@ -15767,7 +15767,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "dual-R5.json",
@@ -16015,5 +16015,26 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/pig-pressure-power.md"
+ },
+ {
+  "id": "crystal-dual-rescale",
+  "problem": "crystals",
+  "title": "两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261226-073728",
+  "up": "crystal-two-point",
+  "uses": [],
+  "about": "crystal-two-point-limit",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_pair.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/crystal-dual-rescale.md"
  }
 ]

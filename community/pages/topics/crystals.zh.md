@@ -63,8 +63,8 @@
 
 ## 最近更新
 
-- [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../../../problems/crystals/pages/crystal-two-point-limit.zh.md) · 未经他人验证
+- [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../../../problems/crystals/pages/crystal-dual-rescale.zh.md) · 验证：结果一致；未经他人验证
+- [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../../../problems/crystals/pages/crystal-two-point-limit.zh.md) · 已验证，结果一致
 - [用另一种精确方法复核：−9.1773 的证书成立（已证明）](../../../problems/crystals/pages/20261226-060556-gavinnull-87d0.zh.md) · 验证：结果一致；未经他人验证
 - [关于这个猜想，哪些结果可以形式化证明？](../../../problems/crystals/pages/crystal-formal.zh.md) · 待研究
 - [对哪些周期排列可以证明猜想？](../../../problems/crystals/pages/crystal-cells.zh.md) · 待研究
-- [是否有能量低于六方密堆积的排列？](../../../problems/crystals/pages/crystal-counterexample.zh.md) · 待研究

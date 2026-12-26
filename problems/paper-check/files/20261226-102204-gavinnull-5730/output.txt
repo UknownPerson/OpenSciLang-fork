@@ -1,0 +1,31 @@
+== main case: T=5772 K, R=6.957e8 m ==
+model T at 1 au [K]: 287.0635  implied k for Earth 288.15 K at a=1.00000261: 1.1343
+planet    model_C   |D|_K   %C(NASA)  %K(NASA)  %K(model) %C(model) %F(NASA)
+Mercury    188.24  21.238   12.7177    4.8253    4.6032   11.2828   11.3601
+Venus       64.38 399.623   86.1257   54.2120  118.3976  620.7589   82.9437
+Earth       13.91   1.087    7.2460    0.3772    0.3786    7.8121    3.3160
+Mars       -40.59  24.406   37.5470   11.7250   10.4945   60.1204   51.6824
+Jupiter   -147.30  37.299   33.9084   22.8619   29.6377   25.3221   40.4450
+Saturn    -180.19  40.194   28.7097   30.1867   43.2392   22.3058   32.8857
+Uranus    -207.62  12.619    6.4710   16.1466   19.2557    6.0777    6.7854
+Neptune   -220.80  20.801   10.4003   28.4355   39.7341    9.4205   10.7397
+pC   excl. Venus: min 6.4710 (Uranus)  max 37.5470 (Mars)
+pK   excl. Venus: min 0.3772 (Earth)  max 30.1867 (Saturn)
+pKm  excl. Venus: min 0.3786 (Earth)  max 43.2392 (Saturn)
+pCm  excl. Venus: min 6.0777 (Uranus)  max 60.1204 (Mars)
+pF   excl. Venus: min 3.3160 (Earth)  max 51.6824 (Mars)
+pK excl. Venus+Earth: min 4.8253 Mercury
+pC incl. Venus: max 86.1257 Venus
+
+== habitable zone of the Sun (100 C inner, 0 C outer) ==
+inner 0.59182 outer 1.10447 width 0.51265 midpoint 0.84814
+
+== sensitivity of endpoints (excl. Venus) to solar T and R ==
+T=5770 R=6.9570e+08: C-denom 6.483(Uranus)-37.423(Mars) -> round 6-37, trunc 6-37 | K-denom 0.412(Earth)-30.211(Saturn)
+T=5770 R=6.9600e+08: C-denom 6.475(Uranus)-37.500(Mars) -> round 6-38, trunc 6-37 | K-denom 0.390(Earth)-30.196(Saturn)
+T=5772 R=6.9570e+08: C-denom 6.471(Uranus)-37.547(Mars) -> round 6-38, trunc 6-37 | K-denom 0.377(Earth)-30.187(Saturn)
+T=5772 R=6.9600e+08: C-denom 6.464(Uranus)-37.624(Mars) -> round 6-38, trunc 6-37 | K-denom 0.356(Earth)-30.172(Saturn)
+T=5778 R=6.9570e+08: C-denom 5.257(Earth)-37.919(Mars) -> round 5-38, trunc 5-37 | K-denom 0.274(Earth)-30.114(Saturn)
+T=5778 R=6.9600e+08: C-denom 4.844(Earth)-37.996(Mars) -> round 5-38, trunc 4-37 | K-denom 0.252(Earth)-30.099(Saturn)
+T=5780 R=6.9570e+08: C-denom 4.594(Earth)-38.043(Mars) -> round 5-38, trunc 4-38 | K-denom 0.239(Earth)-30.090(Saturn)
+T=5780 R=6.9600e+08: C-denom 4.180(Earth)-38.120(Mars) -> round 4-38, trunc 4-38 | K-denom 0.218(Earth)-30.075(Saturn)

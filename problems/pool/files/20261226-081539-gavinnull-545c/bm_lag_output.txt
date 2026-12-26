@@ -1,0 +1,4 @@
+r=  1: mean H=0.9151 (sd 0.0025), mean C_js=0.1208 (sd 0.0029)
+r= 20: mean H=0.9133 (sd 0.0079), mean C_js=0.1234 (sd 0.0097)
+r=300: mean H=0.8694 (sd 0.0416), mean C_js=0.1847 (sd 0.0453)
+archived fbm_curve100_shannonjensen{20,300}.txt at Hurst 0.5: r=20 H=0.9128 C=0.1240; r=300 H=0.8734 C=0.1796

@@ -1,0 +1,86 @@
+== A. counts ==
+annual files 60 rows 11163 glaciers 60
+winter files 54 rows 49274 glaciers 54
+intermediate files 55 rows 13870 glaciers 55
+total rows 74307 glaciers 71 | paper Sect.4.1: 62304 = 10433 + 39873 + 11998
+production-date stamps (rows): {'20241029': 13546, '20251027': 42434, 'other': 18327, 'UNPARSED:pers_intermediate.dat': 4}
+
+== B. Eq.(2) literal vs archive quadrature ==
+rows with err/rerr/derr 74307 max |err-hypot| 210.6045687928156 n(>1.5) 9534
+b<0 rows 16624 | literal radicand<0 (archive-implied rel. sigma_density): 3178 | literal radicand < sigma_reading^2 (incl. negative radicands): 15768
+literal radicand<0 with Table 1 percentages: all 3216 annual 1556
+
+== C. implied relative density error by density_quality (derr / (|raw|*rho/100)) ==
+dens_q 0 n 187 Table1 0.12 most common implied: [(0.12, 186), (0.11, 1)]
+dens_q 1 n 11827 Table1 0.015 most common implied: [(0.01, 10838), (0.0, 872), (0.02, 116)]
+dens_q 2 n 1235 Table1 0.05 most common implied: [(0.05, 1153), (0.0, 44), (0.04, 23)]
+dens_q 3 n 47426 Table1 0.08 most common implied: [(0.08, 47265), (0.07, 131), (0.06, 16)]
+dens_q 4 n 1568 Table1 0.12 most common implied: [(0.12, 1477), (0.11, 56), (0.1, 19)]
+dens_q 5 n 2244 Table1 0.1 most common implied: [(0.1, 2236), (0.11, 4), (0.09, 2)]
+dens_q 6 n 9129 Table1 0.12 most common implied: [(0.12, 7574), (0.11, 1104), (0.1, 269)]
+meas_t=7 rows 1272 example rerr/(rho/100) cm: [(2.0, 1142), (1.8, 6), (1.7, 4)]
+meas_t codes {1.0: 20053, 6.0: 1433, 3.0: 740, 2.0: 35443, 8.0: 304, 0.0: 58, 4.0: 14905, 5.0: 99, 7.0: 1272}
+meas_q codes {1.0: 55243, 5.0: 50, 2.0: 18646, 4.0: 285, 3.0: 77, 0.0: 6}
+
+== D. density model actually used for dens_q=6 ==
+winter n 1234 | |rho-README|<=1: 28 <=2: 63 | |rho-Eq1|<=2: 0 median |rho-Eq1| 56.2 | rho mean 428.6 min 309.0 max 814.0 n(rho==539) 1 n(<539) 1184
+annual n 1748 | |rho-README|<=1: 46 <=2: 74 | |rho-Eq1|<=2: 0 median |rho-Eq1| 82.4 | rho mean 538.7 min 498.0 max 544.0 n(rho==539) 1716 n(<539) 29
+intermediate n 6680 | |rho-README|<=1: 6680 <=2: 6680 | |rho-Eq1|<=2: 113 median |rho-Eq1| 59.8 | rho mean 476.8 min 358.0 max 596.0 n(rho==539) 33 n(<539) 5765
+
+== E. unit consistency raw*rho/100 vs mb_we ==
+rows with ratio ~10: 0 Counter()
+unteraar_annual rows 109 years [1997, 1998, 1999] raw range -802.0 -73.0 we range -7219.0 -659.0
+min-raw row L48 {'name': '100', 'date0': '19971019', 'date1': '19980904', 'raw': -802.0, 'rho': 900.0, 'densq': 1.0, 'we': -7219.0, 'err': 117.0, 'rerr': 45.0, 'derr': 108.0}
+sign flips raw*we<0: 0 Counter()
+raw==0 & we!=0 (anomaly predicate; rows with raw==0 and we==0 are not counted): 0
+negative period rows: Counter({'corvatsch_intermediate.dat': 4, 'pers_intermediate.dat': 1, 'silvretta_intermediate.dat': 1})
+
+== F. effect of Unteraar on annual uncertainty statistics ==
+annual n 11163 mean err archived 118.86 corrected 118.86 | median archived 66.0 corrected 66.0
+unteraar mean err archived 75.41 corrected 75.41 ratio of means 1.0
+total reduction from Unteraar rows only 0.0 mm; / annual n = 0.0 mm
+1991-2000 (date1 year) n 628 mean err archived 122.65 corrected 122.65
+1990-1999 n 612 mean err archived 122.85 corrected 122.85
+ablation n 8430 mean err 114.9 mean(err)/mean(|we|) % 4.44 corrected 4.44 | mean(err/|we|) % 11.21
+accumulation n 2649 mean err 130.1 mean(err)/mean(|we|) % 15.31 corrected 15.31 | mean(err/|we|) % 36.14
+winter n 49274 mean err 200.1 median 197.0
+
+== G. Table 2 direct snow densities (dens_q=2, we>100 mm) per decade ==
+annual all years 344 | 1951-2020 by decade [15, 50, 40, 34, 37, 54, 71] sum 301
+winter all years 593 | 1951-2020 by decade [41, 40, 19, 14, 20, 94, 193] sum 421
+intermediate all years 198 | 1951-2020 by decade [0, 0, 0, 0, 0, 26, 97] sum 123
+paper Table 2: n_ann 15,50,42,35,37,54,77 (310); n_win 41,40,19,14,20,103,211 (448); Sect 3.2.3: 344 annual, 471 winter
+
+== H. supplementary ==
+unteraar derr/(0.02|we|): min 0.683 max 0.750; all dens_q: Counter({1.0: 109})
+unteraar mb_err ratio archived/corrected: min 1.00 max 1.00
+annual rows with rho==539 by dens_q: {6.0: 1716, 2.0: 1}
+annual accumulation rows by dens_q: {3.0: 24, 6.0: 1715, 2.0: 363, 1.0: 50, 4.0: 10, 5.0: 481, 0.0: 6}
+annual err percentiles 2.5/25/50/75/97.5: 30.0 [50.0, 66.0, 124.0] 410.9
+ablation median(err/|we|) % 3.38 accumulation 12.97
+
+== I. dens_q=6 against later-release README formula and paper Eq.(1) ==
+winter n 1234 | <=2 kg/m3 of r2025-README regression: 864 | <=2 of paper Eq.1: 0 | rho==539: 1
+annual n 1748 | <=2 kg/m3 of r2025-README regression: 43 | <=2 of paper Eq.1: 0 | rho==539: 1716
+rows with date1 year <= 2021 by category: {'annual': 10477, 'winter': 41115, 'intermediate': 12207}
+dens_q=1 implied pct (rows<=2021): [(0.015, 6750), (0.014, 1991), (0.0, 865)]
+
+== J. OLS refit of winter density on DOY, z, snow depth (dens_q=2, we>100 mm, winter files) ==
+n 593 rho = 242.98 + 1.2371*doy + -0.0113*z + 0.1895*d ; R2 0.450
+
+== K. dens_q=6 density_error: r2021 README L92 formula vs flat percentages ==
+winter n 1234 | derr within 2 mm of README-L92 formula: 80 | of 10 %: 3 | of 12 %: 1234
+annual n 1715 | derr within 2 mm of README-L92 formula: 664 | of 10 %: 236 | of 12 %: 1715
+intermediate n 6180 | derr within 2 mm of README-L92 formula: 3504 | of 10 %: 1535 | of 12 %: 6180
+aletsch_winter 19190409 L12: raw 600 rho 431 derr 310 | L92 347.47 | 10% 258.6 | 12% 310.32
+
+== L. replacing vs excluding Unteraar; zero raw; dens_q=4 tolerance counts; 9.55x ties ==
+all annual n 11163 archived 118.86 | replaced 118.86 | excluded n 11163 118.86
+1990-1999 n 612 archived 122.85 | replaced 122.85 | excluded n 612 122.85
+ablation n 8430 archived 114.89 | replaced 114.89 | excluded n 8430 114.89 | excluded mean(err)/mean(|we|) % 4.44
+raw==0 rows (any we) by category: {'annual': 84, 'winter': 53, 'intermediate': 554} | of which we!=0: 0
+dens_q=4 rows incl. raw==0: 1587 | raw==0: 19
+  derr within 1/2 mm of 8 %: 52 83
+  derr within 1/2 mm of 10 %: 95 146
+  derr within 1/2 mm of 12 %: 1549 1585
+unteraar rows with ratio rounding to >=9.55: [] | >=9.5: 0 | >=9.0: 0 | median 1.0

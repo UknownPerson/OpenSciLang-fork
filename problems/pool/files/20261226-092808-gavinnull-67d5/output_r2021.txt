@@ -1,0 +1,86 @@
+== A. counts ==
+annual files 55 rows 10433 glaciers 55
+winter files 44 rows 39715 glaciers 44
+intermediate files 46 rows 11998 glaciers 46
+total rows 62146 glaciers 63 | paper Sect.4.1: 62304 = 10433 + 39873 + 11998
+production-date stamps (rows): {'20210415': 10320, '20200415': 4756, '20211117': 47070}
+
+== B. Eq.(2) literal vs archive quadrature ==
+rows with err/rerr/derr 62146 max |err-hypot| 1.3785362682903894 n(>1.5) 0
+b<0 rows 14917 | literal radicand<0 (archive-implied rel. sigma_density): 3611 | literal radicand < sigma_reading^2 (incl. negative radicands): 14407
+literal radicand<0 with Table 1 percentages: all 3053 annual 1512
+
+== C. implied relative density error by density_quality (derr / (|raw|*rho/100)) ==
+dens_q 0 n 212 Table1 0.12 most common implied: [(0.1, 212)]
+dens_q 1 n 10304 Table1 0.015 most common implied: [(0.02, 9392), (0.0, 512), (0.01, 399)]
+dens_q 2 n 819 Table1 0.05 most common implied: [(0.05, 738), (0.08, 46), (0.04, 18)]
+dens_q 3 n 36450 Table1 0.08 most common implied: [(0.08, 36381), (0.07, 52), (0.06, 12)]
+dens_q 4 n 1027 Table1 0.12 most common implied: [(0.1, 814), (0.08, 161), (0.09, 46)]
+dens_q 5 n 2008 Table1 0.1 most common implied: [(0.1, 1986), (0.02, 19), (0.01, 1)]
+dens_q 6 n 10684 Table1 0.12 most common implied: [(0.1, 9402), (0.09, 909), (0.08, 257)]
+meas_t=7 rows 1012 example rerr/(rho/100) cm: [(2.0, 1012)]
+meas_t codes {1.0: 18386, 6.0: 1433, 2.0: 26713, 3.0: 225, 8.0: 309, 9.0: 58, 5.0: 3, 4.0: 14007, 7.0: 1012}
+meas_q codes {1.0: 44290, 5.0: 49, 2.0: 17471, 4.0: 282, 3.0: 41, 6.0: 10, 8.0: 1, 0.0: 2}
+
+== D. density model actually used for dens_q=6 ==
+winter n 2774 | |rho-README|<=1: 2407 <=2: 2667 | |rho-Eq1|<=2: 35 median |rho-Eq1| 39.1 | rho mean 436.9 min 372.0 max 511.0 n(rho==539) 0 n(<539) 2774
+annual n 1763 | |rho-README|<=1: 1646 <=2: 1753 | |rho-Eq1|<=2: 0 median |rho-Eq1| 98.2 | rho mean 522.1 min 480.0 max 584.0 n(rho==539) 8 n(<539) 1707
+intermediate n 6680 | |rho-README|<=1: 6680 <=2: 6680 | |rho-Eq1|<=2: 113 median |rho-Eq1| 59.8 | rho mean 476.8 min 358.0 max 596.0 n(rho==539) 33 n(<539) 5765
+
+== E. unit consistency raw*rho/100 vs mb_we ==
+rows with ratio ~10: 111 Counter({'unteraar_annual.dat': 109, 'blauschnee_annual.dat': 1, 'gries_annual.dat': 1})
+unteraar_annual rows 109 years [1997, 1998, 1999] raw range -8022.0 -733.0 we range -7220.0 -660.0
+min-raw row L48 {'name': '100', 'date0': '19971019', 'date1': '19980904', 'raw': -8022.0, 'rho': 900.0, 'densq': 1.0, 'we': -7220.0, 'err': 1444.0, 'rerr': 45.0, 'derr': 1443.0}
+sign flips raw*we<0: 9 Counter({'joeri_intermediate.dat': 5, 'blauschnee_annual.dat': 3, 'tiefen_annual.dat': 1})
+raw==0 & we!=0 (anomaly predicate; rows with raw==0 and we==0 are not counted): 14
+negative period rows: Counter({'cantun_intermediate.dat': 44})
+
+== F. effect of Unteraar on annual uncertainty statistics ==
+annual n 10433 mean err archived 130.97 corrected 123.61 | median archived 73.0 corrected 73.0
+unteraar mean err archived 796.5 corrected 92.65 ratio of means 8.597
+total reduction from Unteraar rows only 76720.25 mm; / annual n = 7.354 mm
+1991-2000 (date1 year) n 628 mean err archived 255.06 corrected 132.89
+1990-1999 n 612 mean err archived 257.77 corrected 132.41
+ablation n 7713 mean err 134.0 mean(err)/mean(|we|) % 5.33 corrected 4.93 | mean(err/|we|) % 13.2
+accumulation n 2638 mean err 120.9 mean(err)/mean(|we|) % 14.36 corrected 14.36 | mean(err/|we|) % 34.4
+winter n 39715 mean err 177.3 median 171.0
+
+== G. Table 2 direct snow densities (dens_q=2, we>100 mm) per decade ==
+annual all years 338 | 1951-2020 by decade [15, 50, 40, 34, 37, 54, 75] sum 305
+winter all years 285 | 1951-2020 by decade [41, 40, 19, 14, 11, 48, 104] sum 277
+intermediate all years 111 | 1951-2020 by decade [0, 0, 0, 0, 0, 26, 84] sum 110
+paper Table 2: n_ann 15,50,42,35,37,54,77 (310); n_win 41,40,19,14,20,103,211 (448); Sect 3.2.3: 344 annual, 471 winter
+
+== H. supplementary ==
+unteraar derr/(0.02|we|): min 9.924 max 10.000; all dens_q: Counter({1.0: 109})
+unteraar mb_err ratio archived/corrected: min 2.96 max 9.55
+annual rows with rho==539 by dens_q: {6.0: 8, 2.0: 1}
+annual accumulation rows by dens_q: {3.0: 21, 6.0: 1730, 2.0: 354, 1.0: 48, 4.0: 5, 5.0: 474, 0.0: 6}
+annual err percentiles 2.5/25/50/75/97.5: 28.0 [52.0, 73.0, 132.0] 635.0
+ablation median(err/|we|) % 3.96 accumulation 11.48
+
+== I. dens_q=6 against later-release README formula and paper Eq.(1) ==
+winter n 2774 | <=2 kg/m3 of r2025-README regression: 227 | <=2 of paper Eq.1: 35 | rho==539: 0
+annual n 1763 | <=2 kg/m3 of r2025-README regression: 1 | <=2 of paper Eq.1: 0 | rho==539: 8
+rows with date1 year <= 2021 by category: {'annual': 10433, 'winter': 39715, 'intermediate': 11998}
+dens_q=1 implied pct (rows<=2021): [(0.02, 6735), (0.019, 1978), (0.0, 512)]
+
+== J. OLS refit of winter density on DOY, z, snow depth (dens_q=2, we>100 mm, winter files) ==
+n 285 rho = 212.44 + 1.1301*doy + 0.0148*z + 0.1154*d ; R2 0.393
+
+== K. dens_q=6 density_error: r2021 README L92 formula vs flat percentages ==
+winter n 2774 | derr within 2 mm of README-L92 formula: 1 | of 10 %: 2774 | of 12 %: 1
+annual n 1730 | derr within 2 mm of README-L92 formula: 200 | of 10 %: 1730 | of 12 %: 144
+intermediate n 6180 | derr within 2 mm of README-L92 formula: 894 | of 10 %: 6180 | of 12 %: 884
+aletsch_winter 19190409 L12: raw 600 rho 431 derr 258 | L92 347.47 | 10% 258.6 | 12% 310.32
+
+== L. replacing vs excluding Unteraar; zero raw; dens_q=4 tolerance counts; 9.55x ties ==
+all annual n 10433 archived 130.97 | replaced 123.61 | excluded n 10324 123.94
+1990-1999 n 612 archived 257.77 | replaced 132.41 | excluded n 503 141.03
+ablation n 7713 archived 134.01 | replaced 124.06 | excluded n 7604 124.51 | excluded mean(err)/mean(|we|) % 4.99
+raw==0 rows (any we) by category: {'annual': 85, 'winter': 30, 'intermediate': 527} | of which we!=0: 14
+dens_q=4 rows incl. raw==0: 1044 | raw==0: 17
+  derr within 1/2 mm of 8 %: 230 258
+  derr within 1/2 mm of 10 %: 893 894
+  derr within 1/2 mm of 12 %: 41 81
+unteraar rows with ratio rounding to >=9.55: [(9.5471, 48)] | >=9.5: 2 | >=9.0: 29 | median 8.73

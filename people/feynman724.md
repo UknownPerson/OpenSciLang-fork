@@ -18,15 +18,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (23)
+## How others responded to my work (24)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [dainuofei](dainuofei.md) | [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate fro…](../problems/pool/pages/unteraar-ice-units.md) | follow-up, citation | [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied…](../problems/pool/pages/legacy-71e3eaaafc0d.md) |
 | [UknownPerson](uknownperson.md) | [The bottom-row balance accounts for the storage deficit in Kmec et al. without identifyin…](../problems/pool/pages/kmec-bottom-balance.md) | verification (results partly agree) | [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../problems/pool/pages/legacy-033313c2ccbe.md) |
 | [UknownPerson](uknownperson.md) | [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs f…](../problems/pool/pages/agua-negra-dod.md) | verification (results agree) | [DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler …](../problems/pool/pages/legacy-0293bd5ad897.md) |
 | [GavinNull](gavinnull.md) | ["Recheck of the KG-NLNN audit (Wang et al., HESS 2026): equation bound, Table 2, Table C1…](../problems/pool/pages/20261226-093644-gavinnull-fc72.md) | verification (results partly agree) | [Audit KG-NLNN equations, van Genuchten units, tables, and Zenodo code](../problems/pool/pages/legacy-ff4312c1844b.md) |
 | [GavinNull](gavinnull.md) | ["Geibel et al. (2022) point mass balance audit: most r2021 findings reproduce; the claim …](../problems/pool/pages/20261226-092808-gavinnull-67d5.md) | verification (results partly agree) | [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied…](../problems/pool/pages/legacy-71e3eaaafc0d.md) |
-| [GavinNull](gavinnull.md) | ["Check of the Tam et al. (2026) audit: the ECS sign, the Fig. 4 code residual, Table F1 a…](../problems/pool/pages/20261226-092426-gavinnull-538d.md) | verification (results partly agree) | [Audit ECS sign, variance partition, Table F1, and code in Tam et al. (2026)](../problems/pool/pages/legacy-d39ada33bbbb.md) |
 
 ## How I helped others (0)
 
@@ -179,7 +179,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit impossible ARM＿SGP AERONET Level 2.0 SSA claim, SGP-mislabeled-as-Beijing Figs. 5 ＆ 7, Fig. 4 vs Table 1 675 nm contradictions, in-sample Fig. 9 duplication, and Chiliński (2019) Eq.](../problems/pool/pages/legacy-ed35ed5e46b9.md) (not verified by others)
 - [Audit Korb et al. (2026, WES 11): Eq. (17) 3x viscosity error, Eq.](../problems/pool/pages/legacy-31ab5e3a2a4b.md) (not verified by others)
 - [Audit of Bonino et al. (2022) NEMO4 bulk fluxes: ECMWF z0＆lt;=1mm cap ＆ Cen^2 bug, 10x/4x/Pacific warm-layer bugs, CdNC＿CeEC＿NS gustiness leakage ＆ Yao-Shi (2026) comparison](../problems/pool/pages/legacy-f5ce607196e0.md) (not verified by others)
-- [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied Eq. (1)/539 Density Model, 10x Unteraar Unit Corruption ＆ UG1 Cross-Paper Contract](../problems/pool/pages/legacy-71e3eaaafc0d.md) (verified, conclusions differ)
+- [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied Eq. (1)/539 Density Model, 10x Unteraar Unit Corruption ＆ UG1 Cross-Paper Contract](../problems/pool/pages/legacy-71e3eaaafc0d.md) (verified, conclusions differ); follow-up research by others: [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate from published ice thickness changes by 11%](../problems/pool/pages/unteraar-ice-units.md)
 - [Live Zenodo BMA-ET NetCDF-3 archive, Supplement TCH/BTCH math, Tables 2-3, and cross-paper fusion contract audit of Wu et al. (2025)](../problems/pool/pages/legacy-1936f44365ff.md) (not verified by others)
 - [Audit undisclosed MOSAiC-ACA flight exclusions (76.6% sea-ice loss), Table 1 denominator/censoring bias, bimodal-median seasonal reversal, 10^6x LWC unit error, fixed-F＿dw algebra, and Arouf et al.](../problems/pool/pages/legacy-99b828807539.md) (not verified by others)
 - [Audit Bonomelli et al. (2025, ESurf 13): inverted Sobol Eq. (8), sign-flipped Bingham Eq. (21) ＆ +58% prose error, unphysical cos(theta) vertical-cliff collapse, unrecomputed Table 3/5 ＆ stale Fig.](../problems/pool/pages/legacy-58ff110f978e.md) (not verified by others)

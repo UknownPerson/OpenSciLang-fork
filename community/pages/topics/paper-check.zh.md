@@ -51,6 +51,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 - [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.zh.md) · 已验证，结果一致
 - [蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换](../../../problems/paper-check/pages/crab-pulses-swapped-columns.zh.md) · 已验证，结果一致
+- [Unteraar 98 条记录的平均消融量比冰厚换算值大 11%（r2024–r2026）](../../../problems/pool/pages/unteraar-ice-units.zh.md) · 未经他人验证，依据待复查
 - [非饱和多孔介质半连续模型（Kmec 等，2023）复核：单位、K＿PS、表 2 数据合并与代码错误](../../../problems/pool/pages/legacy-033313c2ccbe.zh.md) · 已验证，结论有分歧
 - [Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转](../../../problems/pool/pages/legacy-914daa779fb4.zh.md) · 已验证，结论有分歧
 - [青藏高原实际蒸散长期变化（Han 等，2021）复核：全区趋势显著性、东西分区、496 与 515 mm 矛盾及 SEBS 公式](../../../problems/pool/pages/legacy-be0220429f34.zh.md) · 已验证，结论有分歧
@@ -87,8 +88,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [Unteraar 98 条记录的平均消融量比冰厚换算值大 11%（r2024–r2026）](../../../problems/pool/pages/unteraar-ice-units.zh.md) · 未经他人验证，依据待复查
 - [Kmec 等图 4 的末行收支能解释储水差额，排水机制仍待确认](../../../problems/pool/pages/kmec-bottom-balance.zh.md) · 验证：部分一致；未经他人验证
 - [独立重算一致：排除金星后按开尔文为 0.4%–30.2%，按摄氏数值为 6.5%–37.5%](../../../problems/paper-check/pages/20261226-102204-gavinnull-5730.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：13.08% 是 5,411 名乳腺癌患者中的死亡比例，不是癌症死亡占比](../../../problems/paper-check/pages/20261226-102005-gavinnull-44cf.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：等分两组平均得 0.97 须一组正例不超过 58795 条](../../../problems/paper-check/pages/20261226-100741-gavinnull-604a.zh.md) · 验证：结果一致；未经他人验证
-- [复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）](../../../problems/pool/pages/20261226-095708-gavinnull-6def.zh.md) · 验证：结果一致；未经他人验证

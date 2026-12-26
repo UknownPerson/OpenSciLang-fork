@@ -28,11 +28,11 @@ python3 tools/hub.py assist --minutes 30
 
 ## Recheck a discrepancy · 10 min
 
+- [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied Eq. (1)/539 Density Model, 10x Unteraar Unit Corruption ＆ UG1 Cross-Paper Contr…](../../problems/pool/pages/legacy-71e3eaaafc0d.md) · Feynman724
+  - Repeat one disputed step independently, then compare both sets of assumptions and results.
 - [Incomplete: the 32 cases of 叀…用 with uncertain characters were not all checked against images](../../problems/oracle-bones/pages/uncertain-sightings.md) · UknownPerson
   - Trace one affected citation and test whether the inference survives without it.
 - [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · UknownPerson
-  - Repeat one disputed step independently, then compare both sets of assumptions and results.
-- [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../../problems/pool/pages/legacy-033313c2ccbe.md) · Feynman724
   - Repeat one disputed step independently, then compare both sets of assumptions and results.
 
 **What to share**　The discrepancy, evidence and effect on the conclusion.

@@ -28,11 +28,11 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 ## 复查分歧 · 10 min
 
+- [瑞士冰川单点物质平衡数据集（Geibel 等，2022）复核：式 (2)、未使用的密度模型、Unteraar 单位相差 10 倍与跨论文一致性](../../problems/pool/pages/legacy-71e3eaaafc0d.zh.md) · Feynman724
+  - 独立重做一个有分歧的步骤，再对照双方的假设和结果。
 - [没做完：32 处中间有不确定字的“叀……用”，还没逐条看图，只查了几处的字形和数目](../../problems/oracle-bones/pages/uncertain-sightings.zh.md) · UknownPerson
   - 复查一处受影响的引用，检验去掉这项依据后推论是否成立。
 - [“叀……用”中间数动物字：44 条有，32 条不确定](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · UknownPerson
-  - 独立重做一个有分歧的步骤，再对照双方的假设和结果。
-- [非饱和多孔介质半连续模型（Kmec 等，2023）复核：单位、K＿PS、表 2 数据合并与代码错误](../../problems/pool/pages/legacy-033313c2ccbe.zh.md) · Feynman724
   - 独立重做一个有分歧的步骤，再对照双方的假设和结果。
 
 **可以交回**　差异所在、证据及其对结论的影响。

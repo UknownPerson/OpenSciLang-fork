@@ -43,6 +43,12 @@ Attachments are provided by participants and are not checked for security. Read 
 |---|---|---|---|---|
 | ["Geibel et al. (2022) point mass balance audit: most r2021 findings reproduce; the claim that all 109 Unteraar rows are inflated ~9.5x does not"](20261226-092808-gavinnull-67d5.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:28 |
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate from published ice thickness changes by 11%](unteraar-ice-units.md) | not verified by others; evidence needs review | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:21 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

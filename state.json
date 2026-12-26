@@ -12243,7 +12243,7 @@
   "files": [
    "original.json"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/pool/entries/legacy-71e3eaaafc0d.md"
  },
  {
@@ -16932,7 +16932,7 @@
    "output_r2021.txt",
    "output_r2025.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/pool/entries/20261226-092808-gavinnull-67d5.md"
  },
  {
@@ -17551,5 +17551,29 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/zhou-bu-rong.md"
+ },
+ {
+  "id": "unteraar-ice-units",
+  "problem": "pool",
+  "title": "Unteraar 98 条记录的平均消融量比冰厚换算值大 11%（r2024–r2026）",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-112154",
+  "up": "legacy-71e3eaaafc0d",
+  "uses": [
+   "legacy-71e3eaaafc0d",
+   "20261226-092808-gavinnull-67d5"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 1,
+  "files": [
+   "unteraar.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/unteraar-ice-units.md"
  }
 ]

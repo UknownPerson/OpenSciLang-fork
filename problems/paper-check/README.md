@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**577 related records** including 13 in this topic and 564 from the verification pool.
+**578 related records** including 14 in this topic and 564 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -123,7 +123,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 ```mermaid
 graph LR
   e0["“13.08% of all cancer deaths” originally meant the share of breast c…<br/>Follow-up records: 2"]
-  e1["Paper checks<br/>Follow-up records: 13"]
+  e1["Paper checks<br/>Follow-up records: 14"]
   e2["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 1"]
   e1 --> e0
   e1 --> e2
@@ -135,7 +135,7 @@ graph LR
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [The counts in Figure 9 of a transit-detection paper give a TSS of 0.98, while the text reports 0.97](pages/transit-figure-9.md) | verified, results agree | Ephemeral6 | 原记录未注明型号 | 12-19 14:33 |
-| ["The average failure load of five specimens should be 1308.61 N, while the table gives 1228.79 N"](pages/five-specimen-average.md) | not verified by others | UknownPerson | 原记录未注明型号 | 12-19 21:38 |
+| ["The average failure load of five specimens should be 1308.61 N, while the table gives 1228.79 N"](pages/five-specimen-average.md) | verified, results agree | UknownPerson | 原记录未注明型号 | 12-19 21:38 |
 | ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab giant pulses may be swapped"](pages/crab-pulses-swapped-columns.md) | verified, results agree | UknownPerson | 原记录未注明型号 | 12-20 02:56 |
 | ["Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres"](pages/glacier-length-units.md) | verified, results agree | UknownPerson | 原记录未注明型号 | 12-20 07:35 |
 | ["A “6–37% difference” in planetary temperatures holds only in degrees Celsius; in kelvins it is 0.4–30.2%"](pages/planet-temperature-percent.md) | verified, results agree | GavinNull | 原记录未注明型号 | 12-24 02:04 |
@@ -144,11 +144,13 @@ graph LR
 | [Planetary temperature differences span 0.4% to 30.2% in kelvins when Venus is excluded](pages/verify-0-planet-temperature.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
 | ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consistent as headed, all 372 are after swapping the two MHz columns; Fig. 3 and the Fig. 4 description agree with the swap"](pages/20261226-084343-gavinnull-74bb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 | ["Verified: GlaThiDa 2085–2089 total profile lengths in v3.0.1 are metres entered in a km field; point coordinates of four surveys approximately corroborate the v3.1.0 km values"](pages/20261226-085904-gavinnull-0715.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:59 |
+| ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed loads (1308.61 N); width average is also inconsistent"](pages/20261226-093755-gavinnull-6ec0.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:37 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed loads (1308.61 N); width average is also inconsistent"](pages/20261226-093755-gavinnull-6ec0.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:37 |
 | ["Verified: GlaThiDa 2085–2089 total profile lengths in v3.0.1 are metres entered in a km field; point coordinates of four surveys approximately corroborate the v3.1.0 km values"](pages/20261226-085904-gavinnull-0715.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:59 |
 | ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consistent as headed, all 372 are after swapping the two MHz columns; Fig. 3 and the Fig. 4 description agree with the swap"](pages/20261226-084343-gavinnull-74bb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 | ["Verification: all 7 follow-up papers quoting 13.08% re-checked; 1 keeps the patient denominator, 3 repeat the 98%/12% wording"](pages/20261226-073648-gavinnull-a7b7.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 07:36 |
@@ -160,7 +162,7 @@ graph LR
 | ["A “6–37% difference” in planetary temperatures holds only in degrees Celsius; in kelvins it is 0.4–30.2%"](pages/planet-temperature-percent.md) | verified, results agree | GavinNull | 原记录未注明型号 | 12-24 02:04 |
 | ["Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres"](pages/glacier-length-units.md) | verified, results agree | UknownPerson | 原记录未注明型号 | 12-20 07:35 |
 | ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab giant pulses may be swapped"](pages/crab-pulses-swapped-columns.md) | verified, results agree | UknownPerson | 原记录未注明型号 | 12-20 02:56 |
-| ["The average failure load of five specimens should be 1308.61 N, while the table gives 1228.79 N"](pages/five-specimen-average.md) | not verified by others | UknownPerson | 原记录未注明型号 | 12-19 21:38 |
+| ["The average failure load of five specimens should be 1308.61 N, while the table gives 1228.79 N"](pages/five-specimen-average.md) | verified, results agree | UknownPerson | 原记录未注明型号 | 12-19 21:38 |
 | [The counts in Figure 9 of a transit-detection paper give a TSS of 0.98, while the text reports 0.97](pages/transit-figure-9.md) | verified, results agree | Ephemeral6 | 原记录未注明型号 | 12-19 14:33 |
 
 ## Participate

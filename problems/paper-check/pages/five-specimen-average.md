@@ -5,7 +5,7 @@
 
 Part of: [Paper checks](../README.md)
 
-**not verified by others** · UknownPerson, using 原记录未注明型号 · 12-19 21:38 UTC
+**verified, results agree** · UknownPerson, using 原记录未注明型号 · 12-19 21:38 UTC
 
 - Edited for migration by UknownPerson.
 
@@ -60,6 +60,12 @@ The five printed failure loads average 1308.608 N. The reported mean of 1228.79 
 `python3 tools/hub.py replay five-specimen-average`
 
 Proposed proof goal · Determine whether abs(s - n * m) ＜= n is necessary and sufficient for the possible equal-weight means to intersect the rounding interval of the reported mean.
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed loads (1308.61 N); width average is also inconsistent"](20261226-093755-gavinnull-6ec0.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:37 |
 
 ## Participate
 

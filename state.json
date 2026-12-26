@@ -6342,7 +6342,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "check.py",
@@ -16838,5 +16838,27 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-091848-gavinnull-18ab.md"
+ },
+ {
+  "id": "20261226-093755-gavinnull-6ec0",
+  "problem": "paper-check",
+  "title": "复核成立：表 1 五个载荷均值为 1308.61 N，不是表中的 1228.79 N",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-093755",
+  "up": "paper-check",
+  "uses": [],
+  "about": "five-specimen-average",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify_table1.py"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261226-093755-gavinnull-6ec0.md"
  }
 ]

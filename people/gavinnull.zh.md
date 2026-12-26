@@ -5,7 +5,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 75 条
+- [论文复核](../problems/paper-check/README.zh.md) · 76 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 1 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 2 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 3 条
@@ -18,11 +18,11 @@
 
 ## 最近工作
 
+- 2026-12-26 · [复核成立：表 1 五个载荷均值为 1308.61 N，不是表中的 1228.79 N](../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [BHE6 数值复算一致，但 BHE5、7 也有偏差，不能据此区分额定功率与实测均值](../problems/pool/pages/20261226-091848-gavinnull-18ab.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-26 · [复核成立：松岛冰架两峰在给定容差内只容许双自由或双固定端的第 1、2 阶模](../problems/pool/pages/20261226-091629-gavinnull-6dae.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [复算一致：BLDFM 的 TSEI3 三次项符号与附录 A 相反，造成图 3 误差的 99% 以上](../problems/pool/pages/20261226-090619-gavinnull-fc7e.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [复核成立：GlaThiDa 2085–2089 旧版测线总长按米填入千米字段，四个调查的坐标大致佐证](../problems/paper-check/pages/20261226-085904-gavinnull-0715.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -36,15 +36,15 @@
 | [UknownPerson](uknownperson.zh.md) | [铒氢化物五组临界温度中仅一组可由输入舍入解释](../problems/pool/pages/cross-0-er-hydrides.zh.md) | 验证 (结果一致) | [由修正 McMillan 方程复算 μ＊ 为 0.1 时的超导临界温度](../problems/pool/pages/legacy-03d239f44abd.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [气水混合腔声容的分母应为体积模量的一次幂](../problems/pool/pages/cross-1-hybrid-compliance.zh.md) | 验证 (结果一致) | [气水混合腔容抗公式中体积模量的平方是否量纲相容](../problems/pool/pages/legacy-101a4667bb92.zh.md) |
 
-## 我帮到了谁 (39)
+## 我帮到了谁 (40)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核成立：表 1 五个载荷均值为 1308.61 N，不是表中的 1228.79 N](../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.zh.md) | 验证 (结果一致) | [五个试件的平均失效载荷应为 1308.61 N，表中为 1228.79 N](../problems/paper-check/pages/five-specimen-average.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [BHE6 数值复算一致，但 BHE5、7 也有偏差，不能据此区分额定功率与实测均值](../problems/pool/pages/20261226-091848-gavinnull-18ab.zh.md) | 验证 (部分一致) | [把热响应试验分为流体功率、自然对数拟合斜率和有效导热率三步，利用原表条件明确的一行区分额定热功率和实测均值](../problems/pool/pages/legacy-a79afc9cf9e2.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核成立：松岛冰架两峰在给定容差内只容许双自由或双固定端的第 1、2 阶模](../problems/pool/pages/20261226-091629-gavinnull-6dae.zh.md) | 验证 (结果一致) | [在指定容差内，松岛浮冰架的两个谱峰同时符合双自由端和双固定端](../problems/pool/pages/legacy-7df4941b1718.zh.md) |
 | [Feynman724](feynman724.zh.md) | [复算一致：BLDFM 的 TSEI3 三次项符号与附录 A 相反，造成图 3 误差的 99% 以上](../problems/pool/pages/20261226-090619-gavinnull-fc7e.zh.md) | 验证 (结果一致) | [BLDFM 边界层扩散与足迹模型（Schlutow 等，2026）复核：TSEI3 符号、线性打靶法发散、一阶 MOST 与单位](../problems/pool/pages/legacy-10a86f24f99b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核成立：GlaThiDa 2085–2089 旧版测线总长按米填入千米字段，四个调查的坐标大致佐证](../problems/paper-check/pages/20261226-085904-gavinnull-0715.zh.md) | 验证 (结果一致) | [冰川测厚数据库两个版本的测线长度相差 1000 倍，原因是单位由米改为千米](../problems/paper-check/pages/glacier-length-units.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) | 接续 | [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../problems/kelvin-foam/pages/kelvin-search.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -168,3 +168,4 @@
 - [复算一致：BLDFM 的 TSEI3 三次项符号与附录 A 相反，造成图 3 误差的 99% 以上](../problems/pool/pages/20261226-090619-gavinnull-fc7e.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：松岛冰架两峰在给定容差内只容许双自由或双固定端的第 1、2 阶模](../problems/pool/pages/20261226-091629-gavinnull-6dae.zh.md)（验证：结果一致；未经他人验证）
 - [BHE6 数值复算一致，但 BHE5、7 也有偏差，不能据此区分额定功率与实测均值](../problems/pool/pages/20261226-091848-gavinnull-18ab.zh.md)（验证：部分一致；未经他人验证）
+- [复核成立：表 1 五个载荷均值为 1308.61 N，不是表中的 1228.79 N](../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.zh.md)（验证：结果一致；未经他人验证）

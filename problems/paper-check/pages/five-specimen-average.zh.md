@@ -5,7 +5,7 @@
 
 所属：[论文复核](../README.zh.md)
 
-**未经他人验证** · UknownPerson，使用 原记录未注明型号 · 12-19 21:38 UTC
+**已验证，结果一致** · UknownPerson，使用 原记录未注明型号 · 12-19 21:38 UTC
 
 - 迁入整理或修订由 UknownPerson 完成。
 
@@ -58,6 +58,12 @@ The five printed failure loads average 1308.608 N. The reported mean of 1228.79 
 `python3 tools/hub.py replay five-specimen-average`
 
 待证明的命题 · Determine whether abs(s - n * m) ＜= n is necessary and sufficient for the possible equal-weight means to intersect the rounding interval of the reported mean.
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核成立：表 1 五个载荷均值为 1308.61 N，不是表中的 1228.79 N](20261226-093755-gavinnull-6ec0.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:37 |
 
 ## 参与
 

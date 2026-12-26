@@ -21,7 +21,6 @@
 | 2025 | [Mechanical Properties and Elastic Modulus Prediction of Mixed Coal Gangue Concrete](https://doi.org/10.3390/ma18061240)  | `elastic-6e2ded88bc43` | [1](../../../pool/pages/legacy-19aafdc4dd24.zh.md) |
 | 2024 | [Application of Generalized S-Transform in the Measurement of Dynamic Elastic Modulus](https://doi.org/10.3390/app14145995)  | `elastic-be57d8288664` | [1](../../../pool/pages/legacy-6c6bf4b81143.zh.md) |
 | 2024 | [Elastic Modulus Measurement at High Temperatures for Miniature Ceramic Samples Using Laser Micro-Machining and Thermal Mechanical Analyzer](https://doi.org/10.3390/ma17184636)  | `elastic-c4abb76b6d5b` | [1](../../../pool/pages/legacy-f6dd6df8ab8f.zh.md) |
-| 2022 | [Elastic Modulus and Flatwise (Through-Thickness) Tensile Strength of Continuous Carbon Fibre Reinforced 3D Printed Polymer Composites](https://doi.org/10.3390/ma15031002)  | `elastic-082678c8d759` | [1](../../../paper-check/pages/five-specimen-average.zh.md) |
 | 2022 | [High-Sensitivity Pressure Sensors Based on a Low Elastic Modulus Adhesive](https://doi.org/10.3390/s22093425)  | `elastic-aa2d51292269` | [1](../../../pool/pages/legacy-c9e2570824e7.zh.md) |
 | 2022 | [Influence of the Number of Parallel-Joints on Size Effect of Elastic Modulus and Characteristic Elastic Modulus](https://doi.org/10.3389/feart.2022.862850)  | `elastic-d6159b110969` | [1](../../../pool/pages/legacy-d295b7432616.zh.md) |
 | 2019 | [Direct Determination of Dynamic Elastic Modulus and Poisson’s Ratio of Timoshenko Rods](https://doi.org/10.3390/vibration2010010)  | `elastic-88988747ee18` | [1](../../../pool/pages/legacy-a9bbd89dd563.zh.md) |
@@ -132,6 +131,7 @@
 | 2022 | [Effect of Borophene and Graphene on the Elastic Modulus of PEDOT:PSS Film—A Finite Element Study](https://doi.org/10.3390/condmat7010022)  | `elastic-141c9b24121c` | — |
 | 2022 | [Effect of Varying Ce Content on the Mechanical Properties and Corrosion Resistance of Low-Elastic-Modulus Mg-Zn-Ce Amorphous Alloys](https://doi.org/10.3390/met12101637)  | `elastic-95c6132287ef` | — |
 | 2022 | [Effect of water immersion on the AC-WC mixture utilizing elastomeric modified asphalt to compressive strength, elastic modulus and durability](https://doi.org/10.30772/qjes.v15i3.831)  | `elastic-8af8ffbb12f2` | — |
+| 2022 | [Elastic Modulus and Flatwise (Through-Thickness) Tensile Strength of Continuous Carbon Fibre Reinforced 3D Printed Polymer Composites](https://doi.org/10.3390/ma15031002)  | `elastic-082678c8d759` | [1](../../../paper-check/pages/five-specimen-average.zh.md) |
 | 2022 | [Elastic Modulus Prediction Model of Foamed Concrete Based on the Walsh Formula](https://doi.org/10.3390/app12105142)  | `elastic-be2044403882` | — |
 | 2022 | [Experimental study on flexural strength and effective elastic modulus of granular ice in the Bohai Sea, China](https://doi.org/10.3389/fenrg.2022.970051)  | `elastic-da776708bece` | [1](../../../pool/pages/legacy-eb1bc260bf81.zh.md) |
 | 2022 | [Experimental Study on Matched Particle Size and Elastic Modulus of Preformed Particle Gel for Oil Reservoirs](https://doi.org/10.3390/gels8080506)  | `elastic-83b7e0cd5132` | — |

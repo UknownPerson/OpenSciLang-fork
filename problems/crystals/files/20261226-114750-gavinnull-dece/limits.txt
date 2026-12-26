@@ -1,0 +1,40 @@
+degree 80 scale 2 cost 9.10947401495 err 4e-10 active 9/345
+VARIANT base          terms  345  -E/N bound 9.109474015
+degree 80 scale 2 cost 9.10947403469 err 4e-10 active 9/345
+VARIANT far_all_zero  terms  345  -E/N bound 9.109474035
+degree 80 scale 2 cost 9.12787141100 err 3.2e-10 active 1/345
+VARIANT noI           terms  345  -E/N bound 9.127871411
+degree 80 scale 2 cost 9.11507313698 err 3.7e-10 active 6/345
+VARIANT noI_w         terms  345  -E/N bound 9.115073137
+degree 80 scale 2 cost 9.10947401495 err 4e-10 active 9/345
+dual pair distribution, ordered pairs per atom:
+  [0.000,0.950) 0.0000
+  [0.950,0.965) 0.0005
+  [0.965,0.980) 12.2725
+  [0.980,1.000) 0.2322
+  [1.000,1.020) 0.9226
+  [1.020,1.550) 0.0000
+  [1.550,1.650) 24.9998
+  [1.650,2.000) 23.7046
+  support below 1.1: 0.95764:0.0005, 0.96984:0.7076, 0.97372:8.3881, 0.97377:3.1767, 0.98800:0.0001, 0.99000:0.0001, 0.99200:0.0001, 0.99400:0.2320, 1.01346:0.1479, 1.01500:0.0002, 1.01700:0.7745
+  half-sum of V over the support: -9.109468
+degree 80 scale 2 cost 9.10430663377 err 3.9e-10 active 10/345
+VARIANT m9            terms  345  -E/N bound 9.104306634
+degree 80 scale 2 cost 9.11612205607 err 3.8e-10 active 4/345
+VARIANT m11           terms  345  -E/N bound 9.116122056
+degree 80 scale 2 cost 9.10893953556 err 4e-10 active 3/345
+VARIANT ord2          terms  345  -E/N bound 9.108939536
+degree 80 scale 2 cost 9.10946972894 err 3.4e-10 active 4/345
+VARIANT z15           terms  345  -E/N bound 9.109469729
+degree 80 scale 2 cost 9.10947401496 err 4e-10 active 9/345
+VARIANT short_half    terms  345  -E/N bound 9.109474015
+degree 80 scale 2 cost 9.10943330336 err 4e-10 active 10/360
+VARIANT b0999         terms  360  -E/N bound 9.109433303
+degree 80 scale 2 cost 9.10945412313 err 3.7e-10 active 7/440
+VARIANT Y1020         terms  440  -E/N bound 9.109454123
+degree 80 scale 2 cost 9.10947401495 err 4e-10 active 9/345
+VARIANT a0940         terms  345  -E/N bound 9.109474015
+degree 80 scale 2 cost 9.10946502736 err 4e-10 active 7/1983
+VARIANT tammes        terms 1983  -E/N bound 9.109465027
+degree 80 scale 2 cost 9.10946501892 err 3.8e-10 active 7/1983
+VARIANT tammes_conf0  terms 1983  -E/N bound 9.109465019

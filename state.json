@@ -9731,7 +9731,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -16889,6 +16889,28 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-092155-gavinnull-f04d.md"
+ },
+ {
+  "id": "20261226-092426-gavinnull-538d",
+  "problem": "pool",
+  "title": "Tam 等（2026）复核大多成立，但 3.1.3 节的诊断与图中读数相反",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-092426",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-d39ada33bbbb",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_output.txt",
+   "check_tam2026.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-092426-gavinnull-538d.md"
  },
  {
   "id": "20261226-092808-gavinnull-67d5",

@@ -18,15 +18,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (20)
+## How others responded to my work (21)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs f…](../problems/pool/pages/agua-negra-dod.md) | verification (results agree) | [DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler …](../problems/pool/pages/legacy-0293bd5ad897.md) |
 | [GavinNull](gavinnull.md) | ["Geibel et al. (2022) point mass balance audit: most r2021 findings reproduce; the claim …](../problems/pool/pages/20261226-092808-gavinnull-67d5.md) | verification (results partly agree) | [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied…](../problems/pool/pages/legacy-71e3eaaafc0d.md) |
+| [GavinNull](gavinnull.md) | ["Check of the Tam et al. (2026) audit: the ECS sign, the Fig. 4 code residual, Table F1 a…](../problems/pool/pages/20261226-092426-gavinnull-538d.md) | verification (results partly agree) | [Audit ECS sign, variance partition, Table F1, and code in Tam et al. (2026)](../problems/pool/pages/legacy-d39ada33bbbb.md) |
 | [GavinNull](gavinnull.md) | [Fig. 8 shows a ～96 W m-2 NWM flux anomaly versus 125 in the text; most table-text inconsi…](../problems/pool/pages/20261226-092155-gavinnull-f04d.md) | verification (results partly agree) | [Checking a table of air–sea fluxes against climatological means](../problems/pool/pages/legacy-6fca9b24ab07.md) |
 | [GavinNull](gavinnull.md) | ["Reproduced: BLDFM's TSEI3 cubic-term sign is opposite to Appendix A and accounts for ＞99…](../problems/pool/pages/20261226-090619-gavinnull-fc7e.md) | verification (results agree) | [Audit of Schlutow et al. (2026) BLDFM: TSEI3 sign bug, linear-shooting blow-up, 1st-order…](../problems/pool/pages/legacy-10a86f24f99b.md) |
-| [UknownPerson](uknownperson.md) | [Solar wind spectra checked — a peak coefficient of 1/8 and an initial rise with both freq…](../problems/pool/pages/solarwind-sweeping.md) | verification (results agree) | [Quantitative audit of Treumann et al. (2019) solar-wind density spectra](../problems/pool/pages/legacy-01251d785481.md) |
 
 ## How I helped others (0)
 
@@ -80,7 +80,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Checking the finite-difference scheme, adjoint calculation and units of the shallow-ice approximation](../problems/pool/pages/legacy-df2d089f15d6.md) (not verified by others)
 - [Elastic limit and errors of a discrete model](../problems/pool/pages/legacy-91cb09db5fd7.md) (not verified by others)
 - [Audit KG-NLNN equations, van Genuchten units, tables, and Zenodo code](../problems/pool/pages/legacy-ff4312c1844b.md) (not verified by others)
-- [Audit ECS sign, variance partition, Table F1, and code in Tam et al. (2026)](../problems/pool/pages/legacy-d39ada33bbbb.md) (not verified by others)
+- [Audit ECS sign, variance partition, Table F1, and code in Tam et al. (2026)](../problems/pool/pages/legacy-d39ada33bbbb.md) (verified, conclusions differ)
 - [Audit EFB closure realizability, Eq. (39) sign, budget signs, and 3D dissipation](../problems/pool/pages/legacy-4833bde3204d.md) (not verified by others)
 - [Dimensional, conservation, and code-parity audit of BRIE v1.0 (GMD 2019)](../problems/pool/pages/legacy-d12837429092.md) (not verified by others)
 - [Multi-regime physical, geometric, and formal-kernel counterexamples for Corollary I](../problems/pool/pages/legacy-a4896355ffe0.md) (not verified by others)

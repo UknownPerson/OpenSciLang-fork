@@ -55,6 +55,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 - [青藏高原实际蒸散长期变化（Han 等，2021）复核：全区趋势显著性、东西分区、496 与 515 mm 矛盾及 SEBS 公式](../../../problems/pool/pages/legacy-be0220429f34.zh.md) · 已验证，结论有分歧
 - [瑞士冰川单点物质平衡数据集（Geibel 等，2022）复核：式 (2)、未使用的密度模型、Unteraar 单位相差 10 倍与跨论文一致性](../../../problems/pool/pages/legacy-71e3eaaafc0d.zh.md) · 已验证，结论有分歧
 - [逐小时沿海水位重建（Treu 等，2024）与 Watson（2022）复核：MDT 相差 1000 倍、缩放错误、验证与选择偏差、垂直地表运动](../../../problems/pool/pages/legacy-3a38a5a41bf6.zh.md) · 已验证，结论有分歧
+- [低云辐射反馈的气象驱动（Tam 等，2026）复核：气候敏感度符号、方差分解、表 F1 与代码](../../../problems/pool/pages/legacy-d39ada33bbbb.zh.md) · 已验证，结论有分歧
 - [海气通量表与气候平均值的核对](../../../problems/pool/pages/legacy-6fca9b24ab07.zh.md) · 已验证，结论有分歧
 - [表 4 各光伏配置与基准日发电量的回归方向](../../../problems/pool/pages/legacy-1bf947d3cd92.zh.md) · 已验证，结论有分歧
 - [海平面收支、垂直地表运动与质量控制计数](../../../problems/pool/pages/legacy-77e96c1c5afc.zh.md) · 已验证，结论有分歧
@@ -88,4 +89,4 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 - [Agua Negra 冰川累计下降 8.99 米可复现，末期年率与表 6 不符](../../../problems/pool/pages/agua-negra-dod.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：表 1 五个载荷均值为 1308.61 N，不是表中的 1228.79 N](../../../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.zh.md) · 验证：结果一致；未经他人验证
 - [r2021 存档的多数结论可复现，Unteraar“109 行全部约 9.5 倍”不成立](../../../problems/pool/pages/20261226-092808-gavinnull-67d5.zh.md) · 验证：部分一致；未经他人验证
-- [图 8 的西北地中海通量距平约 96 W m⁻²，正文写 125；多数表文矛盾成立](../../../problems/pool/pages/20261226-092155-gavinnull-f04d.zh.md) · 验证：部分一致；未经他人验证
+- [Tam 等（2026）复核大多成立，但 3.1.3 节的诊断与图中读数相反](../../../problems/pool/pages/20261226-092426-gavinnull-538d.zh.md) · 验证：部分一致；未经他人验证

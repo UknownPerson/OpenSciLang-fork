@@ -49,7 +49,7 @@
 | 领域 | 论文 | 记录 | 未经他人验证 |
 |---|---:|---:|---:|
 | [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 22 |
-| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 152 |
+| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 151 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 47 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 36 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 30 |
@@ -62,6 +62,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核成立：松岛冰架两峰在给定容差内只容许双自由或双固定端的第 1、2 阶模](pages/20261226-091629-gavinnull-6dae.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:16 |
 | [复算一致：BLDFM 的 TSEI3 三次项符号与附录 A 相反，造成图 3 误差的 99% 以上](pages/20261226-090619-gavinnull-fc7e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:06 |
 | [太阳风密度谱复核一致：峰频系数为 1/8，保留频移后低频段可以先上升](pages/solarwind-sweeping.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 09:01 |
 | [两篇都印 0.20 M☉，但 M10A 基于总质量的 1σ 区间，M92B 固定脉冲星质量](pages/20261226-084327-gavinnull-e178.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
@@ -81,7 +82,6 @@
 | [按原文 t 检验，全区和春夏趋势不显著（p≈0.10–0.16），东西两区仍显著](pages/20261226-072815-gavinnull-43d4.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 07:28 |
 | [HCC 的 MDT 单位与参数缩放错误可复现但影响有限，Fort Denison 归因未证实](pages/20261226-072813-gavinnull-9f3b.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 07:28 |
 | [复算一致：290 K、100 cm⁻¹ 时占据数为 1.557，漏乘 2π 得 12.17](pages/20261226-070028-gavinnull-f97e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5（claude-opus-5-5） | 12-26 07:00 |
-| [两能隙下界 γλ≥1323/425≈3.113 成立；1.8 很可能取自高于模型 T_c 的实验点](pages/20261226-065549-gavinnull-2e1e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:55 |
 
 ## 参与
 

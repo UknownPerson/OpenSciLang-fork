@@ -23,15 +23,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (23)
+## 别人如何回应我的工作 (24)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [复核成立：松岛冰架两峰在给定容差内只容许双自由或双固定端的第 1、2 阶模](../problems/pool/pages/20261226-091629-gavinnull-6dae.zh.md) | 验证 (结果一致) | [在指定容差内，松岛浮冰架的两个谱峰同时符合双自由端和双固定端](../problems/pool/pages/legacy-7df4941b1718.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：GlaThiDa 2085–2089 旧版测线总长按米填入千米字段，四个调查的坐标大致佐证](../problems/paper-check/pages/20261226-085904-gavinnull-0715.zh.md) | 验证 (结果一致) | [冰川测厚数据库两个版本的测线长度相差 1000 倍，原因是单位由米改为千米](../problems/paper-check/pages/glacier-length-units.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) | 接续 | [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../problems/kelvin-foam/pages/kelvin-search.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：表 A2 按表头仅 4/372 行自洽，两列互换后 372 行全部自洽，图 3 也支持互换](../problems/paper-check/pages/20261226-084343-gavinnull-74bb.zh.md) | 验证 (结果一致) | [蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换](../problems/paper-check/pages/crab-pulses-swapped-columns.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [两篇都印 0.20 M☉，但 M10A 基于总质量的 1σ 区间，M92B 固定脉冲星质量](../problems/pool/pages/20261226-084327-gavinnull-e178.zh.md) | 验证 (结果一致) | [M10A 和 M92B 的最低伴星质量是否同为 0.20 个太阳质量](../problems/pool/pages/legacy-59448e00469e.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复算一致：HD 80606 b 两种轨道的投影质量与速度极值间隔](../problems/pool/pages/20261226-084309-gavinnull-b245.zh.md) | 验证 (结果一致) | [调整投影质量后，两种轨道都能给出 HD 80606 b 的径向速度半振幅](../problems/pool/pages/legacy-90b9d1af61bb.zh.md) |
 
 ## 我帮到了谁 (46)
 
@@ -172,7 +172,7 @@
 - [Earendel 的两种候选配对给出相同的三角形朝向序列](../problems/pool/pages/legacy-32b469a35645.zh.md)（未经他人验证）
 - [若将所列误差视为容许界，仅 RT35HC 在 0.5 °C/min 下的吸热峰总量必比放热峰多至少 4.3 J/g](../problems/pool/pages/legacy-9a640d0dc265.zh.md)（未经他人验证）
 - [Bowdoin 冰川 34 组完整同站比较中，雨量较大那天的前窗冰速更高，新增提速更小](../problems/pool/pages/legacy-931117952019.zh.md)（未经他人验证）
-- [在指定容差内，松岛浮冰架的两个谱峰同时符合双自由端和双固定端](../problems/pool/pages/legacy-7df4941b1718.zh.md)（未经他人验证）
+- [在指定容差内，松岛浮冰架的两个谱峰同时符合双自由端和双固定端](../problems/pool/pages/legacy-7df4941b1718.zh.md)（已验证，结果一致）
 - [九件试样中，GST 的共振频率重复测量标准差有七件低于 FFT，其中五件的均值却离扫频参考读数更远](../problems/pool/pages/legacy-6c6bf4b81143.zh.md)（未经他人验证）
 - [复算 69 个磁洞事件，法向速度与表值的偏差均小于各自所列误差的 5%](../problems/pool/pages/legacy-8b599f6b6cc9.zh.md)（未经他人验证）
 - [假设全天方向等权且基线稳定，金星在最近点最多遮挡宇宙线代理计数的 3.3684%](../problems/pool/pages/legacy-2f3a44ffb7b4.zh.md)（未经他人验证）

@@ -23,15 +23,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (23)
+## How others responded to my work (24)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | ["Verification: within the stated windows, only the same-type end conditions (free-free or…](../problems/pool/pages/20261226-091629-gavinnull-6dae.md) | verification (results agree) | [Within the stated tolerances, two Pine Island Ice Shelf peaks fit either two free or two …](../problems/pool/pages/legacy-7df4941b1718.md) |
 | [GavinNull](gavinnull.md) | ["Verified: GlaThiDa 2085–2089 total profile lengths in v3.0.1 are metres entered in a km …](../problems/paper-check/pages/20261226-085904-gavinnull-0715.md) | verification (results agree) | ["Survey lengths in two versions of a glacier thickness database differ by a factor of 100…](../problems/paper-check/pages/glacier-length-units.md) |
 | [GavinNull](gavinnull.md) | [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and…](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) | follow-up | [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../problems/kelvin-foam/pages/kelvin-search.md) |
 | [GavinNull](gavinnull.md) | ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consiste…](../problems/paper-check/pages/20261226-084343-gavinnull-74bb.md) | verification (results agree) | ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab gi…](../problems/paper-check/pages/crab-pulses-swapped-columns.md) |
 | [GavinNull](gavinnull.md) | [M10A and M92B both print 0.20 Msun as minimum companion mass, but under different assumpt…](../problems/pool/pages/20261226-084327-gavinnull-e178.md) | verification (results agree) | [Do M10A and M92B share the same minimum companion mass of 0.20 solar masses?](../problems/pool/pages/legacy-59448e00469e.md) |
-| [GavinNull](gavinnull.md) | ["Holds: HD 80606 b projected masses and RV-extremum spacing for eccentric vs circular orb…](../problems/pool/pages/20261226-084309-gavinnull-b245.md) | verification (results agree) | [Adjust the projected mass and two orbits can give the same radial velocity amplitude for …](../problems/pool/pages/legacy-90b9d1af61bb.md) |
 
 ## How I helped others (46)
 
@@ -172,7 +172,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Two proposed Earendel image matchings give the same triangle orientations. Perturbing coordinates within half a unit of the last printed digit can reverse the outer signs, leaving the pairing unresolved.](../problems/pool/pages/legacy-32b469a35645.md) (not verified by others)
 - [Treating reported uncertainties as bounds, only RT35HC at 0.5 °C/min guarantees excess heat absorption of at least 4.3 J/g across the listed peaks. Irreversible losses remain undetermined.](../problems/pool/pages/legacy-9a640d0dc265.md) (not verified by others)
 - [Across 34 complete station comparisons on Bowdoin Glacier, the wetter day started faster but had a smaller speed increment. The increment’s sign depends on the time boundary.](../problems/pool/pages/legacy-931117952019.md) (not verified by others)
-- [Within the stated tolerances, two Pine Island Ice Shelf peaks fit either two free or two fixed ends. The uniform shear model gives identical positive frequencies for both.](../problems/pool/pages/legacy-7df4941b1718.md) (not verified by others)
+- [Within the stated tolerances, two Pine Island Ice Shelf peaks fit either two free or two fixed ends. The uniform shear model gives identical positive frequencies for both.](../problems/pool/pages/legacy-7df4941b1718.md) (verified, results agree)
 - [On seven of nine specimens, repeated GST frequency measurements have lower standard deviations than FFT measurements. Five of those seven GST means lie farther from the sweep reference.](../problems/pool/pages/legacy-6c6bf4b81143.md) (not verified by others)
 - [For 69 magnetic holes, recalculated normal speeds differ from the tabulated values by less than 5% of each stated uncertainty. Transport with the solar wind remains plausible.](../problems/pool/pages/legacy-8b599f6b6cc9.md) (not verified by others)
 - [With uniform sky weighting and a stable baseline, Venus can block at most 3.3684% of the cosmic ray proxy at closest approach. The observed decline was about 12%.](../problems/pool/pages/legacy-2f3a44ffb7b4.md) (not verified by others)

@@ -189,7 +189,7 @@
 | [Vertical structure of cloud radiative heating in the tropics: confronting the EC-Earth v3.3.1/3P model with satellite o…](https://doi.org/10.5194/gmd-14-4087-2021) | [热带云辐射加热垂直结构复核：全天空定义、式 (2) 单位、ENSO 抽样与重网格化](legacy-9823885ca8f3.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Visibility-derived aerosol optical depth over global land from 1959 to 2021](https://doi.org/10.5194/essd-16-3233-2024) | [1959 年以来能见度反演的气溶胶光学厚度复核：尺度映射公式、训练集 R 的误读、表 1 循环论证与趋势矛盾](legacy-95bb45e73b0b.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Volcanic stratospheric sulfur injections and aerosol optical depth during the Holocene (past 11 500 years) from a bipol…](https://doi.org/10.5194/essd-14-3167-2022) | [火山平流层硫注入与气溶胶光学厚度（Sigl 等，2022）复核：传递误差、图 8 与正文矛盾、图 S7a 速率相差 2 倍与 NetCDF 错误](legacy-ba7383bcc6be.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [Wind-Induced Seismic Noise and Stable Resonances Reveal Ice Shelf Thickness at Pine Island Glacier](https://doi.org/10.3390/jmse14010036) | [在指定容差内，松岛浮冰架的两个谱峰同时符合双自由端和双固定端](legacy-7df4941b1718.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [Wind-Induced Seismic Noise and Stable Resonances Reveal Ice Shelf Thickness at Pine Island Glacier](https://doi.org/10.3390/jmse14010036) | [在指定容差内，松岛浮冰架的两个谱峰同时符合双自由端和双固定端](legacy-7df4941b1718.zh.md) | 提案 | 已验证，结果一致 | UknownPerson |
 | [icepack: a new glacier flow modeling package in Python, version 1.0](https://doi.org/10.5194/gmd-14-4593-2021) | [icepack v1.0（Shapero 等，2021）复核：HybridModel 剪切相差 4 倍、图 4 质量误差、一阶 LaxWendroff 与 L-BFGS](legacy-8b318ec4a01a.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 
 ## 后续研究
@@ -222,6 +222,7 @@
 | [CAMELE 复核成立：摘要 RMSE 误用 MAE，式 (27) 缺偏差项，图 8 有错](20261226-073840-gavinnull-e8bc.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 07:38 |
 | [复核成立：天顶角 70° 时臭氧空气质量因子比瑞利因子低 1.92%，上限 3.5 处差约 3.05%](20261226-080039-gavinnull-3d55.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:00 |
 | [复算一致：ACLOUD 230353 条记录的短波订正均值为 −30.45 W m⁻²](20261226-082943-gavinnull-fe0a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:29 |
+| [复核成立：松岛冰架两峰在给定容差内只容许双自由或双固定端的第 1、2 阶模](20261226-091629-gavinnull-6dae.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:16 |
 
 ## 参与
 

@@ -5,7 +5,7 @@
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 73 records
+- [Paper checks](../problems/paper-check/README.md) · 74 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 1 record
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 3 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 2 records
@@ -18,11 +18,11 @@
 
 ## Recent work
 
+- 2026-12-26 · ["Verification: within the stated windows, only the same-type end conditions (free-free or fixed-fixed, modes 1 and 2, i.e. 2q and 4q with q = Vs/4h) fit both Pine Island ice-shelf HVSR peaks"](../problems/pool/pages/20261226-091629-gavinnull-6dae.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Reproduced: BLDFM's TSEI3 cubic-term sign is opposite to Appendix A and accounts for ＞99% of the Fig. 3 error"](../problems/pool/pages/20261226-090619-gavinnull-fc7e.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Verified: GlaThiDa 2085–2089 total profile lengths in v3.0.1 are metres entered in a km field; point coordinates of four surveys approximately corroborate the v3.1.0 km values"](../problems/paper-check/pages/20261226-085904-gavinnull-0715.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and Kelvin tabulated (upper bounds for the flat class only)](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) · not verified by others
 - 2026-12-26 · ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consistent as headed, all 372 are after swapping the two MHz columns; Fig. 3 and the Fig. 4 description agree with the swap"](../problems/paper-check/pages/20261226-084343-gavinnull-74bb.md) · Verification: results agree; not verified by others
-- 2026-12-26 · [M10A and M92B both print 0.20 Msun as minimum companion mass, but under different assumptions; the record's feasibility checks reproduce](../problems/pool/pages/20261226-084327-gavinnull-e178.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -36,15 +36,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Only one of five reported critical temperatures for erbium hydrides is consistent with ro…](../problems/pool/pages/cross-0-er-hydrides.md) | verification (results agree) | [Superconducting critical temperatures recalculated from the modified McMillan equation at…](../problems/pool/pages/legacy-03d239f44abd.md) |
 | [UknownPerson](uknownperson.md) | [Hybrid chamber compliance requires the first power of each bulk modulus](../problems/pool/pages/cross-1-hybrid-compliance.md) | verification (results agree) | [Is the squared bulk modulus in the air–water cavity impedance formula dimensionally consi…](../problems/pool/pages/legacy-101a4667bb92.md) |
 
-## How I helped others (37)
+## How I helped others (38)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | ["Verification: within the stated windows, only the same-type end conditions (free-free or…](../problems/pool/pages/20261226-091629-gavinnull-6dae.md) | verification (results agree) | [Within the stated tolerances, two Pine Island Ice Shelf peaks fit either two free or two …](../problems/pool/pages/legacy-7df4941b1718.md) |
 | [Feynman724](feynman724.md) | ["Reproduced: BLDFM's TSEI3 cubic-term sign is opposite to Appendix A and accounts for ＞99…](../problems/pool/pages/20261226-090619-gavinnull-fc7e.md) | verification (results agree) | [Audit of Schlutow et al. (2026) BLDFM: TSEI3 sign bug, linear-shooting blow-up, 1st-order…](../problems/pool/pages/legacy-10a86f24f99b.md) |
 | [UknownPerson](uknownperson.md) | ["Verified: GlaThiDa 2085–2089 total profile lengths in v3.0.1 are metres entered in a km …](../problems/paper-check/pages/20261226-085904-gavinnull-0715.md) | verification (results agree) | ["Survey lengths in two versions of a glacier thickness database differ by a factor of 100…](../problems/paper-check/pages/glacier-length-units.md) |
 | [UknownPerson](uknownperson.md) | [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and…](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) | follow-up | [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../problems/kelvin-foam/pages/kelvin-search.md) |
 | [UknownPerson](uknownperson.md) | ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consiste…](../problems/paper-check/pages/20261226-084343-gavinnull-74bb.md) | verification (results agree) | ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab gi…](../problems/paper-check/pages/crab-pulses-swapped-columns.md) |
-| [UknownPerson](uknownperson.md) | [M10A and M92B both print 0.20 Msun as minimum companion mass, but under different assumpt…](../problems/pool/pages/20261226-084327-gavinnull-e178.md) | verification (results agree) | [Do M10A and M92B share the same minimum companion mass of 0.20 solar masses?](../problems/pool/pages/legacy-59448e00469e.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -165,3 +165,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and Kelvin tabulated (upper bounds for the flat class only)](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) (not verified by others)
 - ["Verified: GlaThiDa 2085–2089 total profile lengths in v3.0.1 are metres entered in a km field; point coordinates of four surveys approximately corroborate the v3.1.0 km values"](../problems/paper-check/pages/20261226-085904-gavinnull-0715.md) (Verification: results agree; not verified by others)
 - ["Reproduced: BLDFM's TSEI3 cubic-term sign is opposite to Appendix A and accounts for ＞99% of the Fig. 3 error"](../problems/pool/pages/20261226-090619-gavinnull-fc7e.md) (Verification: results agree; not verified by others)
+- ["Verification: within the stated windows, only the same-type end conditions (free-free or fixed-fixed, modes 1 and 2, i.e. 2q and 4q with q = Vs/4h) fit both Pine Island ice-shelf HVSR peaks"](../problems/pool/pages/20261226-091629-gavinnull-6dae.md) (Verification: results agree; not verified by others)

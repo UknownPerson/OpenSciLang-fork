@@ -6132,7 +6132,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -16770,5 +16770,27 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-090619-gavinnull-fc7e.md"
+ },
+ {
+  "id": "20261226-091629-gavinnull-6dae",
+  "problem": "pool",
+  "title": "复核成立：松岛冰架两峰在给定容差内只容许双自由或双固定端的第 1、2 阶模",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-091629",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-7df4941b1718",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "screen.py",
+   "screen_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-091629-gavinnull-6dae.md"
  }
 ]

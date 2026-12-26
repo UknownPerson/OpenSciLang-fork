@@ -36,7 +36,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2025 | [Ice speed of a Greenlandic tidewater glacier modulated by tide, melt, and rain](https://doi.org/10.5194/tc-19-525-2025)  | `glacier-097745300b6e` | [1](../../../pool/pages/legacy-931117952019.md) |
 | 2025 | [Numerical modeling of ice detachment tipping processes: insights from the Sedongpu Glacier, southeastern Tibetan Plateau](https://doi.org/10.5194/tc-19-4487-2025)  | `glacier-c1ee43101df4` | [1](../../../pool/pages/legacy-1b1afc9850d8.md) |
 | 2025 | [Physics-aware machine learning for glacier ice thickness estimation: a case study for Svalbard](https://doi.org/10.5194/tc-19-645-2025)  | `glacier-8814e1e0c5c9` | [1](../../../pool/pages/legacy-406113f254d9.md) |
-| 2025 | [Wind-Induced Seismic Noise and Stable Resonances Reveal Ice Shelf Thickness at Pine Island Glacier](https://doi.org/10.3390/jmse14010036)  | `glacier-8f88e545faa3` | [1](../../../pool/pages/legacy-7df4941b1718.md) |
 | 2023 | [Basal conditions of Denman Glacier from glacier hydrology and ice dynamics modeling](https://doi.org/10.5194/tc-17-4705-2023)  | `glacier-2fb14347318d` | [1](../../../pool/pages/legacy-e5676b67a67b.md) |
 | 2023 | [Glacier Energy and Mass Balance (GEMB): a model of firn processes for cryosphere research](https://doi.org/10.5194/gmd-16-2277-2023)  | `glacier-c3d30d1556d2` | [1](../../../pool/pages/legacy-e2017c44dce9.md) |
 | 2023 | [Universal differential equations for glacier ice flow modelling](https://doi.org/10.5194/gmd-16-6671-2023)  | `glacier-6dc4bbd5d3e1` | [1](../../../pool/pages/legacy-df2d089f15d6.md) |
@@ -108,6 +107,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2025 | [Vegetation Succession Dynamics in the Deglaciated Area of the Zepu Glacier, Southeastern Tibet](https://doi.org/10.3390/f16081277)  | `glacier-317078e2d9f8` | — |
 | 2025 | [Warm proglacial lake temperatures and thermal undercutting enhance rapid retreat of an Arctic glacier](https://doi.org/10.5194/tc-19-4471-2025)  | `glacier-60ef81011456` | — |
 | 2025 | [Will landscape responses reduce glacier sensitivity to climate change in High Mountain Asia?](https://doi.org/10.5194/tc-19-4113-2025)  | `glacier-3ddc0dd51bf7` | — |
+| 2025 | [Wind-Induced Seismic Noise and Stable Resonances Reveal Ice Shelf Thickness at Pine Island Glacier](https://doi.org/10.3390/jmse14010036)  | `glacier-8f88e545faa3` | [1](../../../pool/pages/legacy-7df4941b1718.md) |
 | 2024 | [Acoustic mapping reveals macroalgal settlement following a retreating glacier front in the High Arctic](https://doi.org/10.3389/fmars.2024.1438332)  | `glacier-aad2cb792ea8` | — |
 | 2024 | [Alpine glacier algal bloom during a record melt year](https://doi.org/10.3389/fmicb.2024.1356376)  | `glacier-046b522c2872` | — |
 | 2024 | [Antarctic benthic species distribution models and compositional analysis in a coastal ecosystem under glacier retreat](https://doi.org/10.3354/meps14731)  | `glacier-ea253b1f9779` | — |

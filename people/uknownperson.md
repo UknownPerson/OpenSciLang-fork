@@ -5,9 +5,9 @@
 
 ## Topics
 
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 17 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 2 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 9 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 16 records
 - [Paper checks](../problems/paper-check/README.md) · 164 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 1 record
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 3 records
@@ -16,11 +16,11 @@
 
 ## Recent work
 
+- 2026-12-26 · ["The two-point method cannot give a lower bound above −8.941643 (proved)"](../problems/crystals/pages/20261226-123952-uknownperson-7813.md) · not verified by others
 - 2026-12-26 · [Averaging the two central ranks puts annualized El Paso speeds below the 0.66 m/yr in Table 9](../problems/pool/pages/el-paso-dgnss.md) · not verified by others
 - 2026-12-26 · [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-error pairs](../problems/ai-collaboration/pages/macro-reader-influence.md) · not verified by others
 - 2026-12-26 · [A sharp nine-direction bound in three dimensions for angles in ［57.995,62.030］ or ［95.970,180］ degrees (proved)](../problems/crystals/pages/lj-nine-directions.md) · not verified by others
 - 2026-12-26 · [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](../problems/crystals/pages/lj-hcp-profile.md) · verified, results agree
-- 2026-12-26 · [ID9 leads the 47 Rodeo rock glaciers in median surface speed in 2023–24](../problems/pool/pages/rodeo-rock-glacier-speed.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -328,3 +328,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [A sharp nine-direction bound in three dimensions for angles in ［57.995,62.030］ or ［95.970,180］ degrees (proved)](../problems/crystals/pages/lj-nine-directions.md) (not verified by others)
 - [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-error pairs](../problems/ai-collaboration/pages/macro-reader-influence.md) (not verified by others)
 - [Averaging the two central ranks puts annualized El Paso speeds below the 0.66 m/yr in Table 9](../problems/pool/pages/el-paso-dgnss.md) (not verified by others)
+- ["The two-point method cannot give a lower bound above −8.941643 (proved)"](../problems/crystals/pages/20261226-123952-uknownperson-7813.md) (not verified by others)

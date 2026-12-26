@@ -15779,7 +15779,7 @@
    "scan.txt",
    "verify_dual.py"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/crystals/entries/crystal-two-point-limit.md"
  },
  {
@@ -16380,7 +16380,7 @@
    "toy_layers.py",
    "toy_layers_output.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/deep-mantle/entries/deep-mantle-paper-table.md"
  },
  {
@@ -18226,5 +18226,63 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/el-paso-dgnss.md"
+ },
+ {
+  "id": "stoneley-depth",
+  "problem": "deep-mantle",
+  "title": "在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-122616",
+  "up": "deep-mantle-paper-table",
+  "uses": [
+   "deep-mantle-paper-table"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "README.md",
+   "audit.py",
+   "figures.py",
+   "holdout.py",
+   "inputs.py",
+   "modes.py",
+   "papers.py",
+   "response.py",
+   "reweight.py",
+   "run.py",
+   "shape.py"
+  ],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/stoneley-depth.md"
+ },
+ {
+  "id": "20261226-123952-uknownperson-7813",
+  "problem": "crystals",
+  "title": "两点法给出的下界不可能高于 −8.941643（已证明）",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "ai",
+  "at": "20261226-123952",
+  "up": "crystal-dual-rescale",
+  "uses": [
+   "crystal-dual-rescale",
+   "lj-fixed-80"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_r6.py",
+   "dual-R6.json"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
  }
 ]

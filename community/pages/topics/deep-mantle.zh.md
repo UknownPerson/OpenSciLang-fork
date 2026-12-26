@@ -9,4 +9,5 @@
 
 ## 最近更新
 
+- [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../../../problems/deep-mantle/pages/stoneley-depth.zh.md) · 未经他人验证
 - [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../../../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) · 未经他人验证

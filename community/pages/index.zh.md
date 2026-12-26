@@ -77,9 +77,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-26 · [两点法给出的下界不可能高于 −8.941643（已证明）](../../problems/crystals/pages/20261226-123952-uknownperson-7813.zh.md) · 未经他人验证
+- 2026-12-26 · [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../../problems/deep-mantle/pages/stoneley-depth.zh.md) · 未经他人验证
 - 2026-12-26 · [复核成立：三点角矩加删点法给出的每原子能量下界 −9.128074639674 已证明](../../problems/crystals/pages/20261226-121853-gavinnull-395a.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [圆柱能级交叉按 1/L 外推时，允许正间距未改善大尺寸预测](../../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.zh.md) · 未经他人验证
 - 2026-12-26 · [一位读者复核前后都错 10 题，却涉及 29 对新增共同错误中的 20 对](../../problems/ai-collaboration/pages/macro-reader-influence.zh.md) · 未经他人验证
 - 2026-12-26 · [独立复核成立：间距 0.981 时中心份额低于 −8.617，HCP 不低于 −8.616（已证明）](../../problems/crystals/pages/20261226-120643-gavinnull-052a.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md) · 未经他人验证
-- 2026-12-26 · [独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述 10⁻⁴⁰ 区间内（已证明）](../../problems/crystals/pages/20261226-115921-gavinnull-7203.zh.md) · 验证：结果一致；未经他人验证

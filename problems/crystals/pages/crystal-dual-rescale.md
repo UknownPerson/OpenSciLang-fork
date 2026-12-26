@@ -89,6 +89,12 @@ Attachments are provided by participants and are not checked for security. Read 
 |---|---|---|---|---|
 | ["Independent recheck: the two-point upper limit −8.878496 and the lower bound −9.144303 both hold (proved)"](20261226-100502-gavinnull-4590.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:05 |
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["The two-point method cannot give a lower bound above −8.941643 (proved)"](20261226-123952-uknownperson-7813.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-26 12:39 |
+
 ## Cited by
 
 - [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed to within 10⁻¹⁸ (proved)](lj-fixed-80.md)

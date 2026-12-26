@@ -46,9 +46,17 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Are the two continent-sized rock regions deep inside Earth lighter or…<br/>Follow-up records: 1"]
+  e0["Are the two continent-sized rock regions deep inside Earth lighter or…<br/>Follow-up records: 2"]
+  e1["Three papers infer different density quantities in a toy two-layer …<br/>Follow-up records: 1"]
+  e0 --> e1
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+## Verification needed most
+
+The following results are cited by other records but have not been verified by others.
+
+- ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](pages/deep-mantle-paper-table.md) (citing records: 1)
 
 ## Follow-up research
 
@@ -60,6 +68,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](pages/stoneley-depth.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 12:26 |
 | ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](pages/deep-mantle-paper-table.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:07 |
 
 ## Participate

@@ -1,0 +1,124 @@
+python 3.11.9, numpy 2.4.4, scipy 1.17.1, seed 20261226
+open 4x4: 24 edges, 18 diagonals; validator: OK
+sector dims: Sz=0 12870, Sz=1 11440, Sz=2 8008
+control MG chain N=16: lowest Sz=0 levels [-6.0, -6.0, -5.71428285893, -5.656518632596] (exact: -6 twofold)
+
+===== g = 0.00 =====
+Sz=0 levels (16 computed, last possibly incomplete multiplet dropped): E, total S (from <S^2>), D4 irrep, trace of spin flip over the multiplet (= sum of its +-1 parities), residual
+  E=-9.189207065193  deg_Sz0=1  S=[-0.0]  D4=A1 chars(E,C4,C2,sx,sd)=[1.0, 1.0, 1.0, 1.0, 1.0]  flipTr=+1.000000  res=2.8e-14
+  E=-8.686937479074  deg_Sz0=1  S=[1.0]  D4=B2 chars(E,C4,C2,sx,sd)=[1.0, -1.0, 1.0, -1.0, 1.0]  flipTr=-1.000000  res=2.4e-14
+  E=-7.969755933942  deg_Sz0=2  S=[1.0, 1.0]  D4=E chars(E,C4,C2,sx,sd)=[2.0, 0.0, -2.0, -0.0, -0.0]  flipTr=-2.000000  res=1.6e-14
+  E=-7.790907974059  deg_Sz0=1  S=[2.0]  D4=A1 chars(E,C4,C2,sx,sd)=[1.0, 1.0, 1.0, 1.0, 1.0]  flipTr=+1.000000  res=1.7e-14
+  E=-7.671206678230  deg_Sz0=1  S=[-0.0]  D4=B1 chars(E,C4,C2,sx,sd)=[1.0, -1.0, 1.0, 1.0, -1.0]  flipTr=+1.000000  res=1.8e-14
+  E=-7.649327943977  deg_Sz0=2  S=[1.0, 1.0]  D4=E chars(E,C4,C2,sx,sd)=[2.0, -0.0, -2.0, 0.0, -0.0]  flipTr=-2.000000  res=3.0e-14
+  E=-7.544749237173  deg_Sz0=1  S=[1.0]  D4=A1 chars(E,C4,C2,sx,sd)=[1.0, 1.0, 1.0, 1.0, 1.0]  flipTr=-1.000000  res=2.1e-14
+  E=-7.460049048150  deg_Sz0=1  S=[1.0]  D4=B2 chars(E,C4,C2,sx,sd)=[1.0, -1.0, 1.0, -1.0, 1.0]  flipTr=-1.000000  res=1.9e-14
+  E=-7.386257833076  deg_Sz0=1  S=[-0.0]  D4=A1 chars(E,C4,C2,sx,sd)=[1.0, 1.0, 1.0, 1.0, 1.0]  flipTr=+1.000000  res=3.7e-14
+  E=-7.279784262762  deg_Sz0=2  S=[-0.0, 0.0]  D4=E chars(E,C4,C2,sx,sd)=[2.0, 0.0, -2.0, 0.0, -0.0]  flipTr=+2.000000  res=2.4e-14
+  E=-7.260276982283  deg_Sz0=1  S=[1.0]  D4=A2 chars(E,C4,C2,sx,sd)=[1.0, 1.0, 1.0, -1.0, -1.0]  flipTr=-1.000000  res=1.6e-14
+  E=-7.152417550608  deg_Sz0=1  S=[1.0]  D4=B1 chars(E,C4,C2,sx,sd)=[1.0, -1.0, 1.0, 1.0, -1.0]  flipTr=-1.000000  res=2.4e-14
+lowest Sz=1 levels: [-8.686937479074, -7.969755933942, -7.969755933942, -7.790907974059]  max residual 3.7e-14
+lowest Sz=2 levels: [-7.790907974059, -7.000745527367]  max residual 8.2e-15
+E0 = -9.189207065193, E0/N = -0.574325441575, bond-sum check |E0 - sum| = 3.0e-14
+gaps: E1(Sz=0)-E0 = 0.5022695861, E(Sz=1)-E0 = 0.5022695861, E(Sz=2)-E0 = 1.3982990911
+S(q) = (1/N) sum_{i,j} exp(iq.(r_i-r_j)) <S_i.S_j>, i=j included (3/4):
+  S(pi,pi) = 3.7294414503, S(pi,0) = 0.5312077215, S(0,pi) = 0.5312077215, S(0,0) = -0.0000000000
+  m^2 = S(pi,pi)/N = 0.2330900906; zz-only S^zz(pi,pi) = S(pi,pi)/3 = 1.2431471501 (singlet)
+max D4 violation of <S_i.S_j>: 5.0e-16
+horizontal NN <S.S>, rows y=0..3, bonds x-x+1 = 0-1,1-2,2-3:
+  y=0: -0.4618487556  -0.3137718818  -0.4618487556
+  y=1: -0.3801828416  -0.2994666902  -0.3801828416
+  y=2: -0.3801828416  -0.2994666902  -0.3801828416
+  y=3: -0.4618487556  -0.3137718818  -0.4618487556
+diagonal <S.S>, plaquette (x,y) lower-left: [(x,y)-(x+1,y+1), (x+1,y)-(x,y+1)]:
+  y=0: [ 0.23040938, 0.22610235]  [ 0.19052118, 0.19052118]  [ 0.22610235, 0.23040938]
+  y=1: [ 0.19052118, 0.19052118]  [ 0.16945536, 0.16945536]  [ 0.19052118, 0.19052118]
+  y=2: [ 0.22610235, 0.23040938]  [ 0.19052118, 0.19052118]  [ 0.23040938, 0.22610235]
+connected dimer correlation D(b0,b) = <B_b0 B_b> - <B_b0><B_b>, B = S_i.S_j, b0 = (1,1)-(2,1):
+  horizontal y=0: -0.0141862069   0.0710216416  -0.0141862069
+  horizontal y=1:   (overlap)    (overlap)    (overlap)
+  horizontal y=2: -0.0019283055   0.0326974887  -0.0019283055
+  horizontal y=3: -0.0013893843   0.0025116906  -0.0013893843
+
+===== g = 0.50 =====
+Sz=0 levels (16 computed, last possibly incomplete multiplet dropped): E, total S (from <S^2>), D4 irrep, trace of spin flip over the multiplet (= sum of its +-1 parities), residual
+  E=-7.505556950081  deg_Sz0=1  S=[-0.0]  D4=A1 chars(E,C4,C2,sx,sd)=[1.0, 1.0, 1.0, 1.0, 1.0]  flipTr=+1.000000  res=1.5e-14
+  E=-6.955818223659  deg_Sz0=1  S=[1.0]  D4=B2 chars(E,C4,C2,sx,sd)=[1.0, -1.0, 1.0, -1.0, 1.0]  flipTr=-1.000000  res=1.4e-14
+  E=-6.915298204825  deg_Sz0=1  S=[0.0]  D4=B1 chars(E,C4,C2,sx,sd)=[1.0, -1.0, 1.0, 1.0, -1.0]  flipTr=+1.000000  res=6.3e-15
+  E=-6.630650179770  deg_Sz0=2  S=[1.0, 1.0]  D4=E chars(E,C4,C2,sx,sd)=[2.0, 0.0, -2.0, 0.0, -0.0]  flipTr=-2.000000  res=3.0e-14
+  E=-6.615862141915  deg_Sz0=1  S=[0.0]  D4=A1 chars(E,C4,C2,sx,sd)=[1.0, 1.0, 1.0, 1.0, 1.0]  flipTr=+1.000000  res=2.0e-14
+  E=-6.612257327227  deg_Sz0=2  S=[-0.0, 0.0]  D4=E chars(E,C4,C2,sx,sd)=[2.0, 0.0, -2.0, -0.0, 0.0]  flipTr=+2.000000  res=2.0e-14
+  E=-6.550264014307  deg_Sz0=2  S=[1.0, 1.0]  D4=E chars(E,C4,C2,sx,sd)=[2.0, 0.0, -2.0, -0.0, 0.0]  flipTr=-2.000000  res=1.6e-14
+  E=-6.396340282876  deg_Sz0=1  S=[0.0]  D4=B1 chars(E,C4,C2,sx,sd)=[1.0, -1.0, 1.0, 1.0, -1.0]  flipTr=+1.000000  res=2.8e-14
+  E=-6.380718736341  deg_Sz0=1  S=[0.0]  D4=A2 chars(E,C4,C2,sx,sd)=[1.0, 1.0, 1.0, -1.0, -1.0]  flipTr=+1.000000  res=1.5e-14
+  E=-6.326742779352  deg_Sz0=1  S=[1.0]  D4=A1 chars(E,C4,C2,sx,sd)=[1.0, 1.0, 1.0, 1.0, 1.0]  flipTr=-1.000000  res=1.5e-14
+  E=-6.325050659170  deg_Sz0=1  S=[1.0]  D4=A2 chars(E,C4,C2,sx,sd)=[1.0, 1.0, 1.0, -1.0, -1.0]  flipTr=-1.000000  res=2.5e-14
+  E=-6.301491538177  deg_Sz0=1  S=[1.0]  D4=B2 chars(E,C4,C2,sx,sd)=[1.0, -1.0, 1.0, -1.0, 1.0]  flipTr=-1.000000  res=2.9e-14
+lowest Sz=1 levels: [-6.955818223659, -6.63065017977, -6.63065017977, -6.550264014307]  max residual 1.5e-14
+lowest Sz=2 levels: [-6.07482316587, -5.71346015127]  max residual 1.4e-14
+E0 = -7.505556950081, E0/N = -0.469097309380, bond-sum check |E0 - sum| = 4.4e-15
+gaps: E1(Sz=0)-E0 = 0.5497387264, E(Sz=1)-E0 = 0.5497387264, E(Sz=2)-E0 = 1.4307337842
+S(q) = (1/N) sum_{i,j} exp(iq.(r_i-r_j)) <S_i.S_j>, i=j included (3/4):
+  S(pi,pi) = 2.8870586883, S(pi,0) = 0.5447952450, S(0,pi) = 0.5447952450, S(0,0) = 0.0000000000
+  m^2 = S(pi,pi)/N = 0.1804411680; zz-only S^zz(pi,pi) = S(pi,pi)/3 = 0.9623528961 (singlet)
+max D4 violation of <S_i.S_j>: 1.6e-15
+horizontal NN <S.S>, rows y=0..3, bonds x-x+1 = 0-1,1-2,2-3:
+  y=0: -0.4686091764  -0.2616620252  -0.4686091764
+  y=1: -0.3995715183  -0.2394215375  -0.3995715183
+  y=2: -0.3995715183  -0.2394215375  -0.3995715183
+  y=3: -0.4686091764  -0.2616620252  -0.4686091764
+diagonal <S.S>, plaquette (x,y) lower-left: [(x,y)-(x+1,y+1), (x+1,y)-(x,y+1)]:
+  y=0: [ 0.21254628, 0.21248710]  [ 0.13293672, 0.13293672]  [ 0.21248710, 0.21254628]
+  y=1: [ 0.13293672, 0.13293672]  [ 0.06240920, 0.06240920]  [ 0.13293672, 0.13293672]
+  y=2: [ 0.21248710, 0.21254628]  [ 0.13293672, 0.13293672]  [ 0.21254628, 0.21248710]
+connected dimer correlation D(b0,b) = <B_b0 B_b> - <B_b0><B_b>, B = S_i.S_j, b0 = (1,1)-(2,1):
+  horizontal y=0: -0.0296874958   0.1154625281  -0.0296874958
+  horizontal y=1:   (overlap)    (overlap)    (overlap)
+  horizontal y=2: -0.0106929168   0.0582602157  -0.0106929168
+  horizontal y=3: -0.0108476068   0.0180179199  -0.0108476068
+negative control (edge (0,1) twice): validator: ['edge count 25 != 24', 'repeated edge [0, 1]']
+  E0 = -8.105716316055 (correct -7.505556950081); max D4 violation of <S_i.S_j> = 4.558e-01
+
+===== g = 0.55 =====
+Sz=0 levels (16 computed, last possibly incomplete multiplet dropped): E, total S (from <S^2>), D4 irrep, trace of spin flip over the multiplet (= sum of its +-1 parities), residual
+  E=-7.365020972043  deg_Sz0=1  S=[0.0]  D4=A1 chars(E,C4,C2,sx,sd)=[1.0, 1.0, 1.0, 1.0, 1.0]  flipTr=+1.000000  res=2.9e-14
+  E=-6.868743865794  deg_Sz0=1  S=[0.0]  D4=B1 chars(E,C4,C2,sx,sd)=[1.0, -1.0, 1.0, 1.0, -1.0]  flipTr=+1.000000  res=3.6e-14
+  E=-6.821390965625  deg_Sz0=1  S=[1.0]  D4=B2 chars(E,C4,C2,sx,sd)=[1.0, -1.0, 1.0, -1.0, 1.0]  flipTr=-1.000000  res=2.1e-14
+  E=-6.609333437798  deg_Sz0=1  S=[0.0]  D4=A1 chars(E,C4,C2,sx,sd)=[1.0, 1.0, 1.0, 1.0, 1.0]  flipTr=+1.000000  res=2.8e-14
+  E=-6.584167358422  deg_Sz0=2  S=[-0.0, 0.0]  D4=E chars(E,C4,C2,sx,sd)=[2.0, 0.0, -2.0, -0.0, 0.0]  flipTr=+2.000000  res=4.4e-14
+  E=-6.568455274441  deg_Sz0=2  S=[1.0, 1.0]  D4=E chars(E,C4,C2,sx,sd)=[2.0, 0.0, -2.0, -0.0, 0.0]  flipTr=-2.000000  res=3.9e-14
+  E=-6.471446840080  deg_Sz0=2  S=[1.0, 1.0]  D4=E chars(E,C4,C2,sx,sd)=[2.0, 0.0, -2.0, -0.0, 0.0]  flipTr=-2.000000  res=2.2e-14
+  E=-6.426939815546  deg_Sz0=1  S=[-0.0]  D4=B1 chars(E,C4,C2,sx,sd)=[1.0, -1.0, 1.0, 1.0, -1.0]  flipTr=+1.000000  res=1.8e-14
+  E=-6.364596907408  deg_Sz0=1  S=[-0.0]  D4=A2 chars(E,C4,C2,sx,sd)=[1.0, 1.0, 1.0, -1.0, -1.0]  flipTr=+1.000000  res=1.5e-14
+  E=-6.291329298451  deg_Sz0=1  S=[1.0]  D4=A1 chars(E,C4,C2,sx,sd)=[1.0, 1.0, 1.0, 1.0, 1.0]  flipTr=-1.000000  res=3.0e-14
+  E=-6.278595515030  deg_Sz0=1  S=[1.0]  D4=A2 chars(E,C4,C2,sx,sd)=[1.0, 1.0, 1.0, -1.0, -1.0]  flipTr=-1.000000  res=2.0e-14
+lowest Sz=1 levels: [-6.821390965625, -6.568455274441, -6.568455274441, -6.47144684008]  max residual 3.2e-14
+lowest Sz=2 levels: [-5.954698275286, -5.658067625969]  max residual 1.2e-14
+E0 = -7.365020972043, E0/N = -0.460313810753, bond-sum check |E0 - sum| = 2.7e-15
+gaps: E1(Sz=0)-E0 = 0.4962771062, E(Sz=1)-E0 = 0.5436300064, E(Sz=2)-E0 = 1.4103226968
+S(q) = (1/N) sum_{i,j} exp(iq.(r_i-r_j)) <S_i.S_j>, i=j included (3/4):
+  S(pi,pi) = 2.7586491711, S(pi,0) = 0.5509485643, S(0,pi) = 0.5509485643, S(0,0) = -0.0000000000
+  m^2 = S(pi,pi)/N = 0.1724155732; zz-only S^zz(pi,pi) = S(pi,pi)/3 = 0.9195497237 (singlet)
+max D4 violation of <S_i.S_j>: 1.0e-14
+horizontal NN <S.S>, rows y=0..3, bonds x-x+1 = 0-1,1-2,2-3:
+  y=0: -0.4671063707  -0.2551306848  -0.4671063707
+  y=1: -0.3984856282  -0.2300229905  -0.3984856282
+  y=2: -0.3984856282  -0.2300229905  -0.3984856282
+  y=3: -0.4671063707  -0.2551306848  -0.4671063707
+diagonal <S.S>, plaquette (x,y) lower-left: [(x,y)-(x+1,y+1), (x+1,y)-(x,y+1)]:
+  y=0: [ 0.20682386, 0.20911586]  [ 0.12216715, 0.12216715]  [ 0.20911586, 0.20682386]
+  y=1: [ 0.12216715, 0.12216715]  [ 0.04338806, 0.04338806]  [ 0.12216715, 0.12216715]
+  y=2: [ 0.20911586, 0.20682386]  [ 0.12216715, 0.12216715]  [ 0.20682386, 0.20911586]
+connected dimer correlation D(b0,b) = <B_b0 B_b> - <B_b0><B_b>, B = S_i.S_j, b0 = (1,1)-(2,1):
+  horizontal y=0: -0.0307595696   0.1202373780  -0.0307595696
+  horizontal y=1:   (overlap)    (overlap)    (overlap)
+  horizontal y=2: -0.0126576100   0.0634976384  -0.0126576100
+  horizontal y=3: -0.0131128140   0.0218125156  -0.0131128140
+
+E(lowest excited S=0) - E(lowest S=1): +0.0405200188 at g=0.50, -0.0473529002 at g=0.55; zero (finite-size level crossing on open 4x4) at g = 0.52230389
+
+===== Method B: full Hilbert space (65536), Kronecker products =====
+g=0.50: E0(B) = -7.505556950081, |E0(A)-E0(B)| = 1.6e-14, next levels [-6.9558182237, -6.9152982048], <S^2> = -2.49e-14, max|C_A - C_B| = 3.0e-15
+g=0.55: E0(B) = -7.365020972043, |E0(A)-E0(B)| = 2.0e-14, next levels [-6.8687438658, -6.8213909656], <S^2> = -8.88e-15, max|C_A - C_B| = 4.6e-15
+
+wall time 17.1 s

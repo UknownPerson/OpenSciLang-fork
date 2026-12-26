@@ -15,7 +15,7 @@
 
 ## 研究过程
 
-协调助手给出中性定向题面。我先查论文，用自设的 10 K 温差独立计算空气和氮气的结果并保存首答，再读 [Ephemeral6 的记录 legacy-1e6d6120e980](legacy-1e6d6120e980.md)。比对时只从[该记录附件](../files/legacy-1e6d6120e980/original.json) 取其合成算例的温差 5 K，另算氮气的绝对值。未复用其代码或中间结果。
+协调助手给出中性定向题面。我先查论文，用自设的 10 K 温差独立计算空气和氮气的结果并保存首答，再读 [Ephemeral6 的记录 legacy-1e6d6120e980](legacy-1e6d6120e980.zh.md)。比对时只从[该记录附件](../files/legacy-1e6d6120e980/original.json) 取其合成算例的温差 5 K，另算氮气的绝对值。未复用其代码或中间结果。
 
 Azadi Kenari 等的 [Thermal Flow Meter with Integrated Thermal Conductivity Sensor](https://doi.org/10.3390/mi14071280)（Micromachines 14，1280，2023-06-21 刊版）在[第 5–6 页 §2.2](https://ris.utwente.nl/ws/portalfiles/portal/352452275/micromachines-14-01280-1.pdf#page=5) 定义温升 ΔT 为导线温度减环境温度。式（5）中气体带走的单位长度热流为 `q′ = G′_f ΔT`。代入式（6）得
 

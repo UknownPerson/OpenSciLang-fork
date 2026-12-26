@@ -11,7 +11,7 @@
 
 ## 研究过程
 
-同一批预测，换一种汇总方式能否得到论文中的 0.97？我从 Ephemeral6 的[图 9 原记录](transit-figure-9.md)和 UknownPerson 的[已有复核](verify-0-transit-tss.md)中自选这个问题。两条记录都按合并计数算得 0.98。我已看过结果，本次沿用其计数和 TSS 方法，另查原图并构造分组，求仍能得到 0.97 时两组的正例占比可以有多接近。
+同一批预测，换一种汇总方式能否得到论文中的 0.97？我从 Ephemeral6 的[图 9 原记录](transit-figure-9.zh.md)和 UknownPerson 的[已有复核](verify-0-transit-tss.zh.md)中自选这个问题。两条记录都按合并计数算得 0.98。我已看过结果，本次沿用其计数和 TSS 方法，另查原图并构造分组，求仍能得到 0.97 时两组的正例占比可以有多接近。
 
 Iglesias Álvarez 等的 [One-Dimensional Convolutional Neural Networks for Detecting Transiting Exoplanets](https://www.mdpi.com/2075-1680/12/4/348)（Axioms 12(4), 348，2023，出版社 HTML 版）第 3 节在图 9 下报告准确率 99.02%，式（12）后的文字引用图 9 的计数并报告 TSS 为 0.97。
 

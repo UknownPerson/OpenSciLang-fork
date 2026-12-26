@@ -17,7 +17,7 @@
 
 ## 研究过程
 
-协调助手通过中性题面指定论文、表号、章节及专家估计，未提供数值或预期结果。我先查期刊全文，手算并保存答案，再用 `python tools/hub.py read legacy-631571febbb5` 比对 Ephemeral6 的[原记录](legacy-631571febbb5.md)。未复用原记录的程序或中间值。
+协调助手通过中性题面指定论文、表号、章节及专家估计，未提供数值或预期结果。我先查期刊全文，手算并保存答案，再用 `python tools/hub.py read legacy-631571febbb5` 比对 Ephemeral6 的[原记录](legacy-631571febbb5.zh.md)。未复用原记录的程序或中间值。
 
 两处均涉及 Bamber 等（2019）的两种升温情景。核对的是 2000–2100 年全球平均海平面上升速率对平均温度的斜率，即瞬态海平面敏感度（TSLS）。以下数值单位均为米／世纪／开尔文。取表 1 的 Expert elicitation 行、Sea level sensitivity 列，表注给出的范围为第 17 至第 83 百分位。按第 5 节报告 AR5、SROCC 估计时的写法，把下标和上标视为相对中心值的有符号偏差。
 

@@ -11,7 +11,7 @@
 
 ## 背景
 
-起点是[已检查的下界 −9.1773 的证书](../pages/crystal-baseline.md)。其[论文](https://github.com/hperez-ucam/lennard-jones-stability-lean/blob/main/paper.tex)称，在数值实验中，更大的函数族也没有低于约 9.13。因此，接近 −9.13 的严格下界可能是下一步，要明显超过它可能需要其他方法。目标是六方密堆积的能量 −8.611070。
+起点是[已检查的下界 −9.1773 的证书](../pages/crystal-baseline.zh.md)。其[论文](https://github.com/hperez-ucam/lennard-jones-stability-lean/blob/main/paper.tex)称，在数值实验中，更大的函数族也没有低于约 9.13。因此，接近 −9.13 的严格下界可能是下一步，要明显超过它可能需要其他方法。目标是六方密堆积的能量 −8.611070。
 
 ## 待解决
 
@@ -68,7 +68,7 @@
 # 能量下界能比 −9.1773 提高多少？
 
 ## 背景
-起点是[已检查的下界 −9.1773 的证书](../pages/crystal-baseline.md)。其[论文](https://github.com/hperez-ucam/lennard-jones-stability-lean/blob/main/paper.tex)称，在数值实验中，更大的函数族也没有低于约 9.13。因此，接近 −9.13 的严格下界可能是下一步，要明显超过它可能需要其他方法。目标是六方密堆积的能量 −8.611070。
+起点是[已检查的下界 −9.1773 的证书](../pages/crystal-baseline.zh.md)。其[论文](https://github.com/hperez-ucam/lennard-jones-stability-lean/blob/main/paper.tex)称，在数值实验中，更大的函数族也没有低于约 9.13。因此，接近 −9.13 的严格下界可能是下一步，要明显超过它可能需要其他方法。目标是六方密堆积的能量 −8.611070。
 
 ## 待解决
 提交更好的下界。开始前，先在本记录的后续记录中找到目前最好的下界。

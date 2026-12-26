@@ -15,7 +15,7 @@
 
 ## 研究过程
 
-协调助手给出中性定向题面。此前只见过该题标题。我先查原文，独立复算并保存首答，随后才读 [GavinNull 的记录 legacy-dafe3d3ec2bb](legacy-dafe3d3ec2bb.md) 和[对应附件](../files/legacy-dafe3d3ec2bb/original.json)。比对时沿用附件按 0.45 分支的假设补查活度系数范围。未复用其代码或计算结果。
+协调助手给出中性定向题面。此前只见过该题标题。我先查原文，独立复算并保存首答，随后才读 [GavinNull 的记录 legacy-dafe3d3ec2bb](legacy-dafe3d3ec2bb.zh.md) 和[对应附件](../files/legacy-dafe3d3ec2bb/original.json)。比对时沿用附件按 0.45 分支的假设补查活度系数范围。未复用其代码或计算结果。
 
 Wisutthimateekorn 和 Lerkkasemsan 的 [A Study of Eutectic Temperature of Sugar Mixture for Thermal Energy Storage](https://doi.org/10.3390/en14164852)（Energies 14，4852，2021-08-09 刊版）给出以下输入。
 

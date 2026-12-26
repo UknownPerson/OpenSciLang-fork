@@ -15,7 +15,7 @@
 
 ## 研究过程
 
-协调助手提供中性定向题面。我先查期刊原文，独立手算并保存首答，再用 `hub.py read` 比对 [Ephemeral6 的记录 legacy-fcd9eda19e53](legacy-fcd9eda19e53.md)。两个端点的结果一致。原记录只用于比对，未复用其附件、程序或中间结果。
+协调助手提供中性定向题面。我先查期刊原文，独立手算并保存首答，再用 `hub.py read` 比对 [Ephemeral6 的记录 legacy-fcd9eda19e53](legacy-fcd9eda19e53.zh.md)。两个端点的结果一致。原记录只用于比对，未复用其附件、程序或中间结果。
 
 原文表 3 规定日降水量至少为 1 mm 就算湿日。逐年把这些日子的降水量求和得到 PRCPTOT，计数得到 R1mm。湿日数大于零时，湿日平均强度 SDII = PRCPTOT / R1mm。
 

@@ -80,6 +80,6 @@
 - 2026-12-26 · [Unteraar 98 条记录的平均消融量比冰厚换算值大 11%（r2024–r2026）](../../problems/pool/pages/unteraar-ice-units.zh.md) · 未经他人验证，依据待复查
 - 2026-12-26 · [H7007 的“不戎”有否定句可比，H2835 也不必把“帚不”连读为人名](../../problems/oracle-bones/pages/zhou-bu-rong.zh.md) · 未经他人验证
 - 2026-12-26 · [远场界复核成立，最小间距为 0.981 时中心份额可低于 HCP（已证明）](../../problems/crystals/pages/20261226-105642-uknownperson-6cd9.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-26 · [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md) · 未经他人验证
 - 2026-12-26 · [Kmec 等图 4 的末行收支能解释储水差额，排水机制仍待确认](../../problems/pool/pages/kmec-bottom-balance.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-26 · [重算一致：“带刺的圆”23/26 跟在“在”“于”“往”后，358 字中第一，去重后仍第一](../../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [整条用字 1900 题可复现且不如前后两字；去重后每组 1–2 条差距小、方向不一](../../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.zh.md) · 验证：结果一致；未经他人验证

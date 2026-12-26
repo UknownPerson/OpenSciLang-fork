@@ -79,6 +79,10 @@ C15 的通用优化结果 5.327903886321882 与精确幂图值一致。σ 与 Z 
 - [z_flat.json](../files/kelvin-flat-tcp/z_flat.json)，14 KB
 - [zscan.py](../files/kelvin-flat-tcp/zscan.py)，1 KB
 
+## 被引用
+
+- [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](kelvin-dihedral-bound.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

@@ -15966,7 +15966,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -17500,6 +17500,33 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/kmec-bottom-balance.md"
+ },
+ {
+  "id": "kelvin-dihedral-bound",
+  "problem": "kelvin-foam",
+  "title": "全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-105336",
+  "up": "kelvin-bound",
+  "uses": [
+   "kelvin-flat-tcp"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "best_D_nonneg.json",
+   "dihedral_bound.py",
+   "multi_cell.py",
+   "multi_cell_out.txt",
+   "run_log.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/kelvin-dihedral-bound.md"
  },
  {
   "id": "20261226-105642-uknownperson-6cd9",

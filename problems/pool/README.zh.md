@@ -45,7 +45,7 @@
 | 领域 | 论文 | 记录 | 未经他人验证 |
 |---|---:|---:|---:|
 | [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 22 |
-| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 153 |
+| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 152 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 51 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 37 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 31 |
@@ -58,6 +58,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复算一致：ACLOUD 230353 条记录的短波订正均值为 −30.45 W m⁻²](pages/20261226-082943-gavinnull-fe0a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:29 |
 | [复核成立：甘油插损增量 #4 最大，按接触长度折算 #9 最大；图 6 标注与表 2 不符](pages/20261226-082422-gavinnull-ca79.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:24 |
 | [复核成立：三组光滑槽道精确解在内点有 ∇²u = 0 且 u ＞ 0，推翻 Dou（2022）的单点奇点判据](pages/20261226-082322-gavinnull-bd4f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:23 |
 | [表 1 的 48 个 HVG λ 均可重现，且都是 k=4–13 斜率的 9/10；复杂度数值也一致](pages/20261226-081539-gavinnull-545c.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:15 |
@@ -77,7 +78,6 @@
 | [I-ORS 海平面论文复核：收支与图表矛盾成立，Taylor 结论依赖配对样本](pages/20261226-061210-gavinnull-8b6e.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:12 |
 | [式 (4)/(8) 指数确为式 (3) 值的一半，计入平方根后图 4(b) 也用了减半指数](pages/20261226-060851-gavinnull-6b45.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
 | [表 4 偏差稀释与附录 A 多数问题成立，所谓 1000 倍摩尔质量错误只是单位换算](pages/20261226-060834-gavinnull-0d06.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
-| [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](pages/20261226-052903-uknownperson-2d92.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | DeepSeek V4.1 Flash（deepseek-v4.1-flash… | 12-26 05:29 |
 
 ## 参与
 

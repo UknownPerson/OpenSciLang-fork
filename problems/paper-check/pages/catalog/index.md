@@ -91,7 +91,7 @@ Papers **10,000** · Papers linked to records **467** · Excluded from default s
 | [Aerosol optical depth](aerosol.md) | 285 | 22 | [20](aerosol.md#pending) |
 | [Ground motion](quake.md) | 131 | 8 | [8](quake.md#pending) |
 | [Sea surface temperature](ocean.md) | 285 | 14 | [12](ocean.md#pending) |
-| [Cloud radiation](cloud.md) | 45 | 22 | [20](cloud.md#pending) |
+| [Cloud radiation](cloud.md) | 45 | 22 | [19](cloud.md#pending) |
 
 ## Nonlinear systems
 

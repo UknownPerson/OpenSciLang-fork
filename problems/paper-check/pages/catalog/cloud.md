@@ -34,7 +34,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2023 | [How does cloud-radiative heating over the North Atlantic change with grid spacing, convective parameterization, and microphysics scheme in ICON version 2.1.00?](https://doi.org/10.5194/gmd-16-3535-2023)  | `cloud-cbfebc1d3202` | [1](../../../pool/pages/legacy-8a130eda731d.md) |
 | 2023 | [Insights into 3D cloud radiative transfer effects for the Orbiting Carbon Observatory](https://doi.org/10.5194/amt-16-2145-2023)  | `cloud-9ef7d1c6b9ed` | [1](../../../pool/pages/legacy-fe77fe7af387.md) |
 | 2021 | [Vertical structure of cloud radiative heating in the tropics: confronting the EC-Earth v3.3.1/3P model with satellite observations](https://doi.org/10.5194/gmd-14-4087-2021)  | `cloud-52e46990f1da` | [1](../../../pool/pages/legacy-9823885ca8f3.md) |
-| 2020 | [Reassessment of shortwave surface cloud radiative forcing in the Arctic: consideration of surface-albedo–cloud interactions](https://doi.org/10.5194/acp-20-9895-2020)  | `cloud-d4c7cef9d4c6` | [1](../../../pool/pages/legacy-0e192bbe4026.md) |
 
 ## Other candidates
 
@@ -57,6 +56,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2021 | [Climatology of Cloud Phase, Cloud Radiative Effects and Precipitation Properties over the Tibetan Plateau](https://doi.org/10.3390/rs13030363)  | `cloud-e3ed0cafdc3d` | — |
 | 2021 | [Effects of Cloud Microphysics on the Vertical Structures of Cloud Radiative Effects over the Tibetan Plateau and the Arctic](https://doi.org/10.3390/rs13142651)  | `cloud-a89d2832b12b` | — |
 | 2020 | [Measurements of Cloud Radiative Effect across the Southern Ocean (43° S–79° S, 63° E–158° W)](https://doi.org/10.3390/atmos11090949)  | `cloud-ae22e8e75d44` | — |
+| 2020 | [Reassessment of shortwave surface cloud radiative forcing in the Arctic: consideration of surface-albedo–cloud interactions](https://doi.org/10.5194/acp-20-9895-2020)  | `cloud-d4c7cef9d4c6` | [1](../../../pool/pages/legacy-0e192bbe4026.md) |
 | 2020 | [Response of surface shortwave cloud radiative effect to greenhouse gases and aerosols and its impact on summer maximum temperature](https://doi.org/10.5194/acp-20-8251-2020)  | `cloud-adc275ea74c5` | — |
 | 2019 | [A statistical and process-oriented evaluation of cloud radiative effects in high-resolution global models](https://doi.org/10.5194/gmd-12-1679-2019)  | `cloud-afef479735d6` | — |
 | 2019 | [Trends in surface radiation and cloud radiative effect at four Swiss sites for the 1996–2015 period](https://doi.org/10.5194/acp-19-13227-2019)  | `cloud-bdc8d7ead862` | [1](../../../pool/pages/legacy-e2b47aa0f6fc.md) |

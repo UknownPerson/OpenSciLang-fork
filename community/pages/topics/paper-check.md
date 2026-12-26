@@ -81,8 +81,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- ["Reproduced: mean shortwave CRF correction of −30.45 W m⁻² over 230353 ACLOUD records"](../../../problems/pool/pages/20261226-082943-gavinnull-fe0a.md) · Verification: results agree; not verified by others
 - ["Holds: glycerol loss increment largest for mode](../../../problems/pool/pages/20261226-082422-gavinnull-ca79.md) · Verification: results agree; not verified by others
 - ["Holds: three smooth exact channel flows with ∇²u = 0 and u ＞ 0 at an interior point refute Dou's (2022) single-point singularity criterion"](../../../problems/pool/pages/20261226-082322-gavinnull-bd4f.md) · Verification: results agree; not verified by others
 - [All 48 HVG λ values in Table 1 of Koikkalainen et al. (2025) reproduce from the public data and equal 9/10 of the k=4–13 slope; the checked complexity numbers also agree](../../../problems/pool/pages/20261226-081539-gavinnull-545c.md) · Verification: results agree; not verified by others
 - ["Independent recomputation: the alternative scheme and the standard scheme with corrected axis equation are first order in time, midpoint Crank–Nicolson second order"](../../../problems/pool/pages/20261226-080234-gavinnull-dde7.md) · Verification: results agree; not verified by others
-- ["CAMELE metric audit holds: abstract RMSE is the MAE, Eq. (27) lacks the bias term, Fig. 8 errors confirmed"](../../../problems/pool/pages/20261226-073840-gavinnull-e8bc.md) · Verification: results agree; not verified by others

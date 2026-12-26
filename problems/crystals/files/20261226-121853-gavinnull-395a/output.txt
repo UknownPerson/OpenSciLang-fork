@@ -1,0 +1,97 @@
+$ python indep_check.py certificate.json
+cost_exact 20554596772922367/2251799813685248
+cost_float 9.128074639673741
+p0_positive True
+p_positive_[0,1]_leaves 1
+p_positive_[1,oo)_leaves 436
+deg_P_and_leading_sign (87, True)
+H_poly_vs_quadrature_maxdiff 3.94e-32
+short_slack 36.97278959521733
+tail_y_[b^2,4]_leaves 99
+tail_y_[4,oo)_leaves 51
+Q_critical_points_in_[-1,1] 11
+middle_leaves 2805
+middle_maxdepth 21
+middle_failed_box None
+ALL_PASS True
+claimed_bound_ok True
+seconds 19.2
+
+$ python indep_check.py certificate.json scan
+cost_float 9.128074639673741
+control_scan_min_forced_slack (2.2504296567503832e-08, 'at y=r^2/4=9227687627161773/10000000000000000 (r~1.921217075)', 'reward', False, 'NEGATIVE_WITNESS', False)
+middle_failed_box None
+ALL_PASS True
+claimed_bound_ok True
+
+$ python indep_check.py certificate.json no_reward
+cost_float 9.128074639673741
+control_scan_min_forced_slack (-0.007294776593853775, 'at y=r^2/4=475053236184447/2000000000000000 (r~0.974734052)', 'reward', False, 'NEGATIVE_WITNESS', True)
+middle_failed_box {'r': 0.9614929336415682, 'reward': False, 'exact_forced_slack_at_centre': 9.47333982495387e-15}
+ALL_PASS False
+claimed_bound_ok True
+
+$ python indep_check.py certificate.json p_down_1e-6
+cost_float 9.128065556735839
+control_scan_min_forced_slack (-8.456371795428724e-07, 'at y=r^2/4=475053266749293/2000000000000000 (r~0.974734083)', 'reward', True, 'NEGATIVE_WITNESS', True)
+middle_failed_box {'r': 0.974392863262509, 'reward': True, 'exact_forced_slack_at_centre': 3.0813795765005124e-16}
+ALL_PASS False
+claimed_bound_ok False
+
+$ python indep_check.py certificate.json q_down_1e-3
+cost_float 9.128029502936084
+control_scan_min_forced_slack (-7.1753703310153686e-06, 'at y=r^2/4=475053236184447/2000000000000000 (r~0.974734052)', 'reward', True, 'NEGATIVE_WITNESS', True)
+middle_failed_box {'r': 0.9741072007977152, 'reward': True, 'exact_forced_slack_at_centre': -8.049567689180543e-18}
+ALL_PASS False
+claimed_bound_ok False
+
+$ python sec3_check.py upper.json
+basis identity max |quadrature - 2t^3 U_{j+1}| = 3.21e-40
+rows k, x: 40 41
+M0 = -9.131675566769957  delta < 1e-40: True  delta ~ 2.9424884363965856e-42
+upper bound on L(80,2) <= -9.131675566769957437089 : True
+bound (40 digits): -9.13167556676995743708912020524
+gain of three-point bound over L(80,2) >= 0.003600927096216550 : True 0.003600927096216550552841
+
+$ python sec3_check.py upper.json drop_last
+M0 = -9.131675566769957  delta < 1e-40: False  delta ~ 89407298193825.89
+upper bound on L(80,2) <= -9.131675566769957437089 : False
+
+$ python sec3_check.py upper.json w_up
+M0 = -9.131684698445524  delta < 1e-40: False  delta ~ 2224502300.402676
+upper bound on L(80,2) <= -9.131675566769957437089 : False
+
+$ python lemma_check.py certificate.json
+alpha * [(n-B)^2 + (alpha B - n)(n - B/2)/alpha] = B**2*alpha/2 + n**2*(alpha - 1) + n*(-B*alpha + B/2)
+discriminant in n: -B**2*(4*alpha**2 - 4*alpha - 1)/4 ; at alpha=121/100: -41*B**2/10000
+threshold alpha* = (1+sqrt2)/2 = 1.20710678119
+alpha=1, B=49/5, n=20, d=14: n-d > B/2: True  (n-B)^2+(B-n)d = -969/25
+G = 249P0+726P1+1312P2+1024P3: True  G(1)/249 = 3311/249
+countermodel N, ordered A, ordered J: 380800 7540000 319200  alpha*B = 5929/500
+  floor of N[m+T(P_l)]: 5260000  sum n_i(B+d_i-n_i): 1059976000  N[rho(A)-11.858 rho(J)-9.8]: 115432/5  P3 sum per simplex centre: -1045/8
+B = Q(1)/q0 = 12.374881538171826
+fcc spacing 0.96 jitter 0.0: N=429 S/N=-5.8116 <= B? True  per-centre ok True  max n_i 12
+fcc spacing 0.96 jitter 0.004: N=429 S/N=-7.5753 <= B? True  per-centre ok True  max n_i 9
+fcc spacing 0.975 jitter 0.0: N=429 S/N=-1.9680 <= B? True  per-centre ok True  max n_i 12
+fcc spacing 0.975 jitter 0.004: N=429 S/N=-2.1456 <= B? True  per-centre ok True  max n_i 12
+fcc spacing 0.99 jitter 0.0: N=429 S/N=-6.1369 <= B? True  per-centre ok True  max n_i 12
+fcc spacing 0.99 jitter 0.004: N=429 S/N=-6.4133 <= B? True  per-centre ok True  max n_i 11
+hcp spacing 0.96 jitter 0.0: N=425 S/N=-7.8116 <= B? True  per-centre ok True  max n_i 10
+hcp spacing 0.96 jitter 0.004: N=425 S/N=-7.6302 <= B? True  per-centre ok True  max n_i 9
+hcp spacing 0.975 jitter 0.0: N=425 S/N=-1.5905 <= B? True  per-centre ok True  max n_i 12
+hcp spacing 0.975 jitter 0.004: N=425 S/N=-1.7746 <= B? True  per-centre ok True  max n_i 12
+hcp spacing 0.99 jitter 0.0: N=425 S/N=-3.0109 <= B? True  per-centre ok True  max n_i 12
+hcp spacing 0.99 jitter 0.004: N=425 S/N=-6.0268 <= B? True  per-centre ok True  max n_i 10
+sc spacing 0.96 jitter 0.0: N=305 S/N=-17.7312 <= B? True  per-centre ok True  max n_i 6
+sc spacing 0.96 jitter 0.004: N=305 S/N=-20.2721 <= B? True  per-centre ok True  max n_i 6
+sc spacing 0.975 jitter 0.0: N=305 S/N=-15.8777 <= B? True  per-centre ok True  max n_i 6
+sc spacing 0.975 jitter 0.004: N=305 S/N=-15.9431 <= B? True  per-centre ok True  max n_i 6
+sc spacing 0.99 jitter 0.0: N=305 S/N=-14.1211 <= B? True  per-centre ok True  max n_i 6
+sc spacing 0.99 jitter 0.004: N=305 S/N=-16.3697 <= B? True  per-centre ok True  max n_i 5
+random box trial 0: S/N=-207.7905 <= B? True per-centre ok True max n_i 6
+random box trial 1: S/N=-234.6373 <= B? True per-centre ok True max n_i 8
+random box trial 2: S/N=-226.5115 <= B? True per-centre ok True max n_i 8
+random box trial 3: S/N=-227.7016 <= B? True per-centre ok True max n_i 7
+random box trial 4: S/N=-228.2198 <= B? True per-centre ok True max n_i 7
+random box trial 5: S/N=-216.8357 <= B? True per-centre ok True max n_i 9
+max (S/N - B) over tests: -13.965355883172212

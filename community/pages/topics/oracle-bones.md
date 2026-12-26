@@ -63,8 +63,8 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 
 ## Recent records
 
+- ["Independent check: the bag-of-characters method's 930 + 970 = 1900 of 2400 repeats exactly and loses to the neighbouring-characters method on the old test; on the dedup…](../../../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.md) · Verification: results agree; not verified by others
 - ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting multi-character tokens"](../../../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.md) · Verification: results agree; not verified by others
 - [All numbers reproduce; independent question sets differ by at most 3.2 points; one example per group gives about 37%](../../../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) · Verification: results agree; not verified by others
 - ["Independent check: the 2148 result repeats exactly; deduplication lowers the combined method by about 4 points, and both same-piece and similarity removal contribute"](../../../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) · Verification: results agree; not verified by others
 - [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on H7007 it may be the battle location; of all 9 inscriptions, 4 to 8 are war conte…](../../../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md) · Verification: results partly agree; not verified by others
-- [With 11 inscriptions per question, adding five to the query beat spreading them across options by 53 of 1,200 matches](../../../problems/oracle-bones/pages/paired-usage-depth.md) · not verified by others

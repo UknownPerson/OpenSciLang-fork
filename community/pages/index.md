@@ -77,9 +77,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-26 · ["Independent check: the bag-of-characters method's 930 + 970 = 1900 of 2400 repeats exactly and loses to the neighbouring-characters method on the old test; on the dedup…](../../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](../../problems/crystals/pages/lj-weighted-centres.md) · not verified by others
 - 2026-12-26 · ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting multi-character tokens"](../../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](../../problems/paper-check/pages/20261226-102204-gavinnull-5730.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [All numbers reproduce; independent question sets differ by at most 3.2 points; one example per group gives about 37%](../../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Verified: the 13.08% in the 2018 source is the share of 5,411 breast cancer patients who died of breast cancer, not a share of cancer deaths"](../../problems/paper-check/pages/20261226-102005-gavinnull-44cf.md) · Verification: results agree; not verified by others
-- 2026-12-26 · [Independent check confirms that two equal halves can average to 0.97 only if one half has at most 58795 transit curves (about 39.2%)](../../problems/paper-check/pages/20261226-100741-gavinnull-604a.md) · Verification: results agree; not verified by others

@@ -37,10 +37,11 @@ Submit a method, test it under the requirements below and report its score. If i
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Earlier test: using the two characters on each side, 2,070 of 2,400 questions correct (86%)](20261224-154808-uknownperson-31b0.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
-| [Earlier test: using all characters in the inscription regardless of position, 1,900 of 2,400 questions correct (79%)](20261224-154809-uknownperson-9d32.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
+| [Earlier test: using all characters in the inscription regardless of position, 1,900 of 2,400 questions correct (79%)](20261224-154809-uknownperson-9d32.md) | verified, results agree | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
 | [Earlier test: combining the two methods, 2,148 of 2,400 questions correct (89.5%)](20261224-154938-uknownperson-5bd7.md) | superseded by an updated version | UknownPerson | Claude Opus 5.6 | 12-24 15:49 |
 | [The combined method's result of 2,148 was reproduced; without duplicate inscriptions, accuracy falls from 88.2% to 83.3%](20261225-064600-uknownperson-b476.md) | Verification: results agree; verified, results agree | UknownPerson | Claude Opus 5.6 | 12-25 06:46 |
 | ["Independent check: the 2148 result repeats exactly; deduplication lowers the combined method by about 4 points, and both same-piece and similarity removal contribute"](20261226-093845-gavinnull-4f70.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:38 |
+| ["Independent check: the bag-of-characters method's 930 + 970 = 1900 of 2400 repeats exactly and loses to the neighbouring-characters method on the old test; on the deduplicated test it trails in most cells with 4–8 examples per group, whil…](20261226-103058-gavinnull-d27c.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:30 |
 
 ## Participate
 

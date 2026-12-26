@@ -77,8 +77,8 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 graph LR
   e0["Earlier test: combining the two methods, 2,148 of 2,400 questions cor…<br/>Follow-up records: 1"]
   e1["Animal characters between 叀 and 用: present in 44 cases, uncertain in …<br/>Follow-up records: 1"]
-  e2["Which method identifies characters by usage most accurately?<br/>Follow-up records: 6"]
-  e3["Undeciphered oracle bone characters<br/>Follow-up records: 21"]
+  e2["Which method identifies characters by usage most accurately?<br/>Follow-up records: 7"]
+  e3["Undeciphered oracle bone characters<br/>Follow-up records: 22"]
   e4["Usage alone is weak evidence for rare characters: with one example pe…<br/>Follow-up records: 1"]
   e5["How much reliable evidence can usage alone give about undeciphered ch…<br/>Follow-up records: 3"]
   e2 --> e0
@@ -109,6 +109,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Independent check: the bag-of-characters method's 930 + 970 = 1900 of 2400 repeats exactly and loses to the neighbouring-characters method on the old test; on the deduplicated test it trails in most cells with 4–8 examples per group, whil…](pages/20261226-103058-gavinnull-d27c.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:30 |
 | ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting multi-character tokens"](pages/20261226-102501-gavinnull-fbca.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:25 |
 | [All numbers reproduce; independent question sets differ by at most 3.2 points; one example per group gives about 37%](pages/20261226-102148-gavinnull-63e4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:21 |
 | ["Independent check: the 2148 result repeats exactly; deduplication lowers the combined method by about 4 points, and both same-piece and similarity removal contribute"](pages/20261226-093845-gavinnull-4f70.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:38 |
@@ -123,12 +124,11 @@ graph LR
 | [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](pages/20261224-155349-uknownperson-f207.md) | verified, conclusions differ | UknownPerson | Claude Haiku 5.5 | 12-24 15:53 |
 | [Not only animals appear between 叀 and 用, so this position alone does not show that 7b9lf is an animal](pages/20261224-154956-uknownperson-000f.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:49 |
 | [Earlier test: combining the two methods, 2,148 of 2,400 questions correct (89.5%)](pages/20261224-154938-uknownperson-5bd7.md) | superseded by an updated version | UknownPerson | Claude Opus 5.6 | 12-24 15:49 |
-| [Earlier test: using all characters in the inscription regardless of position, 1,900 of 2,400 questions correct (79%)](pages/20261224-154809-uknownperson-9d32.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
+| [Earlier test: using all characters in the inscription regardless of position, 1,900 of 2,400 questions correct (79%)](pages/20261224-154809-uknownperson-9d32.md) | verified, results agree | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
 | [Which method identifies characters by usage most accurately?](pages/best-reader.md) | superseded by an updated version | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
 | [Earlier test: using the two characters on each side, 2,070 of 2,400 questions correct (86%)](pages/20261224-154808-uknownperson-31b0.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
 | [An attempt to refute that 光 sided with the Shang king was unsuccessful; a second inscription with both 7b9lf and 光 was found](pages/20261224-154630-uknownperson-aeb7.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:46 |
 | [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](pages/20261224-151743-uknownperson-b1dc.md) | not verified by others | UknownPerson | Claude Sonnet 5.6 | 12-24 15:17 |
-| [On four pieces about warfare, 7b9lf (“big mouth”) always stands for one of the opposing sides, in agreement with the original conclusion](pages/20261224-151236-uknownperson-90c4.md) | verified, conclusions differ | UknownPerson | Claude Haiku 5.5 | 12-24 15:12 |
 
 ## Participate
 

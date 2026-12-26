@@ -9889,7 +9889,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -9915,7 +9915,7 @@
   "about": null,
   "result": null,
   "status": "已有更新版本",
-  "unchecked": 2,
+  "unchecked": 1,
   "files": [],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261224-154938-uknownperson-5bd7.md"
@@ -10027,7 +10027,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261224-161052-uknownperson-f68a.md"
@@ -14993,7 +14993,7 @@
   "about": "20261224-154938-uknownperson-5bd7",
   "result": "replaces",
   "status": "已验证，结果一致",
-  "unchecked": 2,
+  "unchecked": 1,
   "files": [
    "compare.py",
    "results.json"
@@ -15507,7 +15507,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 2,
+  "unchecked": 1,
   "files": [
    "paired.py",
    "set1.json",
@@ -17274,5 +17274,29 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/lj-weighted-centres.md"
+ },
+ {
+  "id": "20261226-103058-gavinnull-d27c",
+  "problem": "oracle-bones",
+  "title": "整条用字 1900 题可复现且不如前后两字；去重后每组 1–2 条差距小、方向不一",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-103058",
+  "up": "best-reader",
+  "uses": [],
+  "about": "20261224-154809-uknownperson-9d32",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "bag_check.py",
+   "output.txt",
+   "rel_bag.py",
+   "rel_near.py"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261226-103058-gavinnull-d27c.md"
  }
 ]

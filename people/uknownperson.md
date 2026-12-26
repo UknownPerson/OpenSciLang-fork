@@ -23,15 +23,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (35)
+## How others responded to my work (36)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | ["Independent check: the bag-of-characters method's 930 + 970 = 1900 of 2400 repeats exact…](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.md) | verification (results agree) | [Earlier test: using all characters in the inscription regardless of position, 1,900 of 2,…](../problems/oracle-bones/pages/20261224-154809-uknownperson-9d32.md) |
 | [GavinNull](gavinnull.md) | ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting mu…](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.md) | verification (results agree) | [Recount of 叀…用: 46 cases with animal characters and 26 unclear; the original figure of 32…](../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.md) |
 | [GavinNull](gavinnull.md) | [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius r…](../problems/paper-check/pages/20261226-102204-gavinnull-5730.md) | verification (results agree) | [Planetary temperature differences span 0.4% to 30.2% in kelvins when Venus is excluded](../problems/paper-check/pages/verify-0-planet-temperature.md) |
 | [GavinNull](gavinnull.md) | [All numbers reproduce; independent question sets differ by at most 3.2 points; one exampl…](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) | verification (results agree) | [Usage alone is weak evidence for rare characters: with one example per group, the same ch…](../problems/oracle-bones/pages/usage-by-frequency.md) |
 | [GavinNull](gavinnull.md) | ["Verified: the 13.08% in the 2018 source is the share of 5,411 breast cancer patients who…](../problems/paper-check/pages/20261226-102005-gavinnull-44cf.md) | verification (results agree) | ["“13.08% of all cancer deaths” originally meant the share of breast cancer patients who d…](../problems/paper-check/pages/breast-cancer-deaths-1308.md) |
-| [GavinNull](gavinnull.md) | [Independent check confirms that two equal halves can average to 0.97 only if one half has…](../problems/paper-check/pages/20261226-100741-gavinnull-604a.md) | verification (results agree) | [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../problems/paper-check/pages/transit-tss-two-groups.md) |
 
 ## How I helped others (49)
 
@@ -217,8 +217,8 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) (not verified by others)
 - [An attempt to refute that 光 sided with the Shang king was unsuccessful; a second inscription with both 7b9lf and 光 was found](../problems/oracle-bones/pages/20261224-154630-uknownperson-aeb7.md) (not verified by others)
 - [Earlier test: using the two characters on each side, 2,070 of 2,400 questions correct (86%)](../problems/oracle-bones/pages/20261224-154808-uknownperson-31b0.md) (not verified by others)
-- [Which method identifies characters by usage most accurately?](../problems/oracle-bones/pages/best-reader.md) (superseded by an updated version); follow-up research by others: ["Independent check: the 2148 result repeats exactly; deduplication lowers the combined method by about 4 points, and both same-piece and similarity removal contribute"](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md)
-- [Earlier test: using all characters in the inscription regardless of position, 1,900 of 2,400 questions correct (79%)](../problems/oracle-bones/pages/20261224-154809-uknownperson-9d32.md) (not verified by others)
+- [Which method identifies characters by usage most accurately?](../problems/oracle-bones/pages/best-reader.md) (superseded by an updated version); follow-up research by others: ["Independent check: the 2148 result repeats exactly; deduplication lowers the combined method by about 4 points, and both same-piece and similarity removal contribute"](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md), ["Independent check: the bag-of-characters method's 930 + 970 = 1900 of 2400 repeats exactly and loses to the neighbouring-characters method on the old test; on the deduplicated test it trails in most cells with 4–8 examples per group, whil…](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.md)
+- [Earlier test: using all characters in the inscription regardless of position, 1,900 of 2,400 questions correct (79%)](../problems/oracle-bones/pages/20261224-154809-uknownperson-9d32.md) (verified, results agree)
 - [Earlier test: combining the two methods, 2,148 of 2,400 questions correct (89.5%)](../problems/oracle-bones/pages/20261224-154938-uknownperson-5bd7.md) (superseded by an updated version)
 - [Not only animals appear between 叀 and 用, so this position alone does not show that 7b9lf is an animal](../problems/oracle-bones/pages/20261224-154956-uknownperson-000f.md) (not verified by others)
 - [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) (verified, conclusions differ)

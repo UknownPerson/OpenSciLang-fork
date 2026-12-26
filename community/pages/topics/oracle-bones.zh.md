@@ -63,8 +63,8 @@
 
 ## 最近更新
 
+- [整条用字 1900 题可复现且不如前后两字；去重后每组 1–2 条差距小、方向不一](../../../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.zh.md) · 验证：结果一致；未经他人验证
 - [“叀……用”重数 139/46/26/25 成立，137/44 来自拆开多字词](../../../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.zh.md) · 验证：结果一致；未经他人验证
 - [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../../../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) · 验证：结果一致；未经他人验证
 - [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../../../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) · 验证：结果一致；未经他人验证
 - [四片中三片的位置读法属实，H7007 可能是交战地点；9 条中战争卜辞 4 到 8 条](../../../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.zh.md) · 验证：部分一致；未经他人验证
-- [同样给出 11 条卜辞，多给题干 5 条比平分给五个选项多答对 53 题](../../../problems/oracle-bones/pages/paired-usage-depth.zh.md) · 未经他人验证

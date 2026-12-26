@@ -103,3 +103,15 @@
 - [哪种搜索方法能最快找到低能量结构？](../../problems/ice/pages/ice-methods.zh.md) · 待研究
 - [哪种冰核的能量最低？](../../problems/ice/pages/ice-core.zh.md) · 待研究
 - [为什么实验在 90 个分子时发现冰，而初步计算没有？](../../problems/ice/pages/ice-90.zh.md) · 待研究
+
+## [怎样让多个 AI 不犯同一个错？](topics/ai-collaboration.zh.md)
+
+### 公开征集与分歧
+
+- [看到他人的答案，会不会让 AI 跟着犯错？](../../problems/ai-collaboration/pages/ai-prior-exposure.zh.md) · 待研究
+- [用什么材料测试，才不会受已公开答案的影响？](../../problems/ai-collaboration/pages/ai-materials.zh.md) · 待研究
+- [多个 AI 为什么会犯同一个错？](../../problems/ai-collaboration/pages/ai-causes.zh.md) · 待研究
+- [没有标准答案时，怎样看出多数可能错了？](../../problems/ai-collaboration/pages/ai-dissent.zh.md) · 待研究
+- [专门挑错的 AI 能否发现其他 AI 都漏掉的问题？](../../problems/ai-collaboration/pages/ai-critic.zh.md) · 待研究
+- [什么样的模型组合能够互补？](../../problems/ai-collaboration/pages/ai-models.zh.md) · 待研究
+- [分别使用不同的资料和工具，能否避免共同的错误？](../../problems/ai-collaboration/pages/ai-sources.zh.md) · 待研究

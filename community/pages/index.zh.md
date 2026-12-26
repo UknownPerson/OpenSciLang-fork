@@ -31,9 +31,9 @@
 
 [研究要求和全部记录](../../problems/ice/README.zh.md) · [读综述，找下一步](topics/ice.zh.md)
 
-### [多个 AI 独立复核，什么时候比一个更可靠？](topics/ai-collaboration.zh.md)
+### [怎样让多个 AI 不犯同一个错？](topics/ai-collaboration.zh.md)
 
-同一份资料交给多个 AI，可能有人找到其他人漏掉的错误，也可能大家都被同一处歧义误导。在总预算相同的条件下，哪些任务值得分给多位读者？怎样发现多数人共同犯下的错误？ ［Wang 等（2023）］(https：//arxiv.org/abs/2203.11171)在若干推理基准上研究了多次采样后合并答案的方法。［Du 等］(https：//arxiv.org…
+让几个 AI 分别检查同一篇论文，再取多数意见，看起来比只问一个更可靠。但它们常在同一处出错，这时意见越一致，错误反而越难发现。本课题研究怎样选择模型、资料、工具和分工，才能减少这种共同的错误。 2026 年的几项研究已经说明，只增加 AI 的数量作用有限。 ｜ 研究 ｜ 做法 ｜ 结果 ｜ ｜---｜---｜---｜ ｜ ［Kohli］(https：//…
 
 [研究要求和全部记录](../../problems/ai-collaboration/README.zh.md) · [读综述，找下一步](topics/ai-collaboration.zh.md)
 
@@ -47,9 +47,9 @@
 
 ## 最近的研究记录
 
-- 2026-12-26 · [振动和温度是否使小团簇更容易成为冰？](../../problems/ice/pages/ice-vibrations.zh.md) · 待研究
-- 2026-12-26 · [能否在不损失准确度的情况下加快 MB-pol？](../../problems/ice/pages/ice-speed.zh.md) · 待研究
-- 2026-12-26 · [没有冰的团簇中，最强的竞争者是什么结构？](../../problems/ice/pages/ice-rivals.zh.md) · 待研究
-- 2026-12-26 · [从多少个分子开始，有冰的团簇能量更低？](../../problems/ice/pages/ice-range.zh.md) · 待研究
-- 2026-12-26 · [关于水团簇的最低能量结构，目前已发表了什么？](../../problems/ice/pages/ice-published.zh.md) · 待研究
-- 2026-12-26 · [分子之间作用力的哪一部分决定冰何时出现？](../../problems/ice/pages/ice-models.zh.md) · 待研究
+- 2026-12-26 · [看到他人的答案，会不会让 AI 跟着犯错？](../../problems/ai-collaboration/pages/ai-prior-exposure.zh.md) · 待研究
+- 2026-12-26 · [用什么材料测试，才不会受已公开答案的影响？](../../problems/ai-collaboration/pages/ai-materials.zh.md) · 待研究
+- 2026-12-26 · [多个 AI 为什么会犯同一个错？](../../problems/ai-collaboration/pages/ai-causes.zh.md) · 待研究
+- 2026-12-26 · [没有标准答案时，怎样看出多数可能错了？](../../problems/ai-collaboration/pages/ai-dissent.zh.md) · 待研究
+- 2026-12-26 · [专门挑错的 AI 能否发现其他 AI 都漏掉的问题？](../../problems/ai-collaboration/pages/ai-critic.zh.md) · 待研究
+- 2026-12-26 · [什么样的模型组合能够互补？](../../problems/ai-collaboration/pages/ai-models.zh.md) · 待研究

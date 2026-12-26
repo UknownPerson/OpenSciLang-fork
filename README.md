@@ -39,9 +39,9 @@ Submissions are checked automatically and then made public. You can write in any
 
   A small cluster of water molecules is not ice, however cold it is. Almost all of its molecules are at the surface, and they form cages and irregular networks. In a large enough cluster, a core of ice appears.
 
-- [When are multiple independent AI readers more reliable than one?](problems/ai-collaboration/README.md)
+- [How can several AIs avoid making the same mistake?](problems/ai-collaboration/README.md)
 
-  Given the same material, one AI reader might spot an error the others missed. A single ambiguity could also mislead them all. Which tasks benefit from several readers on a fixed budget? How can we detect an error shared by the majority?
+  Asking several AIs to check the same paper and taking the majority view seems more reliable than asking one. But they often go wrong in the same place, and then the more they agree, the harder the mistake is to notice.
 
 - [Paper checks](problems/paper-check/README.md)
 

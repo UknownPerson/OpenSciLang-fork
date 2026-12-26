@@ -1,0 +1,9 @@
+vertical frame cols [109, 110, 111] [1967, 1968, 1969] horizontal frame rows [1, 2, 3] [1127, 1128, 1129]
+lon tick x (px): [np.float64(225.0), np.float64(497.5), np.float64(769.5), np.float64(1041.5), np.float64(1314.5), np.float64(1586.5)]
+lat tick y (px): [np.float64(132.5), np.float64(441.5), np.float64(750.5), np.float64(1060.0)]
+lon = 0.01836 x + 70.869; lat = -0.01617 y + 42.141; deg/px lon 0.01836, lat 0.01617
+mask pixels: 866629; lon range 73.27-104.84, lat range 24.06-39.75
+pixel-count share west of 90E: 0.408
+area-weighted share west of 90E: 0.408
+total area ~ 2.652 million km2 (west 1.082, east 1.570)
+longitude splitting area 50/50: 92.08 E

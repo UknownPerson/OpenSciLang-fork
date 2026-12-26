@@ -1,0 +1,40 @@
+n=18 Sxx=484.5 t_crit(0.975, df=16)=2.1199
+
+(1) algebraic, printed values
+  Entire annual (Sect 3.2)   b= -1.45 SD= 23  t=-1.430 p=0.172  SD needed for p<0.05: <= 16.53
+  Entire annual (Sect 5)     b= -1.45 SD= 22  t=-1.504 p=0.152  SD needed for p<0.05: <= 16.53
+  Spring                     b= -0.82 SD= 10  t=-1.948 p=0.069  SD needed for p<0.05: <= 9.35
+  Summer                     b= -0.79 SD= 12  t=-1.502 p=0.153  SD needed for p<0.05: <= 9.01
+  Autumn                     b=  0.10 SD=  5  t= 0.430 p=0.673  SD needed for p<0.05: <= 1.14
+  Winter                     b=  0.06 SD=  4  t= 0.321 p=0.752  SD needed for p<0.05: <= 0.68
+
+(2) digitized Fig. 7 series
+  Entire  mean=  0.09 SD= 22.35 slope=-1.453 SE=0.982 t=-1.480 p=0.158 lag1_resid_r= 0.25
+           Mann-Kendall S=-33 Z=-1.212 p=0.225
+  West    mean=  0.05 SD= 47.17 slope=-5.514 SE=1.726 t=-3.194 p=0.006 lag1_resid_r= 0.25
+           Mann-Kendall S=-59 Z=-2.197 p=0.028
+  East    mean=  0.01 SD= 21.92 slope= 2.605 SE=0.793 t= 3.284 p=0.005 lag1_resid_r= 0.03
+           Mann-Kendall S=69 Z=2.576 p=0.010
+  Spring  mean=  0.03 SD= 10.93 slope=-0.812 SE=0.470 t=-1.727 p=0.103 lag1_resid_r= 0.04
+           Mann-Kendall S=-45 Z=-1.667 p=0.096
+  Summer  mean=  0.04 SD= 11.87 slope=-0.802 SE=0.518 t=-1.547 p=0.141 lag1_resid_r= 0.34
+           Mann-Kendall S=-19 Z=-0.682 p=0.495
+  Autumn  mean=  0.12 SD=  4.67 slope= 0.048 SE=0.218 t= 0.220 p=0.829 lag1_resid_r= 0.02
+           Mann-Kendall S=14 Z=0.492 p=0.622
+  Winter  mean= -0.01 SD=  3.77 slope= 0.063 SE=0.176 t= 0.358 p=0.725 lag1_resid_r= 0.17
+           Mann-Kendall S=3 Z=0.076 p=0.940
+
+  Entire ~ w*West + (1-w)*East: w = 0.499, RMS resid = 0.22 mm; w=0.5 RMS = 0.23 mm; w=0.409 RMS = 5.13 mm
+  sum of seasonal anomalies vs annual: corr=0.999, SD(sum)=22.53, RMS diff=0.93 mm, slope(sum)=-1.503
+
+Seasonal totals check (Sect 3.2): 140+256+84+34 = 514 ; spring+summer share of 496 / 514 / 515: [79.84, 77.04, 76.89] ; 1238.3/2.5e6 km2 = 495.3 mm; 1287.5/2.5e6 km2 = 515.0 mm
+
+(3) sensitivity of the Entire-TP test
+  Entire p with +-1 mm noise (2009 +-3 mm): min 0.132, 5th pct 0.146, median 0.159
+  re-weighted Entire with w_West=0.408: slope=-0.707 p=0.435 SD=19.26
+  re-weighted Entire with w_West=0.46: slope=-1.130 p=0.246 SD=20.93
+  printed-slope blend 0.408*(-5.52)+0.592*2.62 = -0.701; 0.5/0.5 = -1.450
+
+(4) Eq. (8) flat-terrain check (lambda=0 -> Eq. 7 gives z0m_eff = z0m)
+  as printed: z0h_eff = 0.01157 m vs z0h = 0.005 m (+131.5 %)
+  with 2 in the denominator: z0h_eff = 0.00500 m

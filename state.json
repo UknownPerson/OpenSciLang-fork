@@ -16687,7 +16687,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "angles.cpp",
@@ -17139,7 +17139,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [
    "audit.py",
    "certificate.json",
@@ -17360,7 +17360,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "check.py",
    "claim.json",
@@ -17657,6 +17657,30 @@
   ],
   "leaning": 1,
   "path": "problems/crystals/entries/20261226-111829-gavinnull-2c6a.md"
+ },
+ {
+  "id": "20261226-112017-gavinnull-d223",
+  "problem": "crystals",
+  "title": "独立复核：共同邻居几何限制给出的下界 −9.115582910 成立（已证明）",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-112017",
+  "up": "crystal-three-point",
+  "uses": [],
+  "about": "lj-neighbor-shell",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "cert_check.py",
+   "lemmas.py",
+   "output.txt",
+   "ten.cpp"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-112017-gavinnull-d223.md"
  },
  {
   "id": "unteraar-ice-units",

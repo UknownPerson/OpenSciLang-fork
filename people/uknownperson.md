@@ -24,15 +24,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (48)
+## How others responded to my work (49)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [dainuofei](dainuofei.md) | [No negative antiperiodic second variation for 16 Weaire-Phelan cells under stated geometr…](../problems/kelvin-foam/pages/kelvin-odd-gap.md) | follow-up | [Can sixteen cells save area by a deformation forbidden with eight?](../problems/kelvin-foam/pages/kelvin-double.md) |
+| [GavinNull](gavinnull.md) | ["Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-…](../problems/crystals/pages/20261226-112017-gavinnull-d223.md) | verification (results agree) | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
 | [GavinNull](gavinnull.md) | ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP,…](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md) | citation | [The certificate for the lower bound −9.1773 passes an independent exact check](../problems/crystals/pages/crystal-baseline.md) |
 | [dainuofei](dainuofei.md) | [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consistin…](../problems/oracle-bones/pages/zhou-bu-rong.md) | follow-up, citation | [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's …](../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) |
 | [GavinNull](gavinnull.md) | [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex…](../problems/kelvin-foam/pages/kelvin-dihedral-bound.md) | follow-up | [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) |
-| [GavinNull](gavinnull.md) | [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, first of 35…](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.md) | verification (results agree) | [The sign tq26t (“spiked circle”) follows 在, 于 and 往 more often than any of 358 common cha…](../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.md) |
 
 ## How I helped others (55)
 
@@ -274,7 +274,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [The certificate for the lower bound −9.1773 passes an independent exact check](../problems/crystals/pages/crystal-baseline.md) (verified, results agree); follow-up research by others: ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](../problems/crystals/pages/crystal-two-point-limit.md), ["Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local bound is at most -8.654 (proved)"](../problems/crystals/pages/20261226-083713-gavinnull-9aae.md), ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP, numerical comparison for d ＜= 0.98"](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md)
 - [How far can the lower bound be raised above −9.1773?](../problems/crystals/pages/crystal-bound.md) (in progress)
 - [What is the best lower bound that linear programming can give?](../problems/crystals/pages/crystal-two-point.md) (in progress); follow-up research by others: ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](../problems/crystals/pages/crystal-two-point-limit.md), ["Independent recheck: the two-point upper limit −8.878496 and the lower bound −9.144303 both hold (proved)"](../problems/crystals/pages/20261226-100502-gavinnull-4590.md)
-- [Can conditions on three atoms give a better lower bound?](../problems/crystals/pages/crystal-three-point.md) (in progress)
+- [Can conditions on three atoms give a better lower bound?](../problems/crystals/pages/crystal-three-point.md) (in progress); follow-up research by others: ["Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-direction lemma"](../problems/crystals/pages/20261226-112017-gavinnull-d223.md)
 - [How low can the energy of one atom and its surroundings be?](../problems/crystals/pages/crystal-local.md) (in progress); follow-up research by others: ["Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local bound is at most -8.654 (proved)"](../problems/crystals/pages/20261226-083713-gavinnull-9aae.md)
 - [Is there an arrangement with a lower energy than hexagonal close packing?](../problems/crystals/pages/crystal-counterexample.md) (open)
 - [For which periodic arrangements can the conjecture be proved?](../problems/crystals/pages/crystal-cells.md) (in progress)
@@ -316,7 +316,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](../problems/crystals/pages/crystal-dual-rescale.md) (Verification: results agree; verified, results agree)
 - [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) (verified, results agree)
 - [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed to within 10⁻¹⁸ (proved)](../problems/crystals/pages/lj-fixed-80.md) (verified, results agree)
-- [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) (not verified by others)
+- [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) (verified, results agree)
 - [Solar wind spectra checked — a peak coefficient of 1/8 and an initial rise with both frequency shifts](../problems/pool/pages/solarwind-sweeping.md) (Verification: results agree; not verified by others)
 - [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs from Table 6](../problems/pool/pages/agua-negra-dod.md) (Verification: results agree; not verified by others)
 - [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](../problems/crystals/pages/lj-three-harmonic.md) (not verified by others)

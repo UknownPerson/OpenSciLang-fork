@@ -1,0 +1,9 @@
+n20 -872.988716565, gradient max 3.41e-13, directional max 6.49e-08
+generating I520 200-T-u
+generating I518 200-T-u
+generating I51380 200-T-u
+generating I51379 200-T-u
+generating I51378 200-T-u
+generating I513 200-T-u
+generating T5897 150-AT-u
+generating I520 175-AI-u

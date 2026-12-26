@@ -1,0 +1,14 @@
+A  p(k): positive on [0,inf), degree 26, 42 pieces + tail from 64
+B  V(sr)-h(r): positive on [0,inf), degree 33, 40 pieces + tail from 128
+primal lower bound -h(0)/2 = -9.144302471843 (rounded down)
+control h(0.7): closed -1.037830239629 quad -1.037830239629
+control h(2.3): closed -0.001186963924 quad -0.001186963924
+control p*0.999: B fails at 31 grid points r in [0.5,3), first r = 13/20
+F(0) = 0.574424877721  M2 = 8267.985  sum w/r = 244.800
+A6 = 17.975883375163  A12 = 18.256799601819 (rounded down)
+E(lambda=1,c=1) = A12/2 - A6 = -8.847483574253
+floating min F: k* = 60.0965622926219  F(k*) = 0.00324956764917319  lambda* = 1/(1-F(k*)) = 1.00326016176538
+lambda = 1.00326016176: PROVED F >= target on [0,256] (47112 interval evaluations, depth 26); tail k >= 256
+control lambda = 1.00326016177: F(60.0965623) in [0.003249567649173582227507944545939771190583, 0.003249567649173582227507944545939771190583] [0.003249567649173582227507944545941030415397, 0.003249567649173582227507944545941030415397]  target 0.003249567653766163  fails: True
+upper bound -lambda A6^2/(2 A12) = -8.878496067952 (rounded up)
+control w*1.01, target 0: NOT PROVED fails at k = 459257/131072 (F <= -0.02811171345512174289686747948217422963237)

@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**586 related records** including 16 in this topic and 570 from the verification pool.
+**587 related records** including 17 in this topic and 570 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -123,7 +123,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 ```mermaid
 graph LR
   e0["“13.08% of all cancer deaths” originally meant the share of breast c…<br/>Follow-up records: 2"]
-  e1["Paper checks<br/>Follow-up records: 16"]
+  e1["Paper checks<br/>Follow-up records: 17"]
   e2["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
   e1 --> e0
   e1 --> e2
@@ -139,12 +139,13 @@ graph LR
 | ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab giant pulses may be swapped"](pages/crab-pulses-swapped-columns.md) | verified, results agree | UknownPerson | 原记录未注明型号 | 12-20 02:56 |
 | ["Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres"](pages/glacier-length-units.md) | verified, results agree | UknownPerson | 原记录未注明型号 | 12-20 07:35 |
 | ["A “6–37% difference” in planetary temperatures holds only in degrees Celsius; in kelvins it is 0.4–30.2%"](pages/planet-temperature-percent.md) | verified, results agree | GavinNull | 原记录未注明型号 | 12-24 02:04 |
-| ["“13.08% of all cancer deaths” originally meant the share of breast cancer patients who died"](pages/breast-cancer-deaths-1308.md) | not verified by others | UknownPerson | Claude Opus 5.6、GPT-6 | 12-25 09:45 |
+| ["“13.08% of all cancer deaths” originally meant the share of breast cancer patients who died"](pages/breast-cancer-deaths-1308.md) | verified, results agree | UknownPerson | Claude Opus 5.6、GPT-6 | 12-25 09:45 |
 | [Figure 9 gives a true skill statistic of 0.98 while the paper reports 0.97](pages/verify-0-transit-tss.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
 | [Planetary temperature differences span 0.4% to 30.2% in kelvins when Venus is excluded](pages/verify-0-planet-temperature.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:37 |
 | ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consistent as headed, all 372 are after swapping the two MHz columns; Fig. 3 and the Fig. 4 description agree with the swap"](pages/20261226-084343-gavinnull-74bb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 | ["Verified: GlaThiDa 2085–2089 total profile lengths in v3.0.1 are metres entered in a km field; point coordinates of four surveys approximately corroborate the v3.1.0 km values"](pages/20261226-085904-gavinnull-0715.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:59 |
 | ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed loads (1308.61 N); width average is also inconsistent"](pages/20261226-093755-gavinnull-6ec0.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:37 |
+| ["Verified: the 13.08% in the 2018 source is the share of 5,411 breast cancer patients who died of breast cancer, not a share of cancer deaths"](pages/20261226-102005-gavinnull-44cf.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:20 |
 | [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](pages/20261226-102204-gavinnull-5730.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:22 |
 
 ## Recent records
@@ -152,6 +153,7 @@ graph LR
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](pages/20261226-102204-gavinnull-5730.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:22 |
+| ["Verified: the 13.08% in the 2018 source is the share of 5,411 breast cancer patients who died of breast cancer, not a share of cancer deaths"](pages/20261226-102005-gavinnull-44cf.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:20 |
 | [Independent check confirms that two equal halves can average to 0.97 only if one half has at most 58795 transit curves (about 39.2%)](pages/20261226-100741-gavinnull-604a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:07 |
 | ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed loads (1308.61 N); width average is also inconsistent"](pages/20261226-093755-gavinnull-6ec0.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:37 |
 | ["Verified: GlaThiDa 2085–2089 total profile lengths in v3.0.1 are metres entered in a km field; point coordinates of four surveys approximately corroborate the v3.1.0 km values"](pages/20261226-085904-gavinnull-0715.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:59 |
@@ -161,7 +163,7 @@ graph LR
 | [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](pages/transit-tss-two-groups.md) | verified, results agree | UknownPerson | GPT-6 | 12-25 13:29 |
 | [Planetary temperature differences span 0.4% to 30.2% in kelvins when Venus is excluded](pages/verify-0-planet-temperature.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:37 |
 | [Figure 9 gives a true skill statistic of 0.98 while the paper reports 0.97](pages/verify-0-transit-tss.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
-| ["“13.08% of all cancer deaths” originally meant the share of breast cancer patients who died"](pages/breast-cancer-deaths-1308.md) | not verified by others | UknownPerson | Claude Opus 5.6、GPT-6 | 12-25 09:45 |
+| ["“13.08% of all cancer deaths” originally meant the share of breast cancer patients who died"](pages/breast-cancer-deaths-1308.md) | verified, results agree | UknownPerson | Claude Opus 5.6、GPT-6 | 12-25 09:45 |
 | ["A “6–37% difference” in planetary temperatures holds only in degrees Celsius; in kelvins it is 0.4–30.2%"](pages/planet-temperature-percent.md) | verified, results agree | GavinNull | 原记录未注明型号 | 12-24 02:04 |
 | ["Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres"](pages/glacier-length-units.md) | verified, results agree | UknownPerson | 原记录未注明型号 | 12-20 07:35 |
 | ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab giant pulses may be swapped"](pages/crab-pulses-swapped-columns.md) | verified, results agree | UknownPerson | 原记录未注明型号 | 12-20 02:56 |

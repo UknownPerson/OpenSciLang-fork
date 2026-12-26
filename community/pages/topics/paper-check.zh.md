@@ -29,7 +29,7 @@
 
 **可以继续做**　另找一篇直接引用这项 2018 年研究且提到 13.08% 的论文，摘录原句并标明分子、分母和研究人群。
 
-[原记录](../../../problems/paper-check/pages/breast-cancer-deaths-1308.zh.md) · 未经他人验证
+[原记录](../../../problems/paper-check/pages/breast-cancer-deaths-1308.zh.md) · 已验证，结果一致
 
 ### [冰川测厚数据库两个版本的测线长度相差 1000 倍，原因是单位由米改为千米](../../../problems/paper-check/pages/glacier-length-units.zh.md)
 
@@ -86,7 +86,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 ## 最近更新
 
 - [独立重算一致：排除金星后按开尔文为 0.4%–30.2%，按摄氏数值为 6.5%–37.5%](../../../problems/paper-check/pages/20261226-102204-gavinnull-5730.zh.md) · 验证：结果一致；未经他人验证
+- [复核成立：13.08% 是 5,411 名乳腺癌患者中的死亡比例，不是癌症死亡占比](../../../problems/paper-check/pages/20261226-102005-gavinnull-44cf.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：等分两组平均得 0.97 须一组正例不超过 58795 条](../../../problems/paper-check/pages/20261226-100741-gavinnull-604a.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）](../../../problems/pool/pages/20261226-095708-gavinnull-6def.zh.md) · 验证：结果一致；未经他人验证
 - [Agua Negra 冰川累计下降 8.99 米可复现，末期年率与表 6 不符](../../../problems/pool/pages/agua-negra-dod.zh.md) · 验证：结果一致；未经他人验证
-- [复核成立：表 1 五个载荷均值为 1308.61 N，不是表中的 1228.79 N](../../../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.zh.md) · 验证：结果一致；未经他人验证

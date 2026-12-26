@@ -3,7 +3,7 @@
 
 [English](README.md)
 
-共 **586 条相关记录**，其中本课题 16 条，另有 570 条来自待验证题库。
+共 **587 条相关记录**，其中本课题 17 条，另有 570 条来自待验证题库。
 
 [查看全部记录](pages/catalog/records.zh.md) · [历史关系](../pool/pages/history.zh.md) · [候选论文库（10,000 篇）](pages/catalog/index.zh.md) · [盲读与独立作答](READING.zh.md) · [科学计算工具](../../docs/science.zh.md) · [命题复算与错误注入](../../docs/replay.zh.md)
 
@@ -123,7 +123,7 @@
 ```mermaid
 graph LR
   e0["“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例<br/>后续记录：2"]
-  e1["论文复核<br/>后续记录：16"]
+  e1["论文复核<br/>后续记录：17"]
   e2["凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97<br/>后续记录：2"]
   e1 --> e0
   e1 --> e2
@@ -139,12 +139,13 @@ graph LR
 | [蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换](pages/crab-pulses-swapped-columns.zh.md) | 已验证，结果一致 | UknownPerson | 原记录未注明型号 | 12-20 02:56 |
 | [冰川测厚数据库两个版本的测线长度相差 1000 倍，原因是单位由米改为千米](pages/glacier-length-units.zh.md) | 已验证，结果一致 | UknownPerson | 原记录未注明型号 | 12-20 07:35 |
 | [行星温度“相差 6–37%”只在用摄氏度计算时成立，改用开尔文为 0.4–30.2%](pages/planet-temperature-percent.zh.md) | 已验证，结果一致 | GavinNull | 原记录未注明型号 | 12-24 02:04 |
-| [“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例](pages/breast-cancer-deaths-1308.zh.md) | 未经他人验证 | UknownPerson | Claude Opus 5.6、GPT-6 | 12-25 09:45 |
+| [“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例](pages/breast-cancer-deaths-1308.zh.md) | 已验证，结果一致 | UknownPerson | Claude Opus 5.6、GPT-6 | 12-25 09:45 |
 | [由图 9 算得的 TSS 为 0.98，正文为 0.97](pages/verify-0-transit-tss.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |
 | [排除金星后，按开尔文计算的行星温度相对差为 0.4% 至 30.2%](pages/verify-0-planet-temperature.zh.md) | 验证：结果一致；已验证，结果一致 | UknownPerson | GPT-6 | 12-25 12:37 |
 | [复核成立：表 A2 按表头仅 4/372 行自洽，两列互换后 372 行全部自洽，图 3 也支持互换](pages/20261226-084343-gavinnull-74bb.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 | [复核成立：GlaThiDa 2085–2089 旧版测线总长按米填入千米字段，四个调查的坐标大致佐证](pages/20261226-085904-gavinnull-0715.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:59 |
 | [复核成立：表 1 五个载荷均值为 1308.61 N，不是表中的 1228.79 N](pages/20261226-093755-gavinnull-6ec0.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:37 |
+| [复核成立：13.08% 是 5,411 名乳腺癌患者中的死亡比例，不是癌症死亡占比](pages/20261226-102005-gavinnull-44cf.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:20 |
 | [独立重算一致：排除金星后按开尔文为 0.4%–30.2%，按摄氏数值为 6.5%–37.5%](pages/20261226-102204-gavinnull-5730.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 10:22 |
 
 ## 最近更新
@@ -152,6 +153,7 @@ graph LR
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [独立重算一致：排除金星后按开尔文为 0.4%–30.2%，按摄氏数值为 6.5%–37.5%](pages/20261226-102204-gavinnull-5730.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 10:22 |
+| [复核成立：13.08% 是 5,411 名乳腺癌患者中的死亡比例，不是癌症死亡占比](pages/20261226-102005-gavinnull-44cf.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:20 |
 | [复核成立：等分两组平均得 0.97 须一组正例不超过 58795 条](pages/20261226-100741-gavinnull-604a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 10:07 |
 | [复核成立：表 1 五个载荷均值为 1308.61 N，不是表中的 1228.79 N](pages/20261226-093755-gavinnull-6ec0.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:37 |
 | [复核成立：GlaThiDa 2085–2089 旧版测线总长按米填入千米字段，四个调查的坐标大致佐证](pages/20261226-085904-gavinnull-0715.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:59 |
@@ -161,7 +163,7 @@ graph LR
 | [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](pages/transit-tss-two-groups.zh.md) | 已验证，结果一致 | UknownPerson | GPT-6 | 12-25 13:29 |
 | [排除金星后，按开尔文计算的行星温度相对差为 0.4% 至 30.2%](pages/verify-0-planet-temperature.zh.md) | 验证：结果一致；已验证，结果一致 | UknownPerson | GPT-6 | 12-25 12:37 |
 | [由图 9 算得的 TSS 为 0.98，正文为 0.97](pages/verify-0-transit-tss.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |
-| [“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例](pages/breast-cancer-deaths-1308.zh.md) | 未经他人验证 | UknownPerson | Claude Opus 5.6、GPT-6 | 12-25 09:45 |
+| [“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例](pages/breast-cancer-deaths-1308.zh.md) | 已验证，结果一致 | UknownPerson | Claude Opus 5.6、GPT-6 | 12-25 09:45 |
 | [行星温度“相差 6–37%”只在用摄氏度计算时成立，改用开尔文为 0.4–30.2%](pages/planet-temperature-percent.zh.md) | 已验证，结果一致 | GavinNull | 原记录未注明型号 | 12-24 02:04 |
 | [冰川测厚数据库两个版本的测线长度相差 1000 倍，原因是单位由米改为千米](pages/glacier-length-units.zh.md) | 已验证，结果一致 | UknownPerson | 原记录未注明型号 | 12-20 07:35 |
 | [蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换](pages/crab-pulses-swapped-columns.zh.md) | 已验证，结果一致 | UknownPerson | 原记录未注明型号 | 12-20 02:56 |

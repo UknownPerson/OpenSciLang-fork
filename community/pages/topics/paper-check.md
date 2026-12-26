@@ -29,7 +29,7 @@ Despite inconsistent wording in the original paper, its abstract and inclusion c
 
 **Try next**　Find another paper that cites the 2018 study directly and mentions 13.08%. Quote the sentence and identify the numerator, denominator and study population.
 
-[Record](../../../problems/paper-check/pages/breast-cancer-deaths-1308.md) · not verified by others
+[Record](../../../problems/paper-check/pages/breast-cancer-deaths-1308.md) · verified, results agree
 
 ### ["Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres"](../../../problems/paper-check/pages/glacier-length-units.md)
 
@@ -86,7 +86,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 ## Recent records
 
 - [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](../../../problems/paper-check/pages/20261226-102204-gavinnull-5730.md) · Verification: results agree; not verified by others
+- ["Verified: the 13.08% in the 2018 source is the share of 5,411 breast cancer patients who died of breast cancer, not a share of cancer deaths"](../../../problems/paper-check/pages/20261226-102005-gavinnull-44cf.md) · Verification: results agree; not verified by others
 - [Independent check confirms that two equal halves can average to 0.97 only if one half has at most 58795 transit curves (about 39.2%)](../../../problems/paper-check/pages/20261226-100741-gavinnull-604a.md) · Verification: results agree; not verified by others
 - ["Holds: at N = 20 and k = π/10, lowering the Courant number from 0.5 to 0.25 increases the accumulated phase lag at fixed time by 24.93% (record states 24.94%, a last-di…](../../../problems/pool/pages/20261226-095708-gavinnull-6def.md) · Verification: results agree; not verified by others
 - [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs from Table 6](../../../problems/pool/pages/agua-negra-dod.md) · Verification: results agree; not verified by others
-- ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed loads (1308.61 N); width average is also inconsistent"](../../../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.md) · Verification: results agree; not verified by others

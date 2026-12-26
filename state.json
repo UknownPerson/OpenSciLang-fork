@@ -16255,7 +16255,7 @@
    "u_hist.csv",
    "u_quantiles.csv"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/wide-binaries/entries/20261226-075016-gavinnull-2d28.md"
  },
  {
@@ -17735,5 +17735,35 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
+ },
+ {
+  "id": "wide-shift-audit",
+  "problem": "wide-binaries",
+  "title": "宽双星限用五参数解后，移位对照比合计为 2.29%，固定间距权重为 1.72%",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-113819",
+  "up": "wide-binaries",
+  "uses": [
+   "20261226-075016-gavinnull-2d28"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "audit.py",
+   "checks.json",
+   "counts.csv",
+   "crosscheck.py",
+   "mix.csv",
+   "plot.py",
+   "selection.png",
+   "sky.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/wide-shift-audit.md"
  }
 ]

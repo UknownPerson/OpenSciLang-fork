@@ -21,7 +21,7 @@ python3 tools/hub.py assist --minutes 30
   - Repeat one check from primary sources. Record the result before comparing with the study.
 - [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · UknownPerson
   - Repeat one check from primary sources. Record the result before comparing with the study.
-- [No negative antiperiodic second variation for 16 Weaire-Phelan cells under stated geometric bounds](../../problems/kelvin-foam/pages/kelvin-odd-gap.md) · dainuofei
+- ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](../../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) · GavinNull
   - Repeat one check from primary sources. Record the result before comparing with the study.
 
 **What to share**　Independent steps, comparison and untested scope.

@@ -9,4 +9,5 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and 1.72% at fixed separation weights](../../../problems/wide-binaries/pages/wide-shift-audit.md) · not verified by others
 - ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](../../../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) · not verified by others

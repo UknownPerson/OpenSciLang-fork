@@ -27,15 +27,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (22)
+## How others responded to my work (23)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [dainuofei](dainuofei.md) | [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and …](../problems/wide-binaries/pages/wide-shift-audit.md) | citation | ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and proje…](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) |
 | [UknownPerson](uknownperson.md) | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) | citation | ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -…](../problems/crystals/pages/20261226-060556-gavinnull-87d0.md) |
 | [UknownPerson](uknownperson.md) | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) | citation | ["Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local …](../problems/crystals/pages/20261226-083713-gavinnull-9aae.md) |
 | [UknownPerson](uknownperson.md) | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) | citation | ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP,…](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md) |
 | [dainuofei](dainuofei.md) | [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate fro…](../problems/pool/pages/unteraar-ice-units.md) | citation | ["Geibel et al. (2022) point mass balance audit: most r2021 findings reproduce; the claim …](../problems/pool/pages/20261226-092808-gavinnull-67d5.md) |
-| [dainuofei](dainuofei.md) | [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consistin…](../problems/oracle-bones/pages/zhou-bu-rong.md) | citation | [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on …](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md) |
 
 ## How I helped others (64)
 
@@ -147,7 +147,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Recheck holds: if the merged row only drops five rows, one dropped difference exceeds 0.32866 (RMSE over N)"](../problems/pool/pages/20261226-073716-gavinnull-ea8d.md) (Verification: results agree; not verified by others)
 - ["CAMELE metric audit holds: abstract RMSE is the MAE, Eq. (27) lacks the bias term, Fig. 8 errors confirmed"](../problems/pool/pages/20261226-073840-gavinnull-e8bc.md) (Verification: results agree; not verified by others)
 - ["2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55"](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) (not verified by others)
-- ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) (not verified by others)
+- ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) (not verified by others); follow-up research by others: [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and 1.72% at fixed separation weights](../problems/wide-binaries/pages/wide-shift-audit.md)
 - ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law undershoots by 0.105"](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) (not verified by others)
 - ["Holds: at 70° zenith angle the ozone air mass is 1.92% below the Rayleigh air mass; at the 3.5 limit the gap is about 3.05%"](../problems/pool/pages/20261226-080039-gavinnull-3d55.md) (Verification: results agree; not verified by others)
 - ["Independent recomputation: the alternative scheme and the standard scheme with corrected axis equation are first order in time, midpoint Crank–Nicolson second order"](../problems/pool/pages/20261226-080234-gavinnull-dde7.md) (Verification: results agree; not verified by others)

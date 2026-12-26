@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "statement": "固定 GavinNull 的 d=0.9031 构型，均分中心边。由原半和的有理包围端点出发，在 r²=26532801/156250 的同一壳加 65 点仍高于 −9.9877，加 66 点则严格低于它。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/55260549243c8de7b303a3e3b26b0436b5c47c57/problems/crystals/entries/20261226-083713-gavinnull-9aae.md#L66-L78",
+    "version": "55260549243c8de7b303a3e3b26b0436b5c47c57",
+    "locator": "GavinNull，原文依据第 72、78 行，cfg-0.9031.json 与 output.txt 第 85–87 行。增点是本复核的新构造。"
+  },
+  "assumptions": [
+    "V=r⁻¹²−2r⁻⁶，每对一次。原中心半和的输入区间由 audit.py 逐组外包。",
+    "保持旧点不动。新增点取 (1717/2500)z，整数向量 z 的平方范数为 360，满壳 120 点。"
+  ],
+  "falsifier": "若原半和不在所给区间，或追加后的间距不足，或 65 点时下端未严格大于目标、66 点时上端未严格小于目标，则对应论证失败。",
+  "limitations": [
+    "重放只检验有理端点及同壳增量的严格比较，坐标枚举和间距证明另见 audit.py。最少数只针对原构型固定、从指定环带原格点追加的情形。"
+  ],
+  "method": {
+    "name": "同一球壳追加邻点后的中心份额比较",
+    "description": "计算旧中心半和的给定端点与新增边半和之和，严格比较目标。原势阱位置与深度各取 1。",
+    "variables": {
+      "base": {
+        "type": "rational",
+        "unit": "1",
+        "description": "旧中心半和的有理端点"
+      },
+      "n": {
+        "type": "integer",
+        "unit": "1",
+        "description": "新增点数"
+      },
+      "s": {
+        "type": "rational",
+        "unit": "1",
+        "description": "新增点的共同半径平方"
+      },
+      "goal": {
+        "type": "rational",
+        "unit": "1",
+        "description": "目标份额"
+      }
+    },
+    "domain": "0 <= n <= 120 and s > 0",
+    "expression": "base + n * (1 / s**6 - 2 / s**3) / 2 < goal",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "原始下端",
+      "kind": "example",
+      "inputs": {
+        "base": "-9.987686593969361",
+        "n": 0,
+        "s": "26532801/156250",
+        "goal": "-9.9877"
+      },
+      "expected": false
+    },
+    {
+      "name": "追加65点取下端",
+      "kind": "negative",
+      "inputs": {
+        "base": "-9.987686593969361",
+        "n": 65,
+        "s": "26532801/156250",
+        "goal": "-9.9877"
+      },
+      "expected": false
+    },
+    {
+      "name": "追加66点取上端",
+      "kind": "positive",
+      "inputs": {
+        "base": "-9.987686593969360",
+        "n": 66,
+        "s": "26532801/156250",
+        "goal": "-9.9877"
+      },
+      "expected": true
+    },
+    {
+      "name": "合成恰等号",
+      "kind": "boundary",
+      "inputs": {
+        "base": 0,
+        "n": 1,
+        "s": 1,
+        "goal": "-1/2"
+      },
+      "expected": false
+    },
+    {
+      "name": "合成只漏排斥即改变结果",
+      "kind": "negative",
+      "inputs": {
+        "base": 0,
+        "n": 2,
+        "s": 2,
+        "goal": "-15/64"
+      },
+      "expected": false
+    },
+    {
+      "name": "合成吸引壳",
+      "kind": "positive",
+      "inputs": {
+        "base": 0,
+        "n": 2,
+        "s": 2,
+        "goal": "-1/5"
+      },
+      "expected": true
+    },
+    {
+      "name": "合成短边",
+      "kind": "negative",
+      "inputs": {
+        "base": 0,
+        "n": 1,
+        "s": "1/4",
+        "goal": 0
+      },
+      "expected": false
+    },
+    {
+      "name": "无效半径",
+      "kind": "invalid",
+      "inputs": {
+        "base": 0,
+        "n": 1,
+        "s": 0,
+        "goal": 0
+      }
+    },
+    {
+      "name": "超出壳容量",
+      "kind": "invalid",
+      "inputs": {
+        "base": "-9.987686593969361",
+        "n": 121,
+        "s": "26532801/156250",
+        "goal": "-9.9877"
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "忘记均分边能",
+      "expression": "base + n * (1 / s**6 - 2 / s**3) < goal"
+    },
+    {
+      "name": "漏掉排斥项",
+      "expression": "base - n / s**3 < goal"
+    },
+    {
+      "name": "把半径平方当半径",
+      "expression": "base + n * ((1 / s**6)**2 - 2 / s**6) / 2 < goal"
+    }
+  ]
+}

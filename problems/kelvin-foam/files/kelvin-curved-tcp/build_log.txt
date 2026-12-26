@@ -1,0 +1,122 @@
+c14 cells 12 vertices 68 films 80
+cell types (face size, count): {'((5, 12), (6, 4))': 4, '((5, 12),)': 8}
+start: {'S': 5.288503107993112, 'vol_rel_spread': 0.21110654982981827, 'vol_sum_minus_det': 0.0, 'planarity_max': 1.7763568394002505e-15, 'all_cells_convex': True, 'mc_points': 20000, 'mc_count_hist': {1: 20000}}
+it 0  F=127.894352343125661  |gr|=9.21e-02  min eig=1.001e-02  null dim=43
+it 1  F=127.869611253389195  |gr|=4.68e-03  min eig=1.006e-02  null dim=43
+it 2  F=127.869566755280246  |gr|=8.46e-06  min eig=1.006e-02  null dim=43
+it 3  F=127.869566755102781  |gr|=4.47e-11  min eig=1.006e-02  null dim=43
+it 4  F=127.869566755102767  |gr|=5.62e-15  min eig=1.006e-02  null dim=43
+{
+ "name": "c14",
+ "cells": 12,
+ "vertices": 68,
+ "films": 80,
+ "cell_types": {
+  "((5, 12), (6, 4))": 4,
+  "((5, 12),)": 8
+ },
+ "voronoi_S": 5.288503107993112,
+ "voronoi_vol_rel_spread": 0.21110654982981827,
+ "flat_equal_volume": {
+  "S": 5.3278986147959495,
+  "vol_rel_spread": 6.66133814775094e-16,
+  "vol_sum_minus_det": 0.0,
+  "planarity_max": 1.7763568394002505e-15,
+  "all_cells_convex": true,
+  "mc_points": 20000,
+  "mc_count_hist": {
+   "1": 20000
+  }
+ },
+ "constraint_max": 5.329070518200751e-15,
+ "reduced_grad_final": 5.6175564009423326e-15,
+ "reduced_hessian_min_eig": 0.01005821258407115,
+ "null_dim": 43,
+ "random_move_dF_min": 1.04220738847971e-05,
+ "random_move_dF_max": 1.4781113549133806e-05,
+ "lattice": [
+  [
+   4.07949025548436,
+   0.0,
+   0.0
+  ],
+  [
+   -2.0397451277421803,
+   3.5329421957405254,
+   0.0
+  ],
+  [
+   3.4440991517365375e-15,
+   -1.885174394510861e-15,
+   6.660836926087069
+  ]
+ ]
+}
+c36 cells 24 vertices 136 films 160
+cell types (face size, count): {'((5, 12), (6, 4))': 8, '((5, 12),)': 16}
+start: {'S': 5.287569999706218, 'vol_rel_spread': 0.21427266222809072, 'vol_sum_minus_det': 2.842170943040401e-14, 'planarity_max': 3.552713678800501e-15, 'all_cells_convex': True, 'mc_points': 20000, 'mc_count_hist': {1: 20000}}
+it 0  F=255.762208486273437  |gr|=7.64e-02  min eig=3.567e-03  null dim=79
+it 1  F=255.739309718091619  |gr|=5.01e-03  min eig=3.523e-03  null dim=79
+it 2  F=255.739252076284714  |gr|=1.71e-05  min eig=3.520e-03  null dim=79
+it 3  F=255.739252075323890  |gr|=3.04e-10  min eig=3.520e-03  null dim=79
+it 4  F=255.739252075323890  |gr|=5.04e-15  min eig=3.520e-03  null dim=79
+{
+ "name": "c36",
+ "cells": 24,
+ "vertices": 136,
+ "films": 160,
+ "cell_types": {
+  "((5, 12), (6, 4))": 8,
+  "((5, 12),)": 16
+ },
+ "voronoi_S": 5.287569999706218,
+ "voronoi_vol_rel_spread": 0.21427266222809072,
+ "flat_equal_volume": {
+  "S": 5.327901084902582,
+  "vol_rel_spread": 1.4432899320127037e-15,
+  "vol_sum_minus_det": 0.0,
+  "planarity_max": 3.552713678800501e-15,
+  "all_cells_convex": true,
+  "mc_points": 20000,
+  "mc_count_hist": {
+   "1": 20000
+  }
+ },
+ "constraint_max": 7.105427357601002e-15,
+ "reduced_grad_final": 5.03607272120697e-15,
+ "reduced_hessian_min_eig": 0.0035196871173256167,
+ "null_dim": 79,
+ "random_move_dF_min": 5.431623861795742e-06,
+ "random_move_dF_max": 8.363535869193583e-06,
+ "lattice": [
+  [
+   4.079400296789303,
+   0.0,
+   0.0
+  ],
+  [
+   -2.039700148394653,
+   3.532864289225314,
+   0.0
+  ],
+  [
+   -1.7696801595920981e-15,
+   -6.3734278420872284e-15,
+   13.322261396186523
+  ]
+ ]
+}
+orbit 12 [0.0, 0.250001, 0.150951] 8
+orbit 14 [0.252271, 0.250001, 0.651521] 16
+orbit 14 [0.0, 0.250001, 0.428111] 8
+orbit 14 [0.0, 0.250001, 0.375001] 4
+orbit 12 [0.500001, 0.250001, 0.452321] 8
+orbit 15 [0.0, 0.250001, 0.264821] 8
+orbit 12 [0.0, 0.0, 0.0] 8
+orbit 14 [0.0, 0.017811, 0.204241] 16
+it 0  max|V-8| = 6.835e-01
+it 1  max|V-8| = 1.015e-02
+it 2  max|V-8| = 1.133e-06
+it 3  max|V-8| = 4.619e-14
+cells 76 films 512 cell types {'((5, 12),)': 24, '((5, 12), (6, 2))': 44, '((5, 12), (6, 3))': 8}
+{'S': 5.302356100175703, 'vol_rel_spread': 1.0991207943789058e-14, 'vol_sum_minus_det': -1.1368683772161603e-13, 'planarity_max': 2.1316282072803006e-14, 'all_cells_convex': True, 'mc_points': 20000, 'mc_count_hist': {1: 20000}}

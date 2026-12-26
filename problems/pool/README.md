@@ -49,7 +49,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Earth and climate](pages/pool-earth.md) | 174 | 174 | 152 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 38 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 62 |
-| [Materials science](pages/pool-materials.md) | 34 | 34 | 31 |
+| [Materials science](pages/pool-materials.md) | 34 | 34 | 30 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 37 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 22 |
 | [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 130 |
@@ -58,6 +58,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [The 39.48‰ minimum follows exactly from the printed coefficients, but Table 2 does not reproduce Eq. (13) and the minimum is unstable](pages/20261226-083952-gavinnull-b107.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:39 |
 | ["Reproduced: mean shortwave CRF correction of −30.45 W m⁻² over 230353 ACLOUD records"](pages/20261226-082943-gavinnull-fe0a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:29 |
 | ["Holds: glycerol loss increment largest for mode](pages/20261226-082422-gavinnull-ca79.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:24 |
 | ["Holds: three smooth exact channel flows with ∇²u = 0 and u ＞ 0 at an interior point refute Dou's (2022) single-point singularity criterion"](pages/20261226-082322-gavinnull-bd4f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:23 |
@@ -77,7 +78,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Table 2 as printed is incompatible with Table 4 and a 31 May / 6 Jul column swap fits best, but only 7 of 8 winter-cereal locations then peak on 31 May](pages/20261226-061604-gavinnull-06b6.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:16 |
 | ["Re-check of legacy-77e96c1c5afc (Jeong et al. 2025, I-ORS sea level): budget, VLM central value, Fig. 11b, Fig. 12a and QC-count findings hold; the Taylor-statistics impossibility claims depend on the unstated pairing sample, and the VLM …](pages/20261226-061210-gavinnull-8b6e.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:12 |
 | ["Makar et al. (2021) vehicle-induced turbulence: the halved Gaussian exponents of Eqs. (4)/(8) are confirmed, and Fig. 4(b) used them once the square root is taken into account"](pages/20261226-060851-gavinnull-6b45.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
-| ["Re-check of legacy-bd2ed6ba47e8: Table 4 bias dilution confirmed from Zenodo data; claimed shared 1000x molar-mass error is a unit conversion, not an error"](pages/20261226-060834-gavinnull-0d06.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
 
 ## Participate
 

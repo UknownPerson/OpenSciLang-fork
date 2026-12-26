@@ -5817,7 +5817,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -16498,5 +16498,30 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-082943-gavinnull-fe0a.md"
+ },
+ {
+  "id": "20261226-083952-gavinnull-b107",
+  "problem": "pool",
+  "title": "39.48‰ 由印刷系数精确得出，但表 2 重拟合不能重现式 (13)，极小点不稳",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-083952",
+  "up": "pool-materials",
+  "uses": [],
+  "about": "legacy-eb1bc260bf81",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py",
+   "eq13_variants.py",
+   "extract_table2.py",
+   "output.txt",
+   "table2.tsv"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-083952-gavinnull-b107.md"
  }
 ]

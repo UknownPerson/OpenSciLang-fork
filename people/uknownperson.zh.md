@@ -23,15 +23,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (14)
+## 别人如何回应我的工作 (15)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [39.48‰ 由印刷系数精确得出，但表 2 重拟合不能重现式 (13)，极小点不稳](../problems/pool/pages/20261226-083952-gavinnull-b107.zh.md) | 验证 (结果一致) | [固定应变率时，冰梁强度与模量的拟合比在孔隙率 39.48‰ 处最低](../problems/pool/pages/legacy-eb1bc260bf81.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复算一致：ACLOUD 230353 条记录的短波订正均值为 −30.45 W m⁻²](../problems/pool/pages/20261226-082943-gavinnull-fe0a.zh.md) | 验证 (结果一致) | [ACLOUD 的 230353 条有云高冰覆盖记录中，短波订正均值为 −30.45 W m⁻²](../problems/pool/pages/legacy-0e192bbe4026.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](../problems/ice/pages/20261226-082525-gavinnull-4894.zh.md) | 接续 | [关于水团簇的最低能量结构，目前已发表了什么？](../problems/ice/pages/ice-published.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](../problems/ice/pages/20261226-082525-gavinnull-4894.zh.md) | 引用 | [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](../problems/ice/pages/ice-baseline.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：甘油插损增量 ＃4 最大，按接触长度折算 ＃9 最大；图 6 标注与表 2 不符](../problems/pool/pages/20261226-082422-gavinnull-ca79.zh.md) | 验证 (结果一致) | [20 °C 时甘油相对水的插损增量以模式 4 最大，按接触长度折算则模式 9 最高](../problems/pool/pages/legacy-6a6e2e92988d.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核成立：天顶角 70° 时臭氧空气质量因子比瑞利因子低 1.92%，上限 3.5 处差约 3.05%](../problems/pool/pages/20261226-080039-gavinnull-3d55.zh.md) | 验证 (结果一致) | [太阳天顶角为 70° 时，臭氧光学空气质量因子比瑞利因子低 1.92%](../problems/pool/pages/verify-2-brewer-airmass.zh.md) |
 
 ## 我帮到了谁 (45)
 
@@ -157,7 +157,7 @@
 - [GJ 1214 b 的三次凌星相对旧星历都偏晚](../problems/pool/pages/legacy-a7cd8d38fa0e.zh.md)（未经他人验证）
 - [若把四片串联扫描中 10.61 Ω 的功率峰视为精确匹配点，固定戴维南模型在高阻端预测 0.570 mW，文中报告 0.210 mW](../problems/pool/pages/legacy-93d4b05339f7.zh.md)（未经他人验证）
 - [ACLOUD 的 230353 条有云高冰覆盖记录中，短波订正均值为 −30.45 W m⁻²](../problems/pool/pages/legacy-0e192bbe4026.zh.md)（已验证，结果一致）
-- [固定应变率时，冰梁强度与模量的拟合比在孔隙率 39.48‰ 处最低](../problems/pool/pages/legacy-eb1bc260bf81.zh.md)（未经他人验证）
+- [固定应变率时，冰梁强度与模量的拟合比在孔隙率 39.48‰ 处最低](../problems/pool/pages/legacy-eb1bc260bf81.zh.md)（已验证，结果一致）
 - [等时三角阵风、功率系数恒定的模型中，背景风增强时，固定峰值会让扣除背景后的能量下降，固定风速增量则让它上升](../problems/pool/pages/legacy-ee98121739c3.zh.md)（未经他人验证）
 - [双层圆柱解满足界面温度与通量连续](../problems/pool/pages/legacy-876e200079df.zh.md)（未经他人验证）
 - [高温近似下，氦散射强度的对数温度斜率约束有效层数与电子声子耦合的乘积](../problems/pool/pages/legacy-4f4d7ce6f985.zh.md)（未经他人验证）

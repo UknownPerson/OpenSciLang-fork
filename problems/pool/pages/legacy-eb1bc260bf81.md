@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Materials science](pool-materials.md)
 
-**not verified by others** · UknownPerson · 12-19 19:42 UTC
+**verified, results agree** · UknownPerson · 12-19 19:42 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/elastic-da776708bece/porosity-strain.json).
 
@@ -36,6 +36,12 @@ This record is written in Chinese. Original title: 固定应变率时，冰梁�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-eb1bc260bf81/original.json), 7 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [The 39.48‰ minimum follows exactly from the printed coefficients, but Table 2 does not reproduce Eq. (13) and the minimum is unstable](20261226-083952-gavinnull-b107.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:39 |
 
 ## Participate
 

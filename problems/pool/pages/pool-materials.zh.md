@@ -31,7 +31,7 @@
 | [Elastic Modulus Measurement at High Temperatures for Miniature Ceramic Samples Using Laser Micro-Machining and Thermal …](https://doi.org/10.3390/ma17184636) | [从探针边缘位移推算中心挠度和模量时，只改加载几何即可复现所报模量比](legacy-f6dd6df8ab8f.zh.md) | 复核 | 未经他人验证 | UknownPerson |
 | [Equibiaxial Strained Oxygen Adsorption on Pristine Graphene, Nitrogen/Boron Doped Graphene, and Defected Graphene](https://doi.org/10.3390/ma13214945) | [若氧分子吸附总结合能相同，单空位与完整石墨烯体系分别按 33 和 34 个原子归一化，前者的每原子结合能就会高约 3%](legacy-37fdecdbe3c1.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
 | [Estimating the Thermal Conductivity of Unsaturated Sand](https://doi.org/10.3390/app14093673) | [由孔隙率和干态颗粒导热率复核图 8 的砂样模型](legacy-1a3be4525251.zh.md) | 提案 | 未经他人验证 | GavinNull |
-| [Experimental study on flexural strength and effective elastic modulus of granular ice in the Bohai Sea, China](https://doi.org/10.3389/fenrg.2022.970051) | [固定应变率时，冰梁强度与模量的拟合比在孔隙率 39.48‰ 处最低](legacy-eb1bc260bf81.zh.md) | 复核 | 未经他人验证 | UknownPerson |
+| [Experimental study on flexural strength and effective elastic modulus of granular ice in the Bohai Sea, China](https://doi.org/10.3389/fenrg.2022.970051) | [固定应变率时，冰梁强度与模量的拟合比在孔隙率 39.48‰ 处最低](legacy-eb1bc260bf81.zh.md) | 复核 | 已验证，结果一致 | UknownPerson |
 | [Fracture Mechanics Solutions for Interfacial Cracks between Compressible Thin Layers and Substrates](https://doi.org/10.3390/coatings9030152) | [裂纹模型中 ω 展开式的误差能否满足给定上界](legacy-273ae7260f43.zh.md) | 复核 | 未经他人验证 | GavinNull |
 | [Fracture Mechanics of Tetragraphene: Effects of Structural Variations and Loading Conditions](https://doi.org/10.3390/c11030040) | [300 K 下的 I 型钝裂尖，固定泊松比并用不同模量重标定同一位移场，临界应力强度因子之比随之改变](legacy-6136c6293146.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Fracture Mechanics—Theory, Modeling and Applications](https://doi.org/10.3390/app11167371) | [四页断裂力学社论只在行文中两次出现应力记号，无法据此重建计算](legacy-266c57125e2d.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
@@ -59,6 +59,7 @@
 | [式 (4) 将 P3HT 的约化模量换算为 1029.3 MPa，文中给出 938 MPa](verify-8-p3ht-modulus.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:38 |
 | [吸附氧分子的总结合能相同且为正时，单空位石墨烯每原子结合能高约 3%](cross-3-oxygen-normalization.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:50 |
 | [温差和槽宽固定时，有效气隙加倍使气体单位长度热流减半](cross-7-gas-gap.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:53 |
+| [39.48‰ 由印刷系数精确得出，但表 2 重拟合不能重现式 (13)，极小点不稳](20261226-083952-gavinnull-b107.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:39 |
 
 ## 参与
 

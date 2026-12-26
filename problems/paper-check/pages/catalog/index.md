@@ -64,7 +64,7 @@ Papers **10,000** · Papers linked to records **467** · Excluded from default s
 | Subject | Papers | Linked | With unverified records |
 |---|---:|---:|---:|
 | [Fracture mechanics](fracture.md) | 66 | 11 | [11](fracture.md#pending) |
-| [Elastic modulus](elastic.md) | 180 | 13 | [12](elastic.md#pending) |
+| [Elastic modulus](elastic.md) | 180 | 13 | [11](elastic.md#pending) |
 | [Thermal conductivity](conductivity.md) | 286 | 7 | [6](conductivity.md#pending) |
 | [Graphene](graphene.md) | 148 | 4 | [3](graphene.md#pending) |
 

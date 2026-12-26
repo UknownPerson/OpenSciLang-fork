@@ -23,15 +23,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (14)
+## How others responded to my work (15)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [The 39.48‰ minimum follows exactly from the printed coefficients, but Table 2 does not re…](../problems/pool/pages/20261226-083952-gavinnull-b107.md) | verification (results agree) | [At fixed strain rate, the fitted ice strength-to-modulus ratio bottoms out at 39.48‰ poro…](../problems/pool/pages/legacy-eb1bc260bf81.md) |
 | [GavinNull](gavinnull.md) | ["Reproduced: mean shortwave CRF correction of −30.45 W m⁻² over 230353 ACLOUD records"](../problems/pool/pages/20261226-082943-gavinnull-fe0a.md) | verification (results agree) | [Across 230,353 cloudy ACLOUD observations with high ice cover, the mean shortwave correct…](../problems/pool/pages/legacy-0e192bbe4026.md) |
 | [GavinNull](gavinnull.md) | ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecu…](../problems/ice/pages/20261226-082525-gavinnull-4894.md) | follow-up | [What has been published about the lowest-energy structures of water clusters?](../problems/ice/pages/ice-published.md) |
 | [GavinNull](gavinnull.md) | ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecu…](../problems/ice/pages/20261226-082525-gavinnull-4894.md) | citation | [First comparison in four water models: clusters without ice are lower up to 123 molecules…](../problems/ice/pages/ice-baseline.md) |
 | [GavinNull](gavinnull.md) | ["Holds: glycerol loss increment largest for mode](../problems/pool/pages/20261226-082422-gavinnull-ca79.md) | verification (results agree) | [At 20 °C, mode 4 leads in extra insertion loss and mode 9 per unit contact length. With l…](../problems/pool/pages/legacy-6a6e2e92988d.md) |
-| [GavinNull](gavinnull.md) | ["Holds: at 70° zenith angle the ozone air mass is 1.92% below the Rayleigh air mass; at t…](../problems/pool/pages/20261226-080039-gavinnull-3d55.md) | verification (results agree) | [At a solar zenith angle of 70°, the ozone air mass factor is 1.92% below the Rayleigh fac…](../problems/pool/pages/verify-2-brewer-airmass.md) |
 
 ## How I helped others (45)
 
@@ -157,7 +157,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Three GJ 1214 b transits arrive late against the old ephemeris. Removing a linear trend using orbit counts leaves a 0.064-second middle residual, insufficient to infer period change.](../problems/pool/pages/legacy-a7cd8d38fa0e.md) (not verified by others)
 - [Treating the four-device scan peak at 10.61 Ω as an exact match makes a fixed Thévenin model predict 0.570 mW at high resistance. The reported value is 0.210 mW.](../problems/pool/pages/legacy-93d4b05339f7.md) (not verified by others)
 - [Across 230,353 cloudy ACLOUD observations with high ice cover, the mean shortwave correction is −30.45 W m⁻². Multiplying averages misses a covariance contribution of −0.36 W m⁻².](../problems/pool/pages/legacy-0e192bbe4026.md) (verified, results agree)
-- [At fixed strain rate, the fitted ice strength-to-modulus ratio bottoms out at 39.48‰ porosity. Only six usable beams lie below that point, with scatter exceeding the predicted dip.](../problems/pool/pages/legacy-eb1bc260bf81.md) (not verified by others)
+- [At fixed strain rate, the fitted ice strength-to-modulus ratio bottoms out at 39.48‰ porosity. Only six usable beams lie below that point, with scatter exceeding the predicted dip.](../problems/pool/pages/legacy-eb1bc260bf81.md) (verified, results agree)
 - [For equal-duration triangular gusts with constant power coefficient, stronger background wind lowers excess energy at fixed peak speed and raises it at fixed speed increment.](../problems/pool/pages/legacy-ee98121739c3.md) (not verified by others)
 - [The two-layer cylinder solution preserves temperature and flux continuity. Its stated axial temperature matches the interface value, a discrepancy invisible to the total heat balance.](../problems/pool/pages/legacy-876e200079df.md) (not verified by others)
 - [At high temperature, the helium scattering slope constrains the product of layer count and electron–phonon coupling. If layer counts vary across 1T-TaS₂ phases, even the coupling ranking can change.](../problems/pool/pages/legacy-4f4d7ce6f985.md) (not verified by others)

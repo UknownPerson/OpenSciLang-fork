@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "statement": "标准 ABAB 的形状变量 x=(c/a)^2/4。若最优 x 在正闭区间 [lo,hi] 内，则超额能量至少为 min(0.050,15·dist(x,[lo,hi])²)。重放只判断给定数值 gap 是否达到这个必要下界。",
+  "source": {
+    "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/5741",
+    "version": "PC-90740，Yue Ma，议题正文 2026-12-25 版，CC BY 4.0。损失不等式为本记录的推导。",
+    "locator": "Statement 中 The hexagonal close-packed crystal 的 c/a=2Δ 及理想与弛豫比数值表。本记录研究过程第 2 节和依据中的重放说明给出下界与用例。"
+  },
+  "assumptions": [
+    "三维等高三角层 ABAB，固定空隙位移，V(r)=r⁻¹²−2r⁻⁶，每对一次，长度和能量分别按势阱位置和深度归一化。",
+    "q 是轴比 c/a 的平方。实际应用须先保证 lo≤x*≤hi。合成算例只测试有理表达式，给出的区间无需是物理根区间。",
+    "理想比和指定试值的 gap 为证明端点给出的保守下取值。阈值用精确有理数，无浮点容差。"
+  ],
+  "falsifier": "若最优 x* 确被区间包含，而一个合规 ABAB 构型的超额能量严格上界小于算得的阈值，则损失不等式被否定。合成负例检验判别式能否拒绝过小的输入。",
+  "limitations": [
+    "用例不计算无限格和、曲率、根的位置和尺度项，不能代替两套全域证明。小于阈值的任意下取样本不等于真实上界。",
+    "本式只对标准两参数 HCP 给出必要条件，不能判断其他结构的最优性。"
+  ],
+  "method": {
+    "name": "HCP 平方层距比的截顶损失判别",
+    "description": "从 q/4 到闭区间的距离下估 |x−x*|。对二次下界截顶后，判断给定数是否足够大。",
+    "variables": {
+      "q": {
+        "type": "rational",
+        "unit": "1",
+        "description": "轴比平方 (c/a)²"
+      },
+      "lo": {
+        "type": "rational",
+        "unit": "1",
+        "description": "平方层距比的区间下端"
+      },
+      "hi": {
+        "type": "rational",
+        "unit": "1",
+        "description": "平方层距比的区间上端"
+      },
+      "gap": {
+        "type": "rational",
+        "unit": "1",
+        "description": "待比较的每原子超额能量，以势阱深度为单位"
+      }
+    },
+    "domain": "q > 0 and 0 < lo <= hi and gap >= 0",
+    "expression": "gap >= min(0.05, max(0, lo - q / 4, q / 4 - hi)**2 * 15)",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "理想比实算下端",
+      "kind": "positive",
+      "inputs": {
+        "q": "8/3",
+        "lo": "0.6664790024877772311734631736593136",
+        "hi": "0.6664790024877772311734631736593137",
+        "gap": "0.00000072723483960745040975"
+      },
+      "expected": true
+    },
+    {
+      "name": "指定轴比试值下端",
+      "kind": "example",
+      "inputs": {
+        "q": "2.665916010154523025",
+        "lo": "0.6664790024877772311734631736593136",
+        "hi": "0.6664790024877772311734631736593137",
+        "gap": "0.00000000000000000005341085371279"
+      },
+      "expected": true
+    },
+    {
+      "name": "理想比假设损失不足",
+      "kind": "negative",
+      "inputs": {
+        "q": "8/3",
+        "lo": "0.6664790024877772311734631736593136",
+        "hi": "0.6664790024877772311734631736593137",
+        "gap": "0.0000005"
+      },
+      "expected": false
+    },
+    {
+      "name": "区间内部",
+      "kind": "boundary",
+      "inputs": {
+        "q": "2.6",
+        "lo": "0.6",
+        "hi": "0.7",
+        "gap": 0
+      },
+      "expected": true
+    },
+    {
+      "name": "左侧等号",
+      "kind": "boundary",
+      "inputs": {
+        "q": 2,
+        "lo": "0.51",
+        "hi": "0.52",
+        "gap": "0.0015"
+      },
+      "expected": true
+    },
+    {
+      "name": "左侧不足",
+      "kind": "negative",
+      "inputs": {
+        "q": 2,
+        "lo": "0.51",
+        "hi": "0.52",
+        "gap": "0.00147"
+      },
+      "expected": false
+    },
+    {
+      "name": "右侧等号",
+      "kind": "positive",
+      "inputs": {
+        "q": "2.8",
+        "lo": "0.60",
+        "hi": "0.65",
+        "gap": "0.0375"
+      },
+      "expected": true
+    },
+    {
+      "name": "右侧不足",
+      "kind": "negative",
+      "inputs": {
+        "q": "2.8",
+        "lo": "0.60",
+        "hi": "0.65",
+        "gap": "0.03749"
+      },
+      "expected": false
+    },
+    {
+      "name": "进入截顶区",
+      "kind": "boundary",
+      "inputs": {
+        "q": 4,
+        "lo": "0.6",
+        "hi": "0.7",
+        "gap": "0.05"
+      },
+      "expected": true
+    },
+    {
+      "name": "截顶不足",
+      "kind": "negative",
+      "inputs": {
+        "q": 4,
+        "lo": "0.6",
+        "hi": "0.7",
+        "gap": "0.049999"
+      },
+      "expected": false
+    },
+    {
+      "name": "零轴比",
+      "kind": "invalid",
+      "inputs": {
+        "q": 0,
+        "lo": "0.6",
+        "hi": "0.7",
+        "gap": 0
+      }
+    },
+    {
+      "name": "端点倒置",
+      "kind": "invalid",
+      "inputs": {
+        "q": 2,
+        "lo": "0.7",
+        "hi": "0.6",
+        "gap": 0
+      }
+    },
+    {
+      "name": "负损失",
+      "kind": "invalid",
+      "inputs": {
+        "q": 2,
+        "lo": "0.6",
+        "hi": "0.7",
+        "gap": "-0.01"
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "去掉截顶",
+      "expression": "gap >= max(0, lo - q / 4, q / 4 - hi)**2 * 15"
+    },
+    {
+      "name": "把轴比平方当作形状变量",
+      "expression": "gap >= min(0.05, max(0, lo - q, q - hi)**2 * 15)"
+    },
+    {
+      "name": "错用旧系数",
+      "expression": "gap >= min(0.05, max(0, lo - q / 4, q / 4 - hi)**2 * 14.5)"
+    },
+    {
+      "name": "把截顶施加在距离平方上",
+      "expression": "gap >= min(0.05, max(0, lo - q / 4, q / 4 - hi)**2) * 15"
+    }
+  ]
+}

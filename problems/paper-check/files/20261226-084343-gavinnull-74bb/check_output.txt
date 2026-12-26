@@ -1,0 +1,15 @@
+rows: 372
+group            n | A ratio/band/both | B ratio/band/both | printed r     | B: L range ; H range (MHz)
+MP-ASC         335 |    4  156    4    |  335  335  335    | 0.46-1.23   | 894.060-1045.100 ; 1436.220-3816.930
+MP-broadband    17 |    0   17    0    |   17   17   17    | 1.03-1.19   | 924.070-1114.130 ; 2883.655-3788.930
+IP-ASC          18 |    0   13    0    |   18   18   18    | 0.53-1.23   | 896.055-937.075 ; 1534.245-3822.940
+IP-broadband     2 |    0    2    0    |    2    2    2    | 1.17-1.19   | 908.065-910.060 ; 3468.835-3569.860
+totals: {'A_ratio': 4, 'A_band': 188, 'A_both': 4, 'B_ratio': 372, 'B_band': 372, 'B_both': 372, 'both_readings': 4}
+reading A: rows with L<704: 180  rows with H>4032: 4
+rows passing both checks under both readings: [('MP-ASC', '1804', 1827.55, 1825.84, 1.0), ('MP-ASC', '2679', 1983.6, 1974.88, 1.0), ('MP-ASC', '5420', 1788.54, 1796.33, 1.0), ('MP-ASC', '15274', 1846.55, 1854.35, 1.0)]
+reading C (MHz headers kept, ratio column = Vc/BW): ratio ok 372 ; band ok 188
+"Vc" column range: 541.16-2917.88 ; "BW" column range: 1165.64-2451.53
+min "Vc" col -> MP-ASC 1449 541.16 1165.64 0.46
+max "BW" col -> MP-broadband 23087 2674.8 2451.53 1.09
+MP-ASC printed ratio histogram (bin 0.05): 0.45:2 0.50:4 0.55:15 0.60:22 0.65:16 0.70:32 0.75:30 0.80:22 0.85:30 0.90:13 0.95:20 1.00:33 1.05:32 1.10:29 1.15:24 1.20:11
+controls ok

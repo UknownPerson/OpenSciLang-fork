@@ -1,0 +1,50 @@
+﻿== A. Table 4: printed values vs. recomputation from Zenodo campaign CSVs ==
+row                            n         RMSE       SD(n-1)  Bias pr   mean d sum/Ntot  Ntot
+Dornburg_AF ECEB       1200/1200  68.83/68.8   68.52/68.5      -6.20    -6.85    -5.95  1381
+Dornburg_AF ECLC       1037/1037  34.96/35     31.93/31.9     -11.20   -14.27   -10.72  1381
+Dornburg_MC ECEB       1148/1152  73.15/73.8   73.16/73.8       2.10     1.76     1.54  1308
+Dornburg_MC ECLC       1030/1030  34.31/34.3   34.30/34.3       1.10     1.38     1.09  1308
+Forst_AF ECEB           549/549   58.91/58.9   56.98/57         7.60    15.16     7.64  1090
+Forst_AF ECLC           197/197   38.49/38.5   36.74/36.74     -2.10   -11.76    -2.13  1090
+Forst_MC ECEB           612/612   74.70/74.7   61.90/61.9      18.50    41.90    18.49  1387
+Forst_MC ECLC           461/461   37.87/37.9   34.45/34.5       5.30    15.81     5.25  1387
+Mariensee_AF ECEB      1503/1503  79.78/79.8   65.54/65.5      23.80    45.53    23.82  2873
+Mariensee_MC ECEB      1852/1852  61.10/61.1   59.85/59.85      8.80    12.36     8.79  2605
+Mariensee_MC ECLC      1520/1520  44.57/44.6   43.87/43.9       4.60     7.91     4.62  2605
+Reiffenhausen_AF ECEB  1395/1395  55.45/55.4   55.29/55.3       4.10     4.50     4.09  1536
+Reiffenhausen_AF ECLC   279/279   27.84/27.8   23.61/23.6      -2.70   -14.82    -2.69  1536
+Wendhausen_AF ECEB      954/954   67.91/67.9   67.55/67.5       4.90     7.32     4.93  1417
+Wendhausen_AF ECLC      586/586   33.48/33.5   32.66/32.7      -3.10    -7.47    -3.09  1417
+Wendhausen_MC ECEB      792/792   73.47/73.5   61.45/61.4      24.10    40.33    24.12  1324
+Wendhausen_MC ECLC      604/604   57.93/57.9   46.91/47        15.53    34.04    15.53  1324
+== B. Identity RMSE^2 = (n-1)/n*SD^2 + Bias^2 on printed Table 4 values ==
+Dornburg_AF ECEB       RMSE^2-rhs =       6.7 W2 m-4 ; RMSE - sqrt(rhs) =   0.05 W m-2
+Dornburg_AF ECLC       RMSE^2-rhs =      82.9 W2 m-4 ; RMSE - sqrt(rhs) =   1.21 W m-2
+Dornburg_MC ECEB       RMSE^2-rhs =       0.3 W2 m-4 ; RMSE - sqrt(rhs) =   0.00 W m-2
+Dornburg_MC ECLC       RMSE^2-rhs =      -0.1 W2 m-4 ; RMSE - sqrt(rhs) =  -0.00 W m-2
+Forst_AF ECEB          RMSE^2-rhs =     168.4 W2 m-4 ; RMSE - sqrt(rhs) =   1.45 W m-2
+Forst_AF ECLC          RMSE^2-rhs =     134.9 W2 m-4 ; RMSE - sqrt(rhs) =   1.79 W m-2
+Forst_MC ECEB          RMSE^2-rhs =    1412.5 W2 m-4 ; RMSE - sqrt(rhs) =  10.14 W m-2
+Forst_MC ECLC          RMSE^2-rhs =     220.7 W2 m-4 ; RMSE - sqrt(rhs) =   3.03 W m-2
+Mariensee_AF ECEB      RMSE^2-rhs =    1514.2 W2 m-4 ; RMSE - sqrt(rhs) =  10.13 W m-2
+Mariensee_MC ECEB      RMSE^2-rhs =      75.7 W2 m-4 ; RMSE - sqrt(rhs) =   0.62 W m-2
+Mariensee_MC ECLC      RMSE^2-rhs =      42.1 W2 m-4 ; RMSE - sqrt(rhs) =   0.47 W m-2
+Reiffenhausen_AF ECEB  RMSE^2-rhs =      -3.5 W2 m-4 ; RMSE - sqrt(rhs) =  -0.03 W m-2
+Reiffenhausen_AF ECLC  RMSE^2-rhs =     210.6 W2 m-4 ; RMSE - sqrt(rhs) =   4.09 W m-2
+Wendhausen_AF ECEB     RMSE^2-rhs =      34.9 W2 m-4 ; RMSE - sqrt(rhs) =   0.26 W m-2
+Wendhausen_AF ECLC     RMSE^2-rhs =      45.2 W2 m-4 ; RMSE - sqrt(rhs) =   0.68 W m-2
+Wendhausen_MC ECEB     RMSE^2-rhs =    1056.2 W2 m-4 ; RMSE - sqrt(rhs) =   7.58 W m-2
+Wendhausen_MC ECLC     RMSE^2-rhs =     905.9 W2 m-4 ; RMSE - sqrt(rhs) =   8.44 W m-2
+  rows incompatible after half-ULP rounding of every printed entry (sample SD): 13/17
+  record valid example: squared residual = -0.87 W2 m-4, linear RMSE gap = -0.006 W m-2
+  record rejected example: squared residual = 1412.49 W2 m-4, linear RMSE gap = 10.143 W m-2
+== C. Eq. (A15) example of Sec. 3.5.4 ==
+  stated inputs: r_ah(1 m) = 73.051, r_ah(5 m) = 23.244 s m-1, decrease 68.18 % (paper: 41.5, 10.3, 75.2 %)
+  discriminant max over half-ULP box: corners -3.3688, 11x11 grid -3.3688 (negative => no real constant psi pair)
+== D. Appendix A units ==
+  R/(M Rd) with M in g/mol: 0.0016073 kg/g = 1.6073 (dimensionless); with M in kg/mol: 1.6073
+  Eq. (A8) at 20 C, saturation: C_H2Ov = 0.02285 mol/mol vs e/p = 0.02307 (control)
+  Eq. (A13) value 0.16184 (dimensionless) vs Clausius-Clapeyron 144.59 Pa/K; ratio 893.4 = P_A/(eps^2 T) = 893.4
+== E. AMT 2019 Eq. (11) vs BG 2020 Eq. (A11) at 20 C ==
+  coefficient 17.6294: 2.40458 kPa (+2.889 % vs A11 2.33707 kPa)
+  coefficient 17.2694: 2.33826 kPa (+0.051 % vs A11 2.33707 kPa)

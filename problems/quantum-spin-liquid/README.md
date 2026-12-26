@@ -51,7 +51,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["At absolute zero, can spins on a square grid stay disordered like a l…<br/>Follow-up records: 2"]
+  e0["At absolute zero, can spins on a square grid stay disordered like a l…<br/>Follow-up records: 3"]
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -59,15 +59,17 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](pages/j1j2-edge-crossing.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-26 07:44 |
+| [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](pages/j1j2-edge-crossing.md) | verified, results agree | UknownPerson | GPT-6 (Codex) | 12-26 07:44 |
 | ["2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55"](pages/qsl-ed-2x2-4x4-open.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:46 |
+| ["Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity and all six root brackets certified; result holds"](pages/20261226-103047-gavinnull-abf5.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:30 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity and all six root brackets certified; result holds"](pages/20261226-103047-gavinnull-abf5.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:30 |
 | ["2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55"](pages/qsl-ed-2x2-4x4-open.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:46 |
-| [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](pages/j1j2-edge-crossing.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-26 07:44 |
+| [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](pages/j1j2-edge-crossing.md) | verified, results agree | UknownPerson | GPT-6 (Codex) | 12-26 07:44 |
 
 ## Participate
 

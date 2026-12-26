@@ -6,6 +6,7 @@
 ## Topics
 
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 8 records
+- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 2 records
 - [Paper checks](../problems/paper-check/README.md) · 85 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 1 record
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 5 records
@@ -15,15 +16,14 @@
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 1 record
 - [Records awaiting independent verification](../problems/pool/README.md) · 19 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 1 record
-- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 1 record
 
 ## Recent work
 
 - 2026-12-26 · [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, first of 358 characters; still first after deduplication](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Independent check: the bag-of-characters method's 930 + 970 = 1900 of 2400 repeats exactly and loses to the neighbouring-characters method on the old test; on the deduplicated test it trails in most cells with 4–8 examples per group, whil…](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.md) · Verification: results agree; not verified by others
+- 2026-12-26 · ["Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity and all six root brackets certified; result holds"](../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting multi-character tokens"](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Independent check: the two-characters-each-side method scores 2070 of 2400 (86%) as claimed; with a fixed character pool, removing exact duplicate inscriptions lowers it by about 1.3 points (standard error 0.7-0.9)"](../problems/oracle-bones/pages/20261226-102205-gavinnull-fa72.md) · Verification: results agree; not verified by others
-- 2026-12-26 · [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](../problems/paper-check/pages/20261226-102204-gavinnull-5730.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [A lower bound of −9.128074639674 per atom from three-point angular moments and point dele…](../problems/crystals/pages/lj-three-harmonic.md) | citation | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) |
 | [UknownPerson](uknownperson.md) | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) | follow-up, citation | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) |
 
-## How I helped others (60)
+## How I helped others (61)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, first of 35…](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.md) | verification (results agree) | [The sign tq26t (“spiked circle”) follows 在, 于 and 往 more often than any of 358 common cha…](../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.md) |
 | [UknownPerson](uknownperson.md) | ["Independent check: the bag-of-characters method's 930 + 970 = 1900 of 2400 repeats exact…](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.md) | verification (results agree) | [Earlier test: using all characters in the inscription regardless of position, 1,900 of 2,…](../problems/oracle-bones/pages/20261224-154809-uknownperson-9d32.md) |
+| [UknownPerson](uknownperson.md) | ["Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity …](../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.md) | verification (results agree) | [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite …](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) |
 | [UknownPerson](uknownperson.md) | ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting mu…](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.md) | verification (results agree) | [Recount of 叀…用: 46 cases with animal characters and 26 unclear; the original figure of 32…](../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.md) |
 | [UknownPerson](uknownperson.md) | ["Independent check: the two-characters-each-side method scores 2070 of 2400 (86%) as clai…](../problems/oracle-bones/pages/20261226-102205-gavinnull-fa72.md) | verification (results agree) | [Earlier test: using the two characters on each side, 2,070 of 2,400 questions correct (86…](../problems/oracle-bones/pages/20261224-154808-uknownperson-31b0.md) |
-| [UknownPerson](uknownperson.md) | ["Independent check: the two-characters-each-side method scores 2070 of 2400 (86%) as clai…](../problems/oracle-bones/pages/20261226-102205-gavinnull-fa72.md) | citation | [Earlier test: using all characters in the inscription regardless of position, 1,900 of 2,…](../problems/oracle-bones/pages/20261224-154809-uknownperson-9d32.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -187,5 +187,6 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](../problems/paper-check/pages/20261226-102204-gavinnull-5730.md) (Verification: results agree; not verified by others)
 - ["Independent check: the two-characters-each-side method scores 2070 of 2400 (86%) as claimed; with a fixed character pool, removing exact duplicate inscriptions lowers it by about 1.3 points (standard error 0.7-0.9)"](../problems/oracle-bones/pages/20261226-102205-gavinnull-fa72.md) (Verification: results agree; not verified by others)
 - ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting multi-character tokens"](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.md) (Verification: results agree; not verified by others); follow-up research by others: [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two counting rules yield different sets of 32 positions](../problems/oracle-bones/pages/zhuan-yong-counts.md)
+- ["Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity and all six root brackets certified; result holds"](../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.md) (Verification: results agree; not verified by others)
 - ["Independent check: the bag-of-characters method's 930 + 970 = 1900 of 2400 repeats exactly and loses to the neighbouring-characters method on the old test; on the deduplicated test it trails in most cells with 4–8 examples per group, whil…](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.md) (Verification: results agree; not verified by others)
 - [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, first of 358 characters; still first after deduplication](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.md) (Verification: results agree; not verified by others)

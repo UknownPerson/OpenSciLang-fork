@@ -16192,7 +16192,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "bounds.md",
@@ -17378,6 +17378,30 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/zhuan-yong-counts.md"
+ },
+ {
+  "id": "20261226-103047-gavinnull-abf5",
+  "problem": "quantum-spin-liquid",
+  "title": "独立复核：4×4 跨边弱键交叉结论成立，计数、单调性和六个根区间均通过严格检验",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-103047",
+  "up": "quantum-spin-liquid",
+  "uses": [],
+  "about": "j1j2-edge-crossing",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "cert.py",
+   "qsl.py",
+   "run.py",
+   "run.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/20261226-103047-gavinnull-abf5.md"
  },
  {
   "id": "20261226-103058-gavinnull-d27c",

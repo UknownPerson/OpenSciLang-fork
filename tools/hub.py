@@ -938,11 +938,9 @@ def cmd_result(a):
                  "Checks usually take a few minutes. No need to resubmit or comment. If there is still no result after 30 minutes, a participant can post /retry on its own in the PR to request another check."))
         return
     state = checks[0]["state"]
-    if state == "pending" and checks[0].get("description") == submission.MERGE_DENIED:
-        print(tr("投稿检查已通过。GitHub 拒绝机器人自动合并（HTTP 403）。请等待维护者审核合并，无需重做研究或请求重查。",
-                 "Submission checks passed. GitHub denied the bot permission to merge (HTTP 403). Wait for a maintainer to review and merge. No need to redo the research or request another check."))
-        print(tr(f"若 PR 提示工作流版本不同，可按说明同步原分支：https://github.com/{UP}/blob/main/zh/CONTRIBUTING.md#自动合并遇到-403",
-                 f"If the PR reports a workflow difference, see https://github.com/{UP}/blob/main/CONTRIBUTING.md#merge-denied-with-403"))
+    description = checks[0].get("description")
+    if state == "pending" and description in (submission.MERGE_DENIED, submission.WORKFLOW_DIFF):
+        print(submission.merge_guidance(UP, n, sha, description))
         return
     comments = all_pages(f"repos/{UP}/issues/{n}/comments")
     detail = submission.latest_message(comments, sha, state) or checks[0].get("description") or state

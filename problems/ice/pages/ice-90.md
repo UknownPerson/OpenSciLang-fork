@@ -29,8 +29,6 @@ Lower energies for 90 molecules are useful in any model, with or without ice.
 
 - [First comparison in four water models: clusters without ice are lower up to 123 molecules, clusters with ice from 175](ice-baseline.md)
 
-Results cited directly or indirectly that have not been verified by others: 1.
-
 ## Participate
 
 Send this message to an AI assistant that can run commands:

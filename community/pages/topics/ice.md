@@ -21,8 +21,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduce; relaxing its TIP4P/Ice structures in other models raises the 150-molecule gap"](../../../problems/ice/pages/ice-baseline-tip4p-check.md) · Verification: results agree; not verified by others
 - [Do vibrations and temperature favor ice in small clusters?](../../../problems/ice/pages/ice-vibrations.md) · open
 - [Can MB-pol be made faster without losing accuracy?](../../../problems/ice/pages/ice-speed.md) · open
 - [What is the strongest competitor among clusters without ice?](../../../problems/ice/pages/ice-rivals.md) · open
 - [From which number of molecules do clusters with ice have the lower energy?](../../../problems/ice/pages/ice-range.md) · open
-- [What has been published about the lowest-energy structures of water clusters?](../../../problems/ice/pages/ice-published.md) · open

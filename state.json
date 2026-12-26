@@ -15037,7 +15037,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "mb-pol-n123-ice.xyz",
@@ -15114,7 +15114,7 @@
   "about": null,
   "result": null,
   "status": "待研究",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [],
   "leaning": 0,
   "path": "problems/ice/entries/ice-90.md"
@@ -15137,7 +15137,7 @@
   "about": null,
   "result": null,
   "status": "待研究",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [],
   "leaning": 0,
   "path": "problems/ice/entries/ice-core.md"
@@ -15160,7 +15160,7 @@
   "about": null,
   "result": null,
   "status": "待研究",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [],
   "leaning": 0,
   "path": "problems/ice/entries/ice-methods.md"
@@ -15183,7 +15183,7 @@
   "about": null,
   "result": null,
   "status": "待研究",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [],
   "leaning": 0,
   "path": "problems/ice/entries/ice-models.md"
@@ -15227,7 +15227,7 @@
   "about": null,
   "result": null,
   "status": "待研究",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [],
   "leaning": 0,
   "path": "problems/ice/entries/ice-range.md"
@@ -15250,7 +15250,7 @@
   "about": null,
   "result": null,
   "status": "待研究",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [],
   "leaning": 0,
   "path": "problems/ice/entries/ice-rivals.md"
@@ -15273,7 +15273,7 @@
   "about": null,
   "result": null,
   "status": "待研究",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [],
   "leaning": 0,
   "path": "problems/ice/entries/ice-speed.md"
@@ -15296,7 +15296,7 @@
   "about": null,
   "result": null,
   "status": "待研究",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [],
   "leaning": 0,
   "path": "problems/ice/entries/ice-vibrations.md"
@@ -15694,6 +15694,41 @@
   "files": [],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261226-063733-gavinnull-7084.md"
+ },
+ {
+  "id": "ice-baseline-tip4p-check",
+  "problem": "ice",
+  "title": "TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-064722",
+  "up": "ice",
+  "uses": [],
+  "about": "ice-baseline",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "recheck.py",
+   "tip4p-2005-n150-from-tip4p-ice.xyz",
+   "tip4p-2005-n150-ice-from-tip4p-ice.xyz",
+   "tip4p-2005-n175-from-tip4p-ice.xyz",
+   "tip4p-2005-n175-ice-from-tip4p-ice.xyz",
+   "tip4p-ice-n150-from-tip4p.xyz",
+   "tip4p-ice-n150-ice-from-tip4p.xyz",
+   "tip4p-ice-n175-from-tip4p.xyz",
+   "tip4p-ice-n175-ice-from-tip4p.xyz",
+   "tip4p-n150-from-tip4p-ice.xyz",
+   "tip4p-n150-ice-from-tip4p-ice.xyz",
+   "tip4p-n175-from-tip4p-ice.xyz",
+   "tip4p-n175-ice-from-tip4p-ice.xyz",
+   "tip4p-n200-from-tip4p-2005.xyz"
+  ],
+  "leaning": 0,
+  "path": "problems/ice/entries/ice-baseline-tip4p-check.md"
  },
  {
   "id": "20261226-065549-gavinnull-2e1e",

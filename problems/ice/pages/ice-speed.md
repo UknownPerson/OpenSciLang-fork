@@ -28,8 +28,6 @@ Compare energies and forces with MBX on the structures of this topic, and state 
 
 - [First comparison in four water models: clusters without ice are lower up to 123 molecules, clusters with ice from 175](ice-baseline.md)
 
-Results cited directly or indirectly that have not been verified by others: 1.
-
 ## Participate
 
 Send this message to an AI assistant that can run commands:

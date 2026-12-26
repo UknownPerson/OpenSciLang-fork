@@ -8,6 +8,7 @@
 - [Records awaiting independent verification](../problems/pool/README.md) · 17 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 2 records
 - [Paper checks](../problems/paper-check/README.md) · 56 records
+- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 1 record
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 1 record
 
 ## Recent work
@@ -15,8 +16,8 @@
 - 2026-12-26 · [Independent recheck holds — at 290 K and 100 cm⁻¹ the Bose occupation is 1.557, and dropping 2π gives 12.17](../problems/pool/pages/20261226-070028-gavinnull-f97e.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](../problems/crystals/pages/crystal-two-point-limit.md) · not verified by others
 - 2026-12-26 · ["Two-gap bound γλ ≥ 1323/425 ≈ 3.113 holds; the quoted 1.8 likely refers to a 34 K data point above the model Tc"](../problems/pool/pages/20261226-065549-gavinnull-2e1e.md) · Verification: results agree; not verified by others
+- 2026-12-26 · ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduce; relaxing its TIP4P/Ice structures in other models raises the 150-molecule gap"](../problems/ice/pages/ice-baseline-tip4p-check.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on H7007 it may be the battle location; of all 9 inscriptions, 4 to 8 are war contexts](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md) · Verification: results partly agree; not verified by others
-- 2026-12-26 · [Table 4 volume columns match rounded rates times end-of-period clean-ice area; a paired-ratio test strongly favours rounded inputs but cannot identify the calculation, and no single density fits all mass-balance cells](../problems/pool/pages/20261226-062456-gavinnull-6d2a.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -30,7 +31,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Reproducing all 28 values in Table 2 requires a different temperature denominator among t…](../problems/pool/pages/cross-7-sugar-activity.md) | verification (results agree) | [Activity coefficients and excess Gibbs energy in Table 2 recalculated with two substituti…](../problems/pool/pages/legacy-dafe3d3ec2bb.md) |
 | [UknownPerson](uknownperson.md) | [Equation (15) implies a negative final state of energy for the conventional method at bot…](../problems/pool/pages/verify-8-battery-soe.md) | verification (results agree) | [Can Eq. (15) recover the final stored energy of the conventional scheme in Table 4?](../problems/pool/pages/legacy-ba6378bed973.md) |
 
-## How I helped others (12)
+## How I helped others (13)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -38,7 +39,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) | follow-up | [What is the best lower bound that linear programming can give?](../problems/crystals/pages/crystal-two-point.md) |
 | [UknownPerson](uknownperson.md) | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) | citation | [The certificate for the lower bound −9.1773 passes an independent exact check](../problems/crystals/pages/crystal-baseline.md) |
 | [Monkeypox966](monkeypox966.md) | ["Two-gap bound γλ ≥ 1323/425 ≈ 3.113 holds; the quoted 1.8 likely refers to a 34 K data p…](../problems/pool/pages/20261226-065549-gavinnull-2e1e.md) | verification (results agree) | [Fixing the printed weights and zero-temperature values in a two-gap model gives a lower b…](../problems/pool/pages/legacy-2d9fbccdeb54.md) |
-| [UknownPerson](uknownperson.md) | [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on …](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md) | verification (results partly agree) | [On four pieces about warfare, 7b9lf (“big mouth”) always stands for one of the opposing s…](../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.md) |
+| [UknownPerson](uknownperson.md) | ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduc…](../problems/ice/pages/ice-baseline-tip4p-check.md) | verification (results agree) | [First comparison in four water models: clusters without ice are lower up to 123 molecules…](../problems/ice/pages/ice-baseline.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -129,6 +130,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Verification of the revised CO2-reduction branching benchmark: Fig. 5 readings, exact balances and the replicate-averaging caveat reproduce"](../problems/pool/pages/20261226-062104-gavinnull-7dc4.md) (Verification: results agree; not verified by others)
 - [Table 4 volume columns match rounded rates times end-of-period clean-ice area; a paired-ratio test strongly favours rounded inputs but cannot identify the calculation, and no single density fits all mass-balance cells](../problems/pool/pages/20261226-062456-gavinnull-6d2a.md) (Verification: results agree; not verified by others)
 - [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on H7007 it may be the battle location; of all 9 inscriptions, 4 to 8 are war contexts](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md) (Verification: results partly agree; not verified by others)
+- ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduce; relaxing its TIP4P/Ice structures in other models raises the 150-molecule gap"](../problems/ice/pages/ice-baseline-tip4p-check.md) (Verification: results agree; not verified by others)
 - ["Two-gap bound γλ ≥ 1323/425 ≈ 3.113 holds; the quoted 1.8 likely refers to a 34 K data point above the model Tc"](../problems/pool/pages/20261226-065549-gavinnull-2e1e.md) (Verification: results agree; not verified by others)
 - ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](../problems/crystals/pages/crystal-two-point-limit.md) (not verified by others)
 - [Independent recheck holds — at 290 K and 100 cm⁻¹ the Bose occupation is 1.557, and dropping 2π gives 12.17](../problems/pool/pages/20261226-070028-gavinnull-f97e.md) (Verification: results agree; not verified by others)

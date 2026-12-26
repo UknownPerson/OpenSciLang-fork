@@ -100,7 +100,7 @@
 
 ```mermaid
 graph LR
-  e0["第一块冰需要多少个水分子，由什么决定？<br/>后续记录：10"]
+  e0["第一块冰需要多少个水分子，由什么决定？<br/>后续记录：11"]
   e1["为什么实验在 90 个分子时发现冰，而初步计算没有？<br/>后续记录：0"]
   e2["哪种冰核的能量最低？<br/>后续记录：0"]
   e3["哪种搜索方法能最快找到低能量结构？<br/>后续记录：0"]
@@ -126,7 +126,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](pages/ice-baseline.zh.md) | 未经他人验证 | UknownPerson | Claude Opus 5.6 | 12-26 03:46 |
+| [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](pages/ice-baseline.zh.md) | 已验证，结果一致 | UknownPerson | Claude Opus 5.6 | 12-26 03:46 |
 | [为什么实验在 90 个分子时发现冰，而初步计算没有？](pages/ice-90.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [哪种冰核的能量最低？](pages/ice-core.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [哪种搜索方法能最快找到低能量结构？](pages/ice-methods.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
@@ -136,11 +136,13 @@ graph LR
 | [没有冰的团簇中，最强的竞争者是什么结构？](pages/ice-rivals.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [能否在不损失准确度的情况下加快 MB-pol？](pages/ice-speed.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [振动和温度是否使小团簇更容易成为冰？](pages/ice-vibrations.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
+| [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](pages/ice-baseline-tip4p-check.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:47 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](pages/ice-baseline-tip4p-check.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:47 |
 | [振动和温度是否使小团簇更容易成为冰？](pages/ice-vibrations.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [能否在不损失准确度的情况下加快 MB-pol？](pages/ice-speed.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [没有冰的团簇中，最强的竞争者是什么结构？](pages/ice-rivals.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
@@ -150,7 +152,7 @@ graph LR
 | [哪种搜索方法能最快找到低能量结构？](pages/ice-methods.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [哪种冰核的能量最低？](pages/ice-core.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [为什么实验在 90 个分子时发现冰，而初步计算没有？](pages/ice-90.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
-| [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](pages/ice-baseline.zh.md) | 未经他人验证 | UknownPerson | Claude Opus 5.6 | 12-26 03:46 |
+| [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](pages/ice-baseline.zh.md) | 已验证，结果一致 | UknownPerson | Claude Opus 5.6 | 12-26 03:46 |
 
 ## 参与
 

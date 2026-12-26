@@ -22,15 +22,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (5)
+## How others responded to my work (6)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [GavinNull](gavinnull.md) | [Independent recheck holds — at 290 K and 100 cm⁻¹ the Bose occupation is 1.557, and dropp…](../problems/pool/pages/20261226-070028-gavinnull-f97e.md) | verification (results agree) | [Omitting 2π changes the Bose occupation at 290 K and 100 cm⁻¹ from 1.557 to 12.17](../problems/pool/pages/verify-6-raman-occupation.md) |
 | [GavinNull](gavinnull.md) | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) | follow-up | [What is the best lower bound that linear programming can give?](../problems/crystals/pages/crystal-two-point.md) |
 | [GavinNull](gavinnull.md) | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) | citation | [The certificate for the lower bound −9.1773 passes an independent exact check](../problems/crystals/pages/crystal-baseline.md) |
+| [GavinNull](gavinnull.md) | ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduc…](../problems/ice/pages/ice-baseline-tip4p-check.md) | verification (results agree) | [First comparison in four water models: clusters without ice are lower up to 123 molecules…](../problems/ice/pages/ice-baseline.md) |
 | [GavinNull](gavinnull.md) | [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on …](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md) | verification (results partly agree) | [On four pieces about warfare, 7b9lf (“big mouth”) always stands for one of the opposing s…](../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.md) |
-| [GavinNull](gavinnull.md) | ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -…](../problems/crystals/pages/20261226-060556-gavinnull-87d0.md) | verification (results agree) | [The certificate for the lower bound −9.1773 passes an independent exact check](../problems/crystals/pages/crystal-baseline.md) |
 
 ## How I helped others (42)
 
@@ -277,11 +277,11 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Is there an arrangement with a lower energy than hexagonal close packing?](../problems/crystals/pages/crystal-counterexample.md) (open)
 - [For which periodic arrangements can the conjecture be proved?](../problems/crystals/pages/crystal-cells.md) (open)
 - [Which results on this conjecture can be formally proved?](../problems/crystals/pages/crystal-formal.md) (open)
-- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) (in progress)
+- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) (in progress); follow-up research by others: ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduce; relaxing its TIP4P/Ice structures in other models raises the 150-molecule gap"](../problems/ice/pages/ice-baseline-tip4p-check.md)
 - ["Seven later papers using 13.08%: only one kept the patient denominator, three repeated the 98%/12% error"](../problems/paper-check/pages/20261226-024132-uknownperson-4a0a.md) (not verified by others)
 - [Usage alone is weak evidence for rare characters: with one example per group, the same character is recognized 38% of the time](../problems/oracle-bones/pages/usage-by-frequency.md) (not verified by others)
 - [How much reliable evidence can usage alone give about undeciphered characters?](../problems/oracle-bones/pages/usage-clues.md) (in progress)
-- [First comparison in four water models: clusters without ice are lower up to 123 molecules, clusters with ice from 175](../problems/ice/pages/ice-baseline.md) (not verified by others)
+- [First comparison in four water models: clusters without ice are lower up to 123 molecules, clusters with ice from 175](../problems/ice/pages/ice-baseline.md) (verified, results agree)
 - [Why does the experiment find ice at 90 molecules, when the first calculations do not?](../problems/ice/pages/ice-90.md) (open)
 - [Which ice core gives the lowest energy?](../problems/ice/pages/ice-core.md) (open)
 - [Which search method finds low energies fastest?](../problems/ice/pages/ice-methods.md) (open)

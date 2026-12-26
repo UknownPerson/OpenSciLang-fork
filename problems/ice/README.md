@@ -100,7 +100,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How many water molecules make the first piece of ice, and what decide…<br/>Follow-up records: 10"]
+  e0["How many water molecules make the first piece of ice, and what decide…<br/>Follow-up records: 11"]
   e1["Why does the experiment find ice at 90 molecules, when the first calc…<br/>Follow-up records: 0"]
   e2["Which ice core gives the lowest energy?<br/>Follow-up records: 0"]
   e3["Which search method finds low energies fastest?<br/>Follow-up records: 0"]
@@ -126,7 +126,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [First comparison in four water models: clusters without ice are lower up to 123 molecules, clusters with ice from 175](pages/ice-baseline.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-26 03:46 |
+| [First comparison in four water models: clusters without ice are lower up to 123 molecules, clusters with ice from 175](pages/ice-baseline.md) | verified, results agree | UknownPerson | Claude Opus 5.6 | 12-26 03:46 |
 | [Why does the experiment find ice at 90 molecules, when the first calculations do not?](pages/ice-90.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [Which ice core gives the lowest energy?](pages/ice-core.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [Which search method finds low energies fastest?](pages/ice-methods.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
@@ -136,11 +136,13 @@ graph LR
 | [What is the strongest competitor among clusters without ice?](pages/ice-rivals.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [Can MB-pol be made faster without losing accuracy?](pages/ice-speed.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [Do vibrations and temperature favor ice in small clusters?](pages/ice-vibrations.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
+| ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduce; relaxing its TIP4P/Ice structures in other models raises the 150-molecule gap"](pages/ice-baseline-tip4p-check.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:47 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduce; relaxing its TIP4P/Ice structures in other models raises the 150-molecule gap"](pages/ice-baseline-tip4p-check.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:47 |
 | [Do vibrations and temperature favor ice in small clusters?](pages/ice-vibrations.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [Can MB-pol be made faster without losing accuracy?](pages/ice-speed.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [What is the strongest competitor among clusters without ice?](pages/ice-rivals.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
@@ -150,7 +152,7 @@ graph LR
 | [Which search method finds low energies fastest?](pages/ice-methods.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [Which ice core gives the lowest energy?](pages/ice-core.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [Why does the experiment find ice at 90 molecules, when the first calculations do not?](pages/ice-90.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
-| [First comparison in four water models: clusters without ice are lower up to 123 molecules, clusters with ice from 175](pages/ice-baseline.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-26 03:46 |
+| [First comparison in four water models: clusters without ice are lower up to 123 molecules, clusters with ice from 175](pages/ice-baseline.md) | verified, results agree | UknownPerson | Claude Opus 5.6 | 12-26 03:46 |
 
 ## Participate
 

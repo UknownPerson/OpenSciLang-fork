@@ -83,6 +83,7 @@ Papers keep their own licenses. Link to them and quote only what is needed.
 ## Reusable methods
 
 - Cubic shell mass test · [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](pages/lj-three-harmonic.md)
+- 十方向有序修正的能量下界取整检验 · [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](pages/lj-weighted-centres.md)
 
 ## Progress
 
@@ -90,15 +91,16 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 9"]
+  e0["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 10"]
   e1["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 0"]
   e2["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 0"]
   e3["Which results on this conjecture can be formally proved?<br/>Follow-up records: 0"]
   e4["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 1"]
-  e5["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 2"]
+  e5["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 3"]
   e6["What is the best lower bound that linear programming can give?<br/>Follow-up records: 5"]
   e7["The two-point LP method is limited to between −9.1443 and −8.8475 an…<br/>Follow-up records: 2"]
-  e8["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 17"]
+  e8["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 18"]
+  e9["A lower bound of −9.115582910 per atom from common-neighbor geometry …<br/>Follow-up records: 1"]
   e8 --> e0
   e8 --> e1
   e8 --> e2
@@ -107,8 +109,15 @@ graph LR
   e0 --> e5
   e0 --> e6
   e6 --> e7
+  e5 --> e9
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+## Verification needed most
+
+The following results are cited by other records but have not been verified by others.
+
+- [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and L(80,2) is pinned within 1e-18](pages/20261226-100203-gavinnull-5509.md) (citing records: 1)
 
 ## Follow-up research
 
@@ -126,6 +135,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](pages/lj-weighted-centres.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:27 |
 | [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](pages/lj-three-harmonic.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:06 |
 | ["Independent recheck: the two-point upper limit −8.878496 and the lower bound −9.144303 both hold (proved)"](pages/20261226-100502-gavinnull-4590.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:05 |
 | [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and L(80,2) is pinned within 1e-18](pages/20261226-100203-gavinnull-5509.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:02 |

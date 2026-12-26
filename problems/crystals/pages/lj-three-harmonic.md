@@ -341,6 +341,10 @@ The shortest finite spatial row of lj-fixed-80 has ordered shell mass above 3311
 
 Results cited directly or indirectly that have not been verified by others: 1.
 
+## Cited by
+
+- [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](lj-weighted-centres.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

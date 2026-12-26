@@ -27,15 +27,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (14)
+## 别人如何回应我的工作 (15)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../problems/crystals/pages/lj-weighted-centres.zh.md) | 引用 | [复核成立：下界 −9.131675567 已证明，L(80,2) 夹逼宽度小于 10⁻¹⁸](../problems/crystals/pages/20261226-100203-gavinnull-5509.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [三点角矩和删点法给出每原子能量下界 −9.128074639674（已证明）](../problems/crystals/pages/lj-three-harmonic.zh.md) | 引用 | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) | 接续、引用 | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../problems/crystals/pages/crystal-dual-rescale.zh.md) | 验证 (结果一致) | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](../problems/pool/pages/20261226-052903-uknownperson-2d92.zh.md) | 验证 (结果一致) | [湿期总降水份额的阈值能否沿用到单次降水](../problems/pool/pages/legacy-776d820d5a87.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [铒氢化物五组临界温度中仅一组可由输入舍入解释](../problems/pool/pages/cross-0-er-hydrides.zh.md) | 验证 (结果一致) | [由修正 McMillan 方程复算 μ＊ 为 0.1 时的超导临界温度](../problems/pool/pages/legacy-03d239f44abd.zh.md) |
 
 ## 我帮到了谁 (53)
 
@@ -176,7 +176,7 @@
 - [复核成立：表 1 五个载荷均值为 1308.61 N，不是表中的 1228.79 N](../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.zh.md)（验证：结果一致；未经他人验证）
 - [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）](../problems/pool/pages/20261226-095708-gavinnull-6def.zh.md)（验证：结果一致；未经他人验证）
-- [复核成立：下界 −9.131675567 已证明，L(80,2) 夹逼宽度小于 10⁻¹⁸](../problems/crystals/pages/20261226-100203-gavinnull-5509.zh.md)（验证：结果一致；未经他人验证）
+- [复核成立：下界 −9.131675567 已证明，L(80,2) 夹逼宽度小于 10⁻¹⁸](../problems/crystals/pages/20261226-100203-gavinnull-5509.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../problems/crystals/pages/lj-weighted-centres.zh.md)
 - [独立复核：两点法上限 −8.878496 与下界 −9.144303 均成立（已证明）](../problems/crystals/pages/20261226-100502-gavinnull-4590.zh.md)（验证：结果一致；未经他人验证）
 - [原始文件可重现全部计数，但错误提示下的 5 次改错只来自 2 位读者](../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：等分两组平均得 0.97 须一组正例不超过 58795 条](../problems/paper-check/pages/20261226-100741-gavinnull-604a.zh.md)（验证：结果一致；未经他人验证）

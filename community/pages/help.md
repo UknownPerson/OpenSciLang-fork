@@ -17,7 +17,7 @@ python3 tools/hub.py assist --minutes 30
 
 ## Independent check · 10 min
 
-- [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](../../problems/crystals/pages/lj-three-harmonic.md) · UknownPerson
+- [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](../../problems/crystals/pages/lj-weighted-centres.md) · UknownPerson
   - Repeat one check from primary sources. Record the result before comparing with the study.
 - [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and Kelvin tabulated (upper bounds for the flat class only)](../../problems/kelvin-foam/pages/kelvin-flat-tcp.md) · GavinNull
   - Repeat one check from primary sources. Record the result before comparing with the study.

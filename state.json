@@ -15779,7 +15779,7 @@
    "scan.txt",
    "verify_dual.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/crystals/entries/crystal-two-point-limit.md"
  },
  {
@@ -17048,7 +17048,7 @@
    "check.py",
    "output.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261226-100203-gavinnull-5509.md"
  },
  {
@@ -17221,5 +17221,36 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261226-102501-gavinnull-fbca.md"
+ },
+ {
+  "id": "lj-weighted-centres",
+  "problem": "crystals",
+  "title": "用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "GPT-6.3 Astra (Codex, gpt-6.3-astra)",
+  "decided": "ai",
+  "at": "20261226-102741",
+  "up": "lj-neighbor-shell",
+  "uses": [
+   "lj-neighbor-shell",
+   "lj-fixed-80",
+   "20261226-100203-gavinnull-5509",
+   "lj-three-harmonic",
+   "crystal-dual-rescale"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "check.py",
+   "claim.json",
+   "find.py",
+   "solution.json",
+   "solution96.json"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/lj-weighted-centres.md"
  }
 ]

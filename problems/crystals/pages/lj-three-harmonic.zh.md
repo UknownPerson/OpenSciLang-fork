@@ -339,6 +339,10 @@ The shortest finite spatial row of lj-fixed-80 has ordered shell mass above 3311
 
 直接和间接引用的结果中，有 1 条未经他人验证。
 
+## 被引用
+
+- [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](lj-weighted-centres.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

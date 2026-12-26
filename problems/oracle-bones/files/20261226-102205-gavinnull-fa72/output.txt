@@ -1,0 +1,8 @@
+1-20 {'main': 1036, 'ties_at_max': 0, 'no_idf_raw_tf': 944, 'only_pm1': 1018, 'random_guess': 232, 'neg_swap_given': 229, 'dup_q': 184, 'dup_q_right': 175, 'nodup_right': 861, 'dedup_pool': 249, 'dedup_main': 1002, 'shared_pool': 243, 'paired_orig': 1024, 'paired_dedup': 1018, 'only_orig_right': 108, 'only_dedup_right': 102}
+21-40 {'main': 1034, 'ties_at_max': 0, 'no_idf_raw_tf': 931, 'only_pm1': 1002, 'random_guess': 218, 'neg_swap_given': 239, 'dup_q': 192, 'dup_q_right': 187, 'nodup_right': 847, 'dedup_pool': 249, 'dedup_main': 1028, 'shared_pool': 243, 'paired_orig': 1023, 'paired_dedup': 998, 'only_orig_right': 124, 'only_dedup_right': 99}
+字数 252 题数 2400 正确率 0.8625
+按字重抽样 95% 区间 0.841437 0.881469
+最差 8 个字 [('兔', 7, 0.14), ('眔', 7, 0.14), ('廿', 5, 0.2), ('左', 9, 0.22), ('求', 5, 0.4), ('亦', 9, 0.44), ('先', 9, 0.44), ('同', 9, 0.44)]
+全对的字数 113
+配对差值 0.01292 按题标准误 0.00867 按试卷标准误 0.00791
+按字分组 243 组，重抽标准误 0.00715 95% 区间 -0.00166 0.02647

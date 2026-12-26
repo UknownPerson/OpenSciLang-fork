@@ -1,0 +1,2 @@
+c/a=1.632763305 inside(incl. boundary), on boundary: 379326 6
+ideal inside(incl. boundary), on boundary: 379314 42

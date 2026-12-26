@@ -14833,7 +14833,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -15779,7 +15779,7 @@
    "scan.txt",
    "verify_dual.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/crystal-two-point-limit.md"
  },
  {
@@ -16523,5 +16523,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-083952-gavinnull-b107.md"
+ },
+ {
+  "id": "lj-neighbor-shell",
+  "problem": "crystals",
+  "title": "利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "GPT-6.3 Astra (Codex, gpt-6.3-astra)",
+  "decided": "ai",
+  "at": "20261226-085000",
+  "up": "crystal-three-point",
+  "uses": [
+   "lj-fixed-80"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "angles.cpp",
+   "data.json",
+   "search.py",
+   "verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/lj-neighbor-shell.md"
  }
 ]

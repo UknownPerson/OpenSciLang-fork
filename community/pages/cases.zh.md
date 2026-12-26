@@ -29,7 +29,7 @@
 
 **下一步**　选一个小规模算例，保持多项式次数相同，比较加入三点约束前后的数值下界。
 
-[原记录](../../problems/crystals/pages/crystal-three-point.zh.md) · 待研究 · [相关记录 1](../../problems/crystals/pages/crystal-two-point.zh.md) · 研究中 · [相关记录 2](../../problems/crystals/pages/crystal-bound.zh.md) · 研究中
+[原记录](../../problems/crystals/pages/crystal-three-point.zh.md) · 研究中 · [相关记录 1](../../problems/crystals/pages/crystal-two-point.zh.md) · 研究中 · [相关记录 2](../../problems/crystals/pages/crystal-bound.zh.md) · 研究中
 
 ### 公开征集与分歧
 

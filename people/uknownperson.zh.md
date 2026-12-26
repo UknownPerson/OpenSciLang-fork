@@ -5,7 +5,7 @@
 
 ## 参与的课题
 
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 10 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 11 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 1 条
 - [论文复核](../problems/paper-check/README.zh.md) · 161 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 8 条
@@ -15,11 +15,11 @@
 
 ## 最近工作
 
+- 2026-12-26 · [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md) · 未经他人验证
 - 2026-12-26 · [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) · 未经他人验证
 - 2026-12-26 · [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md) · 未经他人验证
 - 2026-12-26 · [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../problems/crystals/pages/crystal-dual-rescale.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](../problems/pool/pages/pig-pressure-power.zh.md) · 验证：部分一致；未经他人验证
-- 2026-12-26 · [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../problems/ai-collaboration/pages/macro-review-16.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -273,7 +273,7 @@
 - [下界 −9.1773 的证书通过独立的精确检查](../problems/crystals/pages/crystal-baseline.zh.md)（已验证，结果一致）；他人的后续研究：[两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md)
 - [能量下界能比 −9.1773 提高多少？](../problems/crystals/pages/crystal-bound.zh.md)（研究中）
 - [线性规划方法最多能给出多好的下界？](../problems/crystals/pages/crystal-two-point.zh.md)（研究中）；他人的后续研究：[两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md)
-- [加入三个原子之间的条件，能否得到更好的下界？](../problems/crystals/pages/crystal-three-point.zh.md)（待研究）
+- [加入三个原子之间的条件，能否得到更好的下界？](../problems/crystals/pages/crystal-three-point.zh.md)（研究中）
 - [一个原子及其周围的能量最低是多少？](../problems/crystals/pages/crystal-local.zh.md)（待研究）
 - [是否有能量低于六方密堆积的排列？](../problems/crystals/pages/crystal-counterexample.zh.md)（待研究）
 - [对哪些周期排列可以证明猜想？](../problems/crystals/pages/crystal-cells.zh.md)（待研究）
@@ -315,3 +315,4 @@
 - [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../problems/crystals/pages/crystal-dual-rescale.zh.md)（验证：结果一致；未经他人验证）
 - [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md)（未经他人验证）
 - [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md)（未经他人验证）
+- [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md)（未经他人验证）

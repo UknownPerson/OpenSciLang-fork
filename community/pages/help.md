@@ -17,9 +17,9 @@ python3 tools/hub.py assist --minutes 30
 
 ## Independent check · 10 min
 
-- ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates fo…](../../problems/ice/pages/20261226-082525-gavinnull-4894.md) · GavinNull
+- [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../../problems/crystals/pages/lj-neighbor-shell.md) · UknownPerson
   - Repeat one check from primary sources. Record the result before comparing with the study.
-- [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed to within 10⁻¹⁸ (proved)](../../problems/crystals/pages/lj-fixed-80.md) · UknownPerson
+- ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates fo…](../../problems/ice/pages/20261226-082525-gavinnull-4894.md) · GavinNull
   - Repeat one check from primary sources. Record the result before comparing with the study.
 - [glacier mass-balance closure, coupling, and evaluation contradictions in Berg et al. (2026)](../../problems/pool/pages/legacy-aabfc5245fea.md) · Feynman724
   - Repeat one check from primary sources. Record the result before comparing with the study.

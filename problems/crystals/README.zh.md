@@ -86,15 +86,15 @@
 
 ```mermaid
 graph LR
-  e0["能量下界能比 −9.1773 提高多少？<br/>后续记录：5"]
+  e0["能量下界能比 −9.1773 提高多少？<br/>后续记录：6"]
   e1["对哪些周期排列可以证明猜想？<br/>后续记录：0"]
   e2["是否有能量低于六方密堆积的排列？<br/>后续记录：0"]
   e3["关于这个猜想，哪些结果可以形式化证明？<br/>后续记录：0"]
   e4["一个原子及其周围的能量最低是多少？<br/>后续记录：0"]
-  e5["加入三个原子之间的条件，能否得到更好的下界？<br/>后续记录：0"]
+  e5["加入三个原子之间的条件，能否得到更好的下界？<br/>后续记录：1"]
   e6["线性规划方法最多能给出多好的下界？<br/>后续记录：3"]
   e7["两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HC…<br/>后续记录：1"]
-  e8["原子为什么会排成晶体？<br/>后续记录：12"]
+  e8["原子为什么会排成晶体？<br/>后续记录：13"]
   e8 --> e0
   e8 --> e1
   e8 --> e2
@@ -122,6 +122,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](pages/lj-neighbor-shell.zh.md) | 未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 08:50 |
 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](pages/lj-fixed-80.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-26 07:59 |
 | [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](pages/crystal-dual-rescale.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-26 07:37 |
 | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](pages/crystal-two-point-limit.zh.md) | 已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 06:59 |
@@ -130,7 +131,7 @@ graph LR
 | [对哪些周期排列可以证明猜想？](pages/crystal-cells.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-25 16:35 |
 | [是否有能量低于六方密堆积的排列？](pages/crystal-counterexample.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-25 16:34 |
 | [一个原子及其周围的能量最低是多少？](pages/crystal-local.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-25 16:33 |
-| [加入三个原子之间的条件，能否得到更好的下界？](pages/crystal-three-point.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-25 16:32 |
+| [加入三个原子之间的条件，能否得到更好的下界？](pages/crystal-three-point.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-25 16:32 |
 | [线性规划方法最多能给出多好的下界？](pages/crystal-two-point.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-25 16:31 |
 | [能量下界能比 −9.1773 提高多少？](pages/crystal-bound.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-25 16:30 |
 | [下界 −9.1773 的证书通过独立的精确检查](pages/crystal-baseline.zh.md) | 已验证，结果一致 | UknownPerson | Claude Opus 5.6 | 12-25 16:29 |

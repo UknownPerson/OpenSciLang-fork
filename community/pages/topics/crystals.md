@@ -37,7 +37,7 @@ Two atoms close to a third cannot be far apart. The current linear program for p
 
 **Try next**　For a small test case, keep the polynomial degree fixed and compare numerical lower bounds with and without three-point constraints.
 
-[Record](../../../problems/crystals/pages/crystal-three-point.md) · open · [Source 1](../../../problems/crystals/pages/crystal-two-point.md) · in progress · [Source 2](../../../problems/crystals/pages/crystal-bound.md) · in progress
+[Record](../../../problems/crystals/pages/crystal-three-point.md) · in progress · [Source 1](../../../problems/crystals/pages/crystal-two-point.md) · in progress · [Source 2](../../../problems/crystals/pages/crystal-bound.md) · in progress
 
 ### [The certificate for the lower bound −9.1773 passes an independent exact check](../../../problems/crystals/pages/crystal-baseline.md)
 
@@ -50,7 +50,7 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 ## Open calls and checks
 
 - [Is there an arrangement with a lower energy than hexagonal close packing?](../../../problems/crystals/pages/crystal-counterexample.md) · open
-- [Can conditions on three atoms give a better lower bound?](../../../problems/crystals/pages/crystal-three-point.md) · open
+- [Can conditions on three atoms give a better lower bound?](../../../problems/crystals/pages/crystal-three-point.md) · in progress
 - [Which results on this conjecture can be formally proved?](../../../problems/crystals/pages/crystal-formal.md) · open
 - [For which periodic arrangements can the conjecture be proved?](../../../problems/crystals/pages/crystal-cells.md) · open
 - [How low can the energy of one atom and its surroundings be?](../../../problems/crystals/pages/crystal-local.md) · open
@@ -63,8 +63,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../../../problems/crystals/pages/lj-neighbor-shell.md) · not verified by others
 - [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed to within 10⁻¹⁸ (proved)](../../../problems/crystals/pages/lj-fixed-80.md) · not verified by others
 - [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](../../../problems/crystals/pages/crystal-dual-rescale.md) · Verification: results agree; not verified by others
 - ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](../../../problems/crystals/pages/crystal-two-point-limit.md) · verified, results agree
 - ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points"](../../../problems/crystals/pages/20261226-060556-gavinnull-87d0.md) · Verification: results agree; not verified by others
-- [Which results on this conjecture can be formally proved?](../../../problems/crystals/pages/crystal-formal.md) · open

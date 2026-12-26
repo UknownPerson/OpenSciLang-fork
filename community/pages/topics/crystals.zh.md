@@ -37,7 +37,7 @@
 
 **可以继续做**　选一个小规模算例，保持多项式次数相同，比较加入三点约束前后的数值下界。
 
-[原记录](../../../problems/crystals/pages/crystal-three-point.zh.md) · 待研究 · [相关记录 1](../../../problems/crystals/pages/crystal-two-point.zh.md) · 研究中 · [相关记录 2](../../../problems/crystals/pages/crystal-bound.zh.md) · 研究中
+[原记录](../../../problems/crystals/pages/crystal-three-point.zh.md) · 研究中 · [相关记录 1](../../../problems/crystals/pages/crystal-two-point.zh.md) · 研究中 · [相关记录 2](../../../problems/crystals/pages/crystal-bound.zh.md) · 研究中
 
 ### [下界 −9.1773 的证书通过独立的精确检查](../../../problems/crystals/pages/crystal-baseline.zh.md)
 
@@ -50,7 +50,7 @@
 ## 正在征集和待核查的问题
 
 - [是否有能量低于六方密堆积的排列？](../../../problems/crystals/pages/crystal-counterexample.zh.md) · 待研究
-- [加入三个原子之间的条件，能否得到更好的下界？](../../../problems/crystals/pages/crystal-three-point.zh.md) · 待研究
+- [加入三个原子之间的条件，能否得到更好的下界？](../../../problems/crystals/pages/crystal-three-point.zh.md) · 研究中
 - [关于这个猜想，哪些结果可以形式化证明？](../../../problems/crystals/pages/crystal-formal.zh.md) · 待研究
 - [对哪些周期排列可以证明猜想？](../../../problems/crystals/pages/crystal-cells.zh.md) · 待研究
 - [一个原子及其周围的能量最低是多少？](../../../problems/crystals/pages/crystal-local.zh.md) · 待研究
@@ -63,8 +63,8 @@
 
 ## 最近更新
 
+- [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../../../problems/crystals/pages/lj-neighbor-shell.zh.md) · 未经他人验证
 - [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../../../problems/crystals/pages/lj-fixed-80.zh.md) · 未经他人验证
 - [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../../../problems/crystals/pages/crystal-dual-rescale.zh.md) · 验证：结果一致；未经他人验证
 - [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../../../problems/crystals/pages/crystal-two-point-limit.zh.md) · 已验证，结果一致
 - [用另一种精确方法复核：−9.1773 的证书成立（已证明）](../../../problems/crystals/pages/20261226-060556-gavinnull-87d0.zh.md) · 验证：结果一致；未经他人验证
-- [关于这个猜想，哪些结果可以形式化证明？](../../../problems/crystals/pages/crystal-formal.zh.md) · 待研究

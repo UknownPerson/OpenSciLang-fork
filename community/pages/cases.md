@@ -29,7 +29,7 @@ Two atoms close to a third cannot be far apart. The current linear program for p
 
 **Next step**　For a small test case, keep the polynomial degree fixed and compare numerical lower bounds with and without three-point constraints.
 
-[Record](../../problems/crystals/pages/crystal-three-point.md) · open · [Source 1](../../problems/crystals/pages/crystal-two-point.md) · in progress · [Source 2](../../problems/crystals/pages/crystal-bound.md) · in progress
+[Record](../../problems/crystals/pages/crystal-three-point.md) · in progress · [Source 1](../../problems/crystals/pages/crystal-two-point.md) · in progress · [Source 2](../../problems/crystals/pages/crystal-bound.md) · in progress
 
 ### Open calls and disagreements
 

@@ -1,0 +1,481 @@
+===== warmup.txt =====
+faces 14 face sizes [4, 4, 4, 4, 4, 4, 6, 6, 6, 6, 6, 6, 6, 6] edges 36 edge lengths {sqrt(2)}
+area per cell A = 12 + 24*sqrt(3)  volume V = 32
+period cell volume det = 32
+S = A / V^(2/3) = 3*2**(2/3)*(1 + 2*sqrt(3))/4 = 5.31473969997195748521421682011
+one-sided (wrong) value = 2.657369850
+===== exact_wp.txt =====
+V_A(w) - V = w**3/16 + 15*w**2/16 + 75*w/16 - 3/16
+exact w* = -5 + 4*2**(1/3)  ~ 0.03968419957949265906884242911291340228101
+F = 84.7512066762192717158568557486
+S = 5.29695041726370448224105348429
+sign change of V_A-V on [wl,wu]: -1.0 1.0
+S interval = [5.29695041726370448224105348429027754696196312, 5.29695041726370448224105348429027758841108779]
+closed forms of film areas (w* = 4*2^(1/3) - 5):
+  area^2 = 5*2**(1/3)/2  area ~ 1.7747683298777851788
+  area^2 = -8*2**(2/3) + 2*2**(1/3) + 16  area ~ 2.4125989480318005252
+  area^2 = -4*2**(2/3) + 4*2**(1/3)/3 + 6  area ~ 1.1533822112900676780
+distinct film areas: ['1.15338221129', '1.77476832988', '2.41259894803']
+===== exact_c15.txt =====
+V_A(w) - V = -7*w**3/360 + 13*w**2/120 + 593*w/120 + 1093/360
+exact w* = 13/7 + (-1/2 - sqrt(3)*I/2)*(109920/343 + 480*sqrt(6071)*I/49)**(1/3) + 4320/(49*(-1/2 - sqrt(3)*I/2)*(109920/343 + 480*sqrt(6071)*I/49)**(1/3))  ~ -0.6238783260887211779837226872759223605776 - 0.e-46*I
+F = 491.786693803961832706550738884
+S = 5.32790388632188070000982979102
+sign change of V_A-V on [wl,wu]: -1.0 1.0
+S interval = [5.32790388632188070000982979102248303304821349, 5.32790388632188070000982979102248304931145334]
+distinct film areas: ['2.07309603966', '2.64433847038', '4.26584716693']
+===== kelvin_out.txt =====
+kelvin cells 2 vertices 12 films 14
+cell types (face size, count): {'((4, 6), (6, 8))': 2}
+start: {'S': 5.314739699971958, 'vol_rel_spread': 2.220446049250313e-16, 'vol_sum_minus_det': 0.0, 'planarity_max': 4.440892098500626e-16, 'all_cells_convex': True, 'mc_points': 20000, 'mc_count_hist': {1: 20000}}
+it 0  F=53.569219381653056  |gr|=1.54e-15  min eig=4.818e-02  null dim=13
+random feasible moves (eps=1e-2): dF min 1.683e-05 max 4.683e-05
+{
+ "name": "kelvin",
+ "cells": 2,
+ "vertices": 12,
+ "films": 14,
+ "cell_types": {
+  "((4, 6), (6, 8))": 2
+ },
+ "voronoi_S": 5.314739699971958,
+ "voronoi_vol_rel_spread": 2.220446049250313e-16,
+ "flat_equal_volume": {
+  "S": 5.314739699971958,
+  "vol_rel_spread": 2.220446049250313e-16,
+  "vol_sum_minus_det": 0.0,
+  "planarity_max": 4.440892098500626e-16,
+  "all_cells_convex": true,
+  "mc_points": 20000,
+  "mc_count_hist": {
+   "1": 20000
+  }
+ },
+ "constraint_max": 7.105427357601002e-15,
+ "reduced_grad_final": 1.5436816770922453e-15,
+ "reduced_hessian_min_eig": 0.04817993996252943,
+ "null_dim": 13,
+ "random_move_dF_min": 1.682813120140736e-05,
+ "random_move_dF_max": 4.683493153834206e-05,
+ "lattice": [
+  [
+   4.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   4.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   4.0
+  ]
+ ],
+ "seconds": 5.0
+}
+===== a15_out.txt =====
+a15 cells 8 vertices 46 films 54
+cell types (face size, count): {'((5, 12),)': 2, '((5, 12), (6, 2))': 6}
+start: {'S': 5.295025413757976, 'vol_rel_spread': 0.03125000000000089, 'vol_sum_minus_det': 0.0, 'planarity_max': 6.661338147750939e-16, 'all_cells_convex': True, 'mc_points': 20000, 'mc_count_hist': {1: 20000}}
+it 0  F=84.751444505139972  |gr|=7.74e-03  min eig=1.642e-02  null dim=31
+it 1  F=84.751206691394813  |gr|=8.38e-05  min eig=1.644e-02  null dim=31
+it 2  F=84.751206676251030  |gr|=5.48e-06  min eig=1.644e-02  null dim=31
+it 3  F=84.751206676219269  |gr|=4.11e-12  min eig=1.644e-02  null dim=31
+it 4  F=84.751206676219269  |gr|=3.98e-15  min eig=1.644e-02  null dim=31
+random feasible moves (eps=1e-2): dF min 1.012e-05 max 1.899e-05
+{
+ "name": "a15",
+ "cells": 8,
+ "vertices": 46,
+ "films": 54,
+ "cell_types": {
+  "((5, 12),)": 2,
+  "((5, 12), (6, 2))": 6
+ },
+ "voronoi_S": 5.295025413757976,
+ "voronoi_vol_rel_spread": 0.03125000000000089,
+ "flat_equal_volume": {
+  "S": 5.296950417263705,
+  "vol_rel_spread": 6.661338147750939e-16,
+  "vol_sum_minus_det": 0.0,
+  "planarity_max": 8.881784197001252e-16,
+  "all_cells_convex": true,
+  "mc_points": 20000,
+  "mc_count_hist": {
+   "1": 20000
+  }
+ },
+ "constraint_max": 3.552713678800501e-15,
+ "reduced_grad_final": 3.9761303032440226e-15,
+ "reduced_hessian_min_eig": 0.016436870696018985,
+ "null_dim": 31,
+ "random_move_dF_min": 1.0115261801502129e-05,
+ "random_move_dF_max": 1.899345892297788e-05,
+ "lattice": [
+  [
+   3.999999999999999,
+   0.0,
+   0.0
+  ],
+  [
+   2.980861342973188e-15,
+   4.0,
+   0.0
+  ],
+  [
+   -5.495486592058355e-16,
+   -2.1960756788449617e-15,
+   4.000000000000001
+  ]
+ ],
+ "seconds": 8.6
+}
+===== c15_out.txt =====
+c15 cells 24 vertices 136 films 160
+cell types (face size, count): {'((5, 12), (6, 4))': 8, '((5, 12),)': 16}
+start: {'S': 5.287568391475958, 'vol_rel_spread': 0.21347656250000085, 'vol_sum_minus_det': 0.0, 'planarity_max': 1.7763568394002505e-15, 'all_cells_convex': True, 'mc_points': 20000, 'mc_count_hist': {1: 20000}}
+it 0  F=491.841553449035302  |gr|=9.59e-02  min eig=1.095e-02  null dim=79
+it 1  F=491.786786131368956  |gr|=7.58e-03  min eig=1.045e-02  null dim=79
+it 2  F=491.786693804345759  |gr|=1.57e-05  min eig=1.045e-02  null dim=79
+it 3  F=491.786693803961839  |gr|=4.28e-11  min eig=1.045e-02  null dim=79
+it 4  F=491.786693803961839  |gr|=1.09e-14  min eig=1.045e-02  null dim=79
+random feasible moves (eps=1e-2): dF min 9.984e-06 max 1.500e-05
+{
+ "name": "c15",
+ "cells": 24,
+ "vertices": 136,
+ "films": 160,
+ "cell_types": {
+  "((5, 12), (6, 4))": 8,
+  "((5, 12),)": 16
+ },
+ "voronoi_S": 5.287568391475958,
+ "voronoi_vol_rel_spread": 0.21347656250000085,
+ "flat_equal_volume": {
+  "S": 5.327903886321882,
+  "vol_rel_spread": 6.661338147750939e-16,
+  "vol_sum_minus_det": 0.0,
+  "planarity_max": 3.552713678800501e-15,
+  "all_cells_convex": true,
+  "mc_points": 20000,
+  "mc_count_hist": {
+   "1": 20000
+  }
+ },
+ "constraint_max": 7.105427357601002e-15,
+ "reduced_grad_final": 1.0902303564035388e-14,
+ "reduced_hessian_min_eig": 0.010452463741385256,
+ "null_dim": 79,
+ "random_move_dF_min": 9.983880090658204e-06,
+ "random_move_dF_max": 1.4995885749158333e-05,
+ "lattice": [
+  [
+   7.999999999999999,
+   0.0,
+   0.0
+  ],
+  [
+   5.0258664974023595e-15,
+   7.999999999999996,
+   0.0
+  ],
+  [
+   4.9125368700874016e-15,
+   -1.4501024591444508e-15,
+   8.000000000000005
+  ]
+ ],
+ "seconds": 606.9
+}
+===== z_out.txt =====
+z cells 7 vertices 40 films 47
+cell types (face size, count): {'((5, 12),)': 3, '((5, 12), (6, 3))': 2, '((5, 12), (6, 2))': 2}
+start: {'S': 5.285382933401907, 'vol_rel_spread': 0.21841845100308765, 'vol_sum_minus_det': 0.0, 'planarity_max': 8.881784197001252e-16, 'all_cells_convex': True, 'mc_points': 20000, 'mc_count_hist': {1: 20000}}
+it 0  F=73.901196326038047  |gr|=1.62e-01  min eig=1.986e-02  null dim=28
+it 1  F=73.862327738399912  |gr|=1.01e-02  min eig=1.943e-02  null dim=28
+it 2  F=73.862044361046017  |gr|=1.08e-04  min eig=1.950e-02  null dim=28
+it 3  F=73.862044340824539  |gr|=2.48e-06  min eig=1.950e-02  null dim=28
+it 4  F=73.862044340816382  |gr|=1.61e-12  min eig=1.950e-02  null dim=28
+it 5  F=73.862044340816368  |gr|=2.70e-15  min eig=1.950e-02  null dim=28
+random feasible moves (eps=1e-2): dF min 1.247e-05 max 2.445e-05
+{
+ "name": "z",
+ "cells": 7,
+ "vertices": 40,
+ "films": 47,
+ "cell_types": {
+  "((5, 12),)": 3,
+  "((5, 12), (6, 3))": 2,
+  "((5, 12), (6, 2))": 2
+ },
+ "voronoi_S": 5.285382933401907,
+ "voronoi_vol_rel_spread": 0.21841845100308765,
+ "flat_equal_volume": {
+  "S": 5.312246703392949,
+  "vol_rel_spread": 6.730369402342476e-16,
+  "vol_sum_minus_det": 0.0,
+  "planarity_max": 8.881784197001252e-16,
+  "all_cells_convex": true,
+  "mc_points": 20000,
+  "mc_count_hist": {
+   "1": 20000
+  }
+ },
+ "constraint_max": 7.105427357601002e-15,
+ "reduced_grad_final": 2.696347389259143e-15,
+ "reduced_hessian_min_eig": 0.019498833578835528,
+ "null_dim": 28,
+ "random_move_dF_min": 1.2470013032839233e-05,
+ "random_move_dF_max": 2.4446283163115368e-05,
+ "lattice": [
+  [
+   3.9819804130498295,
+   0.0,
+   0.0
+  ],
+  [
+   -1.9909902065249137,
+   3.4484961950732043,
+   0.0
+  ],
+  [
+   8.798825079869222e-16,
+   -2.2594003010145804e-15,
+   4.0362841740823105
+  ]
+ ],
+ "seconds": 15.9
+}
+===== sigma_out.txt =====
+sigma cells 30 vertices 172 films 202
+cell types (face size, count): {'((5, 12),)': 10, '((5, 12), (6, 3))': 4, '((5, 12), (6, 2))': 16}
+start: {'S': 5.293042020254284, 'vol_rel_spread': 0.14531064428193843, 'vol_sum_minus_det': 0.0, 'planarity_max': 3.552713678800501e-15, 'all_cells_convex': True, 'mc_points': 20000, 'mc_count_hist': {1: 20000}}
+it 0  F=340.943192272594047  |gr|=1.69e-01  min eig=6.711e-03  null dim=97
+it 1  F=340.861000356687441  |gr|=5.85e-03  min eig=6.838e-03  null dim=97
+it 2  F=340.860888020160758  |gr|=1.19e-05  min eig=6.831e-03  null dim=97
+it 3  F=340.860888019449419  |gr|=1.07e-10  min eig=6.831e-03  null dim=97
+it 4  F=340.860888019449419  |gr|=8.00e-15  min eig=6.831e-03  null dim=97
+random feasible moves (eps=1e-2): dF min 6.922e-06 max 1.128e-05
+{
+ "name": "sigma",
+ "cells": 30,
+ "vertices": 172,
+ "films": 202,
+ "cell_types": {
+  "((5, 12),)": 10,
+  "((5, 12), (6, 3))": 4,
+  "((5, 12), (6, 2))": 16
+ },
+ "voronoi_S": 5.293042020254284,
+ "voronoi_vol_rel_spread": 0.14531064428193843,
+ "flat_equal_volume": {
+  "S": 5.301326413492206,
+  "vol_rel_spread": 1.0008020053712348e-15,
+  "vol_sum_minus_det": 0.0,
+  "planarity_max": 2.6645352591003757e-15,
+  "all_cells_convex": true,
+  "mc_points": 20000,
+  "mc_count_hist": {
+   "1": 20000
+  }
+ },
+ "constraint_max": 5.329070518200751e-15,
+ "reduced_grad_final": 7.999204898915845e-15,
+ "reduced_hessian_min_eig": 0.006830946919136363,
+ "null_dim": 97,
+ "random_move_dF_min": 6.921659178260597e-06,
+ "random_move_dF_max": 1.1281137062724156e-05,
+ "lattice": [
+  [
+   7.983062169123078,
+   0.0,
+   0.0
+  ],
+  [
+   5.369071906575414e-15,
+   7.9830621691230705,
+   0.0
+  ],
+  [
+   -1.9844896872470136e-15,
+   8.153528656482161e-16,
+   4.177671446030544
+  ]
+ ],
+ "seconds": 316.0
+}
+===== kelvin_jit.txt =====
+kelvin cells 2 vertices 12 films 14
+cell types (face size, count): {'((4, 6), (6, 8))': 2}
+start: {'S': 5.335778473064756, 'vol_rel_spread': 0.02633476707700788, 'vol_sum_minus_det': 0.0, 'planarity_max': 0.1448106262226425, 'all_cells_convex': False, 'mc_points': 20000, 'mc_count_hist': {0: 4, 1: 19996}}
+it 0  F=53.657774481377160  |gr|=3.92e-01  min eig=4.686e-02  null dim=13
+it 1  F=53.570107658209665  |gr|=1.64e-02  min eig=4.846e-02  null dim=13
+it 2  F=53.569219876792459  |gr|=6.43e-04  min eig=4.827e-02  null dim=13
+it 3  F=53.569219381653390  |gr|=4.33e-07  min eig=4.825e-02  null dim=13
+it 4  F=53.569219381653056  |gr|=2.75e-13  min eig=4.825e-02  null dim=13
+random feasible moves (eps=1e-2): dF min 1.691e-05 max 5.232e-05
+{
+ "name": "kelvin",
+ "cells": 2,
+ "vertices": 12,
+ "films": 14,
+ "cell_types": {
+  "((4, 6), (6, 8))": 2
+ },
+ "voronoi_S": 5.335778473064756,
+ "voronoi_vol_rel_spread": 0.02633476707700788,
+ "flat_equal_volume": {
+  "S": 5.314739699971958,
+  "vol_rel_spread": 2.220446049250313e-16,
+  "vol_sum_minus_det": 0.0,
+  "planarity_max": 4.440892098500626e-16,
+  "all_cells_convex": true,
+  "mc_points": 20000,
+  "mc_count_hist": {
+   "1": 20000
+  }
+ },
+ "constraint_max": 7.105427357601002e-15,
+ "reduced_grad_final": 2.752825414773451e-13,
+ "reduced_hessian_min_eig": 0.04824560234306012,
+ "null_dim": 13,
+ "random_move_dF_min": 1.6912684245085075e-05,
+ "random_move_dF_max": 5.231601367938765e-05,
+ "lattice": [
+  [
+   3.9999999999995968,
+   0.0,
+   0.0
+  ],
+  [
+   -1.52670933800669e-14,
+   4.000000000000405,
+   0.0
+  ],
+  [
+   -2.117912388500389e-14,
+   5.327361941834395e-15,
+   3.9999999999999982
+  ]
+ ],
+ "seconds": 13.2
+}
+===== a15_jit.txt =====
+a15 cells 8 vertices 46 films 54
+cell types (face size, count): {'((5, 12),)': 2, '((5, 12), (6, 2))': 6}
+start: {'S': 5.322073925370264, 'vol_rel_spread': 0.08474828033004056, 'vol_sum_minus_det': 0.0, 'planarity_max': 0.08698769239965576, 'all_cells_convex': False, 'mc_points': 20000, 'mc_count_hist': {0: 6, 1: 19994}}
+it 0  F=84.862087646850966  |gr|=3.18e-01  min eig=1.706e-02  null dim=31
+it 1  F=84.752143571859733  |gr|=2.75e-02  min eig=1.645e-02  null dim=31
+it 2  F=84.751206713909539  |gr|=1.30e-04  min eig=1.643e-02  null dim=31
+it 3  F=84.751206676227824  |gr|=2.73e-06  min eig=1.643e-02  null dim=31
+it 4  F=84.751206676219255  |gr|=1.05e-12  min eig=1.643e-02  null dim=31
+it 5  F=84.751206676219255  |gr|=5.24e-13  min eig=1.643e-02  null dim=31
+random feasible moves (eps=1e-2): dF min 1.116e-05 max 1.862e-05
+{
+ "name": "a15",
+ "cells": 8,
+ "vertices": 46,
+ "films": 54,
+ "cell_types": {
+  "((5, 12),)": 2,
+  "((5, 12), (6, 2))": 6
+ },
+ "voronoi_S": 5.322073925370264,
+ "voronoi_vol_rel_spread": 0.08474828033004056,
+ "flat_equal_volume": {
+  "S": 5.296950417263704,
+  "vol_rel_spread": 3.3306690738754696e-16,
+  "vol_sum_minus_det": 0.0,
+  "planarity_max": 1.3322676295501878e-15,
+  "all_cells_convex": true,
+  "mc_points": 20000,
+  "mc_count_hist": {
+   "1": 20000
+  }
+ },
+ "constraint_max": 1.7763568394002505e-15,
+ "reduced_grad_final": 5.244208092031438e-13,
+ "reduced_hessian_min_eig": 0.016430993650629687,
+ "null_dim": 31,
+ "random_move_dF_min": 1.1156409058799e-05,
+ "random_move_dF_max": 1.8622547202085116e-05,
+ "lattice": [
+  [
+   3.9999999999998,
+   0.0,
+   0.0
+  ],
+  [
+   9.339556154583615e-13,
+   3.999999999999967,
+   0.0
+  ],
+  [
+   1.5905313029206589e-13,
+   6.135631694598588e-14,
+   4.000000000000233
+  ]
+ ],
+ "seconds": 8.9
+}
+===== z_jit.txt =====
+z cells 7 vertices 40 films 47
+cell types (face size, count): {'((5, 12),)': 3, '((5, 12), (6, 3))': 2, '((5, 12), (6, 2))': 2}
+start: {'S': 5.30472667571091, 'vol_rel_spread': 0.2871957231368703, 'vol_sum_minus_det': 0.0, 'planarity_max': 0.10758382567860902, 'all_cells_convex': False, 'mc_points': 20000, 'mc_count_hist': {0: 7, 1: 19993}}
+it 0  F=74.063716507447225  |gr|=3.85e-01  min eig=1.893e-02  null dim=28
+it 1  F=73.864007106544634  |gr|=3.41e-02  min eig=1.941e-02  null dim=28
+it 2  F=73.862044717908418  |gr|=5.11e-04  min eig=1.951e-02  null dim=28
+it 3  F=73.862044340816411  |gr|=1.49e-07  min eig=1.951e-02  null dim=28
+it 4  F=73.862044340816368  |gr|=6.50e-15  min eig=1.951e-02  null dim=28
+random feasible moves (eps=1e-2): dF min 1.141e-05 max 1.958e-05
+{
+ "name": "z",
+ "cells": 7,
+ "vertices": 40,
+ "films": 47,
+ "cell_types": {
+  "((5, 12),)": 3,
+  "((5, 12), (6, 3))": 2,
+  "((5, 12), (6, 2))": 2
+ },
+ "voronoi_S": 5.30472667571091,
+ "voronoi_vol_rel_spread": 0.2871957231368703,
+ "flat_equal_volume": {
+  "S": 5.312246703392949,
+  "vol_rel_spread": 1.3460738804684953e-15,
+  "vol_sum_minus_det": -7.105427357601002e-15,
+  "planarity_max": 9.325873406851315e-15,
+  "all_cells_convex": true,
+  "mc_points": 20000,
+  "mc_count_hist": {
+   "1": 20000
+  }
+ },
+ "constraint_max": 9.325873406851315e-15,
+ "reduced_grad_final": 6.498448259345646e-15,
+ "reduced_hessian_min_eig": 0.01950892706312521,
+ "null_dim": 28,
+ "random_move_dF_min": 1.1406181315010144e-05,
+ "random_move_dF_max": 1.9578142541831767e-05,
+ "lattice": [
+  [
+   3.98198041304983,
+   0.0,
+   0.0
+  ],
+  [
+   -1.9909902065249185,
+   3.448496195073205,
+   0.0
+  ],
+  [
+   -2.2703779003371252e-15,
+   1.0602113062723522e-14,
+   4.036284174082309
+  ]
+ ],
+ "seconds": 6.6
+}

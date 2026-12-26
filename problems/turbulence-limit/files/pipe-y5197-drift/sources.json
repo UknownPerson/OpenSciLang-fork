@@ -1,0 +1,126 @@
+{
+  "B": {
+    "url": "https://newton.dma.uniroma1.it/pipe/stat_new/Pipe_profiles_Retau500.dat",
+    "sha256": "96381405b310161efc9a10420392368ad0324a6d24d35bfc355427fd4c5b330e"
+  },
+  "C": {
+    "url": "https://newton.dma.uniroma1.it/pipe/stat_new/Pipe_profiles_Retau1140.dat",
+    "sha256": "20025e3b78119a1d95b9644ea4d98d70b86673c589316bcca6eaae83f677d26c"
+  },
+  "D": {
+    "url": "https://newton.dma.uniroma1.it/pipe/stat_new/Pipe_profiles_Retau2000.dat",
+    "sha256": "c001aacb9b92e0b76e6011988e35510d5de9f30b9195b3ff3b8d0c1094ab09c1"
+  },
+  "E": {
+    "url": "https://newton.dma.uniroma1.it/pipe/stat_new/Pipe_profiles_Retau3000.dat",
+    "sha256": "25c9971cdf7bdb00037ec451f62130297412abd88e8c50aab101ce10c6d7d320"
+  },
+  "F": {
+    "url": "https://newton.dma.uniroma1.it/pipe/stat_new/Pipe_profiles_Retau6000.dat",
+    "sha256": "4c5839cb5d8628be0494e1abd20c54b54aa9aeac43616093bc716ca626ee13d2"
+  },
+  "G": {
+    "url": "https://newton.dma.uniroma1.it/pipe/stat_new/Pipe_profiles_Retau12000.dat",
+    "sha256": "959fc0658232b929e3b0a08780cd8736e23d2380fbf38b0aca4f2c6369be44ef"
+  },
+  "Y549": {
+    "url": "https://zenodo.org/records/22769112/files/Retau_550.zip?download=1",
+    "range_inclusive": [
+      11048304,
+      11093534
+    ],
+    "sha256": "c2c27c376979e12a12d87f4b75926fb4f4819c9470ed1469c644f130620b0922",
+    "members": {
+      "PIPE_Re550_MEAN.dat": {
+        "byte_offset_in_range": 49,
+        "deflate_bytes": 12368,
+        "sha256": "f215ee141436191c429289afb9d3aeca4d65a65317f28cfb21ecc070aabdc0c4"
+      },
+      "PIPE_Re550_RMS.dat": {
+        "byte_offset_in_range": 21614,
+        "deflate_bytes": 13448,
+        "sha256": "31861fba9a0f56a6b8934140a40bfc80fc520f512616e6e4f11590b4ca4a3c1e"
+      },
+      "PIPE_Re550_RMS_stdev.dat": {
+        "byte_offset_in_range": 35116,
+        "deflate_bytes": 10115,
+        "sha256": "4132a4feecca0f42bdfcda4e7b2b535d1efc891b4aa62db86ba58a1cb952a4ab"
+      }
+    }
+  },
+  "Y998": {
+    "url": "https://zenodo.org/records/22769112/files/Retau_1K.zip?download=1",
+    "range_inclusive": [
+      25635815,
+      25722466
+    ],
+    "sha256": "47751a5cdf82e9499ba03a2c4c19ca74e80653fc1aa6895ce0f0f80dcd93e451",
+    "members": {
+      "PIPE_Re1K_MEAN.dat": {
+        "byte_offset_in_range": 48,
+        "deflate_bytes": 27924,
+        "sha256": "1ec5db494c609c3fa9b38f631c83b6cf9f68abe7cc68dee1b7d9477b697eac89"
+      },
+      "PIPE_Re1K_RMS.dat": {
+        "byte_offset_in_range": 41515,
+        "deflate_bytes": 30256,
+        "sha256": "789f2bc3ab002c14e39062dca655f2b9c41987d10c3782f725f447ce9fa4a2d0"
+      },
+      "PIPE_Re1K_RMS_stdev.dat": {
+        "byte_offset_in_range": 71824,
+        "deflate_bytes": 14828,
+        "sha256": "83684a37ea16813f0bb3d4caab27326357a05addfca7e199a6131bd51b16f46d"
+      }
+    }
+  },
+  "Y2001": {
+    "url": "https://zenodo.org/records/22769112/files/Retau_2K.zip?download=1",
+    "range_inclusive": [
+      102539317,
+      102705943
+    ],
+    "sha256": "16313177f3ff31334205560f5bdb7033e13a0ca924545770d7d09ae02c0bba55",
+    "members": {
+      "PIPE_Re2K_MEAN.dat": {
+        "byte_offset_in_range": 48,
+        "deflate_bytes": 54199,
+        "sha256": "6fe447970771906b6f6416bde728490ad34f4b3a795969f3d0c66747657411d8"
+      },
+      "PIPE_Re2K_RMS.dat": {
+        "byte_offset_in_range": 80146,
+        "deflate_bytes": 57823,
+        "sha256": "96507aee28acf78aa22a33967e08d7304e6e07a0f30d41d9595eea9683f4f212"
+      },
+      "PIPE_Re2K_RMS_stdev.dat": {
+        "byte_offset_in_range": 138022,
+        "deflate_bytes": 28605,
+        "sha256": "986ac92defe311ef6f1d84f7874f2be21f15c8772b5906e0a84478d775fefa21"
+      }
+    }
+  },
+  "Y5197": {
+    "url": "https://zenodo.org/records/22769112/files/Retau_5K.zip?download=1",
+    "range_inclusive": [
+      273712047,
+      273931239
+    ],
+    "sha256": "66d5b9a4fc26c8a1e66d36f387674fb84cb458d0364d9a7671082fdd132b5db4",
+    "members": {
+      "PIPE_Re5K_MEAN.dat": {
+        "byte_offset_in_range": 48,
+        "deflate_bytes": 71487,
+        "sha256": "0449d83f9d278b3a603322486e079d1f17419d80bde1fc437282badf9989d728"
+      },
+      "PIPE_Re5K_RMS.dat": {
+        "byte_offset_in_range": 105597,
+        "deflate_bytes": 76170,
+        "sha256": "31457019a25e3aed95582749463bfe17c3ec41774f24ad5e5ca16a95c7e44f91"
+      },
+      "PIPE_Re5K_RMS_stdev.dat": {
+        "byte_offset_in_range": 181820,
+        "deflate_bytes": 37373,
+        "sha256": "92d02e037fef9f5c835694bbc59517e85d2c5c12a024022c239d5ec6350855ae"
+      }
+    }
+  }
+}

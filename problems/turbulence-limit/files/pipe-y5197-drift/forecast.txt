@@ -1,0 +1,10 @@
+# Rome B-E only. Equal weights. Variance peaks, 5..40, 3-point quadratic in y+.
+# Absolute forecasts, then contrast Y5197 minus mean of Y549,Y998,Y2001 to remove a constant inter-series offset.
+# Re_tau log inv4
+6006.4 9.17354788 9.00136041
+12054.5 9.66559120 9.29905056
+549 7.48364848 7.47651836
+998 7.90579434 7.94664128
+2001 8.39715717 8.41231864
+5197 9.07130978 8.93272892
+contrast 1.14244312 0.98756949

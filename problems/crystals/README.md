@@ -95,17 +95,17 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 ```mermaid
 graph LR
   e0["Explicit bound on far atoms proved for spacing ＜= 0.97 a spacing-…<br/>Follow-up records: 1"]
-  e1["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 16"]
+  e1["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 17"]
   e2["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 3"]
   e3["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 1"]
   e4["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 1"]
   e5["Which results on this conjecture can be formally proved?<br/>Follow-up records: 0"]
   e6["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 4"]
-  e7["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 8"]
+  e7["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 9"]
   e8["What is the best lower bound that linear programming can give?<br/>Follow-up records: 6"]
   e9["The two-point LP method is limited to between −9.1443 and −8.8475 an…<br/>Follow-up records: 2"]
-  e10["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 31"]
-  e11["A lower bound of −9.115582910 per atom from common-neighbor geometry …<br/>Follow-up records: 3"]
+  e10["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 32"]
+  e11["A lower bound of −9.115582910 per atom from common-neighbor geometry …<br/>Follow-up records: 4"]
   e12["A lower bound of −9.128074639674 per atom from three-point angular mo…<br/>Follow-up records: 1"]
   e13["Common centres and auxiliary neighbours give a lower bound of -9.1094…<br/>Follow-up records: 1"]
   e6 --> e0
@@ -132,7 +132,6 @@ The following results are cited by other records but have not been verified by o
 - [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and L(80,2) is pinned within 1e-18](pages/20261226-100203-gavinnull-5509.md) (citing records: 2)
 - ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d_HCP, numerical comparison for d ＜= 0.98"](pages/20261226-111829-gavinnull-2c6a.md) (citing records: 2)
 - ["Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-direction lemma"](pages/20261226-112017-gavinnull-d223.md) (citing records: 1)
-- [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](pages/lj-weighted-centres.md) (citing records: 1)
 
 ## Follow-up research
 
@@ -150,6 +149,7 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.109469743212 holds (proved, computer-assisted, given the 10-direction lemma)"](pages/20261226-124457-gavinnull-fbb2.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
 | ["The two-point method cannot give a lower bound above −8.941643 (proved)"](pages/20261226-123952-uknownperson-7813.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-26 12:39 |
 | [Independent exact check of lj-three-harmonic holds; the lower bound −9.128074639674 per atom is proved](pages/20261226-121853-gavinnull-395a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:18 |
 | [Independent check holds - a fixed configuration with minimum spacing 0.981 gives centre half-sum below -8.617, and HCP energy is at least -8.616 for all axial ratios (proved)](pages/20261226-120643-gavinnull-052a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 12:06 |
@@ -163,13 +163,12 @@ The following results are cited by other records but have not been verified by o
 | ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d_HCP, numerical comparison for d ＜= 0.98"](pages/20261226-111829-gavinnull-2c6a.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:18 |
 | ["Three atoms per cell: 9R lies below FCC (proved); the lowest search result agrees with 9R (numerical)"](pages/20261226-111737-gavinnull-0022.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:17 |
 | [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](pages/20261226-105642-uknownperson-6cd9.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:56 |
-| [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](pages/lj-weighted-centres.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:27 |
+| [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](pages/lj-weighted-centres.md) | verified, results agree | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:27 |
 | [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](pages/lj-three-harmonic.md) | verified, results agree | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:06 |
 | ["Independent recheck: the two-point upper limit −8.878496 and the lower bound −9.144303 both hold (proved)"](pages/20261226-100502-gavinnull-4590.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:05 |
 | [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and L(80,2) is pinned within 1e-18](pages/20261226-100203-gavinnull-5509.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:02 |
 | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](pages/lj-neighbor-shell.md) | verified, results agree | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 08:50 |
 | ["Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local bound is at most -8.654 (proved)"](pages/20261226-083713-gavinnull-9aae.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 08:37 |
-| [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed to within 10⁻¹⁸ (proved)](pages/lj-fixed-80.md) | verified, results agree | UknownPerson | GPT-6 (Codex) | 12-26 07:59 |
 
 ## Participate
 

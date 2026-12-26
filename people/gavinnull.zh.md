@@ -5,8 +5,8 @@
 
 ## 参与的课题
 
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 14 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 2 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 13 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 3 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 3 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 8 条
@@ -19,11 +19,11 @@
 
 ## 最近工作
 
+- 2026-12-26 · [独立复核：共同中心法的每原子能量下界 −9.109469743212 成立（已证明）](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [独立重读星表后计数全部复现：五参数筛选后对照比 2.287%，固定权重 1.724%](../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [复核成立：三点角矩加删点法给出的每原子能量下界 −9.128074639674 已证明](../problems/crystals/pages/20261226-121853-gavinnull-395a.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [独立复核成立：间距 0.981 时中心份额低于 −8.617，HCP 不低于 −8.616（已证明）](../problems/crystals/pages/20261226-120643-gavinnull-052a.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [七种其他邻接的曲面泡沫都不如韦尔–费伦，次优 N56 为 5.294001](../problems/kelvin-foam/pages/kelvin-curved-tcp.zh.md) · 未经他人验证
-- 2026-12-26 · [独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述 10⁻⁴⁰ 区间内（已证明）](../problems/crystals/pages/20261226-115921-gavinnull-7203.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -37,15 +37,15 @@
 | [dainuofei](dainuofei.zh.md) | [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md) | 引用 | [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变](../problems/ice/pages/ice-charge-window.zh.md) | 引用 | [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](../problems/ice/pages/ice-baseline-tip4p-check.zh.md) |
 
-## 我帮到了谁 (78)
+## 我帮到了谁 (80)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核：共同中心法的每原子能量下界 −9.109469743212 成立（已证明）](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.zh.md) | 验证 (结果一致) | [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../problems/crystals/pages/lj-weighted-centres.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核：共同中心法的每原子能量下界 −9.109469743212 成立（已证明）](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.zh.md) | 引用 | [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [独立重读星表后计数全部复现：五参数筛选后对照比 2.287%，固定权重 1.724%](../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.zh.md) | 验证 (结果一致) | [宽双星限用五参数解后，移位对照比合计为 2.29%，固定间距权重为 1.72%](../problems/wide-binaries/pages/wide-shift-audit.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核成立：三点角矩加删点法给出的每原子能量下界 −9.128074639674 已证明](../problems/crystals/pages/20261226-121853-gavinnull-395a.zh.md) | 验证 (结果一致) | [三点角矩和删点法给出每原子能量下界 −9.128074639674（已证明）](../problems/crystals/pages/lj-three-harmonic.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核成立：三点角矩加删点法给出的每原子能量下界 −9.128074639674 已证明](../problems/crystals/pages/20261226-121853-gavinnull-395a.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核成立：间距 0.981 时中心份额低于 −8.617，HCP 不低于 −8.616（已证明）](../problems/crystals/pages/20261226-120643-gavinnull-052a.zh.md) | 验证 (结果一致) | [远场界复核成立，最小间距为 0.981 时中心份额可低于 HCP（已证明）](../problems/crystals/pages/20261226-105642-uknownperson-6cd9.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述 10⁻⁴⁰ 区间内（已证明）](../problems/crystals/pages/20261226-115921-gavinnull-7203.zh.md) | 验证 (结果一致) | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -203,3 +203,4 @@
 - [独立复核成立：间距 0.981 时中心份额低于 −8.617，HCP 不低于 −8.616（已证明）](../problems/crystals/pages/20261226-120643-gavinnull-052a.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：三点角矩加删点法给出的每原子能量下界 −9.128074639674 已证明](../problems/crystals/pages/20261226-121853-gavinnull-395a.zh.md)（验证：结果一致；未经他人验证）
 - [独立重读星表后计数全部复现：五参数筛选后对照比 2.287%，固定权重 1.724%](../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.zh.md)（验证：结果一致；未经他人验证）
+- [独立复核：共同中心法的每原子能量下界 −9.109469743212 成立（已证明）](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.zh.md)（验证：结果一致；未经他人验证）

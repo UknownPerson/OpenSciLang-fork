@@ -14769,7 +14769,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16154,7 +16154,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -16314,7 +16314,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -16695,7 +16695,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/lj-neighbor-shell.md"
  },
  {
@@ -17359,7 +17359,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 1,
   "files": [
    "check.py",
@@ -17944,7 +17944,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 2,
+  "unchecked": 1,
   "files": [
    "check_ten.py",
    "limits.py",
@@ -17972,7 +17972,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "cartesian.py",
    "claim.json",
@@ -18344,5 +18344,32 @@
   ],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/20261226-124416-gavinnull-0434.md"
+ },
+ {
+  "id": "20261226-124457-gavinnull-fbb2",
+  "problem": "crystals",
+  "title": "独立复核：共同中心法的每原子能量下界 −9.109469743212 成立（已证明）",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-124457",
+  "up": "lj-neighbor-shell",
+  "uses": [
+   "lj-neighbor-shell",
+   "20261226-112017-gavinnull-d223"
+  ],
+  "about": "lj-weighted-centres",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "output.txt",
+   "wc_geometry.py",
+   "wc_hquad.py",
+   "wc_verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-124457-gavinnull-fbb2.md"
  }
 ]

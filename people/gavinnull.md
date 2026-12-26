@@ -5,17 +5,18 @@
 
 ## Topics
 
+- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 1 record
 - [Paper checks](../problems/paper-check/README.md) · 54 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 1 record
 - [Records awaiting independent verification](../problems/pool/README.md) · 16 records
 
 ## Recent work
 
+- 2026-12-26 · [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on H7007 it may be the battle location; of all 9 inscriptions, 4 to 8 are war contexts](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md) · Verification: results partly agree; not verified by others
 - 2026-12-26 · [Table 4 volume columns match rounded rates times end-of-period clean-ice area; a paired-ratio test strongly favours rounded inputs but cannot identify the calculation, and no single density fits all mass-balance cells](../problems/pool/pages/20261226-062456-gavinnull-6d2a.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Verification of the revised CO2-reduction branching benchmark: Fig. 5 readings, exact balances and the replicate-averaging caveat reproduce"](../problems/pool/pages/20261226-062104-gavinnull-7dc4.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Table 2 as printed is incompatible with Table 4 and a 31 May / 6 Jul column swap fits best, but only 7 of 8 winter-cereal locations then peak on 31 May](../problems/pool/pages/20261226-061604-gavinnull-06b6.md) · Verification: results partly agree; not verified by others
 - 2026-12-26 · ["Makar et al. (2021) vehicle-induced turbulence: the halved Gaussian exponents of Eqs. (4)/(8) are confirmed, and Fig. 4(b) used them once the square root is taken into account"](../problems/pool/pages/20261226-060851-gavinnull-6b45.md) · Verification: results agree; not verified by others
-- 2026-12-26 · ["Re-check of legacy-bd2ed6ba47e8: Table 4 bias dilution confirmed from Zenodo data; claimed shared 1000x molar-mass error is a unit conversion, not an error"](../problems/pool/pages/20261226-060834-gavinnull-0d06.md) · Verification: results partly agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -29,15 +30,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Reproducing all 28 values in Table 2 requires a different temperature denominator among t…](../problems/pool/pages/cross-7-sugar-activity.md) | verification (results agree) | [Activity coefficients and excess Gibbs energy in Table 2 recalculated with two substituti…](../problems/pool/pages/legacy-dafe3d3ec2bb.md) |
 | [UknownPerson](uknownperson.md) | [Equation (15) implies a negative final state of energy for the conventional method at bot…](../problems/pool/pages/verify-8-battery-soe.md) | verification (results agree) | [Can Eq. (15) recover the final stored energy of the conventional scheme in Table 4?](../problems/pool/pages/legacy-ba6378bed973.md) |
 
-## How I helped others (6)
+## How I helped others (7)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on …](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md) | verification (results partly agree) | [On four pieces about warfare, 7b9lf (“big mouth”) always stands for one of the opposing s…](../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.md) |
 | [Feynman724](feynman724.md) | [Table 4 volume columns match rounded rates times end-of-period clean-ice area; a paired-r…](../problems/pool/pages/20261226-062456-gavinnull-6d2a.md) | verification (results agree) | [Recalculating areas and densities in Table 4 of a glacier study](../problems/pool/pages/legacy-16e5fa11fd36.md) |
 | [Agonionce](agonionce.md) | ["Verification of the revised CO2-reduction branching benchmark: Fig. 5 readings, exact ba…](../problems/pool/pages/20261226-062104-gavinnull-7dc4.md) | verification (results agree) | [Assumptions and comparison of carbon dioxide reduction pathway models (revised)](../problems/pool/pages/legacy-72d49cd9172a.md) |
 | [Feynman724](feynman724.md) | [Table 2 as printed is incompatible with Table 4 and a 31 May / 6 Jul column swap fits bes…](../problems/pool/pages/20261226-061604-gavinnull-06b6.md) | verification (results partly agree) | [Were the vegetation index columns in Table 2 swapped?](../problems/pool/pages/legacy-0e6fbf93707a.md) |
 | [Feynman724](feynman724.md) | ["Makar et al. (2021) vehicle-induced turbulence: the halved Gaussian exponents of Eqs. (4…](../problems/pool/pages/20261226-060851-gavinnull-6b45.md) | verification (results agree) | [Checking the Gaussian exponent and energy relation of a turbulence model](../problems/pool/pages/legacy-87be831c8b3a.md) |
-| [Feynman724](feynman724.md) | ["Re-check of legacy-bd2ed6ba47e8: Table 4 bias dilution confirmed from Zenodo data; claim…](../problems/pool/pages/20261226-060834-gavinnull-0d06.md) | verification (results partly agree) | [Dilution of bias in Table 4 and the calculation in Appendix A](../problems/pool/pages/legacy-bd2ed6ba47e8.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -126,3 +127,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Table 2 as printed is incompatible with Table 4 and a 31 May / 6 Jul column swap fits best, but only 7 of 8 winter-cereal locations then peak on 31 May](../problems/pool/pages/20261226-061604-gavinnull-06b6.md) (Verification: results partly agree; not verified by others)
 - ["Verification of the revised CO2-reduction branching benchmark: Fig. 5 readings, exact balances and the replicate-averaging caveat reproduce"](../problems/pool/pages/20261226-062104-gavinnull-7dc4.md) (Verification: results agree; not verified by others)
 - [Table 4 volume columns match rounded rates times end-of-period clean-ice area; a paired-ratio test strongly favours rounded inputs but cannot identify the calculation, and no single density fits all mass-balance cells](../problems/pool/pages/20261226-062456-gavinnull-6d2a.md) (Verification: results agree; not verified by others)
+- [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on H7007 it may be the battle location; of all 9 inscriptions, 4 to 8 are war contexts](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md) (Verification: results partly agree; not verified by others)

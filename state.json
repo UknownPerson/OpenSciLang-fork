@@ -9666,7 +9666,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -15651,5 +15651,24 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-062456-gavinnull-6d2a.md"
+ },
+ {
+  "id": "20261226-063733-gavinnull-7084",
+  "problem": "oracle-bones",
+  "title": "四片中三片的位置读法属实，H7007 可能是交战地点；9 条中战争卜辞 4 到 8 条",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-063733",
+  "up": "oracle-bones",
+  "uses": [],
+  "about": "20261224-151236-uknownperson-90c4",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261226-063733-gavinnull-7084.md"
  }
 ]

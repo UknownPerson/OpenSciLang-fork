@@ -57,7 +57,7 @@
 
 **下一步**　对照《甲骨文合集释文》中的 H7006 和 H7007，记录编者在两片上怎样读“帚”，在 H7007 上是否把“帚不”连读。
 
-[原记录](../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md) · 未经他人验证 · [相关记录 1](../../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.zh.md) · 未经他人验证
+[原记录](../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md) · 未经他人验证 · [相关记录 1](../../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.zh.md) · 已验证，结论有分歧
 
 ### 把重复占卜合并后，还有哪些线索支持或反驳“带刺的圆”是地名的猜想？
 
@@ -71,6 +71,8 @@
 
 - [仅凭用法，能为未释读的字提供多少可靠的线索？](../../problems/oracle-bones/pages/usage-clues.zh.md) · 研究中
 - [“叀……用”中间数动物字：44 条有，32 条不确定](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · 已验证，结论有分歧
+  - 对照原记录与复核，找出第一处影响结论的差异。
+- [“大嘴怪”在四片讲打仗的甲骨上，都站在交战双方的位置，和原结论一致](../../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.zh.md) · 已验证，结论有分歧
   - 对照原记录与复核，找出第一处影响结论的差异。
 
 ## [论文复核](topics/paper-check.zh.md)

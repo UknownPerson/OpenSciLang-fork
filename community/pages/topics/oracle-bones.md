@@ -37,7 +37,7 @@ Only H7007 and H2835 contain 帚不 in this corpus. Both have a verb next, leavi
 
 **Try next**　Compare H7006 and H7007 in Jiaguwen Heji Shiwen. Note how the editors read 帚 on each piece and whether they group 帚不 together on H7007.
 
-[Record](../../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · not verified by others · [Source 1](../../../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.md) · not verified by others
+[Record](../../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · not verified by others · [Source 1](../../../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.md) · verified, conclusions differ
 
 ### [The sign tq26t (“spiked circle”) follows 在, 于 and 往 more often than any of 358 common characters](../../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.md)
 
@@ -54,6 +54,7 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 - [The sign tq26t (“spiked circle”) follows 在, 于 and 往 more often than any of 358 common characters](../../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.md) · not verified by others
 - [How much reliable evidence can usage alone give about undeciphered characters?](../../../problems/oracle-bones/pages/usage-clues.md) · in progress
 - [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · verified, conclusions differ
+- [On four pieces about warfare, 7b9lf (“big mouth”) always stands for one of the opposing sides, in agreement with the original conclusion](../../../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.md) · verified, conclusions differ
 
 ## Unsuccessful and incomplete work
 
@@ -62,8 +63,8 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 
 ## Recent records
 
+- [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on H7007 it may be the battle location; of all 9 inscriptions, 4 to 8 are war conte…](../../../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md) · Verification: results partly agree; not verified by others
 - [With 11 inscriptions per question, adding five to the query beat spreading them across options by 53 of 1,200 matches](../../../problems/oracle-bones/pages/paired-usage-depth.md) · not verified by others
 - [How much reliable evidence can usage alone give about undeciphered characters?](../../../problems/oracle-bones/pages/usage-clues.md) · in progress
 - [Usage alone is weak evidence for rare characters: with one example per group, the same character is recognized 38% of the time](../../../problems/oracle-bones/pages/usage-by-frequency.md) · not verified by others
 - [The combined method's result of 2,148 was reproduced; without duplicate inscriptions, accuracy falls from 88.2% to 83.3%](../../../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.md) · Verification: results agree; not verified by others
-- [Combining the two methods does not show which character 7b9lf most resembles in usage](../../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.md) · not verified by others

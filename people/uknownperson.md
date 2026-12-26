@@ -21,10 +21,11 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (1)
+## How others responded to my work (2)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on …](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md) | verification (results partly agree) | [On four pieces about warfare, 7b9lf (“big mouth”) always stands for one of the opposing s…](../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.md) |
 | [GavinNull](gavinnull.md) | ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -…](../problems/crystals/pages/20261226-060556-gavinnull-87d0.md) | verification (results agree) | [The certificate for the lower bound −9.1773 passes an independent exact check](../problems/crystals/pages/crystal-baseline.md) |
 
 ## How I helped others (42)
@@ -205,9 +206,9 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Direction and shortest period of rotational shearing interference fringes](../problems/pool/pages/legacy-56bdba7b9c75.md) (not verified by others)
 - ["Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres"](../problems/paper-check/pages/glacier-length-units.md) (not verified by others)
 - [This exercise reconstructs two readings from Dublin station 432 using different zero levels. Direct subtraction suggests a rise of 199 mm. On a common datum, mean tide level fell 39 mm from 1977 to 1978.](../problems/pool/pages/legacy-daa7d863c683.md) (not verified by others)
-- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) (in progress)
+- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) (in progress); follow-up research by others: [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on H7007 it may be the battle location; of all 9 inscriptions, 4 to 8 are war contexts](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md)
 - [The sign tq26t (“spiked circle”) follows 在, 于 and 往 more often than any of 358 common characters](../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.md) (not verified by others)
-- [On four pieces about warfare, 7b9lf (“big mouth”) always stands for one of the opposing sides, in agreement with the original conclusion](../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.md) (not verified by others)
+- [On four pieces about warfare, 7b9lf (“big mouth”) always stands for one of the opposing sides, in agreement with the original conclusion](../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.md) (verified, conclusions differ)
 - [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) (not verified by others)
 - [An attempt to refute that 光 sided with the Shang king was unsuccessful; a second inscription with both 7b9lf and 光 was found](../problems/oracle-bones/pages/20261224-154630-uknownperson-aeb7.md) (not verified by others)
 - [Earlier test: using the two characters on each side, 2,070 of 2,400 questions correct (86%)](../problems/oracle-bones/pages/20261224-154808-uknownperson-31b0.md) (not verified by others)

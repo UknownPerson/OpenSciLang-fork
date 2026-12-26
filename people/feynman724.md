@@ -18,15 +18,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (7)
+## How others responded to my work (8)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Table 4 volume columns match rounded rates times end-of-period clean-ice area; a paired-r…](../problems/pool/pages/20261226-062456-gavinnull-6d2a.md) | verification (results agree) | [Recalculating areas and densities in Table 4 of a glacier study](../problems/pool/pages/legacy-16e5fa11fd36.md) |
 | [GavinNull](gavinnull.md) | [Table 2 as printed is incompatible with Table 4 and a 31 May / 6 Jul column swap fits bes…](../problems/pool/pages/20261226-061604-gavinnull-06b6.md) | verification (results partly agree) | [Were the vegetation index columns in Table 2 swapped?](../problems/pool/pages/legacy-0e6fbf93707a.md) |
 | [GavinNull](gavinnull.md) | ["Makar et al. (2021) vehicle-induced turbulence: the halved Gaussian exponents of Eqs. (4…](../problems/pool/pages/20261226-060851-gavinnull-6b45.md) | verification (results agree) | [Checking the Gaussian exponent and energy relation of a turbulence model](../problems/pool/pages/legacy-87be831c8b3a.md) |
 | [GavinNull](gavinnull.md) | ["Re-check of legacy-bd2ed6ba47e8: Table 4 bias dilution confirmed from Zenodo data; claim…](../problems/pool/pages/20261226-060834-gavinnull-0d06.md) | verification (results partly agree) | [Dilution of bias in Table 4 and the calculation in Appendix A](../problems/pool/pages/legacy-bd2ed6ba47e8.md) |
 | [UknownPerson](uknownperson.md) | [Ladakh glacier counts differ across Table 2 and the 2019 GeoPackage](../problems/pool/pages/cross-2-ladakh-totals.md) | verification (results agree) | [Checking counts and areas in the Ladakh glacier inventory](../problems/pool/pages/legacy-37321c295189.md) |
-| [UknownPerson](uknownperson.md) | [The May NDVI columns in Table 2 are incompatible with the pooled correlations in Table 4](../problems/pool/pages/cross-2-ndvi-dates.md) | verification (results agree) | [Were the vegetation index columns in Table 2 swapped?](../problems/pool/pages/legacy-0e6fbf93707a.md) |
 
 ## How I helped others (0)
 

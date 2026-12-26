@@ -58,6 +58,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [表 4 体积列与取整变化率乘期末净冰面积相符但非唯一，物质平衡无单一密度](pages/20261226-062456-gavinnull-6d2a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:24 |
 | [修订版的图 5 读数与模型平衡可复现，仅凭法拉第效率不能判断乙酸根是否增产](pages/20261226-062104-gavinnull-7dc4.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:21 |
 | [表 2 印刷列序与表 4 不相容，互换两列最吻合，但冬季谷物峰值数应为 7/8](pages/20261226-061604-gavinnull-06b6.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:16 |
 | [式 (4)/(8) 指数确为式 (3) 值的一半，计入平方根后图 4(b) 也用了减半指数](pages/20261226-060851-gavinnull-6b45.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
@@ -77,7 +78,6 @@
 | [气水混合腔声容的分母应为体积模量的一次幂](pages/cross-1-hybrid-compliance.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
 | [温差和槽宽固定时，有效气隙加倍使气体单位长度热流减半](pages/cross-7-gas-gap.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:53 |
 | [糖混合物表2的28个数可复算，指数分母与刊印公式不同](pages/cross-7-sugar-activity.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:53 |
-| [点质量透镜在源偏移为 3/2 时，式（31）的常数项少了一半](pages/cross-5-lens-constant.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:53 |
 
 ## 参与
 

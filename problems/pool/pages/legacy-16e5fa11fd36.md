@@ -42,6 +42,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [All six Tapado area ratios match end-date clean ice but the full-period rates imply an incompatible density](verify-4-tapado.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:39 |
+| [Table 4 volume columns match rounded rates times end-of-period clean-ice area; a paired-ratio test strongly favours rounded inputs but cannot identify the calculation, and no single density fits all mass-balance cells](20261226-062456-gavinnull-6d2a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:24 |
 
 ## Participate
 

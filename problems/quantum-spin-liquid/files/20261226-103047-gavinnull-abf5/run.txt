@@ -1,0 +1,67 @@
+== 0. model and sectors
+bond counts {'nn': 24, 'diag': 18, 'xnn': 8, 'xdiag': 14}
+sector dims {'A1+': 887, 'A1-': 787, 'Bax+': 844, 'Bax-': 752, 'Bdg+': 800, 'Bdg-': 836, 'A2+': 768, 'A2-': 796, 'E+': 1568, 'E-': 1632} sum (E twice) 12870 of 12870
+(0.5, 0.1, 0.1) 8 lowest: max |Sz=0 Lanczos - sector union| = 3.6e-14
+(0.55, 0.0, 0.0) 8 lowest: max |Sz=0 Lanczos - sector union| = 3.2e-14
+(0.5, 0, 0) lowest (E, sector, S): [(-7.505557, 'A1+', 0.0), (-6.955818, 'Bdg-', 1.0), (-6.915298, 'Bax+', 0.0), (-6.63065, 'E-', 1.0), (-6.615862, 'A1+', 0.0)]
+(0.55, 0, 0) lowest (E, sector, S): [(-7.365021, 'A1+', -0.0), (-6.868744, 'Bax+', -0.0), (-6.821391, 'Bdg-', 1.0), (-6.609333, 'A1+', -0.0), (-6.584167, 'E+', 0.0)]
+(0.5, 0.1, 0.1) lowest (E, sector, S): [(-7.547445, 'A1+', 0.0), (-6.9746, 'Bax+', 0.0), (-6.973798, 'Bdg-', 1.0), (-6.664797, 'A1+', -0.0), (-6.656345, 'E-', 1.0)]
+== 1. level-count certificate on C=[1/2,141/256]x[0,13/128]x[0,15/256] in (g,a,c=g*b)
+sigma = -861/128 = -6.7265625
+A1+ K-4sG+16ww^T PD at 8 vertices: True | max Rayleigh <= -7.324875 < sigma: True
+A1- K-4sG PD at 8 vertices: True
+Bax+ K-4sG+16ww^T PD at 8 vertices: True | max Rayleigh <= -6.857247 < sigma: True
+Bax- K-4sG PD at 8 vertices: True
+Bdg+ K-4sG PD at 8 vertices: True
+Bdg- K-4sG+16ww^T PD at 8 vertices: True | max Rayleigh <= -6.755694 < sigma: True
+A2+ K-4sG PD at 8 vertices: True
+A2- K-4sG PD at 8 vertices: True
+E+ K-4sG PD at 8 vertices: True
+E- K-4sG PD at 8 vertices: True
+control A1+ with sigma=-6.5 (two levels below): [False, False, False, False, False, False, False, False]
+control Bax+ without rank-one: [False, False, False, False, False, False, False, False]
+== 2. monotonicity of Phi = lam_min(Bax+) - lam_min(Bdg-) by concavity secants
+certified lower bounds at 686 grid points; failures 0
+dir g: over 64 boxes D Phi >= -2.3774 (worst), D Phi <= -0.9222 (worst)
+dir a: over 64 boxes D Phi >= 0.3180 (worst), D Phi <= 1.1840 (worst)
+dir c: over 64 boxes D Phi >= -3.0847 (worst), D Phi <= -1.6240 (worst)
+dir t: over 64 boxes D Phi >= -0.6128 (worst), D Phi <= -0.2293 (worst)
+certified dPhi/dg<0: True  dPhi/dc<0: True  dPhi/da>0: True  dPhi along (0,1,1/2)<0: True
+control: boxes where 'dPhi/da<0' would be certified: 0 ; 'dPhi/dg>0': 0
+min certified lam_min(Bax+), lam_min(Bdg-) on box corners: >= -7.06538 (vs max Rayleigh of A1+ above)
+== 3. exact Temple enclosures of F = Es - Et (beta = sigma)
+open g          [0.52230389108, 0.52230389110]: signs +1 -1 ok=True  F(ends)~ 1.290e-11 -2.259e-11  own float root 0.5223038910873
+a=0,b=0.02 g    [0.50863731710, 0.50863731712]: signs +1 -1 ok=True  F(ends)~ 2.155e-11 -1.516e-11  own float root 0.5086373171117
+a=0.02,b=0 g    [0.53107901244, 0.53107901246]: signs +1 -1 ok=True  F(ends)~ 1.767e-11 -1.796e-11  own float root 0.5310790124499
+g=0.5,a=0 b0    [0.03301782237, 0.03301782239]: signs +1 -1 ok=True  F(ends)~ 8.288e-12 -1.629e-11  own float root 0.0330178223767
+g=0.55,b=0 a0   [0.06375835093, 0.06375835095]: signs -1 +1 ok=True  F(ends)~ -5.018e-12 1.030e-11  own float root 0.0637583509366
+g=0.5,a=b=t t0  [0.09813472225, 0.09813472227]: signs +1 -1 ok=True  F(ends)~ 4.175e-12 -4.419e-12  own float root 0.0981347222597
+control shifted bracket open g signs -1 -1
+control shifted bracket g=0.5,a=0 b0 signs -1 -1
+F(0.5, 0, 0) in [0.040520018833, 0.040520018834] sign +1
+F(0.55, 0, 0) in [-0.047352900169, -0.047352900168] sign -1
+F(0.5, 0.1, 0) in [0.127415838447, 0.127415838448] sign +1
+F(0.55, 0.1, 0) in [0.028116445463, 0.028116445464] sign +1
+F(0.5, 0, 0.1) in [-0.082172658683, -0.082172658682] sign -1
+F(0.55, 0, 0.1) in [-0.170159947183, -0.170159947182] sign -1
+F(0.5, 0.1, 0.1) in [-0.000802129598, -0.000802129597] sign -1
+F(0.55, 0.1, 0.1) in [-0.102000688385, -0.102000688384] sign -1
+F(0.5, 0, 0.02) in [0.015991389789, 0.015991389790] sign +1
+F(0.55, 0.02, 0) in [-0.032847570603, -0.032847570602] sign -1
+F(0.5, 0, 0.033) in [0.000021901307, 0.000021901308] sign +1
+F(0.55, 0.033, 0) in [-0.023238469865, -0.023238469864] sign -1
+F(0.5, 0, 0.0331) in [-0.000100985458, -0.000100985457] sign -1
+A1+ at (g,a,b)=(0.525,0.05,0.05): exact <S^2>_v = 0.000000000000, sin^2 <= 2.5e-24, certified S = 0
+Bax+ at (g,a,b)=(0.525,0.05,0.05): exact <S^2>_v = 0.000000000000, sin^2 <= 1.9e-23, certified S = 0
+Bdg- at (g,a,b)=(0.525,0.05,0.05): exact <S^2>_v = 2.000000000000, sin^2 <= 5.6e-23, certified S = 1
+control Bdg- vector mixed with 10% of 2nd eigvec: 72 sin^2 <= 205.91, certified S = None
+== 4. open-boundary observables (float)
+g=0.50 {'E0/16': -0.469097309, 'S(pi,pi)': 2.887058688, 'Ms2': 0.180441168, 'Dx': -0.205879638, 'Dy': -0.205879638, 'Dx2': 0.094404597, 'Dy2': 0.094404597, 'var': 0.052018172, 'hB': -0.399571518, "hB'": -0.399571518, "hBB'": 0.187658352, 'hconn': 0.028000954, 'vB': -0.399571518, "vB'": -0.399571518, "vBB'": 0.187658352, 'vconn': 0.028000954, 'Es-E0': 0.590258745, 'Et-E0': 0.549738726}
+g=0.55 {'E0/16': -0.460313811, 'S(pi,pi)': 2.758649171, 'Ms2': 0.172415573, 'Dx': -0.20767172, 'Dy': -0.20767172, 'Dx2': 0.09702125, 'Dy2': 0.09702125, 'var': 0.053893707, 'hB': -0.398485628, "hB'": -0.398485628, "hBB'": 0.190992745, 'hconn': 0.032201949, 'vB': -0.398485628, "vB'": -0.398485628, "vBB'": 0.190992745, 'vconn': 0.032201949, 'Es-E0': 0.496277106, 'Et-E0': 0.543630006}
+== 5. 2x2 check
+2x2 g=0.00 max|ED - formula| = 4.4e-16
+2x2 g=0.50 max|ED - formula| = 4.4e-16
+2x2 g=0.55 max|ED - formula| = 4.4e-16
+2x2 g=1.00 max|ED - formula| = 4.4e-16
+duplicated (0,1): E0 = -2.57287566, Tr H^2 12 -> 21, Tr H = 0
+total time 251 s

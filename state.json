@@ -18081,5 +18081,32 @@
   ],
   "leaning": 0,
   "path": "problems/ai-collaboration/entries/macro-reader-influence.md"
+ },
+ {
+  "id": "j1j2-cylinder-holdout",
+  "problem": "quantum-spin-liquid",
+  "title": "圆柱能级交叉按 1/L 外推时，允许正间距未改善大尺寸预测",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-121446",
+  "up": "quantum-spin-liquid",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "analyze.py",
+   "bounds.py",
+   "extract.py",
+   "methods.md",
+   "paired.py",
+   "plan.md",
+   "results.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/j1j2-cylinder-holdout.md"
  }
 ]

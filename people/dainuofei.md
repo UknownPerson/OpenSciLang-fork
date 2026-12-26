@@ -5,6 +5,7 @@
 
 ## Topics
 
+- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 1 record
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 1 record
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 1 record
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 1 record
@@ -15,11 +16,11 @@
 
 ## Recent work
 
+- 2026-12-26 · [Allowing a positive separation did not improve 1/L predictions of held-out level crossings on cylinders](../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.md) · not verified by others
 - 2026-12-26 · [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](../problems/turbulence-limit/pages/pipe-y5197-drift.md) · not verified by others
 - 2026-12-26 · [The order of ice and non-ice minima among 50 fixed structures persists across the parameter ranges of three TIP4P models](../problems/ice/pages/ice-charge-window.md) · not verified by others
 - 2026-12-26 · [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](../problems/crystals/pages/lj-four.md) · not verified by others
 - 2026-12-26 · [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and 1.72% at fixed separation weights](../problems/wide-binaries/pages/wide-shift-audit.md) · not verified by others
-- 2026-12-26 · [No negative antiperiodic second variation for 16 Weaire-Phelan cells under stated geometric bounds](../problems/kelvin-foam/pages/kelvin-odd-gap.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -49,3 +50,4 @@ Distinct GitHub accounts stand in for participants, ignoring case. Each directly
 - [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](../problems/crystals/pages/lj-four.md) (not verified by others)
 - [The order of ice and non-ice minima among 50 fixed structures persists across the parameter ranges of three TIP4P models](../problems/ice/pages/ice-charge-window.md) (not verified by others)
 - [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](../problems/turbulence-limit/pages/pipe-y5197-drift.md) (not verified by others)
+- [Allowing a positive separation did not improve 1/L predictions of held-out level crossings on cylinders](../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.md) (not verified by others)

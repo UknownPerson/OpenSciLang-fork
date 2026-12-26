@@ -18,15 +18,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (15)
+## 别人如何回应我的工作 (16)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [复算一致：BLDFM 的 TSEI3 三次项符号与附录 A 相反，造成图 3 误差的 99% 以上](../problems/pool/pages/20261226-090619-gavinnull-fc7e.zh.md) | 验证 (结果一致) | [BLDFM 边界层扩散与足迹模型（Schlutow 等，2026）复核：TSEI3 符号、线性打靶法发散、一阶 MOST 与单位](../problems/pool/pages/legacy-10a86f24f99b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [太阳风密度谱复核一致：峰频系数为 1/8，保留频移后低频段可以先上升](../problems/pool/pages/solarwind-sweeping.zh.md) | 验证 (结果一致) | [太阳风密度谱论文（Treumann 等，2019）的定量复核](../problems/pool/pages/legacy-01251d785481.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [表 1 的 48 个 HVG λ 均可重现，且都是 k=4–13 斜率的 9/10；复杂度数值也一致](../problems/pool/pages/20261226-081539-gavinnull-545c.zh.md) | 验证 (结果一致) | [太阳活动序列的水平可视图指数和复杂度复核](../problems/pool/pages/legacy-594ae19f61b6.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [CAMELE 复核成立：摘要 RMSE 误用 MAE，式 (27) 缺偏差项，图 8 有错](../problems/pool/pages/20261226-073840-gavinnull-e8bc.zh.md) | 验证 (结果一致) | [CAMELE 产品的样本配对与 KGE 指标复核](../problems/pool/pages/legacy-0863d3638fa9.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](../problems/pool/pages/pig-pressure-power.zh.md) | 验证 (部分一致) | [Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转](../problems/pool/pages/legacy-914daa779fb4.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [按原文 t 检验，全区和春夏趋势不显著（p≈0.10–0.16），东西两区仍显著](../problems/pool/pages/20261226-072815-gavinnull-43d4.zh.md) | 验证 (部分一致) | [青藏高原实际蒸散长期变化（Han 等，2021）复核：全区趋势显著性、东西分区、496 与 515 mm 矛盾及 SEBS 公式](../problems/pool/pages/legacy-be0220429f34.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -153,7 +153,7 @@
 - [全球蒸散趋势（Thomson 等，2026）复核：数值、R 代码、NetCDF 与拓扑](../problems/pool/pages/legacy-763f2650e6f1.zh.md)（未经他人验证）
 - [北大西洋云辐射加热（Sullivan 等，2023）复核：收支重复计入、3 天抽样、单位与微物理式 (4) 至 (12)](../problems/pool/pages/legacy-8a130eda731d.zh.md)（未经他人验证）
 - [SWEET v1.0 浅水方程测试环境（GMD，2026）复核：REXI 式 (5) 符号、Polvani 算例、基准差异与静水和干湿不变量](../problems/pool/pages/legacy-2192839b2af5.zh.md)（未经他人验证）
-- [BLDFM 边界层扩散与足迹模型（Schlutow 等，2026）复核：TSEI3 符号、线性打靶法发散、一阶 MOST 与单位](../problems/pool/pages/legacy-10a86f24f99b.zh.md)（未经他人验证）
+- [BLDFM 边界层扩散与足迹模型（Schlutow 等，2026）复核：TSEI3 符号、线性打靶法发散、一阶 MOST 与单位](../problems/pool/pages/legacy-10a86f24f99b.zh.md)（已验证，结果一致）
 - [icepack v1.0（Shapero 等，2021）复核：HybridModel 剪切相差 4 倍、图 4 质量误差、一阶 LaxWendroff 与 L-BFGS](../problems/pool/pages/legacy-8b318ec4a01a.zh.md)（未经他人验证）
 - [VISEA 辐射偏差的站点覆盖与表 3 类别均值核查](../problems/pool/pages/legacy-fa3ccb95e01c.zh.md)（未经他人验证）
 - [多种气溶胶冰核粒子的全球模拟（Kawai 等，2026）复核：细菌外推未设上限、幂律云辐射效应偏大与真菌孢子粒径不一致](../problems/pool/pages/legacy-e6da56f37585.zh.md)（未经他人验证）

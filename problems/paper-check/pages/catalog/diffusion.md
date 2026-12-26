@@ -15,7 +15,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
-| 2026 | [The Boundary Layer Dispersion and Footprint Model: a fast numerical solver of the Eulerian steady-state advection-diffusion equation](https://doi.org/10.5194/gmd-19-6259-2026)  | `diffusion-f15cb9009b49` | [1](../../../pool/pages/legacy-10a86f24f99b.md) |
 | 2023 | [A Generalized Diffusion Equation: Solutions and Anomalous Diffusion](https://doi.org/10.3390/fluids8020034)  | `diffusion-613d92747a35` | [1](../../../pool/pages/legacy-1d46be014109.md) |
 | 2023 | [A solution for the neutron diffusion equation in the spherical and hemispherical reactors using the residual power series](https://doi.org/10.3389/fphy.2023.1229142)  | `diffusion-9c1c38bf4841` | [1](../../../pool/pages/legacy-f3f16658bb67.md) |
 | 2023 | [The Secular Dressed Diffusion Equation](https://doi.org/10.3390/universe9020068)  | `diffusion-e5246c84eded` | [1](../../../pool/pages/legacy-b807995432ec.md) |
@@ -51,6 +50,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2026 | [Observations on Recurrent Loss in the Neural Network Model of a Partial Differential Equation: The Advection–Diffusion Equation](https://doi.org/10.3390/math14142577)  | `diffusion-f85feebf878c` | — |
 | 2026 | [Symmetries and Self-Similar Solutions for a Generalized 2D Reaction–Diffusion Equation with Time-Dependent Coefficients](https://doi.org/10.3390/sym18071070)  | `diffusion-78e4ef098b36` | — |
 | 2026 | [Temporal Spectral Analysis of Late-Time Error in a Physics-Informed Neural Network Solution of the One-Dimensional Advection–Diffusion Equation](https://doi.org/10.3390/math14173208)  | `diffusion-1402cea8b82f` | — |
+| 2026 | [The Boundary Layer Dispersion and Footprint Model: a fast numerical solver of the Eulerian steady-state advection-diffusion equation](https://doi.org/10.5194/gmd-19-6259-2026)  | `diffusion-f15cb9009b49` | [1](../../../pool/pages/legacy-10a86f24f99b.md) |
 | 2026 | [Unconditional stability and convergence of a discontinuous Galerkin method on graded meshes for the tempered fractional advection-diffusion equation with initial weak singularity](https://doi.org/10.3934/nhm.2026088)  | `diffusion-c5fd9d82c226` | — |
 | 2025 | [A Fractional Time–Space Stochastic Advection–Diffusion Equation for Modeling Atmospheric Moisture Transport at Ocean–Atmosphere Interfaces](https://doi.org/10.3390/fractalfract9040211)  | `diffusion-e6bc2cd96c53` | — |
 | 2025 | [A New Double Fuzzy Integral Transform for Solving an Advection–Diffusion Equation](https://doi.org/10.3390/axioms14040240)  | `diffusion-25742599ddc7` | — |

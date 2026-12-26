@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [数学物理](pool-math.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 22:21 UTC
+**已验证，结果一致** · Feynman724 · 12-24 22:21 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/07ce8da059e23d8b5b8e37f99f94373c69b21169/contributions/diffusion-f15cb9009b49/bldfm-tsei3-shooting-convergence-audit.json)。
 
@@ -38,6 +38,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-10a86f24f99b/original.json)，70 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复算一致：BLDFM 的 TSEI3 三次项符号与附录 A 相反，造成图 3 误差的 99% 以上](20261226-090619-gavinnull-fc7e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:06 |
 
 ## 参与
 

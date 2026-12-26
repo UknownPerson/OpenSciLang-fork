@@ -77,9 +77,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-26 · ["Reproduced: BLDFM's TSEI3 cubic-term sign is opposite to Appendix A and accounts for ＞99% of the Fig. 3 error"](../../problems/pool/pages/20261226-090619-gavinnull-fc7e.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Solar wind spectra checked — a peak coefficient of 1/8 and an initial rise with both frequency shifts](../../problems/pool/pages/solarwind-sweeping.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Verified: GlaThiDa 2085–2089 total profile lengths in v3.0.1 are metres entered in a km field; point coordinates of four surveys approximately corroborate the v3.1.0 km…](../../problems/paper-check/pages/20261226-085904-gavinnull-0715.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and Kelvin tabulated (upper bounds for the flat class only)](../../problems/kelvin-foam/pages/kelvin-flat-tcp.md) · not verified by others
 - 2026-12-26 · [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../../problems/crystals/pages/lj-neighbor-shell.md) · not verified by others
 - 2026-12-26 · ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consistent as headed, all 372 are after swapping the two MHz columns; Fig. 3 and the Fig…](../../problems/paper-check/pages/20261226-084343-gavinnull-74bb.md) · Verification: results agree; not verified by others
-- 2026-12-26 · ["Holds: HD 80606 b projected masses and RV-extremum spacing for eccentric vs circular orbits"](../../problems/pool/pages/20261226-084309-gavinnull-b245.md) · Verification: results agree; not verified by others

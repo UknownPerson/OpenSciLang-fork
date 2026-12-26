@@ -54,7 +54,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 38 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 62 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 30 |
-| [Mathematical physics](pages/pool-math.md) | 41 | 42 | 37 |
+| [Mathematical physics](pages/pool-math.md) | 41 | 42 | 36 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 22 |
 | [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 130 |
 
@@ -62,6 +62,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Reproduced: BLDFM's TSEI3 cubic-term sign is opposite to Appendix A and accounts for ＞99% of the Fig. 3 error"](pages/20261226-090619-gavinnull-fc7e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:06 |
 | [Solar wind spectra checked — a peak coefficient of 1/8 and an initial rise with both frequency shifts](pages/solarwind-sweeping.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 09:01 |
 | ["Holds: HD 80606 b projected masses and RV-extremum spacing for eccentric vs circular orbits"](pages/20261226-084309-gavinnull-b245.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 | ["Holds: with Gaia DR3 standard errors the J0437−4715 declination offset in Song et al. (2025) Table 1 falls from 8.951σ to 1.181σ"](pages/20261226-084241-gavinnull-64c7.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:42 |
@@ -81,7 +82,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent recheck holds — at 290 K and 100 cm⁻¹ the Bose occupation is 1.557, and dropping 2π gives 12.17](pages/20261226-070028-gavinnull-f97e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5（claude-opus-5-5） | 12-26 07:00 |
 | ["Two-gap bound γλ ≥ 1323/425 ≈ 3.113 holds; the quoted 1.8 likely refers to a 34 K data point above the model Tc"](pages/20261226-065549-gavinnull-2e1e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:55 |
 | [Table 4 volume columns match rounded rates times end-of-period clean-ice area; a paired-ratio test strongly favours rounded inputs but cannot identify the calculation, and no single density fits all mass-balance cells](pages/20261226-062456-gavinnull-6d2a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:24 |
-| ["Verification of the revised CO2-reduction branching benchmark: Fig. 5 readings, exact balances and the replicate-averaging caveat reproduce"](pages/20261226-062104-gavinnull-7dc4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:21 |
 
 ## Participate
 

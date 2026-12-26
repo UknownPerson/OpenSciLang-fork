@@ -81,8 +81,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [复算一致：BLDFM 的 TSEI3 三次项符号与附录 A 相反，造成图 3 误差的 99% 以上](../../../problems/pool/pages/20261226-090619-gavinnull-fc7e.zh.md) · 验证：结果一致；未经他人验证
 - [太阳风密度谱复核一致：峰频系数为 1/8，保留频移后低频段可以先上升](../../../problems/pool/pages/solarwind-sweeping.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：GlaThiDa 2085–2089 旧版测线总长按米填入千米字段，四个调查的坐标大致佐证](../../../problems/paper-check/pages/20261226-085904-gavinnull-0715.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：表 A2 按表头仅 4/372 行自洽，两列互换后 372 行全部自洽，图 3 也支持互换](../../../problems/paper-check/pages/20261226-084343-gavinnull-74bb.zh.md) · 验证：结果一致；未经他人验证
 - [复算一致：HD 80606 b 两种轨道的投影质量与速度极值间隔](../../../problems/pool/pages/20261226-084309-gavinnull-b245.zh.md) · 验证：结果一致；未经他人验证
-- [复核成立：换用 Gaia DR3 标准误后，J0437−4715 赤纬自行差由 8.951σ 降至 1.181σ](../../../problems/pool/pages/20261226-084241-gavinnull-64c7.zh.md) · 验证：结果一致；未经他人验证

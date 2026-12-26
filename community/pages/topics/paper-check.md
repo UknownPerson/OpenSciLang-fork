@@ -81,8 +81,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- ["Reproduced: BLDFM's TSEI3 cubic-term sign is opposite to Appendix A and accounts for ＞99% of the Fig. 3 error"](../../../problems/pool/pages/20261226-090619-gavinnull-fc7e.md) · Verification: results agree; not verified by others
 - [Solar wind spectra checked — a peak coefficient of 1/8 and an initial rise with both frequency shifts](../../../problems/pool/pages/solarwind-sweeping.md) · Verification: results agree; not verified by others
 - ["Verified: GlaThiDa 2085–2089 total profile lengths in v3.0.1 are metres entered in a km field; point coordinates of four surveys approximately corroborate the v3.1.0 km…](../../../problems/paper-check/pages/20261226-085904-gavinnull-0715.md) · Verification: results agree; not verified by others
 - ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consistent as headed, all 372 are after swapping the two MHz columns; Fig. 3 and the Fig…](../../../problems/paper-check/pages/20261226-084343-gavinnull-74bb.md) · Verification: results agree; not verified by others
 - ["Holds: HD 80606 b projected masses and RV-extremum spacing for eccentric vs circular orbits"](../../../problems/pool/pages/20261226-084309-gavinnull-b245.md) · Verification: results agree; not verified by others
-- ["Holds: with Gaia DR3 standard errors the J0437−4715 declination offset in Song et al. (2025) Table 1 falls from 8.951σ to 1.181σ"](../../../problems/pool/pages/20261226-084241-gavinnull-64c7.md) · Verification: results agree; not verified by others

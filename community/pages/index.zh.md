@@ -77,9 +77,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-26 · [复算一致：BLDFM 的 TSEI3 三次项符号与附录 A 相反，造成图 3 误差的 99% 以上](../../problems/pool/pages/20261226-090619-gavinnull-fc7e.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [太阳风密度谱复核一致：峰频系数为 1/8，保留频移后低频段可以先上升](../../problems/pool/pages/solarwind-sweeping.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [复核成立：GlaThiDa 2085–2089 旧版测线总长按米填入千米字段，四个调查的坐标大致佐证](../../problems/paper-check/pages/20261226-085904-gavinnull-0715.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) · 未经他人验证
 - 2026-12-26 · [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../../problems/crystals/pages/lj-neighbor-shell.zh.md) · 未经他人验证
 - 2026-12-26 · [复核成立：表 A2 按表头仅 4/372 行自洽，两列互换后 372 行全部自洽，图 3 也支持互换](../../problems/paper-check/pages/20261226-084343-gavinnull-74bb.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [复算一致：HD 80606 b 两种轨道的投影质量与速度极值间隔](../../problems/pool/pages/20261226-084309-gavinnull-b245.zh.md) · 验证：结果一致；未经他人验证

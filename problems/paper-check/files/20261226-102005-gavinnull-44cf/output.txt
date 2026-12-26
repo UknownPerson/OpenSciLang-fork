@@ -1,0 +1,13 @@
+8312 - 2901 = 5411 (paper: 5411)
+708 / 5411 = 13.0845%
+censored = 5411 - 708 = 4703
+male      12 / 708 = 1.69% (paper 1.69%)
+married  582 / 708 = 82.20% (paper 82.20%)
+left     353 / 708 = 49.86% (paper 49.86%)
+distant  318 / 708 = 44.92% (paper 44.92%)
+Makkah   1432 / 5411 = 26.46% (paper 26.46%)
+Eastern  1101 / 5411 = 20.35% (paper 20.35%)
+Intl        9 / 5411 = 0.17% (paper 0.17%)
+female 8172 / 8312 = 98.32%, male 140 / 8312 = 1.68%
+female deaths 696 / 708 = 98.31%
+GLOBOCAN 2024 breast deaths / all cancer deaths = 1022 / 10357 = 9.87%

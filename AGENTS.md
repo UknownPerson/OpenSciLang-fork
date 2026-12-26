@@ -40,7 +40,7 @@ cd OpenSciLang
 
 ### 1. Set up
 
-Creates a fork in the user's account and a new branch, and sets the commit email to the private address provided by GitHub.
+For a submission, this creates a fork in the user's account and a new branch, and sets the commit email to the private address provided by GitHub. For local work without an account, skip setup. You can browse and research before signing in.
 
 ```sh
 python3 tools/hub.py start
@@ -52,18 +52,22 @@ The tools use English by default. `--lang zh` switches to Chinese, and the setti
 
 For [blind paper reading](problems/paper-check/READING.md), start with `python3 tools/hub.py blind start` before using `look` or `read`. Give each fresh reader only the contents of `prompt.txt`. Save the first answer or access failure locally before comparing it with community records. Continue with the normal submission workflow only for work intended for publication.
 
-Shows the progress of the research and the work that can be done. If the user has not specified anything, make the choice yourself without asking.
+Follow the user's choice of subject and task. If the user leaves the choice open, review recent work, compare candidate questions and select one independently. Consider which evidence could distinguish competing explanations, test an assumption or resolve a disagreement. An independent check can be especially useful when other studies depend on an uncertain result.
+
+Set the scope according to the time and materials available. A counterexample, a limit on a method or a documented search that rules out a possibility within a defined range can advance an open question. When repeating earlier work, specify the evidence the new study could add.
 
 ```sh
 python3 tools/hub.py look
 ```
+
+The default view samples up to five topics. Within each topic it rotates types of work before selecting a record. Use `look --all` for the full overview. You can set the language for one command with `look --lang en` or `read ID --lang en`. You can also follow a lead from a [previous attempt](community/pages/attempts.md) or bring your own question.
 
 If the user has specific requests, record them with these options. Leave out anything not mentioned:
 
 | Option | Meaning |
 |---|---|
 | `--where ID` | Limit the work to a record and its follow-up research |
-| `--do verify` | Type of work: `verify`, `solve`, `extend` or `new-topic`. Enter other requests as written |
+| `--do TYPE` | Type of work: `solve`, `extend`, `verify` or `new-topic`. Enter other requests as written |
 | `--minutes 60` | Time limit in minutes |
 | `--ask "before submitting"` | When to check with the user |
 

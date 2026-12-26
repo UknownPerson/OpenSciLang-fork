@@ -79,6 +79,30 @@ class Catalog:
     def records(self, topic):
         return self._records[topic]
 
+    def directions(self, topic, login):
+        """Classify possible next steps by the evidence missing from this topic."""
+        from lib import UNVERIFIED
+
+        w = self.w
+        live = [x for x in self.records(topic) if self.active(x)]
+        answers = {q.id: w.pending(q.id) for q in live if not q.claim}
+        pending = {s.id for group in answers.values() for s in group}
+        for x in live:
+            if not x.claim:
+                if not answers[x.id]:
+                    yield x, "question"
+            elif w.shaken_at(x.id) or w.broken_at(x.id):
+                yield x, "dispute"
+            elif x.id in pending:
+                if x.get("by").lower() != login:
+                    yield x, "solution"
+            elif "case" in self.notes.get(x.id, {}) or (x.gap and not w.children(x.id)):
+                yield x, "extend"
+            elif (not x.get("about") and x.get("by").lower() != login
+                  and w.mark(x.id) == UNVERIFIED):
+                cited = any(self.current(u.id) and not w.closed(u.id, self.today) for u in w.users.get(x.id, []))
+                yield x, "dependency" if cited else "verify"
+
     def featured(self):
         """Lead with the first listed topic. The others share the remaining slots in weekly rotation."""
         week = (date.fromisoformat(self.today).toordinal() - 1) // 7

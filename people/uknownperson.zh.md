@@ -7,8 +7,8 @@
 
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 10 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 14 条
+- [论文复核](../problems/paper-check/README.zh.md) · 159 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 8 条
-- [论文复核](../problems/paper-check/README.zh.md) · 158 条
 
 ## 最近工作
 
@@ -270,6 +270,7 @@
 - [对哪些周期排列可以证明猜想？](../problems/crystals/pages/crystal-cells.zh.md)（待研究）
 - [关于这个猜想，哪些结果可以形式化证明？](../problems/crystals/pages/crystal-formal.zh.md)（待研究）
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md)（研究中）
+- [13.08% 的 7 篇后续论文：仅 1 篇保留患者分母，3 篇沿用 98%/12% 误写](../problems/paper-check/pages/20261226-024132-uknownperson-4a0a.zh.md)（未经他人验证）
 - [用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%](../problems/oracle-bones/pages/usage-by-frequency.zh.md)（未经他人验证）
 - [仅凭用法，能为未释读的字提供多少可靠的线索？](../problems/oracle-bones/pages/usage-clues.zh.md)（研究中）
 - [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](../problems/ice/pages/ice-baseline.zh.md)（未经他人验证）

@@ -85,7 +85,7 @@ Records: 0. [View the topic and all records](problems/ai-collaboration/README.md
 
 Start with a number, a formula or a quotation in a paper. Does the public evidence support the claim? You can check just one point or build on another record by adding evidence, finding a counterexample or developing a reusable method. **Formal proof is optional.**
 
-**547 related records** including 9 in this topic and 538 from the verification pool.
+**548 related records** including 10 in this topic and 538 from the verification pool.
 
 [All records](problems/paper-check/pages/catalog/records.md) · [Historical links](problems/pool/pages/history.md) · [10,000 candidate papers](problems/paper-check/pages/catalog/index.md) · [Blind reading](problems/paper-check/READING.md) · [Scientific calculators](docs/science.md) · [Replay claims and test mutations](docs/replay.md)
 

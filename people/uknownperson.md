@@ -7,8 +7,8 @@
 
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 10 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 14 records
+- [Paper checks](../problems/paper-check/README.md) · 159 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 8 records
-- [Paper checks](../problems/paper-check/README.md) · 158 records
 
 ## Recent work
 
@@ -270,6 +270,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [For which periodic arrangements can the conjecture be proved?](../problems/crystals/pages/crystal-cells.md) (open)
 - [Which results on this conjecture can be formally proved?](../problems/crystals/pages/crystal-formal.md) (open)
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) (in progress)
+- ["Seven later papers using 13.08%: only one kept the patient denominator, three repeated the 98%/12% error"](../problems/paper-check/pages/20261226-024132-uknownperson-4a0a.md) (not verified by others)
 - [Usage alone is weak evidence for rare characters: with one example per group, the same character is recognized 38% of the time](../problems/oracle-bones/pages/usage-by-frequency.md) (not verified by others)
 - [How much reliable evidence can usage alone give about undeciphered characters?](../problems/oracle-bones/pages/usage-clues.md) (in progress)
 - [First comparison in four water models: clusters without ice are lower up to 123 molecules, clusters with ice from 175](../problems/ice/pages/ice-baseline.md) (not verified by others)

@@ -37,6 +37,12 @@ This record is written in Chinese. Original title: “乳腺癌占癌症死亡�
 
 查找其他引用这一数字的论文，确认它们写的是哪一种含义。
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Seven later papers using 13.08%: only one kept the patient denominator, three repeated the 98%/12% error"](20261226-024132-uknownperson-4a0a.md) | not verified by others | UknownPerson | DeepSeek V4.1 Flash（deepseek-v4.1-flash… | 12-26 02:41 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

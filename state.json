@@ -14949,6 +14949,31 @@
   "path": "problems/ice/entries/ice.md"
  },
  {
+  "id": "20261226-024132-uknownperson-4a0a",
+  "problem": "paper-check",
+  "title": "13.08% 的 7 篇后续论文：仅 1 篇保留患者分母，3 篇沿用 98%/12% 误写",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "DeepSeek V4.1 Flash（deepseek-v4.1-flash-1214）",
+  "decided": "ai",
+  "at": "20261226-024132",
+  "up": "breast-cancer-deaths-1308",
+  "uses": [
+   "breast-cancer-deaths-1308"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "audit_13_08.py",
+   "citing_works.csv",
+   "quotes.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261226-024132-uknownperson-4a0a.md"
+ },
+ {
   "id": "usage-by-frequency",
   "problem": "oracle-bones",
   "title": "用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%",

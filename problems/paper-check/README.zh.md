@@ -3,7 +3,7 @@
 
 [English](README.md)
 
-共 **547 条相关记录**，其中本课题 9 条，另有 538 条来自待验证题库。
+共 **548 条相关记录**，其中本课题 10 条，另有 538 条来自待验证题库。
 
 [查看全部记录](pages/catalog/records.zh.md) · [历史关系](../pool/pages/history.zh.md) · [候选论文库（10,000 篇）](pages/catalog/index.zh.md) · [盲读与独立作答](READING.zh.md) · [科学计算工具](../../docs/science.zh.md) · [命题复算与错误注入](../../docs/replay.zh.md)
 
@@ -122,9 +122,11 @@
 
 ```mermaid
 graph LR
-  e0["论文复核<br/>后续记录：9"]
-  e1["凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97<br/>后续记录：1"]
-  e0 --> e1
+  e0["“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例<br/>后续记录：1"]
+  e1["论文复核<br/>后续记录：10"]
+  e2["凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97<br/>后续记录：1"]
+  e1 --> e0
+  e1 --> e2
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -145,6 +147,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [13.08% 的 7 篇后续论文：仅 1 篇保留患者分母，3 篇沿用 98%/12% 误写](pages/20261226-024132-uknownperson-4a0a.zh.md) | 未经他人验证 | UknownPerson | DeepSeek V4.1 Flash（deepseek-v4.1-flash… | 12-26 02:41 |
 | [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](pages/transit-tss-two-groups.zh.md) | 未经他人验证 | UknownPerson | GPT-6 | 12-25 13:29 |
 | [排除金星后，按开尔文计算的行星温度相对差为 0.4% 至 30.2%](pages/verify-0-planet-temperature.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |
 | [由图 9 算得的 TSS 为 0.98，正文为 0.97](pages/verify-0-transit-tss.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |

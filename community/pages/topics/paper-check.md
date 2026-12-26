@@ -75,8 +75,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- ["Seven later papers using 13.08%: only one kept the patient denominator, three repeated the 98%/12% error"](../../../problems/paper-check/pages/20261226-024132-uknownperson-4a0a.md) · not verified by others
 - [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.md) · not verified by others
 - [Wendt et al. report a gain of 0.72 cubic kilometres in the lower 13 km of Bivachny Glacier](../../../problems/pool/pages/cross-4-bivachny.md) · Verification: results agree; not verified by others
 - [Multiplying the mean scale factor by the mean static reference rate gives about 450 counts per minute](../../../problems/pool/pages/cross-2-rover-rate.md) · Verification: results agree; not verified by others
 - [Ladakh glacier counts differ across Table 2 and the 2019 GeoPackage](../../../problems/pool/pages/cross-2-ladakh-totals.md) · Verification: results agree; not verified by others
-- [The May NDVI columns in Table 2 are incompatible with the pooled correlations in Table 4](../../../problems/pool/pages/cross-2-ndvi-dates.md) · Verification: results agree; not verified by others

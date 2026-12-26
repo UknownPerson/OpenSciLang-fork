@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "statement": "设球壳半径为 [a,b]，无冲突互距为 [ℓ,u] 或至少 L。在余弦定理可对半径单调取界的前提下，三条平方弦长充分条件同时通过时，可应用本文的九方向上界。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/ef0fcfa6a045e676a4d664c32179e02e6b751b8d/problems/crystals/entries/lj-neighbor-shell.md#L74-L81",
+    "version": "ef0fcfa6a045e676a4d664c32179e02e6b751b8d",
+    "locator": "UknownPerson，lj-neighbor-shell 依据第二节“局部冲突”，CC BY 4.0。同版本 data.json 第 86–375 行的 shells 提供实际输入。本文第一、七节给出新的有理点积窗和三条平方弦长条件。"
+  },
+  "assumptions": [
+    "三维互异点，V(1)=-1 的长度单位。a2、b2、lo2、hi2、end2 分别是 a、b、ℓ、u、L 的平方，全用有理数，闭端点允许等号。",
+    "独立集只允许互距落入 [ℓ,u] 或 [L,∞)。本回放假定九点定理已经独立证明。"
+  ],
+  "falsifier": "若布尔值与分别检查 1−ℓ²/(2b²)≤0.530、1−u²/(2a²)≥0.469、1−L²/(2b²)≤−0.104 的合取不一致，则换算有误。",
+  "limitations": [
+    "只测三个充分条件及定义域。假值不排除其他论证仍能给出九点界。",
+    "不运行连续枚举，不验证共同中心条件、加权取样或能量证书。"
+  ],
+  "method": {
+    "name": "九方向上界的球壳平方弦长检验",
+    "description": "以外半径、内半径、外半径依次计算两条近角阈值和一条远角阈值。返回真表示充分条件通过。",
+    "variables": {
+      "a2": {
+        "type": "rational",
+        "unit": "1",
+        "description": "球壳内半径平方"
+      },
+      "b2": {
+        "type": "rational",
+        "unit": "1",
+        "description": "球壳外半径平方"
+      },
+      "lo2": {
+        "type": "rational",
+        "unit": "1",
+        "description": "近对最小互距平方"
+      },
+      "hi2": {
+        "type": "rational",
+        "unit": "1",
+        "description": "近对最大互距平方"
+      },
+      "end2": {
+        "type": "rational",
+        "unit": "1",
+        "description": "远对最小互距平方"
+      }
+    },
+    "domain": "0 < a2 < b2 and 0 < lo2 < hi2 < end2 and a2 + lo2 >= b2",
+    "expression": "50 * lo2 >= 47 * b2 and 500 * hi2 <= 531 * a2 and 125 * end2 >= 276 * b2",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "all-equalities",
+      "kind": "boundary",
+      "inputs": {
+        "a2": "1",
+        "b2": "1.05",
+        "lo2": "0.987",
+        "hi2": "1.062",
+        "end2": "2.3184"
+      },
+      "expected": true
+    },
+    {
+      "name": "just-inside",
+      "kind": "positive",
+      "inputs": {
+        "a2": "1",
+        "b2": "1.05",
+        "lo2": "0.987001",
+        "hi2": "1.061999",
+        "end2": "2.318401"
+      },
+      "expected": true
+    },
+    {
+      "name": "short-near",
+      "kind": "negative",
+      "inputs": {
+        "a2": "1",
+        "b2": "1.05",
+        "lo2": "0.986999",
+        "hi2": "1.062",
+        "end2": "2.3184"
+      },
+      "expected": false
+    },
+    {
+      "name": "long-near",
+      "kind": "negative",
+      "inputs": {
+        "a2": "1",
+        "b2": "1.05",
+        "lo2": "0.987",
+        "hi2": "1.062001",
+        "end2": "2.3184"
+      },
+      "expected": false
+    },
+    {
+      "name": "short-far",
+      "kind": "negative",
+      "inputs": {
+        "a2": "1",
+        "b2": "1.05",
+        "lo2": "0.987",
+        "hi2": "1.062",
+        "end2": "2.318399"
+      },
+      "expected": false
+    },
+    {
+      "name": "same-scaled-up",
+      "kind": "positive",
+      "inputs": {
+        "a2": "4",
+        "b2": "4.2",
+        "lo2": "3.948",
+        "hi2": "4.248",
+        "end2": "9.2736"
+      },
+      "expected": true
+    },
+    {
+      "name": "same-scaled-down",
+      "kind": "positive",
+      "inputs": {
+        "a2": "0.25",
+        "b2": "0.2625",
+        "lo2": "0.24675",
+        "hi2": "0.2655",
+        "end2": "0.5796"
+      },
+      "expected": true
+    },
+    {
+      "name": "scaled-negative",
+      "kind": "negative",
+      "inputs": {
+        "a2": "0.25",
+        "b2": "0.2625",
+        "lo2": "0.24675",
+        "hi2": "0.2655001",
+        "end2": "0.5796"
+      },
+      "expected": false
+    },
+    {
+      "name": "single-row-1",
+      "kind": "negative",
+      "inputs": {
+        "a2": "8968090000/10000000000",
+        "b2": "9584410000/10000000000",
+        "lo2": "8728791184/10000000000",
+        "hi2": "9793279521/10000000000",
+        "end2": "21172578064/10000000000"
+      },
+      "expected": false
+    },
+    {
+      "name": "rows-1-28",
+      "kind": "positive",
+      "inputs": {
+        "a2": "9300673600/10000000000",
+        "b2": "9584410000/10000000000",
+        "lo2": "9041917921/10000000000",
+        "hi2": "9793279521/10000000000",
+        "end2": "21931832836/10000000000"
+      },
+      "expected": true
+    },
+    {
+      "name": "rows-2-4",
+      "kind": "negative",
+      "inputs": {
+        "a2": "9059232400/10000000000",
+        "b2": "9517953600/10000000000",
+        "lo2": "8671893129/10000000000",
+        "hi2": "9888512481/10000000000",
+        "end2": "21034571089/10000000000"
+      },
+      "expected": false
+    },
+    {
+      "name": "all-36",
+      "kind": "positive",
+      "inputs": {
+        "a2": "9420643600/10000000000",
+        "b2": "9517953600/10000000000",
+        "lo2": "9183963889/10000000000",
+        "hi2": "9743664100/10000000000",
+        "end2": "22276756516/10000000000"
+      },
+      "expected": true
+    },
+    {
+      "name": "example-shell",
+      "kind": "example",
+      "inputs": {
+        "a2": "9216000000/10000000000",
+        "b2": "9801000000/10000000000",
+        "lo2": "9216000000/10000000000",
+        "hi2": "9777254400/10000000000",
+        "end2": "21667840000/10000000000"
+      },
+      "expected": true
+    },
+    {
+      "name": "zero-inner",
+      "kind": "invalid",
+      "inputs": {
+        "a2": "0",
+        "b2": "1",
+        "lo2": "1",
+        "hi2": "2",
+        "end2": "3"
+      }
+    },
+    {
+      "name": "inverted-near",
+      "kind": "invalid",
+      "inputs": {
+        "a2": "1",
+        "b2": "2",
+        "lo2": "3",
+        "hi2": "2",
+        "end2": "4"
+      }
+    },
+    {
+      "name": "no-monotonicity",
+      "kind": "invalid",
+      "inputs": {
+        "a2": "1",
+        "b2": "3",
+        "lo2": "1",
+        "hi2": "2",
+        "end2": "4"
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "radius-order-reversed",
+      "expression": "50 * lo2 >= 47 * a2 and 500 * hi2 <= 531 * b2 and 125 * end2 >= 276 * a2"
+    },
+    {
+      "name": "wrong-far-sign",
+      "expression": "50 * lo2 >= 47 * b2 and 500 * hi2 <= 531 * a2 and 125 * end2 >= 224 * b2"
+    },
+    {
+      "name": "require-strict-cuts",
+      "expression": "50 * lo2 > 47 * b2 and 500 * hi2 < 531 * a2 and 125 * end2 > 276 * b2"
+    }
+  ]
+}

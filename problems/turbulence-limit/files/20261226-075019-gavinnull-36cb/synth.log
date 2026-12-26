@@ -1,0 +1,23 @@
+(1) law recovery from noise-free data generated at the B-E fitted coefficients
+  gen=log  fit=log  coef=[3.028004 0.706337] (gen [3.028004 0.706337]) rms resid B-E=1.83e-15 obs-pred F=+0.00e+00 G=+0.00e+00
+  gen=log  fit=inv4 coef=[10.868666 16.425238] (gen [3.028004 0.706337]) rms resid B-E=3.12e-02 obs-pred F=+1.71e-01 G=+3.64e-01
+  gen=inv4 fit=log  coef=[3.058476 0.702111] (gen [10.863882 16.396643]) rms resid B-E=3.10e-02 obs-pred F=-1.66e-01 G=-3.57e-01
+  gen=inv4 fit=inv4 coef=[10.863882 16.396643] (gen [10.863882 16.396643]) rms resid B-E=1.26e-15 obs-pred F=-1.78e-15 G=-3.55e-15
+(2) peak extraction on actual grids, synthetic profile with known peak
+  true peak y+=16.9017 P=8.071932
+  B     dy+=2.217 grid err P=-8.21e-03 y=-0.667 | quad err P=+3.66e-03 y=+0.105
+  C     dy+=2.240 grid err P=-4.57e-03 y=-0.500 | quad err P=+2.98e-03 y=+0.124
+  D     dy+=2.241 grid err P=-4.45e-03 y=-0.493 | quad err P=+2.95e-03 y=+0.125
+  E     dy+=2.289 grid err P=-3.80e-04 y=-0.146 | quad err P=+1.23e-03 y=+0.152
+  F     dy+=2.273 grid err P=-1.22e-03 y=-0.260 | quad err P=+1.83e-03 y=+0.145
+  G     dy+=2.122 grid err P=-4.35e-03 y=-0.488 | quad err P=+2.57e-03 y=+0.110
+  C-FY  dy+=1.458 grid err P=-8.20e-04 y=-0.214 | quad err P=+5.43e-04 y=+0.058
+  C-L   dy+=2.242 grid err P=-4.37e-03 y=-0.489 | quad err P=+2.93e-03 y=+0.125
+  C-LL  dy+=2.239 grid err P=-4.71e-03 y=-0.507 | quad err P=+3.01e-03 y=+0.124
+(3) window sensitivity of quad peak on data
+  B: (5, 40): 14.48,7.4234 | (3, 30): 14.48,7.4234 | (8, 25): 14.48,7.4234 | (5, 100): 14.48,7.4234
+  C: (5, 40): 14.64,7.9728 | (3, 30): 14.64,7.9728 | (8, 25): 14.64,7.9728 | (5, 100): 14.64,7.9728
+  D: (5, 40): 14.78,8.3867 | (3, 30): 14.78,8.3867 | (8, 25): 14.78,8.3867 | (5, 100): 14.78,8.3867
+  E: (5, 40): 14.92,8.6997 | (3, 30): 14.92,8.6997 | (8, 25): 14.92,8.6997 | (5, 100): 14.92,8.6997
+  F: (5, 40): 15.06,9.0920 | (3, 30): 15.06,9.0920 | (8, 25): 15.06,9.0920 | (5, 100): 15.06,9.0920
+  G: (5, 40): 15.13,9.4040 | (3, 30): 15.13,9.4040 | (8, 25): 15.13,9.4040 | (5, 100): 15.13,9.4040

@@ -1,0 +1,24 @@
+case file rows Re_table Re_header y+_last | grid(y+,P) | quad(y+,P) ok | qlog(y+,P) | spline(y+,P) | dy+ edge max(y+>40) | wall log-slope
+C     stat_new/Pipe_profiles_Retau1140.dat 163 1132.2 1132.2 1116.6 | 14.252 7.9688 | 14.644 7.9728 True | 14.504 7.9704 | 14.462 7.9699 | 2.060 False 5.3621 | 1.973
+C-FY  stat_2025/Retau1140_FY/Pipe_profile_Retau1140_FY.dat 327 1132.2 1132.2 1126.0 | 13.900 7.8882 | 14.431 7.8961 True | 14.395 7.8946 | 14.384 7.8942 | 1.330 False 5.3214 | 1.966
+C-L   stat_2025/Retau1140_L/Pipe_profile_Retau1140_L.dat 163 1132.3 1132.3 1117.3 | 14.261 7.9806 | 14.634 7.9842 True | 14.493 7.9820 | 14.451 7.9815 | 2.061 False 5.3803 | 1.977
+C-LL  stat_2025/Retau1140_LL/Pipe_profile_Retau1140_LL.dat 163 1131.0 1131.0 1116.1 | 14.246 7.9689 | 14.616 7.9725 True | 14.476 7.9703 | 14.433 7.9698 | 2.059 False 5.3763 | 1.980
+C-FY - C: grid dP=-0.0805 quad dP=-0.0767 quad dy+=-0.213
+C-L - C: grid dP=+0.0118 quad dP=+0.0115 quad dy+=-0.010
+C-LL - C: grid dP=+0.0002 quad dP=-0.0003 quad dy+=-0.027
+C-FY decimated (offset 0): quad y+=14.655 P=7.8840 (full: 14.431 7.8961)
+C-FY decimated (offset 1): quad y+=14.661 P=7.9044 (full: 14.431 7.8961)
+fit B,C,D,E -> log F:pred=9.1735,obs-pred=-0.0815 G:pred=9.6656,obs-pred=-0.2616 | inv4 F:pred=9.0014,obs-pred=+0.0907 G:pred=9.2991,obs-pred=+0.1050
+fit B,C-FY,D,E -> log F:pred=9.1655,obs-pred=-0.0735 G:pred=9.6627,obs-pred=-0.2587 | inv4 F:pred=8.9884,obs-pred=+0.1036 G:pred=9.2882,obs-pred=+0.1158
+fit B,C-L,D,E -> log F:pred=9.1747,obs-pred=-0.0827 G:pred=9.6660,obs-pred=-0.2620 | inv4 F:pred=9.0033,obs-pred=+0.0887 G:pred=9.3007,obs-pred=+0.1033
+fit B,C-LL,D,E -> log F:pred=9.1736,obs-pred=-0.0816 G:pred=9.6656,obs-pred=-0.2616 | inv4 F:pred=9.0015,obs-pred=+0.0905 G:pred=9.2992,obs-pred=+0.1048
+total-stress residual max|uzur + dU/dy - (1-y/R)| (y+<=40 | 40<y+<0.9 Re_tau)
+  B     2.60e-03 | 2.79e-04
+  C     2.76e-03 | 3.09e-03
+  C-FY  8.69e-04 | 7.33e-04
+  C-L   2.86e-03 | 1.49e-04
+  C-LL  2.87e-03 | 5.35e-04
+  D     2.89e-03 | 5.29e-04
+  E     2.95e-03 | 2.49e-03
+  F     2.98e-03 | 3.57e-03
+  G     2.61e-03 | 4.78e-03

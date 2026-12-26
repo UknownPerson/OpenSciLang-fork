@@ -1,0 +1,15 @@
+analytic phase w1*T = 1.256637061436 rad; Table 1 check at r=0.5 below
+r=1.0   n=  8 u_mid=0.30901699 phase(sim)=1.256637061436 phase(Eq.33)=1.256637061436 dphi=-2.220446e-16 rad  E_20=1.66533e-16  lag/step=2.7756e-16
+r=0.5   n= 16 u_mid=0.30993873 phase(sim)=1.255667742057 phase(Eq.33)=1.255667742057 dphi=-9.693194e-04 rad  E_20=9.21732e-04  lag/step=6.0582e-05
+r=0.25  n= 32 u_mid=0.31016852 phase(sim)=1.255426042391 phase(Eq.33)=1.255426042391 dphi=-1.211019e-03 rad  E_20=1.15152e-03  lag/step=3.7844e-05
+r=0.125 n= 64 u_mid=0.31022592 phase(sim)=1.255365656718 phase(Eq.33)=1.255365656718 dphi=-1.271405e-03 rad  E_20=1.20893e-03  lag/step=1.9866e-05
+r->0  dphi=-1.291530e-03 rad
+accumulated phase lag at t=T: r=0.25 vs 0.5: +24.9350 %
+accumulated phase lag at t=T: r->0  vs 0.5: +33.2409 %
+middle-node error E_20:       r=0.25 vs 0.5: +24.9301 %
+lag per time step:            r=0.25 vs 0.5: -37.5325 %
+leading-order (1-r^2) ratio:  r=0.25 vs 0.5: +25.0000 %; r->0: +33.3333 %
+T=4e-04: relative change +24.9350 %
+T=8e-04: relative change +24.9350 %
+T=4e-03: relative change +24.9350 %
+frequency lag strictly decreasing in r on (0,1]: True ; lag at r=1: 2.956e-12 rad/s

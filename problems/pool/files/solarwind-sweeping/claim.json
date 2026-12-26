@@ -1,0 +1,238 @@
+{
+  "version": 1,
+  "statement": "按论文中标量波数随半径反比变化的假设，把式 (9) 两个尺度条件同时用于源地，给定正的流向余弦 t 和源地半径比 x，恰当 t²<a²x 且 t³x<b³ 时两条件均成立。",
+  "source": {
+    "url": "https://doi.org/10.5194/angeo-37-183-2019",
+    "version": "Annales Geophysicae 37 (2019), 183–199，正式出版版",
+    "locator": "p.187 式 (9)，p.189 图 3，pp.194–195 式 (36)–(45) 与第 5.4 节"
+  },
+  "assumptions": [
+    "同一标量角波数，垂直于磁场，忽略本征频率。k_s/k_q=x，n_s/n_q=x³，T_s/T_q=x²，B_s/B_q=x^(5/3)，v_i 正比于温度平方根。",
+    "无量纲输入为有理数，严格不等式，无舍入容差。两组频率为不同的条件算例。"
+  ],
+  "falsifier": "若直接计算 k_q λ_iq 和 k_q ρ_iq 均大于 1 而判据为假，或至少一项不大于 1 而判据为真，即推翻所述等价。",
+  "limitations": [
+    "判据只检验指定的两条波数下限。未检验真实太阳风中是否符合径向幂律、标量伸展或可忽略本征频率。"
+  ],
+  "method": {
+    "name": "solar-wind-stretched-wave",
+    "description": "检查源地惯性长度和离子回旋半径条件。平方或立方消除根式，各变量为正。",
+    "variables": {
+      "a": {
+        "type": "rational",
+        "unit": "1",
+        "description": "c f_m / (V f_pi,s)，同一速度及频率单位"
+      },
+      "b": {
+        "type": "rational",
+        "unit": "1",
+        "description": "v_i,s f_m / (V f_ci,s)，同一速度及频率单位"
+      },
+      "t": {
+        "type": "rational",
+        "unit": "1",
+        "description": "波矢与流向夹角余弦 cos α_s"
+      },
+      "x": {
+        "type": "rational",
+        "unit": "1",
+        "description": "源地半径与航天器半径之比 r_q/r_s"
+      }
+    },
+    "domain": "a > 0 and b > 0 and 0 < t <= 1 and 0 < x <= 1",
+    "expression": "t**2 < a**2 * x and t**3 * x < b**3",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "fc015-between",
+      "kind": "example",
+      "inputs": {
+        "a": "149896229/7200000000",
+        "b": "1/180",
+        "t": "1/125",
+        "x": "1/5"
+      },
+      "expected": true
+    },
+    {
+      "name": "fc015-small",
+      "kind": "negative",
+      "inputs": {
+        "a": "149896229/7200000000",
+        "b": "1/180",
+        "t": "1/125",
+        "x": "1/20"
+      },
+      "expected": false
+    },
+    {
+      "name": "fc015-large",
+      "kind": "negative",
+      "inputs": {
+        "a": "149896229/7200000000",
+        "b": "1/180",
+        "t": "1/125",
+        "x": "1/2"
+      },
+      "expected": false
+    },
+    {
+      "name": "fc022-between",
+      "kind": "positive",
+      "inputs": {
+        "a": "1648858519/54000000000",
+        "b": "1/180",
+        "t": "1/125",
+        "x": "1/5"
+      },
+      "expected": true
+    },
+    {
+      "name": "fc022-small",
+      "kind": "negative",
+      "inputs": {
+        "a": "1648858519/54000000000",
+        "b": "1/180",
+        "t": "1/125",
+        "x": "1/20"
+      },
+      "expected": false
+    },
+    {
+      "name": "fc022-large",
+      "kind": "negative",
+      "inputs": {
+        "a": "1648858519/54000000000",
+        "b": "1/180",
+        "t": "1/125",
+        "x": "1/2"
+      },
+      "expected": false
+    },
+    {
+      "name": "fc022-extra",
+      "kind": "positive",
+      "inputs": {
+        "a": "1648858519/54000000000",
+        "b": "1/180",
+        "t": "1/125",
+        "x": "1/10"
+      },
+      "expected": true
+    },
+    {
+      "name": "fc015-missing",
+      "kind": "negative",
+      "inputs": {
+        "a": "149896229/7200000000",
+        "b": "1/180",
+        "t": "1/125",
+        "x": "1/10"
+      },
+      "expected": false
+    },
+    {
+      "name": "inertial-equal",
+      "kind": "boundary",
+      "inputs": {
+        "a": "1/2",
+        "b": "1/2",
+        "t": "1/4",
+        "x": "1/4"
+      },
+      "expected": false
+    },
+    {
+      "name": "gyroradius-equal",
+      "kind": "boundary",
+      "inputs": {
+        "a": "3/4",
+        "b": "1/8",
+        "t": "1/4",
+        "x": "1/8"
+      },
+      "expected": false
+    },
+    {
+      "name": "same-radius",
+      "kind": "positive",
+      "inputs": {
+        "a": "1/2",
+        "b": "1/2",
+        "t": "1/4",
+        "x": 1
+      },
+      "expected": true
+    },
+    {
+      "name": "zero-cosine",
+      "kind": "invalid",
+      "inputs": {
+        "a": "149896229/7200000000",
+        "b": "1/180",
+        "t": 0,
+        "x": 1
+      }
+    },
+    {
+      "name": "zero-radius",
+      "kind": "invalid",
+      "inputs": {
+        "a": "149896229/7200000000",
+        "b": "1/180",
+        "t": "1/125",
+        "x": 0
+      }
+    },
+    {
+      "name": "outside",
+      "kind": "invalid",
+      "inputs": {
+        "a": "149896229/7200000000",
+        "b": "1/180",
+        "t": "1/125",
+        "x": 2
+      }
+    },
+    {
+      "name": "negative-speed-ratio",
+      "kind": "invalid",
+      "inputs": {
+        "a": "149896229/7200000000",
+        "b": "-1/180",
+        "t": "1/125",
+        "x": 1
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "inverted-radius",
+      "expression": "t**2 * x < a**2 and t**3 * x < b**3"
+    },
+    {
+      "name": "wrong-stretch",
+      "expression": "t**2 < a**2 * x and t**3 < b**3 * x"
+    },
+    {
+      "name": "wrong-cosine",
+      "expression": "t**2 < a**2 * x and x < (10*b*t)**3"
+    },
+    {
+      "name": "single-condition",
+      "expression": "t**3 * x < b**3"
+    },
+    {
+      "name": "relaxed-inertial",
+      "expression": "t**2 <= a**2 * x and t**3 * x < b**3"
+    },
+    {
+      "name": "relaxed-gyroradius",
+      "expression": "t**2 < a**2 * x and t**3 * x <= b**3"
+    }
+  ]
+}

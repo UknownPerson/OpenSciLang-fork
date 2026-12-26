@@ -427,11 +427,18 @@ def archived(problem):
     return problem in CONFIG.get("archives", [])
 
 
+def topic_order(problem):
+    """课题的排序依据。community.json 的 order 排在最前，last 排在最后，其余按编号排在中间。"""
+    first, last = CONFIG.get("order", []), CONFIG.get("last", [])
+    if problem in first:
+        return 0, first.index(problem), problem
+    return (2, last.index(problem), problem) if problem in last else (1, 0, problem)
+
+
 def problems(root=ROOT):
-    """活跃课题。community.json 的 order 中列出的排在前面。"""
-    first = CONFIG.get("order", [])
+    """活跃课题，按 topic_order 排列。"""
     names = [p.parent.parent.name for p in (root / "problems").glob("*/entries/*.md") if p.stem == p.parent.parent.name and not archived(p.stem)]
-    return sorted(names, key=lambda n: (first.index(n) if n in first else len(first), n))
+    return sorted(names, key=topic_order)
 
 
 def read_files(root=ROOT):

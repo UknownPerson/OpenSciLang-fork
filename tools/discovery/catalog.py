@@ -3,7 +3,7 @@ import json
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-from lib import CONFIG, archived, tr
+from lib import archived, topic_order, tr
 
 
 def unique_fields(pairs):
@@ -43,10 +43,9 @@ class Catalog:
     def __init__(self, w, notes=None, today=None):
         self.w = w
         self.today = today or datetime.now(timezone.utc).date().isoformat()
-        order = CONFIG.get("order", [])
         roots = [e.id for e in w.entries.values() if e.id == e.problem and not e.get("pool")
                  and not archived(e.problem) and not e.hidden]
-        self.topics = sorted(roots, key=lambda p: (order.index(p) if p in order else len(order), p))
+        self.topics = sorted(roots, key=topic_order)
         self._records = {}
         for topic in self.topics:
             items = [w.entries[i] for i in w.topic_records(topic) if i != topic and self.current(i)]
@@ -81,16 +80,17 @@ class Catalog:
         return self._records[topic]
 
     def featured(self):
-        """Rotate the available editorial picks weekly, sharing slots across topics."""
+        """Lead with the first listed topic. The others share the remaining slots in weekly rotation."""
         week = (date.fromisoformat(self.today).toordinal() - 1) // 7
         groups = {}
         for x in self.cases:
             groups.setdefault(self.topic(x), []).append(x)
-        topics = list(groups)
-        if len(topics) > 3:
-            start = week % len(topics)
-            topics = topics[start:] + topics[:start]
-        for topic in topics[:3]:
+        topics = [t for t in self.topics if t in groups]
+        lead, rest = topics[:1], topics[1:]
+        if len(rest) > 2:
+            start = week % len(rest)
+            rest = sorted((rest[start:] + rest[:start])[:2], key=topic_order)
+        for topic in lead + rest:
             group = groups[topic]
             choices = [x for x in group if "case" in self.notes.get(x.id, {})] or group
             yield choices[week % len(choices)]

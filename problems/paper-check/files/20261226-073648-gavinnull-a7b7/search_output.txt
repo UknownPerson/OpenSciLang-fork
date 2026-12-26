@@ -1,0 +1,179 @@
+
+EPMC [CITES:30347002_MED] hitCount=52
+   2026 None 10.1136/bmjgh-2024-018721 5-year survival rate and determinants of decreased survival among patients with breast can
+   2026 PMC13362469 10.3390/healthcare14132003 Knowledge, Attitudes, and Practices Regarding Breast Cancer Screening Among Females in Sau
+   2026 PMC12933140 10.1002/hsr2.71831 Breast Cancer Awareness and Screening Predictors in Young Saudi Women: Findings From a Cro
+   2026 PMC12890240 10.4103/sjmms.sjmms_328_25 Molecular Subtypes and Prognostic Biomarkers of Breast Carcinoma in Different Age Groups:
+   2025 PMC12752881 10.1155/ijbc/7289188 Awareness, Attitudes, and Barriers to Breast Cancer Screening Among Breast Screening Healt
+   2025 PMC11943982 10.3390/medsci13010024 Assessing Breast Cancer Awareness Among Women in Al Baha, Saudi Arabia: A Cross-Sectional
+   2025 PMC11816457 10.3390/healthcare13030278 Knowledge and Awareness of Obesity-Related Breast Cancer Risk Among Women in the Qassim Re
+   2025 PMC11800556 10.1186/s13690-025-01514-6 Predictors of survival rates among breast cancer patients in Ethiopia: a systematic review
+   2024 PMC11591763 10.3390/cancers16223740 An Integrated Multimodal-Based CAD System for Breast Cancer Diagnosis.
+   2024 PMC11420551 10.5339/qmj.2024.44 Predictors of thyroid cancer survival in Saudi Arabia: A retrospective 10-year analysis.
+   2024 PMC11284374 10.1016/j.heliyon.2024.e34506 Expression pattern analysis of the <i>MAGE</i> family genes in breast cancer patients and
+   2024 PMC11288493 10.15537/smj.2024.45.8.20230748 Magnetic resonance imaging of the breast: Could it be used as a screening test?
+   2024 PMC11152381 10.31557/apjcp.2024.25.3.977 Knowledge about Breast Cancer and Barriers to Screening among Saudi Women in Al-Baha Regio
+   2024 PMC11213396 10.4103/jfmpc.jfmpc_1720_23 Knowledge, awareness and attitude towards breast cancer: Risk factors, signs and screening
+   2024 PMC11095821 10.7759/cureus.58324 Factors Affecting Breast Cancer Screening Behavior Among Women in Saudi Arabia: A Retrospe
+   2024 None 10.2174/0109298673241301231023060322 Does Laterality in Breast Cancer still have the Importance to be Studied? A Meta-analysis
+   2024 PMC11055480 10.1177/23779608241248519 Knowledge of Non-Invasive Biomarkers of Breast Cancer, Risk Factors, and BSE Practices Amo
+   2024 PMC10878213 10.1177/11795549241228235 Breast Cancer in Young Women: Is It Different? A Single-Center Retrospective Cohort Study.
+   2023 PMC10656849 10.2147/bctt.s422369 Psychometric Properties and Factorial Analysis of the Arabic McGill-QoL Questionnaire in B
+   2024 None 10.1007/s00520-024-08368-8 Sleep quality and psychological disorders in breast cancer female patients receiving radio
+   2023 PMC10560091 10.7759/cureus.44858 The Relationship Between Knowledge and Practice of Postreproductive Women Toward Preventio
+   2023 PMC10700613 10.1016/j.heliyon.2023.e22406 Breast cancer classification based on convolutional neural network and image fusion approa
+   2023 PMC10590828 10.7759/cureus.45799 Analyzing Cardiovascular Characteristics of Patients Initially Diagnosed with Breast Cance
+   2023 PMC10560132 10.7759/cureus.44871 Evaluation of the Knowledge of the Most Common Cancers Among Health Students at Jazan Univ
+   2023 PMC10318506 10.1016/j.jtumed.2023.06.003 Visualizing breast cancer research trends in KSA: A bibliometric analysis.
+   2023 PMC10315099 10.7759/cureus.39872 Toxicity of Nab-Paclitaxel Compared to Paclitaxel in a Tertiary Hospital in Jeddah, Saudi
+   2023 PMC10334077 10.31557/apjcp.2023.24.3.1037 Study on Breast Cancer in Kazakhstan Using the Functional Time Series.
+   2023 PMC10016680 10.1371/journal.pone.0282916 Awareness level, knowledge and attitude towards breast cancer among staff and students of
+   2022 PMC9553108 10.2147/bctt.s373005 Factors Predicting Positive Sentinel Lymph Node Biopsy in Clinically Node-Negative Breast
+   2022 PMC10043913 10.15537/smj.2022.43.11.20220269 Evaluation of participation and performance indicators in a breast cancer screening progra
+   2022 PMC9467781 10.1155/2022/1832346 Fatigue and Sleep Disturbance among Breast Cancer Patients during Treatment in Saudi Arabi
+   2022 PMC9648250 10.4103/jfmpc.jfmpc_1256_21 Breast cancer knowledge and screening behaviors of female teachers: A cross-sectional surv
+   2022 PMC9242822 10.1155/2022/8831011 Profile of Male Breast Cancer in Makkah Region of Saudi Arabia: A 4-Year Retrospective Ana
+   2022 PMC9019219 10.3389/fpubh.2022.841102 The Relationship Between e-Health Literacy and Breast Cancer Literacy Among Saudi Women.
+   2021 PMC8573223 10.3389/fonc.2021.717759 MicroRNAs Role in Breast Cancer: Theranostic Application in Saudi Arabia.
+   2021 PMC8520403 10.11604/pamj.2021.39.267.30341 Clinical and histopathological features of breast tumors in women: a cross-sectional study
+   2021 PMC8233535 10.1016/j.jsps.2021.04.022 Ceramide expression in relation to breast cancer molecular subtypes in Saudi women.
+   2021 None 10.1097/ncc.0000000000000767 Mammography Self-efficacy Scale and Breast Cancer Fear Scale: Psychometric Properties of t
+   2021 PMC8021026 10.18632/oncotarget.27909 Landscape of somatic mutations in breast cancer: new opportunities for targeted therapies
+   2021 PMC7952233 10.2196/25404 Husbands' Knowledge of Breast Cancer and Their Wives' Attitudes and Practices Related to B
+   2021 None 10.1016/j.imbio.2021.152068 The interplay of interleukin-17A and breast cancer tumor microenvironment as a novel immun
+   2020 None 10.1159/000509671 Evaluation of the Diagnostic and Predicative Values of 8-Iso-Prostaglandin F2α as a Biomar
+   2020 PMC8015601 10.17712/nsj.2020.5.20200009 Use of an intravenous port catheter for the delivery of intrathecal morphine in a terminal
+   2020 PMC8033134 10.31557/apjcp.2020.21.11.3235 Estrogen Receptor 1 Gene (ESR1) rs2234693 Polymorphism and Breast Cancer Risk in Saudi Wom
+   2021 None 10.1080/01443615.2020.1737662 Human papillomavirus: present and future perspective in Saudi Arabia.
+   2020 PMC7132831 10.1016/j.jsps.2020.02.004 Prevalence of the co-prescription of tamoxifen and CYP2D6 inhibitors in Saudi population:
+   2020 PMC7143184 10.3390/ijerph17062056 Socioeconomic Inequalities in Uptake of Breast Cancer Screening among Saudi Women: A Cross
+   2020 PMC7541878 10.31557/apjcp.2020.21.5.1415 Awareness of Breast Cancer among Female Students and Faculty from Najran University, Najra
+   2020 PMC7181245 10.3390/molecules25071553 Antiestrogenic Activity and Possible Mode of Action of Certain New Nonsteroidal Coumarin-4
+   2020 None 10.2174/1389201021666200318114817 Anticancer Potential of Calli Versus Seedling Extracts Derived from Rosmarinus officinalis
+   2019 PMC6806575 10.1186/s12905-019-0819-x Knowledge, attitudes, and practices related to breast cancer screening among female health
+   2019 PMC6747163 10.3390/ijerph16173089 Male Partners' Knowledge, Attitudes, and Perception of Women's Breast Cancer in Abha, Sout
+
+EPMC [CITES:30347002_MED AND "13.08"] hitCount=5
+   2025 PMC12752881 10.1155/ijbc/7289188 Awareness, Attitudes, and Barriers to Breast Cancer Screening Among Breast Screening Healt
+   2024 PMC11055480 10.1177/23779608241248519 Knowledge of Non-Invasive Biomarkers of Breast Cancer, Risk Factors, and BSE Practices Amo
+   2023 PMC10590828 10.7759/cureus.45799 Analyzing Cardiovascular Characteristics of Patients Initially Diagnosed with Breast Cance
+   2020 PMC7181245 10.3390/molecules25071553 Antiestrogenic Activity and Possible Mode of Action of Certain New Nonsteroidal Coumarin-4
+   2019 PMC6806575 10.1186/s12905-019-0819-x Knowledge, attitudes, and practices related to breast cancer screening among female health
+
+EPMC ["13.08%" AND "breast cancer" AND "Saudi"] hitCount=139
+   2026 PMC13590282 10.1002/cam4.72288 Prevalence and Determinants of Depression, Anxiety, and Quality of Life in Patients With B
+   2025 PMC12752881 10.1155/ijbc/7289188 Awareness, Attitudes, and Barriers to Breast Cancer Screening Among Breast Screening Healt
+   None PMC13878505 None ABC transporter genetic polymorphisms in cancer therapy: implications for anticancer drug
+   2026 PMC13139591 10.1038/s41598-026-43254-9 Synthesis, characterization, and biological activities of two new pyrazole Schiff base der
+   2026 PMC13459325 10.1186/s12889-026-27922-z Global diversities of disability caused by breast cancer in 204 countries and territories:
+   2025 PMC12590680 10.1186/s12935-025-04045-w Role of PRKCZ non-synonymous genetic variants in breast cancer development.
+   2026 PMC12896429 10.3390/diagnostics16030377 An Intelligent Hybrid Ensemble Model for Early Detection of Breast Cancer in Multidiscipli
+   2026 PMC13875068 10.3389/fcvm.2026.1942927 Cardioprotective interventions during anthracycline-based chemotherapy: a systematic revie
+   2024 None 10.1097/mnm.0000000000001888 18 F FDG PET/CT versus 99m Tc MDP Bone scintigraphy in imaging of metastatic osseous disea
+   2026 PMC12805330 10.1039/d5ra07556d Design, synthesis, &lt;i&gt;in silico&lt;/i&gt; studies, and antiproliferative activity of
+   2026 PMC13264772 10.21037/gs-2026-1-0047 Spatial concordance patterns of breast and thyroid cancer based on burden inequalities and
+   2026 PMC13711385 10.1039/d6ra05385h New sulfonamide derivatives as HDAC inhibitors and apoptosis inducers: design, synthesis,
+   2025 PMC12151475 10.1371/journal.pone.0325255 Multiscale computational evaluation of Vitex trifolia phytochemicals as VEGFR2 inhibitors
+   2025 PMC12081804 10.1007/s12672-025-02491-6 Design, synthesis, molecular docking and molecular dynamics studies of some 3-methoxy flav
+   2025 PMC12131314 10.1039/d5ra02384j Design, synthesis and cytotoxic research of a novel antitumor model based on acrylamide-PA
+   2026 PMC12985228 10.3390/healthcare14050641 Breathing Exercise for Chronic Pain Management in Breast Cancer Survivors: Feasibility Out
+   2025 PMC12620255 10.1111/1759-7714.70186 Burden of Breast Cancer and Its Attributable Risk Factors in the Belt and Road Initiative
+   2025 PMC12464419 10.1177/17455057251351411 The relationships among health-promoting lifestyle behaviors and perceived stress in women
+   2025 PMC12472897 10.3390/ph18091365 Association of &lt;i&gt;ABCG2&lt;/i&gt; Polymorphisms with Methotrexate Efficacy and Toxic
+   2025 PMC11890034 10.7717/peerj.18987 The extended impact of the COVID-19 pandemic on medical imaging case volumes: a retrospect
+   2026 PMC13476175 10.1002/bmc.70596 In Vivo Evaluation of Coriandrum sativum Extract Against Murine Eimeria papillata Infectio
+   2023 PMC10590828 10.7759/cureus.45799 Analyzing Cardiovascular Characteristics of Patients Initially Diagnosed with Breast Cance
+   2024 PMC11055480 10.1177/23779608241248519 Knowledge of Non-Invasive Biomarkers of Breast Cancer, Risk Factors, and BSE Practices Amo
+   2026 PMC12794840 10.1039/d5ra07680c Design, synthesis, and multi-target anticancer evaluation of 1,3-thiazolodin-4-one analogu
+   2025 PMC12185484 10.3389/fmicb.2025.1609361 Endophytic &lt;i&gt;Trichoderma asperellum&lt;/i&gt; WNZ-21 produces novel bioactives with
+   2022 PMC9234708 10.1016/j.sjbs.2022.103340 Biomineralization associated alkaline phosphatase as a potential marker of bone metastasis
+   2025 PMC12655695 10.3390/ph18111770 Development of New Pyrazolo [3,4-&lt;i&gt;b&lt;/i&gt;]Pyridine Derivatives as Potent Anti-
+   2023 PMC10598785 10.3389/fchem.2023.1273149 <i>In silico</i> and <i>in vitro</i> study of bioactive compounds of <i>Nigella sativa</i>
+   2024 PMC11088007 10.1186/s12885-024-12211-y Survey of awareness and beliefs about cancer (ABC) in Tehran Province, Iran.
+   2023 PMC10642394 10.3389/fphar.2023.1285258 From seeds to survival rates: investigating <i>Linum usitatissimum</i>'s potential against
+   2024 PMC11211883 10.1016/j.heliyon.2024.e32935 Determinants of knowledge and perception about menopause among Saudi women: A cross-sectio
+   2022 PMC9128062 10.1177/15347354221099537 Curcumin and Thymoquinone Combination Attenuates Breast Cancer Cell Lines' Progression.
+   2024 PMC11162240 10.2147/ppa.s448915 Assessment of Health-Related Quality of Life Among Patients with Chronic Diseases and Its
+   2022 PMC9554636 10.3389/fonc.2022.954179 Health-related quality of life in breast cancer patients in Asia: A meta-analysis and syst
+   2025 PMC11761329 10.1016/j.heliyon.2024.e41615 A paradigmatic approach to the topological measure of babesiosis drugs and estimating phys
+   2025 PMC12006408 10.1038/s41598-025-96437-1 Predicting coronary heart disease with advanced machine learning classifiers for improved
+   2022 PMC9026478 10.3390/diagnostics12040789 Evaluation of Expressed MicroRNAs as Prospective Biomarkers for Detection of Breast Cancer
+   2025 PMC12325606 10.1038/s41598-025-99845-5 Role of metabolomic changes in diagnosis and assessment of treatment response in acute mye
+   2022 PMC8817891 10.1155/2022/9997212 Serum-Based lncRNA ANRIL, TUG1, UCA1, and HIT Expressions in Breast Cancer Patients.
+   2022 PMC8872191 10.3390/healthcare10020196 Potential Association between the Use of Anabolic Steroids and COVID-19 Infection.
+   2026 PMC13269990 10.1177/10732748261460115 Global Burden of Early-Onset Gastrointestinal Cancers Among Core Labor Force From 1990 to
+   2018 PMC6197663 10.1371/journal.pone.0206148 Breast cancer mortality in Saudi Arabia: Modelling observed and unobserved factors.
+   2023 PMC10431697 10.1021/acsomega.3c01462 Design, Synthesis, ADME, and Anticancer Studies of Newer <i>N</i>-Aryl-5-(3,4,5-Trifluorop
+   2024 PMC11613454 10.1021/acs.jmedchem.4c01894 4-(Pyrazolyl)benzenesulfonamide Ureas as Carbonic Anhydrases Inhibitors and Hypoxia-Mediat
+   2022 PMC9549494 10.1111/jcmm.17512 Interaction between HER2 and ATM predicts poor survival in bladder cancer patients.
+   2019 PMC6745227 10.31557/apjcp.2019.20.7.2015 Global Trend of Breast Cancer Mortality Rate: A 25-Year Study.
+   2023 PMC9963656 10.3390/pharmaceutics15020457 Synthesis, Molecular Docking, and Bioactivity Study of Novel Hybrid Benzimidazole Urea Der
+   2026 PMC13136504 10.1002/hsr2.72446 Soft Tissue Sarcoma Burden and Research Productivity: Global Patterns and Disparities, 199
+   2025 PMC12391391 10.1038/s41467-025-62943-z The balance between B55α and Greatwall expression levels predicts sensitivity to Greatwall
+   2026 PMC12926871 10.1039/d5ra08795c Efficient removal of the ciprofloxacin drug using an electrospun Co/Al-layered double hydr
+   2020 PMC7181245 10.3390/molecules25071553 Antiestrogenic Activity and Possible Mode of Action of Certain New Nonsteroidal Coumarin-4
+   2023 PMC10205772 10.1016/j.jsps.2023.04.027 Neuropharmacological and antiproliferative activity of <i>Tetrastigma leucostaphyllum</i>
+   2019 PMC6806575 10.1186/s12905-019-0819-x Knowledge, attitudes, and practices related to breast cancer screening among female health
+   2021 PMC8112600 10.7759/cureus.14347 Metaplastic Breast Carcinoma: Clinicopathological Parameters and Prognostic Profile.
+   2025 PMC11745974 10.1016/j.neo.2024.101114 Global, regional, and national burden of very early-onset colorectal cancer and its risk f
+   2023 PMC10728220 10.1038/s41598-023-48494-7 Novel 3-(pyrazol-4-yl)-2-(1H-indole-3-carbonyl)acrylonitrile derivatives induce intrinsic
+   2022 PMC9146896 10.3390/ph15050494 Uracil as a Zn-Binding Bioisostere of the Allergic Benzenesulfonamide in the Design of Qui
+   2021 PMC8003321 10.3390/molecules26061706 5-Aryl-1-Arylideneamino-1<i>H</i>-Imidazole-2(3<i>H</i>)-Thiones: Synthesis and In Vitro A
+   2017 PMC5773779 10.22034/apjcp.2017.18.11.2971 Breast Cancer Risk Assessment Using the Gail Model and It’s Predictors in Saudi Women
+   2023 PMC10243056 10.1186/s12962-023-00442-y Estimation of the value of curative therapies in oncology: a willingness-to-pay study in C
+   2021 PMC8400916 10.3390/pharmaceutics13081310 Mild Hyperthermia Responsive Liposomes for Enhanced In Vitro and In Vivo Anticancer Effica
+   2021 PMC8594563 10.7759/cureus.18837 The Practice of Pain Assessment and Management in a Tertiary Oncology Center.
+   2015 PMC4673370 10.15537/smj.2015.11.13604 Decline in menarcheal age among Saudi girls.
+   2024 PMC11179020 10.2196/55121 Evaluation and Comparison of Academic Impact and Disruptive Innovation Level of Medical Jo
+   2022 PMC9104455 10.3390/molecules27092797 The Role of <i>Cannabis sativa</i> L. as a Source of Cannabinoids against Coronavirus 2 (S
+   2025 PMC12827019 10.1111/hir.12584 Evaluating inclusiveness and diversity in health misinformation correction research: A sco
+   2023 PMC10440574 10.1016/j.sjbs.2023.103769 Indian jujube a potential fruit tree to improve the livelihood.
+   2023 PMC9848300 10.1080/14756366.2022.2157411 Discovery of novel enasidenib analogues targeting inhibition of mutant isocitrate dehydrog
+   2023 PMC10180490 10.3390/molecules28093664 New Indazol-Pyrimidine-Based Derivatives as Selective Anticancer Agents: Design, Synthesis
+   2023 PMC9848257 10.1080/14756366.2022.2157825 Design and synthesis of novel rigid dibenzo[<i>b,f</i>]azepines through ring closure techn
+   2021 PMC8305386 10.3390/e23070859 Measuring the Effectiveness of Adaptive Random Forest for Handling Concept Drift in Big Da
+   2021 PMC8620390 10.3390/ph14111114 New Multi-Targeted Antiproliferative Agents: Design and Synthesis of IC261-Based Oxindoles
+   2022 PMC9716094 10.3389/fchem.2022.1039176 Synthesis of novel amidines <i>via</i> one-pot three component reactions: Selective topois
+   2022 PMC9818270 10.3390/cancers15010152 Phytochemical Compounds and Anticancer Activity of <i>Cladanthus mixtus</i> Extracts from
+   2019 PMC6480224 10.3390/molecules24071332 Synthesis of Pyridine-Dicarboxamide-Cyclohexanone Derivatives: Anticancer and α-Glucosidas
+   2022 PMC9698773 10.3390/ph15111416 Design, Synthesis, Molecular Modeling, and Anticancer Evaluation of New VEGFR-2 Inhibitors
+   2020 PMC7288071 10.3390/molecules25102346 <i>Bacillus amyloliquefaciens</i> RWL-1 as a New Potential Strain for Augmenting Biochemic
+   2022 PMC9038170 10.1245/s10434-022-11828-2 Society of Surgical Oncology SSO 2022 - International Conference on Surgical Cancer Care.
+   2022 PMC9458111 10.3390/molecules27175688 New 1,2,3-Triazole-Coumarin-Glycoside Hybrids and Their 1,2,4-Triazolyl Thioglycoside Anal
+   2023 PMC10233278 10.3389/fcvm.2023.1055223 Association between android fat mass, gynoid fat mass and cardiovascular and all-cause mor
+   2025 PMC12312251 10.1186/s12919-025-00328-2 Proceedings of the 6th National Big Data Health Science Conference : Columbia, SC, USA. 13
+   2021 PMC8197120 10.3390/molecules26113121 Synthesis and Characterization of Some New Quinoxalin-2(<i>1H</i>)one and 2-Methyl-3<i>H</
+   2018 PMC6117288 10.1016/j.sjbs.2018.03.001 Antimicrobial, anticoagulant, and cytotoxic evaluation of multidrug resistance of new 1,4-
+   2020 PMC7698532 10.3390/molecules25225381 A Comprehensive Review of Aminochalcones.
+   2020 PMC7729638 10.3390/molecules25235569 Design, Synthesis, and Molecular Docking of Paracyclophanyl-Thiazole Hybrids as Novel CDK1
+   2021 PMC8344243 10.1080/14756366.2021.1956488 Design, synthesis, docking, ADMET studies, and anticancer evaluation of new 3-methylquinox
+   2025 PMC12457634 10.1007/s40520-025-03119-z World Congress on Osteoporosis, Osteoarthritis and Musculoskeletal Diseases (WCO-IOF-ESCEO
+   2014 PMC4078903 10.1038/srep05410 Cytotoxic activity of acyl phloroglucinols isolated from the leaves of Eucalyptus cinerea
+   2021 PMC7889231 10.1080/14756366.2021.1883598 Discovery of new quinolines as potent colchicine binding site inhibitors: design, synthesi
+   2021 PMC8159141 10.3390/nu13051714 COVID-19 Disease Severity and Death in Relation to Vitamin D Status among SARS-CoV-2-Posit
+   2019 PMC7087703 10.1007/s00520-018-4345-4 Acupuncture for cancer-related fatigue in lung cancer patients: methodological and statist
+   2015 PMC4500822 10.1001/jamaoncol.2015.0735 The Global Burden of Cancer 2013.
+   2017 PMC5557401 10.2147/dddt.s140164 Isatin-benzoazine molecular hybrids as potential antiproliferative agents: synthesis and i
+   2015 PMC6272317 10.3390/molecules20058800 Design, synthesis and antitubercular activity of certain nicotinic Acid hydrazides.
+   2025 PMC11852728 10.3390/brainsci15020203 Challenging Cognitive Load Theory: The Role of Educational Neuroscience and Artificial Int
+   2019 PMC6876493 None Abstracts from the 52nd European Society of Human Genetics (ESHG) Conference: Posters
+   2026 PMC13191186 None E-Posters
+   2023 PMC10325883 10.7759/cureus.40061 The EAT-Lancet Commission's Planetary Health Diet Compared With the Institute for Health M
+   2025 PMC12435438 10.1002/cbdv.202500530 Ethnomedicinal Uses, Phytochemistry, Pharmacological Activities, and Toxicology of the Sub
+   2019 PMC7163613 10.1002/eji.201970400 17th International Congress of Immunology, 19-23 October 2019, Beijing, China.
+
+EPMC ["13.08% of all" AND "breast cancer"] hitCount=4
+   2025 PMC12752881 10.1155/ijbc/7289188 Awareness, Attitudes, and Barriers to Breast Cancer Screening Among Breast Screening Healt
+   2023 PMC10590828 10.7759/cureus.45799 Analyzing Cardiovascular Characteristics of Patients Initially Diagnosed with Breast Cance
+   2024 PMC11055480 10.1177/23779608241248519 Knowledge of Non-Invasive Biomarkers of Breast Cancer, Risk Factors, and BSE Practices Amo
+   2019 PMC6806575 10.1186/s12905-019-0819-x Knowledge, attitudes, and practices related to breast cancer screening among female health
+
+OpenAlex [cites:W2898082362,fulltext.search:13.08] count=6
+   2019 https://doi.org/10.1186/s12905-019-0819-x Knowledge, attitudes, and practices related to breast cancer screening among female health
+   2023 https://doi.org/10.7759/cureus.45799 Analyzing Cardiovascular Characteristics of Patients Initially Diagnosed with Breast Cance
+   2020 https://doi.org/10.3390/molecules25071553 Antiestrogenic Activity and Possible Mode of Action of Certain New Nonsteroidal Coumarin-4
+   2021 https://doi.org/10.23958/ijirms/vol06-i12/1279 The Association between Soy Food and Breast Cancer; a Multicenter Cross-Sectional Study at
+   2025 https://doi.org/10.1155/ijbc/7289188 Awareness, Attitudes, and Barriers to Breast Cancer Screening Among Breast Screening Healt
+   2024 https://doi.org/10.1177/23779608241248519 Knowledge of Non-Invasive Biomarkers of Breast Cancer, Risk Factors, and BSE Practices Amo
+
+OpenAlex cites:W2898082362 count = 114

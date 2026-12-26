@@ -1,0 +1,20 @@
+using predictions sha256 = 13735929b4903e7bc09faadd816455feacc05bf3b4d941ff8ae9f0484c9706cc
+case file rows Re_table Re_header y+_last | grid(y+,P) | quad(y+,P) ok | qlog(y+,P) | spline(y+,P) | dy+ edge max(y+>40) | wall log-slope
+F     stat_new/Pipe_profiles_Retau6000.dat 545 6006.4 6007.9 5990.0 | 14.460 9.0826 | 15.063 9.0920 True | 14.939 9.0882 | 14.891 9.0870 | 2.090 False 6.7987 | 1.993
+G     stat_new/Pipe_profiles_Retau12000.dat 1023 12054.5 12054.6 12031.0 | 14.372 9.3887 | 15.126 9.4040 True | 15.042 9.3997 | 15.008 9.3983 | 1.963 False 7.1338 | 1.995
+grid_P:log   F: obs=9.0826 pred=9.1684 obs-pred=-0.0858  G: obs=9.3887 pred=9.6602 obs-pred=-0.2715
+grid_P:inv4  F: obs=9.0826 pred=8.9962 obs-pred=+0.0864  G: obs=9.3887 pred=9.2937 obs-pred=+0.0950
+grid_P: prediction gap log-inv4 F=+0.1722 G=+0.3665
+quad_P:log   F: obs=9.0920 pred=9.1735 obs-pred=-0.0815  G: obs=9.4040 pred=9.6656 obs-pred=-0.2616
+quad_P:inv4  F: obs=9.0920 pred=9.0014 obs-pred=+0.0907  G: obs=9.4040 pred=9.2991 obs-pred=+0.1050
+quad_P: prediction gap log-inv4 F=+0.1722 G=+0.3665
+Re sensitivity log F: pred(table)=9.17355 pred(header)=9.17372
+Re sensitivity log G: pred(table)=9.66559 pred(header)=9.66560
+Re sensitivity inv4 F: pred(table)=9.00136 pred(header)=9.00148
+Re sensitivity inv4 G: pred(table)=9.29905 pred(header)=9.29905
+B-G fit log: p0=3.54528 p1=0.63290 resid=[-0.0495 -0.023   0.0397  0.0815  0.0401 -0.0888] rms=0.0587
+B-G fit inv4: p0=11.03497 p1=17.34272 resid=[ 0.0641 -0.0724 -0.0457  0.0029  0.027   0.0242] rms=0.0461
+B-G fits at Re_tau=12054.5: log=9.4928 inv4=9.3798 gap=+0.1130
+B-G fits at Re_tau=24000: log=9.9286 inv4=9.6416 gap=+0.2870
+B-G fits at Re_tau=50000: log=10.3932 inv4=9.8752 gap=+0.5180
+B-G fits at Re_tau=100000: log=10.8319 inv4=10.0597 gap=+0.7721

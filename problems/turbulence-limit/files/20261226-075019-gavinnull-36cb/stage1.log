@@ -1,0 +1,10 @@
+case file rows Re_table Re_header y+_last | grid(y+,P) | quad(y+,P) ok | qlog(y+,P) | spline(y+,P) | dy+ edge max(y+>40) | wall log-slope
+B     stat_new/Pipe_profiles_Retau500.dat 95 495.6 495.6 483.0 | 14.107 7.4196 | 14.482 7.4234 True | 14.343 7.4210 | 14.312 7.4207 | 2.039 False 4.3257 | 1.948
+C     stat_new/Pipe_profiles_Retau1140.dat 163 1132.2 1132.2 1116.6 | 14.252 7.9688 | 14.644 7.9728 True | 14.504 7.9704 | 14.462 7.9699 | 2.060 False 5.3621 | 1.973
+D     stat_new/Pipe_profiles_Retau2000.dat 242 1972.0 1972.0 1955.1 | 14.258 8.3794 | 14.784 8.3867 True | 14.655 8.3833 | 14.613 8.3825 | 2.061 False 5.9217 | 1.983
+E     stat_new/Pipe_profiles_Retau3000.dat 326 3026.8 3027.3 3008.4 | 14.560 8.6966 | 14.916 8.6997 True | 14.770 8.6976 | 14.715 8.6971 | 2.104 False 6.2836 | 1.988
+grid_P:log   p0=3.02610 p1=0.70597 resid=[ 0.0124 -0.0216 -0.0027  0.012 ] pred F=9.1684 G=9.6602
+grid_P:inv4  p0=10.85759 p1=16.38634 resid=[ 0.0349 -0.0639 -0.0192  0.0482] pred F=8.9962 G=9.2937
+quad_P:log   p0=3.02800 p1=0.70634 resid=[ 0.0121 -0.0221 -0.0001  0.0102] pred F=9.1735 G=9.6656
+quad_P:inv4  p0=10.86388 p1=16.39664 resid=[ 0.0347 -0.0644 -0.0166  0.0464] pred F=9.0014 G=9.2991
+predictions saved, sha256 = 13735929b4903e7bc09faadd816455feacc05bf3b4d941ff8ae9f0484c9706cc

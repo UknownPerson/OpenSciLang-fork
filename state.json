@@ -15463,7 +15463,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -15694,5 +15694,28 @@
   "files": [],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261226-063733-gavinnull-7084.md"
+ },
+ {
+  "id": "macro-review-16",
+  "problem": "ai-collaboration",
+  "title": "AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261226-071352",
+  "up": "ai-prior-exposure",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "protocol.json",
+   "recompute.py",
+   "responses.json"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-collaboration/entries/macro-review-16.md"
  }
 ]

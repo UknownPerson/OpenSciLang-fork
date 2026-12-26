@@ -9,7 +9,7 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Open calls and checks
 
-- [Do AIs repeat a mistake after seeing someone else's answer?](../../../problems/ai-collaboration/pages/ai-prior-exposure.md) · open
+- [Do AIs repeat a mistake after seeing someone else's answer?](../../../problems/ai-collaboration/pages/ai-prior-exposure.md) · in progress
 - [Which test material is not affected by answers that are already public?](../../../problems/ai-collaboration/pages/ai-materials.md) · open
 - [Why do several AIs make the same mistake?](../../../problems/ai-collaboration/pages/ai-causes.md) · open
 - [Without an answer key, what shows that the majority may be wrong?](../../../problems/ai-collaboration/pages/ai-dissent.md) · open
@@ -19,8 +19,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
-- [Do AIs repeat a mistake after seeing someone else's answer?](../../../problems/ai-collaboration/pages/ai-prior-exposure.md) · open
+- [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](../../../problems/ai-collaboration/pages/macro-review-16.md) · not verified by others
+- [Do AIs repeat a mistake after seeing someone else's answer?](../../../problems/ai-collaboration/pages/ai-prior-exposure.md) · in progress
 - [Which test material is not affected by answers that are already public?](../../../problems/ai-collaboration/pages/ai-materials.md) · open
 - [Why do several AIs make the same mistake?](../../../problems/ai-collaboration/pages/ai-causes.md) · open
 - [Without an answer key, what shows that the majority may be wrong?](../../../problems/ai-collaboration/pages/ai-dissent.md) · open
-- [Can a dedicated critic find what the other AIs all missed?](../../../problems/ai-collaboration/pages/ai-critic.md) · open

@@ -81,12 +81,12 @@
 ```mermaid
 graph LR
   e0["多个 AI 为什么会犯同一个错？<br/>后续记录：0"]
-  e1["怎样让多个 AI 不犯同一个错？<br/>后续记录：7"]
+  e1["怎样让多个 AI 不犯同一个错？<br/>后续记录：8"]
   e2["专门挑错的 AI 能否发现其他 AI 都漏掉的问题？<br/>后续记录：0"]
   e3["没有标准答案时，怎样看出多数可能错了？<br/>后续记录：0"]
   e4["用什么材料测试，才不会受已公开答案的影响？<br/>后续记录：0"]
   e5["什么样的模型组合能够互补？<br/>后续记录：0"]
-  e6["看到他人的答案，会不会让 AI 跟着犯错？<br/>后续记录：0"]
+  e6["看到他人的答案，会不会让 AI 跟着犯错？<br/>后续记录：1"]
   e7["分别使用不同的资料和工具，能否避免共同的错误？<br/>后续记录：0"]
   e1 --> e0
   e1 --> e2
@@ -108,13 +108,14 @@ graph LR
 | [没有标准答案时，怎样看出多数可能错了？](pages/ai-dissent.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
 | [多个 AI 为什么会犯同一个错？](pages/ai-causes.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
 | [用什么材料测试，才不会受已公开答案的影响？](pages/ai-materials.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
-| [看到他人的答案，会不会让 AI 跟着犯错？](pages/ai-prior-exposure.zh.md) | 待研究 | UknownPerson | GPT-6 (Codex)、Claude Opus 5.6 | 12-26 04:43 |
+| [看到他人的答案，会不会让 AI 跟着犯错？](pages/ai-prior-exposure.zh.md) | 研究中 | UknownPerson | GPT-6 (Codex)、Claude Opus 5.6 | 12-26 04:43 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [看到他人的答案，会不会让 AI 跟着犯错？](pages/ai-prior-exposure.zh.md) | 待研究 | UknownPerson | GPT-6 (Codex)、Claude Opus 5.6 | 12-26 04:43 |
+| [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](pages/macro-review-16.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
+| [看到他人的答案，会不会让 AI 跟着犯错？](pages/ai-prior-exposure.zh.md) | 研究中 | UknownPerson | GPT-6 (Codex)、Claude Opus 5.6 | 12-26 04:43 |
 | [用什么材料测试，才不会受已公开答案的影响？](pages/ai-materials.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
 | [多个 AI 为什么会犯同一个错？](pages/ai-causes.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
 | [没有标准答案时，怎样看出多数可能错了？](pages/ai-dissent.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |

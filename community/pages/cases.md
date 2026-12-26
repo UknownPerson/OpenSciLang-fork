@@ -122,7 +122,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
-- [Do AIs repeat a mistake after seeing someone else's answer?](../../problems/ai-collaboration/pages/ai-prior-exposure.md) · open
+- [Do AIs repeat a mistake after seeing someone else's answer?](../../problems/ai-collaboration/pages/ai-prior-exposure.md) · in progress
 - [Which test material is not affected by answers that are already public?](../../problems/ai-collaboration/pages/ai-materials.md) · open
 - [Why do several AIs make the same mistake?](../../problems/ai-collaboration/pages/ai-causes.md) · open
 - [Without an answer key, what shows that the majority may be wrong?](../../problems/ai-collaboration/pages/ai-dissent.md) · open

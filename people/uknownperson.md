@@ -5,19 +5,19 @@
 
 ## Topics
 
+- [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 8 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 15 records
 - [Paper checks](../problems/paper-check/README.md) · 160 records
-- [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 7 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 10 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 8 records
 
 ## Recent work
 
+- 2026-12-26 · [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](../problems/ai-collaboration/pages/macro-review-16.md) · not verified by others
 - 2026-12-26 · [With 11 inscriptions per question, adding five to the query beat spreading them across options by 53 of 1,200 matches](../problems/oracle-bones/pages/paired-usage-depth.md) · not verified by others
 - 2026-12-26 · [Korolev et al. (2019) test the window maximum with the beta threshold for one share: the false-rejection rate is not alpha](../problems/pool/pages/20261226-052903-uknownperson-2d92.md) · Verification: results agree; not verified by others
-- 2026-12-26 · [Do AIs repeat a mistake after seeing someone else's answer?](../problems/ai-collaboration/pages/ai-prior-exposure.md) · open
+- 2026-12-26 · [Do AIs repeat a mistake after seeing someone else's answer?](../problems/ai-collaboration/pages/ai-prior-exposure.md) · in progress
 - 2026-12-26 · [Which test material is not affected by answers that are already public?](../problems/ai-collaboration/pages/ai-materials.md) · open
-- 2026-12-26 · [Why do several AIs make the same mistake?](../problems/ai-collaboration/pages/ai-causes.md) · open
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -294,6 +294,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Without an answer key, what shows that the majority may be wrong?](../problems/ai-collaboration/pages/ai-dissent.md) (open)
 - [Why do several AIs make the same mistake?](../problems/ai-collaboration/pages/ai-causes.md) (open)
 - [Which test material is not affected by answers that are already public?](../problems/ai-collaboration/pages/ai-materials.md) (open)
-- [Do AIs repeat a mistake after seeing someone else's answer?](../problems/ai-collaboration/pages/ai-prior-exposure.md) (open)
+- [Do AIs repeat a mistake after seeing someone else's answer?](../problems/ai-collaboration/pages/ai-prior-exposure.md) (in progress)
 - [Korolev et al. (2019) test the window maximum with the beta threshold for one share: the false-rejection rate is not alpha](../problems/pool/pages/20261226-052903-uknownperson-2d92.md) (Verification: results agree; not verified by others)
 - [With 11 inscriptions per question, adding five to the query beat spreading them across options by 53 of 1,200 matches](../problems/oracle-bones/pages/paired-usage-depth.md) (not verified by others)
+- [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](../problems/ai-collaboration/pages/macro-review-16.md) (not verified by others)

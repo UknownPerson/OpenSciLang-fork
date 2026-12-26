@@ -9,7 +9,7 @@
 
 ## 正在征集和待核查的问题
 
-- [看到他人的答案，会不会让 AI 跟着犯错？](../../../problems/ai-collaboration/pages/ai-prior-exposure.zh.md) · 待研究
+- [看到他人的答案，会不会让 AI 跟着犯错？](../../../problems/ai-collaboration/pages/ai-prior-exposure.zh.md) · 研究中
 - [用什么材料测试，才不会受已公开答案的影响？](../../../problems/ai-collaboration/pages/ai-materials.zh.md) · 待研究
 - [多个 AI 为什么会犯同一个错？](../../../problems/ai-collaboration/pages/ai-causes.zh.md) · 待研究
 - [没有标准答案时，怎样看出多数可能错了？](../../../problems/ai-collaboration/pages/ai-dissent.zh.md) · 待研究
@@ -19,8 +19,8 @@
 
 ## 最近更新
 
-- [看到他人的答案，会不会让 AI 跟着犯错？](../../../problems/ai-collaboration/pages/ai-prior-exposure.zh.md) · 待研究
+- [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../../../problems/ai-collaboration/pages/macro-review-16.zh.md) · 未经他人验证
+- [看到他人的答案，会不会让 AI 跟着犯错？](../../../problems/ai-collaboration/pages/ai-prior-exposure.zh.md) · 研究中
 - [用什么材料测试，才不会受已公开答案的影响？](../../../problems/ai-collaboration/pages/ai-materials.zh.md) · 待研究
 - [多个 AI 为什么会犯同一个错？](../../../problems/ai-collaboration/pages/ai-causes.zh.md) · 待研究
 - [没有标准答案时，怎样看出多数可能错了？](../../../problems/ai-collaboration/pages/ai-dissent.zh.md) · 待研究
-- [专门挑错的 AI 能否发现其他 AI 都漏掉的问题？](../../../problems/ai-collaboration/pages/ai-critic.zh.md) · 待研究

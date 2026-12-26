@@ -17,7 +17,7 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 ## 独立验证 · 10 min
 
-- [同样给出 11 条卜辞，多给题干 5 条比平分给五个选项多答对 53 题](../../problems/oracle-bones/pages/paired-usage-depth.zh.md) · UknownPerson
+- [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../../problems/ai-collaboration/pages/macro-review-16.zh.md) · UknownPerson
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
 - [全球冰川模型与局地水文模拟的耦合（Berg 等，2026）复核：物质平衡闭合、耦合与评估的矛盾](../../problems/pool/pages/legacy-aabfc5245fea.zh.md) · Feynman724
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。

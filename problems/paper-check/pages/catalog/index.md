@@ -85,7 +85,7 @@ Papers **10,000** · Papers linked to records **467** · Excluded from default s
 |---|---:|---:|---:|
 | [Sea level](sea.md) | 286 | 17 | [14](sea.md#pending) |
 | [Glaciers](glacier.md) | 286 | 37 | [30](glacier.md#pending) |
-| [Soil moisture](moisture.md) | 286 | 15 | [12](moisture.md#pending) |
+| [Soil moisture](moisture.md) | 286 | 15 | [11](moisture.md#pending) |
 | [Precipitation](rain.md) | 238 | 17 | [15](rain.md#pending) |
 | [Evapotranspiration](evap.md) | 286 | 23 | [19](evap.md#pending) |
 | [Aerosol optical depth](aerosol.md) | 285 | 22 | [20](aerosol.md#pending) |

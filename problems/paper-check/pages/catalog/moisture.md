@@ -17,7 +17,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 |---|---|---|---|
 | 2026 | [Calibration using downscaled and bias-corrected satellite soil-moisture data can improve watershed model representation of soil-moisture variability](https://doi.org/10.5194/hess-30-5999-2026)  | `moisture-8aec042ca4ab` | [1](../../../pool/pages/legacy-a2a5ba5f8c06.md) |
 | 2026 | [Global vegetation responses to wet and dry soil moisture extremes](https://doi.org/10.5194/bg-23-5117-2026)  | `moisture-0ee725e95f12` | [1](../../../pool/pages/legacy-b5749bf16038.md) |
-| 2026 | [Interpretable soil moisture prediction with a knowledge-guided deep learning approach](https://doi.org/10.5194/hess-30-2973-2026)  | `moisture-c659d7ab5b11` | [1](../../../pool/pages/legacy-ff4312c1844b.md) |
 | 2026 | [Next-generation Metop ASCAT surface soil moisture datasets from EUMETSAT H SAF](https://doi.org/10.5194/essd-18-4393-2026)  | `moisture-c42a90f14694` | [1](../../../pool/pages/legacy-052c59774930.md) |
 | 2026 | [Soil moisture monitoring with cosmogenic neutrons: an asset for the development and assessment of soil moisture products in the state of Brandenburg (Germany)](https://doi.org/10.5194/nhess-26-465-2026)  | `moisture-4ed1761818b8` | [1](../../../pool/pages/legacy-601a1351bf1f.md) |
 | 2025 | [Quantifying the potential of using Soil Moisture Active Passive (SMAP) soil moisture variability to predict subsurface water dynamics](https://doi.org/10.5194/hess-29-215-2025)  | `moisture-6b1889c9bd4d` | [1](../../../pool/pages/legacy-86ba988d2f86.md) |
@@ -47,6 +46,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2026 | [High-resolution soil moisture forecasts for drought early warning in Germany](https://doi.org/10.1088/1748-9326/aeb369)  | `moisture-bcdb3917ab1c` | — |
 | 2026 | [Incorporating Pedodiversity into Climate Change Assessments Through Soil Moisture Regime Projections](https://doi.org/10.3390/soilsystems10110152)  | `moisture-0a6da34393e1` | — |
 | 2026 | [Integrating the new variant OPTRAM and moisture-related indices for improved soil moisture prediction in Louisiana](https://doi.org/10.5194/isprs-archives-xlviii-m-10-2025-113-2026)  | `moisture-e410b3dfafa6` | — |
+| 2026 | [Interpretable soil moisture prediction with a knowledge-guided deep learning approach](https://doi.org/10.5194/hess-30-2973-2026)  | `moisture-c659d7ab5b11` | [1](../../../pool/pages/legacy-ff4312c1844b.md) |
 | 2026 | [Machine Learning-Based Soil Moisture Retrieval from Sentinel-1A Observations over the International Soil Moisture Networks](https://doi.org/10.3390/rs18121914)  | `moisture-35ac3779726b` | — |
 | 2026 | [Maximizing Agricultural Signal from Gap-Limited SMAP Observations: Does Gap-Free 1-km Soil Moisture Strengthen County-Level Soil Moisture–Yield Coupling Across CONUS?](https://doi.org/10.3390/agriculture16202242)  | `moisture-d96b3c85379b` | — |
 | 2026 | [Metal Halide-Based Microelectrode Sensors for Accurate Determination of Soil Moisture](https://doi.org/10.3390/agriculture16101047)  | `moisture-1b68786868fc` | — |

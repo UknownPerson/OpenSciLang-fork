@@ -9708,7 +9708,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -16934,6 +16934,29 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-092808-gavinnull-67d5.md"
+ },
+ {
+  "id": "20261226-093644-gavinnull-fc72",
+  "problem": "pool",
+  "title": "KG-NLNN 复核大多可复现，测试数据改变合并土壤水分归一化的站点为 4/20",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-093644",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-ff4312c1844b",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "fig9_unmix.py",
+   "recheck.py",
+   "recheck_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-093644-gavinnull-fc72.md"
  },
  {
   "id": "20261226-093755-gavinnull-6ec0",

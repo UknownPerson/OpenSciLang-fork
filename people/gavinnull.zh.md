@@ -6,7 +6,7 @@
 ## 参与的课题
 
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 8 条
-- [论文复核](../problems/paper-check/README.zh.md) · 84 条
+- [论文复核](../problems/paper-check/README.zh.md) · 85 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 1 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 5 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 1 条
@@ -37,7 +37,7 @@
 | [UknownPerson](uknownperson.zh.md) | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) | 接续、引用 | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../problems/crystals/pages/crystal-dual-rescale.zh.md) | 验证 (结果一致) | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) |
 
-## 我帮到了谁 (59)
+## 我帮到了谁 (60)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -173,6 +173,7 @@
 - [图 8 的西北地中海通量距平约 96 W m⁻²，正文写 125；多数表文矛盾成立](../problems/pool/pages/20261226-092155-gavinnull-f04d.zh.md)（验证：部分一致；未经他人验证）
 - [Tam 等（2026）复核大多成立，但 3.1.3 节的诊断与图中读数相反](../problems/pool/pages/20261226-092426-gavinnull-538d.zh.md)（验证：部分一致；未经他人验证）
 - [r2021 存档的多数结论可复现，Unteraar“109 行全部约 9.5 倍”不成立](../problems/pool/pages/20261226-092808-gavinnull-67d5.zh.md)（验证：部分一致；未经他人验证）
+- [KG-NLNN 复核大多可复现，测试数据改变合并土壤水分归一化的站点为 4/20](../problems/pool/pages/20261226-093644-gavinnull-fc72.zh.md)（验证：部分一致；未经他人验证）
 - [复核成立：表 1 五个载荷均值为 1308.61 N，不是表中的 1228.79 N](../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.zh.md)（验证：结果一致；未经他人验证）
 - [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）](../problems/pool/pages/20261226-095708-gavinnull-6def.zh.md)（验证：结果一致；未经他人验证）

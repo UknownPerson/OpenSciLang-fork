@@ -57,6 +57,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 - [瑞士冰川单点物质平衡数据集（Geibel 等，2022）复核：式 (2)、未使用的密度模型、Unteraar 单位相差 10 倍与跨论文一致性](../../../problems/pool/pages/legacy-71e3eaaafc0d.zh.md) · 已验证，结论有分歧
 - [逐小时沿海水位重建（Treu 等，2024）与 Watson（2022）复核：MDT 相差 1000 倍、缩放错误、验证与选择偏差、垂直地表运动](../../../problems/pool/pages/legacy-3a38a5a41bf6.zh.md) · 已验证，结论有分歧
 - [低云辐射反馈的气象驱动（Tam 等，2026）复核：气候敏感度符号、方差分解、表 F1 与代码](../../../problems/pool/pages/legacy-d39ada33bbbb.zh.md) · 已验证，结论有分歧
+- [知识引导深度学习预测土壤水分复核：KG-NLNN 方程、van Genuchten 单位、表格与 Zenodo 代码](../../../problems/pool/pages/legacy-ff4312c1844b.zh.md) · 已验证，结论有分歧
 - [海气通量表与气候平均值的核对](../../../problems/pool/pages/legacy-6fca9b24ab07.zh.md) · 已验证，结论有分歧
 - [表 4 各光伏配置与基准日发电量的回归方向](../../../problems/pool/pages/legacy-1bf947d3cd92.zh.md) · 已验证，结论有分歧
 - [海平面收支、垂直地表运动与质量控制计数](../../../problems/pool/pages/legacy-77e96c1c5afc.zh.md) · 已验证，结论有分歧

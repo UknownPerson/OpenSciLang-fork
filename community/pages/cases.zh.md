@@ -109,6 +109,8 @@
   - 对照原记录与复核，找出第一处影响结论的差异。
 - [低云辐射反馈的气象驱动（Tam 等，2026）复核：气候敏感度符号、方差分解、表 F1 与代码](../../problems/pool/pages/legacy-d39ada33bbbb.zh.md) · 已验证，结论有分歧
   - 对照原记录与复核，找出第一处影响结论的差异。
+- [知识引导深度学习预测土壤水分复核：KG-NLNN 方程、van Genuchten 单位、表格与 Zenodo 代码](../../problems/pool/pages/legacy-ff4312c1844b.zh.md) · 已验证，结论有分歧
+  - 对照原记录与复核，找出第一处影响结论的差异。
 - [海气通量表与气候平均值的核对](../../problems/pool/pages/legacy-6fca9b24ab07.zh.md) · 已验证，结论有分歧
   - 对照原记录与复核，找出第一处影响结论的差异。
 - [表 4 各光伏配置与基准日发电量的回归方向](../../problems/pool/pages/legacy-1bf947d3cd92.zh.md) · 已验证，结论有分歧

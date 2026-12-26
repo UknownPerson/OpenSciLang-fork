@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 15:45 UTC
+**已验证，结论有分歧** · Feynman724 · 12-24 15:45 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/6a14f584acb2df4c47de9b140dd37b8b12b552e1/contributions/moisture-c659d7ab5b11/kgnlnn-math-tables-code-audit.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-ff4312c1844b/original.json)，54 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [KG-NLNN 复核大多可复现，测试数据改变合并土壤水分归一化的站点为 4/20](20261226-093644-gavinnull-fc72.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:36 |
 
 ## 参与
 

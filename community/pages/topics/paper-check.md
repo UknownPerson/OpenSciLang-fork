@@ -57,6 +57,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied Eq. (1)/539 Density Model, 10x Unteraar Unit Corruption ＆ UG1 Cross-Paper Contr…](../../../problems/pool/pages/legacy-71e3eaaafc0d.md) · verified, conclusions differ
 - [Audit of Treu et al. (2024) HCC ＆ Watson (2022): 1000x MDT bug, unfixed rescale(data), validation/selection-bias errors, VLM confounding](../../../problems/pool/pages/legacy-3a38a5a41bf6.md) · verified, conclusions differ
 - [Audit ECS sign, variance partition, Table F1, and code in Tam et al. (2026)](../../../problems/pool/pages/legacy-d39ada33bbbb.md) · verified, conclusions differ
+- [Audit KG-NLNN equations, van Genuchten units, tables, and Zenodo code](../../../problems/pool/pages/legacy-ff4312c1844b.md) · verified, conclusions differ
 - [Checking a table of air–sea fluxes against climatological means](../../../problems/pool/pages/legacy-6fca9b24ab07.md) · verified, conclusions differ
 - [Direction of regression between daily energy of each photovoltaic configuration in Table 4 and the reference](../../../problems/pool/pages/legacy-1bf947d3cd92.md) · verified, conclusions differ
 - [Sea level budget, vertical land motion and quality control counts](../../../problems/pool/pages/legacy-77e96c1c5afc.md) · verified, conclusions differ

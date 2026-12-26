@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 06:37 UTC
+**verified, conclusions differ** · Feynman724 · 12-24 06:37 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/ocean-6602a725e289/bulk-flux-table-clim-audit.json).
 
@@ -36,6 +36,12 @@ This record is written in Chinese. Original title: 海气通量表与气候平�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-6fca9b24ab07/original.json), 41 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Fig. 8 shows a ~96 W m-2 NWM flux anomaly versus 125 in the text; most table-text inconsistencies hold](20261226-092155-gavinnull-f04d.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:21 |
 
 ## Participate
 

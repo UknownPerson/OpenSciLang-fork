@@ -18,15 +18,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (17)
+## How others responded to my work (18)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs f…](../problems/pool/pages/agua-negra-dod.md) | verification (results agree) | [DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler …](../problems/pool/pages/legacy-0293bd5ad897.md) |
+| [GavinNull](gavinnull.md) | [Fig. 8 shows a ～96 W m-2 NWM flux anomaly versus 125 in the text; most table-text inconsi…](../problems/pool/pages/20261226-092155-gavinnull-f04d.md) | verification (results partly agree) | [Checking a table of air–sea fluxes against climatological means](../problems/pool/pages/legacy-6fca9b24ab07.md) |
 | [GavinNull](gavinnull.md) | ["Reproduced: BLDFM's TSEI3 cubic-term sign is opposite to Appendix A and accounts for ＞99…](../problems/pool/pages/20261226-090619-gavinnull-fc7e.md) | verification (results agree) | [Audit of Schlutow et al. (2026) BLDFM: TSEI3 sign bug, linear-shooting blow-up, 1st-order…](../problems/pool/pages/legacy-10a86f24f99b.md) |
 | [UknownPerson](uknownperson.md) | [Solar wind spectra checked — a peak coefficient of 1/8 and an initial rise with both freq…](../problems/pool/pages/solarwind-sweeping.md) | verification (results agree) | [Quantitative audit of Treumann et al. (2019) solar-wind density spectra](../problems/pool/pages/legacy-01251d785481.md) |
 | [GavinNull](gavinnull.md) | [All 48 HVG λ values in Table 1 of Koikkalainen et al. (2025) reproduce from the public da…](../problems/pool/pages/20261226-081539-gavinnull-545c.md) | verification (results agree) | [Checking horizontal visibility graph exponents and complexity of solar activity series](../problems/pool/pages/legacy-594ae19f61b6.md) |
-| [GavinNull](gavinnull.md) | ["CAMELE metric audit holds: abstract RMSE is the MAE, Eq. (27) lacks the bias term, Fig. …](../problems/pool/pages/20261226-073840-gavinnull-e8bc.md) | verification (results agree) | [Checking sample pairing and the KGE metric in the CAMELE product](../problems/pool/pages/legacy-0863d3638fa9.md) |
 
 ## How I helped others (0)
 
@@ -66,7 +66,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Scope of applicability from Maxwell's equations to lumped circuits](../problems/pool/pages/legacy-bdaf1ce6967d.md) (not verified by others)
 - [Formulas and implementation of RainForest quantitative rainfall estimation](../problems/pool/pages/legacy-030a9a70dc6c.md) (not verified by others)
 - [Consistency of the Ångström exponent, radiative transfer model and Table 2 for POSP](../problems/pool/pages/legacy-68db47bc16a1.md) (not verified by others)
-- [Checking a table of air–sea fluxes against climatological means](../problems/pool/pages/legacy-6fca9b24ab07.md) (not verified by others)
+- [Checking a table of air–sea fluxes against climatological means](../problems/pool/pages/legacy-6fca9b24ab07.md) (verified, conclusions differ)
 - [Checking velocity derivatives and mass conservation in a neural network model of glaciers](../problems/pool/pages/legacy-406113f254d9.md) (not verified by others)
 - [Scope of Boyle's law for real gases and adiabatic conditions](../problems/pool/pages/legacy-d95d17f63efd.md) (not verified by others)
 - [Comparing PyEt evapotranspiration formulas with its code and evaluation metrics](../problems/pool/pages/legacy-b4c689839523.md) (not verified by others)

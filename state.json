@@ -9279,7 +9279,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -16838,6 +16838,30 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-091848-gavinnull-18ab.md"
+ },
+ {
+  "id": "20261226-092155-gavinnull-f04d",
+  "problem": "pool",
+  "title": "图 8 的西北地中海通量距平约 96 W m⁻²，正文写 125；多数表文矛盾成立",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-092155",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-6fca9b24ab07",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "digitize_fig678.py",
+   "digitize_output.txt",
+   "table_checks.py",
+   "table_checks_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-092155-gavinnull-f04d.md"
  },
  {
   "id": "20261226-093755-gavinnull-6ec0",

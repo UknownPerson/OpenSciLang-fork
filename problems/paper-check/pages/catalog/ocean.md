@@ -20,7 +20,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2026 | [Multi-satellite U-Net for high-resolution sea surface temperature reconstruction](https://doi.org/10.5194/os-22-4033-2026)  | `ocean-0707e3bbbd16` | [1](../../../pool/pages/legacy-47b4a255eb46.md) |
 | 2025 | [A climate data record of atmospheric moisture and sea surface temperature from satellite observations](https://doi.org/10.5194/essd-17-4651-2025)  | `ocean-c771fb765472` | [1](../../../pool/pages/legacy-16d86ac46e95.md) |
 | 2024 | [Intensified upwelling: normalized sea surface temperature trends expose climate change in coastal areas](https://doi.org/10.5194/os-20-1291-2024)  | `ocean-a0b190d88b56` | [1](../../../pool/pages/legacy-7e0c56b0e87b.md) |
-| 2023 | [Response of the sea surface temperature to heatwaves during the France 2022 meteorological summer](https://doi.org/10.5194/os-19-629-2023)  | `ocean-6602a725e289` | [1](../../../pool/pages/legacy-6fca9b24ab07.md) |
 | 2022 | [The bulk parameterizations of turbulent air–sea fluxes in NEMO4: the origin of sea surface temperature differences in a global model study](https://doi.org/10.5194/gmd-15-6873-2022)  | `ocean-a57f7363aa72` | [1](../../../pool/pages/legacy-f5ce607196e0.md) |
 | 2021 | [A new global gridded sea surface temperature data product based on multisource data](https://doi.org/10.5194/essd-13-2111-2021)  | `ocean-0328b862d50d` | [1](../../../pool/pages/legacy-058b8b1951b5.md) |
 | 2021 | [Comparison of a Smartfin with an Infrared Sea Surface Temperature Radiometer in the Atlantic Ocean](https://doi.org/10.3390/rs13050841)  | `ocean-acb564184b85` | [1](../../../pool/pages/legacy-4508aae3f680.md) |
@@ -178,6 +177,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2023 | [Prediction of Sea Surface Temperature in the South China Sea Based on Deep Learning](https://doi.org/10.3390/rs15061656)  | `ocean-fd32568a635f` | — |
 | 2023 | [Quantifying Multifrequency Ocean Altimeter Wind Speed Error Due to Sea Surface Temperature and Resulting Impacts on Satellite Sea Level Measurements](https://doi.org/10.3390/rs15133235)  | `ocean-cfd47eb65cbb` | — |
 | 2023 | [Reconstruction of Continuous High-Resolution Sea Surface Temperature Data Using Time-Aware Implicit Neural Representation](https://doi.org/10.3390/rs15245646)  | `ocean-f1b6dd3f729d` | — |
+| 2023 | [Response of the sea surface temperature to heatwaves during the France 2022 meteorological summer](https://doi.org/10.5194/os-19-629-2023)  | `ocean-6602a725e289` | [1](../../../pool/pages/legacy-6fca9b24ab07.md) |
 | 2023 | [Sea surface temperature evolution of the North Atlantic Ocean across the Eocene–Oligocene transition](https://doi.org/10.5194/cp-19-123-2023)  | `ocean-a6fdffaea38c` | — |
 | 2023 | [Seasonal cycle of sea surface temperature in the tropical Angolan Upwelling System](https://doi.org/10.5194/os-19-121-2023)  | `ocean-3e8806f3cf78` | — |
 | 2023 | [Short-Term Prediction of Global Sea Surface Temperature Using Deep Learning Networks](https://doi.org/10.3390/jmse11071352)  | `ocean-9ee46f4f4a39` | — |

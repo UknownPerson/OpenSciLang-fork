@@ -145,7 +145,7 @@
 | [Reconstruction of hourly coastal water levels and counterfactuals without sea level rise for impact attribution](https://doi.org/10.5194/essd-16-1121-2024) | [逐小时沿海水位重建（Treu 等，2024）与 Watson（2022）复核：MDT 相差 1000 倍、缩放错误、验证与选择偏差、垂直地表运动](legacy-3a38a5a41bf6.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
 | [Reducing cloud contamination in aerosol optical depth (AOD) measurements](https://doi.org/10.5194/amt-14-2787-2021) | [近邻算法实时估计中的单调性与尺度变换](legacy-5f2f0f89070b.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Rescue and homogenization of 140 years of glacier mass balance data in Switzerland](https://doi.org/10.5194/essd-14-3293-2022) | [瑞士冰川单点物质平衡数据集（Geibel 等，2022）复核：式 (2)、未使用的密度模型、Unteraar 单位相差 10 倍与跨论文一致性](legacy-71e3eaaafc0d.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [Response of the sea surface temperature to heatwaves during the France 2022 meteorological summer](https://doi.org/10.5194/os-19-629-2023) | [海气通量表与气候平均值的核对](legacy-6fca9b24ab07.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Response of the sea surface temperature to heatwaves during the France 2022 meteorological summer](https://doi.org/10.5194/os-19-629-2023) | [海气通量表与气候平均值的核对](legacy-6fca9b24ab07.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
 | [Retrieval of aerosol composition from spectral aerosol optical depth and optical properties using a machine learning ap…](https://doi.org/10.5194/amt-19-421-2026) | [由光谱光学厚度反演气溶胶成分复核：OEM 更新、平均核与自由度、Sy 缩放、数据泄漏与先验截面](legacy-f02fc958872a.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Reviews and syntheses: Eddy covariance-based evapotranspiration partitioning](https://doi.org/10.5194/bg-23-5313-2026) | [蒸散分割综述（Cochran 等，2026）复核：表 2 的矛盾、PP18 数据、引用归属与式 (8)、(15)](legacy-016450d9c51c.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [SMPD: a soil moisture-based precipitation downscaling method for high-resolution daily satellite precipitation estimati…](https://doi.org/10.5194/hess-27-169-2023) | [核对 SMPD 的降雨方程与临界成功指数](legacy-84e917684c7a.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -223,6 +223,7 @@
 | [复核成立：天顶角 70° 时臭氧空气质量因子比瑞利因子低 1.92%，上限 3.5 处差约 3.05%](20261226-080039-gavinnull-3d55.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:00 |
 | [复算一致：ACLOUD 230353 条记录的短波订正均值为 −30.45 W m⁻²](20261226-082943-gavinnull-fe0a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:29 |
 | [复核成立：松岛冰架两峰在给定容差内只容许双自由或双固定端的第 1、2 阶模](20261226-091629-gavinnull-6dae.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:16 |
+| [图 8 的西北地中海通量距平约 96 W m⁻²，正文写 125；多数表文矛盾成立](20261226-092155-gavinnull-f04d.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:21 |
 | [Agua Negra 冰川累计下降 8.99 米可复现，末期年率与表 6 不符](agua-negra-dod.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 09:39 |
 
 ## 参与

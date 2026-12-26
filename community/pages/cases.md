@@ -101,6 +101,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
   - Compare the record and its verification. Where do the results first diverge?
 - [Audit of Treu et al. (2024) HCC ＆ Watson (2022): 1000x MDT bug, unfixed rescale(data), validation/selection-bias errors, VLM confounding](../../problems/pool/pages/legacy-3a38a5a41bf6.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
+- [Checking a table of air–sea fluxes against climatological means](../../problems/pool/pages/legacy-6fca9b24ab07.md) · verified, conclusions differ
+  - Compare the record and its verification. Where do the results first diverge?
 - [Direction of regression between daily energy of each photovoltaic configuration in Table 4 and the reference](../../problems/pool/pages/legacy-1bf947d3cd92.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
 - [Sea level budget, vertical land motion and quality control counts](../../problems/pool/pages/legacy-77e96c1c5afc.md) · verified, conclusions differ

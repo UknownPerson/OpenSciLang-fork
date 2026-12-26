@@ -32,7 +32,7 @@ python3 tools/hub.py assist --minutes 30 --lang zh
   - 复查一处受影响的引用，检验去掉这项依据后推论是否成立。
 - [表 4 各光伏配置与基准日发电量的回归方向](../../problems/pool/pages/legacy-1bf947d3cd92.zh.md) · GavinNull
   - 独立重做一个有分歧的步骤，再对照双方的假设和结果。
-- [“叀……用”中间数动物字：44 条有，32 条不确定](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · UknownPerson
+- [表 4 中偏差的稀释效应与附录 A 的计算](../../problems/pool/pages/legacy-bd2ed6ba47e8.zh.md) · Feynman724
   - 独立重做一个有分歧的步骤，再对照双方的假设和结果。
 
 **可以交回**　差异所在、证据及其对结论的影响。

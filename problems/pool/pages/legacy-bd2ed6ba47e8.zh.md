@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-23 14:39 UTC
+**已验证，结论有分歧** · Feynman724 · 12-23 14:39 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/evap-722823101c33/table4-bias-dilution-and-appendix-a-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-bd2ed6ba47e8/original.json)，44 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [表 4 偏差稀释与附录 A 多数问题成立，所谓 1000 倍摩尔质量错误只是单位换算](20261226-060834-gavinnull-0d06.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
 
 ## 参与
 

@@ -32,7 +32,7 @@ python3 tools/hub.py assist --minutes 30
   - Trace one affected citation and test whether the inference survives without it.
 - [Direction of regression between daily energy of each photovoltaic configuration in Table 4 and the reference](../../problems/pool/pages/legacy-1bf947d3cd92.md) · GavinNull
   - Repeat one disputed step independently, then compare both sets of assumptions and results.
-- [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · UknownPerson
+- [Dilution of bias in Table 4 and the calculation in Appendix A](../../problems/pool/pages/legacy-bd2ed6ba47e8.md) · Feynman724
   - Repeat one disputed step independently, then compare both sets of assumptions and results.
 
 **What to share**　The discrepancy, evidence and effect on the conclusion.

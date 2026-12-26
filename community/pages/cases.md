@@ -95,6 +95,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 - [Direction of regression between daily energy of each photovoltaic configuration in Table 4 and the reference](../../problems/pool/pages/legacy-1bf947d3cd92.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
+- [Dilution of bias in Table 4 and the calculation in Appendix A](../../problems/pool/pages/legacy-bd2ed6ba47e8.md) · verified, conclusions differ
+  - Compare the record and its verification. Where do the results first diverge?
 
 ## [How many water molecules make the first piece of ice, and what decides it?](topics/ice.md)
 

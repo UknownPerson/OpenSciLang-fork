@@ -34,7 +34,6 @@
 | 2022 | [Correcting Thornthwaite potential evapotranspiration using a global grid of local coefficients to support temperature-based estimations of reference evapotranspiration and aridity indices](https://doi.org/10.5194/essd-14-163-2022)  | `evap-fbbcf040f820` | [1](../../../pool/pages/legacy-e356d06b5487.zh.md) |
 | 2021 | [Long-term variations in actual evapotranspiration over the Tibetan Plateau](https://doi.org/10.5194/essd-13-3513-2021)  | `evap-7f88abbb5369` | [1](../../../pool/pages/legacy-be0220429f34.zh.md) |
 | 2021 | [Synthesis of global actual evapotranspiration from 1982 to 2019](https://doi.org/10.5194/essd-13-447-2021)  | `evap-2a8a03a54c32` | [1](../../../pool/pages/legacy-7c8cc920e32e.zh.md) |
-| 2020 | [Evapotranspiration over agroforestry sites in Germany](https://doi.org/10.5194/bg-17-5183-2020)  | `evap-722823101c33` | [1](../../../pool/pages/legacy-bd2ed6ba47e8.zh.md) |
 | 2020 | [Irrigation Effect on Evapotranspiration (in Absheron)](https://doi.org/10.33619/2414-2948/60/21)  | `evap-590de83f895b` | [1](../../../pool/pages/legacy-bac4b15aad4d.zh.md) |
 | 2018 | [Historical gridded reconstruction of potential evapotranspiration for the UK](https://doi.org/10.5194/essd-10-951-2018)  | `evap-5c95afc0f025` | [1](../../../pool/pages/legacy-98ef89078314.zh.md) |
 
@@ -242,6 +241,7 @@
 | 2020 | [Evapotranspiration Estimation in the Sahel Using a New Ensemble-Contextual Method](https://doi.org/10.3390/rs12030380)  | `evap-2756fd2a4a40` | — |
 | 2020 | [Evapotranspiration Estimation with Small UAVs in Precision Agriculture](https://doi.org/10.3390/s20226427)  | `evap-5f89a9973091` | — |
 | 2020 | [Evapotranspiration Mapping for Forest Management in California's Sierra Nevada](https://doi.org/10.3389/ffgc.2020.00069)  | `evap-cede5282af44` | — |
+| 2020 | [Evapotranspiration over agroforestry sites in Germany](https://doi.org/10.5194/bg-17-5183-2020)  | `evap-722823101c33` | [1](../../../pool/pages/legacy-bd2ed6ba47e8.zh.md) |
 | 2020 | [Global assessment of how averaging over spatial heterogeneity in precipitation and potential evapotranspiration affects modeled evapotranspiration rates](https://doi.org/10.5194/hess-24-1927-2020)  | `evap-6082fee2b496` | — |
 | 2020 | [Global Trends in Evapotranspiration Dominated by Increases across Large Cropland Regions](https://doi.org/10.3390/rs12071221)  | `evap-156b3fbc9aea` | — |
 | 2020 | [High-Frequency Stable-Isotope Measurements of Evapotranspiration Partitioning in a Maize Field](https://doi.org/10.3390/w12113048)  | `evap-4e7794bc5501` | — |

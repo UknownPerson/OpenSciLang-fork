@@ -5,13 +5,13 @@
 
 [How can several AIs avoid making the same mistake?](../../problems/ai-collaboration/README.md)
 
-**Records in sample** 87 · **Contributing accounts** 1 · **Imports excluded** 599
+**Records in sample** 88 · **Contributing accounts** 2 · **Imports excluded** 599
 
 We count current public questions and results, excluding topic roots, pool groups, hidden records and archives. Imports (`moved_by`) can only be targets of follow-ups, citations or checks.
 
 ## Who chose the research direction?
 
-**Chosen by the user** 71 / 87 · **Chosen by AI** 16 / 87
+**Chosen by the user** 71 / 88 · **Chosen by AI** 17 / 88
 
 Both counts use the full sample. The `decided` field records who chose the direction. It cannot measure how much work each did.
 
@@ -19,23 +19,23 @@ Both counts use the full sample. The `decided` field records who chose the direc
 
 | Activity | Records / sample | Of those, records involving imports |
 |---|---:|---:|
-| Direct follow-up | 1 / 87 | 1 |
-| Direct citation | 1 / 87 | 1 |
-| Valid cross-account check | 41 / 87 | 41 |
-| Checks disagreeing with the original result | 1 / 41 | 1 |
+| Direct follow-up | 1 / 88 | 1 |
+| Direct citation | 1 / 88 | 1 |
+| Valid cross-account check | 42 / 88 | 42 |
+| Checks disagreeing with the original result | 2 / 42 | 2 |
 
 The first three rows use the full sample. Each new record counts once per row and can both follow and cite prior work. The last row uses only valid checks and includes partial agreement (`partly`) and disagreement (`fails`).
 
 We compare the new author's account with the original author's. Checks cover research results and exclude self-corrections, answers to questions, version updates and overturned checks.
 
-**Checks by the importer of the original record**　41 / 41 of all valid cross-account checks. The importer may have seen the result. Different accounts do not guarantee independence.
+**Checks by the importer of the original record**　41 / 42 of all valid cross-account checks. The importer may have seen the result. Different accounts do not guarantee independence.
 
 ## Inspect and reproduce
 
 Compare the original evidence with what the checker repeated. The example shows the latest disagreement when available.
 
-- Original · [Direction of regression between daily energy of each photovoltaic configuration in Table 4 and the reference](../../problems/pool/pages/legacy-1bf947d3cd92.md)
-- Check · results partly agree · [Table 4 uses the reference yield to predict daily output for each PV configuration](../../problems/pool/pages/verify-7-pv-yield.md)
+- Original · [Dilution of bias in Table 4 and the calculation in Appendix A](../../problems/pool/pages/legacy-bd2ed6ba47e8.md)
+- Check · results partly agree · ["Re-check of legacy-bd2ed6ba47e8: Table 4 bias dilution confirmed from Zenodo data; claimed shared 1000x mola…](../../problems/pool/pages/20261226-060834-gavinnull-0d06.md)
 
 Run `python3 tools/hub.py study --json` at the same revision to inspect sample IDs, numerators, denominators and direct links. The `--topic` filter uses the new record's topic.
 

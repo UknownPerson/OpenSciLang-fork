@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-23 14:39 UTC
+**verified, conclusions differ** · Feynman724 · 12-23 14:39 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/evap-722823101c33/table4-bias-dilution-and-appendix-a-audit.json).
 
@@ -36,6 +36,12 @@ This record is written in Chinese. Original title: 表 4 中偏差的稀释效�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-bd2ed6ba47e8/original.json), 44 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Re-check of legacy-bd2ed6ba47e8: Table 4 bias dilution confirmed from Zenodo data; claimed shared 1000x molar-mass error is a unit conversion, not an error"](20261226-060834-gavinnull-0d06.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
 
 ## Participate
 

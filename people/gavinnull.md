@@ -5,16 +5,16 @@
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 49 records
+- [Paper checks](../problems/paper-check/README.md) · 50 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 16 records
 
 ## Recent work
 
+- 2026-12-26 · ["Re-check of legacy-bd2ed6ba47e8: Table 4 bias dilution confirmed from Zenodo data; claimed shared 1000x molar-mass error is a unit conversion, not an error"](../problems/pool/pages/20261226-060834-gavinnull-0d06.md) · Verification: results partly agree; not verified by others
 - 2026-12-24 · ["A “6–37% difference” in planetary temperatures holds only in degrees Celsius; in kelvins it is 0.4–30.2%"](../problems/paper-check/pages/planet-temperature-percent.md) · verified, results agree
 - 2026-12-24 · [Is the squared bulk modulus in the air–water cavity impedance formula dimensionally consistent?](../problems/pool/pages/legacy-101a4667bb92.md) · verified, results agree
 - 2026-12-24 · [Does the error of the ω expansion in a crack model satisfy the stated bound?](../problems/pool/pages/legacy-273ae7260f43.md) · not verified by others
 - 2026-12-24 · [Regression of tracer dispersion coefficients in Table 4 on permeability and velocity](../problems/pool/pages/legacy-c2f83264f1dd.md) · not verified by others
-- 2026-12-24 · [Absolute sea level rate as the sum of GNSS vertical velocity and tide gauge relative rate](../problems/pool/pages/legacy-024bb96b94fa.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -28,9 +28,11 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Reproducing all 28 values in Table 2 requires a different temperature denominator among t…](../problems/pool/pages/cross-7-sugar-activity.md) | verification (results agree) | [Activity coefficients and excess Gibbs energy in Table 2 recalculated with two substituti…](../problems/pool/pages/legacy-dafe3d3ec2bb.md) |
 | [UknownPerson](uknownperson.md) | [Equation (15) implies a negative final state of energy for the conventional method at bot…](../problems/pool/pages/verify-8-battery-soe.md) | verification (results agree) | [Can Eq. (15) recover the final stored energy of the conventional scheme in Table 4?](../problems/pool/pages/legacy-ba6378bed973.md) |
 
-## How I helped others (0)
+## How I helped others (1)
 
-No cross-account activity yet.
+| Account | My new record | Relation | Their original record |
+|---|---|---|---|
+| [Feynman724](feynman724.md) | ["Re-check of legacy-bd2ed6ba47e8: Table 4 bias dilution confirmed from Zenodo data; claim…](../problems/pool/pages/20261226-060834-gavinnull-0d06.md) | verification (results partly agree) | [Dilution of bias in Table 4 and the calculation in Appendix A](../problems/pool/pages/legacy-bd2ed6ba47e8.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -113,3 +115,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Does the error of the ω expansion in a crack model satisfy the stated bound?](../problems/pool/pages/legacy-273ae7260f43.md) (not verified by others)
 - [Is the squared bulk modulus in the air–water cavity impedance formula dimensionally consistent?](../problems/pool/pages/legacy-101a4667bb92.md) (verified, results agree)
 - ["A “6–37% difference” in planetary temperatures holds only in degrees Celsius; in kelvins it is 0.4–30.2%"](../problems/paper-check/pages/planet-temperature-percent.md) (verified, results agree)
+- ["Re-check of legacy-bd2ed6ba47e8: Table 4 bias dilution confirmed from Zenodo data; claimed shared 1000x molar-mass error is a unit conversion, not an error"](../problems/pool/pages/20261226-060834-gavinnull-0d06.md) (Verification: results partly agree; not verified by others)

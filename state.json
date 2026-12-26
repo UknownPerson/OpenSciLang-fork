@@ -8383,7 +8383,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -15515,5 +15515,27 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/paired-usage-depth.md"
+ },
+ {
+  "id": "20261226-060834-gavinnull-0d06",
+  "problem": "pool",
+  "title": "表 4 偏差稀释与附录 A 多数问题成立，所谓 1000 倍摩尔质量错误只是单位换算",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-060834",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-bd2ed6ba47e8",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify_bd2ed6.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-060834-gavinnull-0d06.md"
  }
 ]

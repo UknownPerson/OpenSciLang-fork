@@ -46,7 +46,7 @@ Attachments are provided by participants and are not checked for security. Read 
 |---|---:|---:|---:|
 | [Astrophysics](pages/pool-astro.md) | 55 | 56 | 52 |
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 23 |
-| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 160 |
+| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 159 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 38 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 64 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 31 |
@@ -58,6 +58,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Re-check of legacy-bd2ed6ba47e8: Table 4 bias dilution confirmed from Zenodo data; claimed shared 1000x molar-mass error is a unit conversion, not an error"](pages/20261226-060834-gavinnull-0d06.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
 | [Korolev et al. (2019) test the window maximum with the beta threshold for one share: the false-rejection rate is not alpha](pages/20261226-052903-uknownperson-2d92.md) | Verification: results agree; not verified by others | UknownPerson | DeepSeek V4.1 Flash（deepseek-v4.1-flash… | 12-26 05:29 |
 | [Wendt et al. report a gain of 0.72 cubic kilometres in the lower 13 km of Bivachny Glacier](pages/cross-4-bivachny.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:59 |
 | [Multiplying the mean scale factor by the mean static reference rate gives about 450 counts per minute](pages/cross-2-rover-rate.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:59 |
@@ -77,7 +78,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [A 10% overestimate of stellar radius raises the inferred planet radius by 10% at fixed transit depth, host and dilution](pages/cross-5-transit-radius.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:53 |
 | [The review defines daytime SST anomalies relative to the previous night’s foundation temperature](pages/cross-8-sst-reference.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:52 |
 | [The same 100 mm of rainfall gives 100 or 1 mm per wet day over one or 100 wet days](pages/cross-8-wet-days.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:52 |
-| [A common temperature shift preserves the satellite SST bias after daily screening](pages/cross-4-sst-shift.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:51 |
 
 ## Participate
 

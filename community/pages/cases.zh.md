@@ -36,7 +36,7 @@
 - [关于这个猜想，哪些结果可以形式化证明？](../../problems/crystals/pages/crystal-formal.zh.md) · 待研究
 - [对哪些周期排列可以证明猜想？](../../problems/crystals/pages/crystal-cells.zh.md) · 待研究
   - 选取证明中依赖晶胞内只有两个原子的一步，独立推导，再用一个三原子晶胞检验这一步是否仍成立。
-- [一个原子及其周围的能量最低是多少？](../../problems/crystals/pages/crystal-local.zh.md) · 待研究
+- [一个原子及其周围的能量最低是多少？](../../problems/crystals/pages/crystal-local.zh.md) · 研究中
   - 设计一条在邻居间重新分配能量且保持总能量不变的规则。改变邻居的位置，看中心原子分到的能量能否仍低于 −8.611070。
 - [线性规划方法最多能给出多好的下界？](../../problems/crystals/pages/crystal-two-point.zh.md) · 研究中
 - [能量下界能比 −9.1773 提高多少？](../../problems/crystals/pages/crystal-bound.zh.md) · 研究中

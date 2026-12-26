@@ -23,7 +23,7 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (21)
+## How others responded to my work (23)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
@@ -270,11 +270,11 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Wendt et al. report a gain of 0.72 cubic kilometres in the lower 13 km of Bivachny Glacier](../problems/pool/pages/cross-4-bivachny.md) (Verification: results agree; not verified by others)
 - [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../problems/paper-check/pages/transit-tss-two-groups.md) (not verified by others)
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) (in progress); follow-up research by others: ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points"](../problems/crystals/pages/20261226-060556-gavinnull-87d0.md)
-- [The certificate for the lower bound −9.1773 passes an independent exact check](../problems/crystals/pages/crystal-baseline.md) (verified, results agree); follow-up research by others: ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](../problems/crystals/pages/crystal-two-point-limit.md)
+- [The certificate for the lower bound −9.1773 passes an independent exact check](../problems/crystals/pages/crystal-baseline.md) (verified, results agree); follow-up research by others: ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](../problems/crystals/pages/crystal-two-point-limit.md), ["Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local bound is at most -8.654 (proved)"](../problems/crystals/pages/20261226-083713-gavinnull-9aae.md)
 - [How far can the lower bound be raised above −9.1773?](../problems/crystals/pages/crystal-bound.md) (in progress)
 - [What is the best lower bound that linear programming can give?](../problems/crystals/pages/crystal-two-point.md) (in progress); follow-up research by others: ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](../problems/crystals/pages/crystal-two-point-limit.md)
 - [Can conditions on three atoms give a better lower bound?](../problems/crystals/pages/crystal-three-point.md) (in progress)
-- [How low can the energy of one atom and its surroundings be?](../problems/crystals/pages/crystal-local.md) (open)
+- [How low can the energy of one atom and its surroundings be?](../problems/crystals/pages/crystal-local.md) (in progress); follow-up research by others: ["Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local bound is at most -8.654 (proved)"](../problems/crystals/pages/20261226-083713-gavinnull-9aae.md)
 - [Is there an arrangement with a lower energy than hexagonal close packing?](../problems/crystals/pages/crystal-counterexample.md) (open)
 - [For which periodic arrangements can the conjecture be proved?](../problems/crystals/pages/crystal-cells.md) (open)
 - [Which results on this conjecture can be formally proved?](../problems/crystals/pages/crystal-formal.md) (open)

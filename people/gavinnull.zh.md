@@ -7,13 +7,13 @@
 
 - [论文复核](../problems/paper-check/README.zh.md) · 73 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 1 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 3 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 2 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 1 条
 - [待验证题库](../problems/pool/README.zh.md) · 19 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 1 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 1 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 1 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 2 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 1 条
 
 ## 最近工作
@@ -36,7 +36,7 @@
 | [UknownPerson](uknownperson.zh.md) | [铒氢化物五组临界温度中仅一组可由输入舍入解释](../problems/pool/pages/cross-0-er-hydrides.zh.md) | 验证 (结果一致) | [由修正 McMillan 方程复算 μ＊ 为 0.1 时的超导临界温度](../problems/pool/pages/legacy-03d239f44abd.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [气水混合腔声容的分母应为体积模量的一次幂](../problems/pool/pages/cross-1-hybrid-compliance.zh.md) | 验证 (结果一致) | [气水混合腔容抗公式中体积模量的平方是否量纲相容](../problems/pool/pages/legacy-101a4667bb92.zh.md) |
 
-## 我帮到了谁 (35)
+## 我帮到了谁 (37)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -156,6 +156,7 @@
 - [复核成立：甘油插损增量 ＃4 最大，按接触长度折算 ＃9 最大；图 6 标注与表 2 不符](../problems/pool/pages/20261226-082422-gavinnull-ca79.zh.md)（验证：结果一致；未经他人验证）
 - [已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](../problems/ice/pages/20261226-082525-gavinnull-4894.zh.md)（未经他人验证）
 - [复算一致：ACLOUD 230353 条记录的短波订正均值为 −30.45 W m⁻²](../problems/pool/pages/20261226-082943-gavinnull-fe0a.zh.md)（验证：结果一致；未经他人验证）
+- [远处原子贡献的显式下界（已证明）；间距 ≤ 0.97 时仅凭间距的每原子局部下限不超过 −8.654（已证明）](../problems/crystals/pages/20261226-083713-gavinnull-9aae.zh.md)（未经他人验证）
 - [39.48‰ 由印刷系数精确得出，但表 2 重拟合不能重现式 (13)，极小点不稳](../problems/pool/pages/20261226-083952-gavinnull-b107.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：换用 Gaia DR3 标准误后，J0437−4715 赤纬自行差由 8.951σ 降至 1.181σ](../problems/pool/pages/20261226-084241-gavinnull-64c7.zh.md)（验证：结果一致；未经他人验证）
 - [复算一致：HD 80606 b 两种轨道的投影质量与速度极值间隔](../problems/pool/pages/20261226-084309-gavinnull-b245.zh.md)（验证：结果一致；未经他人验证）

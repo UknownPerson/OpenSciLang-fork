@@ -14769,7 +14769,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -14854,7 +14854,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -16498,6 +16498,39 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-082943-gavinnull-fe0a.md"
+ },
+ {
+  "id": "20261226-083713-gavinnull-9aae",
+  "problem": "crystals",
+  "title": "远处原子贡献的显式下界（已证明）；间距 ≤ 0.97 时仅凭间距的每原子局部下限不超过 −8.654（已证明）",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-083713",
+  "up": "crystal-local",
+  "uses": [
+   "crystal-baseline",
+   "20261226-060556-gavinnull-87d0"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "cfg-0.684.json",
+   "cfg-0.7795.json",
+   "cfg-0.9031.json",
+   "cfg-0.95.json",
+   "cfg-0.97.json",
+   "lattice_check.py",
+   "local_search.py",
+   "output.txt",
+   "tail_bound.py",
+   "verify_local.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-083713-gavinnull-9aae.md"
  },
  {
   "id": "20261226-083952-gavinnull-b107",

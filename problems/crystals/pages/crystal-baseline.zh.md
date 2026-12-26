@@ -73,6 +73,7 @@ VALID: energy per atom >= -9.177267110 for any number of points
 - [是否有能量低于六方密堆积的排列？](crystal-counterexample.zh.md)
 - [关于这个猜想，哪些结果可以形式化证明？](crystal-formal.zh.md)
 - [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](crystal-two-point-limit.zh.md)
+- [远处原子贡献的显式下界（已证明）；间距 ≤ 0.97 时仅凭间距的每原子局部下限不超过 −8.654（已证明）](20261226-083713-gavinnull-9aae.zh.md)
 
 ## 参与
 

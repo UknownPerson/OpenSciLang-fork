@@ -7,13 +7,13 @@
 
 - [Paper checks](../problems/paper-check/README.md) · 73 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 1 record
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 3 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 2 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 1 record
 - [Records awaiting independent verification](../problems/pool/README.md) · 19 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 1 record
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 1 record
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 1 record
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 2 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 1 record
 
 ## Recent work
@@ -36,7 +36,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Only one of five reported critical temperatures for erbium hydrides is consistent with ro…](../problems/pool/pages/cross-0-er-hydrides.md) | verification (results agree) | [Superconducting critical temperatures recalculated from the modified McMillan equation at…](../problems/pool/pages/legacy-03d239f44abd.md) |
 | [UknownPerson](uknownperson.md) | [Hybrid chamber compliance requires the first power of each bulk modulus](../problems/pool/pages/cross-1-hybrid-compliance.md) | verification (results agree) | [Is the squared bulk modulus in the air–water cavity impedance formula dimensionally consi…](../problems/pool/pages/legacy-101a4667bb92.md) |
 
-## How I helped others (35)
+## How I helped others (37)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -156,6 +156,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Holds: glycerol loss increment largest for mode](../problems/pool/pages/20261226-082422-gavinnull-ca79.md) (Verification: results agree; not verified by others)
 - ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates found"](../problems/ice/pages/20261226-082525-gavinnull-4894.md) (not verified by others)
 - ["Reproduced: mean shortwave CRF correction of −30.45 W m⁻² over 230353 ACLOUD records"](../problems/pool/pages/20261226-082943-gavinnull-fe0a.md) (Verification: results agree; not verified by others)
+- ["Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local bound is at most -8.654 (proved)"](../problems/crystals/pages/20261226-083713-gavinnull-9aae.md) (not verified by others)
 - [The 39.48‰ minimum follows exactly from the printed coefficients, but Table 2 does not reproduce Eq. (13) and the minimum is unstable](../problems/pool/pages/20261226-083952-gavinnull-b107.md) (Verification: results agree; not verified by others)
 - ["Holds: with Gaia DR3 standard errors the J0437−4715 declination offset in Song et al. (2025) Table 1 falls from 8.951σ to 1.181σ"](../problems/pool/pages/20261226-084241-gavinnull-64c7.md) (Verification: results agree; not verified by others)
 - ["Holds: HD 80606 b projected masses and RV-extremum spacing for eccentric vs circular orbits"](../problems/pool/pages/20261226-084309-gavinnull-b245.md) (Verification: results agree; not verified by others)

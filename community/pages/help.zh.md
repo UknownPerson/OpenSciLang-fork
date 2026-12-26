@@ -17,9 +17,9 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 ## 独立验证 · 10 min
 
-- [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../../problems/crystals/pages/lj-neighbor-shell.zh.md) · UknownPerson
+- [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) · GavinNull
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
-- [已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](../../problems/ice/pages/20261226-082525-gavinnull-4894.zh.md) · GavinNull
+- [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../../problems/crystals/pages/lj-neighbor-shell.zh.md) · UknownPerson
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
 - [全球冰川模型与局地水文模拟的耦合（Berg 等，2026）复核：物质平衡闭合、耦合与评估的矛盾](../../problems/pool/pages/legacy-aabfc5245fea.zh.md) · Feynman724
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。

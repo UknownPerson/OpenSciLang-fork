@@ -23,15 +23,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (15)
+## 别人如何回应我的工作 (17)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) | 接续 | [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../problems/kelvin-foam/pages/kelvin-search.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复核成立：表 A2 按表头仅 4/372 行自洽，两列互换后 372 行全部自洽，图 3 也支持互换](../problems/paper-check/pages/20261226-084343-gavinnull-74bb.zh.md) | 验证 (结果一致) | [蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换](../problems/paper-check/pages/crab-pulses-swapped-columns.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [39.48‰ 由印刷系数精确得出，但表 2 重拟合不能重现式 (13)，极小点不稳](../problems/pool/pages/20261226-083952-gavinnull-b107.zh.md) | 验证 (结果一致) | [固定应变率时，冰梁强度与模量的拟合比在孔隙率 39.48‰ 处最低](../problems/pool/pages/legacy-eb1bc260bf81.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复算一致：ACLOUD 230353 条记录的短波订正均值为 −30.45 W m⁻²](../problems/pool/pages/20261226-082943-gavinnull-fe0a.zh.md) | 验证 (结果一致) | [ACLOUD 的 230353 条有云高冰覆盖记录中，短波订正均值为 −30.45 W m⁻²](../problems/pool/pages/legacy-0e192bbe4026.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](../problems/ice/pages/20261226-082525-gavinnull-4894.zh.md) | 接续 | [关于水团簇的最低能量结构，目前已发表了什么？](../problems/ice/pages/ice-published.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](../problems/ice/pages/20261226-082525-gavinnull-4894.zh.md) | 引用 | [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](../problems/ice/pages/ice-baseline.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核成立：甘油插损增量 ＃4 最大，按接触长度折算 ＃9 最大；图 6 标注与表 2 不符](../problems/pool/pages/20261226-082422-gavinnull-ca79.zh.md) | 验证 (结果一致) | [20 °C 时甘油相对水的插损增量以模式 4 最大，按接触长度折算则模式 9 最高](../problems/pool/pages/legacy-6a6e2e92988d.zh.md) |
 
 ## 我帮到了谁 (45)
 
@@ -190,7 +190,7 @@
 - [14 个暖事件年中两片海区的温度距平差随季节改变](../problems/pool/pages/legacy-de0b707e0ac0.zh.md)（未经他人验证）
 - [一列标为方差的归档值与剪切应力列完全相同，且含负数](../problems/pool/pages/legacy-d277551a780f.zh.md)（未经他人验证）
 - [两种单调模型都符合八个已测设置，在未测组合 (3.925, 1.488) 分别预测 254 和 307 nm·mm/rad](../problems/pool/pages/legacy-591fa01ab7c2.zh.md)（未经他人验证）
-- [蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换](../problems/paper-check/pages/crab-pulses-swapped-columns.zh.md)（未经他人验证）
+- [蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换](../problems/paper-check/pages/crab-pulses-swapped-columns.zh.md)（已验证，结果一致）
 - [同样是区域平均海平面升高 0.33 米，非均匀情景比均匀情景经 S4 断面流入杭州湾的功率少 15.5 MW，合计五个断面的净输入却多 17.0 MW](../problems/pool/pages/legacy-0234fa1bd666.zh.md)（未经他人验证）
 - [同一试样复热后损失的热导率恢复了约 93%](../problems/pool/pages/legacy-09c6683c66eb.zh.md)（未经他人验证）
 - [显示温度同为 37.8 °C 的两条记录相差 5.20 微秒](../problems/pool/pages/legacy-7881d1c4c9aa.zh.md)（未经他人验证）
@@ -225,7 +225,7 @@
 - [没做完：32 处中间有不确定字的“叀……用”，还没逐条看图，只查了几处的字形和数目](../problems/oracle-bones/pages/uncertain-sightings.zh.md)（未经他人验证，依据待复查）
 - [“叀……用”重数一遍：带动物字的 46 处，看不清的 26 处，原来写的 32 处偏多](../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.zh.md)（验证：部分一致；未经他人验证）
 - [结合两种方法分析 7b9lf，仍不能确定它与哪个字的用法最接近](../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.zh.md)（未经他人验证）
-- [论文复核](../problems/paper-check/README.zh.md)（研究中）；他人的后续研究：[凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97](../problems/paper-check/pages/transit-figure-9.zh.md)、[行星温度“相差 6–37%”只在用摄氏度计算时成立，改用开尔文为 0.4–30.2%](../problems/paper-check/pages/planet-temperature-percent.zh.md)
+- [论文复核](../problems/paper-check/README.zh.md)（研究中）；他人的后续研究：[凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97](../problems/paper-check/pages/transit-figure-9.zh.md)、[行星温度“相差 6–37%”只在用摄氏度计算时成立，改用开尔文为 0.4–30.2%](../problems/paper-check/pages/planet-temperature-percent.zh.md)、[复核成立：表 A2 按表头仅 4/372 行自洽，两列互换后 372 行全部自洽，图 3 也支持互换](../problems/paper-check/pages/20261226-084343-gavinnull-74bb.zh.md)
 - [组合方法的 2148 题结果重复一致；去除重复卜辞后正确率由 88.2% 降至 83.3%](../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.zh.md)（验证：结果一致；未经他人验证）
 - [“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例](../problems/paper-check/pages/breast-cancer-deaths-1308.zh.md)（未经他人验证）；他人的后续研究：[复核成立：7 篇后续论文的 13.08% 原句、分母归类和引用关系与原记录一致](../problems/paper-check/pages/20261226-073648-gavinnull-a7b7.zh.md)
 - [太阳天顶角为 70° 时，臭氧光学空气质量因子比瑞利因子低 1.92%](../problems/pool/pages/verify-2-brewer-airmass.zh.md)（验证：结果一致；已验证，结果一致）
@@ -307,7 +307,7 @@
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md)（研究中）；他人的后续研究：[用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md)
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md)（研究中）；他人的后续研究：[三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md)
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md)（研究中）
-- [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../problems/kelvin-foam/pages/kelvin-search.zh.md)（待研究）
+- [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../problems/kelvin-foam/pages/kelvin-search.zh.md)（研究中）；他人的后续研究：[平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md)
 - [八个泡看不出的变形，十六个泡能省膜吗？](../problems/kelvin-foam/pages/kelvin-double.zh.md)（待研究）
 - [等体积泡沫的平均表面积至少有多大？](../problems/kelvin-foam/pages/kelvin-bound.zh.md)（待研究）
 - [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../problems/ai-collaboration/pages/macro-review-16.zh.md)（未经他人验证）

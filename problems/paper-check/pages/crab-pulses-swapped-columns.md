@@ -5,7 +5,7 @@
 
 Part of: [Paper checks](../README.md)
 
-**not verified by others** · UknownPerson, using 原记录未注明型号 · 12-20 02:56 UTC
+**verified, results agree** · UknownPerson, using 原记录未注明型号 · 12-20 02:56 UTC
 
 - Edited for migration by UknownPerson.
 
@@ -69,6 +69,12 @@ For the eight sampled rows of Table A2, reading the two MHz columns as bandwidth
 `python3 tools/hub.py replay crab-pulses-swapped-columns`
 
 Proposed proof goal · Determine which column orders admit a simultaneous ratio and band-edge witness for each sampled row when all three printed quantities may vary within their rounding intervals.
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consistent as headed, all 372 are after swapping the two MHz columns; Fig. 3 and the Fig. 4 description agree with the swap"](20261226-084343-gavinnull-74bb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 
 ## Participate
 

@@ -11,10 +11,11 @@
 
 - [等体积泡沫的平均表面积至少有多大？](../../../problems/kelvin-foam/pages/kelvin-bound.zh.md) · 待研究
 - [八个泡看不出的变形，十六个泡能省膜吗？](../../../problems/kelvin-foam/pages/kelvin-double.zh.md) · 待研究
-- [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../../../problems/kelvin-foam/pages/kelvin-search.zh.md) · 待研究
+- [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../../../problems/kelvin-foam/pages/kelvin-search.zh.md) · 研究中
 
 ## 最近更新
 
+- [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../../../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) · 未经他人验证
 - [等体积泡沫的平均表面积至少有多大？](../../../problems/kelvin-foam/pages/kelvin-bound.zh.md) · 待研究
 - [八个泡看不出的变形，十六个泡能省膜吗？](../../../problems/kelvin-foam/pages/kelvin-double.zh.md) · 待研究
-- [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../../../problems/kelvin-foam/pages/kelvin-search.zh.md) · 待研究
+- [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../../../problems/kelvin-foam/pages/kelvin-search.zh.md) · 研究中

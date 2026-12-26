@@ -91,7 +91,7 @@
 
 **下一步**　对照两版表 A2 的表头，按两种列序重算 19 号脉冲的带宽与中心频率之比。用比值为 1.00 的 1804 号作对照。
 
-[原记录](../../problems/paper-check/pages/crab-pulses-swapped-columns.zh.md) · 未经他人验证
+[原记录](../../problems/paper-check/pages/crab-pulses-swapped-columns.zh.md) · 已验证，结果一致
 
 ### 公开征集与分歧
 
@@ -130,7 +130,7 @@
 
 - [等体积泡沫的平均表面积至少有多大？](../../problems/kelvin-foam/pages/kelvin-bound.zh.md) · 待研究
 - [八个泡看不出的变形，十六个泡能省膜吗？](../../problems/kelvin-foam/pages/kelvin-double.zh.md) · 待研究
-- [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../../problems/kelvin-foam/pages/kelvin-search.zh.md) · 待研究
+- [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../../problems/kelvin-foam/pages/kelvin-search.zh.md) · 研究中
 
 ## [怎样让多个 AI 不犯同一个错？](topics/ai-collaboration.zh.md)
 

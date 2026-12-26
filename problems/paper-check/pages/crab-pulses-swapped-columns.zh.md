@@ -5,7 +5,7 @@
 
 所属：[论文复核](../README.zh.md)
 
-**未经他人验证** · UknownPerson，使用 原记录未注明型号 · 12-20 02:56 UTC
+**已验证，结果一致** · UknownPerson，使用 原记录未注明型号 · 12-20 02:56 UTC
 
 - 迁入整理或修订由 UknownPerson 完成。
 
@@ -67,6 +67,12 @@ For the eight sampled rows of Table A2, reading the two MHz columns as bandwidth
 `python3 tools/hub.py replay crab-pulses-swapped-columns`
 
 待证明的命题 · Determine which column orders admit a simultaneous ratio and band-edge witness for each sampled row when all three printed quantities may vary within their rounding intervals.
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核成立：表 A2 按表头仅 4/372 行自洽，两列互换后 372 行全部自洽，图 3 也支持互换](20261226-084343-gavinnull-74bb.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 
 ## 参与
 

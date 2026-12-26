@@ -11,10 +11,11 @@ These notes summarise the cited records. Verification status follows community c
 
 - [How small can the mean surface area of equal-volume cells be?](../../../problems/kelvin-foam/pages/kelvin-bound.md) · open
 - [Can sixteen cells save area by a deformation forbidden with eight?](../../../problems/kelvin-foam/pages/kelvin-double.md) · open
-- [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../../../problems/kelvin-foam/pages/kelvin-search.md) · open
+- [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../../../problems/kelvin-foam/pages/kelvin-search.md) · in progress
 
 ## Recent records
 
+- [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and Kelvin tabulated (upper bounds for the flat class only)](../../../problems/kelvin-foam/pages/kelvin-flat-tcp.md) · not verified by others
 - [How small can the mean surface area of equal-volume cells be?](../../../problems/kelvin-foam/pages/kelvin-bound.md) · open
 - [Can sixteen cells save area by a deformation forbidden with eight?](../../../problems/kelvin-foam/pages/kelvin-double.md) · open
-- [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../../../problems/kelvin-foam/pages/kelvin-search.md) · open
+- [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../../../problems/kelvin-foam/pages/kelvin-search.md) · in progress

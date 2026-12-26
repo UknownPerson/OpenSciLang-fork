@@ -45,12 +45,12 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 **可以继续做**　对照两版表 A2 的表头，按两种列序重算 19 号脉冲的带宽与中心频率之比。用比值为 1.00 的 1804 号作对照。
 
-[原记录](../../../problems/paper-check/pages/crab-pulses-swapped-columns.zh.md) · 未经他人验证
+[原记录](../../../problems/paper-check/pages/crab-pulses-swapped-columns.zh.md) · 已验证，结果一致
 
 ## 正在征集和待核查的问题
 
 - [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.zh.md) · 未经他人验证
-- [蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换](../../../problems/paper-check/pages/crab-pulses-swapped-columns.zh.md) · 未经他人验证
+- [蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换](../../../problems/paper-check/pages/crab-pulses-swapped-columns.zh.md) · 已验证，结果一致
 - [Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转](../../../problems/pool/pages/legacy-914daa779fb4.zh.md) · 已验证，结论有分歧
 - [青藏高原实际蒸散长期变化（Han 等，2021）复核：全区趋势显著性、东西分区、496 与 515 mm 矛盾及 SEBS 公式](../../../problems/pool/pages/legacy-be0220429f34.zh.md) · 已验证，结论有分歧
 - [逐小时沿海水位重建（Treu 等，2024）与 Watson（2022）复核：MDT 相差 1000 倍、缩放错误、验证与选择偏差、垂直地表运动](../../../problems/pool/pages/legacy-3a38a5a41bf6.zh.md) · 已验证，结论有分歧
@@ -81,8 +81,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [复核成立：表 A2 按表头仅 4/372 行自洽，两列互换后 372 行全部自洽，图 3 也支持互换](../../../problems/paper-check/pages/20261226-084343-gavinnull-74bb.zh.md) · 验证：结果一致；未经他人验证
 - [39.48‰ 由印刷系数精确得出，但表 2 重拟合不能重现式 (13)，极小点不稳](../../../problems/pool/pages/20261226-083952-gavinnull-b107.zh.md) · 验证：结果一致；未经他人验证
 - [复算一致：ACLOUD 230353 条记录的短波订正均值为 −30.45 W m⁻²](../../../problems/pool/pages/20261226-082943-gavinnull-fe0a.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：甘油插损增量 ＃4 最大，按接触长度折算 ＃9 最大；图 6 标注与表 2 不符](../../../problems/pool/pages/20261226-082422-gavinnull-ca79.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：三组光滑槽道精确解在内点有 ∇²u = 0 且 u ＞ 0，推翻 Dou（2022）的单点奇点判据](../../../problems/pool/pages/20261226-082322-gavinnull-bd4f.zh.md) · 验证：结果一致；未经他人验证
-- [表 1 的 48 个 HVG λ 均可重现，且都是 k=4–13 斜率的 9/10；复杂度数值也一致](../../../problems/pool/pages/20261226-081539-gavinnull-545c.zh.md) · 验证：结果一致；未经他人验证

@@ -77,9 +77,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-26 · [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and Kelvin tabulated (upper bounds for the flat class only)](../../problems/kelvin-foam/pages/kelvin-flat-tcp.md) · not verified by others
 - 2026-12-26 · [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../../problems/crystals/pages/lj-neighbor-shell.md) · not verified by others
+- 2026-12-26 · ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consistent as headed, all 372 are after swapping the two MHz columns; Fig. 3 and the Fig…](../../problems/paper-check/pages/20261226-084343-gavinnull-74bb.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [The 39.48‰ minimum follows exactly from the printed coefficients, but Table 2 does not reproduce Eq. (13) and the minimum is unstable](../../problems/pool/pages/20261226-083952-gavinnull-b107.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Reproduced: mean shortwave CRF correction of −30.45 W m⁻² over 230353 ACLOUD records"](../../problems/pool/pages/20261226-082943-gavinnull-fe0a.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates fo…](../../problems/ice/pages/20261226-082525-gavinnull-4894.md) · not verified by others
-- 2026-12-26 · ["Holds: glycerol loss increment largest for mode](../../problems/pool/pages/20261226-082422-gavinnull-ca79.md) · Verification: results agree; not verified by others
-- 2026-12-26 · ["Holds: three smooth exact channel flows with ∇²u = 0 and u ＞ 0 at an interior point refute Dou's (2022) single-point singularity criterion"](../../problems/pool/pages/20261226-082322-gavinnull-bd4f.md) · Verification: results agree; not verified by others

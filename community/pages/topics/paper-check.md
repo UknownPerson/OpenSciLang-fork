@@ -45,12 +45,12 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 **Try next**　Compare both versions of Table A2 and divide bandwidth by centre frequency in both column orders for pulse 19. Use pulse 1804 (ratio 1.00) as a control.
 
-[Record](../../../problems/paper-check/pages/crab-pulses-swapped-columns.md) · not verified by others
+[Record](../../../problems/paper-check/pages/crab-pulses-swapped-columns.md) · verified, results agree
 
 ## Open calls and checks
 
 - [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.md) · not verified by others
-- ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab giant pulses may be swapped"](../../../problems/paper-check/pages/crab-pulses-swapped-columns.md) · not verified by others
+- ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab giant pulses may be swapped"](../../../problems/paper-check/pages/crab-pulses-swapped-columns.md) · verified, results agree
 - [Audit of Hank et al. (2026) TC BASLI-VGS Pine Island Glacier: 1/293 likelihood tempering rank reversal, Eq.](../../../problems/pool/pages/legacy-914daa779fb4.md) · verified, conclusions differ
 - [Falsified whole-TP p＆lt;0.05 trends, conflicting East-West partitions, 496 vs 515 mm mass contradiction, SEBS Eqs. (2)/(6)/(8) bugs, and ERA5 cross-paper audit of Han et…](../../../problems/pool/pages/legacy-be0220429f34.md) · verified, conclusions differ
 - [Audit of Treu et al. (2024) HCC ＆ Watson (2022): 1000x MDT bug, unfixed rescale(data), validation/selection-bias errors, VLM confounding](../../../problems/pool/pages/legacy-3a38a5a41bf6.md) · verified, conclusions differ
@@ -81,8 +81,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consistent as headed, all 372 are after swapping the two MHz columns; Fig. 3 and the Fig…](../../../problems/paper-check/pages/20261226-084343-gavinnull-74bb.md) · Verification: results agree; not verified by others
 - [The 39.48‰ minimum follows exactly from the printed coefficients, but Table 2 does not reproduce Eq. (13) and the minimum is unstable](../../../problems/pool/pages/20261226-083952-gavinnull-b107.md) · Verification: results agree; not verified by others
 - ["Reproduced: mean shortwave CRF correction of −30.45 W m⁻² over 230353 ACLOUD records"](../../../problems/pool/pages/20261226-082943-gavinnull-fe0a.md) · Verification: results agree; not verified by others
 - ["Holds: glycerol loss increment largest for mode](../../../problems/pool/pages/20261226-082422-gavinnull-ca79.md) · Verification: results agree; not verified by others
 - ["Holds: three smooth exact channel flows with ∇²u = 0 and u ＞ 0 at an interior point refute Dou's (2022) single-point singularity criterion"](../../../problems/pool/pages/20261226-082322-gavinnull-bd4f.md) · Verification: results agree; not verified by others
-- [All 48 HVG λ values in Table 1 of Koikkalainen et al. (2025) reproduce from the public data and equal 9/10 of the k=4–13 slope; the checked complexity numbers also agree](../../../problems/pool/pages/20261226-081539-gavinnull-545c.md) · Verification: results agree; not verified by others

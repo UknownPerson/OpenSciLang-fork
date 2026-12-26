@@ -6511,7 +6511,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "check.py",
@@ -15924,7 +15924,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -16525,6 +16525,29 @@
   "path": "problems/pool/entries/20261226-083952-gavinnull-b107.md"
  },
  {
+  "id": "20261226-084343-gavinnull-74bb",
+  "problem": "paper-check",
+  "title": "复核成立：表 A2 按表头仅 4/372 行自洽，两列互换后 372 行全部自洽，图 3 也支持互换",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-084343",
+  "up": "paper-check",
+  "uses": [],
+  "about": "crab-pulses-swapped-columns",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_a2.py",
+   "check_output.txt",
+   "table_a2.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261226-084343-gavinnull-74bb.md"
+ },
+ {
   "id": "lj-neighbor-shell",
   "problem": "crystals",
   "title": "利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910",
@@ -16549,5 +16572,36 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/lj-neighbor-shell.md"
+ },
+ {
+  "id": "kelvin-flat-tcp",
+  "problem": "kelvin-foam",
+  "title": "平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-085046",
+  "up": "kelvin-search",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "a15_flat.json",
+   "c15_flat.json",
+   "exact_power.py",
+   "flatfoam.py",
+   "kelvin_flat.json",
+   "run_log.txt",
+   "sigma_flat.json",
+   "tcp.py",
+   "warmup_kelvin.py",
+   "z_flat.json",
+   "zscan.py"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/kelvin-flat-tcp.md"
  }
 ]

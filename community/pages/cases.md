@@ -91,7 +91,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 **Next step**　Compare both versions of Table A2 and divide bandwidth by centre frequency in both column orders for pulse 19. Use pulse 1804 (ratio 1.00) as a control.
 
-[Record](../../problems/paper-check/pages/crab-pulses-swapped-columns.md) · not verified by others
+[Record](../../problems/paper-check/pages/crab-pulses-swapped-columns.md) · verified, results agree
 
 ### Open calls and disagreements
 
@@ -130,7 +130,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 - [How small can the mean surface area of equal-volume cells be?](../../problems/kelvin-foam/pages/kelvin-bound.md) · open
 - [Can sixteen cells save area by a deformation forbidden with eight?](../../problems/kelvin-foam/pages/kelvin-double.md) · open
-- [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../../problems/kelvin-foam/pages/kelvin-search.md) · open
+- [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../../problems/kelvin-foam/pages/kelvin-search.md) · in progress
 
 ## [How can several AIs avoid making the same mistake?](topics/ai-collaboration.md)
 

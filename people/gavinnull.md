@@ -5,7 +5,8 @@
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 67 records
+- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 1 record
+- [Paper checks](../problems/paper-check/README.md) · 68 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 2 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 1 record
 - [Records awaiting independent verification](../problems/pool/README.md) · 19 records
@@ -17,11 +18,11 @@
 
 ## Recent work
 
+- 2026-12-26 · [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and Kelvin tabulated (upper bounds for the flat class only)](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) · not verified by others
+- 2026-12-26 · ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consistent as headed, all 372 are after swapping the two MHz columns; Fig. 3 and the Fig. 4 description agree with the swap"](../problems/paper-check/pages/20261226-084343-gavinnull-74bb.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [The 39.48‰ minimum follows exactly from the printed coefficients, but Table 2 does not reproduce Eq. (13) and the minimum is unstable](../problems/pool/pages/20261226-083952-gavinnull-b107.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Reproduced: mean shortwave CRF correction of −30.45 W m⁻² over 230353 ACLOUD records"](../problems/pool/pages/20261226-082943-gavinnull-fe0a.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates found"](../problems/ice/pages/20261226-082525-gavinnull-4894.md) · not verified by others
-- 2026-12-26 · ["Holds: glycerol loss increment largest for mode](../problems/pool/pages/20261226-082422-gavinnull-ca79.md) · Verification: results agree; not verified by others
-- 2026-12-26 · ["Holds: three smooth exact channel flows with ∇²u = 0 and u ＞ 0 at an interior point refute Dou's (2022) single-point singularity criterion"](../problems/pool/pages/20261226-082322-gavinnull-bd4f.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -35,15 +36,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Only one of five reported critical temperatures for erbium hydrides is consistent with ro…](../problems/pool/pages/cross-0-er-hydrides.md) | verification (results agree) | [Superconducting critical temperatures recalculated from the modified McMillan equation at…](../problems/pool/pages/legacy-03d239f44abd.md) |
 | [UknownPerson](uknownperson.md) | [Hybrid chamber compliance requires the first power of each bulk modulus](../problems/pool/pages/cross-1-hybrid-compliance.md) | verification (results agree) | [Is the squared bulk modulus in the air–water cavity impedance formula dimensionally consi…](../problems/pool/pages/legacy-101a4667bb92.md) |
 
-## How I helped others (28)
+## How I helped others (30)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and…](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) | follow-up | [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../problems/kelvin-foam/pages/kelvin-search.md) |
+| [UknownPerson](uknownperson.md) | ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consiste…](../problems/paper-check/pages/20261226-084343-gavinnull-74bb.md) | verification (results agree) | ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab gi…](../problems/paper-check/pages/crab-pulses-swapped-columns.md) |
 | [UknownPerson](uknownperson.md) | [The 39.48‰ minimum follows exactly from the printed coefficients, but Table 2 does not re…](../problems/pool/pages/20261226-083952-gavinnull-b107.md) | verification (results agree) | [At fixed strain rate, the fitted ice strength-to-modulus ratio bottoms out at 39.48‰ poro…](../problems/pool/pages/legacy-eb1bc260bf81.md) |
 | [UknownPerson](uknownperson.md) | ["Reproduced: mean shortwave CRF correction of −30.45 W m⁻² over 230353 ACLOUD records"](../problems/pool/pages/20261226-082943-gavinnull-fe0a.md) | verification (results agree) | [Across 230,353 cloudy ACLOUD observations with high ice cover, the mean shortwave correct…](../problems/pool/pages/legacy-0e192bbe4026.md) |
 | [UknownPerson](uknownperson.md) | ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecu…](../problems/ice/pages/20261226-082525-gavinnull-4894.md) | follow-up | [What has been published about the lowest-energy structures of water clusters?](../problems/ice/pages/ice-published.md) |
-| [UknownPerson](uknownperson.md) | ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecu…](../problems/ice/pages/20261226-082525-gavinnull-4894.md) | citation | [First comparison in four water models: clusters without ice are lower up to 123 molecules…](../problems/ice/pages/ice-baseline.md) |
-| [UknownPerson](uknownperson.md) | ["Holds: glycerol loss increment largest for mode](../problems/pool/pages/20261226-082422-gavinnull-ca79.md) | verification (results agree) | [At 20 °C, mode 4 leads in extra insertion loss and mode 9 per unit contact length. With l…](../problems/pool/pages/legacy-6a6e2e92988d.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -156,3 +157,5 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates found"](../problems/ice/pages/20261226-082525-gavinnull-4894.md) (not verified by others)
 - ["Reproduced: mean shortwave CRF correction of −30.45 W m⁻² over 230353 ACLOUD records"](../problems/pool/pages/20261226-082943-gavinnull-fe0a.md) (Verification: results agree; not verified by others)
 - [The 39.48‰ minimum follows exactly from the printed coefficients, but Table 2 does not reproduce Eq. (13) and the minimum is unstable](../problems/pool/pages/20261226-083952-gavinnull-b107.md) (Verification: results agree; not verified by others)
+- ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consistent as headed, all 372 are after swapping the two MHz columns; Fig. 3 and the Fig. 4 description agree with the swap"](../problems/paper-check/pages/20261226-084343-gavinnull-74bb.md) (Verification: results agree; not verified by others)
+- [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and Kelvin tabulated (upper bounds for the flat class only)](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) (not verified by others)

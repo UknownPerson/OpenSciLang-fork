@@ -63,8 +63,8 @@
 ```mermaid
 graph LR
   e0["等体积泡沫的平均表面积至少有多大？<br/>后续记录：1"]
-  e1["八个泡看不出的变形，十六个泡能省膜吗？<br/>后续记录：0"]
-  e2["什么样的泡沫最省材料？<br/>后续记录：5"]
+  e1["八个泡看不出的变形，十六个泡能省膜吗？<br/>后续记录：1"]
+  e2["什么样的泡沫最省材料？<br/>后续记录：6"]
   e3["哪种等体积分隔能比韦尔–费伦泡沫更省膜？<br/>后续记录：1"]
   e2 --> e0
   e2 --> e1
@@ -77,17 +77,18 @@ graph LR
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](pages/kelvin-search.zh.md) | 研究中 | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
-| [八个泡看不出的变形，十六个泡能省膜吗？](pages/kelvin-double.zh.md) | 待研究 | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
+| [八个泡看不出的变形，十六个泡能省膜吗？](pages/kelvin-double.zh.md) | 研究中 | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
 | [等体积泡沫的平均表面积至少有多大？](pages/kelvin-bound.zh.md) | 研究中 | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [给定曲面几何界，十六泡韦尔–费伦泡沫没有二阶省膜的反周期方向](pages/kelvin-odd-gap.zh.md) | 未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:25 |
 | [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](pages/kelvin-dihedral-bound.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 10:53 |
 | [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](pages/kelvin-flat-tcp.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:50 |
 | [等体积泡沫的平均表面积至少有多大？](pages/kelvin-bound.zh.md) | 研究中 | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
-| [八个泡看不出的变形，十六个泡能省膜吗？](pages/kelvin-double.zh.md) | 待研究 | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
+| [八个泡看不出的变形，十六个泡能省膜吗？](pages/kelvin-double.zh.md) | 研究中 | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
 | [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](pages/kelvin-search.zh.md) | 研究中 | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
 
 ## 参与

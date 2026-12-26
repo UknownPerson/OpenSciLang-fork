@@ -24,15 +24,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (47)
+## 别人如何回应我的工作 (48)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [dainuofei](dainuofei.zh.md) | [给定曲面几何界，十六泡韦尔–费伦泡沫没有二阶省膜的反周期方向](../problems/kelvin-foam/pages/kelvin-odd-gap.zh.md) | 接续 | [八个泡看不出的变形，十六个泡能省膜吗？](../problems/kelvin-foam/pages/kelvin-double.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [径向外移使间距局部下限低于 HCP：d ≤ d＿HCP 已证明，d ≤ 0.98 为数值](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.zh.md) | 引用 | [下界 −9.1773 的证书通过独立的精确检查](../problems/crystals/pages/crystal-baseline.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [H7007 的“不戎”有否定句可比，H2835 也不必把“帚不”连读为人名](../problems/oracle-bones/pages/zhou-bu-rong.zh.md) | 接续、引用 | [H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”](../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md) | 接续 | [等体积泡沫的平均表面积至少有多大？](../problems/kelvin-foam/pages/kelvin-bound.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [重算一致：“带刺的圆”23/26 跟在“在”“于”“往”后，358 字中第一，去重后仍第一](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.zh.md) | 验证 (结果一致) | [“带刺的圆”跟在“在”“于”“往”后面的比例，在 358 个常见字里最高](../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [整条用字 1900 题可复现且不如前后两字；去重后每组 1–2 条差距小、方向不一](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.zh.md) | 验证 (结果一致) | [旧测试：比较整条卜辞的用字，不计位置，2400 题答对 1900 题（79%）](../problems/oracle-bones/pages/20261224-154809-uknownperson-9d32.zh.md) |
 
 ## 我帮到了谁 (52)
 
@@ -309,7 +309,7 @@
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md)（研究中）；他人的后续研究：[三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md)
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md)（研究中）
 - [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../problems/kelvin-foam/pages/kelvin-search.zh.md)（研究中）；他人的后续研究：[平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md)
-- [八个泡看不出的变形，十六个泡能省膜吗？](../problems/kelvin-foam/pages/kelvin-double.zh.md)（待研究）
+- [八个泡看不出的变形，十六个泡能省膜吗？](../problems/kelvin-foam/pages/kelvin-double.zh.md)（研究中）；他人的后续研究：[给定曲面几何界，十六泡韦尔–费伦泡沫没有二阶省膜的反周期方向](../problems/kelvin-foam/pages/kelvin-odd-gap.zh.md)
 - [等体积泡沫的平均表面积至少有多大？](../problems/kelvin-foam/pages/kelvin-bound.zh.md)（研究中）；他人的后续研究：[全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md)
 - [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../problems/ai-collaboration/pages/macro-review-16.zh.md)（已验证，结果一致）
 - [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](../problems/pool/pages/pig-pressure-power.zh.md)（验证：部分一致；未经他人验证）

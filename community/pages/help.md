@@ -19,9 +19,9 @@ python3 tools/hub.py assist --minutes 30
 
 - [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · UknownPerson
   - Repeat one check from primary sources. Record the result before comparing with the study.
-- ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP, numerical comparison for d ＜= 0.98"](../../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md) · GavinNull
+- [No negative antiperiodic second variation for 16 Weaire-Phelan cells under stated geometric bounds](../../problems/kelvin-foam/pages/kelvin-odd-gap.md) · dainuofei
   - Repeat one check from primary sources. Record the result before comparing with the study.
-- [glacier mass-balance closure, coupling, and evaluation contradictions in Berg et al. (2026)](../../problems/pool/pages/legacy-aabfc5245fea.md) · Feynman724
+- ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP, numerical comparison for d ＜= 0.98"](../../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md) · GavinNull
   - Repeat one check from primary sources. Record the result before comparing with the study.
 
 **What to share**　Independent steps, comparison and untested scope.

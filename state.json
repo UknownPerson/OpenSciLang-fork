@@ -15945,7 +15945,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -17681,5 +17681,28 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/unteraar-ice-units.md"
+ },
+ {
+  "id": "kelvin-odd-gap",
+  "problem": "kelvin-foam",
+  "title": "给定曲面几何界，十六泡韦尔–费伦泡沫没有二阶省膜的反周期方向",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-112510",
+  "up": "kelvin-double",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "extra.txt",
+   "run.txt",
+   "verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/kelvin-odd-gap.md"
  }
 ]

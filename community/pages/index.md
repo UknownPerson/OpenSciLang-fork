@@ -77,9 +77,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-26 · [No negative antiperiodic second variation for 16 Weaire-Phelan cells under stated geometric bounds](../../problems/kelvin-foam/pages/kelvin-odd-gap.md) · not verified by others
 - 2026-12-26 · [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate from published ice thickness changes by 11%](../../problems/pool/pages/unteraar-ice-units.md) · not verified by others; evidence needs review
 - 2026-12-26 · ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP, numerical comparison for d ＜= 0.98"](../../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md) · not verified by others
 - 2026-12-26 · [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consisting of 帚 and 不](../../problems/oracle-bones/pages/zhou-bu-rong.md) · not verified by others
 - 2026-12-26 · [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](../../problems/crystals/pages/20261226-105642-uknownperson-6cd9.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex polyhedron that tiles space by congruent copies, and every periodic equal-volum…](../../problems/kelvin-foam/pages/kelvin-dihedral-bound.md) · not verified by others
-- 2026-12-26 · [The bottom-row balance accounts for the storage deficit in Kmec et al. without identifying the drainage mechanism](../../problems/pool/pages/kmec-bottom-balance.md) · Verification: results partly agree; not verified by others

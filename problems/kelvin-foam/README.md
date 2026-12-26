@@ -63,8 +63,8 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 ```mermaid
 graph LR
   e0["How small can the mean surface area of equal-volume cells be?<br/>Follow-up records: 1"]
-  e1["Can sixteen cells save area by a deformation forbidden with eight?<br/>Follow-up records: 0"]
-  e2["What kind of foam uses the least material?<br/>Follow-up records: 5"]
+  e1["Can sixteen cells save area by a deformation forbidden with eight?<br/>Follow-up records: 1"]
+  e2["What kind of foam uses the least material?<br/>Follow-up records: 6"]
   e3["Can an equal-volume partition use less film than the Weaire–Phelan fo…<br/>Follow-up records: 1"]
   e2 --> e0
   e2 --> e1
@@ -77,17 +77,18 @@ graph LR
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Can an equal-volume partition use less film than the Weaire–Phelan foam?](pages/kelvin-search.md) | in progress | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
-| [Can sixteen cells save area by a deformation forbidden with eight?](pages/kelvin-double.md) | open | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
+| [Can sixteen cells save area by a deformation forbidden with eight?](pages/kelvin-double.md) | in progress | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
 | [How small can the mean surface area of equal-volume cells be?](pages/kelvin-bound.md) | in progress | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [No negative antiperiodic second variation for 16 Weaire-Phelan cells under stated geometric bounds](pages/kelvin-odd-gap.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:25 |
 | [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex polyhedron that tiles space by congruent copies, and every periodic equal-volume convex foam with at most 271 cells per period, has S ≥ 5.0393 (prove…](pages/kelvin-dihedral-bound.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:53 |
 | [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and Kelvin tabulated (upper bounds for the flat class only)](pages/kelvin-flat-tcp.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:50 |
 | [How small can the mean surface area of equal-volume cells be?](pages/kelvin-bound.md) | in progress | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
-| [Can sixteen cells save area by a deformation forbidden with eight?](pages/kelvin-double.md) | open | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
+| [Can sixteen cells save area by a deformation forbidden with eight?](pages/kelvin-double.md) | in progress | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
 | [Can an equal-volume partition use less film than the Weaire–Phelan foam?](pages/kelvin-search.md) | in progress | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
 
 ## Participate

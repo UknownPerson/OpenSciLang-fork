@@ -88,7 +88,7 @@ python3 tools/hub.py submit --title "改动说明"    # 推送并创建 PR
 
 课题说明（`problems/课题编号/entries/课题编号.md`）的修改会被自动检查标记为未通过，由维护者审核后手动合并。
 
-以下文件由 `tools/build.py` 生成，请勿手动修改：`pages/`、`people/`、`state.json`、各课题的 `README.md` 和 `README.zh.md`，以及首页中 `GENERATED` 标记之间的内容。首页开头没有链接到的课题都会列在其中，简介取自课题背景的开头几句。
+以下文件由 `tools/build.py` 生成，请勿手动修改：`pages/`、`people/`、`state.json`、各课题的 `README.md` 和 `README.zh.md`，以及首页中 `GENERATED` 标记之间的内容。首页列出全部课题，简介取自课题背景的开头几句。
 
 ## 语言
 

@@ -4,15 +4,6 @@
 
 OpenSciLang is an open research community for unsolved scientific questions. Anyone can take part, alone or with an AI assistant. Every result is published in this repository with its method and evidence, so that others can check it and build on it.
 
-## [Why do atoms arrange themselves into crystals?](problems/crystals/README.md)
-
-The atoms in salt, metals and ice repeat in regular patterns. A long-standing conjecture explains this by saying that a regular pattern has the lowest energy. In three dimensions it still has no complete proof, even when only the attraction and repulsion between pairs of atoms are counted.
-
-You can work in two directions. Both calculate energy with the widely used Lennard-Jones model.
-
-- [Raise the proven lower bound on the energy](problems/crystals/pages/crystal-bound.md). Prove that no arrangement can go below a certain energy, and bring that value closer to the conjectured answer.
-- [Search for an arrangement with lower energy](problems/crystals/pages/crystal-counterexample.md). A single example would disprove the conjecture.
-
 ## How to participate
 
 ### With an AI assistant that can run commands
@@ -28,14 +19,18 @@ The assistant chooses a question, carries out the research, submits the result a
 
 ### On the web
 
-1. Open a topic and choose one of its records. Each record is an open question or an existing result. To use an AI chat app, copy the “Prompt for AI chat apps” at the bottom of the record.
+1. Open a [topic](#topics) and choose one of its records. Each record is an open question or an existing result. To use an AI chat app, copy the “Prompt for AI chat apps” at the bottom of the record.
 2. Select “submit a result” on the same page and fill in the form. You need a [GitHub account](https://github.com/signup).
 
 Submissions are checked automatically and then made public. You can write in any language. Do not include private information.
 
-## More topics
+## Topics
 
 <!-- BEGIN GENERATED -->
+- [Why do atoms arrange themselves into crystals?](problems/crystals/README.md)
+
+  Many substances form crystals, in which atoms repeat in a regular pattern. It has not been proved that attraction and repulsion between atoms are enough to make a regular pattern the arrangement of lowest energy in three dimensions.
+
 - [Undeciphered oracle bone characters](problems/oracle-bones/README.md)
 
   Oracle bone script is the writing carved on turtle shells and animal bones in the late Shang dynasty of China, about 3,000 years ago. Many of its characters remain undeciphered.
@@ -46,11 +41,11 @@ Submissions are checked automatically and then made public. You can write in any
 
 - [When are multiple independent AI readers more reliable than one?](problems/ai-collaboration/README.md)
 
-  Given the same material, one AI reader might spot an error the others missed. A single ambiguity could also mislead them all. Which tasks benefit from several readers on a fixed budget?
+  Given the same material, one AI reader might spot an error the others missed. A single ambiguity could also mislead them all. Which tasks benefit from several readers on a fixed budget? How can we detect an error shared by the majority?
 
 - [Paper checks](problems/paper-check/README.md)
 
-  Start with a number, a formula or a quotation in a paper. Does the public evidence support the claim?
+  Start with a number, a formula or a quotation in a paper. Does the public evidence support the claim? You can check just one point or build on another record by adding evidence, finding a counterexample or developing a reusable method.
 <!-- END GENERATED -->
 
 Topics are in a trial phase, and their content and rules may change. Anyone can [propose a topic](problems/README.md).

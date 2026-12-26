@@ -442,19 +442,15 @@ class Flow(unittest.TestCase):
             self.assertEqual(lib.problems(), ["zoo", TOP])  # 未列出的新课题排在 last 之前
 
     def test_home_topics(self):
-        """首页简介只取完整的开头几句；正文已经链接的课题不重复列出。"""
-        put("problems/zoo/entries/zoo.md", "---\nby: bob\n---\n# 动物\n\n## 背景\n第一句。" + "长" * 80 + "。\n\n第二段。\n")
+        """首页列出全部课题，简介只取完整的开头几句。"""
+        put("problems/zoo/entries/zoo.md", "---\nby: bob\n---\n# 动物\n\n## 背景\n第一句。" + "长" * 95 + "。\n\n第二段。\n")
         self.addCleanup(shutil.rmtree, ROOT / "problems/zoo")
         before = lib.tr(*lib.LANGS)
         self.addCleanup(lib.use, before)
         lib.use("zh")
-        text = build.front(lib.world())[1]
-        self.assertIn("- [动物](../problems/zoo/README.zh.md)\n\n  第一句。\n", text)
-        put("zh/README.md", text.replace("## 参与方式", "[动物](../problems/zoo/README.zh.md)\n\n## 参与方式", 1))
-        self.addCleanup(put, "zh/README.md", text)
-        self.assertEqual(build.front(lib.world())[1].count("problems/zoo/README.zh.md"), 1)
+        self.assertIn("- [动物](../problems/zoo/README.zh.md)\n\n  第一句。\n", build.front(lib.world())[1])
         lib.use("en")
-        self.assertEqual(build.opening("Atoms repel at 1.5 units. Why? " + "x" * 210 + "."), "Atoms repel at 1.5 units. Why?")
+        self.assertEqual(build.opening("Atoms repel at 1.5 units. Why? " + "x" * 250 + "."), "Atoms repel at 1.5 units. Why?")
 
     def test_attachments(self):
         """附件随记录自动发布，内容不变，并显示在页面上。"""

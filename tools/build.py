@@ -341,24 +341,21 @@ def opening(text):
     """取开头的完整句子作为简介。中文句子不以空格分隔，长度上限也较短。"""
     first, *rest = re.findall(r".+?(?:[。？！]|[.?!](?=\s|$)|$)\s*", " ".join(text.split())) or [""]
     for sentence in rest:
-        if len((first + sentence).strip()) > tr(70, 210):
+        if len((first + sentence).strip()) > tr(90, 250):
             break
         first += sentence
     return first.strip()
 
 
 def front(w, catalog=None):
-    """首页的课题列表。正文已经链接的课题不重复列出。"""
+    """首页的课题列表：名称和简介。"""
     here = tr("zh/README.md", "README.md")
-    text, lines = (ROOT / here).read_text(encoding="utf-8"), []
-    intro = replace_section(text, "GENERATED", "")
+    lines = []
     for p in (catalog or Catalog(w)).topics:
         top = w.entries[p]
-        if link(top, here, "-")[2:] in intro:
-            continue
         about = safe(opening(top.sections().get("背景", "").strip().split("\n\n")[0]), 400)
         lines += [f"- {link(top, here)}", *(["", f"  {about}"] if about else []), ""]
-    return here, replace_section(text, "GENERATED", "\n".join(lines).rstrip())
+    return here, replace_section((ROOT / here).read_text(encoding="utf-8"), "GENERATED", "\n".join(lines).rstrip())
 
 
 def build():

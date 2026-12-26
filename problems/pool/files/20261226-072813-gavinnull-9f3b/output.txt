@@ -1,0 +1,70 @@
+﻿$ python check_surge99.py hcc_gesla3_99pctl_surge_2011_2015.nc
+time 1900-01-16 2015-12-16 n stations 999
+
+(1) mean_1993_2012(geocentric) [mm]
+  median +0.0189, 5-95% -2.765 .. +3.686, min -49.64, max +27.67
+  |mean|<1 mm: 586, <5 mm: 936, >20 mm: 7, >50 mm: 0, >100 mm: 0 of 999
+  largest |mean|: [('nylesund-823a-nor-uhslc', 78.99, 11.69, -49.636), ('ny_alesund-nya-nor-nhs', 78.99, 11.69, -49.636), ('yakutat_ak-570a-usa-uhslc', 59.62, -139.6, 27.672), ('yakutat-9453220-usa-noaa', 59.62, -139.6, 27.672), ('anchorage-9455920-usa-noaa', 61.24, -150.44, 26.867), ('valdez_ak-562a-usa-uhslc', 60.89, -147.51, 20.256), ('valdez-9454240-usa-noaa', 60.89, -147.51, 20.256), ('elfin_cove-9452634-usa-noaa', 58.32, -136.42, 19.706)]
+
+(2) |rel-geo| at 2015-12-16: max 0.897 mm, median -0.0226 mm
+
+(3) 1900-1905 -> 2010-2015 changes
+  |dVLM|>|dGSL|: 245 / 999
+  dGSL>0 and dRSL<0: 161 / 999;  dGSL<0: 0
+  north_sydney-612-can-meds              (+46.33,-60.40) mean93-12=+0.867  dGSL=+219.1 dVLM=+185.1 dRSL=+404.2
+  sydney_port_jackson-213470-aus-bom     (-33.85,+151.30) mean93-12=+1.054  dGSL=+152.8 dVLM=+65.6 dRSL=+218.4
+  sydney_fort_denison-60370-aus-bom      (-33.85,+151.30) mean93-12=+1.054  dGSL=+152.8 dVLM=+65.6 dRSL=+218.4
+  stockholm-sto-swe-cmems                (+59.22,+18.49) mean93-12=+1.628  dGSL=+277.0 dVLM=-546.7 dRSL=-269.7
+  stockholm-2069-swe-smhi                (+59.22,+18.49) mean93-12=+1.628  dGSL=+277.0 dVLM=-546.7 dRSL=-269.7
+  juneau-9452210-usa-noaa                (+58.43,-133.99) mean93-12=+10.615  dGSL=+305.6 dVLM=-1566.9 dRSL=-1261.3
+  honolulu_hawaii-057b-usa-uhslc         (+21.25,-157.72) mean93-12=+1.167  dGSL=+160.7 dVLM=+51.4 dRSL=+212.1
+  honolulu-1612340-usa-noaa              (+21.25,-157.72) mean93-12=+1.167  dGSL=+160.7 dVLM=+51.4 dRSL=+212.1
+  nylesund-823a-nor-uhslc                (+78.99,+11.69) mean93-12=-49.636  dGSL=+732.3 dVLM=-373.7 dRSL=+358.6
+  ny_alesund-nya-nor-nhs                 (+78.99,+11.69) mean93-12=-49.636  dGSL=+732.3 dVLM=-373.7 dRSL=+358.6
+  montauk_ny-279a-usa-uhslc              (+41.06,-71.97) mean93-12=+3.755  dGSL=+201.7 dVLM=+156.9 dRSL=+358.6
+  new_york_ny-745a-usa-uhslc             (+40.71,-74.02) mean93-12=+0.015  dGSL=+183.7 dVLM=+171.9 dRSL=+355.6
+  knysna-186a-zaf-uhslc                  (-34.09,+23.04) mean93-12=-0.804  dGSL=+141.5 dVLM=+25.4 dRSL=+166.9
+  botany_bay-60390-aus-bom               (-34.06,+151.22) mean93-12=+0.383  dGSL=+151.4 dVLM=+65.6 dRSL=+217.0
+  western_port_stony_point-60710-aus-bom (-38.54,+145.12) mean93-12=+0.585  dGSL=+127.8 dVLM=+80.0 dRSL=+207.8
+
+(4) unique HCC (lat,lon): 674 of 999 rows -> 325 repeated rows
+
+$ python c2a_params.py hcc_gesla3_99pctl_surge_2011_2015.nc
+== hcc_water_level_monthly
+  sydney_fort_denison-60370-aus- offset=  -177.91 std=  70.08  b=  +1.402 mm/yr a=+0.0027 mm/yr2 | written by rescale(): b'=  -176.51, a'=  -177.90
+  honolulu-1612340-usa-noaa      offset=  -198.21 std=  71.96  b=  +1.611 mm/yr a=+0.0025 mm/yr2 | written by rescale(): b'=  -196.60, a'=  -198.20
+  stockholm-2069-swe-smhi        offset=  +324.30 std= 165.27  b=  -2.320 mm/yr a=-0.0007 mm/yr2 | written by rescale(): b'=  +321.98, a'=  +324.30
+  grand_isle_la-765a-usa-uhslc   offset=  -707.20 std= 240.21  b=  +4.966 mm/yr a=+0.0134 mm/yr2 | written by rescale(): b'=  -702.24, a'=  -707.19
+  juneau-9452210-usa-noaa        offset= +1341.87 std= 388.60  b= -11.540 mm/yr a=+0.0022 mm/yr2 | written by rescale(): b'= +1330.33, a'= +1341.87
+== hcc_geocentric_water_level_monthly
+  sydney_fort_denison-60370-aus- offset=  -110.59 std=  55.62  b=  +0.879 mm/yr a=+0.0023 mm/yr2 | written by rescale(): b'=  -109.71, a'=  -110.59
+  honolulu-1612340-usa-noaa      offset=  -145.39 std=  58.12  b=  +1.138 mm/yr a=+0.0025 mm/yr2 | written by rescale(): b'=  -144.25, a'=  -145.39
+  stockholm-2069-swe-smhi        offset=  -236.99 std= 167.51  b=  +2.132 mm/yr a=+0.0030 mm/yr2 | written by rescale(): b'=  -234.86, a'=  -236.99
+  grand_isle_la-765a-usa-uhslc   offset=  -128.80 std=  96.82  b=  +0.306 mm/yr a=+0.0102 mm/yr2 | written by rescale(): b'=  -128.50, a'=  -128.79
+  juneau-9452210-usa-noaa        offset=  -272.73 std= 116.73  b=  +1.940 mm/yr a=+0.0082 mm/yr2 | written by rescale(): b'=  -270.79, a'=  -272.72
+
+$ python c2b_epoch.py
+offset(1900-1905) = 5.9167 mm (centre t = 2.9583 yr)
+b = 1.79589 mm/yr, a = +0.0014669 mm/yr^2
+fitted trend change 1900-1905 -> 2010-2015: 216.252 mm (true 220.000 mm)
+residual (data - trend) at 2015: -1.905 mm; at 1900: -5.823 mm
+control with intercept: c=-5.9167, b=2.00000, a=-2.22e-16
+
+$ python psmsl_rate.py 65.rlrdata 196.rlrdata   (PSMSL RLR monthly, downloaded 2026-12-25)
+psmsl_65.rlrdata: n=1128 1900.04-1993.96 frac-year slope=0.712 mm/yr
+psmsl_65.rlrdata: n=1128 1900.04-1993.96 int-year slope=0.717 mm/yr
+   1915.5-2015 frac slope=1.093
+psmsl_196.rlrdata: n=1201 1914.46-2015.96 frac-year slope=0.994 mm/yr
+psmsl_196.rlrdata: n=1201 1914.46-2015.96 int-year slope=0.998 mm/yr
+   1915.5-2015 frac slope=1.035
+
+$ python fd_decomp.py slr_ds_psmsl_selected.nc hcc_hr_psmsl_water_level_monthly_1900_2015.nc hcc_gesla3_99pctl_surge_2011_2015.nc   (Zenodo 10354898, md5 checked)
+slr_ds_psmsl_selected.nc, PSMSL 196: psmsl_rslr=0.998, hr_rslr=1.445, hcc_long_rslr=1.702
+monthly file: 1201 matched months 1914.46-2015.96
+  matched-month OLS slopes [mm/yr]: PSMSL=0.994, HR=1.442, HCC=1.699
+  HCC-PSMSL=0.705, HR-PSMSL=0.449, HCC-HR=0.257
+  integer-year OLS: PSMSL=0.998, HR=1.445, HCC=1.702
+GESLA file, sydney_fort_denison-60370-aus-bom:
+  over the same PSMSL months: HCC rel=1.699, HCC geo=1.115, VLM term (rel-geo)=0.584 mm/yr
+  full 1900-2015: HCC rel=1.679, HCC geo=1.095, VLM term=0.584 mm/yr
+  max |GESLA-file rel - PSMSL-file HCC| over matched months: 0.000 mm (after removing mean offset)

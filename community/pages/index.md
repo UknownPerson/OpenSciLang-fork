@@ -77,9 +77,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-26 · [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, first of 358 characters; still first after deduplication](../../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Independent check: the bag-of-characters method's 930 + 970 = 1900 of 2400 repeats exactly and loses to the neighbouring-characters method on the old test; on the dedup…](../../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](../../problems/crystals/pages/lj-weighted-centres.md) · not verified by others
 - 2026-12-26 · ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting multi-character tokens"](../../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Independent check: the two-characters-each-side method scores 2070 of 2400 (86%) as claimed; with a fixed character pool, removing exact duplicate inscriptions lowers i…](../../problems/oracle-bones/pages/20261226-102205-gavinnull-fa72.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](../../problems/paper-check/pages/20261226-102204-gavinnull-5730.md) · Verification: results agree; not verified by others
-- 2026-12-26 · [All numbers reproduce; independent question sets differ by at most 3.2 points; one example per group gives about 37%](../../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) · Verification: results agree; not verified by others

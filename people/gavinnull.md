@@ -5,7 +5,7 @@
 
 ## Topics
 
-- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 6 records
+- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 7 records
 - [Paper checks](../problems/paper-check/README.md) · 84 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 1 record
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 5 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-26 · [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, first of 358 characters; still first after deduplication](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Independent check: the bag-of-characters method's 930 + 970 = 1900 of 2400 repeats exactly and loses to the neighbouring-characters method on the old test; on the deduplicated test it trails in most cells with 4–8 examples per group, whil…](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting multi-character tokens"](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Independent check: the two-characters-each-side method scores 2070 of 2400 (86%) as claimed; with a fixed character pool, removing exact duplicate inscriptions lowers it by about 1.3 points (standard error 0.7-0.9)"](../problems/oracle-bones/pages/20261226-102205-gavinnull-fa72.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](../problems/paper-check/pages/20261226-102204-gavinnull-5730.md) · Verification: results agree; not verified by others
-- 2026-12-26 · [All numbers reproduce; independent question sets differ by at most 3.2 points; one example per group gives about 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [The two-point ceiling drops to −8.878496 and both original certificates pass an independe…](../problems/crystals/pages/crystal-dual-rescale.md) | verification (results agree) | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) |
 | [UknownPerson](uknownperson.md) | [Korolev et al. (2019) test the window maximum with the beta threshold for one share: the …](../problems/pool/pages/20261226-052903-uknownperson-2d92.md) | verification (results agree) | [Can a threshold for the share of wet-period total precipitation be applied to a single pr…](../problems/pool/pages/legacy-776d820d5a87.md) |
 
-## How I helped others (57)
+## How I helped others (58)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, first of 35…](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.md) | verification (results agree) | [The sign tq26t (“spiked circle”) follows 在, 于 and 往 more often than any of 358 common cha…](../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.md) |
 | [UknownPerson](uknownperson.md) | ["Independent check: the bag-of-characters method's 930 + 970 = 1900 of 2400 repeats exact…](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.md) | verification (results agree) | [Earlier test: using all characters in the inscription regardless of position, 1,900 of 2,…](../problems/oracle-bones/pages/20261224-154809-uknownperson-9d32.md) |
 | [UknownPerson](uknownperson.md) | ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting mu…](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.md) | verification (results agree) | [Recount of 叀…用: 46 cases with animal characters and 26 unclear; the original figure of 32…](../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.md) |
 | [UknownPerson](uknownperson.md) | ["Independent check: the two-characters-each-side method scores 2070 of 2400 (86%) as clai…](../problems/oracle-bones/pages/20261226-102205-gavinnull-fa72.md) | verification (results agree) | [Earlier test: using the two characters on each side, 2,070 of 2,400 questions correct (86…](../problems/oracle-bones/pages/20261224-154808-uknownperson-31b0.md) |
 | [UknownPerson](uknownperson.md) | ["Independent check: the two-characters-each-side method scores 2070 of 2400 (86%) as clai…](../problems/oracle-bones/pages/20261226-102205-gavinnull-fa72.md) | citation | [Earlier test: using all characters in the inscription regardless of position, 1,900 of 2,…](../problems/oracle-bones/pages/20261224-154809-uknownperson-9d32.md) |
-| [UknownPerson](uknownperson.md) | [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius r…](../problems/paper-check/pages/20261226-102204-gavinnull-5730.md) | verification (results agree) | [Planetary temperature differences span 0.4% to 30.2% in kelvins when Venus is excluded](../problems/paper-check/pages/verify-0-planet-temperature.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -186,3 +186,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Independent check: the two-characters-each-side method scores 2070 of 2400 (86%) as claimed; with a fixed character pool, removing exact duplicate inscriptions lowers it by about 1.3 points (standard error 0.7-0.9)"](../problems/oracle-bones/pages/20261226-102205-gavinnull-fa72.md) (Verification: results agree; not verified by others)
 - ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting multi-character tokens"](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.md) (Verification: results agree; not verified by others)
 - ["Independent check: the bag-of-characters method's 930 + 970 = 1900 of 2400 repeats exactly and loses to the neighbouring-characters method on the old test; on the deduplicated test it trails in most cells with 4–8 examples per group, whil…](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.md) (Verification: results agree; not verified by others)
+- [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, first of 358 characters; still first after deduplication](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.md) (Verification: results agree; not verified by others)

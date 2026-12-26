@@ -65,7 +65,7 @@
 
 **下一步**　将疑似问同一件事的卜辞合并，只统计紧跟“在”或“往”的比例，重排原来比较的 358 个字。
 
-[原记录](../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.zh.md) · 未经他人验证
+[原记录](../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.zh.md) · 已验证，结果一致
 
 ### 公开征集与分歧
 

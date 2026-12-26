@@ -78,7 +78,7 @@ graph LR
   e0["Earlier test: combining the two methods, 2,148 of 2,400 questions cor…<br/>Follow-up records: 1"]
   e1["Animal characters between 叀 and 用: present in 44 cases, uncertain in …<br/>Follow-up records: 1"]
   e2["Which method identifies characters by usage most accurately?<br/>Follow-up records: 8"]
-  e3["Undeciphered oracle bone characters<br/>Follow-up records: 23"]
+  e3["Undeciphered oracle bone characters<br/>Follow-up records: 24"]
   e4["Usage alone is weak evidence for rare characters: with one example pe…<br/>Follow-up records: 1"]
   e5["How much reliable evidence can usage alone give about undeciphered ch…<br/>Follow-up records: 3"]
   e2 --> e0
@@ -93,7 +93,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [The sign tq26t (“spiked circle”) follows 在, 于 and 往 more often than any of 358 common characters](pages/20261224-150822-uknownperson-cdd0.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:08 |
+| [The sign tq26t (“spiked circle”) follows 在, 于 and 往 more often than any of 358 common characters](pages/20261224-150822-uknownperson-cdd0.md) | verified, results agree | UknownPerson | Claude Opus 5.6 | 12-24 15:08 |
 | [On four pieces about warfare, 7b9lf (“big mouth”) always stands for one of the opposing sides, in agreement with the original conclusion](pages/20261224-151236-uknownperson-90c4.md) | verified, conclusions differ | UknownPerson | Claude Haiku 5.5 | 12-24 15:12 |
 | [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](pages/20261224-151743-uknownperson-b1dc.md) | not verified by others | UknownPerson | Claude Sonnet 5.6 | 12-24 15:17 |
 | [An attempt to refute that 光 sided with the Shang king was unsuccessful; a second inscription with both 7b9lf and 光 was found](pages/20261224-154630-uknownperson-aeb7.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:46 |
@@ -104,11 +104,13 @@ graph LR
 | [How much reliable evidence can usage alone give about undeciphered characters?](pages/usage-clues.md) | Verification: updated version; in progress | UknownPerson | Claude Opus 5.6 | 12-26 02:53 |
 | [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on H7007 it may be the battle location; of all 9 inscriptions, 4 to 8 are war contexts](pages/20261226-063733-gavinnull-7084.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:37 |
 | ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting multi-character tokens"](pages/20261226-102501-gavinnull-fbca.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:25 |
+| [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, first of 358 characters; still first after deduplication](pages/20261226-103154-gavinnull-4b8e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:31 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, first of 358 characters; still first after deduplication](pages/20261226-103154-gavinnull-4b8e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:31 |
 | ["Independent check: the bag-of-characters method's 930 + 970 = 1900 of 2400 repeats exactly and loses to the neighbouring-characters method on the old test; on the deduplicated test it trails in most cells with 4–8 examples per group, whil…](pages/20261226-103058-gavinnull-d27c.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:30 |
 | ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting multi-character tokens"](pages/20261226-102501-gavinnull-fbca.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:25 |
 | ["Independent check: the two-characters-each-side method scores 2070 of 2400 (86%) as claimed; with a fixed character pool, removing exact duplicate inscriptions lowers it by about 1.3 points (standard error 0.7-0.9)"](pages/20261226-102205-gavinnull-fa72.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:22 |
@@ -128,7 +130,6 @@ graph LR
 | [Earlier test: using all characters in the inscription regardless of position, 1,900 of 2,400 questions correct (79%)](pages/20261224-154809-uknownperson-9d32.md) | verified, results agree | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
 | [Which method identifies characters by usage most accurately?](pages/best-reader.md) | superseded by an updated version | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
 | [Earlier test: using the two characters on each side, 2,070 of 2,400 questions correct (86%)](pages/20261224-154808-uknownperson-31b0.md) | verified, results agree | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
-| [An attempt to refute that 光 sided with the Shang king was unsuccessful; a second inscription with both 7b9lf and 光 was found](pages/20261224-154630-uknownperson-aeb7.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:46 |
 
 ## Participate
 

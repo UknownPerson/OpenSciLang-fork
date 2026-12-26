@@ -65,7 +65,7 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 
 **Next step**　Group divinations likely to concern the same event. Rank the original 358 signs by the proportion of their occurrences immediately following 在 or 往.
 
-[Record](../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.md) · not verified by others
+[Record](../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.md) · verified, results agree
 
 ### Open calls and disagreements
 

@@ -80,6 +80,6 @@
 - 2026-12-26 · [四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界](../../problems/crystals/pages/lj-four.zh.md) · 未经他人验证
 - 2026-12-26 · [宽双星限用五参数解后，移位对照比合计为 2.29%，固定间距权重为 1.72%](../../problems/wide-binaries/pages/wide-shift-audit.zh.md) · 未经他人验证
 - 2026-12-26 · [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../../problems/crystals/pages/lj-hcp-profile.zh.md) · 未经他人验证
+- 2026-12-26 · [谐振动使 90 个分子的冰劣势在 150 K 减小 40–51%，但不足以让冰占优](../../problems/ice/pages/20261226-112844-gavinnull-7592.zh.md) · 未经他人验证
 - 2026-12-26 · [给定曲面几何界，十六泡韦尔–费伦泡沫没有二阶省膜的反周期方向](../../problems/kelvin-foam/pages/kelvin-odd-gap.zh.md) · 未经他人验证
 - 2026-12-26 · [Unteraar 98 条记录的平均消融量比冰厚换算值大 11%（r2024–r2026）](../../problems/pool/pages/unteraar-ice-units.zh.md) · 未经他人验证，依据待复查
-- 2026-12-26 · [独立复核：共同邻居几何限制给出的下界 −9.115582910 成立（已证明）](../../problems/crystals/pages/20261226-112017-gavinnull-d223.zh.md) · 验证：结果一致；未经他人验证

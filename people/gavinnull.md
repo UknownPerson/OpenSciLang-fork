@@ -5,6 +5,7 @@
 
 ## Topics
 
+- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 3 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 8 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 2 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 8 records
@@ -13,17 +14,16 @@
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 1 record
 - [Records awaiting independent verification](../problems/pool/README.md) · 20 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 2 records
-- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 2 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 1 record
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 1 record
 
 ## Recent work
 
+- 2026-12-26 · ["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-family models (+54 to +27 kJ/mol in TIP4P) but do not close it; most of the gain follows a general 'higher-energy minima are softer' trend"](../problems/ice/pages/20261226-112844-gavinnull-7592.md) · not verified by others
 - 2026-12-26 · ["Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-direction lemma"](../problems/crystals/pages/20261226-112017-gavinnull-d223.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644253, so cannot reach HCP (proved)"](../problems/crystals/pages/20261226-111958-gavinnull-627b.md) · not verified by others
 - 2026-12-26 · ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP, numerical comparison for d ＜= 0.98"](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md) · not verified by others
 - 2026-12-26 · [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex polyhedron that tiles space by congruent copies, and every periodic equal-volume convex foam with at most 271 cells per period, has S ≥ 5.0393 (prove…](../problems/kelvin-foam/pages/kelvin-dihedral-bound.md) · not verified by others
-- 2026-12-26 · [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, first of 358 characters; still first after deduplication](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) | citation | ["Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local …](../problems/crystals/pages/20261226-083713-gavinnull-9aae.md) |
 | [UknownPerson](uknownperson.md) | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) | citation | ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP,…](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md) |
 
-## How I helped others (68)
+## How I helped others (70)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | ["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-fa…](../problems/ice/pages/20261226-112844-gavinnull-7592.md) | follow-up | [Why does the experiment find ice at 90 molecules, when the first calculations do not?](../problems/ice/pages/ice-90.md) |
+| [UknownPerson](uknownperson.md) | ["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-fa…](../problems/ice/pages/20261226-112844-gavinnull-7592.md) | citation | [First comparison in four water models: clusters without ice are lower up to 123 molecules…](../problems/ice/pages/ice-baseline.md) |
 | [UknownPerson](uknownperson.md) | ["Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-…](../problems/crystals/pages/20261226-112017-gavinnull-d223.md) | verification (results agree) | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
 | [UknownPerson](uknownperson.md) | ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.64…](../problems/crystals/pages/20261226-111958-gavinnull-627b.md) | follow-up, citation | [A lower bound of −9.128074639674 per atom from three-point angular moments and point dele…](../problems/crystals/pages/lj-three-harmonic.md) |
 | [UknownPerson](uknownperson.md) | ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.64…](../problems/crystals/pages/20261226-111958-gavinnull-627b.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
-| [UknownPerson](uknownperson.md) | ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.64…](../problems/crystals/pages/20261226-111958-gavinnull-627b.md) | citation | [The two-point ceiling drops to −8.878496 and both original certificates pass an independe…](../problems/crystals/pages/crystal-dual-rescale.md) |
-| [UknownPerson](uknownperson.md) | ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP,…](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md) | citation | [The certificate for the lower bound −9.1773 passes an independent exact check](../problems/crystals/pages/crystal-baseline.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -195,3 +195,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP, numerical comparison for d ＜= 0.98"](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md) (not verified by others); follow-up research by others: [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](../problems/crystals/pages/lj-hcp-profile.md)
 - ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644253, so cannot reach HCP (proved)"](../problems/crystals/pages/20261226-111958-gavinnull-627b.md) (not verified by others)
 - ["Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-direction lemma"](../problems/crystals/pages/20261226-112017-gavinnull-d223.md) (Verification: results agree; not verified by others)
+- ["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-family models (+54 to +27 kJ/mol in TIP4P) but do not close it; most of the gain follows a general 'higher-energy minima are softer' trend"](../problems/ice/pages/20261226-112844-gavinnull-7592.md) (not verified by others)

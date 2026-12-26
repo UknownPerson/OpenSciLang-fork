@@ -15093,7 +15093,7 @@
    "tip4p-n90-ice.xyz",
    "tip4p-n90.xyz"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/ice/entries/ice-baseline.md"
  },
  {
@@ -15113,7 +15113,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -17761,6 +17761,45 @@
   ],
   "leaning": 0,
   "path": "problems/kelvin-foam/entries/kelvin-odd-gap.md"
+ },
+ {
+  "id": "20261226-112844-gavinnull-7592",
+  "problem": "ice",
+  "title": "谐振动使 90 个分子的冰劣势在 150 K 减小 40–51%，但不足以让冰占优",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-112844",
+  "up": "ice-90",
+  "uses": [
+   "ice-baseline",
+   "ice-baseline-tip4p-check"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "analysis-out.txt",
+   "fit.py",
+   "gaps.py",
+   "harmonic-out.txt",
+   "harmonic.py",
+   "sample.py",
+   "tip4p-ice-n90-samples-ice.txt",
+   "tip4p-ice-n90-samples-ice.xyz",
+   "tip4p-ice-n90-samples-noice.txt",
+   "tip4p-ice-n90-samples-noice.xyz",
+   "tip4p-n90-samples-ice.txt",
+   "tip4p-n90-samples-ice.xyz",
+   "tip4p-n90-samples-noice.txt",
+   "tip4p-n90-samples-noice.xyz",
+   "water-check-tip4p-ice.txt",
+   "water-check-tip4p.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ice/entries/20261226-112844-gavinnull-7592.md"
  },
  {
   "id": "lj-hcp-profile",

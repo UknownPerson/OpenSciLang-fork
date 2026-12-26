@@ -5,7 +5,7 @@
 
 ## 参与的课题
 
-- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 5 条
+- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 6 条
 - [论文复核](../problems/paper-check/README.zh.md) · 84 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 1 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 5 条
@@ -21,9 +21,9 @@
 
 - 2026-12-26 · [整条用字 1900 题可复现且不如前后两字；去重后每组 1–2 条差距小、方向不一](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [“叀……用”重数 139/46/26/25 成立，137/44 来自拆开多字词](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-26 · [复现一致：2400 题答对 2070 题；固定字池去掉完全同文卜辞后约降 1.3 个百分点，标准误 0.7–0.9](../problems/oracle-bones/pages/20261226-102205-gavinnull-fa72.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [独立重算一致：排除金星后按开尔文为 0.4%–30.2%，按摄氏数值为 6.5%–37.5%](../problems/paper-check/pages/20261226-102204-gavinnull-5730.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [复核成立：13.08% 是 5,411 名乳腺癌患者中的死亡比例，不是癌症死亡占比](../problems/paper-check/pages/20261226-102005-gavinnull-44cf.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -37,15 +37,15 @@
 | [UknownPerson](uknownperson.zh.md) | [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../problems/crystals/pages/crystal-dual-rescale.zh.md) | 验证 (结果一致) | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](../problems/pool/pages/20261226-052903-uknownperson-2d92.zh.md) | 验证 (结果一致) | [湿期总降水份额的阈值能否沿用到单次降水](../problems/pool/pages/legacy-776d820d5a87.zh.md) |
 
-## 我帮到了谁 (55)
+## 我帮到了谁 (57)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [整条用字 1900 题可复现且不如前后两字；去重后每组 1–2 条差距小、方向不一](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.zh.md) | 验证 (结果一致) | [旧测试：比较整条卜辞的用字，不计位置，2400 题答对 1900 题（79%）](../problems/oracle-bones/pages/20261224-154809-uknownperson-9d32.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [“叀……用”重数 139/46/26/25 成立，137/44 来自拆开多字词](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.zh.md) | 验证 (结果一致) | [“叀……用”重数一遍：带动物字的 46 处，看不清的 26 处，原来写的 32 处偏多](../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复现一致：2400 题答对 2070 题；固定字池去掉完全同文卜辞后约降 1.3 个百分点，标准误 0.7–0.9](../problems/oracle-bones/pages/20261226-102205-gavinnull-fa72.zh.md) | 验证 (结果一致) | [旧测试：比较前后各两个字，2400 题答对 2070 题（86%）](../problems/oracle-bones/pages/20261224-154808-uknownperson-31b0.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复现一致：2400 题答对 2070 题；固定字池去掉完全同文卜辞后约降 1.3 个百分点，标准误 0.7–0.9](../problems/oracle-bones/pages/20261226-102205-gavinnull-fa72.zh.md) | 引用 | [旧测试：比较整条卜辞的用字，不计位置，2400 题答对 1900 题（79%）](../problems/oracle-bones/pages/20261224-154809-uknownperson-9d32.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立重算一致：排除金星后按开尔文为 0.4%–30.2%，按摄氏数值为 6.5%–37.5%](../problems/paper-check/pages/20261226-102204-gavinnull-5730.zh.md) | 验证 (结果一致) | [排除金星后，按开尔文计算的行星温度相对差为 0.4% 至 30.2%](../problems/paper-check/pages/verify-0-planet-temperature.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) | 验证 (结果一致) | [用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%](../problems/oracle-bones/pages/usage-by-frequency.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核成立：13.08% 是 5,411 名乳腺癌患者中的死亡比例，不是癌症死亡占比](../problems/paper-check/pages/20261226-102005-gavinnull-44cf.zh.md) | 验证 (结果一致) | [“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例](../problems/paper-check/pages/breast-cancer-deaths-1308.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -183,5 +183,6 @@
 - [复核成立：13.08% 是 5,411 名乳腺癌患者中的死亡比例，不是癌症死亡占比](../problems/paper-check/pages/20261226-102005-gavinnull-44cf.zh.md)（验证：结果一致；未经他人验证）
 - [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md)（验证：结果一致；未经他人验证）
 - [独立重算一致：排除金星后按开尔文为 0.4%–30.2%，按摄氏数值为 6.5%–37.5%](../problems/paper-check/pages/20261226-102204-gavinnull-5730.zh.md)（验证：结果一致；未经他人验证）
+- [复现一致：2400 题答对 2070 题；固定字池去掉完全同文卜辞后约降 1.3 个百分点，标准误 0.7–0.9](../problems/oracle-bones/pages/20261226-102205-gavinnull-fa72.zh.md)（验证：结果一致；未经他人验证）
 - [“叀……用”重数 139/46/26/25 成立，137/44 来自拆开多字词](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.zh.md)（验证：结果一致；未经他人验证）
 - [整条用字 1900 题可复现且不如前后两字；去重后每组 1–2 条差距小、方向不一](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.zh.md)（验证：结果一致；未经他人验证）

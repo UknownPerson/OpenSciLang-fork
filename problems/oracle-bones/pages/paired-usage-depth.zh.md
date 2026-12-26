@@ -77,8 +77,6 @@ PYTHONHASHSEED=0 python3 paired.py 2 > run2.json
 
 - [用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%](usage-by-frequency.zh.md)
 
-直接和间接引用的结果中，有 1 条未经他人验证。
-
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

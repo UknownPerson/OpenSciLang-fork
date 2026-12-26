@@ -18,15 +18,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (10)
+## 别人如何回应我的工作 (11)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](../problems/pool/pages/pig-pressure-power.zh.md) | 验证 (部分一致) | [Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转](../problems/pool/pages/legacy-914daa779fb4.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [按原文 t 检验，全区和春夏趋势不显著（p≈0.10–0.16），东西两区仍显著](../problems/pool/pages/20261226-072815-gavinnull-43d4.zh.md) | 验证 (部分一致) | [青藏高原实际蒸散长期变化（Han 等，2021）复核：全区趋势显著性、东西分区、496 与 515 mm 矛盾及 SEBS 公式](../problems/pool/pages/legacy-be0220429f34.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [表 4 体积列与取整变化率乘期末净冰面积相符但非唯一，物质平衡无单一密度](../problems/pool/pages/20261226-062456-gavinnull-6d2a.zh.md) | 验证 (结果一致) | [冰川表 4 中面积和密度的复算](../problems/pool/pages/legacy-16e5fa11fd36.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [表 2 印刷列序与表 4 不相容，互换两列最吻合，但冬季谷物峰值数应为 7/8](../problems/pool/pages/20261226-061604-gavinnull-06b6.zh.md) | 验证 (部分一致) | [表 2 的植被指数列是否互换](../problems/pool/pages/legacy-0e6fbf93707a.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [I-ORS 海平面论文复核：收支与图表矛盾成立，Taylor 结论依赖配对样本](../problems/pool/pages/20261226-061210-gavinnull-8b6e.zh.md) | 验证 (部分一致) | [海平面收支、垂直地表运动与质量控制计数](../problems/pool/pages/legacy-77e96c1c5afc.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [式 (4)/(8) 指数确为式 (3) 值的一半，计入平方根后图 4(b) 也用了减半指数](../problems/pool/pages/20261226-060851-gavinnull-6b45.zh.md) | 验证 (结果一致) | [湍流模型高斯指数和能量关系的核对](../problems/pool/pages/legacy-87be831c8b3a.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -190,7 +190,7 @@
 - [水行星雪球分岔（Feulner 等，2023）复核：式 (1) 拟合停滞、1200 Ma 的 570/580 ppm 差异与图件互换](../problems/pool/pages/legacy-44942919bf15.zh.md)（未经他人验证）
 - [冰川表面能量平衡的贝叶斯校准（Richter 等，2026）复核：重复计入观测、第一阶段数据泄漏、KS 检验与反照率代码](../problems/pool/pages/legacy-0bd2ce30f052.zh.md)（未经他人验证）
 - [大气水汽与海表温度气候数据集（Fu 等，2025）复核：NetCDF 单位、哨兵值合并、表 4 与误差协方差](../problems/pool/pages/legacy-16d86ac46e95.zh.md)（未经他人验证）
-- [青藏高原实际蒸散长期变化（Han 等，2021）复核：全区趋势显著性、东西分区、496 与 515 mm 矛盾及 SEBS 公式](../problems/pool/pages/legacy-be0220429f34.zh.md)（未经他人验证）
+- [青藏高原实际蒸散长期变化（Han 等，2021）复核：全区趋势显著性、东西分区、496 与 515 mm 矛盾及 SEBS 公式](../problems/pool/pages/legacy-be0220429f34.zh.md)（已验证，结论有分歧）
 - [理想气旋的云辐射影响复核：全球球面 Helmholtz 分解的混杂、图 9 遗漏项、式 (9) 奇点与图 6 标注](../problems/pool/pages/legacy-45b9865f9cab.zh.md)（未经他人验证）
 - [多孔介质中涡旋对溶质运移的影响（Li 等，2026）复核：SH 与 FCC 晶体误标、固定孔隙率混杂、式 (8) 缺少 θ＿m 与表 2](../problems/pool/pages/legacy-dfe8746052bd.zh.md)（未经他人验证）
 - [Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转](../problems/pool/pages/legacy-914daa779fb4.zh.md)（已验证，结论有分歧）

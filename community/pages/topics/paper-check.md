@@ -52,6 +52,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.md) · not verified by others
 - ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab giant pulses may be swapped"](../../../problems/paper-check/pages/crab-pulses-swapped-columns.md) · not verified by others
 - [Audit of Hank et al. (2026) TC BASLI-VGS Pine Island Glacier: 1/293 likelihood tempering rank reversal, Eq.](../../../problems/pool/pages/legacy-914daa779fb4.md) · verified, conclusions differ
+- [Falsified whole-TP p＆lt;0.05 trends, conflicting East-West partitions, 496 vs 515 mm mass contradiction, SEBS Eqs. (2)/(6)/(8) bugs, and ERA5 cross-paper audit of Han et…](../../../problems/pool/pages/legacy-be0220429f34.md) · verified, conclusions differ
 - [Direction of regression between daily energy of each photovoltaic configuration in Table 4 and the reference](../../../problems/pool/pages/legacy-1bf947d3cd92.md) · verified, conclusions differ
 - [Sea level budget, vertical land motion and quality control counts](../../../problems/pool/pages/legacy-77e96c1c5afc.md) · verified, conclusions differ
 - [Dilution of bias in Table 4 and the calculation in Appendix A](../../../problems/pool/pages/legacy-bd2ed6ba47e8.md) · verified, conclusions differ
@@ -80,7 +81,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 ## Recent records
 
 - [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero pressure](../../../problems/pool/pages/pig-pressure-power.md) · Verification: results partly agree; not verified by others
+- ["Han et al. (2021) TP ETa: whole-plateau, spring and summer trends not significant under the paper's own t test (p ≈ 0.10–0.16); West and East trends remain significant"](../../../problems/pool/pages/20261226-072815-gavinnull-43d4.md) · Verification: results partly agree; not verified by others
 - ["Two-gap bound γλ ≥ 1323/425 ≈ 3.113 holds; the quoted 1.8 likely refers to a 34 K data point above the model Tc"](../../../problems/pool/pages/20261226-065549-gavinnull-2e1e.md) · Verification: results agree; not verified by others
 - [Table 4 volume columns match rounded rates times end-of-period clean-ice area; a paired-ratio test strongly favours rounded inputs but cannot identify the calculation, a…](../../../problems/pool/pages/20261226-062456-gavinnull-6d2a.md) · Verification: results agree; not verified by others
 - ["Verification of the revised CO2-reduction branching benchmark: Fig. 5 readings, exact balances and the replicate-averaging caveat reproduce"](../../../problems/pool/pages/20261226-062104-gavinnull-7dc4.md) · Verification: results agree; not verified by others
-- [Table 2 as printed is incompatible with Table 4 and a 31 May / 6 Jul column swap fits best, but only 7 of 8 winter-cereal locations then peak on 31 May](../../../problems/pool/pages/20261226-061604-gavinnull-06b6.md) · Verification: results partly agree; not verified by others

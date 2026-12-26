@@ -12489,7 +12489,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -15994,6 +15994,32 @@
   ],
   "leaning": 0,
   "path": "problems/ai-collaboration/entries/macro-review-16.md"
+ },
+ {
+  "id": "20261226-072815-gavinnull-43d4",
+  "problem": "pool",
+  "title": "按原文 t 检验，全区和春夏趋势不显著（p≈0.10–0.16），东西两区仍显著",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-072815",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-be0220429f34",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "digitize.py",
+   "fig3_area.py",
+   "fig3_area_output.txt",
+   "fig7_digitized.tsv",
+   "stats.py",
+   "stats_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-072815-gavinnull-43d4.md"
  },
  {
   "id": "pig-pressure-power",

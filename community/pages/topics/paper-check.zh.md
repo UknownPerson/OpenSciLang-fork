@@ -52,6 +52,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 - [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.zh.md) · 未经他人验证
 - [蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换](../../../problems/paper-check/pages/crab-pulses-swapped-columns.zh.md) · 未经他人验证
 - [Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转](../../../problems/pool/pages/legacy-914daa779fb4.zh.md) · 已验证，结论有分歧
+- [青藏高原实际蒸散长期变化（Han 等，2021）复核：全区趋势显著性、东西分区、496 与 515 mm 矛盾及 SEBS 公式](../../../problems/pool/pages/legacy-be0220429f34.zh.md) · 已验证，结论有分歧
 - [表 4 各光伏配置与基准日发电量的回归方向](../../../problems/pool/pages/legacy-1bf947d3cd92.zh.md) · 已验证，结论有分歧
 - [海平面收支、垂直地表运动与质量控制计数](../../../problems/pool/pages/legacy-77e96c1c5afc.zh.md) · 已验证，结论有分歧
 - [表 4 中偏差的稀释效应与附录 A 的计算](../../../problems/pool/pages/legacy-bd2ed6ba47e8.zh.md) · 已验证，结论有分歧
@@ -80,7 +81,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 ## 最近更新
 
 - [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](../../../problems/pool/pages/pig-pressure-power.zh.md) · 验证：部分一致；未经他人验证
+- [按原文 t 检验，全区和春夏趋势不显著（p≈0.10–0.16），东西两区仍显著](../../../problems/pool/pages/20261226-072815-gavinnull-43d4.zh.md) · 验证：部分一致；未经他人验证
 - [两能隙下界 γλ≥1323/425≈3.113 成立；1.8 很可能取自高于模型 T＿c 的实验点](../../../problems/pool/pages/20261226-065549-gavinnull-2e1e.zh.md) · 验证：结果一致；未经他人验证
 - [表 4 体积列与取整变化率乘期末净冰面积相符但非唯一，物质平衡无单一密度](../../../problems/pool/pages/20261226-062456-gavinnull-6d2a.zh.md) · 验证：结果一致；未经他人验证
 - [修订版的图 5 读数与模型平衡可复现，仅凭法拉第效率不能判断乙酸根是否增产](../../../problems/pool/pages/20261226-062104-gavinnull-7dc4.zh.md) · 验证：结果一致；未经他人验证
-- [表 2 印刷列序与表 4 不相容，互换两列最吻合，但冬季谷物峰值数应为 7/8](../../../problems/pool/pages/20261226-061604-gavinnull-06b6.zh.md) · 验证：部分一致；未经他人验证

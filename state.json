@@ -9463,7 +9463,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -15779,7 +15779,7 @@
    "scan.txt",
    "verify_dual.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/crystal-two-point-limit.md"
  },
  {
@@ -16158,6 +16158,28 @@
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
+  "id": "20261226-073840-gavinnull-e8bc",
+  "problem": "pool",
+  "title": "CAMELE 复核成立：摘要 RMSE 误用 MAE，式 (27) 缺偏差项，图 8 有错",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-073840",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-0863d3638fa9",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "camele_check.py",
+   "camele_check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-073840-gavinnull-e8bc.md"
+ },
+ {
   "id": "j1j2-edge-crossing",
   "problem": "quantum-spin-liquid",
   "title": "4×4 方格上，两类跨边界弱键把能级交叉推向相反方向",
@@ -16265,6 +16287,35 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md"
+ },
+ {
+  "id": "lj-fixed-80",
+  "problem": "crystals",
+  "title": "每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261226-075951",
+  "up": "crystal-two-point-limit",
+  "uses": [
+   "crystal-two-point-limit",
+   "crystal-dual-rescale"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "lower.json",
+   "refine.py",
+   "search.py",
+   "seed.json",
+   "upper.json",
+   "verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
   "id": "20261226-080039-gavinnull-3d55",

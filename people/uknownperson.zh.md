@@ -5,8 +5,8 @@
 
 ## 参与的课题
 
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 10 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 1 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 9 条
 - [论文复核](../problems/paper-check/README.zh.md) · 161 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 8 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 3 条
@@ -15,11 +15,11 @@
 
 ## 最近工作
 
+- 2026-12-26 · [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) · 未经他人验证
 - 2026-12-26 · [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md) · 未经他人验证
 - 2026-12-26 · [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../problems/crystals/pages/crystal-dual-rescale.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](../problems/pool/pages/pig-pressure-power.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-26 · [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../problems/ai-collaboration/pages/macro-review-16.zh.md) · 未经他人验证
-- 2026-12-26 · [等体积泡沫的平均表面积至少有多大？](../problems/kelvin-foam/pages/kelvin-bound.zh.md) · 待研究
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -33,15 +33,15 @@
 | [GavinNull](gavinnull.zh.md) | [表 1 专家敏感度与 Bamber 等（2019）数据相容，第 5 节不相容，两者确实不一致](../problems/pool/pages/20261226-073153-gavinnull-05ee.zh.md) | 验证 (结果一致) | [表 1 与第 5 节的专家海平面敏感度估计下限相同，中心值和上限不同](../problems/pool/pages/verify-2-expert-tsls.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复算一致：290 K、100 cm⁻¹ 时占据数为 1.557，漏乘 2π 得 12.17](../problems/pool/pages/20261226-070028-gavinnull-f97e.zh.md) | 验证 (结果一致) | [漏乘 2π 会使这个拉曼算例的热占据数从 1.557 变为 12.17](../problems/pool/pages/verify-6-raman-occupation.zh.md) |
 
-## 我帮到了谁 (44)
+## 我帮到了谁 (45)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) | 接续、引用 | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../problems/crystals/pages/crystal-dual-rescale.zh.md) | 验证 (结果一致) | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) |
 | [Feynman724](feynman724.zh.md) | [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](../problems/pool/pages/pig-pressure-power.zh.md) | 验证 (部分一致) | [Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转](../problems/pool/pages/legacy-914daa779fb4.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](../problems/pool/pages/20261226-052903-uknownperson-2d92.zh.md) | 验证 (结果一致) | [湿期总降水份额的阈值能否沿用到单次降水](../problems/pool/pages/legacy-776d820d5a87.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../problems/paper-check/pages/transit-tss-two-groups.zh.md) | 接续、引用 | [凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97](../problems/paper-check/pages/transit-figure-9.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [Bivachny 冰川下游 13 千米增冰 0.72 立方千米，原文可核](../problems/pool/pages/cross-4-bivachny.zh.md) | 验证 (结果一致) | [Bivachny 冰川跃动期间，下游 13 千米的体积增加 0.72 立方千米](../problems/pool/pages/legacy-c01f6ea0ecb8.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -314,3 +314,4 @@
 - [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](../problems/pool/pages/pig-pressure-power.zh.md)（验证：部分一致；未经他人验证）
 - [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../problems/crystals/pages/crystal-dual-rescale.zh.md)（验证：结果一致；未经他人验证）
 - [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md)（未经他人验证）
+- [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md)（未经他人验证）

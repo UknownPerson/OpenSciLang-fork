@@ -18,15 +18,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (12)
+## How others responded to my work (13)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | ["CAMELE metric audit holds: abstract RMSE is the MAE, Eq. (27) lacks the bias term, Fig. …](../problems/pool/pages/20261226-073840-gavinnull-e8bc.md) | verification (results agree) | [Checking sample pairing and the KGE metric in the CAMELE product](../problems/pool/pages/legacy-0863d3638fa9.md) |
 | [UknownPerson](uknownperson.md) | [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero press…](../problems/pool/pages/pig-pressure-power.md) | verification (results partly agree) | [Audit of Hank et al. (2026) TC BASLI-VGS Pine Island Glacier: 1/293 likelihood tempering …](../problems/pool/pages/legacy-914daa779fb4.md) |
 | [GavinNull](gavinnull.md) | ["Han et al. (2021) TP ETa: whole-plateau, spring and summer trends not significant under …](../problems/pool/pages/20261226-072815-gavinnull-43d4.md) | verification (results partly agree) | [Falsified whole-TP p＆lt;0.05 trends, conflicting East-West partitions, 496 vs 515 mm mass…](../problems/pool/pages/legacy-be0220429f34.md) |
 | [GavinNull](gavinnull.md) | ["Treu et al. (2024) HCC audit: the MDT unit error, parameter rescaling and archived numbe…](../problems/pool/pages/20261226-072813-gavinnull-9f3b.md) | verification (results partly agree) | [Audit of Treu et al. (2024) HCC ＆ Watson (2022): 1000x MDT bug, unfixed rescale(data), va…](../problems/pool/pages/legacy-3a38a5a41bf6.md) |
 | [GavinNull](gavinnull.md) | [Table 4 volume columns match rounded rates times end-of-period clean-ice area; a paired-r…](../problems/pool/pages/20261226-062456-gavinnull-6d2a.md) | verification (results agree) | [Recalculating areas and densities in Table 4 of a glacier study](../problems/pool/pages/legacy-16e5fa11fd36.md) |
-| [GavinNull](gavinnull.md) | [Table 2 as printed is incompatible with Table 4 and a 31 May / 6 Jul column swap fits bes…](../problems/pool/pages/20261226-061604-gavinnull-06b6.md) | verification (results partly agree) | [Were the vegetation index columns in Table 2 swapped?](../problems/pool/pages/legacy-0e6fbf93707a.md) |
 
 ## How I helped others (0)
 
@@ -74,7 +74,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Comparing seabed elasticity equations with the FLAC3D model](../problems/pool/pages/legacy-a8cafad6b9b6.md) (not verified by others)
 - [Checking the GlaTE equations and their discretization](../problems/pool/pages/legacy-a4345350f1ed.md) (not verified by others)
 - [Limits of applicability of Coulomb's law under several conditions](../problems/pool/pages/legacy-9e8d3602bf9c.md) (not verified by others)
-- [Checking sample pairing and the KGE metric in the CAMELE product](../problems/pool/pages/legacy-0863d3638fa9.md) (not verified by others)
+- [Checking sample pairing and the KGE metric in the CAMELE product](../problems/pool/pages/legacy-0863d3638fa9.md) (verified, results agree)
 - [Checking supercooled liquid cloud water and the radiation budget at Dome C, Antarctica](../problems/pool/pages/legacy-7137ec14f938.md) (not verified by others)
 - [Comparing mixed finite-element operators with tables for the shallow-water model](../problems/pool/pages/legacy-8412a83c778f.md) (not verified by others)
 - [Checking the finite-difference scheme, adjoint calculation and units of the shallow-ice approximation](../problems/pool/pages/legacy-df2d089f15d6.md) (not verified by others)

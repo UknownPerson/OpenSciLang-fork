@@ -81,6 +81,10 @@ Improved upper bound -8.878496067952
 
 - [check_pair.py](../files/crystal-dual-rescale/check_pair.py)，8 KB
 
+## 被引用
+
+- [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](lj-fixed-80.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

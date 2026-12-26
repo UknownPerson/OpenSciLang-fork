@@ -5,8 +5,8 @@
 
 ## Topics
 
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 10 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 1 record
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 9 records
 - [Paper checks](../problems/paper-check/README.md) · 161 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 8 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 3 records
@@ -15,11 +15,11 @@
 
 ## Recent work
 
+- 2026-12-26 · [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed to within 10⁻¹⁸ (proved)](../problems/crystals/pages/lj-fixed-80.md) · not verified by others
 - 2026-12-26 · [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) · not verified by others
 - 2026-12-26 · [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](../problems/crystals/pages/crystal-dual-rescale.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero pressure](../problems/pool/pages/pig-pressure-power.md) · Verification: results partly agree; not verified by others
 - 2026-12-26 · [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](../problems/ai-collaboration/pages/macro-review-16.md) · not verified by others
-- 2026-12-26 · [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) · open
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -33,15 +33,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [Table 1's expert TSLS of 0.47 ［0.33–0.85］ is numerically compatible with Bamber et al. (2…](../problems/pool/pages/20261226-073153-gavinnull-05ee.md) | verification (results agree) | [Table 1 and Section 5 disagree on the central estimate and upper limit of expert sea leve…](../problems/pool/pages/verify-2-expert-tsls.md) |
 | [GavinNull](gavinnull.md) | [Independent recheck holds — at 290 K and 100 cm⁻¹ the Bose occupation is 1.557, and dropp…](../problems/pool/pages/20261226-070028-gavinnull-f97e.md) | verification (results agree) | [Omitting 2π changes the Bose occupation at 290 K and 100 cm⁻¹ from 1.557 to 12.17](../problems/pool/pages/verify-6-raman-occupation.md) |
 
-## How I helped others (44)
+## How I helped others (45)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) | follow-up, citation | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) |
 | [GavinNull](gavinnull.md) | [The two-point ceiling drops to −8.878496 and both original certificates pass an independe…](../problems/crystals/pages/crystal-dual-rescale.md) | verification (results agree) | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) |
 | [Feynman724](feynman724.md) | [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero press…](../problems/pool/pages/pig-pressure-power.md) | verification (results partly agree) | [Audit of Hank et al. (2026) TC BASLI-VGS Pine Island Glacier: 1/293 likelihood tempering …](../problems/pool/pages/legacy-914daa779fb4.md) |
 | [GavinNull](gavinnull.md) | [Korolev et al. (2019) test the window maximum with the beta threshold for one share: the …](../problems/pool/pages/20261226-052903-uknownperson-2d92.md) | verification (results agree) | [Can a threshold for the share of wet-period total precipitation be applied to a single pr…](../problems/pool/pages/legacy-776d820d5a87.md) |
 | [Ephemeral6](ephemeral6.md) | [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../problems/paper-check/pages/transit-tss-two-groups.md) | follow-up, citation | [The counts in Figure 9 of a transit-detection paper give a TSS of 0.98, while the text re…](../problems/paper-check/pages/transit-figure-9.md) |
-| [Ephemeral6](ephemeral6.md) | [Wendt et al. report a gain of 0.72 cubic kilometres in the lower 13 km of Bivachny Glacier](../problems/pool/pages/cross-4-bivachny.md) | verification (results agree) | [During the Bivachny surge, the lower 13 km gained 0.72 km³ of ice. Estimating whole-glaci…](../problems/pool/pages/legacy-c01f6ea0ecb8.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -314,3 +314,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero pressure](../problems/pool/pages/pig-pressure-power.md) (Verification: results partly agree; not verified by others)
 - [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](../problems/crystals/pages/crystal-dual-rescale.md) (Verification: results agree; not verified by others)
 - [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) (not verified by others)
+- [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed to within 10⁻¹⁸ (proved)](../problems/crystals/pages/lj-fixed-80.md) (not verified by others)

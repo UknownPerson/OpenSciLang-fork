@@ -26,7 +26,6 @@
 | 2026 | [Validation of SWAT+ Hydrological Model Using Remote Sensing-Based Evapotranspiration Data](https://doi.org/10.5194/agile-giss-7-37-2026)  | `evap-847804f9a8c3` | [1](../../../pool/pages/legacy-60d90f19e830.zh.md) |
 | 2025 | [Assessing evapotranspiration dynamics across central Europe in the context of land–atmosphere drivers](https://doi.org/10.5194/bg-22-3721-2025)  | `evap-1e4eb8293096` | [1](../../../pool/pages/legacy-77155c1aa0e9.zh.md) |
 | 2025 | [Multi-spatial scale assessment and multi-dataset fusion of global terrestrial evapotranspiration datasets](https://doi.org/10.5194/essd-17-6445-2025)  | `evap-936c9289335a` | [1](../../../pool/pages/legacy-1936f44365ff.zh.md) |
-| 2024 | [CAMELE: Collocation-Analyzed Multi-source Ensembled Land Evapotranspiration Data](https://doi.org/10.5194/essd-16-1811-2024)  | `evap-92d94f453c01` | [1](../../../pool/pages/legacy-0863d3638fa9.zh.md) |
 | 2024 | [GAIA: A New Formula for Reference Evapotranspiration](https://doi.org/10.3390/atmos15121465)  | `evap-133c0a1a956f` | [1](../../../pool/pages/legacy-12847fbf4f37.zh.md) |
 | 2024 | [PyEt v1.3.1: a Python package for the estimation of potential evapotranspiration](https://doi.org/10.5194/gmd-17-7083-2024)  | `evap-686229882f6c` | [1](../../../pool/pages/legacy-b4c689839523.zh.md) |
 | 2024 | [Satellite-based near-real-time global daily terrestrial evapotranspiration estimates](https://doi.org/10.5194/essd-16-3993-2024)  | `evap-21890994b9a8` | [1](../../../pool/pages/legacy-fa3ccb95e01c.zh.md) |
@@ -98,6 +97,7 @@
 | 2024 | [Applicability of Different Assimilation Algorithms in Crop Growth Model Simulation of Evapotranspiration](https://doi.org/10.3390/agronomy14112674)  | `evap-37f8acfb3ced` | — |
 | 2024 | [Artificial Neural Network for Forecasting Reference Evapotranspiration in Semi-Arid Bioclimatic Regions](https://doi.org/10.3390/w16040602)  | `evap-6b8d78fa713c` | — |
 | 2024 | [Assessing Evapotranspiration Changes in Response to Cropland Expansion in Tropical Climates](https://doi.org/10.3390/rs16183404)  | `evap-999882f33aef` | — |
+| 2024 | [CAMELE: Collocation-Analyzed Multi-source Ensembled Land Evapotranspiration Data](https://doi.org/10.5194/essd-16-1811-2024)  | `evap-92d94f453c01` | [1](../../../pool/pages/legacy-0863d3638fa9.zh.md) |
 | 2024 | [Changes in mean evapotranspiration dominate groundwater recharge in semi-arid regions](https://doi.org/10.5194/hess-28-4263-2024)  | `evap-eed3ce7ff26f` | — |
 | 2024 | [Climate Change Projections of Potential Evapotranspiration for the North American Monsoon Region](https://doi.org/10.3390/hydrology11060083)  | `evap-2f109d3251d5` | — |
 | 2024 | [Comparative Evaluation of Crop Evapotranspiration Estimation Methods in a Semi-Arid Region](https://doi.org/10.3390/su162411133)  | `evap-b7312146e232` | — |

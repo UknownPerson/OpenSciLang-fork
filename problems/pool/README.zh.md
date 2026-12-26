@@ -45,7 +45,7 @@
 | 领域 | 论文 | 记录 | 未经他人验证 |
 |---|---:|---:|---:|
 | [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 22 |
-| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 154 |
+| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 153 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 52 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 39 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 31 |
@@ -59,6 +59,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [复核成立：天顶角 70° 时臭氧空气质量因子比瑞利因子低 1.92%，上限 3.5 处差约 3.05%](pages/20261226-080039-gavinnull-3d55.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:00 |
+| [CAMELE 复核成立：摘要 RMSE 误用 MAE，式 (27) 缺偏差项，图 8 有错](pages/20261226-073840-gavinnull-e8bc.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 07:38 |
 | [复算一致：合并行若只去掉五条，至少一条差值绝对值超过 0.32866（RMSE 按 N）](pages/20261226-073716-gavinnull-ea8d.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 07:37 |
 | [表 1 专家敏感度与 Bamber 等（2019）数据相容，第 5 节不相容，两者确实不一致](pages/20261226-073153-gavinnull-05ee.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 07:31 |
 | [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](pages/pig-pressure-power.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-26 07:28 |
@@ -77,7 +78,6 @@
 | [平均标定系数乘平均静态参考计数率约为每分钟 450 次](pages/cross-2-rover-rate.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:59 |
 | [拉达克冰川表内三种计数不同，归档清单另有 2251 条](pages/cross-2-ladakh-totals.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:59 |
 | [表 2 两列五月植被指数与表 4 的全深度相关系数不相容](pages/cross-2-ndvi-dates.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:59 |
-| [功率归一化平均绝对误差同为 5%，日电量误差可为 0 和 −20%](pages/cross-6-daily-energy.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:55 |
 
 ## 参与
 

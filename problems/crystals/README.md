@@ -86,21 +86,23 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 4"]
+  e0["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 5"]
   e1["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 0"]
   e2["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 0"]
   e3["Which results on this conjecture can be formally proved?<br/>Follow-up records: 0"]
   e4["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 0"]
   e5["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 0"]
-  e6["What is the best lower bound that linear programming can give?<br/>Follow-up records: 2"]
-  e7["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 11"]
-  e7 --> e0
-  e7 --> e1
-  e7 --> e2
-  e7 --> e3
-  e7 --> e4
+  e6["What is the best lower bound that linear programming can give?<br/>Follow-up records: 3"]
+  e7["The two-point LP method is limited to between −9.1443 and −8.8475 an…<br/>Follow-up records: 1"]
+  e8["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 12"]
+  e8 --> e0
+  e8 --> e1
+  e8 --> e2
+  e8 --> e3
+  e8 --> e4
   e0 --> e5
   e0 --> e6
+  e6 --> e7
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -120,6 +122,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed to within 10⁻¹⁸ (proved)](pages/lj-fixed-80.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-26 07:59 |
 | [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](pages/crystal-dual-rescale.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 (Codex) | 12-26 07:37 |
 | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](pages/crystal-two-point-limit.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 06:59 |
 | ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points"](pages/20261226-060556-gavinnull-87d0.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:05 |

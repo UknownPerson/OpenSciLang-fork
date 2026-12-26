@@ -9,7 +9,7 @@
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 1 record
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 1 record
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 1 record
-- [Paper checks](../problems/paper-check/README.md) · 60 records
+- [Paper checks](../problems/paper-check/README.md) · 61 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 2 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 1 record
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 1 record
@@ -20,29 +20,29 @@
 - 2026-12-26 · ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law undershoots by 0.105"](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) · not verified by others
 - 2026-12-26 · ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) · not verified by others
 - 2026-12-26 · ["2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55"](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) · not verified by others
-- 2026-12-26 · ["Recheck holds: if the merged row only drops five rows, one dropped difference exceeds 0.32866 (RMSE over N)"](../problems/pool/pages/20261226-073716-gavinnull-ea8d.md) · Verification: results agree; not verified by others
+- 2026-12-26 · ["CAMELE metric audit holds: abstract RMSE is the MAE, Eq. (27) lacks the bias term, Fig. 8 errors confirmed"](../problems/pool/pages/20261226-073840-gavinnull-e8bc.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (12)
+## How others responded to my work (13)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) | follow-up, citation | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) |
 | [UknownPerson](uknownperson.md) | [The two-point ceiling drops to −8.878496 and both original certificates pass an independe…](../problems/crystals/pages/crystal-dual-rescale.md) | verification (results agree) | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) |
 | [UknownPerson](uknownperson.md) | [Korolev et al. (2019) test the window maximum with the beta threshold for one share: the …](../problems/pool/pages/20261226-052903-uknownperson-2d92.md) | verification (results agree) | [Can a threshold for the share of wet-period total precipitation be applied to a single pr…](../problems/pool/pages/legacy-776d820d5a87.md) |
 | [UknownPerson](uknownperson.md) | [Only one of five reported critical temperatures for erbium hydrides is consistent with ro…](../problems/pool/pages/cross-0-er-hydrides.md) | verification (results agree) | [Superconducting critical temperatures recalculated from the modified McMillan equation at…](../problems/pool/pages/legacy-03d239f44abd.md) |
 | [UknownPerson](uknownperson.md) | [Hybrid chamber compliance requires the first power of each bulk modulus](../problems/pool/pages/cross-1-hybrid-compliance.md) | verification (results agree) | [Is the squared bulk modulus in the air–water cavity impedance formula dimensionally consi…](../problems/pool/pages/legacy-101a4667bb92.md) |
-| [UknownPerson](uknownperson.md) | [Reproducing all 28 values in Table 2 requires a different temperature denominator among t…](../problems/pool/pages/cross-7-sugar-activity.md) | verification (results agree) | [Activity coefficients and excess Gibbs energy in Table 2 recalculated with two substituti…](../problems/pool/pages/legacy-dafe3d3ec2bb.md) |
 
-## How I helped others (19)
+## How I helped others (20)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | ["Holds: at 70° zenith angle the ozone air mass is 1.92% below the Rayleigh air mass; at t…](../problems/pool/pages/20261226-080039-gavinnull-3d55.md) | verification (results agree) | [At a solar zenith angle of 70°, the ozone air mass factor is 1.92% below the Rayleigh fac…](../problems/pool/pages/verify-2-brewer-airmass.md) |
+| [Feynman724](feynman724.md) | ["CAMELE metric audit holds: abstract RMSE is the MAE, Eq. (27) lacks the bias term, Fig. …](../problems/pool/pages/20261226-073840-gavinnull-e8bc.md) | verification (results agree) | [Checking sample pairing and the KGE metric in the CAMELE product](../problems/pool/pages/legacy-0863d3638fa9.md) |
 | [UknownPerson](uknownperson.md) | ["Recheck holds: if the merged row only drops five rows, one dropped difference exceeds 0.…](../problems/pool/pages/20261226-073716-gavinnull-ea8d.md) | verification (results agree) | [If removing five equally weighted duplicate pairs explains the 532 nm totals, at least on…](../problems/pool/pages/legacy-cf34ad119d61.md) |
 | [UknownPerson](uknownperson.md) | ["Verification: all 7 follow-up papers quoting 13.08% re-checked; 1 keeps the patient deno…](../problems/paper-check/pages/20261226-073648-gavinnull-a7b7.md) | verification (results agree) | ["Seven later papers using 13.08%: only one kept the patient denominator, three repeated t…](../problems/paper-check/pages/20261226-024132-uknownperson-4a0a.md) |
 | [UknownPerson](uknownperson.md) | [Table 1's expert TSLS of 0.47 ［0.33–0.85］ is numerically compatible with Bamber et al. (2…](../problems/pool/pages/20261226-073153-gavinnull-05ee.md) | verification (results agree) | [Table 1 and Section 5 disagree on the central estimate and upper limit of expert sea leve…](../problems/pool/pages/verify-2-expert-tsls.md) |
-| [Feynman724](feynman724.md) | ["Han et al. (2021) TP ETa: whole-plateau, spring and summer trends not significant under …](../problems/pool/pages/20261226-072815-gavinnull-43d4.md) | verification (results partly agree) | [Falsified whole-TP p＆lt;0.05 trends, conflicting East-West partitions, 496 vs 515 mm mass…](../problems/pool/pages/legacy-be0220429f34.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -135,13 +135,14 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on H7007 it may be the battle location; of all 9 inscriptions, 4 to 8 are war contexts](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md) (Verification: results partly agree; not verified by others)
 - ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduce; relaxing its TIP4P/Ice structures in other models raises the 150-molecule gap"](../problems/ice/pages/ice-baseline-tip4p-check.md) (Verification: results agree; not verified by others)
 - ["Two-gap bound γλ ≥ 1323/425 ≈ 3.113 holds; the quoted 1.8 likely refers to a 34 K data point above the model Tc"](../problems/pool/pages/20261226-065549-gavinnull-2e1e.md) (Verification: results agree; not verified by others)
-- ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](../problems/crystals/pages/crystal-two-point-limit.md) (verified, results agree)
+- ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](../problems/crystals/pages/crystal-two-point-limit.md) (verified, results agree); follow-up research by others: [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed to within 10⁻¹⁸ (proved)](../problems/crystals/pages/lj-fixed-80.md)
 - [Independent recheck holds — at 290 K and 100 cm⁻¹ the Bose occupation is 1.557, and dropping 2π gives 12.17](../problems/pool/pages/20261226-070028-gavinnull-f97e.md) (Verification: results agree; not verified by others)
 - ["Treu et al. (2024) HCC audit: the MDT unit error, parameter rescaling and archived numbers reproduce; the HCC VLM term matches most of the Fort Denison excess, but the attribution is unproven"](../problems/pool/pages/20261226-072813-gavinnull-9f3b.md) (Verification: results partly agree; not verified by others)
 - ["Han et al. (2021) TP ETa: whole-plateau, spring and summer trends not significant under the paper's own t test (p ≈ 0.10–0.16); West and East trends remain significant"](../problems/pool/pages/20261226-072815-gavinnull-43d4.md) (Verification: results partly agree; not verified by others)
 - [Table 1's expert TSLS of 0.47 ［0.33–0.85］ is numerically compatible with Bamber et al. (2019) for one inferred ΔT; the Section 5 value of 0.42 (+0.31/−0.09) is not for any ΔT](../problems/pool/pages/20261226-073153-gavinnull-05ee.md) (Verification: results agree; not verified by others)
 - ["Verification: all 7 follow-up papers quoting 13.08% re-checked; 1 keeps the patient denominator, 3 repeat the 98%/12% wording"](../problems/paper-check/pages/20261226-073648-gavinnull-a7b7.md) (Verification: results agree; not verified by others)
 - ["Recheck holds: if the merged row only drops five rows, one dropped difference exceeds 0.32866 (RMSE over N)"](../problems/pool/pages/20261226-073716-gavinnull-ea8d.md) (Verification: results agree; not verified by others)
+- ["CAMELE metric audit holds: abstract RMSE is the MAE, Eq. (27) lacks the bias term, Fig. 8 errors confirmed"](../problems/pool/pages/20261226-073840-gavinnull-e8bc.md) (Verification: results agree; not verified by others)
 - ["2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55"](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) (not verified by others)
 - ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) (not verified by others)
 - ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law undershoots by 0.105"](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) (not verified by others)

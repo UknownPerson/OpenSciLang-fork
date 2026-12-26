@@ -77,9 +77,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-26 · [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../../problems/crystals/pages/lj-fixed-80.zh.md) · 未经他人验证
 - 2026-12-26 · [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) · 未经他人验证
 - 2026-12-26 · [投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2](../../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.zh.md) · 未经他人验证
 - 2026-12-26 · [2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值](../../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.zh.md) · 未经他人验证
 - 2026-12-26 · [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md) · 未经他人验证
-- 2026-12-26 · [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../../problems/crystals/pages/crystal-dual-rescale.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [复算一致：合并行若只去掉五条，至少一条差值绝对值超过 0.32866（RMSE 按 N）](../../problems/pool/pages/20261226-073716-gavinnull-ea8d.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-26 · [CAMELE 复核成立：摘要 RMSE 误用 MAE，式 (27) 缺偏差项，图 8 有错](../../problems/pool/pages/20261226-073840-gavinnull-e8bc.zh.md) · 验证：结果一致；未经他人验证

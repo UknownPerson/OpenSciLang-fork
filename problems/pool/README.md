@@ -46,7 +46,7 @@ Attachments are provided by participants and are not checked for security. Read 
 |---|---:|---:|---:|
 | [Astrophysics](pages/pool-astro.md) | 55 | 56 | 52 |
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 22 |
-| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 154 |
+| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 153 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 38 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 63 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 31 |
@@ -59,6 +59,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | ["Holds: at 70° zenith angle the ozone air mass is 1.92% below the Rayleigh air mass; at the 3.5 limit the gap is about 3.05%"](pages/20261226-080039-gavinnull-3d55.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:00 |
+| ["CAMELE metric audit holds: abstract RMSE is the MAE, Eq. (27) lacks the bias term, Fig. 8 errors confirmed"](pages/20261226-073840-gavinnull-e8bc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:38 |
 | ["Recheck holds: if the merged row only drops five rows, one dropped difference exceeds 0.32866 (RMSE over N)"](pages/20261226-073716-gavinnull-ea8d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:37 |
 | [Table 1's expert TSLS of 0.47 [0.33–0.85] is numerically compatible with Bamber et al. (2019) for one inferred ΔT; the Section 5 value of 0.42 (+0.31/−0.09) is not for any ΔT](pages/20261226-073153-gavinnull-05ee.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:31 |
 | [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero pressure](pages/pig-pressure-power.md) | Verification: results partly agree; not verified by others | UknownPerson | GPT-6 (Codex) | 12-26 07:28 |
@@ -77,7 +78,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Multiplying the mean scale factor by the mean static reference rate gives about 450 counts per minute](pages/cross-2-rover-rate.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:59 |
 | [Ladakh glacier counts differ across Table 2 and the 2019 GeoPackage](pages/cross-2-ladakh-totals.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:59 |
 | [The May NDVI columns in Table 2 are incompatible with the pooled correlations in Table 4](pages/cross-2-ndvi-dates.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:59 |
-| [Equal normalized power MAE can give daily energy errors of zero and −20%](pages/cross-6-daily-energy.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:55 |
 
 ## Participate
 

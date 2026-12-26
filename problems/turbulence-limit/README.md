@@ -45,7 +45,9 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Is there a limit to the intensity of turbulence near a pipe wall?<br/>Follow-up records: 1"]
+  e0["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, …<br/>Follow-up records: 1"]
+  e1["Is there a limit to the intensity of turbulence near a pipe wall?<br/>Follow-up records: 2"]
+  e1 --> e0
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -59,6 +61,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log law"](pages/20261226-084215-gavinnull-793e.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:42 |
 | ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re_τ^(-1/4) law undershoots by 0.105"](pages/20261226-075019-gavinnull-36cb.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:50 |
 
 ## Participate

@@ -16558,6 +16558,30 @@
   "path": "problems/pool/entries/20261226-083952-gavinnull-b107.md"
  },
  {
+  "id": "20261226-084215-gavinnull-793e",
+  "problem": "turbulence-limit",
+  "title": "径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-084215",
+  "up": "20261226-075019-gavinnull-36cb",
+  "uses": [
+   "20261226-075019-gavinnull-36cb"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "tlim_errors.log",
+   "tlim_errors.py"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/20261226-084215-gavinnull-793e.md"
+ },
+ {
   "id": "20261226-084241-gavinnull-64c7",
   "problem": "pool",
   "title": "复核成立：换用 Gaia DR3 标准误后，J0437−4715 赤纬自行差由 8.951σ 降至 1.181σ",

@@ -7,11 +7,11 @@
 
 - [Paper checks](../problems/paper-check/README.md) · 75 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 1 record
+- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 2 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 3 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 2 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 1 record
 - [Records awaiting independent verification](../problems/pool/README.md) · 19 records
-- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 1 record
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 1 record
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 1 record
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 1 record
@@ -158,6 +158,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Reproduced: mean shortwave CRF correction of −30.45 W m⁻² over 230353 ACLOUD records"](../problems/pool/pages/20261226-082943-gavinnull-fe0a.md) (Verification: results agree; not verified by others)
 - ["Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local bound is at most -8.654 (proved)"](../problems/crystals/pages/20261226-083713-gavinnull-9aae.md) (not verified by others)
 - [The 39.48‰ minimum follows exactly from the printed coefficients, but Table 2 does not reproduce Eq. (13) and the minimum is unstable](../problems/pool/pages/20261226-083952-gavinnull-b107.md) (Verification: results agree; not verified by others)
+- ["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log law"](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.md) (not verified by others)
 - ["Holds: with Gaia DR3 standard errors the J0437−4715 declination offset in Song et al. (2025) Table 1 falls from 8.951σ to 1.181σ"](../problems/pool/pages/20261226-084241-gavinnull-64c7.md) (Verification: results agree; not verified by others)
 - ["Holds: HD 80606 b projected masses and RV-extremum spacing for eccentric vs circular orbits"](../problems/pool/pages/20261226-084309-gavinnull-b245.md) (Verification: results agree; not verified by others)
 - [M10A and M92B both print 0.20 Msun as minimum companion mass, but under different assumptions; the record's feasibility checks reproduce](../problems/pool/pages/20261226-084327-gavinnull-e178.md) (Verification: results agree; not verified by others)

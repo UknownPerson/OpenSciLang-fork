@@ -1,0 +1,27 @@
+seed=20261226, N=200000
+If q>1/2, at most one share can exceed q, so the rate is exactly m*alpha.
+Otherwise the rate is estimated by Monte Carlo.
+
+     r   m  alpha          q     rate      se    how     q_corr  rate_corr se_corr  how_c
+ 0.847   5   0.05   0.555496   0.2500  0.0000  exact   0.721276     0.0500  0.0000  exact
+ 0.847   5   0.01   0.721276   0.0500  0.0000  exact   0.825892     0.0100  0.0000  exact
+ 0.847  15   0.05   0.204225   0.6428  0.0011     MC   0.362974     0.0503  0.0005     MC
+ 0.847  15   0.01   0.302477   0.1481  0.0008     MC   0.442626     0.0100  0.0002     MC
+ 0.847  60   0.05   0.052520   0.9885  0.0002     MC   0.125133     0.0500  0.0005     MC
+ 0.847  60   0.01   0.081558   0.4920  0.0011     MC   0.152408     0.0097  0.0002     MC
+ 0.876   5   0.05   0.549586   0.2500  0.0000  exact   0.713597     0.0500  0.0000  exact
+ 0.876   5   0.01   0.713597   0.0500  0.0000  exact   0.818425     0.0100  0.0000  exact
+ 0.876  15   0.05   0.201801   0.6420  0.0011     MC   0.357016     0.0499  0.0005     MC
+ 0.876  15   0.01   0.297814   0.1489  0.0008     MC   0.435144     0.0100  0.0002     MC
+ 0.876  60   0.05   0.051891   0.9877  0.0002     MC   0.122604     0.0494  0.0005     MC
+ 0.876  60   0.01   0.080190   0.4897  0.0011     MC   0.149150     0.0104  0.0002     MC
+
+Analytic checks:
+  For c > 1/2, P(max share > c) = m * P(R_1 > c) = m * alpha.
+  For c <= 1/2, alpha <= P(max share > c) <= m * alpha.
+  With c_corr = beta.ppf(1 - alpha/m, r, (m-1)r), the union bound
+  gives P(max share > c_corr) <= alpha; equality holds if c_corr > 1/2.
+
+m=20, alpha=0.05, r=0.847/0.876:
+  beta.ppf(0.95, r, 19*r) = 0.154690, 0.152846
+  These are not the TH_beta values 0.25 and 0.23 printed in Table 3.

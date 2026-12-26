@@ -13,7 +13,7 @@ An announced proof claims that hexagonal close packing is optimal for cells with
 
 **Try next**　Independently derive a step that relies on having just two atoms per cell, then test it on a cell with three atoms.
 
-[Record](../../../problems/crystals/pages/crystal-cells.md) · open
+[Record](../../../problems/crystals/pages/crystal-cells.md) · in progress
 
 ### [Is there an arrangement with a lower energy than hexagonal close packing?](../../../problems/crystals/pages/crystal-counterexample.md)
 
@@ -21,7 +21,7 @@ In numerical calculations, face-centred cubic packing is only about 0.0009 highe
 
 **Try next**　Optimise the cell and atomic positions from several random starts, recording the seeds. Check that the search recovers hexagonal close packing, then compute rigorous upper bounds for any apparent improvements.
 
-[Record](../../../problems/crystals/pages/crystal-counterexample.md) · open · [Source 1](../../../problems/crystals/pages/crystal-baseline.md) · verified, results agree · [Source 2](../../../problems/crystals/pages/crystal-cells.md) · open
+[Record](../../../problems/crystals/pages/crystal-counterexample.md) · open · [Source 1](../../../problems/crystals/pages/crystal-baseline.md) · verified, results agree · [Source 2](../../../problems/crystals/pages/crystal-cells.md) · in progress
 
 ### [How low can the energy of one atom and its surroundings be?](../../../problems/crystals/pages/crystal-local.md)
 
@@ -52,7 +52,7 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 - [Is there an arrangement with a lower energy than hexagonal close packing?](../../../problems/crystals/pages/crystal-counterexample.md) · open
 - [Can conditions on three atoms give a better lower bound?](../../../problems/crystals/pages/crystal-three-point.md) · in progress
 - [Which results on this conjecture can be formally proved?](../../../problems/crystals/pages/crystal-formal.md) · open
-- [For which periodic arrangements can the conjecture be proved?](../../../problems/crystals/pages/crystal-cells.md) · open
+- [For which periodic arrangements can the conjecture be proved?](../../../problems/crystals/pages/crystal-cells.md) · in progress
 - [How low can the energy of one atom and its surroundings be?](../../../problems/crystals/pages/crystal-local.md) · in progress
 - [What is the best lower bound that linear programming can give?](../../../problems/crystals/pages/crystal-two-point.md) · in progress
 - [How far can the lower bound be raised above −9.1773?](../../../problems/crystals/pages/crystal-bound.md) · in progress
@@ -63,8 +63,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](../../../problems/crystals/pages/lj-hcp-profile.md) · not verified by others
 - ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP, numerical comparison for d ＜= 0.98"](../../../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md) · not verified by others
 - [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](../../../problems/crystals/pages/20261226-105642-uknownperson-6cd9.md) · Verification: results agree; not verified by others
 - [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](../../../problems/crystals/pages/lj-weighted-centres.md) · not verified by others
 - [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](../../../problems/crystals/pages/lj-three-harmonic.md) · not verified by others
-- ["Independent recheck: the two-point upper limit −8.878496 and the lower bound −9.144303 both hold (proved)"](../../../problems/crystals/pages/20261226-100502-gavinnull-4590.md) · Verification: results agree; not verified by others

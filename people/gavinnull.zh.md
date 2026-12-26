@@ -27,15 +27,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (19)
+## 别人如何回应我的工作 (22)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) | 引用 | [用另一种精确方法复核：−9.1773 的证书成立（已证明）](../problems/crystals/pages/20261226-060556-gavinnull-87d0.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) | 引用 | [远处原子贡献的显式下界（已证明）；间距 ≤ 0.97 时仅凭间距的每原子局部下限不超过 −8.654（已证明）](../problems/crystals/pages/20261226-083713-gavinnull-9aae.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) | 引用 | [径向外移使间距局部下限低于 HCP：d ≤ d＿HCP 已证明，d ≤ 0.98 为数值](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [Unteraar 98 条记录的平均消融量比冰厚换算值大 11%（r2024–r2026）](../problems/pool/pages/unteraar-ice-units.zh.md) | 引用 | [r2021 存档的多数结论可复现，Unteraar“109 行全部约 9.5 倍”不成立](../problems/pool/pages/20261226-092808-gavinnull-67d5.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [H7007 的“不戎”有否定句可比，H2835 也不必把“帚不”连读为人名](../problems/oracle-bones/pages/zhou-bu-rong.zh.md) | 引用 | [四片中三片的位置读法属实，H7007 可能是交战地点；9 条中战争卜辞 4 到 8 条](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [远场界复核成立，最小间距为 0.981 时中心份额可低于 HCP（已证明）](../problems/crystals/pages/20261226-105642-uknownperson-6cd9.zh.md) | 验证 (结果一致) | [远处原子贡献的显式下界（已证明）；间距 ≤ 0.97 时仅凭间距的每原子局部下限不超过 −8.654（已证明）](../problems/crystals/pages/20261226-083713-gavinnull-9aae.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [“叀……用”间隔一至四项有 26 处疑例，两种数法各得 32 个待查字位](../problems/oracle-bones/pages/zhuan-yong-counts.zh.md) | 引用 | [“叀……用”重数 139/46/26/25 成立，137/44 来自拆开多字词](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../problems/crystals/pages/lj-weighted-centres.zh.md) | 引用 | [复核成立：下界 −9.131675567 已证明，L(80,2) 夹逼宽度小于 10⁻¹⁸](../problems/crystals/pages/20261226-100203-gavinnull-5509.zh.md) |
 
 ## 我帮到了谁 (64)
 
@@ -128,7 +128,7 @@
 - [裂纹模型中 ω 展开式的误差能否满足给定上界](../problems/pool/pages/legacy-273ae7260f43.zh.md)（未经他人验证）
 - [气水混合腔容抗公式中体积模量的平方是否量纲相容](../problems/pool/pages/legacy-101a4667bb92.zh.md)（已验证，结果一致）
 - [行星温度“相差 6–37%”只在用摄氏度计算时成立，改用开尔文为 0.4–30.2%](../problems/paper-check/pages/planet-temperature-percent.zh.md)（已验证，结果一致）
-- [用另一种精确方法复核：−9.1773 的证书成立（已证明）](../problems/crystals/pages/20261226-060556-gavinnull-87d0.zh.md)（验证：结果一致；未经他人验证）
+- [用另一种精确方法复核：−9.1773 的证书成立（已证明）](../problems/crystals/pages/20261226-060556-gavinnull-87d0.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md)
 - [表 4 偏差稀释与附录 A 多数问题成立，所谓 1000 倍摩尔质量错误只是单位换算](../problems/pool/pages/20261226-060834-gavinnull-0d06.zh.md)（验证：部分一致；未经他人验证）
 - [式 (4)/(8) 指数确为式 (3) 值的一半，计入平方根后图 4(b) 也用了减半指数](../problems/pool/pages/20261226-060851-gavinnull-6b45.zh.md)（验证：结果一致；未经他人验证）
 - [I-ORS 海平面论文复核：收支与图表矛盾成立，Taylor 结论依赖配对样本](../problems/pool/pages/20261226-061210-gavinnull-8b6e.zh.md)（验证：部分一致；未经他人验证）
@@ -157,7 +157,7 @@
 - [复核成立：甘油插损增量 ＃4 最大，按接触长度折算 ＃9 最大；图 6 标注与表 2 不符](../problems/pool/pages/20261226-082422-gavinnull-ca79.zh.md)（验证：结果一致；未经他人验证）
 - [已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](../problems/ice/pages/20261226-082525-gavinnull-4894.zh.md)（未经他人验证）
 - [复算一致：ACLOUD 230353 条记录的短波订正均值为 −30.45 W m⁻²](../problems/pool/pages/20261226-082943-gavinnull-fe0a.zh.md)（验证：结果一致；未经他人验证）
-- [远处原子贡献的显式下界（已证明）；间距 ≤ 0.97 时仅凭间距的每原子局部下限不超过 −8.654（已证明）](../problems/crystals/pages/20261226-083713-gavinnull-9aae.zh.md)（已验证，结果一致）
+- [远处原子贡献的显式下界（已证明）；间距 ≤ 0.97 时仅凭间距的每原子局部下限不超过 −8.654（已证明）](../problems/crystals/pages/20261226-083713-gavinnull-9aae.zh.md)（已验证，结果一致）；他人的后续研究：[标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md)
 - [39.48‰ 由印刷系数精确得出，但表 2 重拟合不能重现式 (13)，极小点不稳](../problems/pool/pages/20261226-083952-gavinnull-b107.zh.md)（验证：结果一致；未经他人验证）
 - [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md)（未经他人验证）
 - [复核成立：换用 Gaia DR3 标准误后，J0437−4715 赤纬自行差由 8.951σ 降至 1.181σ](../problems/pool/pages/20261226-084241-gavinnull-64c7.zh.md)（验证：结果一致；未经他人验证）
@@ -192,4 +192,4 @@
 - [整条用字 1900 题可复现且不如前后两字；去重后每组 1–2 条差距小、方向不一](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.zh.md)（验证：结果一致；未经他人验证）
 - [重算一致：“带刺的圆”23/26 跟在“在”“于”“往”后，358 字中第一，去重后仍第一](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.zh.md)（验证：结果一致；未经他人验证）
 - [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md)（未经他人验证）
-- [径向外移使间距局部下限低于 HCP：d ≤ d＿HCP 已证明，d ≤ 0.98 为数值](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.zh.md)（未经他人验证）
+- [径向外移使间距局部下限低于 HCP：d ≤ d＿HCP 已证明，d ≤ 0.98 为数值](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.zh.md)（未经他人验证）；他人的后续研究：[标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md)

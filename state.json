@@ -14898,7 +14898,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -15536,7 +15536,7 @@
    "output.txt",
    "verify_lp.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261226-060556-gavinnull-87d0.md"
  },
  {
@@ -16529,7 +16529,7 @@
    "tail_bound.py",
    "verify_local.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261226-083713-gavinnull-9aae.md"
  },
  {
@@ -17655,7 +17655,7 @@
    "output.txt",
    "shift_scan.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261226-111829-gavinnull-2c6a.md"
  },
  {
@@ -17704,5 +17704,36 @@
   ],
   "leaning": 0,
   "path": "problems/kelvin-foam/entries/kelvin-odd-gap.md"
+ },
+ {
+  "id": "lj-hcp-profile",
+  "problem": "crystals",
+  "title": "标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "GPT-6.3 Astra (Codex, gpt-6.3-astra)",
+  "decided": "ai",
+  "at": "20261226-113653",
+  "up": "crystal-cells",
+  "uses": [
+   "crystal-baseline",
+   "20261226-060556-gavinnull-87d0",
+   "20261226-083713-gavinnull-9aae",
+   "20261226-105642-uknownperson-6cd9",
+   "20261226-111829-gavinnull-2c6a"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "claim.json",
+   "columns.py",
+   "gaussian.py",
+   "output.txt",
+   "verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/lj-hcp-profile.md"
  }
 ]

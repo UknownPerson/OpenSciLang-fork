@@ -75,6 +75,7 @@ VALID: energy per atom >= -9.177267110 for any number of points
 - [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](crystal-two-point-limit.zh.md)
 - [远处原子贡献的显式下界（已证明）；间距 ≤ 0.97 时仅凭间距的每原子局部下限不超过 −8.654（已证明）](20261226-083713-gavinnull-9aae.zh.md)
 - [径向外移使间距局部下限低于 HCP：d ≤ d_HCP 已证明，d ≤ 0.98 为数值](20261226-111829-gavinnull-2c6a.zh.md)
+- [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](lj-hcp-profile.zh.md)
 
 ## 参与
 

@@ -21,7 +21,7 @@
 
 **下一步**　从多个随机初态同时优化晶胞和原子位置，记录随机种子。先确认能找回六方密堆积，再为看似能量更低的排列计算严格上界。
 
-[原记录](../../problems/crystals/pages/crystal-counterexample.zh.md) · 待研究 · [相关记录 1](../../problems/crystals/pages/crystal-baseline.zh.md) · 已验证，结果一致 · [相关记录 2](../../problems/crystals/pages/crystal-cells.zh.md) · 待研究
+[原记录](../../problems/crystals/pages/crystal-counterexample.zh.md) · 待研究 · [相关记录 1](../../problems/crystals/pages/crystal-baseline.zh.md) · 已验证，结果一致 · [相关记录 2](../../problems/crystals/pages/crystal-cells.zh.md) · 研究中
 
 ### 把三个原子之间的距离放在一起考虑，能否提高每原子能量的下界？
 
@@ -34,7 +34,7 @@
 ### 公开征集与分歧
 
 - [关于这个猜想，哪些结果可以形式化证明？](../../problems/crystals/pages/crystal-formal.zh.md) · 待研究
-- [对哪些周期排列可以证明猜想？](../../problems/crystals/pages/crystal-cells.zh.md) · 待研究
+- [对哪些周期排列可以证明猜想？](../../problems/crystals/pages/crystal-cells.zh.md) · 研究中
   - 选取证明中依赖晶胞内只有两个原子的一步，独立推导，再用一个三原子晶胞检验这一步是否仍成立。
 - [一个原子及其周围的能量最低是多少？](../../problems/crystals/pages/crystal-local.zh.md) · 研究中
   - 设计一条在邻居间重新分配能量且保持总能量不变的规则。改变邻居的位置，看中心原子分到的能量能否仍低于 −8.611070。

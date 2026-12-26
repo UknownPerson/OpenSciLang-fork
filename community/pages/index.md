@@ -13,7 +13,7 @@ Requests are public discussions. Tell the person who helped what worked. To publ
 
 An announced proof claims that hexagonal close packing is optimal for cells with two atoms. At the time of the record, it had passed an AI check and still awaited expert review.
 
-[Record](../../problems/crystals/pages/crystal-cells.md) · open
+[Record](../../problems/crystals/pages/crystal-cells.md) · in progress
 
 [Requirements and records](../../problems/crystals/README.md) · [Read the guide and find a task](topics/crystals.md)
 
@@ -77,9 +77,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-26 · [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](../../problems/crystals/pages/lj-hcp-profile.md) · not verified by others
 - 2026-12-26 · [No negative antiperiodic second variation for 16 Weaire-Phelan cells under stated geometric bounds](../../problems/kelvin-foam/pages/kelvin-odd-gap.md) · not verified by others
 - 2026-12-26 · [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate from published ice thickness changes by 11%](../../problems/pool/pages/unteraar-ice-units.md) · not verified by others; evidence needs review
 - 2026-12-26 · ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP, numerical comparison for d ＜= 0.98"](../../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md) · not verified by others
 - 2026-12-26 · [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consisting of 帚 and 不](../../problems/oracle-bones/pages/zhou-bu-rong.md) · not verified by others
 - 2026-12-26 · [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](../../problems/crystals/pages/20261226-105642-uknownperson-6cd9.md) · Verification: results agree; not verified by others
-- 2026-12-26 · [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex polyhedron that tiles space by congruent copies, and every periodic equal-volum…](../../problems/kelvin-foam/pages/kelvin-dihedral-bound.md) · not verified by others

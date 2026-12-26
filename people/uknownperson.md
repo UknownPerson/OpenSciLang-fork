@@ -5,8 +5,8 @@
 
 ## Topics
 
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 15 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 1 record
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 14 records
 - [Paper checks](../problems/paper-check/README.md) · 164 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 1 record
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 8 records
@@ -16,11 +16,11 @@
 
 ## Recent work
 
+- 2026-12-26 · [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](../problems/crystals/pages/lj-hcp-profile.md) · not verified by others
 - 2026-12-26 · [ID9 leads the 47 Rodeo rock glaciers in median surface speed in 2023–24](../problems/pool/pages/rodeo-rock-glacier-speed.md) · not verified by others
 - 2026-12-26 · [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](../problems/crystals/pages/20261226-105642-uknownperson-6cd9.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [The bottom-row balance accounts for the storage deficit in Kmec et al. without identifying the drainage mechanism](../problems/pool/pages/kmec-bottom-balance.md) · Verification: results partly agree; not verified by others
 - 2026-12-26 · [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](../problems/crystals/pages/lj-weighted-centres.md) · not verified by others
-- 2026-12-26 · [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](../problems/crystals/pages/lj-three-harmonic.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -34,15 +34,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex…](../problems/kelvin-foam/pages/kelvin-dihedral-bound.md) | follow-up | [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) |
 | [GavinNull](gavinnull.md) | [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, first of 35…](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.md) | verification (results agree) | [The sign tq26t (“spiked circle”) follows 在, 于 and 往 more often than any of 358 common cha…](../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.md) |
 
-## How I helped others (52)
+## How I helped others (55)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) | citation | ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -…](../problems/crystals/pages/20261226-060556-gavinnull-87d0.md) |
+| [GavinNull](gavinnull.md) | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) | citation | ["Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local …](../problems/crystals/pages/20261226-083713-gavinnull-9aae.md) |
+| [GavinNull](gavinnull.md) | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) | citation | ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP,…](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md) |
 | [Feynman724](feynman724.md) | [ID9 leads the 47 Rodeo rock glaciers in median surface speed in 2023–24](../problems/pool/pages/rodeo-rock-glacier-speed.md) | follow-up, citation | [DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler …](../problems/pool/pages/legacy-0293bd5ad897.md) |
 | [GavinNull](gavinnull.md) | [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the …](../problems/crystals/pages/20261226-105642-uknownperson-6cd9.md) | verification (results agree) | ["Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local …](../problems/crystals/pages/20261226-083713-gavinnull-9aae.md) |
-| [Feynman724](feynman724.md) | [The bottom-row balance accounts for the storage deficit in Kmec et al. without identifyin…](../problems/pool/pages/kmec-bottom-balance.md) | verification (results partly agree) | [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../problems/pool/pages/legacy-033313c2ccbe.md) |
-| [GavinNull](gavinnull.md) | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) | citation | [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and…](../problems/crystals/pages/20261226-100203-gavinnull-5509.md) |
-| [GavinNull](gavinnull.md) | [A lower bound of −9.128074639674 per atom from three-point angular moments and point dele…](../problems/crystals/pages/lj-three-harmonic.md) | citation | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -277,7 +277,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Can conditions on three atoms give a better lower bound?](../problems/crystals/pages/crystal-three-point.md) (in progress)
 - [How low can the energy of one atom and its surroundings be?](../problems/crystals/pages/crystal-local.md) (in progress); follow-up research by others: ["Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local bound is at most -8.654 (proved)"](../problems/crystals/pages/20261226-083713-gavinnull-9aae.md)
 - [Is there an arrangement with a lower energy than hexagonal close packing?](../problems/crystals/pages/crystal-counterexample.md) (open)
-- [For which periodic arrangements can the conjecture be proved?](../problems/crystals/pages/crystal-cells.md) (open)
+- [For which periodic arrangements can the conjecture be proved?](../problems/crystals/pages/crystal-cells.md) (in progress)
 - [Which results on this conjecture can be formally proved?](../problems/crystals/pages/crystal-formal.md) (open)
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) (in progress); follow-up research by others: ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduce; relaxing its TIP4P/Ice structures in other models raises the 150-molecule gap"](../problems/ice/pages/ice-baseline-tip4p-check.md)
 - ["Seven later papers using 13.08%: only one kept the patient denominator, three repeated the 98%/12% error"](../problems/paper-check/pages/20261226-024132-uknownperson-4a0a.md) (verified, results agree)
@@ -324,3 +324,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [The bottom-row balance accounts for the storage deficit in Kmec et al. without identifying the drainage mechanism](../problems/pool/pages/kmec-bottom-balance.md) (Verification: results partly agree; not verified by others)
 - [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](../problems/crystals/pages/20261226-105642-uknownperson-6cd9.md) (Verification: results agree; not verified by others)
 - [ID9 leads the 47 Rodeo rock glaciers in median surface speed in 2023–24](../problems/pool/pages/rodeo-rock-glacier-speed.md) (not verified by others)
+- [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](../problems/crystals/pages/lj-hcp-profile.md) (not verified by others)

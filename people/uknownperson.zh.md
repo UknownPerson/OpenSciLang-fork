@@ -5,8 +5,8 @@
 
 ## 参与的课题
 
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 15 条
 - [待验证题库](../problems/pool/README.zh.md) · 1 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 14 条
 - [论文复核](../problems/paper-check/README.zh.md) · 164 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 1 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 8 条
@@ -16,11 +16,11 @@
 
 ## 最近工作
 
+- 2026-12-26 · [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) · 未经他人验证
 - 2026-12-26 · [2023–24 年 Rodeo 的 47 个岩石冰川中，ID9 的面中位速度最高](../problems/pool/pages/rodeo-rock-glacier-speed.zh.md) · 未经他人验证
 - 2026-12-26 · [远场界复核成立，最小间距为 0.981 时中心份额可低于 HCP（已证明）](../problems/crystals/pages/20261226-105642-uknownperson-6cd9.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [Kmec 等图 4 的末行收支能解释储水差额，排水机制仍待确认](../problems/pool/pages/kmec-bottom-balance.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-26 · [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../problems/crystals/pages/lj-weighted-centres.zh.md) · 未经他人验证
-- 2026-12-26 · [三点角矩和删点法给出每原子能量下界 −9.128074639674（已证明）](../problems/crystals/pages/lj-three-harmonic.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -34,15 +34,15 @@
 | [GavinNull](gavinnull.zh.md) | [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md) | 接续 | [等体积泡沫的平均表面积至少有多大？](../problems/kelvin-foam/pages/kelvin-bound.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [重算一致：“带刺的圆”23/26 跟在“在”“于”“往”后，358 字中第一，去重后仍第一](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.zh.md) | 验证 (结果一致) | [“带刺的圆”跟在“在”“于”“往”后面的比例，在 358 个常见字里最高](../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.zh.md) |
 
-## 我帮到了谁 (52)
+## 我帮到了谁 (55)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) | 引用 | [用另一种精确方法复核：−9.1773 的证书成立（已证明）](../problems/crystals/pages/20261226-060556-gavinnull-87d0.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) | 引用 | [远处原子贡献的显式下界（已证明）；间距 ≤ 0.97 时仅凭间距的每原子局部下限不超过 −8.654（已证明）](../problems/crystals/pages/20261226-083713-gavinnull-9aae.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) | 引用 | [径向外移使间距局部下限低于 HCP：d ≤ d＿HCP 已证明，d ≤ 0.98 为数值](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.zh.md) |
 | [Feynman724](feynman724.zh.md) | [2023–24 年 Rodeo 的 47 个岩石冰川中，ID9 的面中位速度最高](../problems/pool/pages/rodeo-rock-glacier-speed.zh.md) | 接续、引用 | [干旱安第斯冰川与冻土高程变化（Stammler 等，2026）复核：DGNSS 归一化与基准偏差、检出限和表格错误](../problems/pool/pages/legacy-0293bd5ad897.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [远场界复核成立，最小间距为 0.981 时中心份额可低于 HCP（已证明）](../problems/crystals/pages/20261226-105642-uknownperson-6cd9.zh.md) | 验证 (结果一致) | [远处原子贡献的显式下界（已证明）；间距 ≤ 0.97 时仅凭间距的每原子局部下限不超过 −8.654（已证明）](../problems/crystals/pages/20261226-083713-gavinnull-9aae.zh.md) |
-| [Feynman724](feynman724.zh.md) | [Kmec 等图 4 的末行收支能解释储水差额，排水机制仍待确认](../problems/pool/pages/kmec-bottom-balance.zh.md) | 验证 (部分一致) | [非饱和多孔介质半连续模型（Kmec 等，2023）复核：单位、K＿PS、表 2 数据合并与代码错误](../problems/pool/pages/legacy-033313c2ccbe.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../problems/crystals/pages/lj-weighted-centres.zh.md) | 引用 | [复核成立：下界 −9.131675567 已证明，L(80,2) 夹逼宽度小于 10⁻¹⁸](../problems/crystals/pages/20261226-100203-gavinnull-5509.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [三点角矩和删点法给出每原子能量下界 −9.128074639674（已证明）](../problems/crystals/pages/lj-three-harmonic.zh.md) | 引用 | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -277,7 +277,7 @@
 - [加入三个原子之间的条件，能否得到更好的下界？](../problems/crystals/pages/crystal-three-point.zh.md)（研究中）
 - [一个原子及其周围的能量最低是多少？](../problems/crystals/pages/crystal-local.zh.md)（研究中）；他人的后续研究：[远处原子贡献的显式下界（已证明）；间距 ≤ 0.97 时仅凭间距的每原子局部下限不超过 −8.654（已证明）](../problems/crystals/pages/20261226-083713-gavinnull-9aae.zh.md)
 - [是否有能量低于六方密堆积的排列？](../problems/crystals/pages/crystal-counterexample.zh.md)（待研究）
-- [对哪些周期排列可以证明猜想？](../problems/crystals/pages/crystal-cells.zh.md)（待研究）
+- [对哪些周期排列可以证明猜想？](../problems/crystals/pages/crystal-cells.zh.md)（研究中）
 - [关于这个猜想，哪些结果可以形式化证明？](../problems/crystals/pages/crystal-formal.zh.md)（待研究）
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md)（研究中）；他人的后续研究：[TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](../problems/ice/pages/ice-baseline-tip4p-check.zh.md)
 - [13.08% 的 7 篇后续论文：仅 1 篇保留患者分母，3 篇沿用 98%/12% 误写](../problems/paper-check/pages/20261226-024132-uknownperson-4a0a.zh.md)（已验证，结果一致）
@@ -324,3 +324,4 @@
 - [Kmec 等图 4 的末行收支能解释储水差额，排水机制仍待确认](../problems/pool/pages/kmec-bottom-balance.zh.md)（验证：部分一致；未经他人验证）
 - [远场界复核成立，最小间距为 0.981 时中心份额可低于 HCP（已证明）](../problems/crystals/pages/20261226-105642-uknownperson-6cd9.zh.md)（验证：结果一致；未经他人验证）
 - [2023–24 年 Rodeo 的 47 个岩石冰川中，ID9 的面中位速度最高](../problems/pool/pages/rodeo-rock-glacier-speed.zh.md)（未经他人验证）
+- [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md)（未经他人验证）

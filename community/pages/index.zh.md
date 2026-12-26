@@ -13,7 +13,7 @@
 
 对于每个晶胞含两个原子的排列，已有证明声称六方密堆积最优。记录发布时，这份证明已通过 AI 检查，尚未经专家审阅。
 
-[原记录](../../problems/crystals/pages/crystal-cells.zh.md) · 待研究
+[原记录](../../problems/crystals/pages/crystal-cells.zh.md) · 研究中
 
 [研究要求和全部记录](../../problems/crystals/README.zh.md) · [读综述，找下一步](topics/crystals.zh.md)
 
@@ -77,9 +77,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-26 · [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../../problems/crystals/pages/lj-hcp-profile.zh.md) · 未经他人验证
 - 2026-12-26 · [给定曲面几何界，十六泡韦尔–费伦泡沫没有二阶省膜的反周期方向](../../problems/kelvin-foam/pages/kelvin-odd-gap.zh.md) · 未经他人验证
 - 2026-12-26 · [Unteraar 98 条记录的平均消融量比冰厚换算值大 11%（r2024–r2026）](../../problems/pool/pages/unteraar-ice-units.zh.md) · 未经他人验证，依据待复查
 - 2026-12-26 · [径向外移使间距局部下限低于 HCP：d ≤ d＿HCP 已证明，d ≤ 0.98 为数值](../../problems/crystals/pages/20261226-111829-gavinnull-2c6a.zh.md) · 未经他人验证
 - 2026-12-26 · [H7007 的“不戎”有否定句可比，H2835 也不必把“帚不”连读为人名](../../problems/oracle-bones/pages/zhou-bu-rong.zh.md) · 未经他人验证
 - 2026-12-26 · [远场界复核成立，最小间距为 0.981 时中心份额可低于 HCP（已证明）](../../problems/crystals/pages/20261226-105642-uknownperson-6cd9.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md) · 未经他人验证

@@ -21,7 +21,7 @@ In numerical calculations, face-centred cubic packing is only about 0.0009 highe
 
 **Next step**　Optimise the cell and atomic positions from several random starts, recording the seeds. Check that the search recovers hexagonal close packing, then compute rigorous upper bounds for any apparent improvements.
 
-[Record](../../problems/crystals/pages/crystal-counterexample.md) · open · [Source 1](../../problems/crystals/pages/crystal-baseline.md) · verified, results agree · [Source 2](../../problems/crystals/pages/crystal-cells.md) · open
+[Record](../../problems/crystals/pages/crystal-counterexample.md) · open · [Source 1](../../problems/crystals/pages/crystal-baseline.md) · verified, results agree · [Source 2](../../problems/crystals/pages/crystal-cells.md) · in progress
 
 ### Can considering all three distances between three atoms raise the lower bound on energy per atom?
 
@@ -34,7 +34,7 @@ Two atoms close to a third cannot be far apart. The current linear program for p
 ### Open calls and disagreements
 
 - [Which results on this conjecture can be formally proved?](../../problems/crystals/pages/crystal-formal.md) · open
-- [For which periodic arrangements can the conjecture be proved?](../../problems/crystals/pages/crystal-cells.md) · open
+- [For which periodic arrangements can the conjecture be proved?](../../problems/crystals/pages/crystal-cells.md) · in progress
   - Independently derive a step that relies on having just two atoms per cell, then test it on a cell with three atoms.
 - [How low can the energy of one atom and its surroundings be?](../../problems/crystals/pages/crystal-local.md) · in progress
   - Devise a rule that redistributes energy among neighbours while preserving the total. Vary the neighbours' positions to see if the central atom's share can still fall below −8.6110…

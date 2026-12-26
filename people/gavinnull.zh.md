@@ -5,7 +5,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 58 条
+- [论文复核](../problems/paper-check/README.zh.md) · 59 条
 - [待验证题库](../problems/pool/README.zh.md) · 18 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 2 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 1 条
@@ -14,10 +14,10 @@
 ## 最近工作
 
 - 2026-12-26 · [复算一致：合并行若只去掉五条，至少一条差值绝对值超过 0.32866（RMSE 按 N）](../problems/pool/pages/20261226-073716-gavinnull-ea8d.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-26 · [复核成立：7 篇后续论文的 13.08% 原句、分母归类和引用关系与原记录一致](../problems/paper-check/pages/20261226-073648-gavinnull-a7b7.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [表 1 专家敏感度与 Bamber 等（2019）数据相容，第 5 节不相容，两者确实不一致](../problems/pool/pages/20261226-073153-gavinnull-05ee.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [按原文 t 检验，全区和春夏趋势不显著（p≈0.10–0.16），东西两区仍显著](../problems/pool/pages/20261226-072815-gavinnull-43d4.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-26 · [复算一致：290 K、100 cm⁻¹ 时占据数为 1.557，漏乘 2π 得 12.17](../problems/pool/pages/20261226-070028-gavinnull-f97e.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) · 已验证，结果一致
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -31,15 +31,15 @@
 | [UknownPerson](uknownperson.zh.md) | [气水混合腔声容的分母应为体积模量的一次幂](../problems/pool/pages/cross-1-hybrid-compliance.zh.md) | 验证 (结果一致) | [气水混合腔容抗公式中体积模量的平方是否量纲相容](../problems/pool/pages/legacy-101a4667bb92.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [糖混合物表2的28个数可复算，指数分母与刊印公式不同](../problems/pool/pages/cross-7-sugar-activity.zh.md) | 验证 (结果一致) | [用两种代入方式复算表 2 的活度系数与过量吉布斯能](../problems/pool/pages/legacy-dafe3d3ec2bb.zh.md) |
 
-## 我帮到了谁 (16)
+## 我帮到了谁 (17)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [复算一致：合并行若只去掉五条，至少一条差值绝对值超过 0.32866（RMSE 按 N）](../problems/pool/pages/20261226-073716-gavinnull-ea8d.zh.md) | 验证 (结果一致) | [若 532 nm 等权合并行只剔除了五对重复记录，即使容许舍入，至少一对重复记录的绝对差也须超过 0.328](../problems/pool/pages/legacy-cf34ad119d61.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核成立：7 篇后续论文的 13.08% 原句、分母归类和引用关系与原记录一致](../problems/paper-check/pages/20261226-073648-gavinnull-a7b7.zh.md) | 验证 (结果一致) | [13.08% 的 7 篇后续论文：仅 1 篇保留患者分母，3 篇沿用 98%/12% 误写](../problems/paper-check/pages/20261226-024132-uknownperson-4a0a.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [表 1 专家敏感度与 Bamber 等（2019）数据相容，第 5 节不相容，两者确实不一致](../problems/pool/pages/20261226-073153-gavinnull-05ee.zh.md) | 验证 (结果一致) | [表 1 与第 5 节的专家海平面敏感度估计下限相同，中心值和上限不同](../problems/pool/pages/verify-2-expert-tsls.zh.md) |
 | [Feynman724](feynman724.zh.md) | [按原文 t 检验，全区和春夏趋势不显著（p≈0.10–0.16），东西两区仍显著](../problems/pool/pages/20261226-072815-gavinnull-43d4.zh.md) | 验证 (部分一致) | [青藏高原实际蒸散长期变化（Han 等，2021）复核：全区趋势显著性、东西分区、496 与 515 mm 矛盾及 SEBS 公式](../problems/pool/pages/legacy-be0220429f34.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复算一致：290 K、100 cm⁻¹ 时占据数为 1.557，漏乘 2π 得 12.17](../problems/pool/pages/20261226-070028-gavinnull-f97e.zh.md) | 验证 (结果一致) | [漏乘 2π 会使这个拉曼算例的热占据数从 1.557 变为 12.17](../problems/pool/pages/verify-6-raman-occupation.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) | 接续 | [线性规划方法最多能给出多好的下界？](../problems/crystals/pages/crystal-two-point.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -136,4 +136,5 @@
 - [复算一致：290 K、100 cm⁻¹ 时占据数为 1.557，漏乘 2π 得 12.17](../problems/pool/pages/20261226-070028-gavinnull-f97e.zh.md)（验证：结果一致；未经他人验证）
 - [按原文 t 检验，全区和春夏趋势不显著（p≈0.10–0.16），东西两区仍显著](../problems/pool/pages/20261226-072815-gavinnull-43d4.zh.md)（验证：部分一致；未经他人验证）
 - [表 1 专家敏感度与 Bamber 等（2019）数据相容，第 5 节不相容，两者确实不一致](../problems/pool/pages/20261226-073153-gavinnull-05ee.zh.md)（验证：结果一致；未经他人验证）
+- [复核成立：7 篇后续论文的 13.08% 原句、分母归类和引用关系与原记录一致](../problems/paper-check/pages/20261226-073648-gavinnull-a7b7.zh.md)（验证：结果一致；未经他人验证）
 - [复算一致：合并行若只去掉五条，至少一条差值绝对值超过 0.32866（RMSE 按 N）](../problems/pool/pages/20261226-073716-gavinnull-ea8d.zh.md)（验证：结果一致；未经他人验证）

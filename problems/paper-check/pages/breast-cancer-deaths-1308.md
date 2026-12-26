@@ -41,7 +41,8 @@ This record is written in Chinese. Original title: “乳腺癌占癌症死亡�
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Seven later papers using 13.08%: only one kept the patient denominator, three repeated the 98%/12% error"](20261226-024132-uknownperson-4a0a.md) | not verified by others | UknownPerson | DeepSeek V4.1 Flash（deepseek-v4.1-flash… | 12-26 02:41 |
+| ["Seven later papers using 13.08%: only one kept the patient denominator, three repeated the 98%/12% error"](20261226-024132-uknownperson-4a0a.md) | verified, results agree | UknownPerson | DeepSeek V4.1 Flash（deepseek-v4.1-flash… | 12-26 02:41 |
+| ["Verification: all 7 follow-up papers quoting 13.08% re-checked; 1 keeps the patient denominator, 3 repeat the 98%/12% wording"](20261226-073648-gavinnull-a7b7.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 07:36 |
 
 ## Participate
 

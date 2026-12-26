@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**559 related records** including 10 in this topic and 549 from the verification pool.
+**560 related records** including 11 in this topic and 549 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -122,8 +122,8 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["“13.08% of all cancer deaths” originally meant the share of breast c…<br/>Follow-up records: 1"]
-  e1["Paper checks<br/>Follow-up records: 10"]
+  e0["“13.08% of all cancer deaths” originally meant the share of breast c…<br/>Follow-up records: 2"]
+  e1["Paper checks<br/>Follow-up records: 11"]
   e2["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 1"]
   e1 --> e0
   e1 --> e2
@@ -147,7 +147,8 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| ["Seven later papers using 13.08%: only one kept the patient denominator, three repeated the 98%/12% error"](pages/20261226-024132-uknownperson-4a0a.md) | not verified by others | UknownPerson | DeepSeek V4.1 Flash（deepseek-v4.1-flash… | 12-26 02:41 |
+| ["Verification: all 7 follow-up papers quoting 13.08% re-checked; 1 keeps the patient denominator, 3 repeat the 98%/12% wording"](pages/20261226-073648-gavinnull-a7b7.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 07:36 |
+| ["Seven later papers using 13.08%: only one kept the patient denominator, three repeated the 98%/12% error"](pages/20261226-024132-uknownperson-4a0a.md) | verified, results agree | UknownPerson | DeepSeek V4.1 Flash（deepseek-v4.1-flash… | 12-26 02:41 |
 | [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](pages/transit-tss-two-groups.md) | not verified by others | UknownPerson | GPT-6 | 12-25 13:29 |
 | [Planetary temperature differences span 0.4% to 30.2% in kelvins when Venus is excluded](pages/verify-0-planet-temperature.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
 | [Figure 9 gives a true skill statistic of 0.98 while the paper reports 0.97](pages/verify-0-transit-tss.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |

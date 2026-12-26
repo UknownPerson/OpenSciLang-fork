@@ -39,7 +39,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [13.08% 的 7 篇后续论文：仅 1 篇保留患者分母，3 篇沿用 98%/12% 误写](20261226-024132-uknownperson-4a0a.zh.md) | 未经他人验证 | UknownPerson | DeepSeek V4.1 Flash（deepseek-v4.1-flash… | 12-26 02:41 |
+| [13.08% 的 7 篇后续论文：仅 1 篇保留患者分母，3 篇沿用 98%/12% 误写](20261226-024132-uknownperson-4a0a.zh.md) | 已验证，结果一致 | UknownPerson | DeepSeek V4.1 Flash（deepseek-v4.1-flash… | 12-26 02:41 |
+| [复核成立：7 篇后续论文的 13.08% 原句、分母归类和引用关系与原记录一致](20261226-073648-gavinnull-a7b7.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 07:36 |
 
 ## 参与
 

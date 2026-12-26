@@ -14963,7 +14963,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 1,
   "files": [
    "audit_13_08.py",
@@ -16062,6 +16062,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-073153-gavinnull-05ee.md"
+ },
+ {
+  "id": "20261226-073648-gavinnull-a7b7",
+  "problem": "paper-check",
+  "title": "复核成立：7 篇后续论文的 13.08% 原句、分母归类和引用关系与原记录一致",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261226-073648",
+  "up": "breast-cancer-deaths-1308",
+  "uses": [],
+  "about": "20261226-024132-uknownperson-4a0a",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "fetch.py",
+   "pdfgrep.py",
+   "quotes_output.txt",
+   "search.py",
+   "search_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261226-073648-gavinnull-a7b7.md"
  },
  {
   "id": "20261226-073716-gavinnull-ea8d",

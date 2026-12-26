@@ -18056,6 +18056,42 @@
   "path": "problems/crystals/entries/20261226-115921-gavinnull-7203.md"
  },
  {
+  "id": "kelvin-curved-tcp",
+  "problem": "kelvin-foam",
+  "title": "七种其他邻接的曲面泡沫都不如韦尔–费伦，次优 N56 为 5.294001",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-120426",
+  "up": "kelvin-flat-tcp",
+  "uses": [
+   "kelvin-flat-tcp"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "build_log.txt",
+   "c14_flat.json",
+   "c36_flat.json",
+   "curved.py",
+   "curved_runs.jsonl",
+   "extrapolate.py",
+   "extrapolate_out.txt",
+   "laves.py",
+   "n56.py",
+   "n56_flat.json",
+   "recheck.py",
+   "recheck_out.jsonl",
+   "runall.py",
+   "z16_unconverged.jsonl"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/kelvin-curved-tcp.md"
+ },
+ {
   "id": "pipe-y5197-drift",
   "problem": "turbulence-limit",
   "title": "圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定",

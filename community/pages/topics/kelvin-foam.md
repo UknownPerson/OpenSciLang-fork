@@ -15,8 +15,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- ["Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N56): none beats Weaire–Phelan; N56 (5.294001) is next; the three Laves polytypes…](../../../problems/kelvin-foam/pages/kelvin-curved-tcp.md) · not verified by others
 - [No negative antiperiodic second variation for 16 Weaire-Phelan cells under stated geometric bounds](../../../problems/kelvin-foam/pages/kelvin-odd-gap.md) · not verified by others
 - [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex polyhedron that tiles space by congruent copies, and every periodic equal-volum…](../../../problems/kelvin-foam/pages/kelvin-dihedral-bound.md) · not verified by others
 - [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and Kelvin tabulated (upper bounds for the flat class only)](../../../problems/kelvin-foam/pages/kelvin-flat-tcp.md) · not verified by others
 - [How small can the mean surface area of equal-volume cells be?](../../../problems/kelvin-foam/pages/kelvin-bound.md) · in progress
-- [Can sixteen cells save area by a deformation forbidden with eight?](../../../problems/kelvin-foam/pages/kelvin-double.md) · in progress

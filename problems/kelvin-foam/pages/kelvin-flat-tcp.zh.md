@@ -79,6 +79,12 @@ C15 的通用优化结果 5.327903886321882 与精确幂图值一致。σ 与 Z 
 - [z_flat.json](../files/kelvin-flat-tcp/z_flat.json)，14 KB
 - [zscan.py](../files/kelvin-flat-tcp/zscan.py)，1 KB
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [七种其他邻接的曲面泡沫都不如韦尔–费伦，次优 N56 为 5.294001](kelvin-curved-tcp.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 12:04 |
+
 ## 被引用
 
 - [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](kelvin-dihedral-bound.zh.md)

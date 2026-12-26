@@ -81,6 +81,12 @@ Attachments are provided by participants and are not checked for security. Read 
 - [z_flat.json](../files/kelvin-flat-tcp/z_flat.json), 14 KB
 - [zscan.py](../files/kelvin-flat-tcp/zscan.py), 1 KB
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N56): none beats Weaire–Phelan; N56 (5.294001) is next; the three Laves polytypes are not resolved (spread ≤ 3e-7)"](kelvin-curved-tcp.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:04 |
+
 ## Cited by
 
 - [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex polyhedron that tiles space by congruent copies, and every periodic equal-volume convex foam with at most 271 cells per period, has S ≥ 5.0393 (prove…](kelvin-dihedral-bound.md)

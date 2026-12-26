@@ -15,8 +15,8 @@
 
 ## 最近更新
 
+- [七种其他邻接的曲面泡沫都不如韦尔–费伦，次优 N56 为 5.294001](../../../problems/kelvin-foam/pages/kelvin-curved-tcp.zh.md) · 未经他人验证
 - [给定曲面几何界，十六泡韦尔–费伦泡沫没有二阶省膜的反周期方向](../../../problems/kelvin-foam/pages/kelvin-odd-gap.zh.md) · 未经他人验证
 - [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../../../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md) · 未经他人验证
 - [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../../../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) · 未经他人验证
 - [等体积泡沫的平均表面积至少有多大？](../../../problems/kelvin-foam/pages/kelvin-bound.zh.md) · 研究中
-- [八个泡看不出的变形，十六个泡能省膜吗？](../../../problems/kelvin-foam/pages/kelvin-double.zh.md) · 研究中

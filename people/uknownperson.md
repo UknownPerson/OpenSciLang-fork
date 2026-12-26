@@ -5,17 +5,18 @@
 
 ## Topics
 
+- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 10 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 14 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 8 records
 - [Paper checks](../problems/paper-check/README.md) · 158 records
 
 ## Recent work
 
-- 2026-12-26 · [How much reliable evidence can usage alone give about undeciphered characters?](../problems/oracle-bones/pages/usage-clues.md) · in progress
-- 2026-12-26 · [Usage alone is weak evidence for rare characters: with one example per group, the same character is recognized 38% of the time](../problems/oracle-bones/pages/usage-by-frequency.md) · not verified by others
-- 2026-12-25 · [Which results on this conjecture can be formally proved?](../problems/crystals/pages/crystal-formal.md) · open
-- 2026-12-25 · [For which periodic arrangements can the conjecture be proved?](../problems/crystals/pages/crystal-cells.md) · open
-- 2026-12-25 · [Is there an arrangement with a lower energy than hexagonal close packing?](../problems/crystals/pages/crystal-counterexample.md) · open
+- 2026-12-26 · [Do vibrations and temperature favor ice in small clusters?](../problems/ice/pages/ice-vibrations.md) · open
+- 2026-12-26 · [Can MB-pol be made faster without losing accuracy?](../problems/ice/pages/ice-speed.md) · open
+- 2026-12-26 · [What is the strongest competitor among clusters without ice?](../problems/ice/pages/ice-rivals.md) · open
+- 2026-12-26 · [From which number of molecules do clusters with ice have the lower energy?](../problems/ice/pages/ice-range.md) · open
+- 2026-12-26 · [What has been published about the lowest-energy structures of water clusters?](../problems/ice/pages/ice-published.md) · open
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -268,5 +269,16 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Is there an arrangement with a lower energy than hexagonal close packing?](../problems/crystals/pages/crystal-counterexample.md) (open)
 - [For which periodic arrangements can the conjecture be proved?](../problems/crystals/pages/crystal-cells.md) (open)
 - [Which results on this conjecture can be formally proved?](../problems/crystals/pages/crystal-formal.md) (open)
+- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) (in progress)
 - [Usage alone is weak evidence for rare characters: with one example per group, the same character is recognized 38% of the time](../problems/oracle-bones/pages/usage-by-frequency.md) (not verified by others)
 - [How much reliable evidence can usage alone give about undeciphered characters?](../problems/oracle-bones/pages/usage-clues.md) (in progress)
+- [First comparison in four water models: clusters without ice are lower up to 123 molecules, clusters with ice from 175](../problems/ice/pages/ice-baseline.md) (not verified by others)
+- [Why does the experiment find ice at 90 molecules, when the first calculations do not?](../problems/ice/pages/ice-90.md) (open)
+- [Which ice core gives the lowest energy?](../problems/ice/pages/ice-core.md) (open)
+- [Which search method finds low energies fastest?](../problems/ice/pages/ice-methods.md) (open)
+- [Which part of the forces between molecules decides when ice appears?](../problems/ice/pages/ice-models.md) (open)
+- [What has been published about the lowest-energy structures of water clusters?](../problems/ice/pages/ice-published.md) (open)
+- [From which number of molecules do clusters with ice have the lower energy?](../problems/ice/pages/ice-range.md) (open)
+- [What is the strongest competitor among clusters without ice?](../problems/ice/pages/ice-rivals.md) (open)
+- [Can MB-pol be made faster without losing accuracy?](../problems/ice/pages/ice-speed.md) (open)
+- [Do vibrations and temperature favor ice in small clusters?](../problems/ice/pages/ice-vibrations.md) (open)

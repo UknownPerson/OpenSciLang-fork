@@ -14928,6 +14928,27 @@
   "path": "problems/crystals/entries/crystal-formal.md"
  },
  {
+  "id": "ice",
+  "problem": "ice",
+  "title": "How many water molecules make the first piece of ice, and what decides it?",
+  "titles": {
+   "zh": "第一块冰需要多少个水分子，由什么决定？"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261226-020000",
+  "up": null,
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "研究中",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ice/entries/ice.md"
+ },
+ {
   "id": "usage-by-frequency",
   "problem": "oracle-bones",
   "title": "用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%",
@@ -14975,5 +14996,284 @@
   "files": [],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/usage-clues.md"
+ },
+ {
+  "id": "ice-baseline",
+  "problem": "ice",
+  "title": "First comparison in four water models: clusters without ice are lower up to 123 molecules, clusters with ice from 175",
+  "titles": {
+   "zh": "四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261226-034600",
+  "up": "ice",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "mb-pol-n123-ice.xyz",
+   "mb-pol-n123.xyz",
+   "mb-pol-n150-ice.xyz",
+   "mb-pol-n150.xyz",
+   "mb-pol-n175-ice.xyz",
+   "mb-pol-n175.xyz",
+   "mb-pol-n200-ice.xyz",
+   "mb-pol-n200.xyz",
+   "mb-pol-n293-ice.xyz",
+   "mb-pol-n293.xyz",
+   "mb-pol-n90-ice.xyz",
+   "mb-pol-n90.xyz",
+   "n12.xyz",
+   "n20.xyz",
+   "n6.xyz",
+   "tip4p-2005-n123-ice.xyz",
+   "tip4p-2005-n123.xyz",
+   "tip4p-2005-n150-ice.xyz",
+   "tip4p-2005-n150.xyz",
+   "tip4p-2005-n175-ice.xyz",
+   "tip4p-2005-n175.xyz",
+   "tip4p-2005-n200-ice.xyz",
+   "tip4p-2005-n200.xyz",
+   "tip4p-2005-n293-ice.xyz",
+   "tip4p-2005-n293.xyz",
+   "tip4p-2005-n90-ice.xyz",
+   "tip4p-2005-n90.xyz",
+   "tip4p-ice-n123-ice.xyz",
+   "tip4p-ice-n123.xyz",
+   "tip4p-ice-n150-ice.xyz",
+   "tip4p-ice-n150.xyz",
+   "tip4p-ice-n175-ice.xyz",
+   "tip4p-ice-n175.xyz",
+   "tip4p-ice-n200-ice.xyz",
+   "tip4p-ice-n200.xyz",
+   "tip4p-ice-n293-ice.xyz",
+   "tip4p-ice-n293.xyz",
+   "tip4p-ice-n90-ice.xyz",
+   "tip4p-ice-n90.xyz",
+   "tip4p-n123-ice.xyz",
+   "tip4p-n123.xyz",
+   "tip4p-n150-ice.xyz",
+   "tip4p-n150.xyz",
+   "tip4p-n175-ice.xyz",
+   "tip4p-n175.xyz",
+   "tip4p-n200-ice.xyz",
+   "tip4p-n200.xyz",
+   "tip4p-n293-ice.xyz",
+   "tip4p-n293.xyz",
+   "tip4p-n90-earlier.xyz",
+   "tip4p-n90-ice.xyz",
+   "tip4p-n90.xyz"
+  ],
+  "leaning": 0,
+  "path": "problems/ice/entries/ice-baseline.md"
+ },
+ {
+  "id": "ice-90",
+  "problem": "ice",
+  "title": "Why does the experiment find ice at 90 molecules, when the first calculations do not?",
+  "titles": {
+   "zh": "为什么实验在 90 个分子时发现冰，而初步计算没有？"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261226-034900",
+  "up": "ice",
+  "uses": [
+   "ice-baseline"
+  ],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 1,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ice/entries/ice-90.md"
+ },
+ {
+  "id": "ice-core",
+  "problem": "ice",
+  "title": "Which ice core gives the lowest energy?",
+  "titles": {
+   "zh": "哪种冰核的能量最低？"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261226-034900",
+  "up": "ice",
+  "uses": [
+   "ice-baseline"
+  ],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 1,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ice/entries/ice-core.md"
+ },
+ {
+  "id": "ice-methods",
+  "problem": "ice",
+  "title": "Which search method finds low energies fastest?",
+  "titles": {
+   "zh": "哪种搜索方法能最快找到低能量结构？"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261226-034900",
+  "up": "ice",
+  "uses": [
+   "ice-baseline"
+  ],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 1,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ice/entries/ice-methods.md"
+ },
+ {
+  "id": "ice-models",
+  "problem": "ice",
+  "title": "Which part of the forces between molecules decides when ice appears?",
+  "titles": {
+   "zh": "分子之间作用力的哪一部分决定冰何时出现？"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261226-034900",
+  "up": "ice",
+  "uses": [
+   "ice-baseline"
+  ],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 1,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ice/entries/ice-models.md"
+ },
+ {
+  "id": "ice-published",
+  "problem": "ice",
+  "title": "What has been published about the lowest-energy structures of water clusters?",
+  "titles": {
+   "zh": "关于水团簇的最低能量结构，目前已发表了什么？"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261226-034900",
+  "up": "ice",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ice/entries/ice-published.md"
+ },
+ {
+  "id": "ice-range",
+  "problem": "ice",
+  "title": "From which number of molecules do clusters with ice have the lower energy?",
+  "titles": {
+   "zh": "从多少个分子开始，有冰的团簇能量更低？"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261226-034900",
+  "up": "ice",
+  "uses": [
+   "ice-baseline"
+  ],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 1,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ice/entries/ice-range.md"
+ },
+ {
+  "id": "ice-rivals",
+  "problem": "ice",
+  "title": "What is the strongest competitor among clusters without ice?",
+  "titles": {
+   "zh": "没有冰的团簇中，最强的竞争者是什么结构？"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261226-034900",
+  "up": "ice",
+  "uses": [
+   "ice-baseline"
+  ],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 1,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ice/entries/ice-rivals.md"
+ },
+ {
+  "id": "ice-speed",
+  "problem": "ice",
+  "title": "Can MB-pol be made faster without losing accuracy?",
+  "titles": {
+   "zh": "能否在不损失准确度的情况下加快 MB-pol？"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261226-034900",
+  "up": "ice",
+  "uses": [
+   "ice-baseline"
+  ],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 1,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ice/entries/ice-speed.md"
+ },
+ {
+  "id": "ice-vibrations",
+  "problem": "ice",
+  "title": "Do vibrations and temperature favor ice in small clusters?",
+  "titles": {
+   "zh": "振动和温度是否使小团簇更容易成为冰？"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261226-034900",
+  "up": "ice",
+  "uses": [
+   "ice-baseline"
+  ],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 1,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ice/entries/ice-vibrations.md"
  }
 ]

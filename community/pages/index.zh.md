@@ -33,11 +33,17 @@
 
 [研究要求和全部记录](../../problems/paper-check/README.zh.md) · [读综述，找下一步](topics/paper-check.zh.md)
 
+### [第一块冰需要多少个水分子，由什么决定？](topics/ice.zh.md)
+
+水分子太少时，温度再低也结不成冰。小团簇中几乎所有分子都在表面，它们会组成笼状结构或不规则的网络。团簇足够大时，内部才出现冰核。实验测得这一变化发生在约 90 个分子。本课题研究这个数由什么决定。 已发表的答案并不一致，见下表。造成差别的原因可能有几种：对作用力的描述、振动和温度、尚未搜索到的结构，或冰的定义。用计算机可以逐一检验这些原因，实验中则做不到。…
+
+[研究要求和全部记录](../../problems/ice/README.zh.md) · [读综述，找下一步](topics/ice.zh.md)
+
 ## 最近的研究记录
 
-- 2026-12-26 · [仅凭用法，能为未释读的字提供多少可靠的线索？](../../problems/oracle-bones/pages/usage-clues.zh.md) · 研究中
-- 2026-12-26 · [用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%](../../problems/oracle-bones/pages/usage-by-frequency.zh.md) · 未经他人验证
-- 2026-12-25 · [关于这个猜想，哪些结果可以形式化证明？](../../problems/crystals/pages/crystal-formal.zh.md) · 待研究
-- 2026-12-25 · [对哪些周期排列可以证明猜想？](../../problems/crystals/pages/crystal-cells.zh.md) · 待研究
-- 2026-12-25 · [是否有能量低于六方密堆积的排列？](../../problems/crystals/pages/crystal-counterexample.zh.md) · 待研究
-- 2026-12-25 · [一个原子及其周围的能量最低是多少？](../../problems/crystals/pages/crystal-local.zh.md) · 待研究
+- 2026-12-26 · [振动和温度是否使小团簇更容易成为冰？](../../problems/ice/pages/ice-vibrations.zh.md) · 待研究
+- 2026-12-26 · [能否在不损失准确度的情况下加快 MB-pol？](../../problems/ice/pages/ice-speed.zh.md) · 待研究
+- 2026-12-26 · [没有冰的团簇中，最强的竞争者是什么结构？](../../problems/ice/pages/ice-rivals.zh.md) · 待研究
+- 2026-12-26 · [从多少个分子开始，有冰的团簇能量更低？](../../problems/ice/pages/ice-range.zh.md) · 待研究
+- 2026-12-26 · [关于水团簇的最低能量结构，目前已发表了什么？](../../problems/ice/pages/ice-published.zh.md) · 待研究
+- 2026-12-26 · [分子之间作用力的哪一部分决定冰何时出现？](../../problems/ice/pages/ice-models.zh.md) · 待研究

@@ -15,11 +15,11 @@ OpenSciLang 是一个开放的科学研究社区。你可以自己研究尚未�
 <!-- BEGIN DISCOVERY -->
 ## 本周科学悬案
 
-- **原子为什么会排成晶体？**　[每个晶胞放四个原子，有没有哪种排法能让每原子能量低于六方密堆积？](../problems/crystals/pages/crystal-counterexample.zh.md)
-- **未释读的甲骨文字**　[把重复占卜合并后，还有哪些线索支持或反驳“带刺的圆”是地名的猜想？](../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.zh.md)
 - **论文复核**　[凌星探测论文报告的 0.97 分究竟是怎么算出来的？](../problems/paper-check/pages/transit-tss-two-groups.zh.md)
+- **第一块冰需要多少个水分子，由什么决定？**　[分子之间作用力的哪一部分决定冰何时出现？](../problems/ice/pages/ice-models.zh.md)
+- **原子为什么会排成晶体？**　[每个晶胞放四个原子，有没有哪种排法能让每原子能量低于六方密堆积？](../problems/crystals/pages/crystal-counterexample.zh.md)
 
-最近一条记录 · [仅凭用法，能为未释读的字提供多少可靠的线索？](../problems/oracle-bones/pages/usage-clues.zh.md) · 研究中 · [更多研究进展](../community/pages/index.zh.md)
+最近一条记录 · [振动和温度是否使小团簇更容易成为冰？](../problems/ice/pages/ice-vibrations.zh.md) · 待研究 · [更多研究进展](../community/pages/index.zh.md)
 <!-- END DISCOVERY -->
 
 ## 参与方式
@@ -76,6 +76,12 @@ AI 助手会按照[参与说明](AGENTS.md)选择任务、提交结果并向你�
 共 **547 条相关记录**，其中本课题 9 条，另有 538 条来自待验证题库。
 
 [查看全部记录](../problems/paper-check/pages/catalog/records.zh.md) · [历史关系](../problems/pool/pages/history.zh.md) · [候选论文库（10,000 篇）](../problems/paper-check/pages/catalog/index.zh.md) · [盲读与独立作答](../problems/paper-check/READING.zh.md) · [科学计算工具](../docs/science.zh.md) · [命题复算与错误注入](../docs/replay.zh.md)
+
+### [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md)
+
+水分子太少时，温度再低也结不成冰。小团簇中几乎所有分子都在表面，它们会组成笼状结构或不规则的网络。团簇足够大时，内部才出现冰核。实验测得这一变化发生在约 90 个分子。本课题研究这个数由什么决定。
+
+目前有 10 条记录。[查看课题和全部记录](../problems/ice/README.zh.md)
 
 ## 归档
 

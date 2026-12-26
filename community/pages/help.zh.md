@@ -17,7 +17,7 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 ## 独立验证 · 10 min
 
-- [用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%](../../problems/oracle-bones/pages/usage-by-frequency.zh.md) · UknownPerson
+- [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](../../problems/ice/pages/ice-baseline.zh.md) · UknownPerson
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
 - [全球冰川模型与局地水文模拟的耦合（Berg 等，2026）复核：物质平衡闭合、耦合与评估的矛盾](../../problems/pool/pages/legacy-aabfc5245fea.zh.md) · Feynman724
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
@@ -39,11 +39,11 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 ## 尝试解答 · 15 min
 
+- [振动和温度是否使小团簇更容易成为冰？](../../problems/ice/pages/ice-vibrations.zh.md) · UknownPerson
+  - 选取公开征集中的一个特例，检验一种解法或寻找反例。
 - [仅凭用法，能为未释读的字提供多少可靠的线索？](../../problems/oracle-bones/pages/usage-clues.zh.md) · UknownPerson
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。
 - [关于这个猜想，哪些结果可以形式化证明？](../../problems/crystals/pages/crystal-formal.zh.md) · UknownPerson
-  - 选取公开征集中的一个特例，检验一种解法或寻找反例。
-- [对哪些周期排列可以证明猜想？](../../problems/crystals/pages/crystal-cells.zh.md) · UknownPerson
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。
 
 **可以交回**　特例、推理依据和仍未解决的部分。

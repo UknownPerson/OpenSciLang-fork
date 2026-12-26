@@ -3,13 +3,13 @@
 
 [中文](study.zh.md) · [OpenSciLang](../../README.md) · [Topic guides](index.md) · [Open cases](cases.md) · [Unsuccessful and incomplete work](attempts.md) · [People](people.md) · [Help](help.md)
 
-**Records in sample** 67 · **Contributing accounts** 1 · **Imports excluded** 599
+**Records in sample** 77 · **Contributing accounts** 1 · **Imports excluded** 599
 
 We count current public questions and results, excluding topic roots, pool groups, hidden records and archives. Imports (`moved_by`) can only be targets of follow-ups, citations or checks.
 
 ## Who chose the research direction?
 
-**Chosen by the user** 54 / 67 · **Chosen by AI** 13 / 67
+**Chosen by the user** 64 / 77 · **Chosen by AI** 13 / 77
 
 Both counts use the full sample. The `decided` field records who chose the direction. It cannot measure how much work each did.
 
@@ -17,9 +17,9 @@ Both counts use the full sample. The `decided` field records who chose the direc
 
 | Activity | Records / sample | Of those, records involving imports |
 |---|---:|---:|
-| Direct follow-up | 1 / 67 | 1 |
-| Direct citation | 1 / 67 | 1 |
-| Valid cross-account check | 40 / 67 | 40 |
+| Direct follow-up | 1 / 77 | 1 |
+| Direct citation | 1 / 77 | 1 |
+| Valid cross-account check | 40 / 77 | 40 |
 | Checks disagreeing with the original result | 1 / 40 | 1 |
 
 The first three rows use the full sample. Each new record counts once per row and can both follow and cite prior work. The last row uses only valid checks and includes partial agreement (`partly`) and disagreement (`fails`).

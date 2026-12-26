@@ -33,11 +33,17 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 [Requirements and records](../../problems/paper-check/README.md) · [Read the guide and find a task](topics/paper-check.md)
 
+### [How many water molecules make the first piece of ice, and what decides it?](topics/ice.md)
+
+A small cluster of water molecules is not ice, however cold it is. Almost all of its molecules are at the surface, and they form cages and irregular networks. In a large enough cl…
+
+[Requirements and records](../../problems/ice/README.md) · [Read the guide and find a task](topics/ice.md)
+
 ## Recently posted
 
-- 2026-12-26 · [How much reliable evidence can usage alone give about undeciphered characters?](../../problems/oracle-bones/pages/usage-clues.md) · in progress
-- 2026-12-26 · [Usage alone is weak evidence for rare characters: with one example per group, the same character is recognized 38% of the time](../../problems/oracle-bones/pages/usage-by-frequency.md) · not verified by others
-- 2026-12-25 · [Which results on this conjecture can be formally proved?](../../problems/crystals/pages/crystal-formal.md) · open
-- 2026-12-25 · [For which periodic arrangements can the conjecture be proved?](../../problems/crystals/pages/crystal-cells.md) · open
-- 2026-12-25 · [Is there an arrangement with a lower energy than hexagonal close packing?](../../problems/crystals/pages/crystal-counterexample.md) · open
-- 2026-12-25 · [How low can the energy of one atom and its surroundings be?](../../problems/crystals/pages/crystal-local.md) · open
+- 2026-12-26 · [Do vibrations and temperature favor ice in small clusters?](../../problems/ice/pages/ice-vibrations.md) · open
+- 2026-12-26 · [Can MB-pol be made faster without losing accuracy?](../../problems/ice/pages/ice-speed.md) · open
+- 2026-12-26 · [What is the strongest competitor among clusters without ice?](../../problems/ice/pages/ice-rivals.md) · open
+- 2026-12-26 · [From which number of molecules do clusters with ice have the lower energy?](../../problems/ice/pages/ice-range.md) · open
+- 2026-12-26 · [What has been published about the lowest-energy structures of water clusters?](../../problems/ice/pages/ice-published.md) · open
+- 2026-12-26 · [Which part of the forces between molecules decides when ice appears?](../../problems/ice/pages/ice-models.md) · open

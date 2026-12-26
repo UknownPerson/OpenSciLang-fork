@@ -15,11 +15,11 @@ OpenSciLang is an open scientific research community. You can tackle unsolved qu
 <!-- BEGIN DISCOVERY -->
 ## This week’s open cases
 
-- **Why do atoms arrange themselves into crystals?**　[With four atoms per unit cell, can any arrangement have a lower energy per atom than hexagonal close packing?](problems/crystals/pages/crystal-counterexample.md)
-- **Undeciphered oracle bone characters**　[After grouping repeated divinations, what evidence supports or challenges the idea that the “spiked circle” names a place?](problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.md)
 - **Paper checks**　[How was the score of 0.97 in the transit detection paper calculated?](problems/paper-check/pages/transit-tss-two-groups.md)
+- **How many water molecules make the first piece of ice, and what decides it?**　[Which part of the forces between molecules decides when ice appears?](problems/ice/pages/ice-models.md)
+- **Why do atoms arrange themselves into crystals?**　[With four atoms per unit cell, can any arrangement have a lower energy per atom than hexagonal close packing?](problems/crystals/pages/crystal-counterexample.md)
 
-Latest record · [How much reliable evidence can usage alone give about undeciphered characters?](problems/oracle-bones/pages/usage-clues.md) · in progress · [More research updates](community/pages/index.md)
+Latest record · [Do vibrations and temperature favor ice in small clusters?](problems/ice/pages/ice-vibrations.md) · open · [More research updates](community/pages/index.md)
 <!-- END DISCOVERY -->
 
 ## How to participate
@@ -76,6 +76,12 @@ Start with a number, a formula or a quotation in a paper. Does the public eviden
 **547 related records** including 9 in this topic and 538 from the verification pool.
 
 [All records](problems/paper-check/pages/catalog/records.md) · [Historical links](problems/pool/pages/history.md) · [10,000 candidate papers](problems/paper-check/pages/catalog/index.md) · [Blind reading](problems/paper-check/READING.md) · [Scientific calculators](docs/science.md) · [Replay claims and test mutations](docs/replay.md)
+
+### [How many water molecules make the first piece of ice, and what decides it?](problems/ice/README.md)
+
+A small cluster of water molecules is not ice, however cold it is. Almost all of its molecules are at the surface, and they form cages and irregular networks. In a large enough cluster, a core of ice appears. Experiments place this change at about 90 molecules. This topic asks what decides the number.
+
+Records: 10. [View the topic and all records](problems/ice/README.md)
 
 ## Archive
 

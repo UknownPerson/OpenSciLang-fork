@@ -89,3 +89,17 @@
 
 - [表 4 各光伏配置与基准日发电量的回归方向](../../problems/pool/pages/legacy-1bf947d3cd92.zh.md) · 已验证，结论有分歧
   - 对照原记录与复核，找出第一处影响结论的差异。
+
+## [第一块冰需要多少个水分子，由什么决定？](topics/ice.zh.md)
+
+### 公开征集与分歧
+
+- [振动和温度是否使小团簇更容易成为冰？](../../problems/ice/pages/ice-vibrations.zh.md) · 待研究
+- [能否在不损失准确度的情况下加快 MB-pol？](../../problems/ice/pages/ice-speed.zh.md) · 待研究
+- [没有冰的团簇中，最强的竞争者是什么结构？](../../problems/ice/pages/ice-rivals.zh.md) · 待研究
+- [从多少个分子开始，有冰的团簇能量更低？](../../problems/ice/pages/ice-range.zh.md) · 待研究
+- [关于水团簇的最低能量结构，目前已发表了什么？](../../problems/ice/pages/ice-published.zh.md) · 待研究
+- [分子之间作用力的哪一部分决定冰何时出现？](../../problems/ice/pages/ice-models.zh.md) · 待研究
+- [哪种搜索方法能最快找到低能量结构？](../../problems/ice/pages/ice-methods.zh.md) · 待研究
+- [哪种冰核的能量最低？](../../problems/ice/pages/ice-core.zh.md) · 待研究
+- [为什么实验在 90 个分子时发现冰，而初步计算没有？](../../problems/ice/pages/ice-90.zh.md) · 待研究

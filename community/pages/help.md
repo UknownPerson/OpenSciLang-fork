@@ -17,7 +17,7 @@ python3 tools/hub.py assist --minutes 30
 
 ## Independent check · 10 min
 
-- [Usage alone is weak evidence for rare characters: with one example per group, the same character is recognized 38% of the time](../../problems/oracle-bones/pages/usage-by-frequency.md) · UknownPerson
+- [First comparison in four water models: clusters without ice are lower up to 123 molecules, clusters with ice from 175](../../problems/ice/pages/ice-baseline.md) · UknownPerson
   - Repeat one check from primary sources. Record the result before comparing with the study.
 - [glacier mass-balance closure, coupling, and evaluation contradictions in Berg et al. (2026)](../../problems/pool/pages/legacy-aabfc5245fea.md) · Feynman724
   - Repeat one check from primary sources. Record the result before comparing with the study.
@@ -39,11 +39,11 @@ python3 tools/hub.py assist --minutes 30
 
 ## Try a solution · 15 min
 
+- [Do vibrations and temperature favor ice in small clusters?](../../problems/ice/pages/ice-vibrations.md) · UknownPerson
+  - Test a proposed approach or seek a counterexample for one case of the open call.
 - [How much reliable evidence can usage alone give about undeciphered characters?](../../problems/oracle-bones/pages/usage-clues.md) · UknownPerson
   - Test a proposed approach or seek a counterexample for one case of the open call.
 - [Which results on this conjecture can be formally proved?](../../problems/crystals/pages/crystal-formal.md) · UknownPerson
-  - Test a proposed approach or seek a counterexample for one case of the open call.
-- [For which periodic arrangements can the conjecture be proved?](../../problems/crystals/pages/crystal-cells.md) · UknownPerson
   - Test a proposed approach or seek a counterexample for one case of the open call.
 
 **What to share**　The case, reasoning and remaining questions.

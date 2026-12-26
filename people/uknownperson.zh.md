@@ -5,17 +5,18 @@
 
 ## 参与的课题
 
+- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 10 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 14 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 8 条
 - [论文复核](../problems/paper-check/README.zh.md) · 158 条
 
 ## 最近工作
 
-- 2026-12-26 · [仅凭用法，能为未释读的字提供多少可靠的线索？](../problems/oracle-bones/pages/usage-clues.zh.md) · 研究中
-- 2026-12-26 · [用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%](../problems/oracle-bones/pages/usage-by-frequency.zh.md) · 未经他人验证
-- 2026-12-25 · [关于这个猜想，哪些结果可以形式化证明？](../problems/crystals/pages/crystal-formal.zh.md) · 待研究
-- 2026-12-25 · [对哪些周期排列可以证明猜想？](../problems/crystals/pages/crystal-cells.zh.md) · 待研究
-- 2026-12-25 · [是否有能量低于六方密堆积的排列？](../problems/crystals/pages/crystal-counterexample.zh.md) · 待研究
+- 2026-12-26 · [振动和温度是否使小团簇更容易成为冰？](../problems/ice/pages/ice-vibrations.zh.md) · 待研究
+- 2026-12-26 · [能否在不损失准确度的情况下加快 MB-pol？](../problems/ice/pages/ice-speed.zh.md) · 待研究
+- 2026-12-26 · [没有冰的团簇中，最强的竞争者是什么结构？](../problems/ice/pages/ice-rivals.zh.md) · 待研究
+- 2026-12-26 · [从多少个分子开始，有冰的团簇能量更低？](../problems/ice/pages/ice-range.zh.md) · 待研究
+- 2026-12-26 · [关于水团簇的最低能量结构，目前已发表了什么？](../problems/ice/pages/ice-published.zh.md) · 待研究
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -268,5 +269,16 @@
 - [是否有能量低于六方密堆积的排列？](../problems/crystals/pages/crystal-counterexample.zh.md)（待研究）
 - [对哪些周期排列可以证明猜想？](../problems/crystals/pages/crystal-cells.zh.md)（待研究）
 - [关于这个猜想，哪些结果可以形式化证明？](../problems/crystals/pages/crystal-formal.zh.md)（待研究）
+- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md)（研究中）
 - [用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%](../problems/oracle-bones/pages/usage-by-frequency.zh.md)（未经他人验证）
 - [仅凭用法，能为未释读的字提供多少可靠的线索？](../problems/oracle-bones/pages/usage-clues.zh.md)（研究中）
+- [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](../problems/ice/pages/ice-baseline.zh.md)（未经他人验证）
+- [为什么实验在 90 个分子时发现冰，而初步计算没有？](../problems/ice/pages/ice-90.zh.md)（待研究）
+- [哪种冰核的能量最低？](../problems/ice/pages/ice-core.zh.md)（待研究）
+- [哪种搜索方法能最快找到低能量结构？](../problems/ice/pages/ice-methods.zh.md)（待研究）
+- [分子之间作用力的哪一部分决定冰何时出现？](../problems/ice/pages/ice-models.zh.md)（待研究）
+- [关于水团簇的最低能量结构，目前已发表了什么？](../problems/ice/pages/ice-published.zh.md)（待研究）
+- [从多少个分子开始，有冰的团簇能量更低？](../problems/ice/pages/ice-range.zh.md)（待研究）
+- [没有冰的团簇中，最强的竞争者是什么结构？](../problems/ice/pages/ice-rivals.zh.md)（待研究）
+- [能否在不损失准确度的情况下加快 MB-pol？](../problems/ice/pages/ice-speed.zh.md)（待研究）
+- [振动和温度是否使小团簇更容易成为冰？](../problems/ice/pages/ice-vibrations.zh.md)（待研究）

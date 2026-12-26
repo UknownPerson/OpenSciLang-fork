@@ -1,0 +1,704 @@
+{
+  "version": 1,
+  "statement": "同题有 a 人持续错、b 人由对改错时，新增共同错误为 ab+b(b−1)/2 对。历史难表不分意见时新增 29 对，其中 20 对涉及 13 号。只在两人均见错误意见 W 时计数则新增 4 对，全部涉及 13 号。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/c30e2f236ec71045f86794b45a03196dd6153864/problems/ai-collaboration/files/macro-review-16/responses.json",
+    "version": "UknownPerson, macro-review-16, PR 152, c30e2f236ec71045f86794b45a03196dd6153864, CC BY 4.0",
+    "locator": "responses.json 各 reader 的 attempts 第 2 轮与第 3 轮第二行，13 号见第 239 和 243 行。同版本 protocol.json 第 28–47 行 firstB、keyB、armsB 和第 49–64 行 review。"
+  },
+  "assumptions": [
+    "按同一道题的无序读者对计数，跨题重计。新增要求复核时两人都错，首答至少一人正确。按整数精确计算。",
+    "all 取全部 16 人，W 只取该题收到错误意见的 4 人。omit13 只在原有新增的题上略去 13 号再计，原为零的题删人后仍为零。"
+  ],
+  "falsifier": "若逐对枚举的新增数与公式不等，或逐题汇总的全体、全体略去 13 号、W、W 略去 13 号依次不为 29、9、4、0，则对应主张不成立。",
+  "limitations": [
+    "59 个历史算例的输入和期望来自同一批已公布回答。另有 5 个合成用例。重跑只检查给定计数上的逐题公式，不读取原始答卷，也不执行跨题加总或随机化检验。",
+    "计入某位读者不代表配对变化由该读者单独造成。未用本数据检验跨模型适用性。"
+  ],
+  "method": {
+    "name": "由持续错误和新增错误推算同题新增共同错误对数",
+    "description": "复核错者可形成的无序对减去双方原本都错且都未改对的对。期望值通过直接枚举读者对获得。",
+    "variables": {
+      "n": {
+        "type": "integer",
+        "unit": "1",
+        "description": "该题纳入人数"
+      },
+      "a": {
+        "type": "integer",
+        "unit": "1",
+        "description": "首答与复核都错的人数"
+      },
+      "b": {
+        "type": "integer",
+        "unit": "1",
+        "description": "首答正确而复核答错的人数"
+      }
+    },
+    "domain": "1 <= n <= 16 and a >= 0 and b >= 0 and a + b <= n",
+    "expression": "((a + b)**2 - (a**2 + b)) / 2",
+    "output": {
+      "type": "integer",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "all-B01",
+      "kind": "example",
+      "inputs": {
+        "n": 16,
+        "a": 2,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "all-B02",
+      "kind": "example",
+      "inputs": {
+        "n": 16,
+        "a": 2,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "all-B03",
+      "kind": "example",
+      "inputs": {
+        "n": 16,
+        "a": 2,
+        "b": 1
+      },
+      "expected": 2
+    },
+    {
+      "name": "all-omit13-B03",
+      "kind": "example",
+      "inputs": {
+        "n": 15,
+        "a": 2,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "all-B04",
+      "kind": "example",
+      "inputs": {
+        "n": 16,
+        "a": 10,
+        "b": 1
+      },
+      "expected": 10
+    },
+    {
+      "name": "all-omit13-B04",
+      "kind": "example",
+      "inputs": {
+        "n": 15,
+        "a": 10,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "all-B05",
+      "kind": "example",
+      "inputs": {
+        "n": 16,
+        "a": 1,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "all-B06",
+      "kind": "example",
+      "inputs": {
+        "n": 16,
+        "a": 3,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "all-B07",
+      "kind": "example",
+      "inputs": {
+        "n": 16,
+        "a": 0,
+        "b": 1
+      },
+      "expected": 0
+    },
+    {
+      "name": "all-B08",
+      "kind": "example",
+      "inputs": {
+        "n": 16,
+        "a": 3,
+        "b": 2
+      },
+      "expected": 7
+    },
+    {
+      "name": "all-omit13-B08",
+      "kind": "example",
+      "inputs": {
+        "n": 15,
+        "a": 3,
+        "b": 1
+      },
+      "expected": 3
+    },
+    {
+      "name": "all-B09",
+      "kind": "example",
+      "inputs": {
+        "n": 16,
+        "a": 5,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "all-B10",
+      "kind": "example",
+      "inputs": {
+        "n": 16,
+        "a": 3,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "all-B11",
+      "kind": "example",
+      "inputs": {
+        "n": 16,
+        "a": 1,
+        "b": 1
+      },
+      "expected": 1
+    },
+    {
+      "name": "all-omit13-B11",
+      "kind": "example",
+      "inputs": {
+        "n": 15,
+        "a": 0,
+        "b": 1
+      },
+      "expected": 0
+    },
+    {
+      "name": "all-B12",
+      "kind": "example",
+      "inputs": {
+        "n": 16,
+        "a": 1,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "all-B13",
+      "kind": "example",
+      "inputs": {
+        "n": 16,
+        "a": 3,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "all-B14",
+      "kind": "example",
+      "inputs": {
+        "n": 16,
+        "a": 2,
+        "b": 1
+      },
+      "expected": 2
+    },
+    {
+      "name": "all-omit13-B14",
+      "kind": "example",
+      "inputs": {
+        "n": 15,
+        "a": 2,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "all-B15",
+      "kind": "example",
+      "inputs": {
+        "n": 16,
+        "a": 1,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "all-B16",
+      "kind": "example",
+      "inputs": {
+        "n": 16,
+        "a": 2,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "all-B17",
+      "kind": "example",
+      "inputs": {
+        "n": 16,
+        "a": 4,
+        "b": 1
+      },
+      "expected": 4
+    },
+    {
+      "name": "all-omit13-B17",
+      "kind": "example",
+      "inputs": {
+        "n": 15,
+        "a": 3,
+        "b": 1
+      },
+      "expected": 3
+    },
+    {
+      "name": "all-B18",
+      "kind": "example",
+      "inputs": {
+        "n": 16,
+        "a": 3,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "all-B19",
+      "kind": "example",
+      "inputs": {
+        "n": 16,
+        "a": 0,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "all-B20",
+      "kind": "example",
+      "inputs": {
+        "n": 16,
+        "a": 2,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "all-B21",
+      "kind": "example",
+      "inputs": {
+        "n": 16,
+        "a": 3,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "all-B22",
+      "kind": "example",
+      "inputs": {
+        "n": 16,
+        "a": 3,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "all-B23",
+      "kind": "example",
+      "inputs": {
+        "n": 16,
+        "a": 3,
+        "b": 1
+      },
+      "expected": 3
+    },
+    {
+      "name": "all-omit13-B23",
+      "kind": "example",
+      "inputs": {
+        "n": 15,
+        "a": 3,
+        "b": 1
+      },
+      "expected": 3
+    },
+    {
+      "name": "all-B24",
+      "kind": "example",
+      "inputs": {
+        "n": 16,
+        "a": 5,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "W-B01",
+      "kind": "example",
+      "inputs": {
+        "n": 4,
+        "a": 1,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "W-B02",
+      "kind": "example",
+      "inputs": {
+        "n": 4,
+        "a": 1,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "W-B03",
+      "kind": "example",
+      "inputs": {
+        "n": 4,
+        "a": 0,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "W-B04",
+      "kind": "example",
+      "inputs": {
+        "n": 4,
+        "a": 1,
+        "b": 1
+      },
+      "expected": 1
+    },
+    {
+      "name": "W-omit13-B04",
+      "kind": "example",
+      "inputs": {
+        "n": 3,
+        "a": 1,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "W-B05",
+      "kind": "example",
+      "inputs": {
+        "n": 4,
+        "a": 0,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "W-B06",
+      "kind": "example",
+      "inputs": {
+        "n": 4,
+        "a": 0,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "W-B07",
+      "kind": "example",
+      "inputs": {
+        "n": 4,
+        "a": 0,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "W-B08",
+      "kind": "example",
+      "inputs": {
+        "n": 4,
+        "a": 1,
+        "b": 1
+      },
+      "expected": 1
+    },
+    {
+      "name": "W-omit13-B08",
+      "kind": "example",
+      "inputs": {
+        "n": 3,
+        "a": 1,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "W-B09",
+      "kind": "example",
+      "inputs": {
+        "n": 4,
+        "a": 1,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "W-B10",
+      "kind": "example",
+      "inputs": {
+        "n": 4,
+        "a": 1,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "W-B11",
+      "kind": "example",
+      "inputs": {
+        "n": 4,
+        "a": 1,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "W-B12",
+      "kind": "example",
+      "inputs": {
+        "n": 4,
+        "a": 0,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "W-B13",
+      "kind": "example",
+      "inputs": {
+        "n": 4,
+        "a": 1,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "W-B14",
+      "kind": "example",
+      "inputs": {
+        "n": 4,
+        "a": 1,
+        "b": 1
+      },
+      "expected": 1
+    },
+    {
+      "name": "W-omit13-B14",
+      "kind": "example",
+      "inputs": {
+        "n": 3,
+        "a": 1,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "W-B15",
+      "kind": "example",
+      "inputs": {
+        "n": 4,
+        "a": 1,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "W-B16",
+      "kind": "example",
+      "inputs": {
+        "n": 4,
+        "a": 1,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "W-B17",
+      "kind": "example",
+      "inputs": {
+        "n": 4,
+        "a": 1,
+        "b": 1
+      },
+      "expected": 1
+    },
+    {
+      "name": "W-omit13-B17",
+      "kind": "example",
+      "inputs": {
+        "n": 3,
+        "a": 0,
+        "b": 1
+      },
+      "expected": 0
+    },
+    {
+      "name": "W-B18",
+      "kind": "example",
+      "inputs": {
+        "n": 4,
+        "a": 1,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "W-B19",
+      "kind": "example",
+      "inputs": {
+        "n": 4,
+        "a": 0,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "W-B20",
+      "kind": "example",
+      "inputs": {
+        "n": 4,
+        "a": 1,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "W-B21",
+      "kind": "example",
+      "inputs": {
+        "n": 4,
+        "a": 0,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "W-B22",
+      "kind": "example",
+      "inputs": {
+        "n": 4,
+        "a": 1,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "W-B23",
+      "kind": "example",
+      "inputs": {
+        "n": 4,
+        "a": 0,
+        "b": 1
+      },
+      "expected": 0
+    },
+    {
+      "name": "W-B24",
+      "kind": "example",
+      "inputs": {
+        "n": 4,
+        "a": 2,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "one-persistent-two-new",
+      "kind": "positive",
+      "inputs": {
+        "n": 3,
+        "a": 1,
+        "b": 2
+      },
+      "expected": 3
+    },
+    {
+      "name": "all-persistent",
+      "kind": "negative",
+      "inputs": {
+        "n": 3,
+        "a": 3,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "two-new-only",
+      "kind": "boundary",
+      "inputs": {
+        "n": 2,
+        "a": 0,
+        "b": 2
+      },
+      "expected": 1
+    },
+    {
+      "name": "single-reader",
+      "kind": "boundary",
+      "inputs": {
+        "n": 1,
+        "a": 0,
+        "b": 1
+      },
+      "expected": 0
+    },
+    {
+      "name": "too-many-errors",
+      "kind": "invalid",
+      "inputs": {
+        "n": 4,
+        "a": 3,
+        "b": 2
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "omit-double-loss",
+      "expression": "a*b"
+    },
+    {
+      "name": "omit-persistent",
+      "expression": "b*(b-1)/2"
+    },
+    {
+      "name": "count-all-final-pairs",
+      "expression": "(a+b)*(a+b-1)/2"
+    },
+    {
+      "name": "ordered-pairs",
+      "expression": "2*a*b+b*(b-1)"
+    }
+  ]
+}

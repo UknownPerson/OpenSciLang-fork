@@ -162,6 +162,14 @@ class Flow(unittest.TestCase):
         mine = claim(3, by="bob", about="give", result="replaces")
         self.assertEqual(lib.world().latest("give"), mine)
 
+    def test_replace_question(self):
+        """问题的更新版本仍然是问题，不需要填写依据；结果的更新版本需要。"""
+        ask("way-2", up=TOP, more="about: way\nresult: replaces\nredid: 改写了问题\n")
+        self.assertEqual(check.run("main", mine=True)["errors"], [])
+        self.assertEqual(lib.world().latest("way"), "way-2")
+        ask("way-3", more=f"about: {self.first}\nresult: replaces\nredid: 改写了结果\n")
+        self.bad("“依据”未填写")
+
     def test_inherit_and_shaken(self):
         """两个问题各引用一条结果。其中一条验证不一致时，只标记引用它的问题。"""
         second = claim(2)

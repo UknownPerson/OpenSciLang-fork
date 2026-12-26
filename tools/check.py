@@ -368,7 +368,9 @@ def check_entry(w, x, say, human, warn, author, system):
         m = re.search(r"【[^】]{0,80}】", text)
         if m:
             say(tr(f"“{name}”中有未填写的内容：{m[0]}", f"“{word(name)}” contains a placeholder that was not filled in: {m[0]}"))
-    for s in ["研究过程", "依据", "不确定之处"] if x.claim or x.get("about") or "依据" in x.parts else ["待解决"]:
+    old = w.entries.get(x.get("about"))
+    asks = x.get("result") == "replaces" and old and not old.claim  # 问题的更新版本仍然可以是问题
+    for s in ["研究过程", "依据", "不确定之处"] if x.claim or x.get("about") and not asks or "依据" in x.parts else ["待解决"]:
         if len(x.parts.get(s, "")) < 4:
             say(tr(f"“{s}”未填写或内容过短" + ("。提出问题时需要说明待解决的内容" if s == "待解决" else ""), f"“{word(s)}” is missing or too short" + ("; a question must state what is to be solved" if s == "待解决" else "")))
     # 上级记录

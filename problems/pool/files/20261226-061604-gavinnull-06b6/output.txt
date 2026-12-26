@@ -1,0 +1,142 @@
+Part A. Row-by-row (printed columns; 'swap' = 31 May <-> 6 Jul)
+crop           patch pos     20May   31May    6Jul    T31  swapped: peak date / max
+Winter barley     81 West    0.874   0.182   0.926  20.57  31 May / 0.926
+Winter barley     81 East    0.875   0.180   0.927  20.43  31 May / 0.927
+Winter oats       95 East    0.838   0.208   0.834  27.25  20 May / 0.838
+Winter oats       95 West    0.838   0.213   0.840  27.85  31 May / 0.840
+Winter oats      115 West    0.756   0.278   0.845  23.70  31 May / 0.845
+Winter oats      115 East    0.783   0.281   0.863  25.12  31 May / 0.863
+Winter rye        89 West    0.796   0.263   0.856  22.39  31 May / 0.856
+Winter rye        89 East    0.787   0.206   0.822  24.95  31 May / 0.822
+Lupine            90 West    0.185   0.395   0.710  26.31  31 May / 0.710
+Lupine            90 East    0.203   0.391   0.733  24.96  31 May / 0.733
+Lupine           110 West    0.090   0.563   0.635  26.98  31 May / 0.635
+Lupine           110 East    0.090   0.567   0.639  26.76  31 May / 0.639
+Maize             51 West   -0.099   0.654   0.181  35.44  6 Jul / 0.654
+Maize             51 East   -0.096   0.638   0.217  35.29  6 Jul / 0.638
+Maize            102 West   -0.077   0.714   0.175  37.88  6 Jul / 0.714
+Maize            102 East   -0.058   0.728   0.178  38.03  6 Jul / 0.728
+Soy               12 West   -0.107   0.748   0.166  34.87  6 Jul / 0.748
+Soy               12 East   -0.108   0.723   0.162  34.44  6 Jul / 0.723
+Soy               66 West   -0.115   0.730   0.144  35.09  6 Jul / 0.730
+Soy               66 East   -0.114   0.661   0.147  34.39  6 Jul / 0.661
+Sunflower         96 West   -0.109   0.816   0.211  33.76  6 Jul / 0.816
+Sunflower         96 East   -0.101   0.827   0.229  34.70  6 Jul / 0.827
+Sunflower        105 West    0.178   0.610   0.564  29.79  6 Jul / 0.610
+Sunflower        105 East    0.030   0.696   0.399  34.53  6 Jul / 0.696
+
+Winter-cereal locations: 8; peak on 31 May after swap: 7
+  exception: Winter oats 95 East: 20 May 0.838 > 31 May(swapped) 0.834
+
+Printed-column correlations over 24 locations (equal weights):
+  r(T,N20) = -0.850
+  r(T,N31) = +0.889
+  r(T,N07) = -0.953
+  r(N20,N31) = -0.957
+  r(N20,N07) = +0.918
+  r(N31,N07) = -0.939
+
+31 May surface T: winter cereals 20.43-27.85 degC; maize/soy/sunflower 29.79-38.03 degC
+
+Part B. Control (random 24x3 data, 20000 draws): PSD-interval violations = 0
+Exclusion sets enumerated: all depths 7467801, single depth 1271626
+
+Printed Table 2 columns
+  pair            depth   r range over exclusions   admissible (+-half-ULP)     gap
+  T,N20      all depths   [-0.909, -0.790]        [-1.000, -0.425]   0.000
+  T,N20           0.3 m   [-0.983, -0.640]        [-0.999, -0.592]   0.000
+  T,N20           0.6 m   [-0.983, -0.640]        [-0.989, -0.531]   0.000
+  T,N20           0.9 m   [-0.983, -0.640]        [-1.000, -0.660]   0.000
+  T,N31      all depths   [+0.853, +0.931]        [-0.996, -0.537]   1.389
+  T,N31           0.3 m   [+0.727, +0.979]        [-0.988, -0.676]   1.403
+  T,N31           0.6 m   [+0.727, +0.979]        [-0.996, -0.719]   1.446
+  T,N31           0.9 m   [+0.727, +0.979]        [-0.997, -0.735]   1.462
+  T,N07      all depths   [-0.974, -0.946]        [+0.466, +1.000]   1.411
+  T,N07           0.3 m   [-0.992, -0.909]        [+0.581, +0.999]   1.490
+  T,N07           0.6 m   [-0.992, -0.909]        [+0.665, +1.000]   1.574
+  T,N07           0.9 m   [-0.992, -0.909]        [+0.671, +1.000]   1.580
+  N20,N31    all depths   [-0.981, -0.942]        [+0.509, +0.992]   1.452
+  N20,N31         0.3 m   [-0.995, -0.838]        [+0.713, +0.994]   1.551
+  N20,N31         0.6 m   [-0.995, -0.838]        [+0.608, +0.971]   1.446
+  N20,N31         0.9 m   [-0.995, -0.838]        [+0.720, +0.995]   1.558
+  N20,N07    all depths   [+0.895, +0.961]        [-0.999, -0.437]   1.332
+  N20,N07         0.3 m   [+0.828, +0.998]        [-1.000, -0.622]   1.450
+  N20,N07         0.6 m   [+0.828, +0.998]        [-0.986, -0.547]   1.375
+  N20,N07         0.9 m   [+0.828, +0.998]        [-1.000, -0.654]   1.482
+  N31,N07    all depths   [-0.963, -0.923]        [-0.997, -0.548]   0.000
+  N31,N07         0.3 m   [-0.989, -0.840]        [-0.993, -0.703]   0.000
+  N31,N07         0.6 m   [-0.989, -0.840]        [-0.997, -0.732]   0.000
+  N31,N07         0.9 m   [-0.989, -0.840]        [-0.996, -0.730]   0.000
+  incompatible tests: 16 of 24
+
+31 May and 6 Jul columns swapped
+  pair            depth   r range over exclusions   admissible (+-half-ULP)     gap
+  T,N20      all depths   [-0.909, -0.790]        [-1.000, -0.425]   0.000
+  T,N20           0.3 m   [-0.983, -0.640]        [-0.999, -0.592]   0.000
+  T,N20           0.6 m   [-0.983, -0.640]        [-0.989, -0.531]   0.000
+  T,N20           0.9 m   [-0.983, -0.640]        [-1.000, -0.660]   0.000
+  T,N31      all depths   [-0.974, -0.946]        [-0.996, -0.537]   0.000
+  T,N31           0.3 m   [-0.992, -0.909]        [-0.988, -0.676]   0.000
+  T,N31           0.6 m   [-0.992, -0.909]        [-0.996, -0.719]   0.000
+  T,N31           0.9 m   [-0.992, -0.909]        [-0.997, -0.735]   0.000
+  T,N07      all depths   [+0.853, +0.931]        [+0.466, +1.000]   0.000
+  T,N07           0.3 m   [+0.727, +0.979]        [+0.581, +0.999]   0.000
+  T,N07           0.6 m   [+0.727, +0.979]        [+0.665, +1.000]   0.000
+  T,N07           0.9 m   [+0.727, +0.979]        [+0.671, +1.000]   0.000
+  N20,N31    all depths   [+0.895, +0.961]        [+0.509, +0.992]   0.000
+  N20,N31         0.3 m   [+0.828, +0.998]        [+0.713, +0.994]   0.000
+  N20,N31         0.6 m   [+0.828, +0.998]        [+0.608, +0.971]   0.000
+  N20,N31         0.9 m   [+0.828, +0.998]        [+0.720, +0.995]   0.000
+  N20,N07    all depths   [-0.981, -0.942]        [-0.999, -0.437]   0.000
+  N20,N07         0.3 m   [-0.995, -0.838]        [-1.000, -0.622]   0.000
+  N20,N07         0.6 m   [-0.995, -0.838]        [-0.986, -0.547]   0.000
+  N20,N07         0.9 m   [-0.995, -0.838]        [-1.000, -0.654]   0.000
+  N31,N07    all depths   [-0.963, -0.923]        [-0.997, -0.548]   0.000
+  N31,N07         0.3 m   [-0.989, -0.840]        [-0.993, -0.703]   0.000
+  N31,N07         0.6 m   [-0.989, -0.840]        [-0.997, -0.732]   0.000
+  N31,N07         0.9 m   [-0.989, -0.840]        [-0.996, -0.730]   0.000
+  incompatible tests: 0 of 24
+
+All permutations of the three NDVI columns (incompatible tests of 24):
+  Table 4 (20 May, 31 May, 6 Jul) <- printed ('P20', 'P31', 'P07'): 16 of 24
+  Table 4 (20 May, 31 May, 6 Jul) <- printed ('P20', 'P07', 'P31'): 0 of 24
+  Table 4 (20 May, 31 May, 6 Jul) <- printed ('P31', 'P20', 'P07'): 16 of 24
+  Table 4 (20 May, 31 May, 6 Jul) <- printed ('P31', 'P07', 'P20'): 16 of 24
+  Table 4 (20 May, 31 May, 6 Jul) <- printed ('P07', 'P20', 'P31'): 0 of 24
+  Table 4 (20 May, 31 May, 6 Jul) <- printed ('P07', 'P31', 'P20'): 16 of 24
+
+Part C. Preprint 31 May NDVI vs each printed column (24 locations)
+  printed 20 May: r = +0.9023, MAE = 0.2620, max |diff| = 0.640
+  printed 31 May: r = -0.9299, MAE = 0.4903, max |diff| = 0.750
+  printed 6 Jul: r = +0.9945, MAE = 0.0210, max |diff| = 0.095
+  swap 31 May<->6 Jul: summer crops monotonic 12/12; winter cereals peak on 31 May 7/8
+  3-cycle: summer crops monotonic 0/12; winter cereals peak on 31 May 1/8
+  preprint itself: winter cereals with preprint 31 May > printed 20 May: 7/8
+
+Part D. Joint test: min over exclusion sets of q = c' R^-1 c (compatible iff <= 1)
+  all depths <- printed (P20,P31,P07) carry N20,N31,N07: min q = 74.2398
+  all depths <- printed (P20,P31,P07) carry N20,N07,N31: min q = 0.8083
+  all depths <- printed (P20,P31,P07) carry N31,N20,N07: min q = 74.8480
+  all depths <- printed (P20,P31,P07) carry N31,N07,N20: min q = 0.8323
+  all depths <- printed (P20,P31,P07) carry N07,N20,N31: min q = 21.6505
+  all depths <- printed (P20,P31,P07) carry N07,N31,N20: min q = 20.9127
+       0.3 m <- printed (P20,P31,P07) carry N20,N31,N07: min q = 51.3400
+       0.6 m <- printed (P20,P31,P07) carry N20,N31,N07: min q = 51.8996
+       0.9 m <- printed (P20,P31,P07) carry N20,N31,N07: min q = 53.3735
+       0.3 m <- printed (P20,P31,P07) carry N20,N07,N31: min q = 0.8931
+       0.6 m <- printed (P20,P31,P07) carry N20,N07,N31: min q = 0.8953
+       0.9 m <- printed (P20,P31,P07) carry N20,N07,N31: min q = 0.8949
+       0.3 m <- printed (P20,P31,P07) carry N31,N20,N07: min q = 51.4595
+       0.6 m <- printed (P20,P31,P07) carry N31,N20,N07: min q = 52.2185
+       0.9 m <- printed (P20,P31,P07) carry N31,N20,N07: min q = 53.4873
+       0.3 m <- printed (P20,P31,P07) carry N31,N07,N20: min q = 0.8931
+       0.6 m <- printed (P20,P31,P07) carry N31,N07,N20: min q = 0.9550
+       0.9 m <- printed (P20,P31,P07) carry N31,N07,N20: min q = 0.8955
+       0.3 m <- printed (P20,P31,P07) carry N07,N20,N31: min q = 13.0845
+       0.6 m <- printed (P20,P31,P07) carry N07,N20,N31: min q = 12.7485
+       0.9 m <- printed (P20,P31,P07) carry N07,N20,N31: min q = 13.1767
+       0.3 m <- printed (P20,P31,P07) carry N07,N31,N20: min q = 12.7448
+       0.6 m <- printed (P20,P31,P07) carry N07,N31,N20: min q = 11.9519
+       0.9 m <- printed (P20,P31,P07) carry N07,N31,N20: min q = 12.8746
+  24 locations, 0.6 m, 3-cycle: q = 1.114851
+  24 locations, 0.6 m, swap:    q = 0.935018

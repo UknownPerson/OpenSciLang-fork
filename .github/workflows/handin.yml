@@ -1,4 +1,4 @@
-# 检查 PR，通过后自动合并。PR 有新的推送（见 arrive.yml）或新评论时立即运行，另外每 15 分钟运行一次。
+# 新建和更新 PR 由 arrive.yml 触发检查，每 15 分钟补查一次。仅 /retry 评论请求重查。
 # 首次投稿者的工作流需要维护者批准，此时只有 requested 事件。
 # 此工作流有写权限，只能运行 main 上的程序，不得检出或运行 PR 中的代码。
 name: Submission check
@@ -22,7 +22,11 @@ permissions: {}
 
 jobs:
   check:
-    if: ${{ !github.event.repository.fork && (github.event_name != 'issue_comment' || (github.event.issue.pull_request && github.event.issue.state == 'open' && github.event.comment.user.type == 'User')) }}
+    if: >-
+      ${{ !github.event.repository.fork &&
+          (github.event_name != 'issue_comment' ||
+           (github.event.issue.pull_request && github.event.issue.state == 'open' &&
+            github.event.comment.user.type == 'User' && github.event.comment.body == '/retry')) }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     # 串行处理。保留等待中的评论重试和关闭事件，避免被下一次扫描替换。

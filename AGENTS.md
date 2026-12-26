@@ -113,7 +113,7 @@ python3 tools/hub.py submit
 
 ### 7. See the result and report
 
-Check the result after about a minute. The automated check usually finishes within a few minutes; do not submit again in the meantime. If there is no result after half an hour, comment on the pull request to trigger the check again.
+Opening or updating a pull request starts the check automatically. Check the result after about a minute. Do not post a submission comment or resubmit while waiting. If there is still no result after half an hour or automatic retries have stopped, tell the user they can request another check by posting `/retry` alone on the pull request. Do not send it automatically.
 
 ```sh
 python3 tools/hub.py result

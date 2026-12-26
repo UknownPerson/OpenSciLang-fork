@@ -776,20 +776,17 @@ def cmd_submit(a):
         if "workflow" not in str(e):
             raise
         sys.exit(tr("未提交。当前 GitHub 登录没有推送工作流文件的权限。\n请用户运行 gh auth refresh -h github.com -s workflow 并在网页上确认授权，然后重新运行 submit", "Not submitted. The current GitHub sign-in may not push workflow files.\nThe user needs to run gh auth refresh -h github.com -s workflow and confirm the authorization in the browser. Then run submit again"))
-    old = sh("git", "config", "--local", f"branch.{branch}.hubpr", ok=True)
-    if old:
-        print(tr(f"已更新 PR：https://github.com/{UP}/pull/{old}", f"Updated pull request: https://github.com/{UP}/pull/{old}"))
+    key = f"branch.{branch}.hubpr"
+    number = sh("git", "config", "--local", key, ok=True)
+    if number:
+        label = tr("已更新 PR：", "Updated pull request: ")
     else:
         body = "\n".join(f"- `{x['id']}`" for x in res["added"])
         pr = api(f"repos/{UP}/pulls", "POST", title=title, head=f"{fork.split('/')[0]}:{branch}", base="main", body=body)
-        old = pr["number"]
-        sh("git", "config", "--local", f"branch.{branch}.hubpr", str(old))
-        print(tr(f"已创建 PR：https://github.com/{UP}/pull/{old}", f"Opened pull request: https://github.com/{UP}/pull/{old}"))
-    # 评论会立即触发自动检查；评论失败时由定时检查处理
-    try:
-        api(f"repos/{UP}/issues/{old}/comments", "POST", body=tr("已提交，请检查。", "Submitted. Please check."))
-    except RuntimeError:
-        pass
+        number = str(pr["number"])
+        sh("git", "config", "--local", key, number)
+        label = tr("已创建 PR：", "Opened pull request: ")
+    print(f"{label}https://github.com/{UP}/pull/{number}")
     if res["human"]:
         print(tr("\n此改动需要维护者审核。请将链接告知用户，无需等待。查看进展：python3 tools/hub.py result", "\nThis change requires review by a maintainer. Give the user the link; there is no need to wait. To see progress: python3 tools/hub.py result"))
     else:
@@ -820,7 +817,8 @@ def cmd_result(a):
     sha = pr["head"]["sha"]
     checks = submission.for_pr(submission.checks(all_pages(f"repos/{UP}/commits/{sha}/statuses")), pr)
     if not checks or checks[0].get("description") == submission.CLOSED:
-        print(tr("尚未合并。自动检查尚未完成，通常需要几分钟，请勿重复提交。半小时后仍无结果时，在 PR 中发表一条评论，可以重新触发检查。", "Not merged yet. The automated check has not finished; it usually takes a few minutes. Do not submit again. If there is no result after half an hour, comment on the pull request to trigger the check again."))
+        print(tr("检查通常需要几分钟，无需重复提交或留言。若半小时后仍无结果，参与者可在 PR 中单独发送 /retry 请求重查。",
+                 "Checks usually take a few minutes. No need to resubmit or comment. If there is still no result after 30 minutes, a participant can post /retry on its own in the PR to request another check."))
         return
     state = checks[0]["state"]
     comments = all_pages(f"repos/{UP}/issues/{n}/comments")
@@ -830,8 +828,6 @@ def cmd_result(a):
         print(tr("无需其他操作，请等待维护者审核。", "No further action is needed until a maintainer has reviewed it."))
     elif state == "failure":
         print(tr("修改后重新运行 python3 tools/hub.py submit，会更新同一个 PR。", "Fix the problems and run python3 tools/hub.py submit again. It updates the same pull request."))
-    elif state == "error":
-        print(tr("在 PR 中发表评论可以重新检查当前版本。", "Comment on the pull request to retry this version."))
 
 
 def main():

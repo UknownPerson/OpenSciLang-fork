@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "statement": "The shortest finite spatial row of lj-fixed-80 has ordered shell mass above 3311/249. The latter threshold follows from the cubic angular test in the accompanying record.",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/f9d1c92f134755b48f73f56cdcba11c8d533af7d/problems/crystals/files/lj-fixed-80/upper.json#L270-L274",
+    "version": "f9d1c92f134755b48f73f56cdcba11c8d533af7d",
+    "locator": "UknownPerson, lj-fixed-80, upper.json, lines 270-274, largest x among the 41 spatial rows. CC BY 4.0."
+  },
+  "assumptions": [
+    "x is the compactified radial coordinate. The row was divided by 2t^3, where t=(1+x)/2. The objective is H(0)/2.",
+    "w is the row multiplier, giving ordered mass w/t^3. Rational arithmetic without tolerance."
+  ],
+  "falsifier": "For the cited row, 1992 w at or below 3311 (1+x)^3 would contradict the reported separation.",
+  "limitations": [
+    "This tests the normalization and threshold only. The angular support, LP residuals, induction and full energy certificate require the other checks and the proof in the record."
+  ],
+  "method": {
+    "name": "Cubic shell mass test",
+    "description": "True if and only if the ordered mass of this row exceeds 3311/249.",
+    "variables": {
+      "x": {
+        "type": "rational",
+        "unit": "1",
+        "description": "Spatial row coordinate in (-1,1)."
+      },
+      "w": {
+        "type": "rational",
+        "unit": "1",
+        "description": "Nonnegative LP row multiplier."
+      }
+    },
+    "domain": "-1 < x < 1 and w >= 0",
+    "expression": "w * 1992 > 3311 * (1 + x) ** 3",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "shortest row",
+      "kind": "example",
+      "inputs": {
+        "x": "338628938297/549755813888",
+        "w": "7069135225279664613797124537170237267496624931275111339283457659397/1000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "expected": true
+    },
+    {
+      "name": "mass 16",
+      "kind": "positive",
+      "inputs": {
+        "x": 0,
+        "w": 2
+      },
+      "expected": true
+    },
+    {
+      "name": "mass 8",
+      "kind": "negative",
+      "inputs": {
+        "x": 0,
+        "w": 1
+      },
+      "expected": false
+    },
+    {
+      "name": "exact threshold",
+      "kind": "boundary",
+      "inputs": {
+        "x": 0,
+        "w": "3311/1992"
+      },
+      "expected": false
+    },
+    {
+      "name": "negative x, mass 16",
+      "kind": "positive",
+      "inputs": {
+        "x": "-1/2",
+        "w": "1/4"
+      },
+      "expected": true
+    },
+    {
+      "name": "positive x, mass 16",
+      "kind": "positive",
+      "inputs": {
+        "x": "1/2",
+        "w": "27/4"
+      },
+      "expected": true
+    },
+    {
+      "name": "positive x, mass 12",
+      "kind": "negative",
+      "inputs": {
+        "x": "1/2",
+        "w": "81/16"
+      },
+      "expected": false
+    },
+    {
+      "name": "zero multiplier",
+      "kind": "boundary",
+      "inputs": {
+        "x": "1/2",
+        "w": 0
+      },
+      "expected": false
+    },
+    {
+      "name": "t zero",
+      "kind": "invalid",
+      "inputs": {
+        "x": -1,
+        "w": 1
+      }
+    },
+    {
+      "name": "signed multiplier",
+      "kind": "invalid",
+      "inputs": {
+        "x": 0,
+        "w": -1
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "unordered instead of ordered",
+      "expression": "w * 996 > 3311 * (1 + x) ** 3"
+    },
+    {
+      "name": "missing third power",
+      "expression": "w * 1992 > 3311 * (1 + x) ** 2"
+    },
+    {
+      "name": "omit row scaling",
+      "expression": "w * 249 > 3311"
+    }
+  ]
+}

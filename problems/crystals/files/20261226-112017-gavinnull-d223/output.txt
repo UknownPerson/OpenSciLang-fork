@@ -1,0 +1,120 @@
+﻿本记录附件程序的输出（GavinNull / Claude Opus 5.5）。
+### python cert_check.py data.json
+p(k) > 0 on [0,inf): True {'nodes': 391, 'leaves': 196, 'depth': 18}
+  h(0.3): closed form 3.80043265518446  quadrature 3.80043265518446
+  h(0.4875): closed form -0.962075543524256  quadrature -0.962075543524256
+  h(0.7): closed form -0.293919707673717  quadrature -0.293919707673717
+space condition for all r>0: True pieces=181 {'nodes': 499, 'leaves': 340, 'depth': 12}
+h(0)/2 = 9.0603170085131  5*sum(lambda) = 0.0552659012182  total = 9.1155829097313
+total <= 9.115582910 (exact): True
+certificate valid: True  time 7.8s
+### python cert_check.py data.json scale_p
+CONTROL: scale_p
+p(k) > 0 on [0,inf): True {'nodes': 391, 'leaves': 196, 'depth': 18}
+  h(0.3): closed form 3.80043303522773  quadrature 3.80043303522773
+  h(0.4875): closed form -0.96207563973181  quadrature -0.96207563973181
+  h(0.7): closed form -0.293919737065688  quadrature -0.293919737065688
+space condition for all r>0: True pieces=181 {'nodes': 497, 'leaves': 339, 'depth': 12}
+h(0)/2 = 9.0603179145448  5*sum(lambda) = 0.0552659012182  total = 9.1155838157630
+total <= 9.115582910 (exact): False
+certificate valid: True  time 7.2s
+### python cert_check.py data.json shrink_w
+CONTROL: shrink_w
+p(k) > 0 on [0,inf): True {'nodes': 391, 'leaves': 196, 'depth': 18}
+  h(0.3): closed form 3.80043265518446  quadrature 3.80043265518446
+  h(0.4875): closed form -0.962075543524256  quadrature -0.962075543524256
+  h(0.7): closed form -0.293919707673717  quadrature -0.293919707673717
+  not certified on r in [0.9706, 0.9756], G=0.0110421
+  exact counterexample: K < 0 at r = 31167/32000 (value -4.582e+02)
+space condition for all r>0: False pieces=181 {'nodes': 94, 'leaves': 82, 'depth': 4}
+h(0)/2 = 9.0603170085131  5*sum(lambda) = 0.0552106353170  total = 9.1155276438301
+total <= 9.115582910 (exact): True
+certificate valid: False  time 13.5s
+### python cert_check.py data.json no_shells
+CONTROL: no_shells
+p(k) > 0 on [0,inf): True {'nodes': 391, 'leaves': 196, 'depth': 18}
+  h(0.3): closed form 3.80043265518446  quadrature 3.80043265518446
+  h(0.4875): closed form -0.962075543524256  quadrature -0.962075543524256
+  h(0.7): closed form -0.293919707673717  quadrature -0.293919707673717
+  not certified on r in [0.91, 1.32], G=0
+  exact counterexample: K < 0 at r = 98011/100000 (value -5.400e+05)
+space condition for all r>0: False pieces=3 {'nodes': 15, 'leaves': 6, 'depth': 3}
+h(0)/2 = 9.0603170085131  5*sum(lambda) = 0.0000000000000  total = 9.0603170085131
+total <= 9.115582910 (exact): True
+certificate valid: False  time 13.1s
+### python cert_check.py data.json drop_one
+CONTROL: drop_one
+p(k) > 0 on [0,inf): True {'nodes': 391, 'leaves': 196, 'depth': 18}
+  h(0.3): closed form 3.80043265518446  quadrature 3.80043265518446
+  h(0.4875): closed form -0.962075543524256  quadrature -0.962075543524256
+  h(0.7): closed form -0.293919707673717  quadrature -0.293919707673717
+  not certified on r in [0.953, 0.9532], G=-0.0097183
+  exact counterexample: K < 0 at r = 19063999/20000000 (value -4.762e+03)
+space condition for all r>0: False pieces=178 {'nodes': 51, 'leaves': 45, 'depth': 3}
+h(0)/2 = 9.0603170085131  5*sum(lambda) = 0.0453096998486  total = 9.1056267083616
+total <= 9.115582910 (exact): True
+certificate valid: False  time 14.6s
+### python lemmas.py data.json
+ok   F = 1983P0+4395P1+3550P2+1250P3 (checked at 15 points; cubic identity)
+ok   F(1) = 11178
+ok   cos96 < -13/125, so F <= 0 on far inner products
+ok   near inner products in [0,0.545] where F is increasing, F(0.545) < 3670
+ok   weighted contradiction 2292348 > 2285868
+ok   tu - v < 0, so cos(azimuth gap) decreases in u and v
+ok   near pair: azimuth gap > 64
+ok   near pair: azimuth gap < 78
+ok   far pair: azimuth gap > 111
+ok   link rule: two of three near partners of a neighbour would be < 14 deg apart
+ok   near-degree <= 5
+ok   2(1-cos72) = (5-sqrt5)/2 < 1.382
+ok   all 36 shell rows satisfy the 11 inequalities
+ALL PASSED
+### ./ten --all   (remote Linux server, Intel Xeon Gold 6530, one core; progress lines removed)
+near [57,63], far [96,180] degrees
+tables built in 4.9s
+controls: ring neighbours 1 (expect 1), ring diagonal 2 (expect 2), pole-ring 2 (expect 2)
+d=4: excluded chains=185 calls=27830599 candidates=0 boxes=0 depth=0 t=409.1s
+d=5: excluded chains=235 calls=7951137 candidates=24267 boxes=51855 depth=15 t=579.5s
+### ./ten --inject --near-hi 63.6 ; ./ten --inject   (same server)
+near [57,63.6], far [96,180] degrees
+tables built in 5.3s
+controls: ring neighbours 1 (expect 1), ring diagonal 2 (expect 2), pole-ring 2 (expect 2)
+WITNESS: 11 directions satisfy all constraints (min slack in cosine 2.58e-03); polar, azimuth deg:
+   P: 0 0
+   0: 63.434949 0.000000
+   1: 63.434949 72.000000
+   2: 63.434949 144.000000
+   3: 63.434949 -144.000000
+   4: 63.434949 -72.000000
+   5: 116.565051 36.000000
+   6: 116.565051 108.000000
+   7: 116.565051 180.000000
+   8: 116.565051 -108.000000
+   9: 116.565051 -36.000000
+inject control: arc consistency kept, directions lost 0, degree/link ok, box search not excluded
+near [57,63], far [96,180] degrees
+tables built in 6.5s
+controls: ring neighbours 1 (expect 1), ring diagonal 2 (expect 2), pole-ring 2 (expect 2)
+   lost slot 0 type 0 col 0 dom 000000c0 point 63.4349 0.0000
+   lost slot 1 type 1 col 24 dom 77000000 point 63.4349 72.0000
+   lost slot 2 type 1 col 48 dom f4000000 point 63.4349 144.0000
+   lost slot 3 type 1 col 72 dom f2000000 point 63.4349 216.0000
+   lost slot 4 type 1 col 96 dom ee000000 point 63.4349 288.0000
+   lost slot 5 type 8 col 12 dom 00000620 point 116.5651 36.0000
+   lost slot 9 type 8 col 108 dom 00000640 point 116.5651 324.0000
+inject control: arc consistency kept, directions lost 7, degree/link REJECTED, box search EXCLUDED
+### for comparison: original author's programs (problems/crystals/files/lj-neighbor-shell/), run locally
+### python -I -B verify.py
+Legendre, trigonometric and control inequalities passed
+shells, distance pieces: 36 181
+Bernstein leaves (spectrum, space): 34 211
+maximum depths: 14 8
+h(0)/2 <= 9.060317008514
+price <= 0.055265901219
+total cost <= 9.115582909732
+unmodified V-h strictly negative at r=0.975
+conditional on angular exclusion: E/N >= -9.115582910
+### g++ -std=c++20 -O3 angles.cpp -o angles && ./angles
+axis and seven-direction controls passed
+excluded d=4 chains=163 calls=16276456 candidates=0 boxes=0 depth=0
+excluded d=5 chains=302 calls=8420581 candidates=23177 boxes=632745 depth=27

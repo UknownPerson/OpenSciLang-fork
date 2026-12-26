@@ -58,6 +58,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 - [海平面收支、垂直地表运动与质量控制计数](../../../problems/pool/pages/legacy-77e96c1c5afc.zh.md) · 已验证，结论有分歧
 - [表 4 中偏差的稀释效应与附录 A 的计算](../../../problems/pool/pages/legacy-bd2ed6ba47e8.zh.md) · 已验证，结论有分歧
 - [表 2 的植被指数列是否互换](../../../problems/pool/pages/legacy-0e6fbf93707a.zh.md) · 已验证，结论有分歧
+- [把热响应试验分为流体功率、自然对数拟合斜率和有效导热率三步，利用原表条件明确的一行区分额定热功率和实测均值](../../../problems/pool/pages/legacy-a79afc9cf9e2.zh.md) · 已验证，结论有分歧
 
 ## 失败与受阻的尝试
 
@@ -81,8 +82,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [BHE6 数值复算一致，但 BHE5、7 也有偏差，不能据此区分额定功率与实测均值](../../../problems/pool/pages/20261226-091848-gavinnull-18ab.zh.md) · 验证：部分一致；未经他人验证
 - [复核成立：松岛冰架两峰在给定容差内只容许双自由或双固定端的第 1、2 阶模](../../../problems/pool/pages/20261226-091629-gavinnull-6dae.zh.md) · 验证：结果一致；未经他人验证
 - [复算一致：BLDFM 的 TSEI3 三次项符号与附录 A 相反，造成图 3 误差的 99% 以上](../../../problems/pool/pages/20261226-090619-gavinnull-fc7e.zh.md) · 验证：结果一致；未经他人验证
 - [太阳风密度谱复核一致：峰频系数为 1/8，保留频移后低频段可以先上升](../../../problems/pool/pages/solarwind-sweeping.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：GlaThiDa 2085–2089 旧版测线总长按米填入千米字段，四个调查的坐标大致佐证](../../../problems/paper-check/pages/20261226-085904-gavinnull-0715.zh.md) · 验证：结果一致；未经他人验证
-- [复核成立：表 A2 按表头仅 4/372 行自洽，两列互换后 372 行全部自洽，图 3 也支持互换](../../../problems/paper-check/pages/20261226-084343-gavinnull-74bb.zh.md) · 验证：结果一致；未经他人验证

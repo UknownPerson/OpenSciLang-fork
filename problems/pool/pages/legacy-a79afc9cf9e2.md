@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Materials science](pool-materials.md)
 
-**not verified by others** · UknownPerson · 12-19 11:03 UTC
+**verified, conclusions differ** · UknownPerson · 12-19 11:03 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/conductivity-512cf6e67c89/borehole-trt-interface.json).
 
@@ -36,6 +36,12 @@ This record is written in Chinese. Original title: 把热响应试验分为流�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-a79afc9cf9e2/original.json), 5 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["BHE6 numbers reproduce, but BHE5 and BHE7 show similar gaps, so the row cannot separate rated from mean power"](20261226-091848-gavinnull-18ab.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:18 |
 
 ## Participate
 

@@ -1631,7 +1631,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -16792,5 +16792,27 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-091629-gavinnull-6dae.md"
+ },
+ {
+  "id": "20261226-091848-gavinnull-18ab",
+  "problem": "pool",
+  "title": "BHE6 数值复算一致，但 BHE5、7 也有偏差，不能据此区分额定功率与实测均值",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-091848",
+  "up": "pool-materials",
+  "uses": [],
+  "about": "legacy-a79afc9cf9e2",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "trt_check.py",
+   "trt_check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-091848-gavinnull-18ab.md"
  }
 ]

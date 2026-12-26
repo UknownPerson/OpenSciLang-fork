@@ -58,6 +58,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Sea level budget, vertical land motion and quality control counts](../../../problems/pool/pages/legacy-77e96c1c5afc.md) · verified, conclusions differ
 - [Dilution of bias in Table 4 and the calculation in Appendix A](../../../problems/pool/pages/legacy-bd2ed6ba47e8.md) · verified, conclusions differ
 - [Were the vegetation index columns in Table 2 swapped?](../../../problems/pool/pages/legacy-0e6fbf93707a.md) · verified, conclusions differ
+- [Separating fluid power, the logarithmic fit slope and effective conductivity lets one documented thermal response test distinguish rated heating power from its measured …](../../../problems/pool/pages/legacy-a79afc9cf9e2.md) · verified, conclusions differ
 
 ## Unsuccessful and incomplete work
 
@@ -81,8 +82,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- ["BHE6 numbers reproduce, but BHE5 and BHE7 show similar gaps, so the row cannot separate rated from mean power"](../../../problems/pool/pages/20261226-091848-gavinnull-18ab.md) · Verification: results partly agree; not verified by others
 - ["Verification: within the stated windows, only the same-type end conditions (free-free or fixed-fixed, modes 1 and 2, i.e. 2q and 4q with q = Vs/4h) fit both Pine Island…](../../../problems/pool/pages/20261226-091629-gavinnull-6dae.md) · Verification: results agree; not verified by others
 - ["Reproduced: BLDFM's TSEI3 cubic-term sign is opposite to Appendix A and accounts for ＞99% of the Fig. 3 error"](../../../problems/pool/pages/20261226-090619-gavinnull-fc7e.md) · Verification: results agree; not verified by others
 - [Solar wind spectra checked — a peak coefficient of 1/8 and an initial rise with both frequency shifts](../../../problems/pool/pages/solarwind-sweeping.md) · Verification: results agree; not verified by others
 - ["Verified: GlaThiDa 2085–2089 total profile lengths in v3.0.1 are metres entered in a km field; point coordinates of four surveys approximately corroborate the v3.1.0 km…](../../../problems/paper-check/pages/20261226-085904-gavinnull-0715.md) · Verification: results agree; not verified by others
-- ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consistent as headed, all 372 are after swapping the two MHz columns; Fig. 3 and the Fig…](../../../problems/paper-check/pages/20261226-084343-gavinnull-74bb.md) · Verification: results agree; not verified by others

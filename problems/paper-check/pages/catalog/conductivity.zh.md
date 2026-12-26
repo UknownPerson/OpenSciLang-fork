@@ -18,7 +18,6 @@
 | 2025 | [On the Symmetric Character of the Thermal Conductivity Tensor via Tensor Analysis](https://doi.org/10.3390/sym17101744)  | `conductivity-a1f5d35a2c88` | [1](../../../pool/pages/legacy-7c50ecf24786.zh.md) |
 | 2024 | [Estimating the Thermal Conductivity of Unsaturated Sand](https://doi.org/10.3390/app14093673)  | `conductivity-f1e400c3a910` | [1](../../../pool/pages/legacy-1a3be4525251.zh.md) |
 | 2024 | [Simultaneous Measurement of Thermal Conductivity and Volumetric Heat Capacity of Thermal Interface Materials Using Thermoreflectance](https://doi.org/10.1021/acsaelm.4c00691)  | `conductivity-bf6779cee717` | [1](../../../pool/pages/legacy-bf3218bc7638.zh.md) |
-| 2022 | [Effective Thermal Conductivity and Borehole Thermal Resistance in Selected Borehole Heat Exchangers for the Same Geology](https://doi.org/10.3390/en15031152)  | `conductivity-512cf6e67c89` | [1](../../../pool/pages/legacy-a79afc9cf9e2.zh.md) |
 | 2021 | [Densification: A Route towards Enhanced Thermal Conductivity of Epoxy Composites](https://doi.org/10.3390/polym13020286)  | `conductivity-adae9d56b16b` | [1](../../../pool/pages/legacy-09c6683c66eb.zh.md) |
 | 2019 | [Modelling Thermal Conductivity of Porous Thermal Barrier Coatings](https://doi.org/10.3390/coatings9020101)  | `conductivity-10fd672745ca` | [1](../../../pool/pages/legacy-282f4b716f1b.zh.md) |
 
@@ -181,6 +180,7 @@
 | 2022 | [Cadmium-Rich Plant Powder/PAN/PU Foams with Low Thermal Conductivity](https://doi.org/10.3390/polym14142893)  | `conductivity-761c631d322e` | — |
 | 2022 | [Controlling the Thermal Conductivity of Monolayer Graphene with Kirigami Structure](https://doi.org/10.3390/membranes12111128)  | `conductivity-b65f718a401a` | — |
 | 2022 | [Effect of Variable Thermal Conductivity and Magnetic Field for the Generated Photo-Thermal Waves on Microelongated Semiconductor](https://doi.org/10.3390/math10224270)  | `conductivity-8159a1df91c7` | — |
+| 2022 | [Effective Thermal Conductivity and Borehole Thermal Resistance in Selected Borehole Heat Exchangers for the Same Geology](https://doi.org/10.3390/en15031152)  | `conductivity-512cf6e67c89` | [1](../../../pool/pages/legacy-a79afc9cf9e2.zh.md) |
 | 2022 | [Enhancing the Thermal Conductivity of Amorphous Carbon with Nanowires and Nanotubes](https://doi.org/10.3390/nano12162835)  | `conductivity-f504527ea731` | — |
 | 2022 | [Experimental Assessment of the Thermal Conductivity of Basalt Fibres at High Temperatures](https://doi.org/10.3390/en15082784)  | `conductivity-d219af317d47` | — |
 | 2022 | [Experimental Study on the Thermal Conductivity of Compacted SPV200 Bentonite](https://doi.org/10.3390/min12080932)  | `conductivity-d3d0402d356e` | — |

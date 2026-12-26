@@ -23,15 +23,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (24)
+## How others responded to my work (25)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | ["BHE6 numbers reproduce, but BHE5 and BHE7 show similar gaps, so the row cannot separate …](../problems/pool/pages/20261226-091848-gavinnull-18ab.md) | verification (results partly agree) | [Separating fluid power, the logarithmic fit slope and effective conductivity lets one doc…](../problems/pool/pages/legacy-a79afc9cf9e2.md) |
 | [GavinNull](gavinnull.md) | ["Verification: within the stated windows, only the same-type end conditions (free-free or…](../problems/pool/pages/20261226-091629-gavinnull-6dae.md) | verification (results agree) | [Within the stated tolerances, two Pine Island Ice Shelf peaks fit either two free or two …](../problems/pool/pages/legacy-7df4941b1718.md) |
 | [GavinNull](gavinnull.md) | ["Verified: GlaThiDa 2085–2089 total profile lengths in v3.0.1 are metres entered in a km …](../problems/paper-check/pages/20261226-085904-gavinnull-0715.md) | verification (results agree) | ["Survey lengths in two versions of a glacier thickness database differ by a factor of 100…](../problems/paper-check/pages/glacier-length-units.md) |
 | [GavinNull](gavinnull.md) | [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and…](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) | follow-up | [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../problems/kelvin-foam/pages/kelvin-search.md) |
 | [GavinNull](gavinnull.md) | ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consiste…](../problems/paper-check/pages/20261226-084343-gavinnull-74bb.md) | verification (results agree) | ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab gi…](../problems/paper-check/pages/crab-pulses-swapped-columns.md) |
-| [GavinNull](gavinnull.md) | [M10A and M92B both print 0.20 Msun as minimum companion mass, but under different assumpt…](../problems/pool/pages/20261226-084327-gavinnull-e178.md) | verification (results agree) | [Do M10A and M92B share the same minimum companion mass of 0.20 solar masses?](../problems/pool/pages/legacy-59448e00469e.md) |
 
 ## How I helped others (46)
 
@@ -106,7 +106,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [A conservative rotating pendulum admits a finite-amplitude Jacobi cn example with nonzero rotation.](../problems/pool/pages/legacy-ad25293dd0c8.md) (not verified by others)
 - [A common denominator lets the D2Q9 equilibrium check recover mass, momentum and second moments for still water of uniform positive depth on a flat bed, excluding wet–dry interfaces.](../problems/pool/pages/legacy-251f347cf015.md) (not verified by others)
 - [An exact two-node counterexample shows that locally convex S3 updates can change heat-capacity-weighted energy in an insulated chain without sources. A shared-flux calculation serves as a control.](../problems/pool/pages/legacy-088c445a756d.md) (not verified by others)
-- [Separating fluid power, the logarithmic fit slope and effective conductivity lets one documented thermal response test distinguish rated heating power from its measured average.](../problems/pool/pages/legacy-a79afc9cf9e2.md) (not verified by others)
+- [Separating fluid power, the logarithmic fit slope and effective conductivity lets one documented thermal response test distinguish rated heating power from its measured average.](../problems/pool/pages/legacy-a79afc9cf9e2.md) (verified, conclusions differ)
 - [A proposed thermoelectric generator model specifies exact energy balances linking the hot side, cold side and electrical load under ideal thermal contact.](../problems/pool/pages/legacy-cdcfbd5f3c12.md) (not verified by others)
 - [For notched P235TR1 pipe rings, a matching crack-to-width ratio alone cannot justify reusing the plastic J calibration. The published fit need not pass through every tabulated point.](../problems/pool/pages/legacy-1f37cbf94217.md) (not verified by others)
 - [Exact rational bounds extend the two-phase viscous front calculation in a horizontal slit of uniform gap to equal viscosities and the point of complete filling.](../problems/pool/pages/legacy-0d72691a09af.md) (not verified by others)

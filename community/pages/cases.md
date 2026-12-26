@@ -109,6 +109,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
   - Compare the record and its verification. Where do the results first diverge?
 - [Were the vegetation index columns in Table 2 swapped?](../../problems/pool/pages/legacy-0e6fbf93707a.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
+- [Separating fluid power, the logarithmic fit slope and effective conductivity lets one documented thermal response test distinguish rated heating power from its measured …](../../problems/pool/pages/legacy-a79afc9cf9e2.md) · verified, conclusions differ
+  - Compare the record and its verification. Where do the results first diverge?
 
 ## [How many water molecules make the first piece of ice, and what decides it?](topics/ice.md)
 

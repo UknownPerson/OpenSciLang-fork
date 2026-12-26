@@ -1,0 +1,49 @@
+# Run in this directory on Windows 11, Python 3.11.9, numpy 2.4.4, scipy 1.17.1 (each command < 1 min).
+# TMP/ = a scratch directory outside the attachments (control files are not attached).
+
+$ python shift_scan.py
+HCP optimum: min distance d0 = 0.971182719, 2 e_HCP = -17.222141004 (e = -8.611070502)
+sum V'(|x|) at d0 = -15.336585;  sum |x| V'(|x|) = -1.322e-03
+d = 0.900000: E(d,0) = -11.450858, min_c E = -18.509215 at c = 0.079471, gain vs 2e_HCP = -1.287074
+d = 0.950000: E(d,0) = -16.877467, min_c E = -17.632917 at c = 0.031950, gain vs 2e_HCP = -0.410776
+d = 0.970000: E(d,0) = -17.221214, min_c E = -17.325815 at c = 0.012843, gain vs 2e_HCP = -0.103674
+d = 0.971183: E(d,0) = -17.222141, min_c E = -17.308347 at c = 0.011712, gain vs 2e_HCP = -0.086206
+d = 0.975000: E(d,0) = -17.212822, min_c E = -17.252476 at c = 0.008058, gain vs 2e_HCP = -0.030335
+d = 0.980000: E(d,0) = -17.174158, min_c E = -17.180449 at c = 0.003270, gain vs 2e_HCP = +0.041692
+d = 0.985000: E(d,0) = -17.108394, min_c E = -17.108394 at c = 0.000000, gain vs 2e_HCP = +0.113747
+d = 0.990000: E(d,0) = -17.018424, min_c E = -17.018424 at c = 0.000000, gain vs 2e_HCP = +0.203717
+d = 1.000000: E(d,0) = -16.776194, min_c E = -16.776194 at c = 0.000000, gain vs 2e_HCP = +0.445947
+radial shift of HCP beats 2 e_HCP for d < 0.977094847, c = 0.006053
+$ python check_cfg.py cfg-0.98.json
+cfg-0.98.json: d = 49/50, |Q| = 17314, max |x| = 13.9971, screened pairs 78431
+  min |x|/d = 1.010608714, min pair distance/d = 1.000001000, spacing ok: True
+  E0 in [-17.266600602, -17.266600601]  =>  L(d) <= -17.266600601, L(d)/2 <= -8.633300300;  below 2 x (-8.611070459): True
+$ python check_cfg.py cfg-0.9712.json
+cfg-0.9712.json: d = 607/625, |Q| = 17752, max |x| = 13.9974, screened pairs 67868
+  min |x|/d = 1.012468205, min pair distance/d = 1.000001000, spacing ok: True
+  E0 in [-17.468806977, -17.468806976]  =>  L(d) <= -17.468806976, L(d)/2 <= -8.734403488;  below 2 x (-8.611070459): True
+$ python check_cfg.py cfg-0.98.json --d 0.9801
+cfg-0.98.json: d = 9801/10000, |Q| = 17314, max |x| = 13.9971, screened pairs 83768
+  min |x|/d = 1.010505602, min pair distance/d = 0.999898969, spacing ok: False
+  E0 in [-17.266600602, -17.266600601]  (spacing fails: no bound on L(d))
+$ python gen_cfg.py 0.98 0.01 3.2 14 TMP/regen-0.98.json
+shifted HCP: 17314 points, E0 = -17.151017
+after relaxing 206 free points: E0 = -17.266601 (float)
+$ python gen_cfg.py 0.9712 0.0117 3.2 14 TMP/regen-0.9712.json
+shifted HCP: 17752 points, E0 = -17.303386
+after relaxing 208 free points: E0 = -17.468807 (float)
+$ python gen_cfg.py 0.971182 0 0 14 TMP/ctl-hcp.json
+shifted HCP: 17776 points, E0 = -17.217438
+after relaxing 0 free points: E0 = -17.217438 (float)
+$ python check_cfg.py TMP/ctl-hcp.json
+TMP/ctl-hcp.json: d = 485591/500000, |Q| = 17776, max |x| = 13.9951, screened pairs 101154
+  min |x|/d = 1.000001000, min pair distance/d = 1.000000999, spacing ok: True
+  E0 in [-17.217437658, -17.217437657]  =>  L(d) <= -17.217437657, L(d)/2 <= -8.608718828;  below 2 x (-8.611070459): False
+$ python gen_cfg.py 0.971182 0.0117 0 14 TMP/ctl-shift.json
+shifted HCP: 17752 points, E0 = -17.303651
+after relaxing 0 free points: E0 = -17.303651 (float)
+$ python check_cfg.py TMP/ctl-shift.json
+TMP/ctl-shift.json: d = 485591/500000, |Q| = 17752, max |x| = 13.9971, screened pairs 67530
+  min |x|/d = 1.012048175, min pair distance/d = 1.000000999, spacing ok: True
+  E0 in [-17.303650536, -17.303650535]  =>  L(d) <= -17.303650535, L(d)/2 <= -8.651825267;  below 2 x (-8.611070459): True
+regenerated files byte-identical to the attached ones: cfg-0.98 True, cfg-0.9712 True

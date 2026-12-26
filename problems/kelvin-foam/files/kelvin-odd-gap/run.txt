@@ -1,0 +1,29 @@
+Python 3.12.16 NumPy 2.5.5 SciPy 1.18.1
+P, lambda 6 9/50
+Strip factor, gradient and mass fractions: 1 3/5 12/25
+Input SHA-256 1a70abe424ed1fc6c62d67a3ddcd033a5ab9e1552e4cf2f7859cec071e2584bc
+16 chambers, 108 faces, 92 fourfold vertices, 40 arc cuts
+Triple segments: 336 terminal, 3504 regular, 640 axial
+Max cap ratio estimates 0.58197263949119 0.46570270561167815
+Reference stencil hash 4088c6f4dba44079a8bb19c260bc718cddbcbb444cfb815ee58e679008ebf411
+Max interpolation defect 0.00025510959172824247
+Improved stencil hash 415ba399159304439ab09c7f39b714ced90557cea442111d446802ad8390acc7
+Max interpolation defect 0.00025510959172824247
+Naive corner-based sign flip fails: {'triple': 44}
+Even lift: K16=2K8, M16=2M8, flux16=(flux8,flux8) exactly.
+Periodic control: 145120 DOFs, 7 independent volume rows.
+Old lower pencil witness ++- Rayleigh -0.29490090400082186
+Old lower pencil witness +-+ Rayleigh -0.19222174540378298
+sx sy sz (joined), dimension, r, negative pivots, products, margin, Gamma, Dv
++++ 15840 3 3 7558340 5.96036834820147e-08 3.166199584074418 0.0025460086743622143
+++- 18180 1 1 9925998 5.9603902722979576e-08 1.0499871001136347 0.0007280088782121974
++-+ 18140 0 0 10486813 5.960380819378203e-08 0.0 0.0
++-- 20400 0 0 12559036 5.9603833987937294e-08 0.0 0.0
+-++ 15840 3 3 7211493 5.9596460657328193e-08 3.166199584074418 0.0025460086743622143
+-+- 18140 0 0 9682973 5.960390298871807e-08 0.0 0.0
+--+ 18180 1 1 11130717 5.955186374927968e-08 1.0499871001136347 0.0007280088782121974
+--- 20400 0 0 12495168 5.960378716177102e-08 0.0 0.0
+antiperiodic dofs, chamber rows, products 145120 8 81050538
+Mixed test: 192000 triangles and 8 flux tests agree exactly with 8 blocks.
+Transfer f, d, m, mu: 0.0291131532 0.018364546412030537 0.16162694057421162 0.15548340034630015
+PASS: certified finite comparison. Conditional continuum bound Q >= 0.15 M.

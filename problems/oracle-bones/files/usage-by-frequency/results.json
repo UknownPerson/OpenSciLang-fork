@@ -1,0 +1,18 @@
+[
+ {"set": 1, "deciphered": true, "examples": 1, "characters": 184, "questions": 600, "neighbours": 202, "whole": 205, "combined": 234, "random": 115, "gained": 64, "lost": 32, "low": 0.322, "high": 0.462},
+ {"set": 1, "deciphered": true, "examples": 2, "characters": 175, "questions": 600, "neighbours": 268, "whole": 261, "combined": 297, "random": 112, "gained": 69, "lost": 40, "low": 0.422, "high": 0.568},
+ {"set": 1, "deciphered": true, "examples": 4, "characters": 147, "questions": 600, "neighbours": 358, "whole": 315, "combined": 378, "random": 116, "gained": 53, "lost": 33, "low": 0.55, "high": 0.704},
+ {"set": 1, "deciphered": true, "examples": 8, "characters": 98, "questions": 600, "neighbours": 478, "whole": 418, "combined": 503, "random": 127, "gained": 42, "lost": 17, "low": 0.753, "high": 0.898},
+ {"set": 1, "deciphered": false, "examples": 1, "characters": 112, "questions": 600, "neighbours": 200, "whole": 210, "combined": 223, "random": 133, "gained": 63, "lost": 40, "low": 0.288, "high": 0.464},
+ {"set": 1, "deciphered": false, "examples": 2, "characters": 54, "questions": 600, "neighbours": 361, "whole": 371, "combined": 397, "random": 109, "gained": 54, "lost": 18, "low": 0.529, "high": 0.773},
+ {"set": 1, "deciphered": false, "examples": 4, "characters": 19, "questions": 600, "neighbours": 435, "whole": 432, "combined": 494, "random": 135, "gained": 70, "lost": 11, "low": 0.603, "high": 0.935},
+ {"set": 1, "deciphered": false, "examples": 8, "characters": 10, "questions": 600, "neighbours": 522, "whole": 428, "combined": 523, "random": 111, "gained": 38, "lost": 37, "low": 0.564, "high": 0.973},
+ {"set": 2, "deciphered": true, "examples": 1, "characters": 184, "questions": 600, "neighbours": 190, "whole": 196, "combined": 207, "random": 123, "gained": 55, "lost": 38, "low": 0.28, "high": 0.416},
+ {"set": 2, "deciphered": true, "examples": 2, "characters": 175, "questions": 600, "neighbours": 290, "whole": 265, "combined": 304, "random": 122, "gained": 58, "lost": 44, "low": 0.433, "high": 0.58},
+ {"set": 2, "deciphered": true, "examples": 4, "characters": 147, "questions": 600, "neighbours": 382, "whole": 337, "combined": 401, "random": 121, "gained": 53, "lost": 34, "low": 0.589, "high": 0.739},
+ {"set": 2, "deciphered": true, "examples": 8, "characters": 98, "questions": 600, "neighbours": 472, "whole": 433, "combined": 501, "random": 112, "gained": 49, "lost": 20, "low": 0.749, "high": 0.896},
+ {"set": 2, "deciphered": false, "examples": 1, "characters": 112, "questions": 600, "neighbours": 200, "whole": 235, "combined": 233, "random": 102, "gained": 62, "lost": 29, "low": 0.303, "high": 0.481},
+ {"set": 2, "deciphered": false, "examples": 2, "characters": 54, "questions": 600, "neighbours": 358, "whole": 367, "combined": 398, "random": 118, "gained": 55, "lost": 15, "low": 0.53, "high": 0.775},
+ {"set": 2, "deciphered": false, "examples": 4, "characters": 19, "questions": 600, "neighbours": 437, "whole": 446, "combined": 492, "random": 130, "gained": 72, "lost": 17, "low": 0.6, "high": 0.933},
+ {"set": 2, "deciphered": false, "examples": 8, "characters": 10, "questions": 600, "neighbours": 516, "whole": 441, "combined": 532, "random": 123, "gained": 40, "lost": 24, "low": 0.581, "high": 0.978}
+]

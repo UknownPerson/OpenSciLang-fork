@@ -1,0 +1,74 @@
+Controls passed: 3-4-5, sign, times, medians, ties, geometry
+Area km2 0.3270597131 inside/outside 22 14
+Geometrically outside 1 3 10 11 13 18 19 27 30 31 32 33 34 35
+Site, signed d23 d24 (m), zero-based edge 13 -1.088928 -1.075293 112 112
+Site, signed d23 d24 (m), zero-based edge 26 22.273311 22.221191 100 100
+Site, signed d23 d24 (m), zero-based edge 29 15.132641 15.081650 108 108
+Site, signed d23 d24 (m), zero-based edge 34 -25.221560 -25.266621 138 138
+EP26 near edge endpoints (m) 421129.505041 6655001.603066 421205.860517 6655000.778152
+Order: on V H, off V H. mm raw or mm/year for rates.
+C off 18 19 27 29 30 31 32 33 34 35
+raw midpoint 160.500000 660.630313 300.500000 65.042458
+annual midpoint 155.086310 638.347147 290.364087 62.848566
+annual upper 156.535714 663.923016 293.746032 63.517085
+G off 10 13 18 19 26 27 30 31 33 35
+raw midpoint 160.500000 660.630313 302.000000 67.756267
+annual midpoint 155.086310 638.347147 291.813492 65.470837
+annual upper 156.535714 663.923016 302.442460 67.424590
+W off 10 13 18 19 27 30 32 33 34 35
+raw midpoint 160.500000 660.630313 300.500000 67.425079
+annual midpoint 155.086310 638.347147 290.364087 65.150821
+annual upper 156.535714 663.923016 293.746032 66.784556
+inventory 22/14 off 1 3 10 11 13 18 19 27 30 31 32 33 34 35
+raw midpoint 167.000000 615.834723 287.000000 69.447032
+annual midpoint 161.367063 595.062520 277.319444 67.104573
+annual upper 166.198413 663.923016 281.184524 67.424590
+W upper at Y=365 156.428571 663.468586 293.544974 66.738845
+W date test: change EP36 to 377 156.535714 665.684086 293.746032 66.784556
+Ten slowest off raw 160.500000 660.630313 300.500000 58.680018
+Required inside the surface group 1 2 3 4 5 6 7 8 9 11 12 14 16 17 25 28 36
+H ranks 13,14 descending 36 11 687.098974 634.161651
+H midpoint upper raw, Y365, Y365.25, Y366, relaxed 660.630313 639.602292 640.040376 641.354627 644.436959
+Annual upper changing classification only at EP36 on-H; 377/378 days
+365 665.228450 663.468586
+365.2425 665.670416 663.909384
+365.25 665.684086 663.923016
+366 667.050993 665.286308
+All on/off partitions; examined after exact pruning 254186856 92378
+Equal to four unrounded C medians 330 extra ties {305.0: 369}
+Class A B intersection A_EP26_on B_EP26_on
+strict2 3162 696 168 800 0
+even2 3531 696 492 800 0
+strict1 20751 18690 18150 12850 11466
+Strict B required off 19 26 27 30 33
+Closest B to inventory: changed labels, count 6 11
+Closest joint strict solution 10 13 18 19 26 27 30 31 33 35
+All inventory-inside on (1001 partitions): A B joint
+strict2 6 0 0
+even2 6 0 0
+strict1 11 6 6
+Outer sites added to surface | strict A | one-decimal A,B | A and B off-V
+1 3 10 11 | 1 | 1 0 | 300.500000 293.746032
+1 3 11 13 | 1 | 1 0 | 300.500000 293.746032
+1 3 11 18 | 1 | 1 0 | 300.500000 293.746032
+1 3 11 19 | 0 | 1 1 | 294.000000 286.982143
+1 3 11 27 | 0 | 1 1 | 294.000000 286.982143
+1 3 11 30 | 0 | 1 1 | 294.000000 286.982143
+1 3 11 31 | 1 | 1 1 | 300.500000 293.746032
+1 3 11 32 | 1 | 1 0 | 297.500000 293.746032
+1 3 11 33 | 0 | 1 1 | 294.000000 286.982143
+1 3 11 34 | 0 | 1 1 | 294.000000 286.982143
+1 3 11 35 | 1 | 1 0 | 300.500000 293.746032
+Intersection of strict-A and broad-joint rosters ['1 3 11 31']
+Forced external sites on: 1 3 11 ; 11 fourth choices. Decimal check passed.
+EP34 hypothetical mm heights 4772751.6 4773056.4 changed V 304.8
+EP34 latent W raw 160.500000 660.630313 300.900000 67.425079
+Year, V ceiling without EP26, extra mm needed, hours for 304 to reach 295 365 294.323607 0.698630 20.745763
+365 unchanged W annual upper 156.428571 663.468586 294.323607 66.738845 strict A B joint 6 0 0
+365 latent W annual upper 156.428571 663.468586 295.098143 66.738845 strict A B joint 6 1 1
+365 shorter W annual upper 156.428571 663.468586 294.910299 66.738845 strict A B joint 6 0 0
+Year, V ceiling without EP26, extra mm needed, hours for 304 to reach 295 365.25 294.525199 0.490075 14.562712
+365.25 unchanged W annual upper 156.535714 663.923016 294.525199 66.784556 strict A B joint 6 0 0
+365.25 latent W annual upper 156.535714 663.923016 295.300265 66.784556 strict A B joint 6 1 1
+365.25 shorter W annual upper 156.535714 663.923016 295.112292 66.784556 strict A B joint 6 1 1
+Checks passed.

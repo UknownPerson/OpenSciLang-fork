@@ -1,0 +1,252 @@
+{
+  "version": 1,
+  "statement": "El Paso 的 36 个已公布站中任取 26 站，逐站按表 2 日期范围年化、取水平速度第 13 和 14 个次序值的平均，上界低于表 9 的 0.66 m/年所需的 0.655；即使包络放宽至 0.662046 m 并按 366/376 折年仍不相交。",
+  "source": {
+    "url": "https://doi.org/10.5194/tc-20-2257-2026",
+    "version": "Stammler et al., The Cryosphere 20 (2026), 2257–2277，4 月 21 日正式版",
+    "locator": "§3.3，表 2 第 2262 页，表 8–9 第 2267–2268 页，2023–2024 年 El Paso 栏。PANGAEA.988303 的 DGNSS_All.csv 第 45–80 行。"
+  },
+  "assumptions": [
+    "使用完整 26 个表面站，等权，水平取两期平面坐标差的模，不扣参考组。上中位数只作替代检验。",
+    "从原始两中秩水平位移向外包络到 0.660631 m，再加每轴两期间至多 1 mm 差值误差的模，上限向外取 0.662046 m。非负位移统一用最短历时界定上限。每站实际日期可以不同。",
+    "复算用闭区间包含平局，数值表的名单枚举另行使用严格开区间及十进制半偶检验。EP34 的两种半宽是显示假设。"
+  ],
+  "falsifier": "给出按上述等权定义、同一公开 CSV 和整数历日范围计算的 26 站名单，使水平年化中位数至少达到 0.655 m/年，即可推翻该上界结论。",
+  "limitations": [
+    "复算只检查输入区间的单位换算和相交性。站位次序、候选名单及地理条件由附件程序计算，不能由这些用例单独证明。",
+    "EP34 的 0.3048 m 及符号、平局和非法用例是人为对照。没有取得现场名单、逐站时刻、原始未舍入高程或作者的中位数实现。"
+  ],
+  "method": {
+    "ref": "agua-negra-dod",
+    "sha256": "5e514dd7e5120f0ae3139c1fc55e1b0fe2882c062110dbe1070e5e9a340a2855"
+  },
+  "cases": [
+    {
+      "name": "EP 全部候选水平中位数的向外包络",
+      "kind": "example",
+      "inputs": {
+        "lo": 0,
+        "hi": "0.660631",
+        "year": "365.25",
+        "days": 377,
+        "rate": "0.66",
+        "tol": "0.005"
+      },
+      "expected": false
+    },
+    {
+      "name": "水平包络再放宽坐标和历日",
+      "kind": "negative",
+      "inputs": {
+        "lo": 0,
+        "hi": "0.662046",
+        "year": 366,
+        "days": 376,
+        "rate": "0.66",
+        "tol": "0.005"
+      },
+      "expected": false
+    },
+    {
+      "name": "上中位数 EP36 取 378 天",
+      "kind": "positive",
+      "inputs": {
+        "lo": "0.687098",
+        "hi": "0.687099",
+        "year": "365.25",
+        "days": 378,
+        "rate": "0.66",
+        "tol": "0.005"
+      },
+      "expected": true
+    },
+    {
+      "name": "上中位数 EP36 取 377 天",
+      "kind": "negative",
+      "inputs": {
+        "lo": "0.687098",
+        "hi": "0.687099",
+        "year": "365.25",
+        "days": 377,
+        "rate": "0.66",
+        "tol": "0.005"
+      },
+      "expected": false
+    },
+    {
+      "name": "EP34 公开高差对两位判据",
+      "kind": "negative",
+      "inputs": {
+        "lo": "0.304",
+        "hi": "0.304",
+        "year": "365.25",
+        "days": 377,
+        "rate": "0.3",
+        "tol": "0.005"
+      },
+      "expected": false
+    },
+    {
+      "name": "EP34 公开高差对一位判据",
+      "kind": "positive",
+      "inputs": {
+        "lo": "0.304",
+        "hi": "0.304",
+        "year": "365.25",
+        "days": 377,
+        "rate": "0.3",
+        "tol": "0.05"
+      },
+      "expected": true
+    },
+    {
+      "name": "EP34 假设高差多 0.8 毫米，377 天",
+      "kind": "positive",
+      "inputs": {
+        "lo": "0.3048",
+        "hi": "0.3048",
+        "year": "365.25",
+        "days": 377,
+        "rate": "0.3",
+        "tol": "0.005"
+      },
+      "expected": true
+    },
+    {
+      "name": "EP34 假设高差多 0.8 毫米，378 天",
+      "kind": "negative",
+      "inputs": {
+        "lo": "0.3048",
+        "hi": "0.3048",
+        "year": "365.25",
+        "days": 378,
+        "rate": "0.3",
+        "tol": "0.005"
+      },
+      "expected": false
+    },
+    {
+      "name": "合成值恰在闭区间下端",
+      "kind": "boundary",
+      "inputs": {
+        "lo": "0.295",
+        "hi": "0.295",
+        "year": 365,
+        "days": 365,
+        "rate": "0.3",
+        "tol": "0.005"
+      },
+      "expected": true
+    },
+    {
+      "name": "合成值恰在闭区间上端",
+      "kind": "boundary",
+      "inputs": {
+        "lo": "0.305",
+        "hi": "0.305",
+        "year": 365,
+        "days": 365,
+        "rate": "0.3",
+        "tol": "0.005"
+      },
+      "expected": true
+    },
+    {
+      "name": "合成异号位移区间覆盖零点",
+      "kind": "positive",
+      "inputs": {
+        "lo": "-0.01",
+        "hi": "0.01",
+        "year": 365,
+        "days": 365,
+        "rate": 0,
+        "tol": 0
+      },
+      "expected": true
+    },
+    {
+      "name": "合成负目标重合",
+      "kind": "positive",
+      "inputs": {
+        "lo": "-0.31",
+        "hi": "-0.29",
+        "year": 365,
+        "days": 365,
+        "rate": "-0.30",
+        "tol": "0.005"
+      },
+      "expected": true
+    },
+    {
+      "name": "合成错误符号不相交",
+      "kind": "negative",
+      "inputs": {
+        "lo": "-0.31",
+        "hi": "-0.29",
+        "year": 365,
+        "days": 365,
+        "rate": "0.30",
+        "tol": "0.005"
+      },
+      "expected": false
+    },
+    {
+      "name": "非法时长",
+      "kind": "invalid",
+      "inputs": {
+        "lo": 0,
+        "hi": "0.1",
+        "year": 365,
+        "days": 0,
+        "rate": "0.3",
+        "tol": "0.005"
+      }
+    },
+    {
+      "name": "反序界限",
+      "kind": "invalid",
+      "inputs": {
+        "lo": "0.4",
+        "hi": "0.1",
+        "year": 365,
+        "days": 365,
+        "rate": "0.3",
+        "tol": "0.005"
+      }
+    },
+    {
+      "name": "非法负半宽",
+      "kind": "invalid",
+      "inputs": {
+        "lo": 0,
+        "hi": "0.1",
+        "year": 365,
+        "days": 365,
+        "rate": "0.3",
+        "tol": "-0.005"
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "省略年化",
+      "expression": "lo <= rate + tol and hi >= rate - tol"
+    },
+    {
+      "name": "将缩放因子倒置",
+      "expression": "lo * days <= (rate + tol) * year and hi * days >= (rate - tol) * year"
+    },
+    {
+      "name": "把区间相交误写成全包含",
+      "expression": "lo * year >= (rate - tol) * days and hi * year <= (rate + tol) * days"
+    },
+    {
+      "name": "强制把显示半宽写死为两位",
+      "expression": "lo * year <= (rate + 0.005) * days and hi * year >= (rate - 0.005) * days"
+    },
+    {
+      "name": "额外把首日计入历时",
+      "expression": "lo * year <= (rate + tol) * (days + 1) and hi * year >= (rate - tol) * (days + 1)"
+    }
+  ]
+}

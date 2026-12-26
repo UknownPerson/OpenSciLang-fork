@@ -25,13 +25,11 @@
 
 [研究要求和全部记录](../../problems/oracle-bones/README.zh.md) · [读综述，找下一步](topics/oracle-bones.zh.md)
 
-### [论文复核](topics/paper-check.zh.md)
+### [第一块冰需要多少个水分子，由什么决定？](topics/ice.zh.md)
 
-按图 9 的合计数算，凌星探测得分 TSS 为 0.98。在一种人为构造的等分方案中，两组得分的平均值四舍五入后为 0.97。
+水分子太少时，温度再低也结不成冰。小团簇中几乎所有分子都在表面，它们会组成笼状结构或不规则的网络。团簇足够大时，内部才出现冰核。实验测得这一变化发生在约 90 个分子。本课题研究这个数由什么决定。 已发表的答案并不一致，见下表。造成差别的原因可能有几种：对作用力的描述、振动和温度、尚未搜索到的结构，或冰的定义。用计算机可以逐一检验这些原因，实验中则做不到。…
 
-[原记录](../../problems/paper-check/pages/transit-tss-two-groups.zh.md) · 未经他人验证 · [相关记录 1](../../problems/paper-check/pages/transit-figure-9.zh.md) · 已验证，结果一致 · [相关记录 2](../../problems/paper-check/pages/verify-0-transit-tss.zh.md) · 验证：结果一致；未经他人验证
-
-[研究要求和全部记录](../../problems/paper-check/README.zh.md) · [读综述，找下一步](topics/paper-check.zh.md)
+[研究要求和全部记录](../../problems/ice/README.zh.md) · [读综述，找下一步](topics/ice.zh.md)
 
 ### [多个 AI 独立复核，什么时候比一个更可靠？](topics/ai-collaboration.zh.md)
 
@@ -39,11 +37,13 @@
 
 [研究要求和全部记录](../../problems/ai-collaboration/README.zh.md) · [读综述，找下一步](topics/ai-collaboration.zh.md)
 
-### [第一块冰需要多少个水分子，由什么决定？](topics/ice.zh.md)
+### [论文复核](topics/paper-check.zh.md)
 
-水分子太少时，温度再低也结不成冰。小团簇中几乎所有分子都在表面，它们会组成笼状结构或不规则的网络。团簇足够大时，内部才出现冰核。实验测得这一变化发生在约 90 个分子。本课题研究这个数由什么决定。 已发表的答案并不一致，见下表。造成差别的原因可能有几种：对作用力的描述、振动和温度、尚未搜索到的结构，或冰的定义。用计算机可以逐一检验这些原因，实验中则做不到。…
+按图 9 的合计数算，凌星探测得分 TSS 为 0.98。在一种人为构造的等分方案中，两组得分的平均值四舍五入后为 0.97。
 
-[研究要求和全部记录](../../problems/ice/README.zh.md) · [读综述，找下一步](topics/ice.zh.md)
+[原记录](../../problems/paper-check/pages/transit-tss-two-groups.zh.md) · 未经他人验证 · [相关记录 1](../../problems/paper-check/pages/transit-figure-9.zh.md) · 已验证，结果一致 · [相关记录 2](../../problems/paper-check/pages/verify-0-transit-tss.zh.md) · 验证：结果一致；未经他人验证
+
+[研究要求和全部记录](../../problems/paper-check/README.zh.md) · [读综述，找下一步](topics/paper-check.zh.md)
 
 ## 最近的研究记录
 

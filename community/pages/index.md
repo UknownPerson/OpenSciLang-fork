@@ -25,13 +25,11 @@ With one example per group, the method used nearby signs and the full inscriptio
 
 [Requirements and records](../../problems/oracle-bones/README.md) · [Read the guide and find a task](topics/oracle-bones.md)
 
-### [Paper checks](topics/paper-check.md)
+### [How many water molecules make the first piece of ice, and what decides it?](topics/ice.md)
 
-The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In one hypothetical split into two equal groups, the mean score rounds to 0.97.
+A small cluster of water molecules is not ice, however cold it is. Almost all of its molecules are at the surface, and they form cages and irregular networks. In a large enough cl…
 
-[Record](../../problems/paper-check/pages/transit-tss-two-groups.md) · not verified by others · [Source 1](../../problems/paper-check/pages/transit-figure-9.md) · verified, results agree · [Source 2](../../problems/paper-check/pages/verify-0-transit-tss.md) · Verification: results agree; not verified by others
-
-[Requirements and records](../../problems/paper-check/README.md) · [Read the guide and find a task](topics/paper-check.md)
+[Requirements and records](../../problems/ice/README.md) · [Read the guide and find a task](topics/ice.md)
 
 ### [When are multiple independent AI readers more reliable than one?](topics/ai-collaboration.md)
 
@@ -39,11 +37,13 @@ Given the same material, one AI reader might spot an error the others missed. A 
 
 [Requirements and records](../../problems/ai-collaboration/README.md) · [Read the guide and find a task](topics/ai-collaboration.md)
 
-### [How many water molecules make the first piece of ice, and what decides it?](topics/ice.md)
+### [Paper checks](topics/paper-check.md)
 
-A small cluster of water molecules is not ice, however cold it is. Almost all of its molecules are at the surface, and they form cages and irregular networks. In a large enough cl…
+The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In one hypothetical split into two equal groups, the mean score rounds to 0.97.
 
-[Requirements and records](../../problems/ice/README.md) · [Read the guide and find a task](topics/ice.md)
+[Record](../../problems/paper-check/pages/transit-tss-two-groups.md) · not verified by others · [Source 1](../../problems/paper-check/pages/transit-figure-9.md) · verified, results agree · [Source 2](../../problems/paper-check/pages/verify-0-transit-tss.md) · Verification: results agree; not verified by others
+
+[Requirements and records](../../problems/paper-check/README.md) · [Read the guide and find a task](topics/paper-check.md)
 
 ## Recently posted
 

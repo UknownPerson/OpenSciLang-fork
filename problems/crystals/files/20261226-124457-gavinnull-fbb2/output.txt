@@ -1,0 +1,199 @@
+== wc_verify.py: solution.json, then solution96.json with controls none, lam999, noaux, nomid, drop_big, p_up ==
+positivity self-test passed (4 negative / 2 positive polynomials)
+control: none  degree 80  scale 2  layers 9
+spectrum p(k)>0 on [0,inf): True
+pieces: 61  leaves 561  max depth 19
+space condition h(r/s) <= V(r)+sum lam g(r) for all r>0: True
+h(0) = 318166664669535/17592186044416
+sum lambda = 15004535079293/1125899906842624
+exact lower bound -h(0)/2-5*sum(lambda) = -10256355944821585/1125899906842624 ~ -9.10947401495362
+certificate valid: True
+claimed -9.109474014954 implied: True  claimed+1e-12 exceeds bound (rounding tight): True
+positivity self-test passed (4 negative / 2 positive polynomials)
+control: none  degree 96  scale 2  layers 9
+spectrum p(k)>0 on [0,inf): True
+pieces: 61  leaves 583  max depth 20
+space condition h(r/s) <= V(r)+sum lam g(r) for all r>0: True
+h(0) = 2545332267102065/140737488355328
+sum lambda = 468887917867/35184372088832
+exact lower bound -h(0)/2-5*sum(lambda) = -2564087783816745/281474976710656 ~ -9.109469743211012
+certificate valid: True
+claimed -9.109469743212 implied: True  claimed+1e-12 exceeds bound (rounding tight): True
+positivity self-test passed (4 negative / 2 positive polynomials)
+control: lam999  degree 96  scale 2  layers 9
+spectrum p(k)>0 on [0,inf): True
+pieces: 61  leaves 289  max depth 20
+space condition: FAILS near y = 458560140599/2000000000000  r ~ 0.9576639709198629
+h(0) = 2545332267102065/140737488355328
+sum lambda = 468419029949133/35184372088832000
+exact lower bound -h(0)/2-5*sum(lambda) = -32050862853750379/3518437208883200 ~ -9.109403110230227
+certificate valid: False
+claimed -9.109469743212 implied: False  claimed+1e-12 exceeds bound (rounding tight): False
+positivity self-test passed (4 negative / 2 positive polynomials)
+control: noaux  degree 96  scale 2  layers 9
+spectrum p(k)>0 on [0,inf): True
+pieces: 61  leaves 372  max depth 20
+space condition: FAILS near y = 41209/160000  r ~ 1.015
+h(0) = 2545332267102065/140737488355328
+sum lambda = 468887917867/35184372088832
+exact lower bound -h(0)/2-5*sum(lambda) = -2564087783816745/281474976710656 ~ -9.109469743211012
+certificate valid: False
+claimed -9.109469743212 implied: False  claimed+1e-12 exceeds bound (rounding tight): True
+positivity self-test passed (4 negative / 2 positive polynomials)
+control: nomid  degree 96  scale 2  layers 9
+spectrum p(k)>0 on [0,inf): True
+pieces: 61  leaves 405  max depth 20
+space condition: FAILS near y = 324/625  r ~ 1.44
+h(0) = 2545332267102065/140737488355328
+sum lambda = 468887917867/35184372088832
+exact lower bound -h(0)/2-5*sum(lambda) = -2564087783816745/281474976710656 ~ -9.109469743211012
+certificate valid: False
+claimed -9.109469743212 implied: False  claimed+1e-12 exceeds bound (rounding tight): True
+positivity self-test passed (4 negative / 2 positive polynomials)
+control: drop_big  degree 96  scale 2  layers 8
+spectrum p(k)>0 on [0,inf): True
+pieces: 60  leaves 281  max depth 20
+space condition: FAILS near y = 114491352839/500000000000  r ~ 0.9570427486335185
+h(0) = 2545332267102065/140737488355328
+sum lambda = 6278661021731/1125899906842624
+exact lower bound -h(0)/2-5*sum(lambda) = -10212722373516915/1125899906842624 ~ -9.070719618546367
+certificate valid: False
+claimed -9.109469743212 implied: False  claimed+1e-12 exceeds bound (rounding tight): False
+positivity self-test passed (4 negative / 2 positive polynomials)
+control: p_up  degree 96  scale 2  layers 9
+spectrum p(k)>0 on [0,inf): True
+pieces: 61  leaves 514  max depth 20
+space condition h(r/s) <= V(r)+sum lam g(r) for all r>0: True
+h(0) = 509066962486866420413/28147497671065600000
+sum lambda = 468887917867/35184372088832
+exact lower bound -h(0)/2-5*sum(lambda) = -512818065829802420413/56294995342131200000 ~ -9.109478786047774
+certificate valid: True
+claimed -9.109469743212 implied: False  claimed+1e-12 exceeds bound (rounding tight): True
+
+== wc_geometry.py solution.json solution96.json ==
+cos57 in [0.5446390350150253, 0.544639035015028]  cos63 in [0.4539904997395447, 0.4539904997395478]  cos96 in [-0.10452846326765705, -0.10452846326765175]
+ok   J >= 2(1-cos57)
+ok   K <= 2(1-cos63)
+ok   H >= 2(1-cos96)
+ok   1.382 >= 2(1-cos72) = (5-sqrt5)/2
+ok   0.544 < cos57 < 0.545
+Legendre coefficients of F: [0.15828703253333334, 0.45956850857142856, 0.6306882380952381, 0.5904444444444444, 0.36457142857142855, 0.12698412698412698]  F(1)/F0 = 14.723529412993548
+ok   F: all Legendre coefficients > 0
+ok   F(1) < 15 F0
+ok   small-angle chord: b*^2 J < 1 (< 1.42)
+ok   57-deg chord maximal at equal radii: a + b(1-2cos57) > 0
+ok   D^2 > b*^2 - l^2 (monotone cosine)
+ok   cap: 1 - D^2/(4 b*^2) < (17/19)^2
+ok   six colours: 0.544^2 + (1-u*^2)/2 > u*
+ok   27 z + 5 + 18/2 = 37/2
+ok   row 1: (b0^2+b*^2)/2 - D^2/4 + (Delta/D)^2 < D^2
+ok   row 2: b*^2 - 1/4 + Delta^2 < D^2
+ok   row 3: 1.382(b*^2 - 1.35^2/4) + (Delta/1.35)^2 < D^2
+ok   aux-aux mid-angle distance > 1: 1.007^2 K > 1
+ok   1/H > 1/4 (rho bound increasing in r)
+ok   rho^2 >= 1.42^2(1/H-1/4) - (Delta/2.84)^2 > 1.07^2/3
+ok   diameter: 4B^2 - r^2 <= 1.375^2 at (r,B)=(1.42,0.987)
+ok   diameter: 4B^2 - r^2 <= 1.375^2 at (r,B)=(1.44,0.995)
+ok   diameter: 4B^2 - r^2 <= 1.375^2 at (r,B)=(1.5,1.017)
+ok   H b0^2 < 1.5^2
+ok   (1-0.55^2)^2 <= 1/2
+ok   aux radius increases chord: 1.007 > cos57_hi * 0.995
+ok   solution.json layer 0: lam>0, 0.948<=a<m<b<=0.995, 1.007<Y<=1.017
+ok   solution.json layer 0: 2c/(J A v) <= eta
+ok   solution.json layer 0: (0.987^2-M)/v >= 0.55
+ok   solution.json layer 0: s = 1-k > 0 and a > cY (secant monotone)
+ok   solution.json layer 0: (0.948^2+1.007^2)/2 >= M
+ok   solution.json layer 1: lam>0, 0.948<=a<m<b<=0.995, 1.007<Y<=1.017
+ok   solution.json layer 1: 2c/(J A v) <= eta
+ok   solution.json layer 1: (0.987^2-M)/v >= 0.55
+ok   solution.json layer 1: s = 1-k > 0 and a > cY (secant monotone)
+ok   solution.json layer 1: (0.948^2+1.007^2)/2 >= M
+ok   solution.json layer 2: lam>0, 0.948<=a<m<b<=0.995, 1.007<Y<=1.017
+ok   solution.json layer 2: 2c/(J A v) <= eta
+ok   solution.json layer 2: (0.987^2-M)/v >= 0.55
+ok   solution.json layer 2: s = 1-k > 0 and a > cY (secant monotone)
+ok   solution.json layer 2: (0.948^2+1.007^2)/2 >= M
+ok   solution.json layer 3: lam>0, 0.948<=a<m<b<=0.995, 1.007<Y<=1.017
+ok   solution.json layer 3: 2c/(J A v) <= eta
+ok   solution.json layer 3: (0.987^2-M)/v >= 0.55
+ok   solution.json layer 3: s = 1-k > 0 and a > cY (secant monotone)
+ok   solution.json layer 3: (0.948^2+1.007^2)/2 >= M
+ok   solution.json layer 4: lam>0, 0.948<=a<m<b<=0.995, 1.007<Y<=1.017
+ok   solution.json layer 4: 2c/(J A v) <= eta
+ok   solution.json layer 4: (0.987^2-M)/v >= 0.55
+ok   solution.json layer 4: s = 1-k > 0 and a > cY (secant monotone)
+ok   solution.json layer 4: (0.948^2+1.007^2)/2 >= M
+ok   solution.json layer 5: lam>0, 0.948<=a<m<b<=0.995, 1.007<Y<=1.017
+ok   solution.json layer 5: 2c/(J A v) <= eta
+ok   solution.json layer 5: (0.987^2-M)/v >= 0.55
+ok   solution.json layer 5: s = 1-k > 0 and a > cY (secant monotone)
+ok   solution.json layer 5: (0.948^2+1.007^2)/2 >= M
+ok   solution.json layer 6: lam>0, 0.948<=a<m<b<=0.995, 1.007<Y<=1.017
+ok   solution.json layer 6: 2c/(J A v) <= eta
+ok   solution.json layer 6: (0.987^2-M)/v >= 0.55
+ok   solution.json layer 6: s = 1-k > 0 and a > cY (secant monotone)
+ok   solution.json layer 6: (0.948^2+1.007^2)/2 >= M
+ok   solution.json layer 7: lam>0, 0.948<=a<m<b<=0.995, 1.007<Y<=1.017
+ok   solution.json layer 7: 2c/(J A v) <= eta
+ok   solution.json layer 7: (0.987^2-M)/v >= 0.55
+ok   solution.json layer 7: s = 1-k > 0 and a > cY (secant monotone)
+ok   solution.json layer 7: (0.948^2+1.007^2)/2 >= M
+ok   solution.json layer 8: lam>0, 0.948<=a<m<b<=0.995, 1.007<Y<=1.017
+ok   solution.json layer 8: 2c/(J A v) <= eta
+ok   solution.json layer 8: (0.987^2-M)/v >= 0.55
+ok   solution.json layer 8: s = 1-k > 0 and a > cY (secant monotone)
+ok   solution.json layer 8: (0.948^2+1.007^2)/2 >= M
+ok   solution96.json layer 0: lam>0, 0.948<=a<m<b<=0.995, 1.007<Y<=1.017
+ok   solution96.json layer 0: 2c/(J A v) <= eta
+ok   solution96.json layer 0: (0.987^2-M)/v >= 0.55
+ok   solution96.json layer 0: s = 1-k > 0 and a > cY (secant monotone)
+ok   solution96.json layer 0: (0.948^2+1.007^2)/2 >= M
+ok   solution96.json layer 1: lam>0, 0.948<=a<m<b<=0.995, 1.007<Y<=1.017
+ok   solution96.json layer 1: 2c/(J A v) <= eta
+ok   solution96.json layer 1: (0.987^2-M)/v >= 0.55
+ok   solution96.json layer 1: s = 1-k > 0 and a > cY (secant monotone)
+ok   solution96.json layer 1: (0.948^2+1.007^2)/2 >= M
+ok   solution96.json layer 2: lam>0, 0.948<=a<m<b<=0.995, 1.007<Y<=1.017
+ok   solution96.json layer 2: 2c/(J A v) <= eta
+ok   solution96.json layer 2: (0.987^2-M)/v >= 0.55
+ok   solution96.json layer 2: s = 1-k > 0 and a > cY (secant monotone)
+ok   solution96.json layer 2: (0.948^2+1.007^2)/2 >= M
+ok   solution96.json layer 3: lam>0, 0.948<=a<m<b<=0.995, 1.007<Y<=1.017
+ok   solution96.json layer 3: 2c/(J A v) <= eta
+ok   solution96.json layer 3: (0.987^2-M)/v >= 0.55
+ok   solution96.json layer 3: s = 1-k > 0 and a > cY (secant monotone)
+ok   solution96.json layer 3: (0.948^2+1.007^2)/2 >= M
+ok   solution96.json layer 4: lam>0, 0.948<=a<m<b<=0.995, 1.007<Y<=1.017
+ok   solution96.json layer 4: 2c/(J A v) <= eta
+ok   solution96.json layer 4: (0.987^2-M)/v >= 0.55
+ok   solution96.json layer 4: s = 1-k > 0 and a > cY (secant monotone)
+ok   solution96.json layer 4: (0.948^2+1.007^2)/2 >= M
+ok   solution96.json layer 5: lam>0, 0.948<=a<m<b<=0.995, 1.007<Y<=1.017
+ok   solution96.json layer 5: 2c/(J A v) <= eta
+ok   solution96.json layer 5: (0.987^2-M)/v >= 0.55
+ok   solution96.json layer 5: s = 1-k > 0 and a > cY (secant monotone)
+ok   solution96.json layer 5: (0.948^2+1.007^2)/2 >= M
+ok   solution96.json layer 6: lam>0, 0.948<=a<m<b<=0.995, 1.007<Y<=1.017
+ok   solution96.json layer 6: 2c/(J A v) <= eta
+ok   solution96.json layer 6: (0.987^2-M)/v >= 0.55
+ok   solution96.json layer 6: s = 1-k > 0 and a > cY (secant monotone)
+ok   solution96.json layer 6: (0.948^2+1.007^2)/2 >= M
+ok   solution96.json layer 7: lam>0, 0.948<=a<m<b<=0.995, 1.007<Y<=1.017
+ok   solution96.json layer 7: 2c/(J A v) <= eta
+ok   solution96.json layer 7: (0.987^2-M)/v >= 0.55
+ok   solution96.json layer 7: s = 1-k > 0 and a > cY (secant monotone)
+ok   solution96.json layer 7: (0.948^2+1.007^2)/2 >= M
+ok   solution96.json layer 8: lam>0, 0.948<=a<m<b<=0.995, 1.007<Y<=1.017
+ok   solution96.json layer 8: 2c/(J A v) <= eta
+ok   solution96.json layer 8: (0.987^2-M)/v >= 0.55
+ok   solution96.json layer 8: s = 1-k > 0 and a > cY (secant monotone)
+ok   solution96.json layer 8: (0.948^2+1.007^2)/2 >= M
+checks: 115  failed: 0
+ALL PASSED
+
+== wc_hquad.py solution96.json (floating-point sanity check, mpmath 60 digits) ==
+v=0.25: closed 6.32081272878277  quad 6.32081272878277  |diff| 2.14e-25
+v=0.4875: closed -0.959792945796932  quad -0.959792945796932  |diff| 8.33e-20
+v=0.5: closed -1.00635492590996  quad -1.00635492590996  |diff| 1.17e-27
+v=0.7: closed -0.287076162804357  quad -0.287076162804357  |diff| 1.39e-21
+v=1.2: closed -0.0104386527128908  quad -0.0104386527128908  |diff| 5.06e-29

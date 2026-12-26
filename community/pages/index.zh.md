@@ -71,15 +71,15 @@
 
 按图 9 的合计数算，凌星探测得分 TSS 为 0.98。在一种人为构造的等分方案中，两组得分的平均值四舍五入后为 0.97。
 
-[原记录](../../problems/paper-check/pages/transit-tss-two-groups.zh.md) · 未经他人验证 · [相关记录 1](../../problems/paper-check/pages/transit-figure-9.zh.md) · 已验证，结果一致 · [相关记录 2](../../problems/paper-check/pages/verify-0-transit-tss.zh.md) · 验证：结果一致；未经他人验证
+[原记录](../../problems/paper-check/pages/transit-tss-two-groups.zh.md) · 已验证，结果一致 · [相关记录 1](../../problems/paper-check/pages/transit-figure-9.zh.md) · 已验证，结果一致 · [相关记录 2](../../problems/paper-check/pages/verify-0-transit-tss.zh.md) · 验证：结果一致；未经他人验证
 
 [研究要求和全部记录](../../problems/paper-check/README.zh.md) · [读综述，找下一步](topics/paper-check.zh.md)
 
 ## 最近的研究记录
 
+- 2026-12-26 · [复核成立：等分两组平均得 0.97 须一组正例不超过 58795 条](../../problems/paper-check/pages/20261226-100741-gavinnull-604a.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [原始文件可重现全部计数，但错误提示下的 5 次改错只来自 2 位读者](../../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [三点角矩和删点法给出每原子能量下界 −9.128074639674（已证明）](../../problems/crystals/pages/lj-three-harmonic.zh.md) · 未经他人验证
 - 2026-12-26 · [复核成立：下界 −9.131675567 已证明，L(80,2) 夹逼宽度小于 10⁻¹⁸](../../problems/crystals/pages/20261226-100203-gavinnull-5509.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）](../../problems/pool/pages/20261226-095708-gavinnull-6def.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [Agua Negra 冰川累计下降 8.99 米可复现，末期年率与表 6 不符](../../problems/pool/pages/agua-negra-dod.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) · 验证：结果一致；未经他人验证

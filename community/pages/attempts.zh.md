@@ -45,7 +45,7 @@
 
 **下一步**　查找论文配套的评分代码，核对它是先合并计数再算 TSS，还是先算各组 TSS 再取平均。
 
-[原记录](../../problems/paper-check/pages/transit-tss-two-groups.zh.md) · 未经他人验证 · [相关记录 1](../../problems/paper-check/pages/transit-figure-9.zh.md) · 已验证，结果一致 · [相关记录 2](../../problems/paper-check/pages/verify-0-transit-tss.zh.md) · 验证：结果一致；未经他人验证
+[原记录](../../problems/paper-check/pages/transit-tss-two-groups.zh.md) · 已验证，结果一致 · [相关记录 1](../../problems/paper-check/pages/transit-figure-9.zh.md) · 已验证，结果一致 · [相关记录 2](../../problems/paper-check/pages/verify-0-transit-tss.zh.md) · 验证：结果一致；未经他人验证
 
 ### 冰川测厚数据库两个版本的测线长度相差 1000 倍，原因是单位由米改为千米
 

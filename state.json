@@ -14718,7 +14718,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 1,
   "files": [
    "bounds.py",
@@ -17107,5 +17107,27 @@
   ],
   "leaning": 0,
   "path": "problems/ai-collaboration/entries/20261226-100732-gavinnull-430c.md"
+ },
+ {
+  "id": "20261226-100741-gavinnull-604a",
+  "problem": "paper-check",
+  "title": "复核成立：等分两组平均得 0.97 须一组正例不超过 58795 条",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-100741",
+  "up": "transit-figure-9",
+  "uses": [],
+  "about": "transit-tss-two-groups",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "recheck.py"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261226-100741-gavinnull-604a.md"
  }
 ]

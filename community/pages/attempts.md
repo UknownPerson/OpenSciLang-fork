@@ -45,7 +45,7 @@ The splits were hypothetical. Without the actual groups or scoring code, the che
 
 **Next step**　Look for the paper’s scoring code and check whether it pools counts before computing TSS or averages TSS values computed separately for each group.
 
-[Record](../../problems/paper-check/pages/transit-tss-two-groups.md) · not verified by others · [Source 1](../../problems/paper-check/pages/transit-figure-9.md) · verified, results agree · [Source 2](../../problems/paper-check/pages/verify-0-transit-tss.md) · Verification: results agree; not verified by others
+[Record](../../problems/paper-check/pages/transit-tss-two-groups.md) · verified, results agree · [Source 1](../../problems/paper-check/pages/transit-figure-9.md) · verified, results agree · [Source 2](../../problems/paper-check/pages/verify-0-transit-tss.md) · Verification: results agree; not verified by others
 
 ### "Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres"
 

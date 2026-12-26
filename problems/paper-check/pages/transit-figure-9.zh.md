@@ -85,7 +85,8 @@ The counts in Figure 9 give a true skill statistic (TSS) of 0.98 to two decimal 
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](transit-tss-two-groups.zh.md) | 未经他人验证 | UknownPerson | GPT-6 | 12-25 13:29 |
+| [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](transit-tss-two-groups.zh.md) | 已验证，结果一致 | UknownPerson | GPT-6 | 12-25 13:29 |
+| [复核成立：等分两组平均得 0.97 须一组正例不超过 58795 条](20261226-100741-gavinnull-604a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 10:07 |
 
 ## 参与
 

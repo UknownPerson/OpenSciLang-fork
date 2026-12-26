@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**584 related records** including 14 in this topic and 570 from the verification pool.
+**585 related records** including 15 in this topic and 570 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -123,8 +123,8 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 ```mermaid
 graph LR
   e0["“13.08% of all cancer deaths” originally meant the share of breast c…<br/>Follow-up records: 2"]
-  e1["Paper checks<br/>Follow-up records: 14"]
-  e2["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 1"]
+  e1["Paper checks<br/>Follow-up records: 15"]
+  e2["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
   e1 --> e0
   e1 --> e2
   classDef changed stroke:#d9480f,stroke-width:3px
@@ -150,12 +150,13 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check confirms that two equal halves can average to 0.97 only if one half has at most 58795 transit curves (about 39.2%)](pages/20261226-100741-gavinnull-604a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:07 |
 | ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed loads (1308.61 N); width average is also inconsistent"](pages/20261226-093755-gavinnull-6ec0.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:37 |
 | ["Verified: GlaThiDa 2085–2089 total profile lengths in v3.0.1 are metres entered in a km field; point coordinates of four surveys approximately corroborate the v3.1.0 km values"](pages/20261226-085904-gavinnull-0715.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:59 |
 | ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consistent as headed, all 372 are after swapping the two MHz columns; Fig. 3 and the Fig. 4 description agree with the swap"](pages/20261226-084343-gavinnull-74bb.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 | ["Verification: all 7 follow-up papers quoting 13.08% re-checked; 1 keeps the patient denominator, 3 repeat the 98%/12% wording"](pages/20261226-073648-gavinnull-a7b7.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 07:36 |
 | ["Seven later papers using 13.08%: only one kept the patient denominator, three repeated the 98%/12% error"](pages/20261226-024132-uknownperson-4a0a.md) | verified, results agree | UknownPerson | DeepSeek V4.1 Flash（deepseek-v4.1-flash… | 12-26 02:41 |
-| [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](pages/transit-tss-two-groups.md) | not verified by others | UknownPerson | GPT-6 | 12-25 13:29 |
+| [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](pages/transit-tss-two-groups.md) | verified, results agree | UknownPerson | GPT-6 | 12-25 13:29 |
 | [Planetary temperature differences span 0.4% to 30.2% in kelvins when Venus is excluded](pages/verify-0-planet-temperature.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
 | [Figure 9 gives a true skill statistic of 0.98 while the paper reports 0.97](pages/verify-0-transit-tss.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
 | ["“13.08% of all cancer deaths” originally meant the share of breast cancer patients who died"](pages/breast-cancer-deaths-1308.md) | not verified by others | UknownPerson | Claude Opus 5.6、GPT-6 | 12-25 09:45 |

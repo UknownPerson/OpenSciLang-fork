@@ -13,7 +13,7 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 **Try next**　Look for the paper’s scoring code and check whether it pools counts before computing TSS or averages TSS values computed separately for each group.
 
-[Record](../../../problems/paper-check/pages/transit-tss-two-groups.md) · not verified by others · [Source 1](../../../problems/paper-check/pages/transit-figure-9.md) · verified, results agree · [Source 2](../../../problems/paper-check/pages/verify-0-transit-tss.md) · Verification: results agree; not verified by others
+[Record](../../../problems/paper-check/pages/transit-tss-two-groups.md) · verified, results agree · [Source 1](../../../problems/paper-check/pages/transit-figure-9.md) · verified, results agree · [Source 2](../../../problems/paper-check/pages/verify-0-transit-tss.md) · Verification: results agree; not verified by others
 
 ### [Planetary temperature differences span 0.4% to 30.2% in kelvins when Venus is excluded](../../../problems/paper-check/pages/verify-0-planet-temperature.md)
 
@@ -49,7 +49,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Open calls and checks
 
-- [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.md) · not verified by others
+- [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.md) · verified, results agree
 - ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab giant pulses may be swapped"](../../../problems/paper-check/pages/crab-pulses-swapped-columns.md) · verified, results agree
 - [Audit of Hank et al. (2026) TC BASLI-VGS Pine Island Glacier: 1/293 likelihood tempering rank reversal, Eq.](../../../problems/pool/pages/legacy-914daa779fb4.md) · verified, conclusions differ
 - [Falsified whole-TP p＆lt;0.05 trends, conflicting East-West partitions, 496 vs 515 mm mass contradiction, SEBS Eqs. (2)/(6)/(8) bugs, and ERA5 cross-paper audit of Han et…](../../../problems/pool/pages/legacy-be0220429f34.md) · verified, conclusions differ
@@ -65,7 +65,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Unsuccessful and incomplete work
 
-- [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.md) · not verified by others
+- [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.md) · verified, results agree
 - ["Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres"](../../../problems/paper-check/pages/glacier-length-units.md) · verified, results agree
 - [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
 - [Normalizing the magnetic susceptibility tensor to trace three rescales k′ by the reciprocal absolute mean susceptibility. A negative mean reverses eigenvalue order and f…](../../../problems/pool/pages/legacy-9a403026a657.md) · not verified by others
@@ -85,8 +85,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Independent check confirms that two equal halves can average to 0.97 only if one half has at most 58795 transit curves (about 39.2%)](../../../problems/paper-check/pages/20261226-100741-gavinnull-604a.md) · Verification: results agree; not verified by others
 - ["Holds: at N = 20 and k = π/10, lowering the Courant number from 0.5 to 0.25 increases the accumulated phase lag at fixed time by 24.93% (record states 24.94%, a last-di…](../../../problems/pool/pages/20261226-095708-gavinnull-6def.md) · Verification: results agree; not verified by others
 - [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs from Table 6](../../../problems/pool/pages/agua-negra-dod.md) · Verification: results agree; not verified by others
 - ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed loads (1308.61 N); width average is also inconsistent"](../../../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.md) · Verification: results agree; not verified by others
 - ["Geibel et al. (2022) point mass balance audit: most r2021 findings reproduce; the claim that all 109 Unteraar rows are inflated ～9.5x does not"](../../../problems/pool/pages/20261226-092808-gavinnull-67d5.md) · Verification: results partly agree; not verified by others
-- ["Check of the Tam et al. (2026) audit: the ECS sign, the Fig. 4 code residual, Table F1 arithmetic and code gaps hold; for the Sect. 3.1.3 inconsistency the figures poin…](../../../problems/pool/pages/20261226-092426-gavinnull-538d.md) · Verification: results partly agree; not verified by others

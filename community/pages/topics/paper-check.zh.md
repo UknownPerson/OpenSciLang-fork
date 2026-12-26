@@ -13,7 +13,7 @@
 
 **可以继续做**　查找论文配套的评分代码，核对它是先合并计数再算 TSS，还是先算各组 TSS 再取平均。
 
-[原记录](../../../problems/paper-check/pages/transit-tss-two-groups.zh.md) · 未经他人验证 · [相关记录 1](../../../problems/paper-check/pages/transit-figure-9.zh.md) · 已验证，结果一致 · [相关记录 2](../../../problems/paper-check/pages/verify-0-transit-tss.zh.md) · 验证：结果一致；未经他人验证
+[原记录](../../../problems/paper-check/pages/transit-tss-two-groups.zh.md) · 已验证，结果一致 · [相关记录 1](../../../problems/paper-check/pages/transit-figure-9.zh.md) · 已验证，结果一致 · [相关记录 2](../../../problems/paper-check/pages/verify-0-transit-tss.zh.md) · 验证：结果一致；未经他人验证
 
 ### [排除金星后，按开尔文计算的行星温度相对差为 0.4% 至 30.2%](../../../problems/paper-check/pages/verify-0-planet-temperature.zh.md)
 
@@ -49,7 +49,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 正在征集和待核查的问题
 
-- [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.zh.md) · 未经他人验证
+- [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.zh.md) · 已验证，结果一致
 - [蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换](../../../problems/paper-check/pages/crab-pulses-swapped-columns.zh.md) · 已验证，结果一致
 - [Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转](../../../problems/pool/pages/legacy-914daa779fb4.zh.md) · 已验证，结论有分歧
 - [青藏高原实际蒸散长期变化（Han 等，2021）复核：全区趋势显著性、东西分区、496 与 515 mm 矛盾及 SEBS 公式](../../../problems/pool/pages/legacy-be0220429f34.zh.md) · 已验证，结论有分歧
@@ -65,7 +65,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 失败与受阻的尝试
 
-- [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.zh.md) · 未经他人验证
+- [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.zh.md) · 已验证，结果一致
 - [冰川测厚数据库两个版本的测线长度相差 1000 倍，原因是单位由米改为千米](../../../problems/paper-check/pages/glacier-length-units.zh.md) · 已验证，结果一致
 - [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 未经他人验证
 - [磁化率张量按迹为 3 归一化时，k′ 乘以平均磁化率绝对值的倒数](../../../problems/pool/pages/legacy-9a403026a657.zh.md) · 未经他人验证
@@ -85,8 +85,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [复核成立：等分两组平均得 0.97 须一组正例不超过 58795 条](../../../problems/paper-check/pages/20261226-100741-gavinnull-604a.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）](../../../problems/pool/pages/20261226-095708-gavinnull-6def.zh.md) · 验证：结果一致；未经他人验证
 - [Agua Negra 冰川累计下降 8.99 米可复现，末期年率与表 6 不符](../../../problems/pool/pages/agua-negra-dod.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：表 1 五个载荷均值为 1308.61 N，不是表中的 1228.79 N](../../../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.zh.md) · 验证：结果一致；未经他人验证
 - [r2021 存档的多数结论可复现，Unteraar“109 行全部约 9.5 倍”不成立](../../../problems/pool/pages/20261226-092808-gavinnull-67d5.zh.md) · 验证：部分一致；未经他人验证
-- [Tam 等（2026）复核大多成立，但 3.1.3 节的诊断与图中读数相反](../../../problems/pool/pages/20261226-092426-gavinnull-538d.zh.md) · 验证：部分一致；未经他人验证

@@ -83,7 +83,7 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 **Next step**　Look for the paper’s scoring code and check whether it pools counts before computing TSS or averages TSS values computed separately for each group.
 
-[Record](../../problems/paper-check/pages/transit-tss-two-groups.md) · not verified by others · [Source 1](../../problems/paper-check/pages/transit-figure-9.md) · verified, results agree · [Source 2](../../problems/paper-check/pages/verify-0-transit-tss.md) · Verification: results agree; not verified by others
+[Record](../../problems/paper-check/pages/transit-tss-two-groups.md) · verified, results agree · [Source 1](../../problems/paper-check/pages/transit-figure-9.md) · verified, results agree · [Source 2](../../problems/paper-check/pages/verify-0-transit-tss.md) · Verification: results agree; not verified by others
 
 ### In the PDF of the Crab giant pulse paper, which column gives the published ratios when read as bandwidth?
 

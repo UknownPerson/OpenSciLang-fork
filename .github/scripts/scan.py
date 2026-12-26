@@ -2,7 +2,7 @@
 import os, re, subprocess, sys
 from common import REPO, ROOT, api, pages, reply_language, say
 from lib import tr, use
-from submission import CLOSED, MERGE_DENIED, NAME, checks, for_pr, message
+from submission import CLOSED, MERGE_DENIED, WORKFLOW_DIFF, NAME, checks, for_pr, merge_guidance, message
 
 MAX, ATTEMPTS = 30, 3
 RETRY_PR = os.environ.get("RETRY_PR", "")
@@ -70,30 +70,21 @@ def look(pr):
 def merge_denied(n, sha):
     """给当前版本留下明确的处理方式。评论或差异查询失败也不应再次尝试合并。"""
     print(f"::warning::PR #{n} 投稿检查通过，GitHub 拒绝机器人合并（HTTP 403），请维护者审核合并")
-    text = tr("**投稿检查已通过。GitHub 拒绝机器人自动合并（HTTP 403）。**\n\n"
-              "请维护者核对后手动合并。投稿者无需重做研究或重复请求检查。",
-              "**Submission checks passed. GitHub denied the bot permission to merge (HTTP 403).**\n\n"
-              "A maintainer can review and merge this PR manually. No need to redo the research or request another check.")
     try:
         workflows_changed = git("diff", "--quiet", "--no-ext-diff", "--no-textconv", "HEAD", sha,
                                 "--", ".github/workflows").returncode == 1
     except (OSError, subprocess.TimeoutExpired):
         workflows_changed = False
-    if workflows_changed:
-        guide = f"https://github.com/{REPO}/blob/main/"
-        text += tr("\n\n此分支与 main 的工作流版本不同，可能影响自动合并。若使用项目工具投稿，"
-                   f"也可按[同步说明]({guide}zh/CONTRIBUTING.md#自动合并遇到-403)将原投稿变基到最新 main，更新同一个 PR。",
-                   "\n\nThe workflow files differ from main, which can prevent automatic merging. "
-                   f"If you used the project tools, you can also [rebase your submission]({guide}CONTRIBUTING.md#merge-denied-with-403) "
-                   "onto the latest main and update this PR.")
+    description = WORKFLOW_DIFF if workflows_changed else MERGE_DENIED
+    text = merge_guidance(REPO, n, sha, description)
     try:
         say(n, message(sha, "pending", text))
     except (RuntimeError, OSError, subprocess.TimeoutExpired):
         print(f"::warning::PR #{n} 无法发布合并权限提示，仍将写入等待维护者的状态")
-    return DENIED
+    return "pending", description
 
 
-def interrupted(pr, count, *, denied=False):
+def interrupted(pr, count, *, denied=False, requested=False):
     """异常可能发生在合并之后。先确认实际状态，再决定是否需要重试。"""
     n, sha = pr["number"], pr["head"]["sha"]
     current = pull(n)
@@ -114,7 +105,14 @@ def interrupted(pr, count, *, denied=False):
         text = tr("检查或合并多次中断，已停止自动重试。请检查合并冲突或联系维护者。如需重查，请在此单独发送 `/retry`。",
                   "Automatic retries stopped. Check for merge conflicts or contact a maintainer. To retry, post `/retry` here on its own.")
         desc = "Interrupted, use /retry / 检查中断，可用 /retry 重查"
-    if count in (1, ATTEMPTS):
+    if requested and count > ATTEMPTS:
+        text = tr("已按请求重新检查，检查或合并仍然中断。自动重试已停止，请联系维护者查看本次运行日志。无需重新投稿。",
+                  "The requested retry ran, but the check or merge was interrupted again. Automatic retries have stopped. "
+                  "Ask a maintainer to inspect the run log. No need to resubmit.")
+        run_id = os.environ.get("GITHUB_RUN_ID", "")
+        if run_id.isdecimal():
+            text += "\n\n[" + tr("本次运行日志", "Run log") + f"](https://github.com/{REPO}/actions/runs/{run_id})"
+    if requested or count in (1, ATTEMPTS):
         try:
             say(n, message(sha, "error", text))
         except (RuntimeError, OSError, subprocess.TimeoutExpired):
@@ -161,6 +159,19 @@ def scan(pr):
         requested = False
     count = retry_count(prior, requested)
     if count is None:
+        # 权限不足已经转给维护者。只回应新的重查留言，不重复检查或变更状态。
+        if (requested and COMMENT_AT and prior[0]["state"] == "pending"
+                and prior[0].get("description") in (MERGE_DENIED, WORKFLOW_DIFF)):
+            use(reply_language(pr["title"]))
+            text = tr("已收到重查请求。此版本已通过检查，机器人没有合并权限（HTTP 403），本次未重新运行。请等待维护者合并。",
+                      "Retry received. This version passed checks, but the bot cannot merge (HTTP 403). "
+                      "No check was rerun. A maintainer can merge it.")
+            if prior[0]["description"] == WORKFLOW_DIFF:
+                guide = f"https://github.com/{REPO}/blob/main/"
+                text += tr(f"也可[同步原投稿分支]({guide}zh/CONTRIBUTING.md#自动合并遇到-403)，新提交会自动触发检查。",
+                           f"You may also [sync the original branch]({guide}CONTRIBUTING.md#merge-denied-with-403). "
+                           "A new commit triggers a check.")
+            say(n, f"**`{sha[:10]}`** {text}")
         return False
     try:
         got = look(pr)
@@ -170,7 +181,7 @@ def scan(pr):
         got = interrupted(pr, count + 1, denied=True)
     elif not got:
         print(f"::warning::PR #{n} 检查中断（第 {count + 1} 次）")
-        got = interrupted(pr, count + 1)
+        got = interrupted(pr, count + 1, requested=requested)
     if got[0] == "success":
         # 后续 PR 或写状态失败也不应丢失页面更新。
         with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:

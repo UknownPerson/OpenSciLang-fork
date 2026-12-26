@@ -79,11 +79,45 @@ class Scan(unittest.TestCase):
                 self.assertIn("投稿检查已通过", text)
                 self.assertIn("403", text)
                 self.assertEqual("变基" in text, changed)
+                for term in ("git status", "git rev-parse HEAD", "git fetch upstream main",
+                             "git rebase upstream/main", "git rebase --abort", "tools/hub.py submit"):
+                    self.assertEqual(term in text, changed)
                 self.assertNotIn("/retry", text)
         for target in ("", "109"):
             posted, out = self.run_main([pr(109, A)], {A: [status("pending", description=submission.MERGE_DENIED)]},
                                         lambda p: self.fail("pending PR retried"), target)
             self.assertEqual((posted, out), ([], ""))
+
+    def test_permission_retry_explains_without_rechecking(self):
+        for desc in (submission.WORKFLOW_DIFF, submission.MERGE_DENIED, scan.HUMAN[1]):
+            marks = {A: [dict(status("pending", description=desc), created_at="2026-01-01T00:01:00Z")]}
+            for minute in ("00", "02"):
+                posted, out = self.run_main([pr(109, A)], marks, lambda p: self.fail("pending PR retried"),
+                                            "109", f"2026-01-01T00:{minute}:00Z")
+                self.assertEqual((posted, out), ([], ""))
+                if minute == "00" or desc == scan.HUMAN[1]:
+                    self.say.assert_not_called()
+                    continue
+                self.say.assert_called_once()
+                text = self.say.call_args.args[1]
+                self.assertIn("未重新运行", text)
+                self.assertEqual("同步原投稿分支" in text, desc == submission.WORKFLOW_DIFF)
+
+    def test_manual_retry_after_three_errors_no_longer_silent(self):
+        for previous in (3, 5):
+            with mock.patch.dict(os.environ, GITHUB_RUN_ID="12345"):
+                posted, out = self.run_main([pr(109, A)], {A: [status("error")] * previous},
+                                            lambda p: None, "109", "2026-01-01T00:02:00Z")
+            self.assertEqual((posted, out), ([(A, "error")], ""))
+            self.say.assert_called_once()
+            self.assertIn("已按请求重新检查", self.say.call_args.args[1])
+            self.assertIn("/actions/runs/12345", self.say.call_args.args[1])
+
+    def test_workflow_mismatch_recorded_even_if_comment_fails(self):
+        with mock.patch.object(scan, "git", return_value=mock.Mock(returncode=1)), \
+                mock.patch.object(scan, "say", side_effect=RuntimeError("comments unavailable")), \
+                mock.patch.object(scan, "print", create=True):
+            self.assertEqual(scan.merge_denied(109, A), ("pending", submission.WORKFLOW_DIFF))
 
     def test_denial_after_remote_changes(self):
         for current, want in [(pr(1, B), scan.STALE), (pr(1, A, draft=True), scan.STALE),

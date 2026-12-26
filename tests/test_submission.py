@@ -96,6 +96,19 @@ class Replies(unittest.TestCase):
         self.assertNotIn("/retry", text)
         self.assertNotIn("hub.py submit", text)
 
+    def test_workflow_difference_guides_only_the_current_submission(self):
+        self.addCleanup(lib.use, lib.tr("zh", "en"))
+        for lang, guide in (("zh", "zh/CONTRIBUTING.md#自动合并遇到-403"), ("en", "CONTRIBUTING.md#merge-denied-with-403")):
+            lib.use(lang)
+            text = self.result("pending", [], submission.WORKFLOW_DIFF)
+            for term in (guide, "PR #1", B, "git rev-parse HEAD", "git rebase --abort"):
+                self.assertIn(term, text)
+            self.assertLess(text.index("git fetch upstream main"), text.index("git rebase upstream/main"))
+            self.assertLess(text.index("tools/hub.py check"), text.index("tools/hub.py submit"))
+            self.assertNotIn("--force", text)
+            self.assertNotIn("/retry", text)
+            self.assertNotIn("git rebase", self.result("pending", [], submission.MERGE_DENIED))
+
     def test_result_uses_only_current_version(self):
         def comment(sha, text, account=submission.BOT, state="pending"):
             return {"user": {"login": account}, "body": submission.message(sha, state, text)}

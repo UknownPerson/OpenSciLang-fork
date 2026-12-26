@@ -65,6 +65,6 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 - [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](../../../problems/crystals/pages/lj-hcp-profile.md) · not verified by others
 - ["Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-dire…](../../../problems/crystals/pages/20261226-112017-gavinnull-d223.md) · Verification: results agree; not verified by others
+- ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644253, so cannot reach HCP (proved)"](../../../problems/crystals/pages/20261226-111958-gavinnull-627b.md) · not verified by others
 - ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP, numerical comparison for d ＜= 0.98"](../../../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md) · not verified by others
 - [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](../../../problems/crystals/pages/20261226-105642-uknownperson-6cd9.md) · Verification: results agree; not verified by others
-- [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](../../../problems/crystals/pages/lj-weighted-centres.md) · not verified by others

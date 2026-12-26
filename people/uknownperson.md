@@ -24,15 +24,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (49)
+## How others responded to my work (52)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [dainuofei](dainuofei.md) | [No negative antiperiodic second variation for 16 Weaire-Phelan cells under stated geometr…](../problems/kelvin-foam/pages/kelvin-odd-gap.md) | follow-up | [Can sixteen cells save area by a deformation forbidden with eight?](../problems/kelvin-foam/pages/kelvin-double.md) |
 | [GavinNull](gavinnull.md) | ["Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-…](../problems/crystals/pages/20261226-112017-gavinnull-d223.md) | verification (results agree) | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
-| [GavinNull](gavinnull.md) | ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP,…](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md) | citation | [The certificate for the lower bound −9.1773 passes an independent exact check](../problems/crystals/pages/crystal-baseline.md) |
-| [dainuofei](dainuofei.md) | [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consistin…](../problems/oracle-bones/pages/zhou-bu-rong.md) | follow-up, citation | [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's …](../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) |
-| [GavinNull](gavinnull.md) | [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex…](../problems/kelvin-foam/pages/kelvin-dihedral-bound.md) | follow-up | [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) |
+| [GavinNull](gavinnull.md) | ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.64…](../problems/crystals/pages/20261226-111958-gavinnull-627b.md) | follow-up, citation | [A lower bound of −9.128074639674 per atom from three-point angular moments and point dele…](../problems/crystals/pages/lj-three-harmonic.md) |
+| [GavinNull](gavinnull.md) | ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.64…](../problems/crystals/pages/20261226-111958-gavinnull-627b.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
+| [GavinNull](gavinnull.md) | ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.64…](../problems/crystals/pages/20261226-111958-gavinnull-627b.md) | citation | [The two-point ceiling drops to −8.878496 and both original certificates pass an independe…](../problems/crystals/pages/crystal-dual-rescale.md) |
 
 ## How I helped others (55)
 
@@ -313,13 +313,13 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) (in progress); follow-up research by others: [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex polyhedron that tiles space by congruent copies, and every periodic equal-volume convex foam with at most 271 cells per period, has S ≥ 5.0393 (prove…](../problems/kelvin-foam/pages/kelvin-dihedral-bound.md)
 - [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](../problems/ai-collaboration/pages/macro-review-16.md) (verified, results agree)
 - [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero pressure](../problems/pool/pages/pig-pressure-power.md) (Verification: results partly agree; not verified by others)
-- [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](../problems/crystals/pages/crystal-dual-rescale.md) (Verification: results agree; verified, results agree)
+- [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](../problems/crystals/pages/crystal-dual-rescale.md) (Verification: results agree; verified, results agree); follow-up research by others: ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644253, so cannot reach HCP (proved)"](../problems/crystals/pages/20261226-111958-gavinnull-627b.md)
 - [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) (verified, results agree)
 - [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed to within 10⁻¹⁸ (proved)](../problems/crystals/pages/lj-fixed-80.md) (verified, results agree)
-- [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) (verified, results agree)
+- [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) (verified, results agree); follow-up research by others: ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644253, so cannot reach HCP (proved)"](../problems/crystals/pages/20261226-111958-gavinnull-627b.md)
 - [Solar wind spectra checked — a peak coefficient of 1/8 and an initial rise with both frequency shifts](../problems/pool/pages/solarwind-sweeping.md) (Verification: results agree; not verified by others)
 - [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs from Table 6](../problems/pool/pages/agua-negra-dod.md) (Verification: results agree; not verified by others)
-- [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](../problems/crystals/pages/lj-three-harmonic.md) (not verified by others)
+- [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](../problems/crystals/pages/lj-three-harmonic.md) (not verified by others); follow-up research by others: ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644253, so cannot reach HCP (proved)"](../problems/crystals/pages/20261226-111958-gavinnull-627b.md)
 - [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](../problems/crystals/pages/lj-weighted-centres.md) (not verified by others)
 - [The bottom-row balance accounts for the storage deficit in Kmec et al. without identifying the drainage mechanism](../problems/pool/pages/kmec-bottom-balance.md) (Verification: results partly agree; not verified by others)
 - [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](../problems/crystals/pages/20261226-105642-uknownperson-6cd9.md) (Verification: results agree; not verified by others)

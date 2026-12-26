@@ -14769,7 +14769,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16154,7 +16154,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -16314,7 +16314,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -16695,7 +16695,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/lj-neighbor-shell.md"
  },
  {
@@ -17151,7 +17151,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/lj-three-harmonic.md"
  },
  {
@@ -17657,6 +17657,39 @@
   ],
   "leaning": 1,
   "path": "problems/crystals/entries/20261226-111829-gavinnull-2c6a.md"
+ },
+ {
+  "id": "20261226-111958-gavinnull-627b",
+  "problem": "crystals",
+  "title": "邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8.644253（已证明）",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-111958",
+  "up": "lj-three-harmonic",
+  "uses": [
+   "lj-three-harmonic",
+   "lj-neighbor-shell",
+   "crystal-dual-rescale",
+   "20261226-100502-gavinnull-4590"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "cap_K10_r1.044.json",
+   "cap_K12_r1.05.json",
+   "cap_K12_r1.2.json",
+   "cap_K12_r1.3.json",
+   "certify.py",
+   "duallp.py",
+   "hcp_lower.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-111958-gavinnull-627b.md"
  },
  {
   "id": "20261226-112017-gavinnull-d223",

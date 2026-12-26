@@ -65,6 +65,6 @@
 
 - [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../../../problems/crystals/pages/lj-hcp-profile.zh.md) · 未经他人验证
 - [独立复核：共同邻居几何限制给出的下界 −9.115582910 成立（已证明）](../../../problems/crystals/pages/20261226-112017-gavinnull-d223.zh.md) · 验证：结果一致；未经他人验证
+- [邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8.644253（已证明）](../../../problems/crystals/pages/20261226-111958-gavinnull-627b.zh.md) · 未经他人验证
 - [径向外移使间距局部下限低于 HCP：d ≤ d＿HCP 已证明，d ≤ 0.98 为数值](../../../problems/crystals/pages/20261226-111829-gavinnull-2c6a.zh.md) · 未经他人验证
 - [远场界复核成立，最小间距为 0.981 时中心份额可低于 HCP（已证明）](../../../problems/crystals/pages/20261226-105642-uknownperson-6cd9.zh.md) · 验证：结果一致；未经他人验证
-- [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../../../problems/crystals/pages/lj-weighted-centres.zh.md) · 未经他人验证

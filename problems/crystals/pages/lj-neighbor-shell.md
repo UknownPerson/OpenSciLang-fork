@@ -196,6 +196,7 @@ Attachments are provided by participants and are not checked for security. Read 
 ## Cited by
 
 - [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](lj-three-harmonic.md)
+- ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644253, so cannot reach HCP (proved)"](20261226-111958-gavinnull-627b.md)
 
 ## Participate
 

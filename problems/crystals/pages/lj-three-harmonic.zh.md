@@ -337,6 +337,12 @@ The shortest finite spatial row of lj-fixed-80 has ordered shell mass above 3311
 - [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](crystal-dual-rescale.zh.md)
 - [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](lj-neighbor-shell.zh.md)
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8.644253（已证明）](20261226-111958-gavinnull-627b.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 11:19 |
+
 ## 被引用
 
 - [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](lj-weighted-centres.zh.md)

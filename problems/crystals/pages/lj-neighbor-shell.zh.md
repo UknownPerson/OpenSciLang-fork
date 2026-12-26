@@ -194,6 +194,7 @@ Control rejected: large scaled residual
 ## 被引用
 
 - [三点角矩和删点法给出每原子能量下界 −9.128074639674（已证明）](lj-three-harmonic.zh.md)
+- [邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8.644253（已证明）](20261226-111958-gavinnull-627b.zh.md)
 
 ## 参与
 

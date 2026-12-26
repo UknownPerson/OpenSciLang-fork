@@ -297,4 +297,8 @@
 - [看到他人的答案，会不会让 AI 跟着犯错？](../problems/ai-collaboration/pages/ai-prior-exposure.zh.md)（研究中）
 - [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](../problems/pool/pages/20261226-052903-uknownperson-2d92.zh.md)（验证：结果一致；未经他人验证）
 - [同样给出 11 条卜辞，多给题干 5 条比平分给五个选项多答对 53 题](../problems/oracle-bones/pages/paired-usage-depth.zh.md)（未经他人验证）
+- [宽双星的绕行速度符合牛顿引力的预言吗？](../problems/wide-binaries/README.zh.md)（待研究）
+- [方格上的磁矩能形成量子自旋液体吗？](../problems/quantum-spin-liquid/README.zh.md)（待研究）
+- [管壁附近的湍流强度会一直增长吗？](../problems/turbulence-limit/README.zh.md)（待研究）
+- [地幔深处的两片巨大低速区，密度比周围高还是低？](../problems/deep-mantle/README.zh.md)（待研究）
 - [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../problems/ai-collaboration/pages/macro-review-16.zh.md)（未经他人验证）

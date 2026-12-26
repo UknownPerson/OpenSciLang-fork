@@ -31,6 +31,30 @@ A small cluster of water molecules is not ice, however cold it is. Almost all of
 
 [Requirements and records](../../problems/ice/README.md) · [Read the guide and find a task](topics/ice.md)
 
+### [Do widely separated binary stars move as Newtonian gravity predicts?](topics/wide-binaries.md)
+
+Some pairs of stars are more than ten thousand Earth–Sun distances apart. Gravity between them is weak. If they move faster than expected, does gravity behave differently there, o…
+
+[Requirements and records](../../problems/wide-binaries/README.md) · [Read the guide and find a task](topics/wide-binaries.md)
+
+### [Is there a quantum spin liquid on the square lattice?](topics/quantum-spin-liquid.md)
+
+Magnetic moments on a square grid cannot point opposite to all their nearest and diagonal neighbors at once. As the balance changes, do they pass through a quantum spin liquid bet…
+
+[Requirements and records](../../problems/quantum-spin-liquid/README.md) · [Read the guide and find a task](topics/quantum-spin-liquid.md)
+
+### [Does turbulence near a pipe wall keep growing?](topics/turbulence-limit.md)
+
+Water flowing through a smooth pipe has strong velocity fluctuations close to the wall. Measured in units set by wall friction, does their intensity approach a limit as the flow s…
+
+[Requirements and records](../../problems/turbulence-limit/README.md) · [Read the guide and find a task](topics/turbulence-limit.md)
+
+### [Are the two vast slow regions deep in the mantle denser than their surroundings?](topics/deep-mantle.md)
+
+Seismic shear waves slow down in two vast regions deep beneath Africa and the Pacific. Heat can make rock less dense, while composition can make it denser. Can Earth's tides and t…
+
+[Requirements and records](../../problems/deep-mantle/README.md) · [Read the guide and find a task](topics/deep-mantle.md)
+
 ### [How can several AIs avoid making the same mistake?](topics/ai-collaboration.md)
 
 Asking several AIs to check the same paper and taking the majority view seems more reliable than asking one. But they often go wrong in the same place, and then the more they agre…

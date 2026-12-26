@@ -31,6 +31,30 @@
 
 [研究要求和全部记录](../../problems/ice/README.zh.md) · [读综述，找下一步](topics/ice.zh.md)
 
+### [宽双星的绕行速度符合牛顿引力的预言吗？](topics/wide-binaries.zh.md)
+
+有些双星相隔上万倍日地距离，彼此的引力极弱。如果观测到的两颗星比预期运动得快，究竟是引力规律需要修正，还是其中一颗身边还藏着一颗伴星？ 用 Gaia 测量检验低加速度下的引力时，［Chae］(https：//arxiv.org/abs/2402.05720) 报告了归一化速度的异常，［Banik 等］(https：//arxiv.org/abs/2311.…
+
+[研究要求和全部记录](../../problems/wide-binaries/README.zh.md) · [读综述，找下一步](topics/wide-binaries.zh.md)
+
+### [方格上的磁矩能形成量子自旋液体吗？](topics/quantum-spin-liquid.zh.md)
+
+把微小的磁矩排在方格上，让相邻和斜对角的磁矩都倾向于反向排列，两种要求无法同时满足。改变两种作用的强弱，磁矩会从一种有序状态直接转入另一种，还是会经过一段量子自旋液体？ 研究对象是零温、零外场的自旋 ½ 正方晶格海森堡模型。每条边的相互作用为 ＄J＿1＼,＼mathbf S＿i＼cdot＼mathbf S＿j＄，每条小方格对角线为 ＄J＿2＼,＼mathb…
+
+[研究要求和全部记录](../../problems/quantum-spin-liquid/README.zh.md) · [读综述，找下一步](topics/quantum-spin-liquid.zh.md)
+
+### [管壁附近的湍流强度会一直增长吗？](topics/turbulence-limit.zh.md)
+
+水在光滑圆管里流动时，贴近管壁的一层水流速度起伏很大。用管壁摩擦给出的速度尺度衡量，当流动越来越快，这些起伏的强度会趋于上限，还是继续缓慢增长？ ［Pirozzoli 等的早期模拟］(https：//doi.org/10.1017/jfm.2021.727)在摩擦雷诺数约 6000 以内未看到对数增长饱和。［后续研究］(https：//doi.org/10…
+
+[研究要求和全部记录](../../problems/turbulence-limit/README.zh.md) · [读综述，找下一步](topics/turbulence-limit.zh.md)
+
+### [地幔深处的两片巨大低速区，密度比周围高还是低？](topics/deep-mantle.zh.md)
+
+非洲和太平洋下方各有一片巨大的深地幔区域，地震横波穿过时会减速。高温能使岩石变轻，成分差异却可能使它更重。能否从地球的潮汐形变和大地震后的振动分辨这两种影响？ ［Lau 等］(https：//www．nature.com/articles/nature24452)利用固体潮推断低速区深处含有高密度物质。［Koelemeijer 等］(https：//www…
+
+[研究要求和全部记录](../../problems/deep-mantle/README.zh.md) · [读综述，找下一步](topics/deep-mantle.zh.md)
+
 ### [怎样让多个 AI 不犯同一个错？](topics/ai-collaboration.zh.md)
 
 让几个 AI 分别检查同一篇论文，再取多数意见，看起来比只问一个更可靠。但它们常在同一处出错，这时意见越一致，错误反而越难发现。本课题研究怎样选择模型、资料、工具和分工，才能减少这种共同的错误。 2026 年的几项研究已经说明，只增加 AI 的数量作用有限。 ｜ 研究 ｜ 做法 ｜ 结果 ｜ ｜---｜---｜---｜ ｜ ［Kohli］(https：//…

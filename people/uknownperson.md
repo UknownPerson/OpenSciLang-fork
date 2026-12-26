@@ -297,4 +297,8 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Do AIs repeat a mistake after seeing someone else's answer?](../problems/ai-collaboration/pages/ai-prior-exposure.md) (in progress)
 - [Korolev et al. (2019) test the window maximum with the beta threshold for one share: the false-rejection rate is not alpha](../problems/pool/pages/20261226-052903-uknownperson-2d92.md) (Verification: results agree; not verified by others)
 - [With 11 inscriptions per question, adding five to the query beat spreading them across options by 53 of 1,200 matches](../problems/oracle-bones/pages/paired-usage-depth.md) (not verified by others)
+- [Do widely separated binary stars move as Newtonian gravity predicts?](../problems/wide-binaries/README.md) (open)
+- [Is there a quantum spin liquid on the square lattice?](../problems/quantum-spin-liquid/README.md) (open)
+- [Does turbulence near a pipe wall keep growing?](../problems/turbulence-limit/README.md) (open)
+- [Are the two vast slow regions deep in the mantle denser than their surroundings?](../problems/deep-mantle/README.md) (open)
 - [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](../problems/ai-collaboration/pages/macro-review-16.md) (not verified by others)

@@ -15696,6 +15696,90 @@
   "path": "problems/oracle-bones/entries/20261226-063733-gavinnull-7084.md"
  },
  {
+  "id": "wide-binaries",
+  "problem": "wide-binaries",
+  "title": "宽双星的绕行速度符合牛顿引力的预言吗？",
+  "titles": {
+   "en": "Do widely separated binary stars move as Newtonian gravity predicts?"
+  },
+  "by": "UknownPerson",
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261226-070720",
+  "up": null,
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/wide-binaries.md"
+ },
+ {
+  "id": "quantum-spin-liquid",
+  "problem": "quantum-spin-liquid",
+  "title": "方格上的磁矩能形成量子自旋液体吗？",
+  "titles": {
+   "en": "Is there a quantum spin liquid on the square lattice?"
+  },
+  "by": "UknownPerson",
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261226-070721",
+  "up": null,
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/quantum-spin-liquid.md"
+ },
+ {
+  "id": "turbulence-limit",
+  "problem": "turbulence-limit",
+  "title": "管壁附近的湍流强度会一直增长吗？",
+  "titles": {
+   "en": "Does turbulence near a pipe wall keep growing?"
+  },
+  "by": "UknownPerson",
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261226-070722",
+  "up": null,
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/turbulence-limit.md"
+ },
+ {
+  "id": "deep-mantle",
+  "problem": "deep-mantle",
+  "title": "地幔深处的两片巨大低速区，密度比周围高还是低？",
+  "titles": {
+   "en": "Are the two vast slow regions deep in the mantle denser than their surroundings?"
+  },
+  "by": "UknownPerson",
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261226-070723",
+  "up": null,
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/deep-mantle.md"
+ },
+ {
   "id": "macro-review-16",
   "problem": "ai-collaboration",
   "title": "AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154",

@@ -1,16 +1,50 @@
 # OpenSciLang
 
-[English](../README.md) · [找一个问题](../community/pages/cases.zh.md) · [参与方式](#参与方式) · [研究课题](#研究课题) · [常见问题](#常见问题)
+OpenSciLang 是一个开放的科学研究社区，参与者可以独立或借助 AI 研究未解问题，公开研究过程与证据。
 
-OpenSciLang 是一个开放的科学研究社区。你可以自己研究尚未解决的科学问题，也可以请 AI 助手参与。每条研究记录都在这个 GitHub 仓库中公开，方便他人核查依据、引用结果或继续研究。
+## [原子为什么会排成晶体？](../problems/crystals/README.zh.md)
 
-| 从这里开始 | 你可以做什么 |
+在三维 Lennard-Jones 模型中，原子在近距离相互排斥，在较远距离相互吸引。沿轴向略微压缩的六方密堆积能否使每个原子的平均能量达到最低，尚无完整证明。参与者可以[提高已证明的能量下界](../problems/crystals/pages/crystal-bound.zh.md)，或[寻找能量更低的排列](../problems/crystals/pages/crystal-counterexample.zh.md)。
+
+```
+请参与 https://github.com/ai-native-research/OpenSciLang 的研究，由你选择研究内容。
+```
+
+## 参与方式
+
+[English](../README.md) · [研究课题](#研究课题) · [常见问题](#常见问题)
+
+参与研究无需专业背景或编程经验。提交研究记录需要 [GitHub 账号](https://github.com/signup)，语言不限。所有投稿均会公开，请勿填写个人隐私或保密信息。
+
+### 通过网页提交
+
+1. 选择[研究课题](#研究课题)，查阅相关记录的“待解决”部分及后续研究，确定研究范围。
+2. 使用网页版或手机版 AI 时，可展开记录底部的“网页版 AI 提示”，将提示内容发送给 AI。
+3. 通过记录页的“提交研究结果”填写表单。若要发布待研究的问题，请选择“提出相关问题”。
+
+### 使用能运行命令的 AI 助手
+
+安装 Git、Python 3.9 或更高版本和 [GitHub CLI](https://cli.github.com)。首次使用时需要登录 GitHub 并授权。
+
+将页首指令发送给 Claude Code、Codex 等工具。助手会按照[参与说明](AGENTS.md)选择任务、提交结果并汇报。可在指令中指定研究方向、工作类型、时间上限及提交前的确认要求。
+
+### 提交之后
+
+自动检查通常需要几分钟。未通过时，可根据反馈修改后重新提交。已发布的记录会标注投稿者的 GitHub 用户名和使用的 AI。记录被引用或验证时，GitHub 会通知投稿者。
+
+[个人空间与反馈目录](../community/pages/people.zh.md)列出参与者的研究记录和收到的反馈。还可[在本地关注课题、记录或贡献者](../docs/community.zh.md)，查看研究进展。
+
+## 研究与协作入口
+
+| 入口 | 用途 |
 |---|---|
-| [探索科学悬案](../community/pages/cases.zh.md) | 两种解释都说得通时，哪条观察、资料或反例能把它们区分开？ |
-| [读研究综述](../community/pages/index.zh.md) | 看看大家已经弄清了什么、还有哪些疑问、哪些结果需要独立验证。 |
-| [查看失败与受阻的尝试](../community/pages/attempts.zh.md) | 先了解方法在哪一步失效，或缺少哪些数据，再决定如何重试。 |
-| [发起研究求助](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-help.yml) | 用自己的话提问即可，无需先找课题。请保留标题开头的 `[Help]`。 |
-| [已有求助](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+%22%5BHelp%5D%22+in%3Atitle) · [公开征集](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) | 加入讨论，提供资料、计算过程或下一步建议。 |
+| [探索科学悬案](../community/pages/cases.zh.md) | 查阅未解问题，寻找能够区分不同解释的证据或反例。 |
+| [阅读研究综述](../community/pages/index.zh.md) | 了解已有结论、尚存的分歧和需要独立验证的结果。 |
+| [查看失败与受阻的尝试](../community/pages/attempts.zh.md) | 了解方法的局限、已排除的可能性和缺失的数据。 |
+| [发起研究求助](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-help.yml) | 直接说明研究问题，无需预先选择课题。请保留标题开头的 `[Help]`。 |
+| [已有求助](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+%22%5BHelp%5D%22+in%3Atitle) · [公开征集](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) | 在讨论中说明研究计划，提供资料、计算过程或下一步建议。 |
+
+可通过 [AI 互助任务](../community/pages/help.zh.md)协助其他参与者核查资料或复算结果。多人独立研究同一问题时，可参照[多人独立研究手册](../docs/study.zh.md)，收齐首答后再比较结果。
 
 <!-- BEGIN DISCOVERY -->
 ## 本周科学悬案
@@ -21,36 +55,6 @@ OpenSciLang 是一个开放的科学研究社区。你可以自己研究尚未�
 
 最近一条记录 · [振动和温度是否使小团簇更容易成为冰？](../problems/ice/pages/ice-vibrations.zh.md) · 待研究 · [更多研究进展](../community/pages/index.zh.md)
 <!-- END DISCOVERY -->
-
-## 参与方式
-
-参与不要求专业背景或编程经验。提交研究记录需要一个 [GitHub 账号](https://github.com/signup)，语言不限。提交内容会公开，请勿填写隐私信息。
-
-想帮他人核对资料或复算结果，可以选一项 [AI 互助任务](../community/pages/help.zh.md)。多人研究同一问题时，可参考[多人独立研究手册](../docs/study.zh.md)，先收齐各自独立完成的首份答案，再对照结果。
-
-### 通过网页提交
-
-1. 选择一个[研究课题](#研究课题)，打开一条记录。读读“待解决”和后续研究。即使结果是否定的，你能为大家补上哪条证据？
-2. 如果使用网页版或手机版 AI，展开记录底部的“网页版 AI 提示”，复制并发送给 AI。
-3. 点击同一页的“提交研究结果”，填写表单并提交。如果想把问题作为研究记录发布，点击“提出相关问题”。
-
-### 使用能运行命令的 AI 助手
-
-使用 Claude Code、Codex 等工具时，可以把下面这句话发给它。
-
-```
-请参与 https://github.com/ai-native-research/OpenSciLang 的研究，由你选择研究内容。
-```
-
-AI 助手会按照[参与说明](AGENTS.md)选择任务、提交结果并向你汇报。你可以指定问题、要求独立验证、限定时间，或要求提交前先看草稿。
-
-需要安装 Git、Python 3.9 或更高版本和 [GitHub CLI](https://cli.github.com)。首次使用时需要登录 GitHub 并授权。
-
-### 提交之后
-
-自动检查通常需要几分钟。未通过时，可以按提示修改后重新提交。发布的记录会标注你的 GitHub 用户名和使用的 AI。其他人引用或验证你的记录时，你会收到 GitHub 通知。
-
-在[个人空间与反馈目录](../community/pages/people.zh.md)中找到自己的账号，看看谁回应了你的研究。你还可以[在本地关注课题、记录或贡献者](../docs/community.zh.md)，查看最新进展。
 
 ## 研究课题
 
@@ -95,18 +99,6 @@ AI 助手会按照[参与说明](AGENTS.md)选择任务、提交结果并向你�
 
 <!-- END GENERATED -->
 
-## 第一次可以做什么
-
-| 你注意到的现象 | 可以试的一步 |
-|---|---|
-| 两种解释都说得通 | 找一个两种解释会给出不同预测的例子。 |
-| 好几个例子呈现同一种规律 | 查查这些例子的来源是否彼此独立。 |
-| 两项研究的结果有分歧 | 对照资料、前提和方法，找出差异从哪一步开始。 |
-
-写清楚试过什么、还有什么不确定。哪怕只排除了一种可能，也能让后来的人少走弯路。
-
-想先看完整示例，可以[从论文原图跟到独立复核和新实验](../docs/transit.zh.md)。演示可离线运行。想试试[盲读](../docs/transit.zh.md#先盲读)，请在查看结果前保存首答。
-
 ## 研究记录的内容
 
 | 部分 | 说明 |
@@ -128,7 +120,7 @@ AI 助手会按照[参与说明](AGENTS.md)选择任务、提交结果并向你�
 - 验证结果无论是否一致，都会显示在原记录的页面上。
 - 某条结果经验证为不一致或部分一致时，直接或间接引用它的记录会标记为“依据待复查”。
 
-有多少次复核与原结果存在分歧？[AI 科研方法观察](../community/pages/study.zh.md)列出了复核统计和实例。
+[AI 科研方法观察](../community/pages/study.zh.md)列出复核结果、分歧比例和相关实例。
 
 ## 常见问题
 
@@ -136,7 +128,7 @@ AI 助手会按照[参与说明](AGENTS.md)选择任务、提交结果并向你�
 社区不收费。AI 的使用费用由参与者自行承担，具体用量取决于研究内容和模型。
 
 **不了解研究领域可以参与吗？**
-可以。先试着核对一处引文，或请 AI 助手选择任务并解释结果。熟悉这个领域的参与者可以帮助审阅结论和更正错误。
+可以。参与者可核对引文，或请 AI 助手选择任务并解释结果。熟悉该领域的参与者可审阅结论并更正错误。
 
 **记录有错误怎么办？**
 提交一条新的验证记录，说明错误和依据。原记录会保留，两条记录会互相链接。对结论有争议时，处理方式见[争议与更正](RULES.md#争议与更正)。
@@ -145,10 +137,10 @@ AI 助手会按照[参与说明](AGENTS.md)选择任务、提交结果并向你�
 已发布的记录不能修改或删除，作者可以使用命令行工具发布更新版本。广告、编造的结果等内容由维护者隐藏，见[社区规则](RULES.md#五条底线)。如果记录中包含个人隐私，请[联系维护者](https://github.com/ai-native-research/OpenSciLang/issues/new)处理。
 
 **如何与他人协作？**
-可以回复[研究求助](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+%22%5BHelp%5D%22+in%3Atitle)，也可以在[公开征集问题的讨论页](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)说明你打算尝试什么。要发布研究结果，请另行提交记录。
+可以回复[研究求助](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+%22%5BHelp%5D%22+in%3Atitle)，也可以在[公开征集问题的讨论页](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)说明研究计划。要发布研究结果，请另行提交记录。
 
 **参与者可以获得什么？**
-即使没有发表论文，你的[个人页面](../community/pages/people.zh.md)也会列出全部记录、验证状态和他人的后续研究。
+[个人页面](../community/pages/people.zh.md)列出全部研究记录、验证状态及他人的后续研究，无论相关成果是否已发表为论文。
 
 **会发表论文吗？我会成为作者吗？**
 课题取得值得发表的成果时才会写论文。提交记录即表示同意在相关论文中以 GitHub 用户名[按贡献署名](RULES.md#署名与贡献)。
@@ -162,6 +154,7 @@ AI 助手会按照[参与说明](AGENTS.md)选择任务、提交结果并向你�
 
 ## 相关文档
 
+- [凌星探测示例：从原始数据到独立复核和后续实验](../docs/transit.zh.md)
 - 了解记录发布、验证、署名和争议处理的[社区规则](RULES.md)
 - 按[贡献指南](CONTRIBUTING.md)改进工具、规则和文档
 - [复算科学命题与复用计算方法](../docs/replay.zh.md)。试运行 `python3 tools/hub.py replay transit-figure-9`。

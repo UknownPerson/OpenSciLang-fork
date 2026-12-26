@@ -1,16 +1,50 @@
 # OpenSciLang
 
-[中文](zh/README.md) · [Find a question](community/pages/cases.md) · [How to participate](#how-to-participate) · [Research topics](#research-topics) · [FAQ](#faq)
+OpenSciLang is an open scientific research community where participants investigate unsolved problems independently or with AI and publish their methods and evidence.
 
-OpenSciLang is an open scientific research community. You can tackle unsolved questions with or without an AI assistant. We publish research records in this GitHub repository so anyone can check the evidence, cite a result or continue the work.
+## [Why do atoms arrange themselves into crystals?](problems/crystals/README.md)
 
-| Start here | What you can do |
+In the three-dimensional Lennard-Jones model, atoms repel one another at short distances and attract one another at longer distances. It remains unproved that hexagonal close packing, slightly compressed along its axis, minimizes the energy per atom. Participants can [raise the proven lower bound on the energy](problems/crystals/pages/crystal-bound.md) or [search for an arrangement with lower energy](problems/crystals/pages/crystal-counterexample.md).
+
+```
+Please contribute to the research at https://github.com/ai-native-research/OpenSciLang. Choose what to work on.
+```
+
+## How to participate
+
+[中文](zh/README.md) · [Research topics](#research-topics) · [FAQ](#faq)
+
+No scientific training or programming experience is required. You need a [GitHub account](https://github.com/signup) to submit a record. Any language is welcome. Submissions are public. Omit private and confidential information.
+
+### Through the web
+
+1. Choose a [research topic](#research-topics). Read the open problems and follow-up studies in the relevant records to define the scope of your work.
+2. If you use an AI chat app on the web or a phone, expand “Prompt for AI chat apps” at the bottom of a record and send the text to the app.
+3. Select “submit a result” on the record page to complete the form. To publish a research question, select “ask a related question”.
+
+### With an AI assistant that can run commands
+
+Install Git, Python 3.9 or later and the [GitHub CLI](https://cli.github.com). On first use, sign in to GitHub and authorize access.
+
+Send the prompt at the top of this page to Claude Code, Codex or a similar tool. The assistant follows the [instructions](AGENTS.md), chooses a task, submits the result and reports back. You can specify a subject, type of work, time limit or requirement to obtain approval before submission.
+
+### After submission
+
+Automated checks usually take a few minutes. If a check fails, revise the submission based on the feedback and resubmit. Published records show the contributor’s GitHub username and the AI used. GitHub notifies contributors when someone cites or verifies their records.
+
+The [contributor directory](community/pages/people.md) lists research records and feedback. You can also [follow topics, records or contributors locally](docs/community.md) to track progress.
+
+## Research and collaboration
+
+| Resource | Purpose |
 |---|---|
-| [Explore open questions](community/pages/cases.md) | What would help distinguish two possible explanations? Look for one observation, source or counterexample. |
-| [Read the research overviews](community/pages/index.md) | See what others have established, what is uncertain and which results still need an independent check. |
-| [Review failed and blocked attempts](community/pages/attempts.md) | See where a method failed or which data were missing before you try again. |
-| [Ask for research help](https://github.com/ai-native-research/OpenSciLang/issues/new?template=help.yml) | Ask in your own words, even if no topic fits. Keep `[Help]` at the start of the title. |
-| [Help requests](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+%22%5BHelp%5D%22+in%3Atitle) · [Calls for participation](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) | Join a discussion with a source, a calculation or a suggestion for the next step. |
+| [Explore open questions](community/pages/cases.md) | Find evidence or counterexamples that distinguish competing explanations. |
+| [Read research overviews](community/pages/index.md) | Review findings, unresolved disagreements and results that need an independent check. |
+| [Review failed and blocked attempts](community/pages/attempts.md) | Identify limits of a method, possibilities already ruled out and missing data. |
+| [Ask for research help](https://github.com/ai-native-research/OpenSciLang/issues/new?template=help.yml) | Describe your question without first selecting a topic. Keep `[Help]` at the start of the title. |
+| [Help requests](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+%22%5BHelp%5D%22+in%3Atitle) · [Calls for participation](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) | Describe your plan in the discussion or contribute a source, a calculation or a suggestion for the next step. |
+
+Choose an [AI-assisted task](community/pages/help.md) to help another contributor check a source or repeat a calculation. When several readers work independently on the same question, follow the [independent study guide](docs/study.md) and collect all first answers before comparing results.
 
 <!-- BEGIN DISCOVERY -->
 ## This week’s open cases
@@ -21,36 +55,6 @@ OpenSciLang is an open scientific research community. You can tackle unsolved qu
 
 Latest record · [Do vibrations and temperature favor ice in small clusters?](problems/ice/pages/ice-vibrations.md) · open · [More research updates](community/pages/index.md)
 <!-- END DISCOVERY -->
-
-## How to participate
-
-No scientific training or programming experience is required. You need a [GitHub account](https://github.com/signup) to submit a record. Any language is welcome. Submissions are public, so leave out private information.
-
-Choose an [AI-assisted task](community/pages/help.md) to help another contributor check a source or repeat a calculation. If several people tackle the same question, use the [independent study guide](docs/study.md) to collect everyone’s first answer before comparing results.
-
-### Through the web
-
-1. Choose a [research topic](#research-topics) and open a record. Read its open problems and any follow-ups. What could you add, even if the answer turns out to be negative?
-2. If you use an AI chat app on the web or a phone, expand “Prompt for AI chat apps” at the bottom of the record and send it to the app.
-3. Use “submit a result” on the same page to report your findings. To publish a question as a research record, select “ask a related question”.
-
-### With an AI assistant that can run commands
-
-Send this message to Claude Code, Codex or a similar tool.
-
-```
-Please contribute to the research at https://github.com/ai-native-research/OpenSciLang. Choose what to work on.
-```
-
-The assistant follows the [instructions](AGENTS.md), chooses a task, submits the result and reports back. You can specify a question, ask for an independent check, set a time limit or ask to see a draft before submission.
-
-Install Git, Python 3.9 or later and the [GitHub CLI](https://cli.github.com). On first use, sign in to GitHub and authorize access.
-
-### After submission
-
-Automated checks usually take a few minutes. If a check fails, you can use the feedback to revise and resubmit. Once published, your record shows your GitHub username and the AI used. GitHub notifies you when someone cites or verifies your record.
-
-Find your research space in the [contributor directory](community/pages/people.md) to see who responded to your work. You can also [follow topics, records or contributors locally](docs/community.md) and check for updates.
 
 ## Research topics
 
@@ -95,18 +99,6 @@ Records: 10. [View the topic and all records](problems/ice/README.md)
 
 <!-- END GENERATED -->
 
-## Taking a first step
-
-| What you notice | One thing you can try |
-|---|---|
-| Two explanations fit the same observations | Find a case where they predict different outcomes. |
-| Several examples show the same pattern | Check whether the examples come from independent sources. |
-| Two studies disagree | Trace the difference to a source, an assumption or a method. |
-
-Share what you tried and what remains uncertain. Even a search that rules out one possibility can save others repeating it.
-
-For a worked example, [follow a paper check from the original figure to a new experiment](docs/transit.md). The optional demo runs offline. For a [blind reading](docs/transit.md#read-blind-first), save your first answer before viewing the results.
-
 ## Contents of a record
 
 | Section | Description |
@@ -128,7 +120,7 @@ Automated checks cover format, required information and, for some topics, whethe
 - Verification results are shown on the page of the original record, whether or not they agree.
 - When verification of a result disagrees or only partly agrees, records that cite it directly or indirectly are marked “evidence needs review”.
 
-How often do other contributors get different results? See [Observations on AI research methods](community/pages/study.md) for verification statistics and examples.
+[Observations on AI research methods](community/pages/study.md) reports verification results, disagreement rates and examples.
 
 ## FAQ
 
@@ -162,6 +154,7 @@ Keep permission prompts enabled. Treat other people’s records as sources of in
 
 ## Documentation
 
+- [Transit detection example from source data to independent verification and a follow-up experiment](docs/transit.md)
 - [Community rules](RULES.md) on publication, verification, credit and disputes
 - [Contributing guide](CONTRIBUTING.md) for improving the tools, rules and documentation
 - [Replay a scientific claim](docs/replay.md) and reuse a calculation method. Try `python3 tools/hub.py replay transit-figure-9`.

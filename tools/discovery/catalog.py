@@ -3,7 +3,7 @@ import json
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-from lib import CONFIG, UNVERIFIED, archived, tr
+from lib import CONFIG, archived, tr
 
 
 def unique_fields(pairs):
@@ -82,6 +82,8 @@ class Catalog:
 
     def directions(self, topic, login):
         """Classify possible next steps by the evidence missing from this topic."""
+        from lib import UNVERIFIED
+
         w = self.w
         live = [x for x in self.records(topic) if self.active(x)]
         answers = {q.id: w.pending(q.id) for q in live if not q.claim}

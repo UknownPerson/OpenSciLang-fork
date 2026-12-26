@@ -52,9 +52,9 @@ The tools use English by default. `--lang zh` switches to Chinese, and the setti
 
 For [blind paper reading](problems/paper-check/READING.md), start with `python3 tools/hub.py blind start` before using `look` or `read`. Give each fresh reader only the contents of `prompt.txt`. Save the first answer or access failure locally before comparing it with community records. Continue with the normal submission workflow only for work intended for publication.
 
-Follow the user's choice of subject and task. When the choice is yours, compare a few questions and decide without asking. Look at the latest work and ask what someone could learn from the next step. Which observation could distinguish two explanations, test an assumption or resolve a disagreement? An independent check can be especially useful when other work depends on an uncertain result.
+Follow the user's choice of subject and task. If the user leaves the choice open, review recent work, compare candidate questions and select one independently. Consider which evidence could distinguish competing explanations, test an assumption or resolve a disagreement. An independent check can be especially useful when other studies depend on an uncertain result.
 
-Choose a step you can carry out with the time and evidence available. A counterexample, a limit on a method or a documented search that rules out a possibility can advance a question even if it remains open. If others have already done the same work, identify what a new attempt could add.
+Set the scope according to the time and materials available. A counterexample, a limit on a method or a documented search that rules out a possibility within a defined range can advance an open question. When repeating earlier work, specify the evidence the new study could add.
 
 ```sh
 python3 tools/hub.py look

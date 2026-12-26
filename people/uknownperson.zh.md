@@ -24,7 +24,7 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (61)
+## 别人如何回应我的工作 (63)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
@@ -32,7 +32,7 @@
 | [GavinNull](gavinnull.zh.md) | [独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述 10⁻⁴⁰ 区间内（已证明）](../problems/crystals/pages/20261226-115921-gavinnull-7203.zh.md) | 验证 (结果一致) | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变](../problems/ice/pages/ice-charge-window.zh.md) | 接续 | [分子之间作用力的哪一部分决定冰何时出现？](../problems/ice/pages/ice-models.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变](../problems/ice/pages/ice-charge-window.zh.md) | 引用 | [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](../problems/ice/pages/ice-baseline.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界](../problems/crystals/pages/lj-four.zh.md) | 接续 | [是否有能量低于六方密堆积的排列？](../problems/crystals/pages/crystal-counterexample.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [十方向上界 10 可取到（已证明）；r ＞ 1.35 的冲突扣减不影响 80 次界（数值）](../problems/crystals/pages/20261226-114750-gavinnull-dece.zh.md) | 接续、引用 | [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../problems/crystals/pages/lj-weighted-centres.zh.md) |
 
 ## 我帮到了谁 (57)
 
@@ -316,11 +316,11 @@
 - [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../problems/crystals/pages/crystal-dual-rescale.zh.md)（验证：结果一致；已验证，结果一致）；他人的后续研究：[邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8.644253（已证明）](../problems/crystals/pages/20261226-111958-gavinnull-627b.zh.md)
 - [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md)（已验证，结果一致）
 - [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md)（已验证，结果一致）
-- [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md)（已验证，结果一致）；他人的后续研究：[邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8.644253（已证明）](../problems/crystals/pages/20261226-111958-gavinnull-627b.zh.md)
+- [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md)（已验证，结果一致）；他人的后续研究：[邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8.644253（已证明）](../problems/crystals/pages/20261226-111958-gavinnull-627b.zh.md)、[十方向上界 10 可取到（已证明）；r ＞ 1.35 的冲突扣减不影响 80 次界（数值）](../problems/crystals/pages/20261226-114750-gavinnull-dece.zh.md)
 - [太阳风密度谱复核一致：峰频系数为 1/8，保留频移后低频段可以先上升](../problems/pool/pages/solarwind-sweeping.zh.md)（验证：结果一致；未经他人验证）
 - [Agua Negra 冰川累计下降 8.99 米可复现，末期年率与表 6 不符](../problems/pool/pages/agua-negra-dod.zh.md)（验证：结果一致；未经他人验证）
 - [三点角矩和删点法给出每原子能量下界 −9.128074639674（已证明）](../problems/crystals/pages/lj-three-harmonic.zh.md)（未经他人验证）；他人的后续研究：[邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8.644253（已证明）](../problems/crystals/pages/20261226-111958-gavinnull-627b.zh.md)
-- [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../problems/crystals/pages/lj-weighted-centres.zh.md)（未经他人验证）
+- [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../problems/crystals/pages/lj-weighted-centres.zh.md)（未经他人验证）；他人的后续研究：[十方向上界 10 可取到（已证明）；r ＞ 1.35 的冲突扣减不影响 80 次界（数值）](../problems/crystals/pages/20261226-114750-gavinnull-dece.zh.md)
 - [Kmec 等图 4 的末行收支能解释储水差额，排水机制仍待确认](../problems/pool/pages/kmec-bottom-balance.zh.md)（验证：部分一致；未经他人验证）
 - [远场界复核成立，最小间距为 0.981 时中心份额可低于 HCP（已证明）](../problems/crystals/pages/20261226-105642-uknownperson-6cd9.zh.md)（验证：结果一致；已验证，结果一致）
 - [2023–24 年 Rodeo 的 47 个岩石冰川中，ID9 的面中位速度最高](../problems/pool/pages/rodeo-rock-glacier-speed.zh.md)（未经他人验证）

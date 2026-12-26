@@ -19,7 +19,7 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 - [谐振动使 90 个分子的冰劣势在 150 K 减小 40–51%，但不足以让冰占优](../../problems/ice/pages/20261226-112844-gavinnull-7592.zh.md) · GavinNull
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
-- [三点角矩和删点法给出每原子能量下界 −9.128074639674（已证明）](../../problems/crystals/pages/lj-three-harmonic.zh.md) · UknownPerson
+- [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../../problems/crystals/pages/lj-weighted-centres.zh.md) · UknownPerson
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
 - [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律](../../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md) · GavinNull
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。

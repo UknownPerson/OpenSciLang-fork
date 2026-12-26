@@ -14769,7 +14769,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16154,7 +16154,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -16314,7 +16314,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -16695,7 +16695,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/lj-neighbor-shell.md"
  },
  {
@@ -17151,7 +17151,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/lj-three-harmonic.md"
  },
  {
@@ -17368,7 +17368,7 @@
    "solution.json",
    "solution96.json"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/lj-weighted-centres.md"
  },
  {
@@ -17897,6 +17897,33 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/lj-four.md"
+ },
+ {
+  "id": "20261226-114750-gavinnull-dece",
+  "problem": "crystals",
+  "title": "十方向上界 10 可取到（已证明）；r > 1.35 的冲突扣减不影响 80 次界（数值）",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-114750",
+  "up": "lj-weighted-centres",
+  "uses": [
+   "lj-weighted-centres",
+   "lj-neighbor-shell"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "check_ten.py",
+   "limits.py",
+   "limits.txt",
+   "ten.json"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-114750-gavinnull-dece.md"
  },
  {
   "id": "lj-nine-directions",

@@ -315,6 +315,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 Results cited directly or indirectly that have not been verified by others: 2.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["The ten-direction bound 10 is attained (proved); conflict charges beyond r = 1.35 do not affect the degree-80 bound (numerical)"](20261226-114750-gavinnull-dece.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:47 |
+
 ## Cited by
 
 - [A sharp nine-direction bound in three dimensions for angles in [57.995,62.030] or [95.970,180] degrees (proved)](lj-nine-directions.md)

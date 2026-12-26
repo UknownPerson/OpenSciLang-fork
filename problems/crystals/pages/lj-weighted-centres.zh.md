@@ -313,6 +313,12 @@ python tools/hub.py replay lj-weighted-centres --strict --auto-mutate
 
 直接和间接引用的结果中，有 2 条未经他人验证。
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [十方向上界 10 可取到（已证明）；r ＞ 1.35 的冲突扣减不影响 80 次界（数值）](20261226-114750-gavinnull-dece.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 11:47 |
+
 ## 被引用
 
 - [近角 57.995°–62.030°、远角至少 95.970° 的九点锐界（已证明）](lj-nine-directions.zh.md)

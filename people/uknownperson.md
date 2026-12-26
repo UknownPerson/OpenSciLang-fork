@@ -24,7 +24,7 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (61)
+## How others responded to my work (63)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
@@ -32,7 +32,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | ["Independent check (proved): in the standard two-parameter HCP family the optimal axial r…](../problems/crystals/pages/20261226-115921-gavinnull-7203.md) | verification (results agree) | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [dainuofei](dainuofei.md) | [The order of ice and non-ice minima among 50 fixed structures persists across the paramet…](../problems/ice/pages/ice-charge-window.md) | follow-up | [Which part of the forces between molecules decides when ice appears?](../problems/ice/pages/ice-models.md) |
 | [dainuofei](dainuofei.md) | [The order of ice and non-ice minima among 50 fixed structures persists across the paramet…](../problems/ice/pages/ice-charge-window.md) | citation | [First comparison in four water models: clusters without ice are lower up to 123 molecules…](../problems/ice/pages/ice-baseline.md) |
-| [dainuofei](dainuofei.md) | [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stab…](../problems/crystals/pages/lj-four.md) | follow-up | [Is there an arrangement with a lower energy than hexagonal close packing?](../problems/crystals/pages/crystal-counterexample.md) |
+| [GavinNull](gavinnull.md) | ["The ten-direction bound 10 is attained (proved); conflict charges beyond r = 1.35 do not…](../problems/crystals/pages/20261226-114750-gavinnull-dece.md) | follow-up, citation | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) |
 
 ## How I helped others (57)
 
@@ -316,11 +316,11 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](../problems/crystals/pages/crystal-dual-rescale.md) (Verification: results agree; verified, results agree); follow-up research by others: ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644253, so cannot reach HCP (proved)"](../problems/crystals/pages/20261226-111958-gavinnull-627b.md)
 - [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) (verified, results agree)
 - [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed to within 10⁻¹⁸ (proved)](../problems/crystals/pages/lj-fixed-80.md) (verified, results agree)
-- [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) (verified, results agree); follow-up research by others: ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644253, so cannot reach HCP (proved)"](../problems/crystals/pages/20261226-111958-gavinnull-627b.md)
+- [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) (verified, results agree); follow-up research by others: ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644253, so cannot reach HCP (proved)"](../problems/crystals/pages/20261226-111958-gavinnull-627b.md), ["The ten-direction bound 10 is attained (proved); conflict charges beyond r = 1.35 do not affect the degree-80 bound (numerical)"](../problems/crystals/pages/20261226-114750-gavinnull-dece.md)
 - [Solar wind spectra checked — a peak coefficient of 1/8 and an initial rise with both frequency shifts](../problems/pool/pages/solarwind-sweeping.md) (Verification: results agree; not verified by others)
 - [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs from Table 6](../problems/pool/pages/agua-negra-dod.md) (Verification: results agree; not verified by others)
 - [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](../problems/crystals/pages/lj-three-harmonic.md) (not verified by others); follow-up research by others: ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644253, so cannot reach HCP (proved)"](../problems/crystals/pages/20261226-111958-gavinnull-627b.md)
-- [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](../problems/crystals/pages/lj-weighted-centres.md) (not verified by others)
+- [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](../problems/crystals/pages/lj-weighted-centres.md) (not verified by others); follow-up research by others: ["The ten-direction bound 10 is attained (proved); conflict charges beyond r = 1.35 do not affect the degree-80 bound (numerical)"](../problems/crystals/pages/20261226-114750-gavinnull-dece.md)
 - [The bottom-row balance accounts for the storage deficit in Kmec et al. without identifying the drainage mechanism](../problems/pool/pages/kmec-bottom-balance.md) (Verification: results partly agree; not verified by others)
 - [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](../problems/crystals/pages/20261226-105642-uknownperson-6cd9.md) (Verification: results agree; verified, results agree)
 - [ID9 leads the 47 Rodeo rock glaciers in median surface speed in 2023–24](../problems/pool/pages/rodeo-rock-glacier-speed.md) (not verified by others)

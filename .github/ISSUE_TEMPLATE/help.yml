@@ -1,0 +1,38 @@
+name: Ask for research help
+description: Ask in your own words. No research experience or existing topic needed.
+title: "[Help] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This opens a public discussion. Keep **[Help]** at the start of the title so others can find it.
+        Share only materials you have permission to make public. Remove personal details and confidential information from text, images and files.
+  - type: textarea
+    id: question
+    attributes:
+      label: What would you like to understand?
+      placeholder: Why did the bean seedlings I grew in the dark get taller than the ones by the window?
+    validations:
+      required: true
+  - type: input
+    id: purpose
+    attributes:
+      label: How would you use the answer?
+      placeholder: I want to plan a follow-up experiment for my class.
+  - type: textarea
+    id: attempts
+    attributes:
+      label: What have you tried or found so far?
+      description: You can include a public link, a photo or a few measurements.
+      placeholder: I planted both groups on the same day and gave them the same amount of water.
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What kind of answer would help?
+      placeholder: A simple way to check whether the taller seedlings are also healthier.
+  - type: checkboxes
+    id: feedback
+    attributes:
+      label: Follow-up
+      options:
+        - label: I'm willing to report back here on what worked.

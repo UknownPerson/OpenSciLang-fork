@@ -3,6 +3,7 @@
 
   python3 tools/hub.py demo --lang zh            离线复算凌星论文图 9 和分组实验
   python3 tools/hub.py start --lang zh           配置账号，创建分叉和分支
+  python3 tools/hub.py discover [cases|attempts] 查找研究求助、悬案或受阻的尝试
   python3 tools/hub.py look                      查看研究进展和可以开展的工作
       以下选项用于记录用户的要求，未指定的不需要填写：
       --where 编号       限定在某条记录及其后续研究的范围内
@@ -15,6 +16,7 @@
   python3 tools/hub.py blind start [编号]        论文复核：生成独立题面，保存首答后对照
   python3 tools/hub.py write --about 编号        提交验证结果，或解决某个问题
   python3 tools/hub.py write --from 编号         提交后续研究的结果
+      --inconclusive          记录未得到结论的尝试
       --ask              提出问题，不包含研究结果
       --name war-names   自定义记录编号
   python3 tools/hub.py write --new 编号          创建新课题，由维护者审核
@@ -34,6 +36,7 @@ from datetime import datetime, timezone
 import submission
 import check as checker
 import methods, replay, science
+from discovery import cli as discovery
 from lib import archived, ROOT, CONFIG, REASONS, UNVERIFIED, LANGS, attached, hide, problems, saved, size_text, tr, use, word, world
 
 UP = CONFIG["repo"]
@@ -41,6 +44,7 @@ ENGLISH = """Command-line tool for taking part in the research. Each command end
 
   python3 tools/hub.py demo                      replay the transit paper and follow-up offline
   python3 tools/hub.py start                     set up the account, create a fork and a branch
+  python3 tools/hub.py discover [cases|attempts] explore open questions or past attempts
   python3 tools/hub.py look                      show progress and work that can be done
       The following options record the user's requests. Leave out anything not specified:
       --where ID         limit the work to a record and its follow-up research
@@ -53,6 +57,7 @@ ENGLISH = """Command-line tool for taking part in the research. Each command end
   python3 tools/hub.py blind start [ID]          paper checks: save first answers before comparison
   python3 tools/hub.py write --about ID          submit a verification, or the solution to a problem
   python3 tools/hub.py write --from ID           submit the result of follow-up research
+      --inconclusive          record an inconclusive attempt
       --ask              ask a question, without a result
       --name war-names   choose the ID of the new record
   python3 tools/hub.py write --new ID            create a topic; reviewed by a maintainer
@@ -188,6 +193,12 @@ def pick(items, weigh, who, salt):
     """从优先级最高的三条中按账号和日期选取一条。"""
     best = sorted(turn(items, who, salt), key=weigh)[:3]
     return turn(best, who, salt)[0] if best else None
+
+
+def cmd_discover(a):
+    if a.lang:
+        use(a.lang)
+    discovery.run(world(), a)
 
 
 def cmd_look(a):
@@ -511,6 +522,8 @@ def cmd_write(a):
     me = login()
     if not me:
         sys.exit(tr("请先运行 python3 tools/hub.py start --lang zh", "Run python3 tools/hub.py start first"))
+    if a.inconclusive and (not a.up or a.ask or a.new):
+        sys.exit(tr("--inconclusive 仅用于 --from 的研究结果", "Use --inconclusive only with a follow-up result (--from)"))
     if a.new:
         return new_topic(me, a.new)
     if a.ongoing and not a.ask:
@@ -531,7 +544,7 @@ def cmd_write(a):
     if a.name and a.name in w.entries:
         sys.exit(tr(f"编号 {a.name} 已存在，请更换", f"ID {a.name} already exists. Choose another"))
     xid = a.name or f"{now}-{me.lower()}-{secrets.token_hex(2)}"
-    more = ""
+    more = "kind: 未得到结论\n" if a.inconclusive else ""
     if a.about:
         more += tr(f"about: {target.id}\nresult: 【选填一项：holds 一致或已解决 / fails 不一致 / partly 部分一致 / replaces 更新自己的记录】\nredid: 【实际验证的范围】\n", f"about: {target.id}\nresult: 【choose one: holds (agrees or solved) / fails (disagrees) / partly (partly agrees) / replaces (updates your own record)】\nredid: 【what was actually verified】\n")
     more += tr("title_en: 【标题的英文翻译】\n", "")
@@ -838,6 +851,7 @@ def main():
     n.add_argument("--lang", choices=LANGS, help=tr("仅本次使用", "For this run only"))
     n.add_argument("--json", action="store_true")
     s.add_parser("start").add_argument("--lang", choices=LANGS)
+    discovery.configure(s.add_parser("discover"))
     for name in ("papers", "blind"):
         parser = s.add_parser(name)
         if sys.argv[1:2] == [name]:
@@ -859,6 +873,7 @@ def main():
     n.add_argument("--clear", action="store_true")
     s.add_parser("read").add_argument("id")
     n = s.add_parser("write"); n.add_argument("--about"); n.add_argument("--from", dest="up"); n.add_argument("--new"); n.add_argument("--ask", action="store_true"); n.add_argument("--ongoing", action="store_true"); n.add_argument("--name")
+    n.add_argument("--inconclusive", action="store_true", help=tr("记录未得到结论的尝试", "Record an inconclusive attempt"))
     n = s.add_parser("claim")
     n.add_argument("id")
     g = n.add_mutually_exclusive_group()
@@ -887,7 +902,7 @@ def main():
     try:
         globals()["cmd_" + a.cmd](a)
     except (ValueError, OSError) as e:
-        if a.cmd in ("demo", "claim", "methods", "replay") and getattr(a, "json", False):
+        if a.cmd in ("demo", "discover", "claim", "methods", "replay") and getattr(a, "json", False):
             print(json.dumps({"error": str(e)}, ensure_ascii=False))
             sys.exit(1)
         sys.exit(tr(f"操作失败：{e}", f"Failed: {e}"))

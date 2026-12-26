@@ -23,6 +23,7 @@ body:
         - "Verification: results disagree"
         - "Verification: results partly agree"
         - Problem solved
+        - Inconclusive attempt
     validations:
       required: true
   - type: input

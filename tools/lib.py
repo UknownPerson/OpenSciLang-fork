@@ -408,7 +408,7 @@ class World:
     def result(self, e):
         """验证结论的显示文字。"""
         old = self.entries.get(e.get("about"))
-        return "解决了该问题" if e.get("result") == "holds" and old and not old.claim else RESULTS.get(e.get("result"), "")
+        return "解决了该问题" if e.get("result") == "holds" and old and not old.hidden and not old.claim else RESULTS.get(e.get("result"), "")
 
     def closed(self, xid, today):
         """这条记录或上级记录已过的截止日期。"""

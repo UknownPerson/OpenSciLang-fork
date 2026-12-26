@@ -4,9 +4,11 @@ name: Update pages
 on:
   workflow_call:
   workflow_dispatch:
+  schedule:
+    - cron: "17 1 * * 1"  # Rotate the weekly selection, even without new submissions.
   push:
     branches: [main]
-    paths: ["problems/**", "tools/**", ".github/**"]
+    paths: ["problems/**", "tools/**", ".github/**", "community.json", "README.md", "zh/README.md"]
 
 permissions: {}
 
@@ -16,6 +18,7 @@ concurrency:
 
 jobs:
   refresh:
+    if: ${{ !github.event.repository.fork }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:

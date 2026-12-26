@@ -1,0 +1,38 @@
+name: 中文｜研究求助
+description: 用自己的话提问即可，无需研究经验，也不必先找到对应课题。
+title: "[Help] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这里是公开讨论区。请保留标题开头的 **[Help]**，方便大家搜索。
+        只分享你有权公开的资料。请先删除文字、图片和文件中的个人信息及保密内容。
+  - type: textarea
+    id: question
+    attributes:
+      label: 你想弄清楚什么？
+      placeholder: 为什么我放在暗处的豆苗比窗边的长得高？
+    validations:
+      required: true
+  - type: input
+    id: purpose
+    attributes:
+      label: 你打算怎么用这个答案？
+      placeholder: 我想为班里的同学设计下一次实验。
+  - type: textarea
+    id: attempts
+    attributes:
+      label: 你试过什么，或发现了什么？
+      description: 可以附上公开链接、照片或几组测量数据。
+      placeholder: 两组豆苗是同一天种的，每次浇的水也一样多。
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 什么样的结果能帮到你？
+      placeholder: 希望有个简单的办法，能判断长得更高的豆苗是不是也更健康。
+  - type: checkboxes
+    id: feedback
+    attributes:
+      label: 后续反馈
+      options:
+        - label: 我愿意回来分享哪些建议有用。

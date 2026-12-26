@@ -134,6 +134,8 @@ class Flow(unittest.TestCase):
 
     def test_generated(self):
         put("problems/oracle-bones/pages/way.md", "修改")
+        put("community/pages/cases.zh.md", "修改")
+        self.assertTrue(check.GENERATED.fullmatch("community/pages/cases.zh.md"))
         self.bad("自动生成")
 
     def test_link_file(self):
@@ -570,6 +572,13 @@ class Web(unittest.TestCase):
         x, errors = self.form(QUESTION)
         self.assertEqual((errors, x.claim, x.get("from"), x.get("call"), x.gap), ([], False, "way", "yes", "列出重复的卜辞，并说明判断方法"))
 
+    def test_inconclusive_is_a_follow_up_not_a_refutation(self):
+        for form, key, value in [(FORM, "提交类型", "未得到结论的尝试"),
+                                 (FORM_EN, "Type of submission", "Inconclusive attempt")]:
+            x, errors = self.form(form, **{key: value})
+            self.assertEqual((errors, x.claim, x.get("from"), x.get("kind")), ([], True, "way", "未得到结论"))
+            self.assertFalse(x.get("about") or x.get("result"))
+
     def test_wrong_type(self):
         self.assertIn("不是问题", "".join(self.form(相关记录编号=self.first, 提交类型="解决了该问题")[1]))
         self.assertIn("不是研究结果", "".join(self.form(提交类型="验证：结果一致")[1]))
@@ -655,7 +664,7 @@ class Languages(unittest.TestCase):
             return path.as_posix().removeprefix("zh/").replace(".zh.md", ".md")
 
         def shape(path):
-            text = re.sub(r"<!-- BEGIN.*?END GENERATED -->", "", path.read_text(encoding="utf-8"), flags=re.S)
+            text = re.sub(r"<!-- BEGIN (GENERATED|DISCOVERY) -->.*?<!-- END \1 -->", "", path.read_text(encoding="utf-8"), flags=re.S)
             lines = text.splitlines()
             links = [target(path, x.split("#")[0]) for x in re.findall(r"\]\(([^)#][^)]*)\)", text)]
             return dict(

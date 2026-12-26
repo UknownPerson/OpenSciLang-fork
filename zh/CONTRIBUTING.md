@@ -8,6 +8,28 @@
 
 已发布的记录不能修改。发现错误时，请在该记录的页面上选择“提交研究结果”，或运行 `python3 tools/hub.py write --about 编号`，提交验证记录。
 
+## 研究求助与证据导读
+
+日常问题可用[研究求助表单](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-help.yml)提出，请保留标题开头的 `[Help]`。形成具体的研究问题或结果后，请[正式提交研究记录](README.md#参与方式)，再回到原讨论贴出链接，反馈哪些建议有用。
+
+用以下只读命令在本地记录中查找科学悬案和受阻尝试。可用 `--topic` 筛选课题、`--search` 搜索关键词、`--json` 导出结构化结果。
+
+```sh
+python3 tools/hub.py discover cases
+python3 tools/hub.py discover attempts --topic crystals
+```
+
+要分享未得出结论的尝试，请在结果表单选择“未得到结论的尝试”，或运行 `python3 tools/hub.py write --from 编号 --inconclusive`。写明试过的方法、依据、遇到的障碍及值得重试的条件。这会生成标有 `kind: 未得到结论` 的后续研究，不计入验证结果。
+
+科学悬案、研究综述和受阻尝试的证据导读经编辑审核后，由维护者存入 `tools/discovery/notes/<topic>.json`。导读不改变验证状态。
+
+JSON 根对象以当前有效的真实记录编号为键。每条导读中，除 `sources` 外，各字段均为 `[中文, English]`。
+
+- 必填字段为 `finding`（证据表明什么）和 `next`（下一步尝试）。
+- 可选字段为 `case`（未决问题）、`limit`（具体受阻原因）和 `sources`（其他来源记录的编号列表）。填写 `limit` 时，在 `next` 中说明重试条件。
+
+首页每周轮换最多三个悬案，优先展示编辑推荐的题目。每周一（UTC）及主分支有相关改动时自动构建页面，请勿手动修改 `community/pages/`。
+
 ## 提议新课题
 
 可以[填写表单](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-topic.yml)提出想法，也可以按照[新课题说明](../problems/README.zh.md)准备完整的课题。

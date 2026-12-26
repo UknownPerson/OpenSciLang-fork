@@ -35,7 +35,6 @@
 | 2021 | [Reducing cloud contamination in aerosol optical depth (AOD) measurements](https://doi.org/10.5194/amt-14-2787-2021)  | `aerosol-3904c0a9a49d` | [1](../../../pool/pages/legacy-5f2f0f89070b.zh.md) |
 | 2021 | [Theoretical Uncertainty Analysis of Satellite Retrieved Aerosol Optical Depth Associated with Surface Albedo and Aerosol Optical Properties](https://doi.org/10.3390/rs13030344)  | `aerosol-2f0f61aeec15` | [1](../../../pool/pages/legacy-d3ebb1a9c2b9.zh.md) |
 | 2020 | [Daytime and nighttime aerosol optical depth implementation in CÆLIS](https://doi.org/10.5194/gi-9-417-2020)  | `aerosol-06e8388646d6` | [1](../../../pool/pages/legacy-d8df68f2ccc5.zh.md) |
-| 2019 | [Nocturnal aerosol optical depth measurements with modified sky radiometer POM-02 using the moon as a light source](https://doi.org/10.5194/amt-12-6465-2019)  | `aerosol-4e244aca83a1` | [1](../../../pool/pages/legacy-cf34ad119d61.zh.md) |
 
 ## 其他候选论文
 
@@ -245,6 +244,7 @@
 | 2019 | [How should we aggregate data? Methods accounting for the numerical distributions, with an assessment of aerosol optical depth](https://doi.org/10.5194/acp-19-15023-2019)  | `aerosol-1c3ece17778f` | — |
 | 2019 | [Is positive correlation between cloud droplet effective radius and aerosol optical depth over land due to retrieval artifacts or real physical processes?](https://doi.org/10.5194/acp-19-8879-2019)  | `aerosol-3d9084bcd125` | — |
 | 2019 | [Large contribution of meteorological factors to inter-decadal changes in regional aerosol optical depth](https://doi.org/10.5194/acp-19-10497-2019)  | `aerosol-95f6b5690a03` | — |
+| 2019 | [Nocturnal aerosol optical depth measurements with modified sky radiometer POM-02 using the moon as a light source](https://doi.org/10.5194/amt-12-6465-2019)  | `aerosol-4e244aca83a1` | [1](../../../pool/pages/legacy-cf34ad119d61.zh.md) |
 | 2019 | [Quantitative Aerosol Optical Depth Detection during Dust Outbreaks from Meteosat Imagery Using an Artificial Neural Network Model](https://doi.org/10.3390/rs11091022)  | `aerosol-9c66584c92ee` | — |
 | 2019 | [Retrieval of High Spatial Resolution Aerosol Optical Depth from HJ-1 A/B CCD Data](https://doi.org/10.3390/rs11070832)  | `aerosol-37dd90fcd32b` | — |
 | 2019 | [Satellite-Derived Correlation of SO2, NO2, and Aerosol Optical Depth with Meteorological Conditions over East Asia from 2005 to 2015](https://doi.org/10.3390/rs11151738)  | `aerosol-7b3e00940d1d` | — |

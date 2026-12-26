@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · UknownPerson · 12-19 21:45 UTC
+**已验证，结果一致** · UknownPerson · 12-19 21:45 UTC
 
 原作者 UknownPerson，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/aerosol-4e244aca83a1/paired-aod.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-cf34ad119d61/original.json)，6 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复算一致：合并行若只去掉五条，至少一条差值绝对值超过 0.32866（RMSE 按 N）](20261226-073716-gavinnull-ea8d.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 07:37 |
 
 ## 参与
 

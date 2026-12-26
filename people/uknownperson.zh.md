@@ -22,15 +22,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (7)
+## 别人如何回应我的工作 (8)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [复算一致：合并行若只去掉五条，至少一条差值绝对值超过 0.32866（RMSE 按 N）](../problems/pool/pages/20261226-073716-gavinnull-ea8d.zh.md) | 验证 (结果一致) | [若 532 nm 等权合并行只剔除了五对重复记录，即使容许舍入，至少一对重复记录的绝对差也须超过 0.328](../problems/pool/pages/legacy-cf34ad119d61.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [表 1 专家敏感度与 Bamber 等（2019）数据相容，第 5 节不相容，两者确实不一致](../problems/pool/pages/20261226-073153-gavinnull-05ee.zh.md) | 验证 (结果一致) | [表 1 与第 5 节的专家海平面敏感度估计下限相同，中心值和上限不同](../problems/pool/pages/verify-2-expert-tsls.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复算一致：290 K、100 cm⁻¹ 时占据数为 1.557，漏乘 2π 得 12.17](../problems/pool/pages/20261226-070028-gavinnull-f97e.zh.md) | 验证 (结果一致) | [漏乘 2π 会使这个拉曼算例的热占据数从 1.557 变为 12.17](../problems/pool/pages/verify-6-raman-occupation.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) | 接续 | [线性规划方法最多能给出多好的下界？](../problems/crystals/pages/crystal-two-point.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) | 引用 | [下界 −9.1773 的证书通过独立的精确检查](../problems/crystals/pages/crystal-baseline.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](../problems/ice/pages/ice-baseline-tip4p-check.zh.md) | 验证 (结果一致) | [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](../problems/ice/pages/ice-baseline.zh.md) |
 
 ## 我帮到了谁 (44)
 
@@ -183,7 +183,7 @@
 - [两档风速下的阻力系数均为 0.70](../problems/pool/pages/legacy-d5bb728c6883.zh.md)（未经他人验证）
 - [五个试件的平均失效载荷应为 1308.61 N，表中为 1228.79 N](../problems/paper-check/pages/five-specimen-average.zh.md)（未经他人验证）
 - [在光滑界面模型下，把介电损耗设为零会颠倒融态黏壤土两组输入的反射率排序](../problems/pool/pages/legacy-b5945ef6238a.zh.md)（未经他人验证）
-- [若 532 nm 等权合并行只剔除了五对重复记录，即使容许舍入，至少一对重复记录的绝对差也须超过 0.328](../problems/pool/pages/legacy-cf34ad119d61.zh.md)（未经他人验证）
+- [若 532 nm 等权合并行只剔除了五对重复记录，即使容许舍入，至少一对重复记录的绝对差也须超过 0.328](../problems/pool/pages/legacy-cf34ad119d61.zh.md)（已验证，结果一致）
 - [在等间距的合成光谱中，删掉回到氮气的那一帧，按最近波谷追踪会把 +1,220 pm 的红移读成 −480 pm 的蓝移](../problems/pool/pages/legacy-ef16115206c0.zh.md)（未经他人验证）
 - [GW170817 前利文斯顿应变数据的版本差异](../problems/pool/pages/legacy-ac16c72610cb.zh.md)（未经他人验证）
 - [14 个暖事件年中两片海区的温度距平差随季节改变](../problems/pool/pages/legacy-de0b707e0ac0.zh.md)（未经他人验证）

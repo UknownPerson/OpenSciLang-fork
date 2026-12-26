@@ -22,15 +22,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (7)
+## How others responded to my work (8)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | ["Recheck holds: if the merged row only drops five rows, one dropped difference exceeds 0.…](../problems/pool/pages/20261226-073716-gavinnull-ea8d.md) | verification (results agree) | [If removing five equally weighted duplicate pairs explains the 532 nm totals, at least on…](../problems/pool/pages/legacy-cf34ad119d61.md) |
 | [GavinNull](gavinnull.md) | [Table 1's expert TSLS of 0.47 ［0.33–0.85］ is numerically compatible with Bamber et al. (2…](../problems/pool/pages/20261226-073153-gavinnull-05ee.md) | verification (results agree) | [Table 1 and Section 5 disagree on the central estimate and upper limit of expert sea leve…](../problems/pool/pages/verify-2-expert-tsls.md) |
 | [GavinNull](gavinnull.md) | [Independent recheck holds — at 290 K and 100 cm⁻¹ the Bose occupation is 1.557, and dropp…](../problems/pool/pages/20261226-070028-gavinnull-f97e.md) | verification (results agree) | [Omitting 2π changes the Bose occupation at 290 K and 100 cm⁻¹ from 1.557 to 12.17](../problems/pool/pages/verify-6-raman-occupation.md) |
 | [GavinNull](gavinnull.md) | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) | follow-up | [What is the best lower bound that linear programming can give?](../problems/crystals/pages/crystal-two-point.md) |
 | [GavinNull](gavinnull.md) | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) | citation | [The certificate for the lower bound −9.1773 passes an independent exact check](../problems/crystals/pages/crystal-baseline.md) |
-| [GavinNull](gavinnull.md) | ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduc…](../problems/ice/pages/ice-baseline-tip4p-check.md) | verification (results agree) | [First comparison in four water models: clusters without ice are lower up to 123 molecules…](../problems/ice/pages/ice-baseline.md) |
 
 ## How I helped others (44)
 
@@ -183,7 +183,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Two wind speeds give the same drag coefficient, 0.70. Three synthetic curves through both points yield three different local damping terms when the full force is linearized.](../problems/pool/pages/legacy-d5bb728c6883.md) (not verified by others)
 - ["The average failure load of five specimens should be 1308.61 N, while the table gives 1228.79 N"](../problems/paper-check/pages/five-specimen-average.md) (not verified by others)
 - [In a smooth-interface model, ignoring dielectric loss reverses the reflectance ranking for thawed clay loam. Changing just one real component from 21.7 to 20.0 removes the reversal.](../problems/pool/pages/legacy-b5945ef6238a.md) (not verified by others)
-- [If removing five equally weighted duplicate pairs explains the 532 nm totals, at least one duplicate must have an absolute difference above 0.328, even allowing for rounding.](../problems/pool/pages/legacy-cf34ad119d61.md) (not verified by others)
+- [If removing five equally weighted duplicate pairs explains the 532 nm totals, at least one duplicate must have an absolute difference above 0.328, even allowing for rounding.](../problems/pool/pages/legacy-cf34ad119d61.md) (verified, results agree)
 - [In a synthetic spectrum with evenly spaced valleys, removing the nitrogen frame turns a +1,220 pm shift into an apparent −480 pm shift under nearest-valley tracking.](../problems/pool/pages/legacy-ef16115206c0.md) (not verified by others)
 - [Near GW170817, the 80–160 Hz mean square of the strain difference between releases is about 253,000 times the largest Livingston control with sin⁴ weights. This flagged window is for instrument checks only.](../problems/pool/pages/legacy-ac16c72610cb.md) (not verified by others)
 - [For 14 fixed warm-event years, a two-region temperature contrast separates the two groups in July–September. In October–December the groups overlap and three years change sign.](../problems/pool/pages/legacy-de0b707e0ac0.md) (not verified by others)

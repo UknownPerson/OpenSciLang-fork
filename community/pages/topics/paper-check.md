@@ -80,8 +80,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- ["Recheck holds: if the merged row only drops five rows, one dropped difference exceeds 0.32866 (RMSE over N)"](../../../problems/pool/pages/20261226-073716-gavinnull-ea8d.md) · Verification: results agree; not verified by others
 - [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero pressure](../../../problems/pool/pages/pig-pressure-power.md) · Verification: results partly agree; not verified by others
 - ["Han et al. (2021) TP ETa: whole-plateau, spring and summer trends not significant under the paper's own t test (p ≈ 0.10–0.16); West and East trends remain significant"](../../../problems/pool/pages/20261226-072815-gavinnull-43d4.md) · Verification: results partly agree; not verified by others
 - ["Two-gap bound γλ ≥ 1323/425 ≈ 3.113 holds; the quoted 1.8 likely refers to a 34 K data point above the model Tc"](../../../problems/pool/pages/20261226-065549-gavinnull-2e1e.md) · Verification: results agree; not verified by others
 - [Table 4 volume columns match rounded rates times end-of-period clean-ice area; a paired-ratio test strongly favours rounded inputs but cannot identify the calculation, a…](../../../problems/pool/pages/20261226-062456-gavinnull-6d2a.md) · Verification: results agree; not verified by others
-- ["Verification of the revised CO2-reduction branching benchmark: Fig. 5 readings, exact balances and the replicate-averaging caveat reproduce"](../../../problems/pool/pages/20261226-062104-gavinnull-7dc4.md) · Verification: results agree; not verified by others

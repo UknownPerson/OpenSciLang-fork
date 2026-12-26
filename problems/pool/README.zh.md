@@ -45,7 +45,7 @@
 | 领域 | 论文 | 记录 | 未经他人验证 |
 |---|---:|---:|---:|
 | [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 22 |
-| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 156 |
+| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 155 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 52 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 39 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 31 |
@@ -58,6 +58,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复算一致：合并行若只去掉五条，至少一条差值绝对值超过 0.32866（RMSE 按 N）](pages/20261226-073716-gavinnull-ea8d.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 07:37 |
 | [表 1 专家敏感度与 Bamber 等（2019）数据相容，第 5 节不相容，两者确实不一致](pages/20261226-073153-gavinnull-05ee.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 07:31 |
 | [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](pages/pig-pressure-power.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-26 07:28 |
 | [按原文 t 检验，全区和春夏趋势不显著（p≈0.10–0.16），东西两区仍显著](pages/20261226-072815-gavinnull-43d4.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 07:28 |
@@ -77,7 +78,6 @@
 | [功率归一化平均绝对误差同为 5%，日电量误差可为 0 和 −20%](pages/cross-6-daily-energy.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:55 |
 | [按通常四舍五入，两组电流密度都算不出 30.98% 的效率](pages/cross-6-pce-rounding.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:55 |
 | [沿用同一有符号波速，非零振幅和频率的行波不满足式（10）](pages/cross-1-wave-residual.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
-| [库珀对间距增大 10% 时，线性近似高估能量降幅 10%](pages/cross-0-coulomb.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
 
 ## 参与
 

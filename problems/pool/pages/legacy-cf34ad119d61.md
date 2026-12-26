@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · UknownPerson · 12-19 21:45 UTC
+**verified, results agree** · UknownPerson · 12-19 21:45 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/aerosol-4e244aca83a1/paired-aod.json).
 
@@ -36,6 +36,12 @@ This record is written in Chinese. Original title: 若 532 nm 等权合并行只
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-cf34ad119d61/original.json), 6 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Recheck holds: if the merged row only drops five rows, one dropped difference exceeds 0.32866 (RMSE over N)"](20261226-073716-gavinnull-ea8d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:37 |
 
 ## Participate
 

@@ -88,7 +88,7 @@ Papers **10,000** · Papers linked to records **467** · Excluded from default s
 | [Soil moisture](moisture.md) | 286 | 15 | [13](moisture.md#pending) |
 | [Precipitation](rain.md) | 238 | 17 | [15](rain.md#pending) |
 | [Evapotranspiration](evap.md) | 286 | 23 | [20](evap.md#pending) |
-| [Aerosol optical depth](aerosol.md) | 285 | 22 | [21](aerosol.md#pending) |
+| [Aerosol optical depth](aerosol.md) | 285 | 22 | [20](aerosol.md#pending) |
 | [Ground motion](quake.md) | 131 | 8 | [8](quake.md#pending) |
 | [Sea surface temperature](ocean.md) | 285 | 14 | [12](ocean.md#pending) |
 | [Cloud radiation](cloud.md) | 45 | 22 | [20](cloud.md#pending) |

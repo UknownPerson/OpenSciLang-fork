@@ -6385,7 +6385,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -16062,6 +16062,28 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-073153-gavinnull-05ee.md"
+ },
+ {
+  "id": "20261226-073716-gavinnull-ea8d",
+  "problem": "pool",
+  "title": "复算一致：合并行若只去掉五条，至少一条差值绝对值超过 0.32866（RMSE 按 N）",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-073716",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-cf34ad119d61",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-073716-gavinnull-ea8d.md"
  },
  {
   "id": "crystal-dual-rescale",

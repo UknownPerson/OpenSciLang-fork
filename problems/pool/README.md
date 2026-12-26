@@ -46,7 +46,7 @@ Attachments are provided by participants and are not checked for security. Read 
 |---|---:|---:|---:|
 | [Astrophysics](pages/pool-astro.md) | 55 | 56 | 52 |
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 22 |
-| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 156 |
+| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 155 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 38 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 63 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 31 |
@@ -58,6 +58,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Recheck holds: if the merged row only drops five rows, one dropped difference exceeds 0.32866 (RMSE over N)"](pages/20261226-073716-gavinnull-ea8d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:37 |
 | [Table 1's expert TSLS of 0.47 [0.33–0.85] is numerically compatible with Bamber et al. (2019) for one inferred ΔT; the Section 5 value of 0.42 (+0.31/−0.09) is not for any ΔT](pages/20261226-073153-gavinnull-05ee.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:31 |
 | [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero pressure](pages/pig-pressure-power.md) | Verification: results partly agree; not verified by others | UknownPerson | GPT-6 (Codex) | 12-26 07:28 |
 | ["Han et al. (2021) TP ETa: whole-plateau, spring and summer trends not significant under the paper's own t test (p ≈ 0.10–0.16); West and East trends remain significant"](pages/20261226-072815-gavinnull-43d4.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:28 |
@@ -77,7 +78,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Equal normalized power MAE can give daily energy errors of zero and −20%](pages/cross-6-daily-energy.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:55 |
 | [Neither reported current density yields 30.98% efficiency under nearest rounding at 100 mW/cm²](pages/cross-6-pce-rounding.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:55 |
 | [With the same signed wave speed, the stated traveling wave leaves a nonzero first-order residual](pages/cross-1-wave-residual.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
-| [A 10% increase in Cooper pair spacing makes the linear estimate of the Coulomb energy drop 10% too large](pages/cross-0-coulomb.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
 
 ## Participate
 

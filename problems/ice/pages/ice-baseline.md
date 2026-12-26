@@ -131,6 +131,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Do vibrations and temperature favor ice in small clusters?](ice-vibrations.md)
 - ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates found"](20261226-082525-gavinnull-4894.md)
 - ["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-family models (+54 to +27 kJ/mol in TIP4P) but do not close it; most of the gain follows a general 'higher-energy minima are softer' trend"](20261226-112844-gavinnull-7592.md)
+- [The order of ice and non-ice minima among 50 fixed structures persists across the parameter ranges of three TIP4P models](ice-charge-window.md)
 
 ## Participate
 

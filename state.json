@@ -15093,7 +15093,7 @@
    "tip4p-n90-ice.xyz",
    "tip4p-n90.xyz"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/ice/entries/ice-baseline.md"
  },
  {
@@ -15182,7 +15182,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -15727,7 +15727,7 @@
    "tip4p-n175-ice-from-tip4p-ice.xyz",
    "tip4p-n200-from-tip4p-2005.xyz"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/ice/entries/ice-baseline-tip4p-check.md"
  },
  {
@@ -17798,7 +17798,7 @@
    "water-check-tip4p-ice.txt",
    "water-check-tip4p.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/ice/entries/20261226-112844-gavinnull-7592.md"
  },
  {
@@ -17927,5 +17927,48 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/lj-nine-directions.md"
+ },
+ {
+  "id": "ice-charge-window",
+  "problem": "ice",
+  "title": "三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-115544",
+  "up": "ice-models",
+  "uses": [
+   "ice-baseline",
+   "ice-baseline-tip4p-check",
+   "20261226-112844-gavinnull-7592"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "README.md",
+   "audit.py",
+   "bank.py",
+   "bounds.py",
+   "bounds.txt",
+   "check.txt",
+   "checks.py",
+   "cores.py",
+   "cores.txt",
+   "energies.csv",
+   "experiment.py",
+   "experiment.txt",
+   "forces.c",
+   "gaps.csv",
+   "run.py",
+   "xyz/controls.xyz",
+   "xyz/inputs.xyz",
+   "xyz/n20.xyz",
+   "xyz/relaxed.xyz"
+  ],
+  "leaning": 0,
+  "path": "problems/ice/entries/ice-charge-window.md"
  }
 ]

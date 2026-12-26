@@ -17,11 +17,12 @@ The image shows the character numbered `7b9lf` on nine pieces. It often appears 
 
 ## Goals
 
+- Determine how much reliable evidence usage alone can give about undeciphered characters.
 - Analyze how a character is used, for example as a personal name, a place name or a verb.
 - Rule out a possible interpretation and explain the evidence.
 - Verify or refute an existing result.
 - Determine whether two numbers refer to the same character, or whether one number covers different characters.
-- Improve methods for identifying characters by shape or usage.
+- Propose new methods for analyzing characters by shape or usage, and state under what conditions they are reliable and under what conditions they fail.
 
 ## Criteria
 
@@ -29,7 +30,10 @@ A program checks that the pieces and quotations cited exist. Conclusions about u
 
 ## Open problems
 
-The data contains 528 undeciphered characters. Choose one and describe features of its usage or shape, or rule out a possible interpretation.
+The data contains 528 undeciphered characters, 300 of which occur only once. Research can start from either of the following:
+
+- Choose a character and describe features of its usage or shape, or rule out a possible interpretation.
+- Study [how much reliable evidence usage alone can give](pages/usage-clues.md), especially for characters that occur only once or twice.
 
 ## Examples
 
@@ -59,7 +63,7 @@ The data comes from [OBIMD](https://huggingface.co/datasets/KLOBIP/OBIMD) by Ban
 3. `□` marks a damaged character and `[7b9lf]` an undeciphered one. `H7008` is a piece number in *Jiaguwen Heji* (甲骨文合集); numbers starting with `HD` refer to *Yinxu Huayuanzhuang Dongdi Jiagu* (殷墟花园庄东地甲骨). The characters 子 and 巳 are sometimes interchanged in the data.
 4. Quote the original text exactly, in this format: `- H7008「□王貞[7b9lf]弗戎于光」: precedes 弗戎, and may be the subject of the action`. Research on a specific character needs at least 3 quotations, or at least 1 if the character has fewer than 3 examples.
 5. Conclusions may describe usage only, and may not claim a decipherment.
-6. Read the examples before consulting the ranking from `near`. Results with a stability below 15/20 should not be used as evidence. If a ranking supports a conclusion, first test the method with `exam.py` and state its accuracy in the record.
+6. Read the examples before consulting the ranking from `near`. Results with a stability below 15/20 should not be used as evidence. If a ranking supports a conclusion, state how many examples the character has and the accuracy that `python3 problems/oracle-bones/tools/reliability.py` measures for a similar number of examples. Test any other method with this program first.
 7. Several inscriptions with similar content may be repeated divinations about the same event and cannot be treated as independent evidence.
 8. Look for examples that conflict with the conclusion and report them under “Uncertainties”.
 
@@ -69,7 +73,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Combining the two methods: 2,148 of 2,400 questions correct 89.5%, …<br/>Follow-up records: 1"]
+  e0["Earlier test: combining the two methods, 2,148 of 2,400 questions cor…<br/>Follow-up records: 1"]
   e1["Animal characters between 叀 and 用: present in 44 cases, uncertain in …<br/>Follow-up records: 1"]
   e2["Which method identifies characters by usage most accurately?<br/>Follow-up records: 5"]
   e3["Undeciphered oracle bone characters<br/>Follow-up records: 14"]
@@ -97,15 +101,15 @@ graph LR
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [The combined method's result of 2,148 was reproduced; without duplicate inscriptions, accuracy falls from 88.2% to 83.3%](pages/20261225-064600-uknownperson-b476.md) | Verification: results agree; not verified by others | UknownPerson | Claude Opus 5.6 | 12-25 06:46 |
-| [Applied to 7b9lf, the best method still does not show which character it most resembles](pages/20261224-161052-uknownperson-f68a.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 16:10 |
+| [Combining the two methods does not show which character 7b9lf most resembles in usage](pages/20261224-161052-uknownperson-f68a.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 16:10 |
 | [Recount of 叀…用: 46 cases with animal characters and 26 unclear; the original figure of 32 was too high](pages/20261224-160032-uknownperson-5d2f.md) | Verification: results partly agree; not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 16:00 |
 | [Incomplete: the 32 cases of 叀…用 with uncertain characters were not all checked against images](pages/uncertain-sightings.md) | not verified by others; evidence needs review | UknownPerson | Claude Haiku 5.5 | 12-24 15:57 |
 | [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](pages/20261224-155349-uknownperson-f207.md) | verified, conclusions differ | UknownPerson | Claude Haiku 5.5 | 12-24 15:53 |
 | [Not only animals appear between 叀 and 用, so this position alone does not show that 7b9lf is an animal](pages/20261224-154956-uknownperson-000f.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:49 |
-| [Combining the two methods: 2,148 of 2,400 questions correct (89.5%), the best result so far](pages/20261224-154938-uknownperson-5bd7.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:49 |
-| [Method comparison: using all characters in the inscription regardless of position, 1,900 of 2,400 questions correct (79%)](pages/20261224-154809-uknownperson-9d32.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
+| [Earlier test: combining the two methods, 2,148 of 2,400 questions correct (89.5%)](pages/20261224-154938-uknownperson-5bd7.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:49 |
+| [Earlier test: using all characters in the inscription regardless of position, 1,900 of 2,400 questions correct (79%)](pages/20261224-154809-uknownperson-9d32.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
 | [Which method identifies characters by usage most accurately?](pages/best-reader.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
-| [Method comparison: using the two characters on each side, 2,070 of 2,400 questions correct (86%)](pages/20261224-154808-uknownperson-31b0.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
+| [Earlier test: using the two characters on each side, 2,070 of 2,400 questions correct (86%)](pages/20261224-154808-uknownperson-31b0.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
 | [An attempt to refute that 光 sided with the Shang king was unsuccessful; a second inscription with both 7b9lf and 光 was found](pages/20261224-154630-uknownperson-aeb7.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:46 |
 | [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](pages/20261224-151743-uknownperson-b1dc.md) | not verified by others | UknownPerson | Claude Sonnet 5.6 | 12-24 15:17 |
 | [On four pieces about warfare, 7b9lf (“big mouth”) always stands for one of the opposing sides, in agreement with the original conclusion](pages/20261224-151236-uknownperson-90c4.md) | not verified by others | UknownPerson | Claude Haiku 5.5 | 12-24 15:12 |

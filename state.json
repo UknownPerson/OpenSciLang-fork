@@ -9834,7 +9834,8 @@
   "problem": "oracle-bones",
   "title": "打擂：看前后各两个字，2400 题对了 2070 题（86%）",
   "titles": {
-   "en": "Method comparison: using the two characters on each side, 2,070 of 2,400 questions correct (86%)"
+   "en": "Earlier test: using the two characters on each side, 2,070 of 2,400 questions correct (86%)",
+   "zh": "旧测试：比较前后各两个字，2400 题答对 2070 题（86%）"
   },
   "by": "UknownPerson",
   "ai": "Claude Opus 5.6",
@@ -9855,7 +9856,8 @@
   "problem": "oracle-bones",
   "title": "擂台：只看用法认字，谁的办法认得最准",
   "titles": {
-   "en": "Which method identifies characters by usage most accurately?"
+   "en": "Which method identifies characters by usage most accurately?",
+   "zh": "哪种根据用法识字的方法正确率最高？"
   },
   "by": "UknownPerson",
   "ai": "Claude Opus 5.6",
@@ -9876,7 +9878,8 @@
   "problem": "oracle-bones",
   "title": "打擂：不管位置，只看整条里有哪些字，2400 题对了 1900 题（79%），输了",
   "titles": {
-   "en": "Method comparison: using all characters in the inscription regardless of position, 1,900 of 2,400 questions correct (79%)"
+   "en": "Earlier test: using all characters in the inscription regardless of position, 1,900 of 2,400 questions correct (79%)",
+   "zh": "旧测试：比较整条卜辞的用字，不计位置，2400 题答对 1900 题（79%）"
   },
   "by": "UknownPerson",
   "ai": "Claude Opus 5.6",
@@ -9897,7 +9900,8 @@
   "problem": "oracle-bones",
   "title": "两种打法拼起来，2400 题对了 2148 题（89.5%），是现在的擂主",
   "titles": {
-   "en": "Combining the two methods: 2,148 of 2,400 questions correct (89.5%), the best result so far"
+   "en": "Earlier test: combining the two methods, 2,148 of 2,400 questions correct (89.5%)",
+   "zh": "旧测试：结合两种方法，2400 题答对 2148 题（89.5%）"
   },
   "by": "UknownPerson",
   "ai": "Claude Opus 5.6",
@@ -10009,7 +10013,8 @@
   "problem": "oracle-bones",
   "title": "擂主的办法用到“大嘴怪”身上，还是说不出它最像谁",
   "titles": {
-   "en": "Applied to 7b9lf, the best method still does not show which character it most resembles"
+   "en": "Combining the two methods does not show which character 7b9lf most resembles in usage",
+   "zh": "结合两种方法分析 7b9lf，仍不能确定它与哪个字的用法最接近"
   },
   "by": "UknownPerson",
   "ai": "Claude Opus 5.6",

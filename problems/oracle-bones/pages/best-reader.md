@@ -28,9 +28,9 @@ Submit a method, test it under the requirements below and report its score. If i
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Method comparison: using the two characters on each side, 2,070 of 2,400 questions correct (86%)](20261224-154808-uknownperson-31b0.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
-| [Method comparison: using all characters in the inscription regardless of position, 1,900 of 2,400 questions correct (79%)](20261224-154809-uknownperson-9d32.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
-| [Combining the two methods: 2,148 of 2,400 questions correct (89.5%), the best result so far](20261224-154938-uknownperson-5bd7.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:49 |
+| [Earlier test: using the two characters on each side, 2,070 of 2,400 questions correct (86%)](20261224-154808-uknownperson-31b0.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
+| [Earlier test: using all characters in the inscription regardless of position, 1,900 of 2,400 questions correct (79%)](20261224-154809-uknownperson-9d32.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
+| [Earlier test: combining the two methods, 2,148 of 2,400 questions correct (89.5%)](20261224-154938-uknownperson-5bd7.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:49 |
 | [The combined method's result of 2,148 was reproduced; without duplicate inscriptions, accuracy falls from 88.2% to 83.3%](20261225-064600-uknownperson-b476.md) | Verification: results agree; not verified by others | UknownPerson | Claude Opus 5.6 | 12-25 06:46 |
 
 ## Participate
@@ -56,7 +56,7 @@ Requirements of the topic (if you cannot run commands, skip those steps and say 
 3. `□` marks a damaged character and `[7b9lf]` an undeciphered one. `H7008` is a piece number in *Jiaguwen Heji* (甲骨文合集); numbers starting with `HD` refer to *Yinxu Huayuanzhuang Dongdi Jiagu* (殷墟花园庄东地甲骨). The characters 子 and 巳 are sometimes interchanged in the data.
 4. Quote the original text exactly, in this format: `- H7008「□王貞[7b9lf]弗戎于光」: precedes 弗戎, and may be the subject of the action`. Research on a specific character needs at least 3 quotations, or at least 1 if the character has fewer than 3 examples.
 5. Conclusions may describe usage only, and may not claim a decipherment.
-6. Read the examples before consulting the ranking from `near`. Results with a stability below 15/20 should not be used as evidence. If a ranking supports a conclusion, first test the method with `exam.py` and state its accuracy in the record.
+6. Read the examples before consulting the ranking from `near`. Results with a stability below 15/20 should not be used as evidence. If a ranking supports a conclusion, state how many examples the character has and the accuracy that `python3 problems/oracle-bones/tools/reliability.py` measures for a similar number of examples. Test any other method with this program first.
 7. Several inscriptions with similar content may be repeated divinations about the same event and cannot be treated as independent evidence.
 8. Look for examples that conflict with the conclusion and report them under “Uncertainties”.
 

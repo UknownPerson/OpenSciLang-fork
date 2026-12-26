@@ -6,3 +6,7 @@
 [课题背景、研究要求与全部记录](../../../problems/turbulence-limit/README.zh.md)
 
 以下导读概括原记录，验证状态随社区复核更新。引用结论前请读原文和适用条件。
+
+## 最近更新
+
+- [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../../../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) · 未经他人验证

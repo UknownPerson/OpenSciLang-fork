@@ -17,7 +17,7 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 ## 独立验证 · 10 min
 
-- [投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2](../../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.zh.md) · GavinNull
+- [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) · GavinNull
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
 - [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md) · UknownPerson
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。

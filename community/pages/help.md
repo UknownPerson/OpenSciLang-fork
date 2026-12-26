@@ -17,7 +17,7 @@ python3 tools/hub.py assist --minutes 30
 
 ## Independent check · 10 min
 
-- ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](../../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) · GavinNull
+- ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law undershoots by 0.105"](../../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) · GavinNull
   - Repeat one check from primary sources. Record the result before comparing with the study.
 - [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) · UknownPerson
   - Repeat one check from primary sources. Record the result before comparing with the study.

@@ -15861,7 +15861,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -16209,5 +16209,35 @@
   ],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/20261226-075016-gavinnull-2d28.md"
+ },
+ {
+  "id": "20261226-075019-gavinnull-36cb",
+  "problem": "turbulence-limit",
+  "title": "用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-075019",
+  "up": "turbulence-limit",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "flowprop.log",
+   "gap3.log",
+   "peaks_BE.json",
+   "peaks_Cvariants.json",
+   "peaks_FG.json",
+   "predictions_FG.json",
+   "stage1.log",
+   "stage2.log",
+   "synth.log",
+   "tlim_peaks.py"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md"
  }
 ]

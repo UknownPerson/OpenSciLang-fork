@@ -45,15 +45,21 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Is there a limit to the intensity of turbulence near a pipe wall?<br/>Follow-up records: 0"]
+  e0["Is there a limit to the intensity of turbulence near a pipe wall?<br/>Follow-up records: 1"]
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re_τ^(-1/4) law undershoots by 0.105"](pages/20261226-075019-gavinnull-36cb.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:50 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-
+| ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re_τ^(-1/4) law undershoots by 0.105"](pages/20261226-075019-gavinnull-36cb.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:50 |
 
 ## Participate
 

@@ -6,3 +6,7 @@
 [Background, requirements and records](../../../problems/turbulence-limit/README.md)
 
 These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.
+
+## Recent records
+
+- ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law undershoots by 0.105"](../../../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) · not verified by others

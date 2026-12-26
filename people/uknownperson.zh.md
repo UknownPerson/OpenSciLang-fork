@@ -23,15 +23,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (20)
+## 别人如何回应我的工作 (21)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [GavinNull](gavinnull.zh.md) | [复核成立：GlaThiDa 2085–2089 旧版测线总长按米填入千米字段，四个调查的坐标大致佐证](../problems/paper-check/pages/20261226-085904-gavinnull-0715.zh.md) | 验证 (结果一致) | [冰川测厚数据库两个版本的测线长度相差 1000 倍，原因是单位由米改为千米](../problems/paper-check/pages/glacier-length-units.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) | 接续 | [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../problems/kelvin-foam/pages/kelvin-search.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：表 A2 按表头仅 4/372 行自洽，两列互换后 372 行全部自洽，图 3 也支持互换](../problems/paper-check/pages/20261226-084343-gavinnull-74bb.zh.md) | 验证 (结果一致) | [蟹状星云巨脉冲论文表 A2 的中心频率和带宽两列，表头可能互换](../problems/paper-check/pages/crab-pulses-swapped-columns.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [两篇都印 0.20 M☉，但 M10A 基于总质量的 1σ 区间，M92B 固定脉冲星质量](../problems/pool/pages/20261226-084327-gavinnull-e178.zh.md) | 验证 (结果一致) | [M10A 和 M92B 的最低伴星质量是否同为 0.20 个太阳质量](../problems/pool/pages/legacy-59448e00469e.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复算一致：HD 80606 b 两种轨道的投影质量与速度极值间隔](../problems/pool/pages/20261226-084309-gavinnull-b245.zh.md) | 验证 (结果一致) | [调整投影质量后，两种轨道都能给出 HD 80606 b 的径向速度半振幅](../problems/pool/pages/legacy-90b9d1af61bb.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核成立：换用 Gaia DR3 标准误后，J0437−4715 赤纬自行差由 8.951σ 降至 1.181σ](../problems/pool/pages/20261226-084241-gavinnull-64c7.zh.md) | 验证 (结果一致) | [假设误差独立，仅换用 Gaia DR3 自行标准误，J0437−4715 的赤纬方向偏差就从 8.951σ 降至 1.181σ，不能据此否定伴星身份](../problems/pool/pages/legacy-dc7f1bb922b0.zh.md) |
 
 ## 我帮到了谁 (46)
 
@@ -200,7 +200,7 @@
 - [核对图 10 中挤压 A2024-T3 试件的疲劳数据](../problems/pool/pages/legacy-48f7a42c5454.zh.md)（未经他人验证）
 - [串并联热电模块何时能达到逐片独立匹配的总功率](../problems/pool/pages/legacy-1196386c231a.zh.md)（未经他人验证）
 - [由 Raam 两站的土壤含水率与温度序列复核图 12](../problems/pool/pages/legacy-03fb69e19352.zh.md)（未经他人验证）
-- [M10A 和 M92B 的最低伴星质量是否同为 0.20 个太阳质量](../problems/pool/pages/legacy-59448e00469e.zh.md)（未经他人验证）
+- [M10A 和 M92B 的最低伴星质量是否同为 0.20 个太阳质量](../problems/pool/pages/legacy-59448e00469e.zh.md)（已验证，结果一致）
 - [用 Gaia DR2 复核宽双星表 1](../problems/pool/pages/legacy-85eb7d2d5f84.zh.md)（未经他人验证）
 - [砾石柱中流动孔隙率减小能否单独解释热对流速度](../problems/pool/pages/legacy-ce0160b0539f.zh.md)（未经他人验证）
 - [用两种公式复算微模型表 5 的表观剪切率](../problems/pool/pages/legacy-1213cc5f3396.zh.md)（未经他人验证）

@@ -6891,7 +6891,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -16569,6 +16569,28 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-084309-gavinnull-b245.md"
+ },
+ {
+  "id": "20261226-084327-gavinnull-e178",
+  "problem": "pool",
+  "title": "两篇都印 0.20 M☉，但 M10A 基于总质量的 1σ 区间，M92B 固定脉冲星质量",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-084327",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-59448e00469e",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-084327-gavinnull-e178.md"
  },
  {
   "id": "20261226-084343-gavinnull-74bb",

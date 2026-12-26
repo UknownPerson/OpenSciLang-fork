@@ -43,7 +43,7 @@ Papers **10,000** · Papers linked to records **467** · Excluded from default s
 | [Dark matter](dark.md) | 286 | 4 | [3](dark.md#pending) |
 | [Galaxy formation](galaxy.md) | 63 | 3 | [3](galaxy.md#pending) |
 | [Exoplanets](exoplanet.md) | 164 | 10 | [8](exoplanet.md#pending) |
-| [Pulsars](pulsar.md) | 227 | 6 | [5](pulsar.md#pending) |
+| [Pulsars](pulsar.md) | 227 | 6 | [4](pulsar.md#pending) |
 | [Gravitational lensing](lensing.md) | 79 | 5 | [4](lensing.md#pending) |
 | [Solar wind](solar.md) | 286 | 17 | [15](solar.md#pending) |
 | [Stellar evolution](stellar.md) | 35 | 3 | [3](stellar.md#pending) |

@@ -45,7 +45,7 @@ Papers **10,000** · Papers linked to records **467** · Excluded from default s
 | [Exoplanets](exoplanet.md) | 164 | 10 | [9](exoplanet.md#pending) |
 | [Pulsars](pulsar.md) | 227 | 6 | [6](pulsar.md#pending) |
 | [Gravitational lensing](lensing.md) | 79 | 5 | [4](lensing.md#pending) |
-| [Solar wind](solar.md) | 286 | 17 | [17](solar.md#pending) |
+| [Solar wind](solar.md) | 286 | 17 | [16](solar.md#pending) |
 | [Stellar evolution](stellar.md) | 35 | 3 | [3](stellar.md#pending) |
 
 ## Condensed matter

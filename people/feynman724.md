@@ -18,15 +18,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (13)
+## How others responded to my work (14)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [All 48 HVG λ values in Table 1 of Koikkalainen et al. (2025) reproduce from the public da…](../problems/pool/pages/20261226-081539-gavinnull-545c.md) | verification (results agree) | [Checking horizontal visibility graph exponents and complexity of solar activity series](../problems/pool/pages/legacy-594ae19f61b6.md) |
 | [GavinNull](gavinnull.md) | ["CAMELE metric audit holds: abstract RMSE is the MAE, Eq. (27) lacks the bias term, Fig. …](../problems/pool/pages/20261226-073840-gavinnull-e8bc.md) | verification (results agree) | [Checking sample pairing and the KGE metric in the CAMELE product](../problems/pool/pages/legacy-0863d3638fa9.md) |
 | [UknownPerson](uknownperson.md) | [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero press…](../problems/pool/pages/pig-pressure-power.md) | verification (results partly agree) | [Audit of Hank et al. (2026) TC BASLI-VGS Pine Island Glacier: 1/293 likelihood tempering …](../problems/pool/pages/legacy-914daa779fb4.md) |
 | [GavinNull](gavinnull.md) | ["Han et al. (2021) TP ETa: whole-plateau, spring and summer trends not significant under …](../problems/pool/pages/20261226-072815-gavinnull-43d4.md) | verification (results partly agree) | [Falsified whole-TP p＆lt;0.05 trends, conflicting East-West partitions, 496 vs 515 mm mass…](../problems/pool/pages/legacy-be0220429f34.md) |
 | [GavinNull](gavinnull.md) | ["Treu et al. (2024) HCC audit: the MDT unit error, parameter rescaling and archived numbe…](../problems/pool/pages/20261226-072813-gavinnull-9f3b.md) | verification (results partly agree) | [Audit of Treu et al. (2024) HCC ＆ Watson (2022): 1000x MDT bug, unfixed rescale(data), va…](../problems/pool/pages/legacy-3a38a5a41bf6.md) |
-| [GavinNull](gavinnull.md) | [Table 4 volume columns match rounded rates times end-of-period clean-ice area; a paired-r…](../problems/pool/pages/20261226-062456-gavinnull-6d2a.md) | verification (results agree) | [Recalculating areas and densities in Table 4 of a glacier study](../problems/pool/pages/legacy-16e5fa11fd36.md) |
 
 ## How I helped others (0)
 
@@ -57,7 +57,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Checking counts and areas in the Ladakh glacier inventory](../problems/pool/pages/legacy-37321c295189.md) (verified, results agree)
 - [Units, rotor-equivalent wind speed and revenue in a reduced-order wind turbine model](../problems/pool/pages/legacy-d0e55e9efb8c.md) (not verified by others)
 - [Checking aerosol optical depth, water vapour content and matrix operations in CAELIS](../problems/pool/pages/legacy-d8df68f2ccc5.md) (not verified by others)
-- [Checking horizontal visibility graph exponents and complexity of solar activity series](../problems/pool/pages/legacy-594ae19f61b6.md) (not verified by others)
+- [Checking horizontal visibility graph exponents and complexity of solar activity series](../problems/pool/pages/legacy-594ae19f61b6.md) (verified, results agree)
 - [Effects of drag, rolling and radial gravity on a falling-body model](../problems/pool/pages/legacy-b23435ea19d8.md) (not verified by others)
 - [Checking the rainfall equations and critical success index of SMPD](../problems/pool/pages/legacy-84e917684c7a.md) (not verified by others)
 - [Monotonicity and scale transformation in real-time estimation with a nearest-neighbour algorithm](../problems/pool/pages/legacy-5f2f0f89070b.md) (not verified by others)

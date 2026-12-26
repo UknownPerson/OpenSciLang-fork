@@ -16,7 +16,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
 | 2026 | [Solar wind driving of the auroral outflow during the 23–26 September 1998 storm](https://doi.org/10.5194/angeo-44-47-2026)  | `solar-738ce593b73e` | [1](../../../pool/pages/legacy-a0dd3e9acf7c.md) |
-| 2025 | [Exploring complexity measures for analysis of solar wind structures and streams](https://doi.org/10.5194/npg-32-309-2025)  | `solar-d7825e5963fe` | [1](../../../pool/pages/legacy-594ae19f61b6.md) |
 | 2025 | [Occurrence of tornado outbreaks influenced by solar wind–magnetosphere–ionosphere–atmosphere coupling](https://doi.org/10.5194/asr-22-19-2025)  | `solar-13e907e8a8fa` | [1](../../../pool/pages/legacy-a3b23f76e499.md) |
 | 2025 | [Solar Alfvénic Pulses and Mesoscale Solar Wind](https://doi.org/10.3847/2041-8213/adeb54)  | `solar-5d4c40b2d7b5` | [1](../../../pool/pages/legacy-928c6660a80a.md) |
 | 2024 | [Permutation entropy and complexity analysis of large-scale solar wind structures and streams](https://doi.org/10.5194/angeo-42-163-2024)  | `solar-0b22ee090086` | [1](../../../pool/pages/legacy-98d0077434fc.md) |
@@ -148,6 +147,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2025 | [Evolution of Alfvén Waves in the Solar Wind. II. Broadband Driver](https://doi.org/10.3847/1538-4357/adc8a0)  | `solar-db463f8cecf3` | — |
 | 2025 | [Evolution of Magnetohydrodynamic Turbulence in the Expanding Solar Wind: Residual Energy and Intermittency](https://doi.org/10.3847/1538-4357/ad9f38)  | `solar-d00d930e5b06` | — |
 | 2025 | [Evolution of Solar Wind Turbulence during Radial Alignment of Parker Solar Probe and Solar Orbiter in 2022 December](https://doi.org/10.3847/1538-4365/add011)  | `solar-cd81c3c76965` | — |
+| 2025 | [Exploring complexity measures for analysis of solar wind structures and streams](https://doi.org/10.5194/npg-32-309-2025)  | `solar-d7825e5963fe` | [1](../../../pool/pages/legacy-594ae19f61b6.md) |
 | 2025 | [Extreme Heating of Minor Ions in Imbalanced Solar-wind Turbulence](https://doi.org/10.3847/1538-4357/ad95fc)  | `solar-32f3c1321180` | — |
 | 2025 | [Gaussian Mixtures in Solar Wind Plasma Turbulence](https://doi.org/10.3847/1538-4357/ade80b)  | `solar-3ba0cfce67f0` | — |
 | 2025 | [Hybrid Simulations of Interstellar Pickup Ions at the Solar Wind Termination Shock Revisited](https://doi.org/10.3847/1538-4357/ada89c)  | `solar-cc01d5301e30` | — |

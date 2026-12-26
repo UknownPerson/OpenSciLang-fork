@@ -8682,7 +8682,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -16382,6 +16382,32 @@
   ],
   "leaning": 0,
   "path": "problems/deep-mantle/entries/deep-mantle-paper-table.md"
+ },
+ {
+  "id": "20261226-081539-gavinnull-545c",
+  "problem": "pool",
+  "title": "表 1 的 48 个 HVG λ 均可重现，且都是 k=4–13 斜率的 9/10；复杂度数值也一致",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-081539",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-594ae19f61b6",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "bm_lag.py",
+   "bm_lag_output.txt",
+   "hvg_lambda.py",
+   "hvg_lambda_output.txt",
+   "perm_check.py",
+   "perm_check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-081539-gavinnull-545c.md"
  },
  {
   "id": "20261226-082422-gavinnull-ca79",

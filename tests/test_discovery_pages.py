@@ -39,14 +39,11 @@ class DiscoveryPages(unittest.TestCase):
         note = {"finding": ["测得光谱", "Measured a spectrum"], "limit": ["样本不足", "Too few samples"],
                 "next": ["重复实验", "Repeat the test"]}
         c = self.catalog(notes={"prism": note})
-        for lang, suffix, other, prefix in (("en", ".md", ".zh.md", ""), ("zh", ".zh.md", ".md", "../")):
+        for lang, suffix, other in (("en", ".md", ".zh.md"), ("zh", ".zh.md", ".md")):
             with self.subTest(lang=lang):
                 lib.use(lang)
                 docs = pages(c)
                 here = lib.tr("zh/README.md", "README.md")
-                home = highlights(c, here)
-                self.assertIn(f"]({prefix}{BASE}index{suffix})", home)
-                self.assertIn(f"]({prefix}problems/optics/pages/lines{suffix})", home)
                 index = docs[BASE + "index" + suffix]
                 self.assertIn(f"](../../{here})", index)
                 self.assertIn("/issues/new?template=" + lib.tr("zh-help.yml", "help.yml"), index)
@@ -64,6 +61,9 @@ class DiscoveryPages(unittest.TestCase):
                 self.assertIn(lib.tr(*note["limit"]), attempts)
                 self.assertIn(lib.tr(*note["next"]), guide)
                 self.assertIn(f"](../../problems/optics/pages/lines{suffix})", cases)
+                picks = "\n".join(highlights(c, BASE + "cases" + suffix))
+                self.assertIn(f"](../../problems/optics/pages/lines{suffix})", picks)
+                self.assertIn(picks, cases)
                 self.assertIn(f"](../../problems/optics/pages/prism{suffix})", attempts)
                 self.assertIn(f"](../../../problems/optics/pages/prism{suffix})", guide)
 
@@ -72,7 +72,7 @@ class DiscoveryPages(unittest.TestCase):
         c = self.catalog()
         docs = pages(c)
         self.assertEqual(set(docs), {BASE + name + ".md" for name in ("index", "cases", "attempts")})
-        self.assertNotIn("](problems/", highlights(c, "README.md"))
+        self.assertEqual(list(highlights(c, BASE + "cases.md")), [])
         self.assertNotIn("](topics/", docs[BASE + "index.md"])
         for name in ("cases", "attempts"):
             self.assertIn("No matching", docs[BASE + name + ".md"])
@@ -83,7 +83,7 @@ class DiscoveryPages(unittest.TestCase):
         c = self.catalog()
         docs = pages(c)
         self.assertIn("Lens", docs[BASE + "cases.md"])
-        text = "\n".join([*docs.values(), highlights(c, "README.md")])
+        text = "\n".join(docs.values())
         for unsafe in ("removed.md", "Withdrawn sample", "<b>", "@reader", "A|B", "[click](", "https://example.org"):
             self.assertNotIn(unsafe, text)
 

@@ -27,7 +27,7 @@ The ID of a topic may contain only lowercase letters, digits and hyphens, for ex
 
 | Section | Content |
 |---|---|
-| Background | The research question, why it matters and existing research. The first paragraph is shown on the home page |
+| Background | The research question, why it matters and existing research. The home page shows the opening sentences of the first paragraph |
 | Goals | Results that would advance the topic |
 | Criteria | Evidence that would support or refute a conclusion, and what must be judged by specialists |
 | Open problems | Specific work that can start immediately |

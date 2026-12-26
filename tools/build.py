@@ -138,7 +138,7 @@ def claim_links(w, x, here, index):
 
 
 def paper_links(w, here):
-    """首页与课题页共用同一份统计，文献条目不充当研究记录。"""
+    """论文复核课题的统计和入口，文献条目不充当研究记录。"""
     total = len(w.topic_records("paper-check")) - 1
     migrated = len(w.paper_imports)
     direct = total - migrated
@@ -337,25 +337,28 @@ def replace_section(text, name, content):
     return text[:text.index(start) + len(start)] + "\n" + content + "\n" + text[text.index(end):]
 
 
+def opening(text):
+    """取开头的完整句子作为简介。中文句子不以空格分隔，长度上限也较短。"""
+    first, *rest = re.findall(r".+?(?:[。？！]|[.?!](?=\s|$)|$)\s*", " ".join(text.split())) or [""]
+    for sentence in rest:
+        if len((first + sentence).strip()) > tr(70, 210):
+            break
+        first += sentence
+    return first.strip()
+
+
 def front(w, catalog=None):
-    """首页的课题列表：简介和记录数量。"""
-    here, lines = tr("zh/README.md", "README.md"), []
-    catalog = catalog or Catalog(w)
-    for p in catalog.topics:
-        top, inside = w.entries[p], w.under(p)
-        about = safe(top.sections().get("背景", "").strip().split("\n\n")[0], tr(200, 400))
-        if p == "paper-check":
-            lines += [f"### {link(top, here)}", "", about, "", *paper_links(w, here)]
+    """首页的课题列表。正文已经链接的课题不重复列出。"""
+    here = tr("zh/README.md", "README.md")
+    text, lines = (ROOT / here).read_text(encoding="utf-8"), []
+    intro = replace_section(text, "GENERATED", "")
+    for p in (catalog or Catalog(w)).topics:
+        top = w.entries[p]
+        if link(top, here, "-")[2:] in intro:
             continue
-        more = link(top, here, tr("查看课题和全部记录", "View the topic and all records"))
-        lines += [f"### {link(top, here)}", "", *([about, ""] if about else []),
-                  tr(f"目前有 {len(inside) - 1} 条记录。{more}", f"Records: {len(inside) - 1}. {more}"), ""]
-    if any(archived(x.problem) and not x.hidden for x in w.entries.values()):
-        index = os.path.relpath(local("archive/README.md"), os.path.dirname(here) or ".").replace(os.sep, "/")
-        lines += [tr("## 归档", "## Archive"), "",
-                  tr(f"[原项目工程档案与贡献署名]({index})", f"[Engineering archive and contributor credits]({index})"), ""]
-    text = replace_section((ROOT / here).read_text(encoding="utf-8"), "GENERATED", "\n".join(lines))
-    return here, replace_section(text, "DISCOVERY", discovery.highlights(catalog, here))
+        about = safe(opening(top.sections().get("背景", "").strip().split("\n\n")[0]), 400)
+        lines += [f"- {link(top, here)}", *(["", f"  {about}"] if about else []), ""]
+    return here, replace_section(text, "GENERATED", "\n".join(lines).rstrip())
 
 
 def build():

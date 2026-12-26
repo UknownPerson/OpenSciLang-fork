@@ -42,18 +42,15 @@ def heading(here, title):
 
 
 def highlights(c, here):
-    """Keep the front page short. A new result need not be the weekly pick."""
+    """This week's picks, shown at the top of the open cases page."""
     picks = list(c.featured())
     if not picks:
-        return ""
-    more = jump(here, "index", tr("更多研究进展", "More research updates"))
-    lines = [tr("## 本周科学悬案", "## This week’s open cases"), ""]
+        return
+    yield tr("## 本周悬案", "## This week’s picks")
+    yield ""
     for x in picks:
-        name = c.w.entries[c.topic(x)].name()
-        lines.append(f"- **{plain(name)}**　{record(here, x, c.text(x, 'case'))}")
-    latest = max((x for t in c.topics for x in c.records(t)), key=lambda x: (x.at, x.id))
-    lines += ["", tr("最近一条记录", "Latest record") + f" · {record(here, latest)} · {status(c, latest)} · {more}"]
-    return "\n".join(lines)
+        yield f"- {plain(c.w.entries[c.topic(x)].name())} · {record(here, x, c.text(x, 'case'))}"
+    yield ""
 
 
 def sources(c, x, here):
@@ -146,6 +143,8 @@ def board(c, here, cases):
         yield tr("想留下自己的尝试？在原记录页末提交结果时选择“未得到结论的尝试”，写下卡住的一步和重试条件。",
                  "To share your own work, choose “Inconclusive attempt” on the result form at the end of a record. Describe the obstacle and when to try again.")
     yield ""
+    if cases:
+        yield from highlights(c, here)
     if not items:
         yield tr("暂无符合条件的记录。", "No matching records yet.")
     for topic in dict.fromkeys(c.topic(x) for x in items):

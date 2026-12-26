@@ -501,7 +501,7 @@ ASK = """# 【用一句话说明要研究的问题】
 TOPIC = """# 【课题名称】
 
 ## 背景
-【研究问题、意义和已有研究，附出处。首段会显示在首页，请写成独立的简介】
+【研究问题、意义和已有研究，附出处。首页会显示首段的开头几句，请写成独立的简介】
 
 ## 研究目标
 【哪些结果可以推进这个课题，包括排除某种可能】
@@ -548,7 +548,7 @@ ASK_EN = """# 【State the question in one sentence】
 TOPIC_EN = """# 【Name of the topic】
 
 ## Background
-【The research question, why it matters and existing research, with sources. The first paragraph is shown on the home page, so write it as a self-contained introduction】
+【The research question, why it matters and existing research, with sources. The home page shows the opening sentences of the first paragraph, so write it as a self-contained introduction】
 
 ## Goals
 【Results that would advance the topic, including ruling out a possibility】

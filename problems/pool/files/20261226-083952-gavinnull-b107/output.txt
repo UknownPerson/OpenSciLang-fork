@@ -1,0 +1,24 @@
+beams: 42 with rate and modulus: 36 missing: [13, 14, 25, 26, 27, 28]
+u* (published coeffs) = 39.4754 permille
+u* by brentq          = 39.4754
+u* over coefficient rounding box: 39.05 .. 39.91
+ratio at u*, r=1e-5: 405.19 ue; at 31.56: 407.24 ue (+0.506%); at 25.25: 412.56; at 95: 464.58
+Eq10 refit (42 beams) NLS: a0=2.864 A=4.314 R2=0.627 | log-linear: a0=2.989 A=4.532
+Eq13 refit (36 beams) NLS: a=32.59 b=-0.01344 c=0.165 R2=0.489 | log-linear: a=52.44 b=-0.02327 c=0.169
+published Eq13 R2 on table: 0.447
+u* from NLS refits: 25.76 ; from log-linear refits: 9.48
+Eq10 refit on the same 36 beams: A=4.285 -> u* with NLS Eq13: 25.41
+bootstrap n=2000, b>=0 (no interior min) in 0; u* percentiles 2.5/50/97.5: 7.8 / 24.7 / 171.4; share inside 30-95: 0.33
+left beams: [(20, 448.0), (3, 338.79), (34, 599.01), (5, 414.68), (6, 355.4), (2, 329.33)] right count: 30
+left range 329.33..599.01 ue
+cap None left(desc) (2, 3) right(asc) (27, 41)
+cap 2 left(desc) (1, 1) right(asc) (5, 8)
+Spearman left: rho=-0.543 p=0.266 n=6
+Spearman right: rho=0.207 p=0.273 n=30
+Spearman all: rho=0.247 p=0.146 n=36
+all 36                       n=36 NLS a= 32.59 b=-0.01344 c=0.165 R2=0.489 | loglin a= 52.44 b=-0.02327 c=0.169 R2(log)=0.355 R2(lin)=0.374 | published R2=0.447
+                             u* with A=4.53: NLS b -> 28.4, loglin b -> 9.5 permille
+drop E<0.5 GPa (8,31,33,38)  n=32 NLS a= 18.00 b=-0.00743 c=0.133 R2=0.483 | loglin a= 16.89 b=-0.00750 c=0.131 R2(log)=0.413 R2(lin)=0.469 | published R2=0.430
+                             u* with A=4.53: NLS b -> 92.8, loglin b -> 91.3 permille
+drop vT>90 (32,38)           n=34 NLS a= 32.17 b=-0.01242 c=0.169 R2=0.529 | loglin a= 61.58 b=-0.02033 c=0.197 R2(log)=0.432 R2(lin)=0.461 | published R2=0.495
+                             u* with A=4.53: NLS b -> 33.3, loglin b -> 12.4 permille

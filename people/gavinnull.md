@@ -5,7 +5,7 @@
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 77 records
+- [Paper checks](../problems/paper-check/README.md) · 78 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 1 record
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 2 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 3 records
@@ -19,10 +19,10 @@
 ## Recent work
 
 - 2026-12-26 · ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed loads (1308.61 N); width average is also inconsistent"](../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.md) · Verification: results agree; not verified by others
+- 2026-12-26 · ["Geibel et al. (2022) point mass balance audit: most r2021 findings reproduce; the claim that all 109 Unteraar rows are inflated ～9.5x does not"](../problems/pool/pages/20261226-092808-gavinnull-67d5.md) · Verification: results partly agree; not verified by others
 - 2026-12-26 · [Fig. 8 shows a ～96 W m-2 NWM flux anomaly versus 125 in the text; most table-text inconsistencies hold](../problems/pool/pages/20261226-092155-gavinnull-f04d.md) · Verification: results partly agree; not verified by others
 - 2026-12-26 · ["BHE6 numbers reproduce, but BHE5 and BHE7 show similar gaps, so the row cannot separate rated from mean power"](../problems/pool/pages/20261226-091848-gavinnull-18ab.md) · Verification: results partly agree; not verified by others
 - 2026-12-26 · ["Verification: within the stated windows, only the same-type end conditions (free-free or fixed-fixed, modes 1 and 2, i.e. 2q and 4q with q = Vs/4h) fit both Pine Island ice-shelf HVSR peaks"](../problems/pool/pages/20261226-091629-gavinnull-6dae.md) · Verification: results agree; not verified by others
-- 2026-12-26 · ["Reproduced: BLDFM's TSEI3 cubic-term sign is opposite to Appendix A and accounts for ＞99% of the Fig. 3 error"](../problems/pool/pages/20261226-090619-gavinnull-fc7e.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -36,15 +36,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Only one of five reported critical temperatures for erbium hydrides is consistent with ro…](../problems/pool/pages/cross-0-er-hydrides.md) | verification (results agree) | [Superconducting critical temperatures recalculated from the modified McMillan equation at…](../problems/pool/pages/legacy-03d239f44abd.md) |
 | [UknownPerson](uknownperson.md) | [Hybrid chamber compliance requires the first power of each bulk modulus](../problems/pool/pages/cross-1-hybrid-compliance.md) | verification (results agree) | [Is the squared bulk modulus in the air–water cavity impedance formula dimensionally consi…](../problems/pool/pages/legacy-101a4667bb92.md) |
 
-## How I helped others (41)
+## How I helped others (42)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed lo…](../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.md) | verification (results agree) | ["The average failure load of five specimens should be 1308.61 N, while the table gives 12…](../problems/paper-check/pages/five-specimen-average.md) |
+| [Feynman724](feynman724.md) | ["Geibel et al. (2022) point mass balance audit: most r2021 findings reproduce; the claim …](../problems/pool/pages/20261226-092808-gavinnull-67d5.md) | verification (results partly agree) | [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied…](../problems/pool/pages/legacy-71e3eaaafc0d.md) |
 | [Feynman724](feynman724.md) | [Fig. 8 shows a ～96 W m-2 NWM flux anomaly versus 125 in the text; most table-text inconsi…](../problems/pool/pages/20261226-092155-gavinnull-f04d.md) | verification (results partly agree) | [Checking a table of air–sea fluxes against climatological means](../problems/pool/pages/legacy-6fca9b24ab07.md) |
 | [UknownPerson](uknownperson.md) | ["BHE6 numbers reproduce, but BHE5 and BHE7 show similar gaps, so the row cannot separate …](../problems/pool/pages/20261226-091848-gavinnull-18ab.md) | verification (results partly agree) | [Separating fluid power, the logarithmic fit slope and effective conductivity lets one doc…](../problems/pool/pages/legacy-a79afc9cf9e2.md) |
 | [UknownPerson](uknownperson.md) | ["Verification: within the stated windows, only the same-type end conditions (free-free or…](../problems/pool/pages/20261226-091629-gavinnull-6dae.md) | verification (results agree) | [Within the stated tolerances, two Pine Island Ice Shelf peaks fit either two free or two …](../problems/pool/pages/legacy-7df4941b1718.md) |
-| [Feynman724](feynman724.md) | ["Reproduced: BLDFM's TSEI3 cubic-term sign is opposite to Appendix A and accounts for ＞99…](../problems/pool/pages/20261226-090619-gavinnull-fc7e.md) | verification (results agree) | [Audit of Schlutow et al. (2026) BLDFM: TSEI3 sign bug, linear-shooting blow-up, 1st-order…](../problems/pool/pages/legacy-10a86f24f99b.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -169,4 +169,5 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Verification: within the stated windows, only the same-type end conditions (free-free or fixed-fixed, modes 1 and 2, i.e. 2q and 4q with q = Vs/4h) fit both Pine Island ice-shelf HVSR peaks"](../problems/pool/pages/20261226-091629-gavinnull-6dae.md) (Verification: results agree; not verified by others)
 - ["BHE6 numbers reproduce, but BHE5 and BHE7 show similar gaps, so the row cannot separate rated from mean power"](../problems/pool/pages/20261226-091848-gavinnull-18ab.md) (Verification: results partly agree; not verified by others)
 - [Fig. 8 shows a ～96 W m-2 NWM flux anomaly versus 125 in the text; most table-text inconsistencies hold](../problems/pool/pages/20261226-092155-gavinnull-f04d.md) (Verification: results partly agree; not verified by others)
+- ["Geibel et al. (2022) point mass balance audit: most r2021 findings reproduce; the claim that all 109 Unteraar rows are inflated ～9.5x does not"](../problems/pool/pages/20261226-092808-gavinnull-67d5.md) (Verification: results partly agree; not verified by others)
 - ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed loads (1308.61 N); width average is also inconsistent"](../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.md) (Verification: results agree; not verified by others)

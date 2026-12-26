@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 01:35 UTC
+**已验证，结论有分歧** · Feynman724 · 12-25 01:35 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/2b51397661d5c5a2b024143d0c401833c04ea645/contributions/glacier-405051a65d3e/point-mb-eq2-density-and-unit-audit.json)。
 
@@ -38,6 +38,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-71e3eaaafc0d/original.json)，63 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [r2021 存档的多数结论可复现，Unteraar“109 行全部约 9.5 倍”不成立](20261226-092808-gavinnull-67d5.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:28 |
 
 ## 参与
 

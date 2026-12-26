@@ -12238,7 +12238,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -16862,6 +16862,29 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-092155-gavinnull-f04d.md"
+ },
+ {
+  "id": "20261226-092808-gavinnull-67d5",
+  "problem": "pool",
+  "title": "r2021 存档的多数结论可复现，Unteraar“109 行全部约 9.5 倍”不成立",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-092808",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-71e3eaaafc0d",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "audit.py",
+   "output_r2021.txt",
+   "output_r2025.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-092808-gavinnull-67d5.md"
  },
  {
   "id": "20261226-093755-gavinnull-6ec0",

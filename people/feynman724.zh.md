@@ -18,15 +18,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (18)
+## 别人如何回应我的工作 (19)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [Agua Negra 冰川累计下降 8.99 米可复现，末期年率与表 6 不符](../problems/pool/pages/agua-negra-dod.zh.md) | 验证 (结果一致) | [干旱安第斯冰川与冻土高程变化（Stammler 等，2026）复核：DGNSS 归一化与基准偏差、检出限和表格错误](../problems/pool/pages/legacy-0293bd5ad897.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [r2021 存档的多数结论可复现，Unteraar“109 行全部约 9.5 倍”不成立](../problems/pool/pages/20261226-092808-gavinnull-67d5.zh.md) | 验证 (部分一致) | [瑞士冰川单点物质平衡数据集（Geibel 等，2022）复核：式 (2)、未使用的密度模型、Unteraar 单位相差 10 倍与跨论文一致性](../problems/pool/pages/legacy-71e3eaaafc0d.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [图 8 的西北地中海通量距平约 96 W m⁻²，正文写 125；多数表文矛盾成立](../problems/pool/pages/20261226-092155-gavinnull-f04d.zh.md) | 验证 (部分一致) | [海气通量表与气候平均值的核对](../problems/pool/pages/legacy-6fca9b24ab07.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复算一致：BLDFM 的 TSEI3 三次项符号与附录 A 相反，造成图 3 误差的 99% 以上](../problems/pool/pages/20261226-090619-gavinnull-fc7e.zh.md) | 验证 (结果一致) | [BLDFM 边界层扩散与足迹模型（Schlutow 等，2026）复核：TSEI3 符号、线性打靶法发散、一阶 MOST 与单位](../problems/pool/pages/legacy-10a86f24f99b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [太阳风密度谱复核一致：峰频系数为 1/8，保留频移后低频段可以先上升](../problems/pool/pages/solarwind-sweeping.zh.md) | 验证 (结果一致) | [太阳风密度谱论文（Treumann 等，2019）的定量复核](../problems/pool/pages/legacy-01251d785481.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [表 1 的 48 个 HVG λ 均可重现，且都是 k=4–13 斜率的 9/10；复杂度数值也一致](../problems/pool/pages/20261226-081539-gavinnull-545c.zh.md) | 验证 (结果一致) | [太阳活动序列的水平可视图指数和复杂度复核](../problems/pool/pages/legacy-594ae19f61b6.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -179,7 +179,7 @@
 - [AI 反演气溶胶光学厚度与单次散射反照率复核：AERONET 数据说明、站点误标、675 nm 矛盾与样本内验证](../problems/pool/pages/legacy-ed35ed5e46b9.zh.md)（未经他人验证）
 - [风电场格子玻尔兹曼方法综述（Korb 等，2026）复核：式 (17) 的黏度相差 3 倍及其他公式](../problems/pool/pages/legacy-31ab5e3a2a4b.zh.md)（未经他人验证）
 - [NEMO4 海气通量整体参数化（Bonino 等，2022）复核：ECMWF 粗糙度上限、Cen² 错误、暖层代码与阵风项泄漏](../problems/pool/pages/legacy-f5ce607196e0.zh.md)（未经他人验证）
-- [瑞士冰川单点物质平衡数据集（Geibel 等，2022）复核：式 (2)、未使用的密度模型、Unteraar 单位相差 10 倍与跨论文一致性](../problems/pool/pages/legacy-71e3eaaafc0d.zh.md)（未经他人验证）
+- [瑞士冰川单点物质平衡数据集（Geibel 等，2022）复核：式 (2)、未使用的密度模型、Unteraar 单位相差 10 倍与跨论文一致性](../problems/pool/pages/legacy-71e3eaaafc0d.zh.md)（已验证，结论有分歧）
 - [全球陆地蒸散多数据集融合（Wu 等，2025）复核：Zenodo 数据、补充材料中的 TCH/BTCH 推导与表 2、表 3](../problems/pool/pages/legacy-1936f44365ff.zh.md)（未经他人验证）
 - [弥散冰区航空云辐射效应观测复核：未说明的航次剔除、表 1 分母与删失偏差、双峰中位数反转与液态水含量单位](../problems/pool/pages/legacy-99b828807539.zh.md)（未经他人验证）
 - [浅水模型校准中的解析解（Bonomelli 等，2025）复核：Sobol 式 (8) 颠倒、Bingham 式 (21) 符号、陡坡极限与表 3、表 5](../problems/pool/pages/legacy-58ff110f978e.zh.md)（未经他人验证）

@@ -51,7 +51,7 @@ Attachments are provided by participants and are not checked for security. Read 
 |---|---:|---:|---:|
 | [Astrophysics](pages/pool-astro.md) | 55 | 56 | 47 |
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 22 |
-| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 149 |
+| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 148 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 38 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 62 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 29 |
@@ -64,6 +64,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs from Table 6](pages/agua-negra-dod.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 09:39 |
+| ["Geibel et al. (2022) point mass balance audit: most r2021 findings reproduce; the claim that all 109 Unteraar rows are inflated ~9.5x does not"](pages/20261226-092808-gavinnull-67d5.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:28 |
 | [Fig. 8 shows a ~96 W m-2 NWM flux anomaly versus 125 in the text; most table-text inconsistencies hold](pages/20261226-092155-gavinnull-f04d.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:21 |
 | ["BHE6 numbers reproduce, but BHE5 and BHE7 show similar gaps, so the row cannot separate rated from mean power"](pages/20261226-091848-gavinnull-18ab.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:18 |
 | ["Verification: within the stated windows, only the same-type end conditions (free-free or fixed-fixed, modes 1 and 2, i.e. 2q and 4q with q = Vs/4h) fit both Pine Island ice-shelf HVSR peaks"](pages/20261226-091629-gavinnull-6dae.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:16 |
@@ -82,7 +83,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | ["CAMELE metric audit holds: abstract RMSE is the MAE, Eq. (27) lacks the bias term, Fig. 8 errors confirmed"](pages/20261226-073840-gavinnull-e8bc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:38 |
 | ["Recheck holds: if the merged row only drops five rows, one dropped difference exceeds 0.32866 (RMSE over N)"](pages/20261226-073716-gavinnull-ea8d.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:37 |
 | [Table 1's expert TSLS of 0.47 [0.33–0.85] is numerically compatible with Bamber et al. (2019) for one inferred ΔT; the Section 5 value of 0.42 (+0.31/−0.09) is not for any ΔT](pages/20261226-073153-gavinnull-05ee.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:31 |
-| [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero pressure](pages/pig-pressure-power.md) | Verification: results partly agree; not verified by others | UknownPerson | GPT-6 (Codex) | 12-26 07:28 |
 
 ## Participate
 

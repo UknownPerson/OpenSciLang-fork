@@ -18,15 +18,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (18)
+## How others responded to my work (19)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs f…](../problems/pool/pages/agua-negra-dod.md) | verification (results agree) | [DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler …](../problems/pool/pages/legacy-0293bd5ad897.md) |
+| [GavinNull](gavinnull.md) | ["Geibel et al. (2022) point mass balance audit: most r2021 findings reproduce; the claim …](../problems/pool/pages/20261226-092808-gavinnull-67d5.md) | verification (results partly agree) | [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied…](../problems/pool/pages/legacy-71e3eaaafc0d.md) |
 | [GavinNull](gavinnull.md) | [Fig. 8 shows a ～96 W m-2 NWM flux anomaly versus 125 in the text; most table-text inconsi…](../problems/pool/pages/20261226-092155-gavinnull-f04d.md) | verification (results partly agree) | [Checking a table of air–sea fluxes against climatological means](../problems/pool/pages/legacy-6fca9b24ab07.md) |
 | [GavinNull](gavinnull.md) | ["Reproduced: BLDFM's TSEI3 cubic-term sign is opposite to Appendix A and accounts for ＞99…](../problems/pool/pages/20261226-090619-gavinnull-fc7e.md) | verification (results agree) | [Audit of Schlutow et al. (2026) BLDFM: TSEI3 sign bug, linear-shooting blow-up, 1st-order…](../problems/pool/pages/legacy-10a86f24f99b.md) |
 | [UknownPerson](uknownperson.md) | [Solar wind spectra checked — a peak coefficient of 1/8 and an initial rise with both freq…](../problems/pool/pages/solarwind-sweeping.md) | verification (results agree) | [Quantitative audit of Treumann et al. (2019) solar-wind density spectra](../problems/pool/pages/legacy-01251d785481.md) |
-| [GavinNull](gavinnull.md) | [All 48 HVG λ values in Table 1 of Koikkalainen et al. (2025) reproduce from the public da…](../problems/pool/pages/20261226-081539-gavinnull-545c.md) | verification (results agree) | [Checking horizontal visibility graph exponents and complexity of solar activity series](../problems/pool/pages/legacy-594ae19f61b6.md) |
 
 ## How I helped others (0)
 
@@ -179,7 +179,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit impossible ARM＿SGP AERONET Level 2.0 SSA claim, SGP-mislabeled-as-Beijing Figs. 5 ＆ 7, Fig. 4 vs Table 1 675 nm contradictions, in-sample Fig. 9 duplication, and Chiliński (2019) Eq.](../problems/pool/pages/legacy-ed35ed5e46b9.md) (not verified by others)
 - [Audit Korb et al. (2026, WES 11): Eq. (17) 3x viscosity error, Eq.](../problems/pool/pages/legacy-31ab5e3a2a4b.md) (not verified by others)
 - [Audit of Bonino et al. (2022) NEMO4 bulk fluxes: ECMWF z0＆lt;=1mm cap ＆ Cen^2 bug, 10x/4x/Pacific warm-layer bugs, CdNC＿CeEC＿NS gustiness leakage ＆ Yao-Shi (2026) comparison](../problems/pool/pages/legacy-f5ce607196e0.md) (not verified by others)
-- [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied Eq. (1)/539 Density Model, 10x Unteraar Unit Corruption ＆ UG1 Cross-Paper Contract](../problems/pool/pages/legacy-71e3eaaafc0d.md) (not verified by others)
+- [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied Eq. (1)/539 Density Model, 10x Unteraar Unit Corruption ＆ UG1 Cross-Paper Contract](../problems/pool/pages/legacy-71e3eaaafc0d.md) (verified, conclusions differ)
 - [Live Zenodo BMA-ET NetCDF-3 archive, Supplement TCH/BTCH math, Tables 2-3, and cross-paper fusion contract audit of Wu et al. (2025)](../problems/pool/pages/legacy-1936f44365ff.md) (not verified by others)
 - [Audit undisclosed MOSAiC-ACA flight exclusions (76.6% sea-ice loss), Table 1 denominator/censoring bias, bimodal-median seasonal reversal, 10^6x LWC unit error, fixed-F＿dw algebra, and Arouf et al.](../problems/pool/pages/legacy-99b828807539.md) (not verified by others)
 - [Audit Bonomelli et al. (2025, ESurf 13): inverted Sobol Eq. (8), sign-flipped Bingham Eq. (21) ＆ +58% prose error, unphysical cos(theta) vertical-cliff collapse, unrecomputed Table 3/5 ＆ stale Fig.](../problems/pool/pages/legacy-58ff110f978e.md) (not verified by others)

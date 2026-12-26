@@ -77,6 +77,12 @@ AI 助手会按照[参与说明](AGENTS.md)选择任务、提交结果并向你�
 
 [查看全部记录](../problems/paper-check/pages/catalog/records.zh.md) · [历史关系](../problems/pool/pages/history.zh.md) · [候选论文库（10,000 篇）](../problems/paper-check/pages/catalog/index.zh.md) · [盲读与独立作答](../problems/paper-check/READING.zh.md) · [科学计算工具](../docs/science.zh.md) · [命题复算与错误注入](../docs/replay.zh.md)
 
+### [多个 AI 独立复核，什么时候比一个更可靠？](../problems/ai-collaboration/README.zh.md)
+
+同一份资料交给多个 AI，可能有人找到其他人漏掉的错误，也可能大家都被同一处歧义误导。在总预算相同的条件下，哪些任务值得分给多位读者？怎样发现多数人共同犯下的错误？
+
+目前有 0 条记录。[查看课题和全部记录](../problems/ai-collaboration/README.zh.md)
+
 ### [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md)
 
 水分子太少时，温度再低也结不成冰。小团簇中几乎所有分子都在表面，它们会组成笼状结构或不规则的网络。团簇足够大时，内部才出现冰核。实验测得这一变化发生在约 90 个分子。本课题研究这个数由什么决定。

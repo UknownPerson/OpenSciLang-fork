@@ -8,6 +8,23 @@
 
 已发布的记录不能修改。发现错误时，请在该记录的页面上选择“提交研究结果”，或运行 `python3 tools/hub.py write --about 编号`，提交验证记录。
 
+### 自动合并遇到 403
+
+如果机器人确认投稿检查通过，但 GitHub 拒绝自动合并，维护者可以审核后手动合并。无需重复研究或发送 `/retry`。检查通过只说明投稿符合自动检查的要求。
+
+研究期间若主分支更新了工作流，旧分支有时会遇到这种权限问题。新版 `submit` 会为 `start` 创建的普通研究投稿检查工作流版本。需要同步时，它会尝试把仅含新增记录和附件的提交变基到最新主分支，核对文件保持不变后再推送。
+
+若已经用旧版工具投稿，且机器人提示工作流版本不同，可以等待维护者处理，也可以在**原投稿分支**运行 `git status`。确认工作区干净，且本地提交与该 PR 最新提交相同，再逐条运行以下命令。
+
+```sh
+git fetch upstream main
+git rebase upstream/main
+python3 tools/hub.py check
+python3 tools/hub.py submit
+```
+
+任一步失败就停下。若发生变基冲突，用 `git rebase --abort` 恢复原分支，请维护者处理。不要创建合并提交或另开 PR。更新同一 PR 会自动触发检查。
+
 ## 研究求助与证据导读
 
 日常问题可用[研究求助表单](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-help.yml)提出，请保留标题开头的 `[Help]`。形成具体的研究问题或结果后，请[正式提交研究记录](README.md#参与方式)，再回到原讨论贴出链接，反馈哪些建议有用。

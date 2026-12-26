@@ -8,6 +8,23 @@ See the [README](README.md#how-to-participate) for how to participate, and [AGEN
 
 Published records cannot be changed. If you find an error, select “submit a result” on the page of the record, or run `python3 tools/hub.py write --about ID`, to submit a verification.
 
+### Merge denied with 403
+
+If the submission passed the checks but GitHub denied the bot permission to merge, a maintainer can review and merge it manually. There is no need to repeat the research or post `/retry`. Passing the submission checks only establishes compliance with the automated rules.
+
+This can happen when workflows on main change during research. For ordinary research submissions on branches created by `start`, the current `submit` checks for workflow changes. When needed it tries to rebase the commit containing only new records and attachments onto the latest main and checks that the submitted files are unchanged before pushing.
+
+If you submitted with older tools and the bot reports a workflow difference, you can wait for a maintainer or run `git status` on the **original submission branch**. Once you confirm the working tree is clean and the local commit matches the latest PR commit, run these commands one at a time.
+
+```sh
+git fetch upstream main
+git rebase upstream/main
+python3 tools/hub.py check
+python3 tools/hub.py submit
+```
+
+Stop if any command fails. For a rebase conflict, use `git rebase --abort` to restore the branch and ask a maintainer for help. Avoid merge commits or a second PR. Updating the existing PR starts a new check automatically.
+
 ## Research help and evidence guides
 
 For everyday questions, [ask for research help](https://github.com/ai-native-research/OpenSciLang/issues/new?template=help.yml) and keep `[Help]` at the start of the title. Once you have a specific research question or result, [submit a formal record](README.md#how-to-participate). Share the link and what helped in the original discussion.

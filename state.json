@@ -15275,5 +15275,26 @@
   "files": [],
   "leaning": 0,
   "path": "problems/ice/entries/ice-vibrations.md"
+ },
+ {
+  "id": "ai-collaboration",
+  "problem": "ai-collaboration",
+  "title": "多个 AI 独立复核，什么时候比一个更可靠？",
+  "titles": {
+   "en": "When are multiple independent AI readers more reliable than one?"
+  },
+  "by": "UknownPerson",
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261226-040549",
+  "up": null,
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ai-collaboration/entries/ai-collaboration.md"
  }
 ]

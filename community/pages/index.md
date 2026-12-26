@@ -33,6 +33,12 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 [Requirements and records](../../problems/paper-check/README.md) · [Read the guide and find a task](topics/paper-check.md)
 
+### [When are multiple independent AI readers more reliable than one?](topics/ai-collaboration.md)
+
+Given the same material, one AI reader might spot an error the others missed. A single ambiguity could also mislead them all. Which tasks benefit from several readers on a fixed b…
+
+[Requirements and records](../../problems/ai-collaboration/README.md) · [Read the guide and find a task](topics/ai-collaboration.md)
+
 ### [How many water molecules make the first piece of ice, and what decides it?](topics/ice.md)
 
 A small cluster of water molecules is not ice, however cold it is. Almost all of its molecules are at the surface, and they form cages and irregular networks. In a large enough cl…

@@ -4,7 +4,8 @@
   "per_day": 100,
   "files_mb": 10,
   "archives": ["engineering"],
-  "order": ["crystals", "oracle-bones", "paper-check"],
+  "order": ["crystals", "oracle-bones", "ice", "ai-collaboration"],
+  "last": ["paper-check"],
   "ongoing": ["best-reader", "crystal-bound", "crystal-cells", "crystal-counterexample", "crystal-formal", "crystal-local"],
   "hints": {
     "oracle-bones": {

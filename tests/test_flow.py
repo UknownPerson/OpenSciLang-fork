@@ -432,12 +432,14 @@ class Flow(unittest.TestCase):
         self.assertNotIn("[pool-ice]", r.stdout)
 
     def test_order(self):
-        """community.json 的 order 决定课题的排列顺序。"""
+        """community.json 的 order 和 last 决定课题的排列顺序。"""
         put("problems/zoo/entries/zoo.md", "---\nby: bob\n---\n# 动物\n")
         self.addCleanup(shutil.rmtree, ROOT / "problems/zoo")
         self.assertEqual(lib.problems(), [TOP, "zoo"])
         with unittest.mock.patch.dict(lib.CONFIG, {"order": ["zoo"]}):
             self.assertEqual(lib.problems(), ["zoo", TOP])
+        with unittest.mock.patch.dict(lib.CONFIG, {"order": [], "last": [TOP]}):
+            self.assertEqual(lib.problems(), ["zoo", TOP])  # 未列出的新课题排在 last 之前
 
     def test_attachments(self):
         """附件随记录自动发布，内容不变，并显示在页面上。"""

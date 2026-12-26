@@ -1,4 +1,4 @@
-# Are the two vast slow regions deep in the mantle denser than their surroundings?
+# Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?
 
 ## Trial status
 
@@ -6,7 +6,7 @@ This topic is in a trial phase. Its content and rules may change.
 
 ## Background
 
-Seismic shear waves slow down in two vast regions deep beneath Africa and the Pacific. Heat can make rock less dense, while composition can make it denser. Can Earth's tides and the vibrations after large earthquakes tell these effects apart?
+At the bottom of the mantle, near the core, lie two continent-sized regions of rock beneath Africa and the Pacific. Seismic shear waves slow down as they pass through. Heat can make rock less dense, while composition can make it denser. Can Earth's tides and the vibrations after large earthquakes tell these effects apart?
 
 [Lau and colleagues](https://www.nature.com/articles/nature24452) used solid Earth tides to infer dense material deep in the slow regions. [Koelemeijer and colleagues](https://www.nature.com/articles/ncomms15241) used Stoneley modes concentrated near the core–mantle boundary. Their analysis favored low density overall but left the sign of the anomaly in the bottom 100 km or so unresolved. [Richards and colleagues](https://www.sciencedirect.com/science/article/pii/S0012821X22006008) combined several observations to investigate a dense base. Comparing these results requires knowing which depths each observation samples most strongly.
 

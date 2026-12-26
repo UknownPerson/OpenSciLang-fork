@@ -1,0 +1,6 @@
+grid start 2003-01-01, 10-min spacing, valid range [-0.51, 3.19] m
+first non-missing slot index 40,336; flag counts: {1: 792122, 2: 1718, 4: 2016, 5: 33383, 7: 56979, 8: 165702}
+slots 1,051,920; good slots 786,494; valid days 5,520
+2003-2022: daily N= 5520 SD=0.1595 m | monthly N=195 SD=0.1320 m | deseasonalised monthly SD=0.0580 m
+2003-2017: daily N= 4046 SD=0.1593 m | monthly N=146 SD=0.1299 m | deseasonalised monthly SD=0.0528 m
+2018-2022: daily N= 1474 SD=0.1546 m | monthly N= 49 SD=0.1317 m | deseasonalised monthly SD=0.0470 m

@@ -1,0 +1,26 @@
+== Sect. 3.3 budget: Sum = STERO + BARY + GIA ==
+components sum 2.47, rounding range [2.455, 2.485]; printed Sum 2.57 range [2.565, 2.575]
+STERO+BARY = 2.58; GIA/Sum = -0.0428 = -4.28 % (text: '0.04 %')
+quadrature of component errors: 0.3406, upper rounding bound 0.3459 (printed 0.35)
+== Sect. 3.3 VLM_local ==
+Sum - OBS = -2.70, rounding range [-2.710, -2.690]; printed VLM_local -2.67 range [-2.675, -2.665]
+same pair printed earlier in Sect. 3.3: '2.70 +/- 0.58'; quadrature sqrt(0.46^2+0.35^2) = 0.5780
+  rho(trend estimates) = -0.50 -> SE(diff) = 0.704
+  rho(trend estimates) = -0.12 -> SE(diff) = 0.611
+  rho(trend estimates) = +0.00 -> SE(diff) = 0.578
+  rho(trend estimates) = +0.30 -> SE(diff) = 0.487
+  rho(trend estimates) = +0.70 -> SE(diff) = 0.330
+  SE 0.60 (0.595-0.605) needs rho in [-0.127, -0.036] (negative, not reported in the paper)
+VLM_total check: 0.22 + 0.28 - 2.67 = -2.17, quadrature 0.8884 (printed -2.17 +/- 0.89)
+with Sum - OBS instead: -2.20 +/- 0.8737
+== Sect. 4 vs Sect. 3.3 ==
+OBS - Satellite = 2.51 +/- 0.6162 (Sect. 3.3 prints 2.51 +/- 0.62; Sect. 4 prints 'approximately 2.67')
+== Sect. 3.2 Taylor statistics ==
+Satellite: so=0.16, sm=0.10, r=0.71 -> centred RMSE 0.1135 (rounding range 0.1085-0.1189); text 0.04
+  RMSE 0.04 (<=0.045) with r 0.71 (rounding range 0.705-0.715, upper bound used) needs so <= 0.0644 m for any sm
+  HYCOM full period: r=-0.08, RMSE=0.1 -> needs so(paired sample) <= 0.105 m
+  HYCOM-S 2018-2022: r=-0.39, RMSE=0.12 -> needs so(paired sample) <= 0.125 m
+  so reported in the paper: 0.16 m (daily, whole I-ORS record); no SD is reported for the 2018-2022 subset
+== Sect. 3.1 / Table 3 integer counts ==
+Table 3 bad flags sum 93,184 (text 93,184); 1,011,584 - 165,702 = 845,882 (text 886,128)
+793,034 + 93,184 = 886,218; + NaN = 1,051,920; 20-yr 10-min grid 2003-2022 = 1,051,920

@@ -25,11 +25,12 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (1)
+## How others responded to my work (2)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [GavinNull](gavinnull.md) | ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-p…](../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.md) | verification (results agree) | [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and …](../problems/wide-binaries/pages/wide-shift-audit.md) |
+| [GavinNull](gavinnull.md) | ["Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives f…](../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.md) | verification (results agree) | [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consistin…](../problems/oracle-bones/pages/zhou-bu-rong.md) |
 
 ## How I helped others (21)
 
@@ -46,7 +47,7 @@ Distinct GitHub accounts stand in for participants, ignoring case. Each directly
 ## Authored records
 
 - [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two counting rules yield different sets of 32 positions](../problems/oracle-bones/pages/zhuan-yong-counts.md) (not verified by others; evidence needs review)
-- [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consisting of 帚 and 不](../problems/oracle-bones/pages/zhou-bu-rong.md) (not verified by others)
+- [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consisting of 帚 and 不](../problems/oracle-bones/pages/zhou-bu-rong.md) (verified, results agree)
 - [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate from published ice thickness changes by 11%](../problems/pool/pages/unteraar-ice-units.md) (not verified by others; evidence needs review)
 - [No negative antiperiodic second variation for 16 Weaire-Phelan cells under stated geometric bounds](../problems/kelvin-foam/pages/kelvin-odd-gap.md) (not verified by others)
 - [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and 1.72% at fixed separation weights](../problems/wide-binaries/pages/wide-shift-audit.md) (verified, results agree)

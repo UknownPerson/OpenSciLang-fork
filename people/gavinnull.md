@@ -7,9 +7,9 @@
 
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 14 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 2 records
+- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 9 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 3 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 3 records
-- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 8 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 2 records
 - [Paper checks](../problems/paper-check/README.md) · 85 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 1 record
@@ -21,9 +21,9 @@
 
 - 2026-12-26 · ["Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.109469743212 holds (proved, computer-assisted, given the 10-direction lemma)"](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights"](../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.md) · Verification: results agree; not verified by others
+- 2026-12-26 · ["Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives further 'name + 不戎' parallels"](../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Independent exact check of lj-three-harmonic holds; the lower bound −9.128074639674 per atom is proved](../problems/crystals/pages/20261226-121853-gavinnull-395a.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Independent check holds - a fixed configuration with minimum spacing 0.981 gives centre half-sum below -8.617, and HCP energy is at least -8.616 for all axial ratios (proved)](../problems/crystals/pages/20261226-120643-gavinnull-052a.md) · Verification: results agree; not verified by others
-- 2026-12-26 · ["Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N56): none beats Weaire–Phelan; N56 (5.294001) is next; the three Laves polytypes are not resolved (spread ≤ 3e-7)"](../problems/kelvin-foam/pages/kelvin-curved-tcp.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-err…](../problems/ai-collaboration/pages/macro-reader-influence.md) | citation | ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come f…](../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.md) |
 | [dainuofei](dainuofei.md) | [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reyn…](../problems/turbulence-limit/pages/pipe-y5197-drift.md) | follow-up, citation | ["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolv…](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.md) |
 
-## How I helped others (80)
+## How I helped others (81)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | ["Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.1094697…](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.md) | verification (results agree) | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) |
 | [UknownPerson](uknownperson.md) | ["Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.1094697…](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
 | [dainuofei](dainuofei.md) | ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-p…](../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.md) | verification (results agree) | [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and …](../problems/wide-binaries/pages/wide-shift-audit.md) |
+| [dainuofei](dainuofei.md) | ["Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives f…](../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.md) | verification (results agree) | [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consistin…](../problems/oracle-bones/pages/zhou-bu-rong.md) |
 | [UknownPerson](uknownperson.md) | [Independent exact check of lj-three-harmonic holds; the lower bound −9.128074639674 per a…](../problems/crystals/pages/20261226-121853-gavinnull-395a.md) | verification (results agree) | [A lower bound of −9.128074639674 per atom from three-point angular moments and point dele…](../problems/crystals/pages/lj-three-harmonic.md) |
-| [UknownPerson](uknownperson.md) | [Independent exact check of lj-three-harmonic holds; the lower bound −9.128074639674 per a…](../problems/crystals/pages/20261226-121853-gavinnull-395a.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -202,5 +202,6 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N56): none beats Weaire–Phelan; N56 (5.294001) is next; the three Laves polytypes are not resolved (spread ≤ 3e-7)"](../problems/kelvin-foam/pages/kelvin-curved-tcp.md) (not verified by others)
 - [Independent check holds - a fixed configuration with minimum spacing 0.981 gives centre half-sum below -8.617, and HCP energy is at least -8.616 for all axial ratios (proved)](../problems/crystals/pages/20261226-120643-gavinnull-052a.md) (Verification: results agree; not verified by others)
 - [Independent exact check of lj-three-harmonic holds; the lower bound −9.128074639674 per atom is proved](../problems/crystals/pages/20261226-121853-gavinnull-395a.md) (Verification: results agree; not verified by others)
+- ["Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives further 'name + 不戎' parallels"](../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.md) (Verification: results agree; not verified by others)
 - ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights"](../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.md) (Verification: results agree; not verified by others)
 - ["Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.109469743212 holds (proved, computer-assisted, given the 10-direction lemma)"](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.md) (Verification: results agree; not verified by others)

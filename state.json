@@ -17570,7 +17570,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 2,
   "files": [
    "boxes.tsv",
@@ -18228,6 +18228,28 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261226-121853-gavinnull-395a.md"
+ },
+ {
+  "id": "20261226-122413-gavinnull-7de1",
+  "problem": "oracle-bones",
+  "title": "复核 zhou-bu-rong：语料计数全部重现，张宇卫文中还有更多“人名＋不戎”句可比",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-122413",
+  "up": "20261224-151743-uknownperson-b1dc",
+  "uses": [],
+  "about": "zhou-bu-rong",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "scan-output.txt",
+   "scan.py"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261226-122413-gavinnull-7de1.md"
  },
  {
   "id": "el-paso-dgnss",

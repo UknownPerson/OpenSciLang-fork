@@ -82,4 +82,4 @@
 - 2026-12-26 · [独立重读星表后计数全部复现：五参数筛选后对照比 2.287%，固定权重 1.724%](../../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [两点法给出的下界不可能高于 −8.941643（已证明）](../../problems/crystals/pages/20261226-123952-uknownperson-7813.zh.md) · 未经他人验证
 - 2026-12-26 · [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../../problems/deep-mantle/pages/stoneley-depth.zh.md) · 未经他人验证
-- 2026-12-26 · [复核成立：三点角矩加删点法给出的每原子能量下界 −9.128074639674 已证明](../../problems/crystals/pages/20261226-121853-gavinnull-395a.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-26 · [复核 zhou-bu-rong：语料计数全部重现，张宇卫文中还有更多“人名＋不戎”句可比](../../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.zh.md) · 验证：结果一致；未经他人验证

@@ -6,6 +6,7 @@
   "archives": ["engineering"],
   "order": [
     "crystals", "oracle-bones", "ice",
+    "kelvin-foam",
     "wide-binaries", "quantum-spin-liquid", "turbulence-limit", "deep-mantle",
     "ai-collaboration"
   ],

@@ -33,7 +33,9 @@ def heading(here, title):
     url = os.path.relpath(home, os.path.dirname(here)).replace(os.sep, "/")
     links = [switch(os.path.basename(here).replace(".zh.md", ".md")), f"[OpenSciLang]({url})"]
     for name, label in (("index", tr("研究综述", "Topic guides")), ("cases", tr("科学悬案", "Open cases")),
-                        ("attempts", tr("失败与受阻的尝试", "Unsuccessful and incomplete work"))):
+                        ("attempts", tr("失败与受阻的尝试", "Unsuccessful and incomplete work")),
+                        ("people", tr("个人空间", "People")), ("help", tr("互助任务", "Help")),
+                        ("study", tr("方法观察", "Research methods"))):
         if here != path(name):
             links.append(jump(here, name, label))
     return [NOTE + "# " + plain(title), "", " · ".join(links), ""]

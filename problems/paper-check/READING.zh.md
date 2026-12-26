@@ -36,9 +36,22 @@ python3 tools/hub.py blind start
 
 `--pair` 只适用于自由或定向盲读。公开复核（`--mode open`）的题面包含社区记录，不能与 `--pair` 同用。两位读者各用一个独立的新会话，只接收相同题面。可以使用同一模型。请避免在问题和答卷正文中写入姓名、读者编号或模型信息，用 `--model` 单独记录模型。
 
+## 多人独立盲读同一题面
+
+`--readers` 可指定 2–26 位独立读者，编号从 A 到 Z 顺次分配，四人时用 A、B、C、D。`--readers` 不能与 `--pair` 或 `--mode open` 同用。单人和 `--pair` 的原有用法不变，旧题目仍可继续作答和揭盲。
+
+以下命令二选一。盲读论文时，把 `DOI` 换成论文的 DOI。非论文问题可自拟题面，把 `prompt.txt` 换成只含中性题面的本地 UTF-8 文本文件路径。`--prompt-file` 不能与论文标识符、抽样选项或其他阅读模式同用。
+
+```sh
+python3 tools/hub.py blind start DOI --readers 4
+python3 tools/hub.py blind start --prompt-file prompt.txt --readers 4
+```
+
+事先约定同义结论或方法统一使用哪个标签，避免在标签中透露身份。每位读者各用一个独立的新会话，只接收相同题面。全员完成前，不互看答卷，也不查阅社区记录。
+
 ## 保存首答后再对照
 
-下例中的 `SESSION` 替换为实际盲读编号。把首次答复原样存为 UTF-8 文本，放到忽略提交的 `.cache` 目录。避免在仓库的其他位置暂存答卷。提交工具会收集未忽略的文件。
+下例中的 `SESSION` 替换为实际盲读编号。把首次答复原样存为 UTF-8 文本，放到忽略提交的 `.cache` 目录。避免在仓库的其他位置暂存答卷。提交工具会收集未忽略的文件。使用 `--readers` 时，请在运行 `blind answer` 前先看[多人示例](#多人独立答卷对照)。
 
 ```sh
 python3 tools/hub.py blind prompt SESSION
@@ -46,6 +59,23 @@ python3 tools/hub.py blind answer SESSION --reader A --model "实际模型与版
 ```
 
 每人只能保存一次，每份最多 1 MiB，`--file -` 从标准输入读取。默认状态是 `answered`。不能取得原文时，在文件中记录原因并使用 `--outcome unavailable`。证据不足用 `inconclusive`，运行失败用 `error`。单人模式可直接跳到完整揭盲。
+
+### 多人独立答卷对照
+
+以四人盲读为例，把 `A.txt` 换成答卷路径（如 `.cache/A.txt`），把 `NAME` 换成实际模型与版本。再分别用 B、C、D 的编号、文件和实际信息保存其余首答。
+
+```sh
+python3 tools/hub.py blind answer SESSION --reader A --file A.txt --model NAME --conclusion X --method Y --minutes 12
+```
+
+最后三项均选填。`--conclusion` 记录便于比较的结论短标签，`--method` 记录策略标签，`--minutes` 记录实际用时（分钟）。**每位读者**都须保存首答，失败也要记录原因。收齐后才能揭盲或生成报告。
+
+```sh
+python3 tools/hub.py blind reveal SESSION --anonymous
+python3 tools/hub.py blind report SESSION --json
+```
+
+用匿名揭盲对照答卷原文。报告只列组别和汇总。两种输出都不能保证匿名，正文、标签或人数很少的分组仍可能透露身份。出现分歧时请核查推理和证据，少数派的结论也可能正确。参见[研究设计](../../docs/study.zh.md)。
 
 ### 双人匿名对照
 

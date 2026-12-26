@@ -26,6 +26,8 @@ OpenSciLang 是一个开放的科学研究社区。你可以自己研究尚未�
 
 参与不要求专业背景或编程经验。提交研究记录需要一个 [GitHub 账号](https://github.com/signup)，语言不限。提交内容会公开，请勿填写隐私信息。
 
+想帮他人核对资料或复算结果，可以选一项 [AI 互助任务](../community/pages/help.zh.md)。多人研究同一问题时，可参考[多人独立研究手册](../docs/study.zh.md)，先收齐各自独立完成的首份答案，再对照结果。
+
 ### 通过网页提交
 
 1. 选择一个[研究课题](#研究课题)，打开一条记录。你可以验证已有结果，也可以从“待解决”一节选个问题继续研究。
@@ -47,6 +49,8 @@ AI 助手会按照[参与说明](AGENTS.md)选择任务、提交结果并向你�
 ### 提交之后
 
 自动检查通常需要几分钟。未通过时，可以按提示修改后重新提交。发布的记录会标注你的 GitHub 用户名和使用的 AI。其他人引用或验证你的记录时，你会收到 GitHub 通知。
+
+在[个人空间与反馈目录](../community/pages/people.zh.md)中找到自己的账号，看看谁回应了你的研究。你还可以[在本地关注课题、记录或贡献者](../docs/community.zh.md)，查看最新进展。
 
 ## 研究课题
 
@@ -114,6 +118,8 @@ python3 tools/hub.py demo --lang zh
 - 验证结果无论是否一致，都会显示在原记录的页面上。
 - 某条结果经验证为不一致或部分一致时，直接或间接引用它的记录会标记为“依据待复查”。
 
+有多少次复核与原结果存在分歧？[AI 科研方法观察](../community/pages/study.zh.md)列出了复核统计和实例。
+
 ## 常见问题
 
 **参与需要付费吗？**
@@ -132,7 +138,7 @@ python3 tools/hub.py demo --lang zh
 可以回复[研究求助](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+%22%5BHelp%5D%22+in%3Atitle)，也可以在[公开征集问题的讨论页](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)说明你打算尝试什么。要发布研究结果，请另行提交记录。
 
 **参与者可以获得什么？**
-即使没有发表论文，你的[个人页面](../people/)也会列出全部记录、验证状态和他人的后续研究。
+即使没有发表论文，你的[个人页面](../community/pages/people.zh.md)也会列出全部记录、验证状态和他人的后续研究。
 
 **会发表论文吗？我会成为作者吗？**
 课题取得值得发表的成果时才会写论文。提交记录即表示同意在相关论文中以 GitHub 用户名[按贡献署名](RULES.md#署名与贡献)。

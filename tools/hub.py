@@ -4,6 +4,12 @@
   python3 tools/hub.py demo --lang zh            离线复算凌星论文图 9 和分组实验
   python3 tools/hub.py start --lang zh           配置账号，创建分叉和分支
   python3 tools/hub.py discover [cases|attempts] 查找研究求助、悬案或受阻的尝试
+  python3 tools/hub.py profile [账号]           查看个人研究和贡献反馈
+  python3 tools/hub.py follow 编号或@账号         本地关注，unfollow 取消
+  python3 tools/hub.py following                 列出关注对象
+  python3 tools/hub.py updates [--mark-read]     查看关注动态，可标为已读
+  python3 tools/hub.py assist --minutes 30       在时间预算内规划互助任务
+  python3 tools/hub.py study [--json]            复算 AI 科研方法观察
   python3 tools/hub.py look                      查看研究进展和可以开展的工作
       以下选项用于记录用户的要求，未指定的不需要填写：
       --where 编号       限定在某条记录及其后续研究的范围内
@@ -37,6 +43,7 @@ import submission
 import check as checker
 import methods, replay, science
 from discovery import cli as discovery
+from community import cli as community
 from lib import archived, ROOT, CONFIG, REASONS, UNVERIFIED, LANGS, attached, hide, problems, saved, size_text, tr, use, word, world
 
 UP = CONFIG["repo"]
@@ -45,6 +52,12 @@ ENGLISH = """Command-line tool for taking part in the research. Each command end
   python3 tools/hub.py demo                      replay the transit paper and follow-up offline
   python3 tools/hub.py start                     set up the account, create a fork and a branch
   python3 tools/hub.py discover [cases|attempts] explore open questions or past attempts
+  python3 tools/hub.py profile [LOGIN]           view research and feedback
+  python3 tools/hub.py follow ID_OR_@LOGIN       follow locally, or use unfollow to stop
+  python3 tools/hub.py following                 list subscriptions
+  python3 tools/hub.py updates [--mark-read]     see updates and optionally mark as read
+  python3 tools/hub.py assist --minutes 30       plan contributions within a time budget
+  python3 tools/hub.py study [--json]            reproduce AI research statistics
   python3 tools/hub.py look                      show progress and work that can be done
       The following options record the user's requests. Leave out anything not specified:
       --where ID         limit the work to a record and its follow-up research
@@ -852,6 +865,7 @@ def main():
     n.add_argument("--json", action="store_true")
     s.add_parser("start").add_argument("--lang", choices=LANGS)
     discovery.configure(s.add_parser("discover"))
+    community.configure(s)
     for name in ("papers", "blind"):
         parser = s.add_parser(name)
         if sys.argv[1:2] == [name]:
@@ -900,9 +914,11 @@ def main():
     n = s.add_parser("hide"); n.add_argument("id"); n.add_argument("--reason", required=True, choices=[*tr(REASONS.values(), REASONS), *tr(REASONS, REASONS.values())]); n.add_argument("--file", default="")
     a = ap.parse_args()
     try:
+        if a.cmd in community.COMMANDS:
+            return community.run(a, world(), login())
         globals()["cmd_" + a.cmd](a)
     except (ValueError, OSError) as e:
-        if a.cmd in ("demo", "discover", "claim", "methods", "replay") and getattr(a, "json", False):
+        if getattr(a, "json", False):
             print(json.dumps({"error": str(e)}, ensure_ascii=False))
             sys.exit(1)
         sys.exit(tr(f"操作失败：{e}", f"Failed: {e}"))

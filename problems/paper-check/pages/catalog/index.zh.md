@@ -42,7 +42,7 @@
 | [引力波](gravity.zh.md) | 286 | 4 | [4](gravity.zh.md#pending) |
 | [暗物质](dark.zh.md) | 286 | 4 | [3](dark.zh.md#pending) |
 | [星系形成](galaxy.zh.md) | 63 | 3 | [3](galaxy.zh.md#pending) |
-| [系外行星](exoplanet.zh.md) | 164 | 10 | [9](exoplanet.zh.md#pending) |
+| [系外行星](exoplanet.zh.md) | 164 | 10 | [8](exoplanet.zh.md#pending) |
 | [脉冲星](pulsar.zh.md) | 227 | 6 | [6](pulsar.zh.md#pending) |
 | [引力透镜](lensing.zh.md) | 79 | 5 | [4](lensing.zh.md#pending) |
 | [太阳风](solar.zh.md) | 286 | 17 | [15](solar.zh.md#pending) |

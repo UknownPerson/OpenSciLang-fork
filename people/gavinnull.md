@@ -5,7 +5,7 @@
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 69 records
+- [Paper checks](../problems/paper-check/README.md) · 70 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 1 record
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 2 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 1 record
@@ -21,8 +21,8 @@
 - 2026-12-26 · ["Verified: GlaThiDa 2085–2089 total profile lengths in v3.0.1 are metres entered in a km field; point coordinates of four surveys approximately corroborate the v3.1.0 km values"](../problems/paper-check/pages/20261226-085904-gavinnull-0715.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and Kelvin tabulated (upper bounds for the flat class only)](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) · not verified by others
 - 2026-12-26 · ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consistent as headed, all 372 are after swapping the two MHz columns; Fig. 3 and the Fig. 4 description agree with the swap"](../problems/paper-check/pages/20261226-084343-gavinnull-74bb.md) · Verification: results agree; not verified by others
+- 2026-12-26 · ["Holds: HD 80606 b projected masses and RV-extremum spacing for eccentric vs circular orbits"](../problems/pool/pages/20261226-084309-gavinnull-b245.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [The 39.48‰ minimum follows exactly from the printed coefficients, but Table 2 does not reproduce Eq. (13) and the minimum is unstable](../problems/pool/pages/20261226-083952-gavinnull-b107.md) · Verification: results agree; not verified by others
-- 2026-12-26 · ["Reproduced: mean shortwave CRF correction of −30.45 W m⁻² over 230353 ACLOUD records"](../problems/pool/pages/20261226-082943-gavinnull-fe0a.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -36,15 +36,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Only one of five reported critical temperatures for erbium hydrides is consistent with ro…](../problems/pool/pages/cross-0-er-hydrides.md) | verification (results agree) | [Superconducting critical temperatures recalculated from the modified McMillan equation at…](../problems/pool/pages/legacy-03d239f44abd.md) |
 | [UknownPerson](uknownperson.md) | [Hybrid chamber compliance requires the first power of each bulk modulus](../problems/pool/pages/cross-1-hybrid-compliance.md) | verification (results agree) | [Is the squared bulk modulus in the air–water cavity impedance formula dimensionally consi…](../problems/pool/pages/legacy-101a4667bb92.md) |
 
-## How I helped others (31)
+## How I helped others (32)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | ["Verified: GlaThiDa 2085–2089 total profile lengths in v3.0.1 are metres entered in a km …](../problems/paper-check/pages/20261226-085904-gavinnull-0715.md) | verification (results agree) | ["Survey lengths in two versions of a glacier thickness database differ by a factor of 100…](../problems/paper-check/pages/glacier-length-units.md) |
 | [UknownPerson](uknownperson.md) | [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and…](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) | follow-up | [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../problems/kelvin-foam/pages/kelvin-search.md) |
 | [UknownPerson](uknownperson.md) | ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consiste…](../problems/paper-check/pages/20261226-084343-gavinnull-74bb.md) | verification (results agree) | ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab gi…](../problems/paper-check/pages/crab-pulses-swapped-columns.md) |
+| [UknownPerson](uknownperson.md) | ["Holds: HD 80606 b projected masses and RV-extremum spacing for eccentric vs circular orb…](../problems/pool/pages/20261226-084309-gavinnull-b245.md) | verification (results agree) | [Adjust the projected mass and two orbits can give the same radial velocity amplitude for …](../problems/pool/pages/legacy-90b9d1af61bb.md) |
 | [UknownPerson](uknownperson.md) | [The 39.48‰ minimum follows exactly from the printed coefficients, but Table 2 does not re…](../problems/pool/pages/20261226-083952-gavinnull-b107.md) | verification (results agree) | [At fixed strain rate, the fitted ice strength-to-modulus ratio bottoms out at 39.48‰ poro…](../problems/pool/pages/legacy-eb1bc260bf81.md) |
-| [UknownPerson](uknownperson.md) | ["Reproduced: mean shortwave CRF correction of −30.45 W m⁻² over 230353 ACLOUD records"](../problems/pool/pages/20261226-082943-gavinnull-fe0a.md) | verification (results agree) | [Across 230,353 cloudy ACLOUD observations with high ice cover, the mean shortwave correct…](../problems/pool/pages/legacy-0e192bbe4026.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -157,6 +157,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates found"](../problems/ice/pages/20261226-082525-gavinnull-4894.md) (not verified by others)
 - ["Reproduced: mean shortwave CRF correction of −30.45 W m⁻² over 230353 ACLOUD records"](../problems/pool/pages/20261226-082943-gavinnull-fe0a.md) (Verification: results agree; not verified by others)
 - [The 39.48‰ minimum follows exactly from the printed coefficients, but Table 2 does not reproduce Eq. (13) and the minimum is unstable](../problems/pool/pages/20261226-083952-gavinnull-b107.md) (Verification: results agree; not verified by others)
+- ["Holds: HD 80606 b projected masses and RV-extremum spacing for eccentric vs circular orbits"](../problems/pool/pages/20261226-084309-gavinnull-b245.md) (Verification: results agree; not verified by others)
 - ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consistent as headed, all 372 are after swapping the two MHz columns; Fig. 3 and the Fig. 4 description agree with the swap"](../problems/paper-check/pages/20261226-084343-gavinnull-74bb.md) (Verification: results agree; not verified by others)
 - [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and Kelvin tabulated (upper bounds for the flat class only)](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) (not verified by others)
 - ["Verified: GlaThiDa 2085–2089 total profile lengths in v3.0.1 are metres entered in a km field; point coordinates of four surveys approximately corroborate the v3.1.0 km values"](../problems/paper-check/pages/20261226-085904-gavinnull-0715.md) (Verification: results agree; not verified by others)

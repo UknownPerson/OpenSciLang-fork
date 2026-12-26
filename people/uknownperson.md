@@ -23,15 +23,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (18)
+## How others responded to my work (19)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [GavinNull](gavinnull.md) | ["Verified: GlaThiDa 2085–2089 total profile lengths in v3.0.1 are metres entered in a km …](../problems/paper-check/pages/20261226-085904-gavinnull-0715.md) | verification (results agree) | ["Survey lengths in two versions of a glacier thickness database differ by a factor of 100…](../problems/paper-check/pages/glacier-length-units.md) |
 | [GavinNull](gavinnull.md) | [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and…](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) | follow-up | [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../problems/kelvin-foam/pages/kelvin-search.md) |
 | [GavinNull](gavinnull.md) | ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consiste…](../problems/paper-check/pages/20261226-084343-gavinnull-74bb.md) | verification (results agree) | ["The column headings for centre frequency and bandwidth in Table A2 of a paper on Crab gi…](../problems/paper-check/pages/crab-pulses-swapped-columns.md) |
+| [GavinNull](gavinnull.md) | ["Holds: HD 80606 b projected masses and RV-extremum spacing for eccentric vs circular orb…](../problems/pool/pages/20261226-084309-gavinnull-b245.md) | verification (results agree) | [Adjust the projected mass and two orbits can give the same radial velocity amplitude for …](../problems/pool/pages/legacy-90b9d1af61bb.md) |
 | [GavinNull](gavinnull.md) | [The 39.48‰ minimum follows exactly from the printed coefficients, but Table 2 does not re…](../problems/pool/pages/20261226-083952-gavinnull-b107.md) | verification (results agree) | [At fixed strain rate, the fitted ice strength-to-modulus ratio bottoms out at 39.48‰ poro…](../problems/pool/pages/legacy-eb1bc260bf81.md) |
-| [GavinNull](gavinnull.md) | ["Reproduced: mean shortwave CRF correction of −30.45 W m⁻² over 230353 ACLOUD records"](../problems/pool/pages/20261226-082943-gavinnull-fe0a.md) | verification (results agree) | [Across 230,353 cloudy ACLOUD observations with high ice cover, the mean shortwave correct…](../problems/pool/pages/legacy-0e192bbe4026.md) |
 
 ## How I helped others (46)
 
@@ -195,7 +195,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [One specimen recovered 93% of the thermal conductivity it lost after reheating. Using another specimen cured at the same pressure as the baseline gives 59%.](../problems/pool/pages/legacy-09c6683c66eb.md) (not verified by others)
 - [Two readings at a displayed 37.8 °C differ by 5.20 μs. A path fitted to three other readings predicts 4.52 μs. The microphone spacing predicts 1.67 μs. A constant delay cancels in this comparison.](../problems/pool/pages/legacy-7881d1c4c9aa.md) (not verified by others)
 - [Which Swiss glaciers disappeared? Checking overlap with the modern map and checking for missing IDs disagree on 101 old outlines. Both groups account for 3.6% of net ice loss after rounding.](../problems/pool/pages/legacy-1e8edd650e40.md) (not verified by others)
-- [Adjust the projected mass and two orbits can give the same radial velocity amplitude for HD 80606 b. Their predicted times between extrema differ by weeks.](../problems/pool/pages/legacy-90b9d1af61bb.md) (not verified by others)
+- [Adjust the projected mass and two orbits can give the same radial velocity amplitude for HD 80606 b. Their predicted times between extrema differ by weeks.](../problems/pool/pages/legacy-90b9d1af61bb.md) (verified, results agree)
 - [The final heave peak in a floating platform experiment looks five pixels taller than the previous one. The rise survives two pixels of reading error per peak. At three pixels even its sign is uncertain.](../problems/pool/pages/legacy-36c413df6958.md) (not verified by others)
 - [Checking fatigue data for extruded A2024-T3 specimens in Figure 10](../problems/pool/pages/legacy-48f7a42c5454.md) (not verified by others)
 - [When can series and parallel thermoelectric modules reach the total power of individually matched elements?](../problems/pool/pages/legacy-1196386c231a.md) (not verified by others)

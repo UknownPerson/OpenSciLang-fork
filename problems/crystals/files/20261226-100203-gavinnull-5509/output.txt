@@ -1,0 +1,12 @@
+degree p: 80  s = 2  degree G: 87
+roots of p on (0,inf): 0  p(0) > 0: True
+roots of G on (0,inf): 0  G(0) > 0: True
+lower bound -C = -9.1316755667699574380597
+dual rows: 81  delta < 1e-40: True
+upper bound on L(80,2): -9.1316755667699574370891  width: 9.706316539371932e-19
+control p*(1+1e-12): valid? A True, B True
+control p*(1-1e-12): valid? A True, B False
+control s=2+1/10**9: valid? A True, B False
+control p(k)-1e-4: valid? A False, B False
+basis identity at u=1/3, 7/2 for j=0..80: True
+control largest dual weight *(1+1e-9): delta = 305479.02760675905  bound -0.0000298928726857570146

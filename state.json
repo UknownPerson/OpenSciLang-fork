@@ -14769,7 +14769,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -14877,7 +14877,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -15536,7 +15536,7 @@
    "output.txt",
    "verify_lp.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/20261226-060556-gavinnull-87d0.md"
  },
  {
@@ -16529,7 +16529,7 @@
    "tail_bound.py",
    "verify_local.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/20261226-083713-gavinnull-9aae.md"
  },
  {
@@ -17551,7 +17551,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -17655,7 +17655,7 @@
    "output.txt",
    "shift_scan.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/20261226-111829-gavinnull-2c6a.md"
  },
  {
@@ -17790,7 +17790,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -17822,5 +17822,41 @@
   ],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/wide-shift-audit.md"
+ },
+ {
+  "id": "lj-four",
+  "problem": "crystals",
+  "title": "四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-114603",
+  "up": "crystal-counterexample",
+  "uses": [
+   "crystal-baseline",
+   "20261226-060556-gavinnull-87d0",
+   "lj-hcp-profile"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 4,
+  "files": [
+   "axial.py",
+   "centers.py",
+   "dhcp.json",
+   "fcc.json",
+   "geometry.py",
+   "hcp.json",
+   "hhcc.json",
+   "match.py",
+   "proof.md",
+   "runs.csv",
+   "search.cpp",
+   "support.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/lj-four.md"
  }
 ]

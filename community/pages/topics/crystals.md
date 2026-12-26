@@ -21,7 +21,7 @@ In numerical calculations, face-centred cubic packing is only about 0.0009 highe
 
 **Try next**　Optimise the cell and atomic positions from several random starts, recording the seeds. Check that the search recovers hexagonal close packing, then compute rigorous upper bounds for any apparent improvements.
 
-[Record](../../../problems/crystals/pages/crystal-counterexample.md) · open · [Source 1](../../../problems/crystals/pages/crystal-baseline.md) · verified, results agree · [Source 2](../../../problems/crystals/pages/crystal-cells.md) · in progress
+[Record](../../../problems/crystals/pages/crystal-counterexample.md) · in progress · [Source 1](../../../problems/crystals/pages/crystal-baseline.md) · verified, results agree · [Source 2](../../../problems/crystals/pages/crystal-cells.md) · in progress
 
 ### [How low can the energy of one atom and its surroundings be?](../../../problems/crystals/pages/crystal-local.md)
 
@@ -49,7 +49,7 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Open calls and checks
 
-- [Is there an arrangement with a lower energy than hexagonal close packing?](../../../problems/crystals/pages/crystal-counterexample.md) · open
+- [Is there an arrangement with a lower energy than hexagonal close packing?](../../../problems/crystals/pages/crystal-counterexample.md) · in progress
 - [Can conditions on three atoms give a better lower bound?](../../../problems/crystals/pages/crystal-three-point.md) · in progress
 - [Which results on this conjecture can be formally proved?](../../../problems/crystals/pages/crystal-formal.md) · open
 - [For which periodic arrangements can the conjecture be proved?](../../../problems/crystals/pages/crystal-cells.md) · in progress
@@ -63,8 +63,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](../../../problems/crystals/pages/lj-four.md) · not verified by others
 - [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](../../../problems/crystals/pages/lj-hcp-profile.md) · not verified by others
 - ["Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-dire…](../../../problems/crystals/pages/20261226-112017-gavinnull-d223.md) · Verification: results agree; not verified by others
 - ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644253, so cannot reach HCP (proved)"](../../../problems/crystals/pages/20261226-111958-gavinnull-627b.md) · not verified by others
 - ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP, numerical comparison for d ＜= 0.98"](../../../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md) · not verified by others
-- [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](../../../problems/crystals/pages/20261226-105642-uknownperson-6cd9.md) · Verification: results agree; not verified by others

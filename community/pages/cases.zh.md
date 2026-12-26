@@ -21,7 +21,7 @@
 
 **下一步**　从多个随机初态同时优化晶胞和原子位置，记录随机种子。先确认能找回六方密堆积，再为看似能量更低的排列计算严格上界。
 
-[原记录](../../problems/crystals/pages/crystal-counterexample.zh.md) · 待研究 · [相关记录 1](../../problems/crystals/pages/crystal-baseline.zh.md) · 已验证，结果一致 · [相关记录 2](../../problems/crystals/pages/crystal-cells.zh.md) · 研究中
+[原记录](../../problems/crystals/pages/crystal-counterexample.zh.md) · 研究中 · [相关记录 1](../../problems/crystals/pages/crystal-baseline.zh.md) · 已验证，结果一致 · [相关记录 2](../../problems/crystals/pages/crystal-cells.zh.md) · 研究中
 
 ### 把三个原子之间的距离放在一起考虑，能否提高每原子能量的下界？
 

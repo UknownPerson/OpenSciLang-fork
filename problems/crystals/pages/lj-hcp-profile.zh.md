@@ -335,6 +335,10 @@ python tools/hub.py replay lj-hcp-profile --strict --auto-mutate
 
 直接和间接引用的结果中，有 3 条未经他人验证。
 
+## 被引用
+
+- [四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界](lj-four.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

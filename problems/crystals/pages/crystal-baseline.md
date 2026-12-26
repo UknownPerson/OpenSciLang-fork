@@ -76,6 +76,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - ["Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local bound is at most -8.654 (proved)"](20261226-083713-gavinnull-9aae.md)
 - ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d_HCP, numerical comparison for d ＜= 0.98"](20261226-111829-gavinnull-2c6a.md)
 - [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](lj-hcp-profile.md)
+- [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](lj-four.md)
 
 ## Participate
 

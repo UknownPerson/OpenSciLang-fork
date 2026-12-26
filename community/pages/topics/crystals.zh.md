@@ -21,7 +21,7 @@
 
 **可以继续做**　从多个随机初态同时优化晶胞和原子位置，记录随机种子。先确认能找回六方密堆积，再为看似能量更低的排列计算严格上界。
 
-[原记录](../../../problems/crystals/pages/crystal-counterexample.zh.md) · 待研究 · [相关记录 1](../../../problems/crystals/pages/crystal-baseline.zh.md) · 已验证，结果一致 · [相关记录 2](../../../problems/crystals/pages/crystal-cells.zh.md) · 研究中
+[原记录](../../../problems/crystals/pages/crystal-counterexample.zh.md) · 研究中 · [相关记录 1](../../../problems/crystals/pages/crystal-baseline.zh.md) · 已验证，结果一致 · [相关记录 2](../../../problems/crystals/pages/crystal-cells.zh.md) · 研究中
 
 ### [一个原子及其周围的能量最低是多少？](../../../problems/crystals/pages/crystal-local.zh.md)
 
@@ -49,7 +49,7 @@
 
 ## 正在征集和待核查的问题
 
-- [是否有能量低于六方密堆积的排列？](../../../problems/crystals/pages/crystal-counterexample.zh.md) · 待研究
+- [是否有能量低于六方密堆积的排列？](../../../problems/crystals/pages/crystal-counterexample.zh.md) · 研究中
 - [加入三个原子之间的条件，能否得到更好的下界？](../../../problems/crystals/pages/crystal-three-point.zh.md) · 研究中
 - [关于这个猜想，哪些结果可以形式化证明？](../../../problems/crystals/pages/crystal-formal.zh.md) · 待研究
 - [对哪些周期排列可以证明猜想？](../../../problems/crystals/pages/crystal-cells.zh.md) · 研究中
@@ -63,8 +63,8 @@
 
 ## 最近更新
 
+- [四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界](../../../problems/crystals/pages/lj-four.zh.md) · 未经他人验证
 - [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../../../problems/crystals/pages/lj-hcp-profile.zh.md) · 未经他人验证
 - [独立复核：共同邻居几何限制给出的下界 −9.115582910 成立（已证明）](../../../problems/crystals/pages/20261226-112017-gavinnull-d223.zh.md) · 验证：结果一致；未经他人验证
 - [邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8.644253（已证明）](../../../problems/crystals/pages/20261226-111958-gavinnull-627b.zh.md) · 未经他人验证
 - [径向外移使间距局部下限低于 HCP：d ≤ d＿HCP 已证明，d ≤ 0.98 为数值](../../../problems/crystals/pages/20261226-111829-gavinnull-2c6a.zh.md) · 未经他人验证
-- [远场界复核成立，最小间距为 0.981 时中心份额可低于 HCP（已证明）](../../../problems/crystals/pages/20261226-105642-uknownperson-6cd9.zh.md) · 验证：结果一致；未经他人验证

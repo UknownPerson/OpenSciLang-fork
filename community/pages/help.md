@@ -17,11 +17,11 @@ python3 tools/hub.py assist --minutes 30
 
 ## Independent check · 10 min
 
-- ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP, numerical comparison for d ＜= 0.98"](../../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md) · GavinNull
-  - Repeat one check from primary sources. Record the result before comparing with the study.
-- [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · UknownPerson
+- [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](../../problems/crystals/pages/lj-hcp-profile.md) · UknownPerson
   - Repeat one check from primary sources. Record the result before comparing with the study.
 - ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](../../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) · GavinNull
+  - Repeat one check from primary sources. Record the result before comparing with the study.
+- [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · UknownPerson
   - Repeat one check from primary sources. Record the result before comparing with the study.
 
 **What to share**　Independent steps, comparison and untested scope.

@@ -21,7 +21,7 @@ In numerical calculations, face-centred cubic packing is only about 0.0009 highe
 
 **Next step**　Optimise the cell and atomic positions from several random starts, recording the seeds. Check that the search recovers hexagonal close packing, then compute rigorous upper bounds for any apparent improvements.
 
-[Record](../../problems/crystals/pages/crystal-counterexample.md) · open · [Source 1](../../problems/crystals/pages/crystal-baseline.md) · verified, results agree · [Source 2](../../problems/crystals/pages/crystal-cells.md) · in progress
+[Record](../../problems/crystals/pages/crystal-counterexample.md) · in progress · [Source 1](../../problems/crystals/pages/crystal-baseline.md) · verified, results agree · [Source 2](../../problems/crystals/pages/crystal-cells.md) · in progress
 
 ### Can considering all three distances between three atoms raise the lower bound on energy per atom?
 

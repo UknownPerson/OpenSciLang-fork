@@ -1,0 +1,39 @@
+== 1. Eq. (1) with the paper's sign convention (stabilising lambda < 0)
+  printed  F/lam : ECS(hist)=-2.0556  ECS(eq)=-3.0833  change=-1.0278 K
+  energy  -F/lam : ECS(hist)=+2.0556  ECS(eq)=+3.0833  change=+1.0278 K
+
+== 2. Eq. (4) residual vs archived code (CCF_project_calculations.ipynb cell 15)
+  Var(tot)=108.6875 Var(A)=14.8438 Var(B)=24.7500
+  caption residual a-(b+c) = 69.0938; code var_diff = 31.5938; difference = 37.5000; 2Cov(A,B) = 37.5000
+  inter-CCF kernel covariance 2Cov(A1,A2) = 5.4688, Var(A) - Var(A1) - Var(A2) = 5.4688  (it sits inside Var(A))
+
+== 3. Table F1 bottom row vs the 7 method rows
+  AMIP: 7-row mean -0.4929 (true value in [-0.4979,-0.4879]) printed -0.51 -> INCOMPATIBLE; SD of row means ddof0=0.227 ddof1=0.246 printed 0.24; mean of row SDs=0.193
+  Hist: 7-row mean -0.0229 (true value in [-0.0279,-0.0179]) printed -0.02 -> compatible; SD of row means ddof0=0.136 ddof1=0.147 printed 0.14; mean of row SDs=0.339
+  Fast: 7-row mean +0.1514 (true value in [+0.1464,+0.1564]) printed +0.15 -> compatible; SD of row means ddof0=0.087 ddof1=0.094 printed 0.09; mean of row SDs=0.190
+  Slow: 7-row mean +0.3729 (true value in [+0.3679,+0.3779]) printed +0.39 -> INCOMPATIBLE; SD of row means ddof0=0.100 ddof1=0.108 printed 0.10; mean of row SDs=0.190
+  subsets (size 2-7) matching all 8 bottom-row cells within loose tolerance, SD ddof=0: 3
+    omit: ['modelavg x mod']
+    omit: ['mod x modelavg']
+    omit: ['mod x mod']
+  subsets (size 2-7) matching all 8 bottom-row cells within loose tolerance, SD ddof=1: 0
+  rows 2 vs 3 (ensemble means must coincide if the same models and grid cells are used):
+    AMIP: -0.34 vs -0.35; minimum true difference 0.000
+    Hist: -0.01 vs +0.01; minimum true difference 0.010
+    Fast: +0.13 vs +0.13; minimum true difference 0.000
+    Slow: +0.28 vs +0.29; minimum true difference 0.000
+
+== 4. EIS pattern effect (4xCO2-slow minus experiment) read from the figures
+  Fig.1a models     EIS = -0.71, -0.46, -0.17, -0.01 | pattern effect AMIP/Hist/Fast = 0.70, 0.45, 0.16
+  Fig.1b CERES      EIS = -0.79, -0.44, -0.16, +0.06 | pattern effect AMIP/Hist/Fast = 0.85, 0.50, 0.22
+  Fig.A1a MODIS     EIS = -1.10, -0.68, -0.28, +0.03 | pattern effect AMIP/Hist/Fast = 1.13, 0.71, 0.31
+  Fig.A1b ISCCP     EIS = -0.93, -0.54, -0.20, +0.05 | pattern effect AMIP/Hist/Fast = 0.98, 0.59, 0.25
+  Fig.A1c PATMOS-x  EIS = -0.67, -0.41, -0.17, +0.01 | pattern effect AMIP/Hist/Fast = 0.69, 0.42, 0.18
+  printed (p. 4293): models 0.69/0.45/0.16; PATMOS-x 0.49/0.42/0.18; obs ranges 0.69-1.13, 0.42-0.71, 0.18-0.31
+  control: Fig.A1c total AMIP -0.233 (Table F1 -0.23), Slow +0.571 (Table F1 +0.58)
+
+== 5. 60-month centred running mean before trend ratio (toy, 4xCO2-fast length)
+  months kept 181/240 (dropped 59 = 24.58%)
+  CCF = 0.5*Tg   : dCCF/dTg raw 0.5000, smoothed 0.5000, change +0.00%
+  CCF = 0.1*t    : dCCF/dTg raw 0.6837, smoothed 0.8139, change +19.04%
+  CCF = 1-e^-t/12: dCCF/dTg raw 0.2652, smoothed 0.3088, change +16.42%

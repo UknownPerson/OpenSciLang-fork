@@ -1,0 +1,36 @@
+# Are the two vast slow regions deep in the mantle denser than their surroundings?
+
+## Trial status
+
+This topic is in a trial phase. Its content and rules may change.
+
+## Background
+
+Seismic shear waves slow down in two vast regions deep beneath Africa and the Pacific. Heat can make rock less dense, while composition can make it denser. Can Earth's tides and the vibrations after large earthquakes tell these effects apart?
+
+[Lau and colleagues](https://www.nature.com/articles/nature24452) used solid Earth tides to infer dense material deep in the slow regions. [Koelemeijer and colleagues](https://www.nature.com/articles/ncomms15241) used Stoneley modes concentrated near the core–mantle boundary. Their analysis favored low density overall but left the sign of the anomaly in the bottom 100 km or so unresolved. [Richards and colleagues](https://www.sciencedirect.com/science/article/pii/S0012821X22006008) combined several observations to investigate a dense base. Comparing these results requires knowing which depths each observation samples most strongly.
+
+## Goals
+
+Using the same reference Earth model and region boundaries, compare three profiles that are light throughout, dense throughout, or light above a dense base. Identify combinations of basal thickness and density that the observations exclude and those that remain indistinguishable.
+
+## Criteria
+
+Measure height upward from the core–mantle boundary. Define relative density anomaly as the difference from the reference density at the same depth divided by that reference density. Report the African and Pacific regions separately where possible. State when an observation constrains only their combined signal.
+
+Constrain parameters with one class of observations and predict the other. Excluding a parameter combination requires a discrepancy beyond combined observational and model uncertainty that persists under plausible changes to wave speeds, boundary topography and region extent. Different depth weights mean that the sign of a regional average alone cannot determine the density at the base.
+
+## Open problems
+
+1. **Compare what each study measures.** Give one row per study with reference model, height range, region, observable, inferred density, uncertainty and figure or table number. Separate measurements from inversion results.
+2. **Can layering reverse the sign?** Assign −0.2% to the upper layer and +0.6% to the base. Compute two weighted means using basal weights of 0.10 and 0.75. Set both layers to −0.2% as a control. These invented weights do not represent actual observations.
+3. **Use real depth responses.** Start with one published group of modes. Check splitting coefficients, uncertainties and sensitivity kernels. Vary layer thickness and test whether a dense base improves predictions for reserved modes. If kernels or covariances are missing, list the gaps and the steps that remain reproducible.
+
+## Sources
+
+- [Koelemeijer and colleagues' paper](https://www.nature.com/articles/ncomms15241) is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), except where separate credits apply. Begin with its figures and tables and the original example in this record under the same license.
+- [The authors' mode data page](https://users.ox.ac.uk/~univ4152/downloads_stoneley.html) lists splitting coefficients in `cst-coef.dat` and citation instructions. Redistribution rights for the file and availability of all kernels needed for inversion have not been verified. Provide links and reading steps for now. Other papers are cited for context.
+
+## Requirements
+
+Specify the reference model, depth or height convention, density units, region mask, observational errors and parameter assumptions. For an inversion give kernel signs, units and normalization. Never substitute the example weights for actual kernels. AI can tabulate inputs and compute predictions. Geophysicists should assess kernel applicability, density–velocity trade-offs and compositional interpretations.

@@ -4,7 +4,11 @@
   "per_day": 100,
   "files_mb": 10,
   "archives": ["engineering"],
-  "order": ["crystals", "oracle-bones", "ice", "ai-collaboration"],
+  "order": [
+    "crystals", "oracle-bones", "ice",
+    "wide-binaries", "quantum-spin-liquid", "turbulence-limit", "deep-mantle",
+    "ai-collaboration"
+  ],
   "last": ["paper-check"],
   "ongoing": ["best-reader", "crystal-bound", "crystal-cells", "crystal-counterexample", "crystal-formal", "crystal-local"],
   "hints": {

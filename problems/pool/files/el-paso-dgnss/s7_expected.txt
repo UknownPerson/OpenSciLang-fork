@@ -1,0 +1,16 @@
+C key [(253, 169, 0), (231, 227, 0), (203, 205, 93), (63, 151, 240), (67, 101, 217), (67, 63, 185), (53, 15, 177)] max anchor residual (px) 1.41
+EP 2 uncertain (692, 274) (163, 169, 0) key 1 distances 89.4 90.0 same 5 of 9; 2024 key 1 class upper -200 raw -154.000000 annual [-149.506631, -148.703704]
+EP 3 supported (695, 228) (227, 226, 9) key 1 distances 9.9 63.3 same 8 of 9; 2024 key 1 class upper -200 raw -205.000000 annual [-199.018568, -197.949735]
+EP 5 uncertain (674, 272) (167, 170, 0) key 1 distances 85.7 86.0 same 7 of 9; 2024 key 1 class upper -200 raw -130.000000 annual [-126.206897, -125.529101]
+EP 26 supported (261, 557) (69, 102, 213) key 4 distances 4.6 48.1 same 9 of 9; 2024 key 4 class upper 400 raw 336.000000 annual [324.444444, 326.196286]
+EP 34 supported (563, 314) (66, 107, 206) key 4 distances 12.6 48.8 same 9 of 9; 2024 key 4 class upper 400 raw 304.000000 annual [293.544974, 295.129973]
+EP 36 supported (437, 535) (59, 147, 244) key 3 distances 6.9 53.9 same 9 of 9; 2024 key 3 class upper 200 raw 198.000000 annual [191.190476, 192.222812]
+H key [(2, 2, 2), (24, 11, 61), (77, 10, 112), (120, 28, 107), (172, 40, 95), (214, 64, 69), (244, 103, 30), (254, 153, 0), (247, 209, 45), (248, 252, 158)] max anchor residual (px) 1.0
+EP 2 supported (683, 320) (245, 210, 57) key 8 distances 12.2 81.1 same 9 of 9; 2024 key 8 class upper 1800 raw 1641.493223 annual [1585.039752, 1593.598195]
+EP 3 uncertain (687, 273) (239, 151, 33) key 7 distances 36.3 48.4 same 7 of 9; 2024 key 7 class upper 1600 raw 1591.438343 annual [1536.706337, 1545.003803]
+EP 5 supported (665, 317) (251, 205, 65) key 8 distances 20.8 83.3 same 9 of 9; 2024 key 8 class upper 1800 raw 1800.913657 annual [1738.977473, 1748.367105]
+EP 26 supported (253, 603) (1, 1, 6) key 0 distances 4.2 60.4 same 9 of 9; 2024 key 0 class upper 200 raw 115.831775 annual [111.848142, 112.452068]
+EP 34 supported (555, 359) (0, 1, 1) key 0 distances 2.4 65.4 same 9 of 9; 2024 key 0 class upper 200 raw 45.486262 annual [43.921919, 44.159076]
+EP 36 supported (429, 581) (121, 25, 113) key 3 distances 6.8 46.5 same 9 of 9; 2024 key 3 class upper 800 raw 687.098974 annual [663.468586, 667.050993]
+EP2 relaxed upper (mm/year) 1599.21309
+EP5 reducing each component by 0.8 mm 1799.802234

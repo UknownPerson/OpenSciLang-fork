@@ -14,6 +14,7 @@
 #include <cstdio>
 #include <cstdlib>
 #include <ctime>
+#include <filesystem>
 #include <fstream>
 #include <iostream>
 #include <limits>
@@ -30,7 +31,8 @@ static V cross(V a, V b) { return {a.y * b.z - a.z * b.y, a.z * b.x - a.x * b.z,
 static double len(V a) { return std::sqrt(dot(a, a)); }
 static V unit(V a) { double n = len(a); return n > 1e-12 ? a * (1 / n) : V{1, 0, 0}; }
 
-const double OH = 0.9572, HALF = 52.26 * M_PI / 180, COULOMB = 1389.3526;
+const double PI = 3.14159265358979323846;
+const double OH = 0.9572, HALF = 52.26 * PI / 180, COULOMB = 1389.3526;
 double Q = 0.52, OM = 0.15, LJA = 2510400, LJC = 2552.24;  // TIP4P; changed by --model
 const double HZ = OH * std::cos(HALF), HX = OH * std::sin(HALF);
 const int CORE = 10;
@@ -402,7 +404,7 @@ void shake(Cluster& m, double radius, double shift, double turn) {
 
 // ---------- starting structures ----------
 Cluster random_start(int n) {
-    double R = std::cbrt(n * 30.0 * 3 / (4 * M_PI));
+    double R = std::cbrt(n * 30.0 * 3 / (4 * PI));
     Cluster m;
     while (int(m.size()) < n) {
         V o = direction() * (R * std::cbrt(uniform()));
@@ -502,7 +504,7 @@ void save(const std::string& path, const Cluster& m, double e, const std::string
         for (int k = 0; k < 3; k++) std::fprintf(f, "%c %.8f %.8f %.8f\n", k ? 'H' : 'O', p[k].x, p[k].y, p[k].z);
     }
     std::fclose(f);
-    std::rename(part.c_str(), path.c_str());
+    std::filesystem::rename(part, path);  // std::rename does not replace an existing file on Windows
 }
 
 bool choose(const std::string& model) {

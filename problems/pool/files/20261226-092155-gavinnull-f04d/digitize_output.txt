@@ -1,0 +1,35 @@
+EC (Fig. 6): curve x 310-1942
+  mean panel (a) CTL flux        =   140.1 W m-2
+  mean panel (b) CTL-CLIM anomaly =    52.2 W m-2
+  end of panel (c) dashed         =   11.07 C
+  end of panel (d) black          =    4.24 C
+  last dash of panel (c) alone    =   11.07 C (x 1927-1940)
+  coverage (a) 1633/1633, (b) 1587/1633 columns; masked black px rows 119-158; black px in the 10 rows below the mask = 0; highest retained (a) point right of x=1395: 179.8 W m-2
+  ratio d_end/c_end = 0.383; ratio mean_b/mean_a = 0.373
+  mean_a x (d_end/c_end) = 53.6 W m-2
+  heatwave-day mean panel (a) =   157.9 W m-2
+  heatwave-day mean panel (b) =    69.7 W m-2
+BB (Fig. 7): curve x 310-1942
+  mean panel (a) CTL flux        =   119.2 W m-2
+  mean panel (b) CTL-CLIM anomaly =    47.5 W m-2
+  end of panel (c) dashed         =   21.28 C
+  end of panel (d) black          =    8.54 C
+  last dash of panel (c) alone    =   21.28 C (x 1929-1932)
+  coverage (a) 1633/1633, (b) 1609/1633 columns; masked black px rows 119-158; black px in the 10 rows below the mask = 0; highest retained (a) point right of x=1395: 168.6 W m-2
+  ratio d_end/c_end = 0.401; ratio mean_b/mean_a = 0.398
+  mean_a x (d_end/c_end) = 47.8 W m-2
+  heatwave-day mean panel (a) =   139.1 W m-2
+  heatwave-day mean panel (b) =    73.8 W m-2
+  h=11.0 m: mean_a x 92 d / (rho c h) = 21.08 C; mean_b x 92 d / (rho c h) = 8.40 C
+NWM (Fig. 8): curve x 327-1944
+  mean panel (a) CTL flux        =   124.6 W m-2
+  mean panel (b) CTL-CLIM anomaly =    96.1 W m-2
+  end of panel (c) dashed         =   19.64 C
+  end of panel (d) black          =   15.24 C
+  last dash of panel (c) alone    =   19.64 C (x 1928-1931)
+  coverage (a) 1617/1618, (b) 1610/1618 columns; masked black px rows 118-157; black px in the 10 rows below the mask = 0; highest retained (a) point right of x=1395: 134.6 W m-2
+  ratio d_end/c_end = 0.776; ratio mean_b/mean_a = 0.771
+  mean_a x (d_end/c_end) = 96.7 W m-2
+  heatwave-day mean panel (a) =   144.5 W m-2
+  heatwave-day mean panel (b) =   148.4 W m-2
+  h=12.5 m: mean_a x 92 d / (rho c h) = 19.40 C; mean_b x 92 d / (rho c h) = 14.97 C

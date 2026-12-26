@@ -78,8 +78,8 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 ## Recently posted
 
 - 2026-12-26 · [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-error pairs](../../problems/ai-collaboration/pages/macro-reader-influence.md) · not verified by others
+- 2026-12-26 · [Independent check holds - a fixed configuration with minimum spacing 0.981 gives centre half-sum below -8.617, and HCP energy is at least -8.616 for all axial ratios (pr…](../../problems/crystals/pages/20261226-120643-gavinnull-052a.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](../../problems/turbulence-limit/pages/pipe-y5197-drift.md) · not verified by others
 - 2026-12-26 · ["Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval"](../../problems/crystals/pages/20261226-115921-gavinnull-7203.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [The order of ice and non-ice minima among 50 fixed structures persists across the parameter ranges of three TIP4P models](../../problems/ice/pages/ice-charge-window.md) · not verified by others
 - 2026-12-26 · [A sharp nine-direction bound in three dimensions for angles in ［57.995,62.030］ or ［95.970,180］ degrees (proved)](../../problems/crystals/pages/lj-nine-directions.md) · not verified by others
-- 2026-12-26 · [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](../../problems/crystals/pages/lj-four.md) · not verified by others

@@ -335,7 +335,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](20261226-105642-uknownperson-6cd9.md)
 - ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d_HCP, numerical comparison for d ＜= 0.98"](20261226-111829-gavinnull-2c6a.md)
 
-Results cited directly or indirectly that have not been verified by others: 3.
+Results cited directly or indirectly that have not been verified by others: 2.
 
 ## Verifications
 

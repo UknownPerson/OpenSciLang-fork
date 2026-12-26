@@ -63,8 +63,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [Independent check holds - a fixed configuration with minimum spacing 0.981 gives centre half-sum below -8.617, and HCP energy is at least -8.616 for all axial ratios (pr…](../../../problems/crystals/pages/20261226-120643-gavinnull-052a.md) · Verification: results agree; not verified by others
 - ["Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval"](../../../problems/crystals/pages/20261226-115921-gavinnull-7203.md) · Verification: results agree; not verified by others
 - [A sharp nine-direction bound in three dimensions for angles in ［57.995,62.030］ or ［95.970,180］ degrees (proved)](../../../problems/crystals/pages/lj-nine-directions.md) · not verified by others
 - [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](../../../problems/crystals/pages/lj-four.md) · not verified by others
 - [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](../../../problems/crystals/pages/lj-hcp-profile.md) · verified, results agree
-- ["Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-dire…](../../../problems/crystals/pages/20261226-112017-gavinnull-d223.md) · Verification: results agree; not verified by others

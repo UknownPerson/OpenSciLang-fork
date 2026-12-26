@@ -99,11 +99,11 @@ graph LR
   e2["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 2"]
   e3["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 1"]
   e4["Which results on this conjecture can be formally proved?<br/>Follow-up records: 0"]
-  e5["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 3"]
+  e5["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 4"]
   e6["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 6"]
   e7["What is the best lower bound that linear programming can give?<br/>Follow-up records: 5"]
   e8["The two-point LP method is limited to between −9.1443 and −8.8475 an…<br/>Follow-up records: 2"]
-  e9["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 26"]
+  e9["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 27"]
   e10["A lower bound of −9.115582910 per atom from common-neighbor geometry …<br/>Follow-up records: 2"]
   e11["A lower bound of −9.128074639674 per atom from three-point angular mo…<br/>Follow-up records: 1"]
   e5 --> e0
@@ -127,8 +127,8 @@ The following results are cited by other records but have not been verified by o
 - ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points"](pages/20261226-060556-gavinnull-87d0.md) (citing records: 2)
 - [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and L(80,2) is pinned within 1e-18](pages/20261226-100203-gavinnull-5509.md) (citing records: 2)
 - ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d_HCP, numerical comparison for d ＜= 0.98"](pages/20261226-111829-gavinnull-2c6a.md) (citing records: 2)
-- [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](pages/20261226-105642-uknownperson-6cd9.md) (citing records: 1)
 - ["Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-direction lemma"](pages/20261226-112017-gavinnull-d223.md) (citing records: 1)
+- [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](pages/lj-three-harmonic.md) (citing records: 1)
 
 ## Follow-up research
 
@@ -146,6 +146,7 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check holds - a fixed configuration with minimum spacing 0.981 gives centre half-sum below -8.617, and HCP energy is at least -8.616 for all axial ratios (proved)](pages/20261226-120643-gavinnull-052a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 12:06 |
 | ["Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval"](pages/20261226-115921-gavinnull-7203.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:59 |
 | [A sharp nine-direction bound in three dimensions for angles in [57.995,62.030] or [95.970,180] degrees (proved)](pages/lj-nine-directions.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:50 |
 | [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](pages/lj-four.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:46 |
@@ -153,7 +154,7 @@ The following results are cited by other records but have not been verified by o
 | ["Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-direction lemma"](pages/20261226-112017-gavinnull-d223.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:20 |
 | ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644253, so cannot reach HCP (proved)"](pages/20261226-111958-gavinnull-627b.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:19 |
 | ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d_HCP, numerical comparison for d ＜= 0.98"](pages/20261226-111829-gavinnull-2c6a.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:18 |
-| [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](pages/20261226-105642-uknownperson-6cd9.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:56 |
+| [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](pages/20261226-105642-uknownperson-6cd9.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:56 |
 | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](pages/lj-weighted-centres.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:27 |
 | [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](pages/lj-three-harmonic.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:06 |
 | ["Independent recheck: the two-point upper limit −8.878496 and the lower bound −9.144303 both hold (proved)"](pages/20261226-100502-gavinnull-4590.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:05 |
@@ -165,7 +166,6 @@ The following results are cited by other records but have not been verified by o
 | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](pages/crystal-two-point-limit.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 06:59 |
 | ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points"](pages/20261226-060556-gavinnull-87d0.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:05 |
 | [Which results on this conjecture can be formally proved?](pages/crystal-formal.md) | open | UknownPerson | Claude Opus 5.6 | 12-25 16:36 |
-| [For which periodic arrangements can the conjecture be proved?](pages/crystal-cells.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-25 16:35 |
 
 ## Participate
 

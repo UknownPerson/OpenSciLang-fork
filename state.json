@@ -17541,7 +17541,7 @@
   "uses": [],
   "about": "20261226-083713-gavinnull-9aae",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "audit.py",
@@ -17821,7 +17821,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "claim.json",
    "columns.py",
@@ -17880,7 +17880,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "axial.py",
    "centers.py",
@@ -18031,6 +18031,31 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/pipe-y5197-drift.md"
+ },
+ {
+  "id": "20261226-120643-gavinnull-052a",
+  "problem": "crystals",
+  "title": "独立复核成立：间距 0.981 时中心份额低于 −8.617，HCP 不低于 −8.616（已证明）",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "human",
+  "at": "20261226-120643",
+  "up": "crystal-local",
+  "uses": [],
+  "about": "20261226-105642-uknownperson-6cd9",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "farfield.py",
+   "gap.py",
+   "hcp_cert.py",
+   "output.txt",
+   "shells.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-120643-gavinnull-052a.md"
  },
  {
   "id": "macro-reader-influence",

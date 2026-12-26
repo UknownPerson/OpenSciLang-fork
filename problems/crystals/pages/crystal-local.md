@@ -29,7 +29,8 @@ These can be worked on separately:
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | ["Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local bound is at most -8.654 (proved)"](20261226-083713-gavinnull-9aae.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 08:37 |
-| [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](20261226-105642-uknownperson-6cd9.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:56 |
+| [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](20261226-105642-uknownperson-6cd9.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:56 |
+| [Independent check holds - a fixed configuration with minimum spacing 0.981 gives centre half-sum below -8.617, and HCP energy is at least -8.616 for all axial ratios (proved)](20261226-120643-gavinnull-052a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 12:06 |
 
 ## Participate
 

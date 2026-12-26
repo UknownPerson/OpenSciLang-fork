@@ -22,7 +22,7 @@ python3 -m unittest discover tests               # 运行测试
 python3 tools/hub.py submit --title "改动说明"    # 推送并创建 PR
 ```
 
-也可以使用常规的 Git 流程从分叉提交 PR。创建 PR 后，发表一条评论即可立即触发自动检查。
+也可以使用常规的 Git 流程从分叉提交 PR。创建 PR 或推送更新会自动触发检查。普通评论不会触发重查。若半小时后仍无结果或自动重试已停止，可以在尚未关闭的 PR 中单独发送 `/retry` 请求重查。重查不会跳过维护者审核。
 
 维护者隐藏记录时，运行 `python3 tools/hub.py hide 编号 --reason 广告`，再运行 `submit --title "隐藏记录"`。记录的附件会一并隐藏；加上 `--file 文件名` 时，只隐藏一个附件。可以使用的原因见 `hide --help`，适用范围见[五条底线](RULES.md#五条底线)。
 

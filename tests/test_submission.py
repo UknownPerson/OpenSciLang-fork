@@ -13,6 +13,23 @@ A, B = "a" * 40, "b" * 40
 
 
 class Replies(unittest.TestCase):
+    def test_submit_opens_or_updates_without_commenting(self):
+        result = dict(errors=[], human=[], warns=[], added=[{"id": "example"}])
+        for existing in ("", "42"):
+            with self.subTest(existing=existing), mock.patch.object(hub.checker, "run", return_value=result), \
+                    mock.patch.object(hub, "world"), mock.patch.object(hub, "sh") as sh, \
+                    mock.patch.object(hub, "api", return_value={"number": 42}) as api, redirect_stdout(io.StringIO()) as out:
+                sh.side_effect = lambda *args, **kwargs: existing if args[-1] == "branch.test.hubpr" else "test"
+                hub.cmd_submit(SimpleNamespace(title="Example"))
+                self.assertIn(f"https://github.com/{hub.UP}/pull/42", out.getvalue())
+                self.assertTrue(any(c.args[:2] == ("git", "push") for c in sh.call_args_list))
+                if existing:
+                    api.assert_not_called()
+                else:
+                    sh.assert_any_call("git", "config", "--local", "branch.test.hubpr", "42")
+                    api.assert_called_once_with(f"repos/{hub.UP}/pulls", "POST", title="Example",
+                                                head="test:test", base="main", body="- `example`")
+
     def test_review_comment_roundtrip(self):
         pr = dict(state="open", draft=False, base={"ref": "main"}, head={"sha": A}, title="Update GitHub Actions 配置")
         with mock.patch.object(handin, "api", return_value=pr) as api, mock.patch.object(handin, "say") as say, \

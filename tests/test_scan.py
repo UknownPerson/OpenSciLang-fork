@@ -52,6 +52,7 @@ class Scan(unittest.TestCase):
         self.assertEqual(posted, [(A, "error"), (B, "failure")])
         self.assertIn(A, self.say.call_args.args[1])
         self.assertIn("下次扫描", self.say.call_args.args[1])
+        self.assertNotIn("/retry", self.say.call_args.args[1])
         self.assertEqual(out, "")
 
     def test_result_codes(self):
@@ -73,14 +74,15 @@ class Scan(unittest.TestCase):
             self.assertEqual(posted, [(A, "error")] if count < 3 else [])
             if count == 2:
                 self.assertIn("停止", self.say.call_args.args[1])
+                self.assertIn("/retry", self.say.call_args.args[1])
             else:
                 self.say.assert_not_called()
         posted, _ = self.run_main([pr(1, A)], {A: [status("error")] * 3}, lambda p: scan.PASSED, "1")
         self.assertEqual(posted, [(A, "success")])
 
-    def test_comment_before_check_does_not_retry(self):
+    def test_retry_must_be_newer_than_check(self):
         marks = {A: [dict(status("failure"), created_at="2026-01-01T00:01:00Z")]}
-        for minute, expected in (("00", []), ("02", [(A, "success")])):
+        for minute, expected in (("00", []), ("01", []), ("02", [(A, "success")])):
             posted, _ = self.run_main([pr(1, A)], marks, lambda p: scan.PASSED, "1", f"2026-01-01T00:{minute}:00Z")
             self.assertEqual(posted, expected)
 
@@ -158,6 +160,16 @@ class Scan(unittest.TestCase):
                 mock.patch.object(scan.subprocess, "run") as run:
             self.assertEqual(scan.look(pr(1, A)), scan.STALE)
             run.assert_not_called()
+
+    def test_check_triggers(self):
+        arrive = (ROOT / ".github/workflows/arrive.yml").read_text(encoding="utf-8")
+        events = re.search(r"types: \[([^\]]+)\]", arrive)[1].split(", ")
+        self.assertIn("opened", events)
+        self.assertIn("synchronize", events)
+        workflow = (ROOT / ".github/workflows/handin.yml").read_text(encoding="utf-8")
+        self.assertIn("github.event.comment.body == '/retry'", workflow)
+        self.assertIn("github.event.issue.state == 'open'", workflow)
+        self.assertIn("github.event.comment.user.type == 'User'", workflow)
 
     def test_never_runs_pr_code(self):
         """工作流只能运行 main 上的程序。"""

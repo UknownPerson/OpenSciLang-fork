@@ -82,9 +82,9 @@ def interrupted(pr, count):
                   "The check or merge was interrupted. The next scan will retry automatically.")
         desc = "Interrupted, will retry / 检查中断，将自动重试"
     else:
-        text = tr("检查或合并多次中断，已停止自动重试。请检查合并冲突或联系维护者，在此评论可再次检查。",
-                  "Automatic retries stopped. Check for merge conflicts or contact a maintainer. Comment here to retry.")
-        desc = "Interrupted, comment to retry / 检查中断，评论可重试"
+        text = tr("检查或合并多次中断，已停止自动重试。请检查合并冲突或联系维护者。如需重查，请在此单独发送 `/retry`。",
+                  "Automatic retries stopped. Check for merge conflicts or contact a maintainer. To retry, post `/retry` here on its own.")
+        desc = "Interrupted, use /retry / 检查中断，可用 /retry 重查"
     if count in (1, ATTEMPTS):
         try:
             say(n, message(sha, "error", text))
@@ -126,7 +126,7 @@ def scan(pr):
     if pr["draft"] or not re.fullmatch(r"[0-9a-f]{40}", sha):
         return False
     prior = for_pr(history(sha), pr)
-    # 投稿工具在推送后立即发评论。检查完成前的评论不应导致同一错误被重复报告。
+    # 排队期间已完成的检查，不应被更早发出的 /retry 再次触发。
     requested = str(n) == RETRY_PR
     if COMMENT_AT and prior and COMMENT_AT <= prior[0].get("created_at", ""):
         requested = False

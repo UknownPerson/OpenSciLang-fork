@@ -22,7 +22,7 @@ python3 -m unittest discover tests                       # run the tests
 python3 tools/hub.py submit --title "what was changed"   # push and open a pull request
 ```
 
-You can also open a pull request from a fork with the usual Git workflow. After opening it, post a comment to trigger the automated check immediately.
+You can also open a pull request from a fork with the usual Git workflow. Opening a pull request or pushing changes starts the check automatically. Ordinary comments do not restart it. If there is still no result after 30 minutes or automatic retries have stopped, you can post `/retry` as the entire comment on the open pull request. This does not bypass maintainer review.
 
 Changes to the description of a topic (`problems/TOPIC/entries/TOPIC.md`) are reported as failed by the automated check. A maintainer reviews and merges them manually.
 

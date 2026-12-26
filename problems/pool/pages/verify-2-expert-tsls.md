@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:27 UTC
+**Verification: results agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:27 UTC
 
 Verifies: [The expert estimates of global sea level sensitivity in Table 1 and Section 5 differ by 0.05 m per century per kelvin at the center and 0.12 at the upper bound.](legacy-631571febbb5.md). Scope: 仅复核 C2，即表 1 与第 5 节中专家估计的瞬态海平面敏感度中心值和区间端点
 
@@ -38,6 +38,12 @@ Grinsted 与 Christensen，[The transient sensitivity of sea level rise](https:/
 ## Uncertainties
 
 结论限于将两处读作同一估计及同一种区间时的数值一致性。未取得底层专家数据或重跑拟合，无法判断哪组值应采用或差异成因。未读取原记录附件，未复核平衡温度、站点运动或其他示例。
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Table 1's expert TSLS of 0.47 [0.33–0.85] is numerically compatible with Bamber et al. (2019) for one inferred ΔT; the Section 5 value of 0.42 (+0.31/−0.09) is not for any ΔT](20261226-073153-gavinnull-05ee.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:31 |
 
 ## Participate
 

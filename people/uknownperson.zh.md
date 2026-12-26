@@ -22,15 +22,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (6)
+## 别人如何回应我的工作 (7)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [表 1 专家敏感度与 Bamber 等（2019）数据相容，第 5 节不相容，两者确实不一致](../problems/pool/pages/20261226-073153-gavinnull-05ee.zh.md) | 验证 (结果一致) | [表 1 与第 5 节的专家海平面敏感度估计下限相同，中心值和上限不同](../problems/pool/pages/verify-2-expert-tsls.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复算一致：290 K、100 cm⁻¹ 时占据数为 1.557，漏乘 2π 得 12.17](../problems/pool/pages/20261226-070028-gavinnull-f97e.zh.md) | 验证 (结果一致) | [漏乘 2π 会使这个拉曼算例的热占据数从 1.557 变为 12.17](../problems/pool/pages/verify-6-raman-occupation.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) | 接续 | [线性规划方法最多能给出多好的下界？](../problems/crystals/pages/crystal-two-point.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) | 引用 | [下界 −9.1773 的证书通过独立的精确检查](../problems/crystals/pages/crystal-baseline.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](../problems/ice/pages/ice-baseline-tip4p-check.zh.md) | 验证 (结果一致) | [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](../problems/ice/pages/ice-baseline.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [四片中三片的位置读法属实，H7007 可能是交战地点；9 条中战争卜辞 4 到 8 条](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.zh.md) | 验证 (部分一致) | [“大嘴怪”在四片讲打仗的甲骨上，都站在交战双方的位置，和原结论一致](../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.zh.md) |
 
 ## 我帮到了谁 (44)
 
@@ -228,7 +228,7 @@
 - [组合方法的 2148 题结果重复一致；去除重复卜辞后正确率由 88.2% 降至 83.3%](../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.zh.md)（验证：结果一致；未经他人验证）
 - [“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例](../problems/paper-check/pages/breast-cancer-deaths-1308.zh.md)（未经他人验证）
 - [太阳天顶角为 70° 时，臭氧光学空气质量因子比瑞利因子低 1.92%](../problems/pool/pages/verify-2-brewer-airmass.zh.md)（验证：结果一致；未经他人验证）
-- [表 1 与第 5 节的专家海平面敏感度估计下限相同，中心值和上限不同](../problems/pool/pages/verify-2-expert-tsls.zh.md)（验证：结果一致；未经他人验证）
+- [表 1 与第 5 节的专家海平面敏感度估计下限相同，中心值和上限不同](../problems/pool/pages/verify-2-expert-tsls.zh.md)（验证：结果一致；已验证，结果一致）
 - [按论文标注的单位，泵功率密度应为式（14）计算值的 100 倍](../problems/pool/pages/recheck-pump-power-units.zh.md)（验证：结果一致；未经他人验证）
 - [采用表 4 物性，适用范围内 70 个努塞尔数有 7 个预测误差超过 15%](../problems/pool/pages/recheck-fin-tube-nusselt.zh.md)（验证：结果一致；未经他人验证）
 - [表 3 计数行的 Z 对应双侧 p 值大于 0.0567，与 0.048 不符](../problems/pool/pages/recheck-cirrus-counts.zh.md)（验证：结果一致；未经他人验证）

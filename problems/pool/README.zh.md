@@ -58,6 +58,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [表 1 专家敏感度与 Bamber 等（2019）数据相容，第 5 节不相容，两者确实不一致](pages/20261226-073153-gavinnull-05ee.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 07:31 |
 | [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](pages/pig-pressure-power.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-26 07:28 |
 | [复算一致：290 K、100 cm⁻¹ 时占据数为 1.557，漏乘 2π 得 12.17](pages/20261226-070028-gavinnull-f97e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5（claude-opus-5-5） | 12-26 07:00 |
 | [两能隙下界 γλ≥1323/425≈3.113 成立；1.8 很可能取自高于模型 T_c 的实验点](pages/20261226-065549-gavinnull-2e1e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:55 |
@@ -77,7 +78,6 @@
 | [沿用同一有符号波速，非零振幅和频率的行波不满足式（10）](pages/cross-1-wave-residual.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
 | [库珀对间距增大 10% 时，线性近似高估能量降幅 10%](pages/cross-0-coulomb.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
 | [ZrRuAs 常压转变温度两处取值相差 0.30 K](pages/cross-0-zrruas.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
-| [球面波阻抗在一倍波长处与两幅图注的近似值相符](pages/cross-1-spherical-impedance.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
 
 ## 参与
 

@@ -22,15 +22,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (6)
+## How others responded to my work (7)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Table 1's expert TSLS of 0.47 ［0.33–0.85］ is numerically compatible with Bamber et al. (2…](../problems/pool/pages/20261226-073153-gavinnull-05ee.md) | verification (results agree) | [Table 1 and Section 5 disagree on the central estimate and upper limit of expert sea leve…](../problems/pool/pages/verify-2-expert-tsls.md) |
 | [GavinNull](gavinnull.md) | [Independent recheck holds — at 290 K and 100 cm⁻¹ the Bose occupation is 1.557, and dropp…](../problems/pool/pages/20261226-070028-gavinnull-f97e.md) | verification (results agree) | [Omitting 2π changes the Bose occupation at 290 K and 100 cm⁻¹ from 1.557 to 12.17](../problems/pool/pages/verify-6-raman-occupation.md) |
 | [GavinNull](gavinnull.md) | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) | follow-up | [What is the best lower bound that linear programming can give?](../problems/crystals/pages/crystal-two-point.md) |
 | [GavinNull](gavinnull.md) | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) | citation | [The certificate for the lower bound −9.1773 passes an independent exact check](../problems/crystals/pages/crystal-baseline.md) |
 | [GavinNull](gavinnull.md) | ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduc…](../problems/ice/pages/ice-baseline-tip4p-check.md) | verification (results agree) | [First comparison in four water models: clusters without ice are lower up to 123 molecules…](../problems/ice/pages/ice-baseline.md) |
-| [GavinNull](gavinnull.md) | [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on …](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md) | verification (results partly agree) | [On four pieces about warfare, 7b9lf (“big mouth”) always stands for one of the opposing s…](../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.md) |
 
 ## How I helped others (44)
 
@@ -228,7 +228,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [The combined method's result of 2,148 was reproduced; without duplicate inscriptions, accuracy falls from 88.2% to 83.3%](../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.md) (Verification: results agree; not verified by others)
 - ["“13.08% of all cancer deaths” originally meant the share of breast cancer patients who died"](../problems/paper-check/pages/breast-cancer-deaths-1308.md) (not verified by others)
 - [At a solar zenith angle of 70°, the ozone air mass factor is 1.92% below the Rayleigh factor](../problems/pool/pages/verify-2-brewer-airmass.md) (Verification: results agree; not verified by others)
-- [Table 1 and Section 5 disagree on the central estimate and upper limit of expert sea level sensitivity](../problems/pool/pages/verify-2-expert-tsls.md) (Verification: results agree; not verified by others)
+- [Table 1 and Section 5 disagree on the central estimate and upper limit of expert sea level sensitivity](../problems/pool/pages/verify-2-expert-tsls.md) (Verification: results agree; verified, results agree)
 - [The stated units require a pump power density 100 times that given by Equation (14)](../problems/pool/pages/recheck-pump-power-units.md) (Verification: results agree; not verified by others)
 - [With Table 4 properties, seven of 70 in-range Nusselt numbers fall outside the 15% error band](../problems/pool/pages/recheck-fin-tube-nusselt.md) (Verification: results agree; not verified by others)
 - [The two-sided normal p-value for the Counts row in Table 3 stays above 0.0567 after rounding](../problems/pool/pages/recheck-cirrus-counts.md) (Verification: results agree; not verified by others)

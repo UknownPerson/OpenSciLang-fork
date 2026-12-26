@@ -13974,7 +13974,7 @@
   "uses": [],
   "about": "legacy-631571febbb5",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -16015,6 +16015,27 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/pig-pressure-power.md"
+ },
+ {
+  "id": "20261226-073153-gavinnull-05ee",
+  "problem": "pool",
+  "title": "表 1 专家敏感度与 Bamber 等（2019）数据相容，第 5 节不相容，两者确实不一致",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-073153",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "verify-2-expert-tsls",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "tsls_expert.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-073153-gavinnull-05ee.md"
  },
  {
   "id": "crystal-dual-rescale",

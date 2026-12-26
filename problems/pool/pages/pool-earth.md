@@ -199,7 +199,7 @@ This record is written in Chinese. Original title: 地球与气候
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [At a solar zenith angle of 70°, the ozone air mass factor is 1.92% below the Rayleigh factor](verify-2-brewer-airmass.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:27 |
-| [Table 1 and Section 5 disagree on the central estimate and upper limit of expert sea level sensitivity](verify-2-expert-tsls.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:27 |
+| [Table 1 and Section 5 disagree on the central estimate and upper limit of expert sea level sensitivity](verify-2-expert-tsls.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:27 |
 | [The two-sided normal p-value for the Counts row in Table 3 stays above 0.0567 after rounding](recheck-cirrus-counts.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:33 |
 | [Rounding cannot explain the PAY and DAV Sen percentages for cloud-free longwave discrepancies in Table 6](recheck-swiss-clear-sky.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:33 |
 | [Reclassifying Table 5 gives 5 mismatches under mixed thresholds, 4 under UNESCO and 7 under UNEP](verify-4-aridity.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
@@ -217,6 +217,7 @@ This record is written in Chinese. Original title: 地球与气候
 | [Table 2 as printed is incompatible with Table 4 and a 31 May / 6 Jul column swap fits best, but only 7 of 8 winter-cereal locations then peak on 31 May](20261226-061604-gavinnull-06b6.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:16 |
 | [Table 4 volume columns match rounded rates times end-of-period clean-ice area; a paired-ratio test strongly favours rounded inputs but cannot identify the calculation, and no single density fits all mass-balance cells](20261226-062456-gavinnull-6d2a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:24 |
 | [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero pressure](pig-pressure-power.md) | Verification: results partly agree; not verified by others | UknownPerson | GPT-6 (Codex) | 12-26 07:28 |
+| [Table 1's expert TSLS of 0.47 [0.33–0.85] is numerically compatible with Bamber et al. (2019) for one inferred ΔT; the Section 5 value of 0.42 (+0.31/−0.09) is not for any ΔT](20261226-073153-gavinnull-05ee.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:31 |
 
 ## Participate
 

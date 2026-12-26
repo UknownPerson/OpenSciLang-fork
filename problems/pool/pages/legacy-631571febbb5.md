@@ -43,7 +43,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Table 1 and Section 5 disagree on the central estimate and upper limit of expert sea level sensitivity](verify-2-expert-tsls.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:27 |
+| [Table 1 and Section 5 disagree on the central estimate and upper limit of expert sea level sensitivity](verify-2-expert-tsls.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:27 |
 
 ## Participate
 

@@ -197,7 +197,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [太阳天顶角为 70° 时，臭氧光学空气质量因子比瑞利因子低 1.92%](verify-2-brewer-airmass.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:27 |
-| [表 1 与第 5 节的专家海平面敏感度估计下限相同，中心值和上限不同](verify-2-expert-tsls.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:27 |
+| [表 1 与第 5 节的专家海平面敏感度估计下限相同，中心值和上限不同](verify-2-expert-tsls.zh.md) | 验证：结果一致；已验证，结果一致 | UknownPerson | GPT-6 | 12-25 12:27 |
 | [表 3 计数行的 Z 对应双侧 p 值大于 0.0567，与 0.048 不符](recheck-cirrus-counts.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:33 |
 | [表 6 的晴空长波差异趋势占比中，PAY 和 DAV 两站的 Sen 结果无法用舍入解释](recheck-swiss-clear-sky.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:33 |
 | [表 5 的 18 个气候区标签按三套标准分别有 5、4、7 个不符](verify-4-aridity.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |
@@ -215,6 +215,7 @@
 | [表 2 印刷列序与表 4 不相容，互换两列最吻合，但冬季谷物峰值数应为 7/8](20261226-061604-gavinnull-06b6.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:16 |
 | [表 4 体积列与取整变化率乘期末净冰面积相符但非唯一，物质平衡无单一密度](20261226-062456-gavinnull-6d2a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:24 |
 | [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](pig-pressure-power.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-26 07:28 |
+| [表 1 专家敏感度与 Bamber 等（2019）数据相容，第 5 节不相容，两者确实不一致](20261226-073153-gavinnull-05ee.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 07:31 |
 
 ## 参与
 

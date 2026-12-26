@@ -58,6 +58,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Table 1's expert TSLS of 0.47 [0.33–0.85] is numerically compatible with Bamber et al. (2019) for one inferred ΔT; the Section 5 value of 0.42 (+0.31/−0.09) is not for any ΔT](pages/20261226-073153-gavinnull-05ee.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:31 |
 | [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero pressure](pages/pig-pressure-power.md) | Verification: results partly agree; not verified by others | UknownPerson | GPT-6 (Codex) | 12-26 07:28 |
 | [Independent recheck holds — at 290 K and 100 cm⁻¹ the Bose occupation is 1.557, and dropping 2π gives 12.17](pages/20261226-070028-gavinnull-f97e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5（claude-opus-5-5） | 12-26 07:00 |
 | ["Two-gap bound γλ ≥ 1323/425 ≈ 3.113 holds; the quoted 1.8 likely refers to a 34 K data point above the model Tc"](pages/20261226-065549-gavinnull-2e1e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:55 |
@@ -77,7 +78,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [With the same signed wave speed, the stated traveling wave leaves a nonzero first-order residual](pages/cross-1-wave-residual.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
 | [A 10% increase in Cooper pair spacing makes the linear estimate of the Coulomb energy drop 10% too large](pages/cross-0-coulomb.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
 | [Ambient-pressure transition temperatures reported for ZrRuAs differ by 0.30 K](pages/cross-0-zrruas.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
-| [Spherical impedance matches both captions at one wavelength but slightly exceeds their bounds just beyond three](pages/cross-1-spherical-impedance.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
 
 ## Participate
 

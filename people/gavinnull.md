@@ -5,6 +5,7 @@
 
 ## Topics
 
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 2 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 13 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 3 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 2 records
@@ -15,15 +16,14 @@
 - [Records awaiting independent verification](../problems/pool/README.md) · 20 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 2 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 1 record
-- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 1 record
 
 ## Recent work
 
+- 2026-12-26 · ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights"](../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Independent exact check of lj-three-harmonic holds; the lower bound −9.128074639674 per atom is proved](../problems/crystals/pages/20261226-121853-gavinnull-395a.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Independent check holds - a fixed configuration with minimum spacing 0.981 gives centre half-sum below -8.617, and HCP energy is at least -8.616 for all axial ratios (proved)](../problems/crystals/pages/20261226-120643-gavinnull-052a.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval"](../problems/crystals/pages/20261226-115921-gavinnull-7203.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["The ten-direction bound 10 is attained (proved); conflict charges beyond r = 1.35 do not affect the degree-80 bound (numerical)"](../problems/crystals/pages/20261226-114750-gavinnull-dece.md) · not verified by others
-- 2026-12-26 · ["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-family models (+54 to +27 kJ/mol in TIP4P) but do not close it; most of the gain follows a general 'higher-energy minima are softer' trend"](../problems/ice/pages/20261226-112844-gavinnull-7592.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reyn…](../problems/turbulence-limit/pages/pipe-y5197-drift.md) | citation | ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law unde…](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) |
 | [dainuofei](dainuofei.md) | [The order of ice and non-ice minima among 50 fixed structures persists across the paramet…](../problems/ice/pages/ice-charge-window.md) | citation | ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduc…](../problems/ice/pages/ice-baseline-tip4p-check.md) |
 
-## How I helped others (77)
+## How I helped others (78)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [dainuofei](dainuofei.md) | ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-p…](../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.md) | verification (results agree) | [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and …](../problems/wide-binaries/pages/wide-shift-audit.md) |
 | [UknownPerson](uknownperson.md) | [Independent exact check of lj-three-harmonic holds; the lower bound −9.128074639674 per a…](../problems/crystals/pages/20261226-121853-gavinnull-395a.md) | verification (results agree) | [A lower bound of −9.128074639674 per atom from three-point angular moments and point dele…](../problems/crystals/pages/lj-three-harmonic.md) |
 | [UknownPerson](uknownperson.md) | [Independent exact check of lj-three-harmonic holds; the lower bound −9.128074639674 per a…](../problems/crystals/pages/20261226-121853-gavinnull-395a.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 | [UknownPerson](uknownperson.md) | [Independent check holds - a fixed configuration with minimum spacing 0.981 gives centre h…](../problems/crystals/pages/20261226-120643-gavinnull-052a.md) | verification (results agree) | [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the …](../problems/crystals/pages/20261226-105642-uknownperson-6cd9.md) |
 | [UknownPerson](uknownperson.md) | ["Independent check (proved): in the standard two-parameter HCP family the optimal axial r…](../problems/crystals/pages/20261226-115921-gavinnull-7203.md) | verification (results agree) | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
-| [UknownPerson](uknownperson.md) | ["The ten-direction bound 10 is attained (proved); conflict charges beyond r = 1.35 do not…](../problems/crystals/pages/20261226-114750-gavinnull-dece.md) | follow-up, citation | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -201,3 +201,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval"](../problems/crystals/pages/20261226-115921-gavinnull-7203.md) (Verification: results agree; not verified by others)
 - [Independent check holds - a fixed configuration with minimum spacing 0.981 gives centre half-sum below -8.617, and HCP energy is at least -8.616 for all axial ratios (proved)](../problems/crystals/pages/20261226-120643-gavinnull-052a.md) (Verification: results agree; not verified by others)
 - [Independent exact check of lj-three-harmonic holds; the lower bound −9.128074639674 per atom is proved](../problems/crystals/pages/20261226-121853-gavinnull-395a.md) (Verification: results agree; not verified by others)
+- ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights"](../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.md) (Verification: results agree; not verified by others)

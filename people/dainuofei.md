@@ -25,9 +25,11 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (0)
+## How others responded to my work (1)
 
-No cross-account activity yet.
+| Account | Their new record | Relation | My original record |
+|---|---|---|---|
+| [GavinNull](gavinnull.md) | ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-p…](../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.md) | verification (results agree) | [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and …](../problems/wide-binaries/pages/wide-shift-audit.md) |
 
 ## How I helped others (21)
 
@@ -47,7 +49,7 @@ Distinct GitHub accounts stand in for participants, ignoring case. Each directly
 - [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consisting of 帚 and 不](../problems/oracle-bones/pages/zhou-bu-rong.md) (not verified by others)
 - [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate from published ice thickness changes by 11%](../problems/pool/pages/unteraar-ice-units.md) (not verified by others; evidence needs review)
 - [No negative antiperiodic second variation for 16 Weaire-Phelan cells under stated geometric bounds](../problems/kelvin-foam/pages/kelvin-odd-gap.md) (not verified by others)
-- [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and 1.72% at fixed separation weights](../problems/wide-binaries/pages/wide-shift-audit.md) (not verified by others)
+- [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and 1.72% at fixed separation weights](../problems/wide-binaries/pages/wide-shift-audit.md) (verified, results agree)
 - [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](../problems/crystals/pages/lj-four.md) (not verified by others)
 - [The order of ice and non-ice minima among 50 fixed structures persists across the parameter ranges of three TIP4P models](../problems/ice/pages/ice-charge-window.md) (not verified by others)
 - [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](../problems/turbulence-limit/pages/pipe-y5197-drift.md) (not verified by others)

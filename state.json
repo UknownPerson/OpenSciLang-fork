@@ -17876,7 +17876,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 1,
   "files": [
    "audit.py",
@@ -18284,5 +18284,29 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
+ },
+ {
+  "id": "20261226-124416-gavinnull-0434",
+  "problem": "wide-binaries",
+  "title": "独立重读星表后计数全部复现：五参数筛选后对照比 2.287%，固定权重 1.724%",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-124416",
+  "up": "wide-binaries",
+  "uses": [],
+  "about": "wide-shift-audit",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "analyze.py",
+   "analyze.txt",
+   "recount.json",
+   "verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261226-124416-gavinnull-0434.md"
  }
 ]

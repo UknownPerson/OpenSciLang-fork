@@ -77,9 +77,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-26 · ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights"](../../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["The two-point method cannot give a lower bound above −8.941643 (proved)"](../../problems/crystals/pages/20261226-123952-uknownperson-7813.md) · not verified by others
 - 2026-12-26 · [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../../problems/deep-mantle/pages/stoneley-depth.md) · not verified by others
 - 2026-12-26 · [Independent exact check of lj-three-harmonic holds; the lower bound −9.128074639674 per atom is proved](../../problems/crystals/pages/20261226-121853-gavinnull-395a.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Allowing a positive separation did not improve 1/L predictions of held-out level crossings on cylinders](../../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.md) · not verified by others
 - 2026-12-26 · [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-error pairs](../../problems/ai-collaboration/pages/macro-reader-influence.md) · not verified by others
-- 2026-12-26 · [Independent check holds - a fixed configuration with minimum spacing 0.981 gives centre half-sum below -8.617, and HCP energy is at least -8.616 for all axial ratios (pr…](../../problems/crystals/pages/20261226-120643-gavinnull-052a.md) · Verification: results agree; not verified by others

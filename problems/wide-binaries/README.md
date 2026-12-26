@@ -46,7 +46,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 2"]
+  e0["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 3"]
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -61,13 +61,15 @@ The following results are cited by other records but have not been verified by o
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](pages/20261226-075016-gavinnull-2d28.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:50 |
-| [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and 1.72% at fixed separation weights](pages/wide-shift-audit.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:38 |
+| [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and 1.72% at fixed separation weights](pages/wide-shift-audit.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:38 |
+| ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights"](pages/20261226-124416-gavinnull-0434.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and 1.72% at fixed separation weights](pages/wide-shift-audit.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:38 |
+| ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights"](pages/20261226-124416-gavinnull-0434.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
+| [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and 1.72% at fixed separation weights](pages/wide-shift-audit.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:38 |
 | ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](pages/20261226-075016-gavinnull-2d28.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:50 |
 
 ## Participate

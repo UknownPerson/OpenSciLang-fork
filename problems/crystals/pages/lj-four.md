@@ -129,7 +129,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points"](20261226-060556-gavinnull-87d0.md)
 - [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](lj-hcp-profile.md)
 
-Results cited directly or indirectly that have not been verified by others: 4.
+Results cited directly or indirectly that have not been verified by others: 3.
 
 ## Participate
 

@@ -77,9 +77,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-26 · [一位读者复核前后都错 10 题，却涉及 29 对新增共同错误中的 20 对](../../problems/ai-collaboration/pages/macro-reader-influence.zh.md) · 未经他人验证
 - 2026-12-26 · [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md) · 未经他人验证
+- 2026-12-26 · [独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述 10⁻⁴⁰ 区间内（已证明）](../../problems/crystals/pages/20261226-115921-gavinnull-7203.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变](../../problems/ice/pages/ice-charge-window.zh.md) · 未经他人验证
 - 2026-12-26 · [近角 57.995°–62.030°、远角至少 95.970° 的九点锐界（已证明）](../../problems/crystals/pages/lj-nine-directions.zh.md) · 未经他人验证
 - 2026-12-26 · [四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界](../../problems/crystals/pages/lj-four.zh.md) · 未经他人验证
-- 2026-12-26 · [宽双星限用五参数解后，移位对照比合计为 2.29%，固定间距权重为 1.72%](../../problems/wide-binaries/pages/wide-shift-audit.zh.md) · 未经他人验证
-- 2026-12-26 · [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../../problems/crystals/pages/lj-hcp-profile.zh.md) · 未经他人验证

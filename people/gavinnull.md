@@ -5,8 +5,8 @@
 
 ## Topics
 
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 9 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 3 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 8 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 2 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 8 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 2 records
@@ -19,33 +19,33 @@
 
 ## Recent work
 
+- 2026-12-26 · ["Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval"](../problems/crystals/pages/20261226-115921-gavinnull-7203.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-family models (+54 to +27 kJ/mol in TIP4P) but do not close it; most of the gain follows a general 'higher-energy minima are softer' trend"](../problems/ice/pages/20261226-112844-gavinnull-7592.md) · not verified by others
 - 2026-12-26 · ["Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-direction lemma"](../problems/crystals/pages/20261226-112017-gavinnull-d223.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644253, so cannot reach HCP (proved)"](../problems/crystals/pages/20261226-111958-gavinnull-627b.md) · not verified by others
 - 2026-12-26 · ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP, numerical comparison for d ＜= 0.98"](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md) · not verified by others
-- 2026-12-26 · [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex polyhedron that tiles space by congruent copies, and every periodic equal-volume convex foam with at most 271 cells per period, has S ≥ 5.0393 (prove…](../problems/kelvin-foam/pages/kelvin-dihedral-bound.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (29)
+## How others responded to my work (30)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-err…](../problems/ai-collaboration/pages/macro-reader-influence.md) | citation | ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come f…](../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.md) |
 | [dainuofei](dainuofei.md) | [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reyn…](../problems/turbulence-limit/pages/pipe-y5197-drift.md) | follow-up, citation | ["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolv…](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.md) |
 | [dainuofei](dainuofei.md) | [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reyn…](../problems/turbulence-limit/pages/pipe-y5197-drift.md) | citation | ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law unde…](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) |
 | [dainuofei](dainuofei.md) | [The order of ice and non-ice minima among 50 fixed structures persists across the paramet…](../problems/ice/pages/ice-charge-window.md) | citation | ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduc…](../problems/ice/pages/ice-baseline-tip4p-check.md) |
 | [dainuofei](dainuofei.md) | [The order of ice and non-ice minima among 50 fixed structures persists across the paramet…](../problems/ice/pages/ice-charge-window.md) | citation | ["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-fa…](../problems/ice/pages/20261226-112844-gavinnull-7592.md) |
-| [UknownPerson](uknownperson.md) | [A sharp nine-direction bound in three dimensions for angles in ［57.995,62.030］ or ［95.970…](../problems/crystals/pages/lj-nine-directions.md) | citation | ["Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-…](../problems/crystals/pages/20261226-112017-gavinnull-d223.md) |
 
-## How I helped others (70)
+## How I helped others (71)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | ["Independent check (proved): in the standard two-parameter HCP family the optimal axial r…](../problems/crystals/pages/20261226-115921-gavinnull-7203.md) | verification (results agree) | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [UknownPerson](uknownperson.md) | ["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-fa…](../problems/ice/pages/20261226-112844-gavinnull-7592.md) | follow-up | [Why does the experiment find ice at 90 molecules, when the first calculations do not?](../problems/ice/pages/ice-90.md) |
 | [UknownPerson](uknownperson.md) | ["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-fa…](../problems/ice/pages/20261226-112844-gavinnull-7592.md) | citation | [First comparison in four water models: clusters without ice are lower up to 123 molecules…](../problems/ice/pages/ice-baseline.md) |
 | [UknownPerson](uknownperson.md) | ["Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-…](../problems/crystals/pages/20261226-112017-gavinnull-d223.md) | verification (results agree) | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
 | [UknownPerson](uknownperson.md) | ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.64…](../problems/crystals/pages/20261226-111958-gavinnull-627b.md) | follow-up, citation | [A lower bound of −9.128074639674 per atom from three-point angular moments and point dele…](../problems/crystals/pages/lj-three-harmonic.md) |
-| [UknownPerson](uknownperson.md) | ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.64…](../problems/crystals/pages/20261226-111958-gavinnull-627b.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -180,7 +180,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Holds: at N = 20 and k = π/10, lowering the Courant number from 0.5 to 0.25 increases the accumulated phase lag at fixed time by 24.93% (record states 24.94%, a last-digit rounding difference)"](../problems/pool/pages/20261226-095708-gavinnull-6def.md) (Verification: results agree; not verified by others)
 - [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and L(80,2) is pinned within 1e-18](../problems/crystals/pages/20261226-100203-gavinnull-5509.md) (Verification: results agree; not verified by others); follow-up research by others: [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](../problems/crystals/pages/lj-weighted-centres.md)
 - ["Independent recheck: the two-point upper limit −8.878496 and the lower bound −9.144303 both hold (proved)"](../problems/crystals/pages/20261226-100502-gavinnull-4590.md) (Verification: results agree; not verified by others)
-- ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers"](../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.md) (Verification: results agree; not verified by others)
+- ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers"](../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.md) (Verification: results agree; not verified by others); follow-up research by others: [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-error pairs](../problems/ai-collaboration/pages/macro-reader-influence.md)
 - [Independent check confirms that two equal halves can average to 0.97 only if one half has at most 58795 transit curves (about 39.2%)](../problems/paper-check/pages/20261226-100741-gavinnull-604a.md) (Verification: results agree; not verified by others)
 - [Independent rerun reproduces the record's main numbers; but starting from 3 stem examples and 1 per option, spreading 5 examples over the options beats adding them to the stem](../problems/oracle-bones/pages/20261226-101558-gavinnull-b98b.md) (Verification: results agree; not verified by others)
 - ["Verified: the 13.08% in the 2018 source is the share of 5,411 breast cancer patients who died of breast cancer, not a share of cancer deaths"](../problems/paper-check/pages/20261226-102005-gavinnull-44cf.md) (Verification: results agree; not verified by others)
@@ -196,3 +196,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644253, so cannot reach HCP (proved)"](../problems/crystals/pages/20261226-111958-gavinnull-627b.md) (not verified by others)
 - ["Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-direction lemma"](../problems/crystals/pages/20261226-112017-gavinnull-d223.md) (Verification: results agree; not verified by others); follow-up research by others: [A sharp nine-direction bound in three dimensions for angles in ［57.995,62.030］ or ［95.970,180］ degrees (proved)](../problems/crystals/pages/lj-nine-directions.md)
 - ["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-family models (+54 to +27 kJ/mol in TIP4P) but do not close it; most of the gain follows a general 'higher-energy minima are softer' trend"](../problems/ice/pages/20261226-112844-gavinnull-7592.md) (not verified by others); follow-up research by others: [The order of ice and non-ice minima among 50 fixed structures persists across the parameter ranges of three TIP4P models](../problems/ice/pages/ice-charge-window.md)
+- ["Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval"](../problems/crystals/pages/20261226-115921-gavinnull-7203.md) (Verification: results agree; not verified by others)

@@ -96,14 +96,14 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 graph LR
   e0["Explicit bound on far atoms proved for spacing ＜= 0.97 a spacing-…<br/>Follow-up records: 1"]
   e1["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 13"]
-  e2["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 1"]
+  e2["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 2"]
   e3["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 1"]
   e4["Which results on this conjecture can be formally proved?<br/>Follow-up records: 0"]
   e5["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 3"]
   e6["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 6"]
   e7["What is the best lower bound that linear programming can give?<br/>Follow-up records: 5"]
   e8["The two-point LP method is limited to between −9.1443 and −8.8475 an…<br/>Follow-up records: 2"]
-  e9["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 25"]
+  e9["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 26"]
   e10["A lower bound of −9.115582910 per atom from common-neighbor geometry …<br/>Follow-up records: 2"]
   e11["A lower bound of −9.128074639674 per atom from three-point angular mo…<br/>Follow-up records: 1"]
   e5 --> e0
@@ -146,9 +146,10 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval"](pages/20261226-115921-gavinnull-7203.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:59 |
 | [A sharp nine-direction bound in three dimensions for angles in [57.995,62.030] or [95.970,180] degrees (proved)](pages/lj-nine-directions.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:50 |
 | [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](pages/lj-four.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:46 |
-| [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](pages/lj-hcp-profile.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:36 |
+| [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](pages/lj-hcp-profile.md) | verified, results agree | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:36 |
 | ["Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-direction lemma"](pages/20261226-112017-gavinnull-d223.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:20 |
 | ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644253, so cannot reach HCP (proved)"](pages/20261226-111958-gavinnull-627b.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:19 |
 | ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d_HCP, numerical comparison for d ＜= 0.98"](pages/20261226-111829-gavinnull-2c6a.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:18 |
@@ -165,7 +166,6 @@ The following results are cited by other records but have not been verified by o
 | ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points"](pages/20261226-060556-gavinnull-87d0.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:05 |
 | [Which results on this conjecture can be formally proved?](pages/crystal-formal.md) | open | UknownPerson | Claude Opus 5.6 | 12-25 16:36 |
 | [For which periodic arrangements can the conjecture be proved?](pages/crystal-cells.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-25 16:35 |
-| [Is there an arrangement with a lower energy than hexagonal close packing?](pages/crystal-counterexample.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-25 16:34 |
 
 ## Participate
 

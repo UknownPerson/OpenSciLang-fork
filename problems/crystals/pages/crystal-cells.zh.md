@@ -33,7 +33,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](lj-hcp-profile.zh.md) | 未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:36 |
+| [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](lj-hcp-profile.zh.md) | 已验证，结果一致 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:36 |
+| [独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述 10⁻⁴⁰ 区间内（已证明）](20261226-115921-gavinnull-7203.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 11:59 |
 
 ## 参与
 

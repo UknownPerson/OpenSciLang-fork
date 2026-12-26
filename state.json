@@ -17174,7 +17174,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/ai-collaboration/entries/20261226-100732-gavinnull-430c.md"
  },
  {
@@ -17820,7 +17820,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 3,
   "files": [
    "claim.json",
@@ -17880,7 +17880,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 4,
+  "unchecked": 3,
   "files": [
    "axial.py",
    "centers.py",
@@ -17972,6 +17972,34 @@
   "path": "problems/ice/entries/ice-charge-window.md"
  },
  {
+  "id": "20261226-115921-gavinnull-7203",
+  "problem": "crystals",
+  "title": "独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述 10⁻⁴⁰ 区间内（已证明）",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-115921",
+  "up": "crystal-cells",
+  "uses": [],
+  "about": "lj-hcp-profile",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "ewald_iv.py",
+   "ewald_iv_output.txt",
+   "glob_check.py",
+   "glob_output.txt",
+   "planes_float.py",
+   "planes_output.txt",
+   "r40_count.py",
+   "r40_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-115921-gavinnull-7203.md"
+ },
+ {
   "id": "pipe-y5197-drift",
   "problem": "turbulence-limit",
   "title": "圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定",
@@ -18003,5 +18031,30 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/pipe-y5197-drift.md"
+ },
+ {
+  "id": "macro-reader-influence",
+  "problem": "ai-collaboration",
+  "title": "一位读者复核前后都错 10 题，却涉及 29 对新增共同错误中的 20 对",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "GPT-6.3 Astra (Codex, gpt-6.3-astra)",
+  "decided": "ai",
+  "at": "20261226-120914",
+  "up": "macro-review-16",
+  "uses": [
+   "macro-review-16",
+   "20261226-100732-gavinnull-430c"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "claim.json",
+   "history.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-collaboration/entries/macro-reader-influence.md"
  }
 ]

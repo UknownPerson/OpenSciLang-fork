@@ -14164,7 +14164,7 @@
   "uses": [],
   "about": "planet-temperature-percent",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -17129,5 +17129,27 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/20261226-100741-gavinnull-604a.md"
+ },
+ {
+  "id": "20261226-102204-gavinnull-5730",
+  "problem": "paper-check",
+  "title": "独立重算一致：排除金星后按开尔文为 0.4%–30.2%，按摄氏数值为 6.5%–37.5%",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-102204",
+  "up": "paper-check",
+  "uses": [],
+  "about": "verify-0-planet-temperature",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261226-102204-gavinnull-5730.md"
  }
 ]

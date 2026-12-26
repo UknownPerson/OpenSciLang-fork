@@ -23,15 +23,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (30)
+## How others responded to my work (31)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius r…](../problems/paper-check/pages/20261226-102204-gavinnull-5730.md) | verification (results agree) | [Planetary temperature differences span 0.4% to 30.2% in kelvins when Venus is excluded](../problems/paper-check/pages/verify-0-planet-temperature.md) |
 | [GavinNull](gavinnull.md) | [Independent check confirms that two equal halves can average to 0.97 only if one half has…](../problems/paper-check/pages/20261226-100741-gavinnull-604a.md) | verification (results agree) | [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../problems/paper-check/pages/transit-tss-two-groups.md) |
 | [GavinNull](gavinnull.md) | ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come f…](../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.md) | verification (results agree) | [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it…](../problems/ai-collaboration/pages/macro-review-16.md) |
 | [GavinNull](gavinnull.md) | [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and…](../problems/crystals/pages/20261226-100203-gavinnull-5509.md) | verification (results agree) | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 | [GavinNull](gavinnull.md) | ["Independent check: the 2148 result repeats exactly; deduplication lowers the combined me…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) | verification (results agree) | [The combined method's result of 2,148 was reproduced; without duplicate inscriptions, acc…](../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.md) |
-| [GavinNull](gavinnull.md) | ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed lo…](../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.md) | verification (results agree) | ["The average failure load of five specimens should be 1308.61 N, while the table gives 12…](../problems/paper-check/pages/five-specimen-average.md) |
 
 ## How I helped others (48)
 
@@ -239,7 +239,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Seven Eddington ratios in Table 3 remain inconsistent after allowing for rounding](../problems/pool/pages/verify-5-maser-ratios.md) (Verification: results agree; not verified by others)
 - [Equation (24) predicts a rotation speed growing as the square root of radius for constant positive background acceleration](../problems/pool/pages/verify-5-rotation-limit.md) (Verification: results agree; not verified by others)
 - [Figure 9 gives a true skill statistic of 0.98 while the paper reports 0.97](../problems/paper-check/pages/verify-0-transit-tss.md) (Verification: results agree; not verified by others)
-- [Planetary temperature differences span 0.4% to 30.2% in kelvins when Venus is excluded](../problems/paper-check/pages/verify-0-planet-temperature.md) (Verification: results agree; not verified by others)
+- [Planetary temperature differences span 0.4% to 30.2% in kelvins when Venus is excluded](../problems/paper-check/pages/verify-0-planet-temperature.md) (Verification: results agree; verified, results agree)
 - [A 4.28 GHz operating frequency implies a lattice constant of 37.4334 mm](../problems/pool/pages/verify-6-lattice-scale.md) (Verification: results agree; not verified by others)
 - [Omitting 2π changes the Bose occupation at 290 K and 100 cm⁻¹ from 1.557 to 12.17](../problems/pool/pages/verify-6-raman-occupation.md) (Verification: results agree; verified, results agree)
 - [Reclassifying Table 5 gives 5 mismatches under mixed thresholds, 4 under UNESCO and 7 under UNEP](../problems/pool/pages/verify-4-aridity.md) (Verification: results agree; not verified by others)

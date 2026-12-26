@@ -21,7 +21,7 @@ The estimate for Earth’s mean temperature differed from NASA’s value by abou
 
 **Try next**　Recalculate temperatures for Mars and Saturn with equation (1). Check which planet has the larger relative error against NASA’s values in Celsius, then repeat in kelvins.
 
-[Record](../../../problems/paper-check/pages/verify-0-planet-temperature.md) · Verification: results agree; not verified by others · [Source 1](../../../problems/paper-check/pages/planet-temperature-percent.md) · verified, results agree
+[Record](../../../problems/paper-check/pages/verify-0-planet-temperature.md) · Verification: results agree; verified, results agree · [Source 1](../../../problems/paper-check/pages/planet-temperature-percent.md) · verified, results agree
 
 ### ["“13.08% of all cancer deaths” originally meant the share of breast cancer patients who died"](../../../problems/paper-check/pages/breast-cancer-deaths-1308.md)
 
@@ -85,8 +85,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](../../../problems/paper-check/pages/20261226-102204-gavinnull-5730.md) · Verification: results agree; not verified by others
 - [Independent check confirms that two equal halves can average to 0.97 only if one half has at most 58795 transit curves (about 39.2%)](../../../problems/paper-check/pages/20261226-100741-gavinnull-604a.md) · Verification: results agree; not verified by others
 - ["Holds: at N = 20 and k = π/10, lowering the Courant number from 0.5 to 0.25 increases the accumulated phase lag at fixed time by 24.93% (record states 24.94%, a last-di…](../../../problems/pool/pages/20261226-095708-gavinnull-6def.md) · Verification: results agree; not verified by others
 - [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs from Table 6](../../../problems/pool/pages/agua-negra-dod.md) · Verification: results agree; not verified by others
 - ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed loads (1308.61 N); width average is also inconsistent"](../../../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.md) · Verification: results agree; not verified by others
-- ["Geibel et al. (2022) point mass balance audit: most r2021 findings reproduce; the claim that all 109 Unteraar rows are inflated ～9.5x does not"](../../../problems/pool/pages/20261226-092808-gavinnull-67d5.md) · Verification: results partly agree; not verified by others

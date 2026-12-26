@@ -5,7 +5,7 @@
 
 Part of: [Paper checks](../README.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:37 UTC
+**Verification: results agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:37 UTC
 
 Verifies: ["A “6–37% difference” in planetary temperatures holds only in degrees Celsius; in kelvins it is 0.4–30.2%"](planet-temperature-percent.md). Scope: 按式（1）对照 NASA 均温与 JPL 半长轴，核算两种温标的百分比、端点舍入及太阳宜居带宽度和中点
 
@@ -61,6 +61,12 @@ for T in (5772,5770,5778):
 ## Uncertainties
 
 论文相关段落没有列出逐行输入、百分比分母和舍入顺序，也未取得论文所引 2024 年 7 月 22 日的 NASA 网页快照。数值吻合仅表明摄氏算法能重现该范围，不能唯一确定作者的算法。未验证行星各自的温室效应参数或系外行星分类。
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](20261226-102204-gavinnull-5730.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:22 |
 
 ## Participate
 

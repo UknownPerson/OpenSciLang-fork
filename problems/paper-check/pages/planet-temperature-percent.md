@@ -67,7 +67,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Planetary temperature differences span 0.4% to 30.2% in kelvins when Venus is excluded](verify-0-planet-temperature.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
+| [Planetary temperature differences span 0.4% to 30.2% in kelvins when Venus is excluded](verify-0-planet-temperature.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:37 |
 
 ## Participate
 

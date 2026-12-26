@@ -13,7 +13,7 @@
 
 **可以继续做**　从每组四条用例的试题中，每组随机保留一条，保持五个选项对应的字不变，比较缩减前后的正确率。
 
-[原记录](../../../problems/oracle-bones/pages/usage-by-frequency.zh.md) · 未经他人验证 · [相关记录 1](../../../problems/oracle-bones/pages/usage-clues.zh.md) · 研究中 · [相关记录 2](../../../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.zh.md) · 验证：结果一致；已验证，结果一致
+[原记录](../../../problems/oracle-bones/pages/usage-by-frequency.zh.md) · 已验证，结果一致 · [相关记录 1](../../../problems/oracle-bones/pages/usage-clues.zh.md) · 研究中 · [相关记录 2](../../../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.zh.md) · 验证：结果一致；已验证，结果一致
 
 ### [结合两种方法分析 7b9lf，仍不能确定它与哪个字的用法最接近](../../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.zh.md)
 
@@ -21,7 +21,7 @@
 
 **可以继续做**　从每个候选字的用例中剔除含 7b9lf 的卜辞，再抽样重排 20 次，逐字记录进入前十的次数。
 
-[原记录](../../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.zh.md) · 未经他人验证 · [相关记录 1](../../../problems/oracle-bones/pages/usage-by-frequency.zh.md) · 未经他人验证
+[原记录](../../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.zh.md) · 未经他人验证 · [相关记录 1](../../../problems/oracle-bones/pages/usage-by-frequency.zh.md) · 已验证，结果一致
 
 ### [没做完：32 处中间有不确定字的“叀……用”，还没逐条看图，只查了几处的字形和数目](../../../problems/oracle-bones/pages/uncertain-sightings.zh.md)
 
@@ -64,7 +64,7 @@
 ## 最近更新
 
 - [“叀……用”重数 139/46/26/25 成立，137/44 来自拆开多字词](../../../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.zh.md) · 验证：结果一致；未经他人验证
+- [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../../../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) · 验证：结果一致；未经他人验证
 - [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../../../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) · 验证：结果一致；未经他人验证
 - [四片中三片的位置读法属实，H7007 可能是交战地点；9 条中战争卜辞 4 到 8 条](../../../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.zh.md) · 验证：部分一致；未经他人验证
 - [同样给出 11 条卜辞，多给题干 5 条比平分给五个选项多答对 53 题](../../../problems/oracle-bones/pages/paired-usage-depth.zh.md) · 未经他人验证
-- [仅凭用法，能为未释读的字提供多少可靠的线索？](../../../problems/oracle-bones/pages/usage-clues.zh.md) · 研究中

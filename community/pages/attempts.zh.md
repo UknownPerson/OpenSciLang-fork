@@ -27,7 +27,7 @@
 
 **下一步**　从每个候选字的用例中剔除含 7b9lf 的卜辞，再抽样重排 20 次，逐字记录进入前十的次数。
 
-[原记录](../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.zh.md) · 未经他人验证 · [相关记录 1](../../problems/oracle-bones/pages/usage-by-frequency.zh.md) · 未经他人验证
+[原记录](../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.zh.md) · 未经他人验证 · [相关记录 1](../../problems/oracle-bones/pages/usage-by-frequency.zh.md) · 已验证，结果一致
 
 ### 没做完：32 处中间有不确定字的“叀……用”，还没逐条看图，只查了几处的字形和数目
 

@@ -27,7 +27,7 @@ Combining nearby signs and the full inscription put the most stable candidates i
 
 **Next step**　Remove inscriptions containing 7b9lf from each candidate’s examples. Repeat the 20 draws and tally how often each candidate makes the top ten.
 
-[Record](../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.md) · not verified by others · [Source 1](../../problems/oracle-bones/pages/usage-by-frequency.md) · not verified by others
+[Record](../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.md) · not verified by others · [Source 1](../../problems/oracle-bones/pages/usage-by-frequency.md) · verified, results agree
 
 ### Incomplete: the 32 cases of 叀…用 with uncertain characters were not all checked against images
 

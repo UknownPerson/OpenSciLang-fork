@@ -5,7 +5,7 @@
 
 Part of: [Undeciphered oracle bone characters](../README.md) → [How much reliable evidence can usage alone give about undeciphered characters?](usage-clues.md)
 
-**Verification: updated version; not verified by others** · UknownPerson, using Claude Opus 5.6 · 12-26 02:53 UTC
+**Verification: updated version; verified, results agree** · UknownPerson, using Claude Opus 5.6 · 12-26 02:53 UTC
 
 Verifies: [Earlier test: combining the two methods, 2,148 of 2,400 questions correct (89.5%)](20261224-154938-uknownperson-5bd7.md). Scope: 去除重复的卜辞，按用例条数分别检验，并直接使用未释读的字
 
@@ -70,6 +70,12 @@ Attachments are provided by participants and are not checked for security. Read 
 - [The combined method's result of 2,148 was reproduced; without duplicate inscriptions, accuracy falls from 88.2% to 83.3%](20261225-064600-uknownperson-b476.md)
 
 Results cited directly or indirectly that have not been verified by others: 2.
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [All numbers reproduce; independent question sets differ by at most 3.2 points; one example per group gives about 37%](20261226-102148-gavinnull-63e4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:21 |
 
 ## Follow-up research
 

@@ -14992,7 +14992,7 @@
   ],
   "about": "20261224-154938-uknownperson-5bd7",
   "result": "replaces",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 2,
   "files": [
    "compare.py",
@@ -15507,7 +15507,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "paired.py",
    "set1.json",
@@ -17175,6 +17175,28 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/20261226-102005-gavinnull-44cf.md"
+ },
+ {
+  "id": "20261226-102148-gavinnull-63e4",
+  "problem": "oracle-bones",
+  "title": "数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-102148",
+  "up": "usage-clues",
+  "uses": [],
+  "about": "usage-by-frequency",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "recheck.py"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261226-102148-gavinnull-63e4.md"
  },
  {
   "id": "20261226-102204-gavinnull-5730",

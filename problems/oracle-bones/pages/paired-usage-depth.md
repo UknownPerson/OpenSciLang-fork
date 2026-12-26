@@ -79,7 +79,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - [Usage alone is weak evidence for rare characters: with one example per group, the same character is recognized 38% of the time](usage-by-frequency.md)
 
-Results cited directly or indirectly that have not been verified by others: 3.
+Results cited directly or indirectly that have not been verified by others: 2.
 
 ## Participate
 

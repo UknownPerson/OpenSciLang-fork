@@ -21,7 +21,7 @@
 
 每组只有一条卜辞时，结合邻字和全句用字，在五个选项中找出同一未释字的正确率为 38%。只出现一次的 300 个字无法配对，未纳入测试。
 
-[原记录](../../problems/oracle-bones/pages/usage-by-frequency.zh.md) · 未经他人验证 · [相关记录 1](../../problems/oracle-bones/pages/usage-clues.zh.md) · 研究中 · [相关记录 2](../../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.zh.md) · 验证：结果一致；已验证，结果一致
+[原记录](../../problems/oracle-bones/pages/usage-by-frequency.zh.md) · 已验证，结果一致 · [相关记录 1](../../problems/oracle-bones/pages/usage-clues.zh.md) · 研究中 · [相关记录 2](../../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.zh.md) · 验证：结果一致；已验证，结果一致
 
 [研究要求和全部记录](../../problems/oracle-bones/README.zh.md) · [读综述，找下一步](topics/oracle-bones.zh.md)
 
@@ -80,6 +80,6 @@
 - 2026-12-26 · [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../../problems/crystals/pages/lj-weighted-centres.zh.md) · 未经他人验证
 - 2026-12-26 · [“叀……用”重数 139/46/26/25 成立，137/44 来自拆开多字词](../../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [独立重算一致：排除金星后按开尔文为 0.4%–30.2%，按摄氏数值为 6.5%–37.5%](../../problems/paper-check/pages/20261226-102204-gavinnull-5730.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-26 · [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [复核成立：13.08% 是 5,411 名乳腺癌患者中的死亡比例，不是癌症死亡占比](../../problems/paper-check/pages/20261226-102005-gavinnull-44cf.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [复核成立：等分两组平均得 0.97 须一组正例不超过 58795 条](../../problems/paper-check/pages/20261226-100741-gavinnull-604a.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [原始文件可重现全部计数，但错误提示下的 5 次改错只来自 2 位读者](../../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.zh.md) · 验证：结果一致；未经他人验证

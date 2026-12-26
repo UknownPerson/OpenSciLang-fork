@@ -1,0 +1,70 @@
+{
+  "crab-pulses-swapped-columns": {
+    "finding": [
+      "按网页版表 A2 的表头读，只有 4 行同时符合表中比值和接收机频段。对调带宽和中心频率后，372 行全部符合。",
+      "Only 4 rows in the online Table A2 match both the printed ratio and the receiver band as labelled. Swapping bandwidth and centre frequency makes all 372 rows pass."
+    ],
+    "case": [
+      "蟹状星云巨脉冲论文的 PDF 版中，把哪一列当作带宽才算得出表里的比值？",
+      "In the PDF of the Crab giant pulse paper, which column gives the published ratios when read as bandwidth?"
+    ],
+    "next": [
+      "对照两版表 A2 的表头，按两种列序重算 19 号脉冲的带宽与中心频率之比。用比值为 1.00 的 1804 号作对照。",
+      "Compare both versions of Table A2 and divide bandwidth by centre frequency in both column orders for pulse 19. Use pulse 1804 (ratio 1.00) as a control."
+    ]
+  },
+  "transit-tss-two-groups": {
+    "finding": [
+      "按图 9 的合计数算，凌星探测得分 TSS 为 0.98。在一种人为构造的等分方案中，两组得分的平均值四舍五入后为 0.97。",
+      "The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In one hypothetical split into two equal groups, the mean score rounds to 0.97."
+    ],
+    "case": [
+      "凌星探测论文报告的 0.97 分究竟是怎么算出来的？",
+      "How was the score of 0.97 in the transit detection paper calculated?"
+    ],
+    "limit": [
+      "复核只构造了可能的分组，未取得实际分组或评分代码，无法确认论文是否用了分组平均。",
+      "The splits were hypothetical. Without the actual groups or scoring code, the check could not establish whether the paper averaged group scores."
+    ],
+    "next": [
+      "查找论文配套的评分代码，核对它是先合并计数再算 TSS，还是先算各组 TSS 再取平均。",
+      "Look for the paper’s scoring code and check whether it pools counts before computing TSS or averages TSS values computed separately for each group."
+    ],
+    "sources": ["transit-figure-9", "verify-0-transit-tss"]
+  },
+  "glacier-length-units": {
+    "finding": [
+      "GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统一单位后，两版的五个数值逐一吻合。",
+      "GlaThiDa changed the unit of total survey profile length from metres to kilometres for surveys 2085 to 2089. All five lengths match across versions after conversion."
+    ],
+    "limit": [
+      "把总长和两支的测线长度都放大千倍，或只对调东西支的长度，两支相加仍等于总长。只查总和会漏掉这两种错误。",
+      "Checking the sum missed two test errors. The branch lengths still added up to the total after scaling all three values by 1,000 or swapping east and west."
+    ],
+    "next": [
+      "查 3.1.0 版更新日志确认单位，再与 3.0.1 版逐项核对东支（2088）和西支（2089）的测线长度。",
+      "Check the units in the 3.1.0 change log, then compare profile lengths against version 3.0.1 separately for the east (2088) and west (2089) branches."
+    ]
+  },
+  "verify-0-planet-temperature": {
+    "finding": [
+      "复核中，地球平均温度的估算值与 NASA 数据相差约 1.09 K。用未舍入的温差计算，以 15 °C 为基准是 7.2%，以 288.15 K 为基准是 0.4%。",
+      "The estimate for Earth’s mean temperature differed from NASA’s value by about 1.09 K. Using the unrounded difference gave a relative error of 7.2% against 15 °C and 0.4% against 288.15 K."
+    ],
+    "next": [
+      "用式（1）重算火星和土星的温度，分别以 NASA 的摄氏和开尔文数值为基准，比较哪颗行星的相对偏差更大。",
+      "Recalculate temperatures for Mars and Saturn with equation (1). Check which planet has the larger relative error against NASA’s values in Celsius, then repeat in kelvins."
+    ],
+    "sources": ["planet-temperature-percent"]
+  },
+  "breast-cancer-deaths-1308": {
+    "finding": [
+      "原论文对分母的措辞有矛盾。根据摘要和纳入过程，13.08% 指 5411 名患者中有 708 人死于乳腺癌。两篇后续论文分别用全部死亡人数和癌症死亡人数作分母。",
+      "Despite inconsistent wording in the original paper, its abstract and inclusion criteria indicate that 708 of 5,411 patients (13.08%) died of breast cancer. Two later papers used all deaths and all cancer deaths as denominators."
+    ],
+    "next": [
+      "另找一篇直接引用这项 2018 年研究且提到 13.08% 的论文，摘录原句并标明分子、分母和研究人群。",
+      "Find another paper that cites the 2018 study directly and mentions 13.08%. Quote the sentence and identify the numerator, denominator and study population."
+    ]
+  }
+}

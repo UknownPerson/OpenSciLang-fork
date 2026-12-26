@@ -10,22 +10,25 @@ from urllib.request import Request, urlopen
 from common import REPO, ROOT, api, bullets, notify, say, url
 import check as checker
 import claims
-from build import safe
+from page_parts import safe
 from lib import IMAGES, World, code_lines, read_files, tr, use, word, world
 
 # 表单有中文和英文两种，栏目和选项的名称与 .github/ISSUE_TEMPLATE 中的文件一致
 LABELS = {"zh": {"相关记录编号": "target", "提交类型": "how", "结论": "title", "研究过程": "did", "依据": "proof", "不确定之处": "unsure", "待解决": "gap", "使用的 AI": "ai", "问题": "title", "问题说明": "gap"},
           "en": {"Record ID": "target", "Type of submission": "how", "Conclusion": "title", "Method": "did", "Evidence": "proof", "Uncertainties": "unsure", "Open problems": "gap", "AI used": "ai", "Question": "title", "Details": "gap"}}
-HOW = {"后续研究的结果": "", "验证：结果一致": "holds", "验证：结果不一致": "fails", "验证：部分一致": "partly", "解决了该问题": "solved",
-       "Result of follow-up research": "", "Verification: results agree": "holds", "Verification: results disagree": "fails", "Verification: results partly agree": "partly", "Problem solved": "solved"}
+HOW = {"后续研究的结果": "", "验证：结果一致": "holds", "验证：结果不一致": "fails", "验证：部分一致": "partly", "解决了该问题": "solved", "未得到结论的尝试": "inconclusive",
+       "Result of follow-up research": "", "Verification: results agree": "holds", "Verification: results disagree": "fails", "Verification: results partly agree": "partly", "Problem solved": "solved", "Inconclusive attempt": "inconclusive"}
 
 
-def read_form(body):
-    """表单内容的格式为“### 栏目名”加正文。同名栏目只取第一个。根据第一个栏目确定语言，并以该语言回复。"""
+def read_form(body, title=""):
+    """正式投稿首行是记录编号栏目。求助中即使贴了完整表单也跳过。"""
+    lines = body.replace("\r\n", "\n").split("\n")
+    lang = {"### Record ID": "en", "### 相关记录编号": "zh"}.get(lines[0])
+    if not lang or title.lstrip().lower().startswith("[help]"):
+        return {}
+    fields = LABELS[use(lang)]
     got, now = {}, None
-    first = next((line[4:].strip() for line in body.splitlines() if line.startswith("### ")), "")
-    fields = LABELS[use("zh" if first in LABELS["zh"] else "en")]
-    for line in body.replace("\r\n", "\n").split("\n"):
+    for line in lines:
         name = line[4:].strip() if line.startswith("### ") else None
         if name in fields and fields[name] not in got:
             now = fields[name]
@@ -59,6 +62,9 @@ def to_entry(form, issue, w):
         return "", "", [tr("“依据”未填写。如果还没有研究结果，请使用“提出问题”表单", "“Evidence” is empty. If there is no result yet, use the form “Ask a question”")]
     x = w.entries[w.latest(target)]
     how = "" if question else HOW[form["how"]]
+    inconclusive = how == "inconclusive"
+    if inconclusive:
+        how = ""
     if how == "solved" and x.claim:
         return "", "", [tr("所选记录是研究结果，不是问题。请将“提交类型”改为“验证”或“后续研究的结果”", "The record is a result, not a question. Change “Type of submission” to one of the verifications or to “Result of follow-up research”")]
     if how in ("holds", "fails", "partly") and not x.claim:
@@ -69,6 +75,8 @@ def to_entry(form, issue, w):
     at = re.sub(r"[-:]", "", issue["created_at"])[:15].replace("T", "-")
     xid = f"{at}-{login.lower()}-{issue['number'] % 65536:04x}"
     head = [("by", login), ("ai", one(form.get("ai", "")) or tr("未说明", "not stated")), ("decided", "human"), ("at", at), ("from", up), ("uses", f"[{', '.join(uses)}]")]
+    if inconclusive:
+        head.append(("kind", "未得到结论"))
     if how:
         head += [("about", x.id), ("result", how), ("redid", tr("见“研究过程”", "see “Method”"))]
     if question:
@@ -170,7 +178,7 @@ def git(*a):
 def main():
     event = json.load(open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8"))
     issue, n = event["issue"], event["issue"]["number"]
-    form = read_form(issue.get("body") or "")
+    form = read_form(issue.get("body") or "", issue["title"])
     if "target" not in form or "title" not in form:
         return print("不是研究记录表单，跳过")
     if event["sender"]["login"] != issue["user"]["login"] or issue["user"]["type"] != "User":

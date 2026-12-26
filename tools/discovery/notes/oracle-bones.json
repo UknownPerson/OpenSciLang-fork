@@ -1,0 +1,76 @@
+{
+  "usage-by-frequency": {
+    "finding": [
+      "每组只有一条卜辞时，结合邻字和全句用字，在五个选项中找出同一未释字的正确率为 38%。只出现一次的 300 个字无法配对，未纳入测试。",
+      "With one example per group, the method used nearby signs and the full inscription to match an undeciphered sign to one of five choices. It scored 38% and could not test the 300 signs seen only once."
+    ],
+    "next": [
+      "从每组四条用例的试题中，每组随机保留一条，保持五个选项对应的字不变，比较缩减前后的正确率。",
+      "Take the trials with four examples per group and randomly keep one per group. Compare accuracy before and after, keeping the same five candidate signs."
+    ],
+    "sources": ["usage-clues", "20261225-064600-uknownperson-b476"]
+  },
+  "20261224-150822-uknownperson-cdd0": {
+    "finding": [
+      "“带刺的圆”（tq26t）出现了 26 次，其中 23 次紧跟“在”“于”或“往”。有些卜辞可能重复问了同一件事，且“于”后也能接祖先或神灵。",
+      "The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrences. Some divinations may concern the same event, and 于 can also precede ancestors or deities."
+    ],
+    "case": [
+      "把重复占卜合并后，还有哪些线索支持或反驳“带刺的圆”是地名的猜想？",
+      "After grouping repeated divinations, what evidence supports or challenges the idea that the “spiked circle” names a place?"
+    ],
+    "next": [
+      "将疑似问同一件事的卜辞合并，只统计紧跟“在”或“往”的比例，重排原来比较的 358 个字。",
+      "Group divinations likely to concern the same event. Rank the original 358 signs by the proportion of their occurrences immediately following 在 or 往."
+    ]
+  },
+  "20261224-151743-uknownperson-b1dc": {
+    "finding": [
+      "这份语料里只有 H7007 和 H2835 出现“帚不”，后面都接动作。两例都不能排除“帚不”是人名的可能。",
+      "Only H7007 and H2835 contain 帚不 in this corpus. Both have a verb next, leaving open the possibility that 不 belongs to a name."
+    ],
+    "case": [
+      "H7007 的“帚不戎”该怎么断句？“不”是名字的一部分，还是说不去打仗？",
+      "How should 帚不戎 on H7007 be divided? Does 不 belong to a name or negate the act of fighting?"
+    ],
+    "next": [
+      "对照《甲骨文合集释文》中的 H7006 和 H7007，记录编者在两片上怎样读“帚”，在 H7007 上是否把“帚不”连读。",
+      "Compare H7006 and H7007 in Jiaguwen Heji Shiwen. Note how the editors read 帚 on each piece and whether they group 帚不 together on H7007."
+    ],
+    "sources": ["20261224-151236-uknownperson-90c4"]
+  },
+  "20261224-161052-uknownperson-f68a": {
+    "finding": [
+      "“大嘴怪”（7b9lf）只有九条用例。候选字“光”和“戎”在 H7008 中与它出现在同一条卜辞里，相似度得分可能因此偏高。",
+      "The “big mouth” sign 7b9lf has only nine examples. Two apparent matches, 光 and 戎, share an inscription with it on H7008, which may have inflated their scores."
+    ],
+    "limit": [
+      "每次抽四条用例，结合邻字和全句用字重排 20 次。候选字最多 13 次进入前十，未达到 15 次的门槛。",
+      "Combining nearby signs and the full inscription put the most stable candidates in the top ten on just 13 of 20 draws of four examples each, below the threshold of 15."
+    ],
+    "next": [
+      "从每个候选字的用例中剔除含 7b9lf 的卜辞，再抽样重排 20 次，逐字记录进入前十的次数。",
+      "Remove inscriptions containing 7b9lf from each candidate’s examples. Repeat the 20 draws and tally how often each candidate makes the top ten."
+    ],
+    "sources": ["usage-by-frequency"]
+  },
+  "uncertain-sightings": {
+    "case": [
+      "同一批甲骨文为什么数出了 32、24 和 26 处？哪一句会因计数规则不同而改变结果？",
+      "Why did three counts of the same inscriptions give 32, 24 and 26? Which line changes under different counting rules?"
+    ],
+    "finding": [
+      "“叀”和“用”之间有残缺或未释字的例子，原记录数到 32 处，这次查到 24 处，后续复核又数到 26 处。差异的原因仍未查清。",
+      "The original count found 32 passages with damaged or undeciphered signs between 叀 and 用. This attempt found 24 and a later check found 26, for reasons still unclear."
+    ],
+    "limit": [
+      "研究者下载了三片拓片，只查看了 gx21n 的单字图，未对照拓片逐例判断疑字是否指动物。",
+      "The researcher downloaded three rubbings but viewed only an isolated image of gx21n. None of the passages was checked against a rubbing for a possible animal reference."
+    ],
+    "next": [
+      "按片号列出“叀”和“用”之间隔一至四字的疑例，标出同时含动物字的条目。先看 H30695 的拓片，核对中间唯一的字 vtg60。",
+      "List uncertain passages by piece with one to four signs between 叀 and 用, flagging those that also contain animal terms. Start with the rubbing of H30695 and check the lone intervening sign, vtg60."
+    ],
+    "sources": ["20261224-155349-uknownperson-f207", "20261224-160032-uknownperson-5d2f"]
+  }
+}

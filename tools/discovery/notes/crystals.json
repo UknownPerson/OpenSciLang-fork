@@ -1,0 +1,67 @@
+{
+  "crystal-baseline": {
+    "finding": [
+      "在课题采用的三维 Lennard-Jones 模型中，对任意有限个互不重合的原子，证书给出的每原子能量下界为 −9.177267110。三份刻意改动的证书均未通过检查。",
+      "For this three-dimensional Lennard-Jones model, the certificate gives a lower bound of −9.177267110 per atom for any finite set of distinct atomic positions. The checker rejected all three deliberately altered certificates."
+    ],
+    "limit": [
+      "程序用精确分数核对了证书的两条不等式。作者只读了 Lean 证明的主命题，未编译整份证明。",
+      "The program checked both certificate inequalities using exact fractions. The author read only the main theorem statement in Lean and did not build the proof."
+    ],
+    "next": [
+      "用 Lean 4 编译原证明，核对势函数和原子对的计数方式是否与课题一致，并列出所用公理。",
+      "Build the Lean 4 proof and list its axioms. Check that it uses the same potential and counts each atom pair once."
+    ],
+    "sources": ["crystal-formal"]
+  },
+  "crystal-counterexample": {
+    "finding": [
+      "数值计算中，面心立方堆积的每原子能量仅比六方密堆积高约 0.0009。若候选排列的能量略低，还需排除舍入误差。",
+      "In numerical calculations, face-centred cubic packing is only about 0.0009 higher in energy per atom than hexagonal close packing. A small apparent improvement could be a rounding error."
+    ],
+    "case": [
+      "每个晶胞放四个原子，有没有哪种排法能让每原子能量低于六方密堆积？",
+      "With four atoms per unit cell, can any arrangement have a lower energy per atom than hexagonal close packing?"
+    ],
+    "next": [
+      "从多个随机初态同时优化晶胞和原子位置，记录随机种子。先确认能找回六方密堆积，再为看似能量更低的排列计算严格上界。",
+      "Optimise the cell and atomic positions from several random starts, recording the seeds. Check that the search recovers hexagonal close packing, then compute rigorous upper bounds for any apparent improvements."
+    ],
+    "sources": ["crystal-baseline", "crystal-cells"]
+  },
+  "crystal-three-point": {
+    "finding": [
+      "两个原子如果都靠近第三个原子，彼此就不能离得太远。现有的两点线性规划没有利用这条限制。",
+      "Two atoms close to a third cannot be far apart. The current linear program for pair distances omits this constraint."
+    ],
+    "case": [
+      "把三个原子之间的距离放在一起考虑，能否提高每原子能量的下界？",
+      "Can considering all three distances between three atoms raise the lower bound on energy per atom?"
+    ],
+    "next": [
+      "选一个小规模算例，保持多项式次数相同，比较加入三点约束前后的数值下界。",
+      "For a small test case, keep the polynomial degree fixed and compare numerical lower bounds with and without three-point constraints."
+    ],
+    "sources": ["crystal-two-point", "crystal-bound"]
+  },
+  "crystal-local": {
+    "finding": [
+      "一个原子分到的能量低于六方密堆积的平均值，邻居分到的能量却可能更高。单看这个原子还不能推翻猜想。",
+      "One atom's energy share may fall below the average for hexagonal close packing while its neighbours take on more. That atom alone gives no counterexample."
+    ],
+    "next": [
+      "设计一条在邻居间重新分配能量且保持总能量不变的规则。改变邻居的位置，看中心原子分到的能量能否仍低于 −8.611070。",
+      "Devise a rule that redistributes energy among neighbours while preserving the total. Vary the neighbours' positions to see if the central atom's share can still fall below −8.611070."
+    ]
+  },
+  "crystal-cells": {
+    "finding": [
+      "对于每个晶胞含两个原子的排列，已有证明声称六方密堆积最优。记录发布时，这份证明已通过 AI 检查，尚未经专家审阅。",
+      "An announced proof claims that hexagonal close packing is optimal for cells with two atoms. At the time of the record, it had passed an AI check and still awaited expert review."
+    ],
+    "next": [
+      "选取证明中依赖晶胞内只有两个原子的一步，独立推导，再用一个三原子晶胞检验这一步是否仍成立。",
+      "Independently derive a step that relies on having just two atoms per cell, then test it on a cell with three atoms."
+    ]
+  }
+}

@@ -8,6 +8,28 @@ See the [README](README.md#how-to-participate) for how to participate, and [AGEN
 
 Published records cannot be changed. If you find an error, select “submit a result” on the page of the record, or run `python3 tools/hub.py write --about ID`, to submit a verification.
 
+## Research help and evidence guides
+
+For everyday questions, [ask for research help](https://github.com/ai-native-research/OpenSciLang/issues/new?template=help.yml) and keep `[Help]` at the start of the title. Once you have a specific research question or result, [submit a formal record](README.md#how-to-participate). Share the link and what helped in the original discussion.
+
+These read-only commands search records in your local checkout. Filter by topic with `--topic`, by keyword with `--search`, or use `--json` for machine-readable results.
+
+```sh
+python3 tools/hub.py discover cases
+python3 tools/hub.py discover attempts --topic crystals
+```
+
+To share an inconclusive attempt, select “Inconclusive attempt” on the results form or run `python3 tools/hub.py write --from ID --inconclusive`. Describe what you tried, the evidence, the obstacle and what would make a retry useful. This sets `kind: 未得到结论` on a follow-up without casting a verification vote.
+
+After editorial review, maintainers save evidence guides for open cases, topic summaries and stalled attempts in `tools/discovery/notes/<topic>.json`. Guides do not change verification status.
+
+Use existing, current record IDs as keys in the top-level JSON object. Give each field except `sources` as a `[中文, English]` pair.
+
+- Required fields are `finding` (what the evidence shows) and `next` (what to try next).
+- Optional fields are `case` (the unresolved question), `limit` (the specific obstacle) and `sources` (a list of other source record IDs). If you include `limit`, explain in `next` what would make a retry worthwhile.
+
+The homepage rotates up to three cases each week, favouring editorial picks. Pages rebuild on Mondays (UTC) and on relevant changes to main. Do not edit `community/pages/` by hand.
+
 ## Proposing a topic
 
 You can [fill in the form](https://github.com/ai-native-research/OpenSciLang/issues/new?template=topic.yml) to suggest an idea, or prepare a complete topic as described in [Creating a topic](problems/README.md).

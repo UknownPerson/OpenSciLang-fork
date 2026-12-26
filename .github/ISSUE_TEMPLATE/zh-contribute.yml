@@ -23,6 +23,7 @@ body:
         - 验证：结果不一致
         - 验证：部分一致
         - 解决了该问题
+        - 未得到结论的尝试
     validations:
       required: true
   - type: input

@@ -13,7 +13,11 @@ concurrency:
 
 jobs:
   take:
-    if: ${{ github.event.issue.user.type == 'User' && github.event.issue.state == 'open' && (contains(github.event.issue.body, '### Record ID') || contains(github.event.issue.body, '### 相关记录编号')) }}
+    if: >-
+      ${{ github.event.issue.user.type == 'User' && github.event.issue.state == 'open' &&
+          !startsWith(github.event.issue.title, '[Help]') &&
+          (startsWith(github.event.issue.body, '### Record ID') ||
+           startsWith(github.event.issue.body, '### 相关记录编号')) }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:

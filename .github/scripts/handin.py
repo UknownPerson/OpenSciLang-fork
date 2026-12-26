@@ -2,7 +2,7 @@
 import os, subprocess, sys
 from common import REPO, ROOT, api, bullets, notify, reply_language, say
 import check as checker
-from build import safe
+from page_parts import safe
 from lib import tr, use
 from submission import message
 

@@ -18,15 +18,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (10)
+## 别人如何回应我的工作 (11)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](../problems/pool/pages/20261226-052903-uknownperson-2d92.zh.md) | 验证 (结果一致) | [湿期总降水份额的阈值能否沿用到单次降水](../problems/pool/pages/legacy-776d820d5a87.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [铒氢化物五组临界温度中仅一组可由输入舍入解释](../problems/pool/pages/cross-0-er-hydrides.zh.md) | 验证 (结果一致) | [由修正 McMillan 方程复算 μ＊ 为 0.1 时的超导临界温度](../problems/pool/pages/legacy-03d239f44abd.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [气水混合腔声容的分母应为体积模量的一次幂](../problems/pool/pages/cross-1-hybrid-compliance.zh.md) | 验证 (结果一致) | [气水混合腔容抗公式中体积模量的平方是否量纲相容](../problems/pool/pages/legacy-101a4667bb92.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [糖混合物表2的28个数可复算，指数分母与刊印公式不同](../problems/pool/pages/cross-7-sugar-activity.zh.md) | 验证 (结果一致) | [用两种代入方式复算表 2 的活度系数与过量吉布斯能](../problems/pool/pages/legacy-dafe3d3ec2bb.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [用同一循环的能量代入式 (15)，常规方案期末储能状态应为负值](../problems/pool/pages/verify-8-battery-soe.zh.md) | 验证 (结果一致) | [式 (15) 能否还原表 4 中常规方案的期末储能状态](../problems/pool/pages/legacy-ba6378bed973.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [排除金星后，按开尔文计算的行星温度相对差为 0.4% 至 30.2%](../problems/paper-check/pages/verify-0-planet-temperature.zh.md) | 验证 (结果一致) | [行星温度“相差 6–37%”只在用摄氏度计算时成立，改用开尔文为 0.4–30.2%](../problems/paper-check/pages/planet-temperature-percent.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -101,7 +101,7 @@
 - [核对 11 个截断误差常数](../problems/pool/pages/legacy-2c2b25ee397c.zh.md)（未经他人验证）
 - [Maxwell–Bloch 方程的 26 项奇次谐波近似解及其周期性](../problems/pool/pages/legacy-d6cc05efe486.zh.md)（未经他人验证）
 - [PSR J1947−1120 的光度是否都按 5.4 kpc 距离换算](../problems/pool/pages/legacy-c2b674968557.zh.md)（未经他人验证）
-- [湿期总降水份额的阈值能否沿用到单次降水](../problems/pool/pages/legacy-776d820d5a87.zh.md)（未经他人验证）
+- [湿期总降水份额的阈值能否沿用到单次降水](../problems/pool/pages/legacy-776d820d5a87.zh.md)（已验证，结果一致）
 - [由孔隙率和干态颗粒导热率复核图 8 的砂样模型](../problems/pool/pages/legacy-1a3be4525251.zh.md)（未经他人验证）
 - [复核 300 K 下的热电优值最优角度与组分](../problems/pool/pages/legacy-49fde05b6cc1.zh.md)（未经他人验证）
 - [球形扩散模型的外推边界与表 5 的数值核对](../problems/pool/pages/legacy-f3f16658bb67.zh.md)（未经他人验证）

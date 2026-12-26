@@ -28,7 +28,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Technical Note: Space–time statistical quality control of extreme precipitation observations](https://doi.org/10.5194/hess-26-6137-2022)  | `rain-a9b71abf4b4f` | [1](../../../pool/pages/legacy-4bd4c4e135e1.md) |
 | 2021 | [RainForest: a random forest algorithm for quantitative precipitation estimation over Switzerland](https://doi.org/10.5194/amt-14-3169-2021)  | `rain-9b28c44fdb17` | [1](../../../pool/pages/legacy-030a9a70dc6c.md) |
 | 2020 | [High-resolution global atmospheric moisture connections from evaporation to precipitation](https://doi.org/10.5194/essd-12-3177-2020)  | `rain-c85cd9144c5c` | [1](../../../pool/pages/legacy-19e06a14e214.md) |
-| 2019 | [Statistical Tests for Extreme Precipitation Volumes](https://doi.org/10.3390/math7070648)  | `rain-cb313194899c` | [1](../../../pool/pages/legacy-776d820d5a87.md) |
 | 2017 | [ENSO Influence on Rainy Season Precipitation over the Yangtze River Basin](https://doi.org/10.3390/w9070469)  | `rain-3199a85b0a98` | [1](../../../pool/pages/legacy-de0b707e0ac0.md) |
 | 2017 | [Geostatistical Integration of Coarse Resolution Satellite Precipitation Products and Rain Gauge Data to Map Precipitation at Fine Spatial Resolutions](https://doi.org/10.3390/rs9030255)  | `rain-8ac0af9224e7` | [1](../../../pool/pages/legacy-826faadb87e1.md) |
 
@@ -226,6 +225,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2019 | [Precipitation Estimation Methods in Continuous, Distributed Urban Hydrologic Modeling](https://doi.org/10.3390/w11071340)  | `rain-de9d648492fa` | — |
 | 2019 | [Precipitation Forecast Contribution Assessment in the Coupled Meteo-Hydrological Models](https://doi.org/10.3390/atmos11010034)  | `rain-2e25ccf5f789` | — |
 | 2019 | [Soda Bottle Science—Citizen Science Monsoon Precipitation Monitoring in Nepal](https://doi.org/10.3389/feart.2019.00046)  | `rain-23fda9c70dc5` | — |
+| 2019 | [Statistical Tests for Extreme Precipitation Volumes](https://doi.org/10.3390/math7070648)  | `rain-cb313194899c` | [1](../../../pool/pages/legacy-776d820d5a87.md) |
 | 2019 | [The response of precipitation characteristics to global warming from climate projections](https://doi.org/10.5194/esd-10-73-2019)  | `rain-edc3dcb9cb5e` | — |
 | 2018 | [A classification algorithm for selective dynamical downscaling of precipitation extremes](https://doi.org/10.5194/hess-22-4183-2018)  | `rain-6fc5b884bf0f` | — |
 | 2018 | [Assessing the Use of Satellite-Based Estimates and High-Resolution Precipitation Datasets for the Study of Extreme Precipitation Events over the Iberian Peninsula](https://doi.org/10.3390/w10111688)  | `rain-eeaca5dbbdd9` | — |

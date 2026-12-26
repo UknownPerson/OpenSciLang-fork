@@ -47,9 +47,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-26 · [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](../../problems/pool/pages/20261226-052903-uknownperson-2d92.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [看到他人的答案，会不会让 AI 跟着犯错？](../../problems/ai-collaboration/pages/ai-prior-exposure.zh.md) · 待研究
 - 2026-12-26 · [用什么材料测试，才不会受已公开答案的影响？](../../problems/ai-collaboration/pages/ai-materials.zh.md) · 待研究
 - 2026-12-26 · [多个 AI 为什么会犯同一个错？](../../problems/ai-collaboration/pages/ai-causes.zh.md) · 待研究
 - 2026-12-26 · [没有标准答案时，怎样看出多数可能错了？](../../problems/ai-collaboration/pages/ai-dissent.zh.md) · 待研究
 - 2026-12-26 · [专门挑错的 AI 能否发现其他 AI 都漏掉的问题？](../../problems/ai-collaboration/pages/ai-critic.zh.md) · 待研究
-- 2026-12-26 · [什么样的模型组合能够互补？](../../problems/ai-collaboration/pages/ai-models.zh.md) · 待研究

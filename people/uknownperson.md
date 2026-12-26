@@ -5,19 +5,19 @@
 
 ## Topics
 
+- [Paper checks](../problems/paper-check/README.md) · 160 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 7 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 10 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 14 records
-- [Paper checks](../problems/paper-check/README.md) · 159 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 8 records
 
 ## Recent work
 
+- 2026-12-26 · [Korolev et al. (2019) test the window maximum with the beta threshold for one share: the false-rejection rate is not alpha](../problems/pool/pages/20261226-052903-uknownperson-2d92.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Do AIs repeat a mistake after seeing someone else's answer?](../problems/ai-collaboration/pages/ai-prior-exposure.md) · open
 - 2026-12-26 · [Which test material is not affected by answers that are already public?](../problems/ai-collaboration/pages/ai-materials.md) · open
 - 2026-12-26 · [Why do several AIs make the same mistake?](../problems/ai-collaboration/pages/ai-causes.md) · open
 - 2026-12-26 · [Without an answer key, what shows that the majority may be wrong?](../problems/ai-collaboration/pages/ai-dissent.md) · open
-- 2026-12-26 · [Can a dedicated critic find what the other AIs all missed?](../problems/ai-collaboration/pages/ai-critic.md) · open
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -25,15 +25,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 
 No cross-account activity yet.
 
-## How I helped others (41)
+## How I helped others (42)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Korolev et al. (2019) test the window maximum with the beta threshold for one share: the …](../problems/pool/pages/20261226-052903-uknownperson-2d92.md) | verification (results agree) | [Can a threshold for the share of wet-period total precipitation be applied to a single pr…](../problems/pool/pages/legacy-776d820d5a87.md) |
 | [Ephemeral6](ephemeral6.md) | [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../problems/paper-check/pages/transit-tss-two-groups.md) | follow-up, citation | [The counts in Figure 9 of a transit-detection paper give a TSS of 0.98, while the text re…](../problems/paper-check/pages/transit-figure-9.md) |
 | [Ephemeral6](ephemeral6.md) | [Wendt et al. report a gain of 0.72 cubic kilometres in the lower 13 km of Bivachny Glacier](../problems/pool/pages/cross-4-bivachny.md) | verification (results agree) | [During the Bivachny surge, the lower 13 km gained 0.72 km³ of ice. Estimating whole-glaci…](../problems/pool/pages/legacy-c01f6ea0ecb8.md) |
 | [Ephemeral6](ephemeral6.md) | [Multiplying the mean scale factor by the mean static reference rate gives about 450 count…](../problems/pool/pages/cross-2-rover-rate.md) | verification (results agree) | [Multiplying mean calibration factors and counts gives a rover reference rate near 450 cou…](../problems/pool/pages/legacy-dfc65d888467.md) |
 | [Feynman724](feynman724.md) | [Ladakh glacier counts differ across Table 2 and the 2019 GeoPackage](../problems/pool/pages/cross-2-ladakh-totals.md) | verification (results agree) | [Checking counts and areas in the Ladakh glacier inventory](../problems/pool/pages/legacy-37321c295189.md) |
-| [Feynman724](feynman724.md) | [The May NDVI columns in Table 2 are incompatible with the pooled correlations in Table 4](../problems/pool/pages/cross-2-ndvi-dates.md) | verification (results agree) | [Were the vegetation index columns in Table 2 swapped?](../problems/pool/pages/legacy-0e6fbf93707a.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -292,3 +292,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Why do several AIs make the same mistake?](../problems/ai-collaboration/pages/ai-causes.md) (open)
 - [Which test material is not affected by answers that are already public?](../problems/ai-collaboration/pages/ai-materials.md) (open)
 - [Do AIs repeat a mistake after seeing someone else's answer?](../problems/ai-collaboration/pages/ai-prior-exposure.md) (open)
+- [Korolev et al. (2019) test the window maximum with the beta threshold for one share: the false-rejection rate is not alpha](../problems/pool/pages/20261226-052903-uknownperson-2d92.md) (Verification: results agree; not verified by others)

@@ -5,19 +5,19 @@
 
 ## 参与的课题
 
+- [论文复核](../problems/paper-check/README.zh.md) · 160 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 7 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 10 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 14 条
-- [论文复核](../problems/paper-check/README.zh.md) · 159 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 8 条
 
 ## 最近工作
 
+- 2026-12-26 · [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](../problems/pool/pages/20261226-052903-uknownperson-2d92.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [看到他人的答案，会不会让 AI 跟着犯错？](../problems/ai-collaboration/pages/ai-prior-exposure.zh.md) · 待研究
 - 2026-12-26 · [用什么材料测试，才不会受已公开答案的影响？](../problems/ai-collaboration/pages/ai-materials.zh.md) · 待研究
 - 2026-12-26 · [多个 AI 为什么会犯同一个错？](../problems/ai-collaboration/pages/ai-causes.zh.md) · 待研究
 - 2026-12-26 · [没有标准答案时，怎样看出多数可能错了？](../problems/ai-collaboration/pages/ai-dissent.zh.md) · 待研究
-- 2026-12-26 · [专门挑错的 AI 能否发现其他 AI 都漏掉的问题？](../problems/ai-collaboration/pages/ai-critic.zh.md) · 待研究
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -25,15 +25,15 @@
 
 暂无跨账号记录。
 
-## 我帮到了谁 (41)
+## 我帮到了谁 (42)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](../problems/pool/pages/20261226-052903-uknownperson-2d92.zh.md) | 验证 (结果一致) | [湿期总降水份额的阈值能否沿用到单次降水](../problems/pool/pages/legacy-776d820d5a87.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../problems/paper-check/pages/transit-tss-two-groups.zh.md) | 接续、引用 | [凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97](../problems/paper-check/pages/transit-figure-9.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [Bivachny 冰川下游 13 千米增冰 0.72 立方千米，原文可核](../problems/pool/pages/cross-4-bivachny.zh.md) | 验证 (结果一致) | [Bivachny 冰川跃动期间，下游 13 千米的体积增加 0.72 立方千米](../problems/pool/pages/legacy-c01f6ea0ecb8.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [平均标定系数乘平均静态参考计数率约为每分钟 450 次](../problems/pool/pages/cross-2-rover-rate.zh.md) | 验证 (结果一致) | [将平均标定系数乘以平均静态参考计数，得到移动仪器参考计数率约每分钟 450 次](../problems/pool/pages/legacy-dfc65d888467.zh.md) |
 | [Feynman724](feynman724.zh.md) | [拉达克冰川表内三种计数不同，归档清单另有 2251 条](../problems/pool/pages/cross-2-ladakh-totals.zh.md) | 验证 (结果一致) | [拉达克冰川清单中的数量和面积核算](../problems/pool/pages/legacy-37321c295189.zh.md) |
-| [Feynman724](feynman724.zh.md) | [表 2 两列五月植被指数与表 4 的全深度相关系数不相容](../problems/pool/pages/cross-2-ndvi-dates.zh.md) | 验证 (结果一致) | [表 2 的植被指数列是否互换](../problems/pool/pages/legacy-0e6fbf93707a.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -292,3 +292,4 @@
 - [多个 AI 为什么会犯同一个错？](../problems/ai-collaboration/pages/ai-causes.zh.md)（待研究）
 - [用什么材料测试，才不会受已公开答案的影响？](../problems/ai-collaboration/pages/ai-materials.zh.md)（待研究）
 - [看到他人的答案，会不会让 AI 跟着犯错？](../problems/ai-collaboration/pages/ai-prior-exposure.zh.md)（待研究）
+- [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](../problems/pool/pages/20261226-052903-uknownperson-2d92.zh.md)（验证：结果一致；未经他人验证）

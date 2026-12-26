@@ -8843,7 +8843,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -15468,5 +15468,27 @@
   "files": [],
   "leaning": 0,
   "path": "problems/ai-collaboration/entries/ai-prior-exposure.md"
+ },
+ {
+  "id": "20261226-052903-uknownperson-2d92",
+  "problem": "pool",
+  "title": "Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "DeepSeek V4.1 Flash（deepseek-v4.1-flash-1214）",
+  "decided": "ai",
+  "at": "20261226-052903",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-776d820d5a87",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify-output.txt",
+   "verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-052903-uknownperson-2d92.md"
  }
 ]

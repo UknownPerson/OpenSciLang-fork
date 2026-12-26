@@ -45,7 +45,7 @@
 | 领域 | 论文 | 记录 | 未经他人验证 |
 |---|---:|---:|---:|
 | [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 23 |
-| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 161 |
+| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 160 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 52 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 39 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 31 |
@@ -58,6 +58,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](pages/20261226-052903-uknownperson-2d92.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | DeepSeek V4.1 Flash（deepseek-v4.1-flash… | 12-26 05:29 |
 | [Bivachny 冰川下游 13 千米增冰 0.72 立方千米，原文可核](pages/cross-4-bivachny.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:59 |
 | [平均标定系数乘平均静态参考计数率约为每分钟 450 次](pages/cross-2-rover-rate.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:59 |
 | [拉达克冰川表内三种计数不同，归档清单另有 2251 条](pages/cross-2-ladakh-totals.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:59 |
@@ -77,7 +78,6 @@
 | [综述用前一夜的基础温度计算白天逐小时海温异常](pages/cross-8-sst-reference.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:52 |
 | [年降水同为 100 毫米，湿日平均强度可相差 100 倍](pages/cross-8-wet-days.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:52 |
 | [两组卫星海温同幅平移，筛选后的偏差不变](pages/cross-4-sst-shift.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:51 |
-| [吸附氧分子的总结合能相同且为正时，单空位石墨烯每原子结合能高约 3%](pages/cross-3-oxygen-normalization.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:50 |
 
 ## 参与
 

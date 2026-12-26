@@ -18,15 +18,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (10)
+## How others responded to my work (11)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Korolev et al. (2019) test the window maximum with the beta threshold for one share: the …](../problems/pool/pages/20261226-052903-uknownperson-2d92.md) | verification (results agree) | [Can a threshold for the share of wet-period total precipitation be applied to a single pr…](../problems/pool/pages/legacy-776d820d5a87.md) |
 | [UknownPerson](uknownperson.md) | [Only one of five reported critical temperatures for erbium hydrides is consistent with ro…](../problems/pool/pages/cross-0-er-hydrides.md) | verification (results agree) | [Superconducting critical temperatures recalculated from the modified McMillan equation at…](../problems/pool/pages/legacy-03d239f44abd.md) |
 | [UknownPerson](uknownperson.md) | [Hybrid chamber compliance requires the first power of each bulk modulus](../problems/pool/pages/cross-1-hybrid-compliance.md) | verification (results agree) | [Is the squared bulk modulus in the air–water cavity impedance formula dimensionally consi…](../problems/pool/pages/legacy-101a4667bb92.md) |
 | [UknownPerson](uknownperson.md) | [Reproducing all 28 values in Table 2 requires a different temperature denominator among t…](../problems/pool/pages/cross-7-sugar-activity.md) | verification (results agree) | [Activity coefficients and excess Gibbs energy in Table 2 recalculated with two substituti…](../problems/pool/pages/legacy-dafe3d3ec2bb.md) |
 | [UknownPerson](uknownperson.md) | [Equation (15) implies a negative final state of energy for the conventional method at bot…](../problems/pool/pages/verify-8-battery-soe.md) | verification (results agree) | [Can Eq. (15) recover the final stored energy of the conventional scheme in Table 4?](../problems/pool/pages/legacy-ba6378bed973.md) |
-| [UknownPerson](uknownperson.md) | [Planetary temperature differences span 0.4% to 30.2% in kelvins when Venus is excluded](../problems/paper-check/pages/verify-0-planet-temperature.md) | verification (results agree) | ["A “6–37% difference” in planetary temperatures holds only in degrees Celsius; in kelvins…](../problems/paper-check/pages/planet-temperature-percent.md) |
 
 ## How I helped others (0)
 
@@ -101,7 +101,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Checking 11 truncation error constants](../problems/pool/pages/legacy-2c2b25ee397c.md) (not verified by others)
 - [A 26-term odd-harmonic approximate solution of the Maxwell–Bloch equations and its periodicity](../problems/pool/pages/legacy-d6cc05efe486.md) (not verified by others)
 - [Were all luminosities of PSR J1947−1120 converted with a distance of 5.4 kpc?](../problems/pool/pages/legacy-c2b674968557.md) (not verified by others)
-- [Can a threshold for the share of wet-period total precipitation be applied to a single precipitation event?](../problems/pool/pages/legacy-776d820d5a87.md) (not verified by others)
+- [Can a threshold for the share of wet-period total precipitation be applied to a single precipitation event?](../problems/pool/pages/legacy-776d820d5a87.md) (verified, results agree)
 - [Checking the sand sample model in Figure 8 against porosity and dry grain thermal conductivity](../problems/pool/pages/legacy-1a3be4525251.md) (not verified by others)
 - [Checking the optimal angle and composition for the thermoelectric figure of merit at 300 K](../problems/pool/pages/legacy-49fde05b6cc1.md) (not verified by others)
 - [Checking the extrapolation limits and Table 5 values of a spherical diffusion model](../problems/pool/pages/legacy-f3f16658bb67.md) (not verified by others)

@@ -86,7 +86,7 @@
 | [海平面变化](sea.zh.md) | 286 | 17 | [16](sea.zh.md#pending) |
 | [冰川](glacier.zh.md) | 286 | 37 | [34](glacier.zh.md#pending) |
 | [土壤水分](moisture.zh.md) | 286 | 15 | [13](moisture.zh.md#pending) |
-| [降水](rain.zh.md) | 238 | 17 | [16](rain.zh.md#pending) |
+| [降水](rain.zh.md) | 238 | 17 | [15](rain.zh.md#pending) |
 | [蒸散发](evap.zh.md) | 286 | 23 | [22](evap.zh.md#pending) |
 | [气溶胶光学厚度](aerosol.zh.md) | 285 | 22 | [21](aerosol.zh.md#pending) |
 | [地震动](quake.zh.md) | 131 | 8 | [8](quake.zh.md#pending) |

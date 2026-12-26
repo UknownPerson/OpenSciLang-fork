@@ -58,6 +58,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent recheck holds — at 290 K and 100 cm⁻¹ the Bose occupation is 1.557, and dropping 2π gives 12.17](pages/20261226-070028-gavinnull-f97e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5（claude-opus-5-5） | 12-26 07:00 |
 | ["Two-gap bound γλ ≥ 1323/425 ≈ 3.113 holds; the quoted 1.8 likely refers to a 34 K data point above the model Tc"](pages/20261226-065549-gavinnull-2e1e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:55 |
 | [Table 4 volume columns match rounded rates times end-of-period clean-ice area; a paired-ratio test strongly favours rounded inputs but cannot identify the calculation, and no single density fits all mass-balance cells](pages/20261226-062456-gavinnull-6d2a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:24 |
 | ["Verification of the revised CO2-reduction branching benchmark: Fig. 5 readings, exact balances and the replicate-averaging caveat reproduce"](pages/20261226-062104-gavinnull-7dc4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:21 |
@@ -77,7 +78,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Ambient-pressure transition temperatures reported for ZrRuAs differ by 0.30 K](pages/cross-0-zrruas.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
 | [Spherical impedance matches both captions at one wavelength but slightly exceeds their bounds just beyond three](pages/cross-1-spherical-impedance.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
 | [Only one of five reported critical temperatures for erbium hydrides is consistent with rounding in the modified McMillan equation](pages/cross-0-er-hydrides.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
-| [Hybrid chamber compliance requires the first power of each bulk modulus](pages/cross-1-hybrid-compliance.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
 
 ## Participate
 

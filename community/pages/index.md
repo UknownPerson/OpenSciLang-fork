@@ -31,6 +31,12 @@ A small cluster of water molecules is not ice, however cold it is. Almost all of
 
 [Requirements and records](../../problems/ice/README.md) · [Read the guide and find a task](topics/ice.md)
 
+### [How can we divide space into equal volumes with the least surface area?](topics/kelvin-foam.md)
+
+Regular hexagons divide the plane into equal areas with the least average perimeter. How can we divide three-dimensional space into equal volumes with the least wall area per cell…
+
+[Requirements and records](../../problems/kelvin-foam/README.md) · [Read the guide and find a task](topics/kelvin-foam.md)
+
 ### [Do widely separated binary stars move as Newtonian gravity predicts?](topics/wide-binaries.md)
 
 Some pairs of stars are more than ten thousand Earth–Sun distances apart. Gravity between them is weak. If they move faster than expected, does gravity behave differently there, o…
@@ -72,8 +78,8 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 ## Recently posted
 
 - 2026-12-26 · [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](../../problems/ai-collaboration/pages/macro-review-16.md) · not verified by others
+- 2026-12-26 · [How small can the mean surface area of equal-volume cells be?](../../problems/kelvin-foam/pages/kelvin-bound.md) · open
+- 2026-12-26 · [Can sixteen cells save area by a deformation forbidden with eight?](../../problems/kelvin-foam/pages/kelvin-double.md) · open
+- 2026-12-26 · [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../../problems/kelvin-foam/pages/kelvin-search.md) · open
 - 2026-12-26 · ["Two-gap bound γλ ≥ 1323/425 ≈ 3.113 holds; the quoted 1.8 likely refers to a 34 K data point above the model Tc"](../../problems/pool/pages/20261226-065549-gavinnull-2e1e.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on H7007 it may be the battle location; of all 9 inscriptions, 4 to 8 are war conte…](../../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md) · Verification: results partly agree; not verified by others
-- 2026-12-26 · [Table 4 volume columns match rounded rates times end-of-period clean-ice area; a paired-ratio test strongly favours rounded inputs but cannot identify the calculation, a…](../../problems/pool/pages/20261226-062456-gavinnull-6d2a.md) · Verification: results agree; not verified by others
-- 2026-12-26 · ["Verification of the revised CO2-reduction branching benchmark: Fig. 5 readings, exact balances and the replicate-averaging caveat reproduce"](../../problems/pool/pages/20261226-062104-gavinnull-7dc4.md) · Verification: results agree; not verified by others
-- 2026-12-26 · [Table 2 as printed is incompatible with Table 4 and a 31 May / 6 Jul column swap fits best, but only 7 of 8 winter-cereal locations then peak on 31 May](../../problems/pool/pages/20261226-061604-gavinnull-06b6.md) · Verification: results partly agree; not verified by others

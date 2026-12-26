@@ -14202,7 +14202,7 @@
   "uses": [],
   "about": "legacy-ec71e390ed7b",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -15718,6 +15718,28 @@
   "path": "problems/pool/entries/20261226-065549-gavinnull-2e1e.md"
  },
  {
+  "id": "20261226-070028-gavinnull-f97e",
+  "problem": "pool",
+  "title": "复算一致：290 K、100 cm⁻¹ 时占据数为 1.557，漏乘 2π 得 12.17",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5（claude-opus-5-5）",
+  "decided": "ai",
+  "at": "20261226-070028",
+  "up": "pool-matter",
+  "uses": [],
+  "about": "verify-6-raman-occupation",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "occupation_check.py",
+   "occupation_check_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-070028-gavinnull-f97e.md"
+ },
+ {
   "id": "wide-binaries",
   "problem": "wide-binaries",
   "title": "宽双星的绕行速度符合牛顿引力的预言吗？",
@@ -15800,6 +15822,90 @@
   "files": [],
   "leaning": 0,
   "path": "problems/deep-mantle/entries/deep-mantle.md"
+ },
+ {
+  "id": "kelvin-foam",
+  "problem": "kelvin-foam",
+  "title": "三维空间怎样分隔最省材料？",
+  "titles": {
+   "en": "How can we divide space into equal volumes with the least surface area?"
+  },
+  "by": "UknownPerson",
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261226-071034",
+  "up": null,
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "研究中",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/kelvin-foam.md"
+ },
+ {
+  "id": "kelvin-search",
+  "problem": "kelvin-foam",
+  "title": "哪种等体积分隔能比韦尔–费伦泡沫更省膜？",
+  "titles": {
+   "en": "Can an equal-volume partition use less film than the Weaire–Phelan foam?"
+  },
+  "by": "UknownPerson",
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261226-071328",
+  "up": "kelvin-foam",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/kelvin-search.md"
+ },
+ {
+  "id": "kelvin-double",
+  "problem": "kelvin-foam",
+  "title": "八个泡看不出的变形，十六个泡能省膜吗？",
+  "titles": {
+   "en": "Can sixteen cells save area by a deformation forbidden with eight?"
+  },
+  "by": "UknownPerson",
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261226-071329",
+  "up": "kelvin-foam",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/kelvin-double.md"
+ },
+ {
+  "id": "kelvin-bound",
+  "problem": "kelvin-foam",
+  "title": "等体积泡沫的平均表面积至少有多大？",
+  "titles": {
+   "en": "How small can the mean surface area of equal-volume cells be?"
+  },
+  "by": "UknownPerson",
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261226-071331",
+  "up": "kelvin-foam",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/kelvin-bound.md"
  },
  {
   "id": "macro-review-16",

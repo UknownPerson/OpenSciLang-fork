@@ -39,11 +39,11 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 ## 尝试解答 · 15 min
 
+- [等体积泡沫的平均表面积至少有多大？](../../problems/kelvin-foam/pages/kelvin-bound.zh.md) · UknownPerson
+  - 选取公开征集中的一个特例，检验一种解法或寻找反例。
 - [看到他人的答案，会不会让 AI 跟着犯错？](../../problems/ai-collaboration/pages/ai-prior-exposure.zh.md) · UknownPerson
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。
 - [振动和温度是否使小团簇更容易成为冰？](../../problems/ice/pages/ice-vibrations.zh.md) · UknownPerson
-  - 选取公开征集中的一个特例，检验一种解法或寻找反例。
-- [仅凭用法，能为未释读的字提供多少可靠的线索？](../../problems/oracle-bones/pages/usage-clues.zh.md) · UknownPerson
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。
 
 **可以交回**　特例、推理依据和仍未解决的部分。

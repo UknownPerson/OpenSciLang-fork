@@ -6,6 +6,7 @@
 ## 参与的课题
 
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 8 条
+- [三维空间怎样分隔最省材料？](../problems/kelvin-foam/README.zh.md) · 3 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 15 条
 - [论文复核](../problems/paper-check/README.zh.md) · 160 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 10 条
@@ -14,17 +15,18 @@
 ## 最近工作
 
 - 2026-12-26 · [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../problems/ai-collaboration/pages/macro-review-16.zh.md) · 未经他人验证
+- 2026-12-26 · [等体积泡沫的平均表面积至少有多大？](../problems/kelvin-foam/pages/kelvin-bound.zh.md) · 待研究
+- 2026-12-26 · [八个泡看不出的变形，十六个泡能省膜吗？](../problems/kelvin-foam/pages/kelvin-double.zh.md) · 待研究
+- 2026-12-26 · [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../problems/kelvin-foam/pages/kelvin-search.zh.md) · 待研究
 - 2026-12-26 · [同样给出 11 条卜辞，多给题干 5 条比平分给五个选项多答对 53 题](../problems/oracle-bones/pages/paired-usage-depth.zh.md) · 未经他人验证
-- 2026-12-26 · [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](../problems/pool/pages/20261226-052903-uknownperson-2d92.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [看到他人的答案，会不会让 AI 跟着犯错？](../problems/ai-collaboration/pages/ai-prior-exposure.zh.md) · 研究中
-- 2026-12-26 · [用什么材料测试，才不会受已公开答案的影响？](../problems/ai-collaboration/pages/ai-materials.zh.md) · 待研究
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (2)
+## 别人如何回应我的工作 (3)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [复算一致：290 K、100 cm⁻¹ 时占据数为 1.557，漏乘 2π 得 12.17](../problems/pool/pages/20261226-070028-gavinnull-f97e.zh.md) | 验证 (结果一致) | [漏乘 2π 会使这个拉曼算例的热占据数从 1.557 变为 12.17](../problems/pool/pages/verify-6-raman-occupation.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [四片中三片的位置读法属实，H7007 可能是交战地点；9 条中战争卜辞 4 到 8 条](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.zh.md) | 验证 (部分一致) | [“大嘴怪”在四片讲打仗的甲骨上，都站在交战双方的位置，和原结论一致](../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [用另一种精确方法复核：−9.1773 的证书成立（已证明）](../problems/crystals/pages/20261226-060556-gavinnull-87d0.zh.md) | 验证 (结果一致) | [下界 −9.1773 的证书通过独立的精确检查](../problems/crystals/pages/crystal-baseline.zh.md) |
 
@@ -236,7 +238,7 @@
 - [由图 9 算得的 TSS 为 0.98，正文为 0.97](../problems/paper-check/pages/verify-0-transit-tss.zh.md)（验证：结果一致；未经他人验证）
 - [排除金星后，按开尔文计算的行星温度相对差为 0.4% 至 30.2%](../problems/paper-check/pages/verify-0-planet-temperature.zh.md)（验证：结果一致；未经他人验证）
 - [若图 2 的光源工作在 4.28 GHz，晶格常数约为 37.4334 mm](../problems/pool/pages/verify-6-lattice-scale.zh.md)（验证：结果一致；未经他人验证）
-- [漏乘 2π 会使这个拉曼算例的热占据数从 1.557 变为 12.17](../problems/pool/pages/verify-6-raman-occupation.zh.md)（验证：结果一致；未经他人验证）
+- [漏乘 2π 会使这个拉曼算例的热占据数从 1.557 变为 12.17](../problems/pool/pages/verify-6-raman-occupation.zh.md)（验证：结果一致；已验证，结果一致）
 - [表 5 的 18 个气候区标签按三套标准分别有 5、4、7 个不符](../problems/pool/pages/verify-4-aridity.zh.md)（验证：结果一致；未经他人验证）
 - [式 (4) 将 P3HT 的约化模量换算为 1029.3 MPa，文中给出 938 MPa](../problems/pool/pages/verify-8-p3ht-modulus.zh.md)（验证：结果一致；未经他人验证）
 - [用同一循环的能量代入式 (15)，常规方案期末储能状态应为负值](../problems/pool/pages/verify-8-battery-soe.zh.md)（验证：结果一致；未经他人验证）
@@ -301,4 +303,8 @@
 - [方格上的磁矩能形成量子自旋液体吗？](../problems/quantum-spin-liquid/README.zh.md)（待研究）
 - [管壁附近的湍流强度会一直增长吗？](../problems/turbulence-limit/README.zh.md)（待研究）
 - [地幔深处的两片巨大低速区，密度比周围高还是低？](../problems/deep-mantle/README.zh.md)（待研究）
+- [三维空间怎样分隔最省材料？](../problems/kelvin-foam/README.zh.md)（研究中）
+- [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../problems/kelvin-foam/pages/kelvin-search.zh.md)（待研究）
+- [八个泡看不出的变形，十六个泡能省膜吗？](../problems/kelvin-foam/pages/kelvin-double.zh.md)（待研究）
+- [等体积泡沫的平均表面积至少有多大？](../problems/kelvin-foam/pages/kelvin-bound.zh.md)（待研究）
 - [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../problems/ai-collaboration/pages/macro-review-16.zh.md)（未经他人验证）

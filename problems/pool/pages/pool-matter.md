@@ -55,13 +55,14 @@ This record is written in Chinese. Original title: 凝聚态物理
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [A 4.28 GHz operating frequency implies a lattice constant of 37.4334 mm](verify-6-lattice-scale.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
-| [Omitting 2π changes the Bose occupation at 290 K and 100 cm⁻¹ from 1.557 to 12.17](verify-6-raman-occupation.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:37 |
+| [Omitting 2π changes the Bose occupation at 290 K and 100 cm⁻¹ from 1.557 to 12.17](verify-6-raman-occupation.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6 | 12-25 12:37 |
 | [Both peak fringing fields in Figure 1 convert to about one tenth of the values in the text](cross-3-fringing-field.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:50 |
 | [All four magnetic anisotropy energies in Table 1 equal the sums of the specified components](cross-3-mae-sums.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:50 |
 | [Only one of five reported critical temperatures for erbium hydrides is consistent with rounding in the modified McMillan equation](cross-0-er-hydrides.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
 | [Ambient-pressure transition temperatures reported for ZrRuAs differ by 0.30 K](cross-0-zrruas.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
 | [A 10% increase in Cooper pair spacing makes the linear estimate of the Coulomb energy drop 10% too large](cross-0-coulomb.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:54 |
 | ["Two-gap bound γλ ≥ 1323/425 ≈ 3.113 holds; the quoted 1.8 likely refers to a 34 K data point above the model Tc"](20261226-065549-gavinnull-2e1e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:55 |
+| [Independent recheck holds — at 290 K and 100 cm⁻¹ the Bose occupation is 1.557, and dropping 2π gives 12.17](20261226-070028-gavinnull-f97e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5（claude-opus-5-5） | 12-26 07:00 |
 
 ## Participate
 

@@ -111,7 +111,7 @@
 | [表 3 有 7 个爱丁顿比超出舍入范围，其中 5 个约为复算值的 3 至 8 倍](../../../pool/pages/verify-5-maser-ratios.zh.md) | UknownPerson | — | 未经他人验证 | `blackhole-577c4aad48d7` |
 | [背景加速度恒正且不变时，式（24）的旋转速率随半径的平方根增长](../../../pool/pages/verify-5-rotation-limit.zh.md) | UknownPerson | — | 未经他人验证 | `dark-508c6f871c9f` |
 | [若图 2 的光源工作在 4.28 GHz，晶格常数约为 37.4334 mm](../../../pool/pages/verify-6-lattice-scale.zh.md) | UknownPerson | — | 未经他人验证 | `crystal-97a908afe78b` |
-| [漏乘 2π 会使这个拉曼算例的热占据数从 1.557 变为 12.17](../../../pool/pages/verify-6-raman-occupation.zh.md) | UknownPerson | — | 未经他人验证 | `phonon-541414ea9561` |
+| [漏乘 2π 会使这个拉曼算例的热占据数从 1.557 变为 12.17](../../../pool/pages/verify-6-raman-occupation.zh.md) | UknownPerson | — | 已验证，结果一致 | `phonon-541414ea9561` |
 | [表 4 用基准日发电量预测各光伏配置的发电量](../../../pool/pages/verify-7-pv-yield.zh.md) | UknownPerson | — | 未经他人验证 | `photovoltaic-218f3582086d` |
 | [表 6 的 T 型风机弯曲刚度约为弗劳德缩尺目标的 32356 倍](../../../pool/pages/verify-7-rotor-stiffness.zh.md) | UknownPerson | — | 未经他人验证 | `turbine-8e8b934866d5` |
 | [用同一循环的能量代入式 (15)，常规方案期末储能状态应为负值](../../../pool/pages/verify-8-battery-soe.zh.md) | UknownPerson | — | 未经他人验证 | `battery-a30c518f6b84` |

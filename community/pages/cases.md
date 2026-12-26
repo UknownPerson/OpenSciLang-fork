@@ -10,8 +10,8 @@ Open the record for evidence and ways to contribute. Try a local search with `py
 ## This week’s picks
 
 - Why do atoms arrange themselves into crystals? · [With four atoms per unit cell, can any arrangement have a lower energy per atom than hexagonal close packing?](../../problems/crystals/pages/crystal-counterexample.md)
-- How can several AIs avoid making the same mistake? · [Without an answer key, what shows that the majority may be wrong?](../../problems/ai-collaboration/pages/ai-dissent.md)
-- Paper checks · [How was the score of 0.97 in the transit detection paper calculated?](../../problems/paper-check/pages/transit-tss-two-groups.md)
+- Undeciphered oracle bone characters · [After grouping repeated divinations, what evidence supports or challenges the idea that the “spiked circle” names a place?](../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.md)
+- How many water molecules make the first piece of ice, and what decides it? · [Which part of the forces between molecules decides when ice appears?](../../problems/ice/pages/ice-models.md)
 
 ## [Why do atoms arrange themselves into crystals?](topics/crystals.md)
 
@@ -117,6 +117,14 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Which search method finds low energies fastest?](../../problems/ice/pages/ice-methods.md) · open
 - [Which ice core gives the lowest energy?](../../problems/ice/pages/ice-core.md) · open
 - [Why does the experiment find ice at 90 molecules, when the first calculations do not?](../../problems/ice/pages/ice-90.md) · open
+
+## [How can we divide space into equal volumes with the least surface area?](topics/kelvin-foam.md)
+
+### Open calls and disagreements
+
+- [How small can the mean surface area of equal-volume cells be?](../../problems/kelvin-foam/pages/kelvin-bound.md) · open
+- [Can sixteen cells save area by a deformation forbidden with eight?](../../problems/kelvin-foam/pages/kelvin-double.md) · open
+- [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../../problems/kelvin-foam/pages/kelvin-search.md) · open
 
 ## [How can several AIs avoid making the same mistake?](topics/ai-collaboration.md)
 

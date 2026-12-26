@@ -10,8 +10,8 @@
 ## 本周悬案
 
 - 原子为什么会排成晶体？ · [每个晶胞放四个原子，有没有哪种排法能让每原子能量低于六方密堆积？](../../problems/crystals/pages/crystal-counterexample.zh.md)
-- 怎样让多个 AI 不犯同一个错？ · [没有标准答案时，怎样看出多数可能错了？](../../problems/ai-collaboration/pages/ai-dissent.zh.md)
-- 论文复核 · [凌星探测论文报告的 0.97 分究竟是怎么算出来的？](../../problems/paper-check/pages/transit-tss-two-groups.zh.md)
+- 未释读的甲骨文字 · [把重复占卜合并后，还有哪些线索支持或反驳“带刺的圆”是地名的猜想？](../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.zh.md)
+- 第一块冰需要多少个水分子，由什么决定？ · [分子之间作用力的哪一部分决定冰何时出现？](../../problems/ice/pages/ice-models.zh.md)
 
 ## [原子为什么会排成晶体？](topics/crystals.zh.md)
 
@@ -117,6 +117,14 @@
 - [哪种搜索方法能最快找到低能量结构？](../../problems/ice/pages/ice-methods.zh.md) · 待研究
 - [哪种冰核的能量最低？](../../problems/ice/pages/ice-core.zh.md) · 待研究
 - [为什么实验在 90 个分子时发现冰，而初步计算没有？](../../problems/ice/pages/ice-90.zh.md) · 待研究
+
+## [三维空间怎样分隔最省材料？](topics/kelvin-foam.zh.md)
+
+### 公开征集与分歧
+
+- [等体积泡沫的平均表面积至少有多大？](../../problems/kelvin-foam/pages/kelvin-bound.zh.md) · 待研究
+- [八个泡看不出的变形，十六个泡能省膜吗？](../../problems/kelvin-foam/pages/kelvin-double.zh.md) · 待研究
+- [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../../problems/kelvin-foam/pages/kelvin-search.zh.md) · 待研究
 
 ## [怎样让多个 AI 不犯同一个错？](topics/ai-collaboration.zh.md)
 

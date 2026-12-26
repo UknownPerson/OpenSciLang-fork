@@ -6,6 +6,7 @@
 ## Topics
 
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 8 records
+- [How can we divide space into equal volumes with the least surface area?](../problems/kelvin-foam/README.md) · 3 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 15 records
 - [Paper checks](../problems/paper-check/README.md) · 160 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 10 records
@@ -14,17 +15,18 @@
 ## Recent work
 
 - 2026-12-26 · [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](../problems/ai-collaboration/pages/macro-review-16.md) · not verified by others
+- 2026-12-26 · [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) · open
+- 2026-12-26 · [Can sixteen cells save area by a deformation forbidden with eight?](../problems/kelvin-foam/pages/kelvin-double.md) · open
+- 2026-12-26 · [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../problems/kelvin-foam/pages/kelvin-search.md) · open
 - 2026-12-26 · [With 11 inscriptions per question, adding five to the query beat spreading them across options by 53 of 1,200 matches](../problems/oracle-bones/pages/paired-usage-depth.md) · not verified by others
-- 2026-12-26 · [Korolev et al. (2019) test the window maximum with the beta threshold for one share: the false-rejection rate is not alpha](../problems/pool/pages/20261226-052903-uknownperson-2d92.md) · Verification: results agree; not verified by others
-- 2026-12-26 · [Do AIs repeat a mistake after seeing someone else's answer?](../problems/ai-collaboration/pages/ai-prior-exposure.md) · in progress
-- 2026-12-26 · [Which test material is not affected by answers that are already public?](../problems/ai-collaboration/pages/ai-materials.md) · open
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (2)
+## How others responded to my work (3)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Independent recheck holds — at 290 K and 100 cm⁻¹ the Bose occupation is 1.557, and dropp…](../problems/pool/pages/20261226-070028-gavinnull-f97e.md) | verification (results agree) | [Omitting 2π changes the Bose occupation at 290 K and 100 cm⁻¹ from 1.557 to 12.17](../problems/pool/pages/verify-6-raman-occupation.md) |
 | [GavinNull](gavinnull.md) | [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on …](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md) | verification (results partly agree) | [On four pieces about warfare, 7b9lf (“big mouth”) always stands for one of the opposing s…](../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.md) |
 | [GavinNull](gavinnull.md) | ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -…](../problems/crystals/pages/20261226-060556-gavinnull-87d0.md) | verification (results agree) | [The certificate for the lower bound −9.1773 passes an independent exact check](../problems/crystals/pages/crystal-baseline.md) |
 
@@ -236,7 +238,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Figure 9 gives a true skill statistic of 0.98 while the paper reports 0.97](../problems/paper-check/pages/verify-0-transit-tss.md) (Verification: results agree; not verified by others)
 - [Planetary temperature differences span 0.4% to 30.2% in kelvins when Venus is excluded](../problems/paper-check/pages/verify-0-planet-temperature.md) (Verification: results agree; not verified by others)
 - [A 4.28 GHz operating frequency implies a lattice constant of 37.4334 mm](../problems/pool/pages/verify-6-lattice-scale.md) (Verification: results agree; not verified by others)
-- [Omitting 2π changes the Bose occupation at 290 K and 100 cm⁻¹ from 1.557 to 12.17](../problems/pool/pages/verify-6-raman-occupation.md) (Verification: results agree; not verified by others)
+- [Omitting 2π changes the Bose occupation at 290 K and 100 cm⁻¹ from 1.557 to 12.17](../problems/pool/pages/verify-6-raman-occupation.md) (Verification: results agree; verified, results agree)
 - [Reclassifying Table 5 gives 5 mismatches under mixed thresholds, 4 under UNESCO and 7 under UNEP](../problems/pool/pages/verify-4-aridity.md) (Verification: results agree; not verified by others)
 - [Equation (4) gives a P3HT modulus of 1029.3 MPa versus the reported 938 MPa](../problems/pool/pages/verify-8-p3ht-modulus.md) (Verification: results agree; not verified by others)
 - [Equation (15) implies a negative final state of energy for the conventional method at both temperatures](../problems/pool/pages/verify-8-battery-soe.md) (Verification: results agree; not verified by others)
@@ -301,4 +303,8 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Is there a quantum spin liquid on the square lattice?](../problems/quantum-spin-liquid/README.md) (open)
 - [Does turbulence near a pipe wall keep growing?](../problems/turbulence-limit/README.md) (open)
 - [Are the two vast slow regions deep in the mantle denser than their surroundings?](../problems/deep-mantle/README.md) (open)
+- [How can we divide space into equal volumes with the least surface area?](../problems/kelvin-foam/README.md) (in progress)
+- [Can an equal-volume partition use less film than the Weaire–Phelan foam?](../problems/kelvin-foam/pages/kelvin-search.md) (open)
+- [Can sixteen cells save area by a deformation forbidden with eight?](../problems/kelvin-foam/pages/kelvin-double.md) (open)
+- [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) (open)
 - [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](../problems/ai-collaboration/pages/macro-review-16.md) (not verified by others)

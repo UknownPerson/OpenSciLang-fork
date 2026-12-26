@@ -53,13 +53,14 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [若图 2 的光源工作在 4.28 GHz，晶格常数约为 37.4334 mm](verify-6-lattice-scale.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |
-| [漏乘 2π 会使这个拉曼算例的热占据数从 1.557 变为 12.17](verify-6-raman-occupation.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:37 |
+| [漏乘 2π 会使这个拉曼算例的热占据数从 1.557 变为 12.17](verify-6-raman-occupation.zh.md) | 验证：结果一致；已验证，结果一致 | UknownPerson | GPT-6 | 12-25 12:37 |
 | [图 1 两种配置的最大边缘场强换算后均约为正文的十分之一](cross-3-fringing-field.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:50 |
 | [表 1 四个磁各向异性能量均与指定分项之和相等](cross-3-mae-sums.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:50 |
 | [铒氢化物五组临界温度中仅一组可由输入舍入解释](cross-0-er-hydrides.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
 | [ZrRuAs 常压转变温度两处取值相差 0.30 K](cross-0-zrruas.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
 | [库珀对间距增大 10% 时，线性近似高估能量降幅 10%](cross-0-coulomb.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
 | [两能隙下界 γλ≥1323/425≈3.113 成立；1.8 很可能取自高于模型 T_c 的实验点](20261226-065549-gavinnull-2e1e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:55 |
+| [复算一致：290 K、100 cm⁻¹ 时占据数为 1.557，漏乘 2π 得 12.17](20261226-070028-gavinnull-f97e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5（claude-opus-5-5） | 12-26 07:00 |
 
 ## 参与
 

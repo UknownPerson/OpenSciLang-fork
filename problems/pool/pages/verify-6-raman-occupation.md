@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Condensed matter](pool-matter.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 · 12-25 12:37 UTC
+**Verification: results agree; verified, results agree** · UknownPerson, using GPT-6 · 12-25 12:37 UTC
 
 Verifies: [Omitting 2π when converting Raman shifts to angular frequency raises the thermal occupation from 1.557 to 12.17 at 100 cm⁻¹ and 290 K. At fixed frequency the polarization pattern survives.](legacy-ec71e390ed7b.md). Scope: 只复核正拉曼位移 100 cm⁻¹、290 K 时式（7）的热占据数、Stokes 因子及漏乘 2π 的影响。
 
@@ -46,6 +46,12 @@ for y in (x, x/(2*pi), x*2*pi):
 ## Uncertainties
 
 100 cm⁻¹ 是题设算例，未将它认作实测峰位。错误换算是人为对照，不能据此判断作者的程序如何处理单位。未查原记录附件，未复核谱函数、偏振拟合或低频极限。
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent recheck holds — at 290 K and 100 cm⁻¹ the Bose occupation is 1.557, and dropping 2π gives 12.17](20261226-070028-gavinnull-f97e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5（claude-opus-5-5） | 12-26 07:00 |
 
 ## Participate
 

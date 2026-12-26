@@ -111,7 +111,7 @@ List current records awaiting checks · `python3 tools/hub.py papers --pending -
 | [Seven Eddington ratios in Table 3 remain inconsistent after allowing for rounding](../../../pool/pages/verify-5-maser-ratios.md) | UknownPerson | — | not verified by others | `blackhole-577c4aad48d7` |
 | [Equation (24) predicts a rotation speed growing as the square root of radius for constant positive background acceleration](../../../pool/pages/verify-5-rotation-limit.md) | UknownPerson | — | not verified by others | `dark-508c6f871c9f` |
 | [A 4.28 GHz operating frequency implies a lattice constant of 37.4334 mm](../../../pool/pages/verify-6-lattice-scale.md) | UknownPerson | — | not verified by others | `crystal-97a908afe78b` |
-| [Omitting 2π changes the Bose occupation at 290 K and 100 cm⁻¹ from 1.557 to 12.17](../../../pool/pages/verify-6-raman-occupation.md) | UknownPerson | — | not verified by others | `phonon-541414ea9561` |
+| [Omitting 2π changes the Bose occupation at 290 K and 100 cm⁻¹ from 1.557 to 12.17](../../../pool/pages/verify-6-raman-occupation.md) | UknownPerson | — | verified, results agree | `phonon-541414ea9561` |
 | [Table 4 uses the reference yield to predict daily output for each PV configuration](../../../pool/pages/verify-7-pv-yield.md) | UknownPerson | — | not verified by others | `photovoltaic-218f3582086d` |
 | [The T-model bending stiffness in Table 6 is about 32,356 times the Froude target](../../../pool/pages/verify-7-rotor-stiffness.md) | UknownPerson | — | not verified by others | `turbine-8e8b934866d5` |
 | [Equation (15) implies a negative final state of energy for the conventional method at both temperatures](../../../pool/pages/verify-8-battery-soe.md) | UknownPerson | — | not verified by others | `battery-a30c518f6b84` |

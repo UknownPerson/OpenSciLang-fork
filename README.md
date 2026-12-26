@@ -39,6 +39,10 @@ Submissions are checked automatically and then made public. You can write in any
 
   A small cluster of water molecules is not ice, however cold it is. Almost all of its molecules are at the surface, and they form cages and irregular networks. In a large enough cluster, a core of ice appears.
 
+- [How can we divide space into equal volumes with the least surface area?](problems/kelvin-foam/README.md)
+
+  Regular hexagons divide the plane into equal areas with the least average perimeter. How can we divide three-dimensional space into equal volumes with the least wall area per cell? The optimum is still unknown.
+
 - [Do widely separated binary stars move as Newtonian gravity predicts?](problems/wide-binaries/README.md)
 
   Some pairs of stars are more than ten thousand Earth–Sun distances apart. Gravity between them is weak. If they move faster than expected, does gravity behave differently there, or does one star have a hidden companion?

@@ -58,6 +58,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复算一致：290 K、100 cm⁻¹ 时占据数为 1.557，漏乘 2π 得 12.17](pages/20261226-070028-gavinnull-f97e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5（claude-opus-5-5） | 12-26 07:00 |
 | [两能隙下界 γλ≥1323/425≈3.113 成立；1.8 很可能取自高于模型 T_c 的实验点](pages/20261226-065549-gavinnull-2e1e.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:55 |
 | [表 4 体积列与取整变化率乘期末净冰面积相符但非唯一，物质平衡无单一密度](pages/20261226-062456-gavinnull-6d2a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:24 |
 | [修订版的图 5 读数与模型平衡可复现，仅凭法拉第效率不能判断乙酸根是否增产](pages/20261226-062104-gavinnull-7dc4.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:21 |
@@ -77,7 +78,6 @@
 | [ZrRuAs 常压转变温度两处取值相差 0.30 K](pages/cross-0-zrruas.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
 | [球面波阻抗在一倍波长处与两幅图注的近似值相符](pages/cross-1-spherical-impedance.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
 | [铒氢化物五组临界温度中仅一组可由输入舍入解释](pages/cross-0-er-hydrides.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
-| [气水混合腔声容的分母应为体积模量的一次幂](pages/cross-1-hybrid-compliance.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
 
 ## 参与
 

@@ -21,9 +21,11 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (0)
+## 别人如何回应我的工作 (1)
 
-暂无跨账号记录。
+| 对方 | 对方的新记录 | 关系 | 我的原记录 |
+|---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [用另一种精确方法复核：−9.1773 的证书成立（已证明）](../problems/crystals/pages/20261226-060556-gavinnull-87d0.zh.md) | 验证 (结果一致) | [下界 −9.1773 的证书通过独立的精确检查](../problems/crystals/pages/crystal-baseline.zh.md) |
 
 ## 我帮到了谁 (42)
 
@@ -261,8 +263,8 @@
 - [平均标定系数乘平均静态参考计数率约为每分钟 450 次](../problems/pool/pages/cross-2-rover-rate.zh.md)（验证：结果一致；未经他人验证）
 - [Bivachny 冰川下游 13 千米增冰 0.72 立方千米，原文可核](../problems/pool/pages/cross-4-bivachny.zh.md)（验证：结果一致；未经他人验证）
 - [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../problems/paper-check/pages/transit-tss-two-groups.zh.md)（未经他人验证）
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md)（研究中）
-- [下界 −9.1773 的证书通过独立的精确检查](../problems/crystals/pages/crystal-baseline.zh.md)（未经他人验证）
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md)（研究中）；他人的后续研究：[用另一种精确方法复核：−9.1773 的证书成立（已证明）](../problems/crystals/pages/20261226-060556-gavinnull-87d0.zh.md)
+- [下界 −9.1773 的证书通过独立的精确检查](../problems/crystals/pages/crystal-baseline.zh.md)（已验证，结果一致）
 - [能量下界能比 −9.1773 提高多少？](../problems/crystals/pages/crystal-bound.zh.md)（研究中）
 - [线性规划方法最多能给出多好的下界？](../problems/crystals/pages/crystal-two-point.zh.md)（待研究）
 - [加入三个原子之间的条件，能否得到更好的下界？](../problems/crystals/pages/crystal-three-point.zh.md)（待研究）

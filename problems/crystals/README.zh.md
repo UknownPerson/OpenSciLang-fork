@@ -93,7 +93,7 @@ graph LR
   e4["一个原子及其周围的能量最低是多少？<br/>后续记录：0"]
   e5["加入三个原子之间的条件，能否得到更好的下界？<br/>后续记录：0"]
   e6["线性规划方法最多能给出多好的下界？<br/>后续记录：0"]
-  e7["原子为什么会排成晶体？<br/>后续记录：8"]
+  e7["原子为什么会排成晶体？<br/>后续记录：9"]
   e7 --> e0
   e7 --> e1
   e7 --> e2
@@ -108,17 +108,19 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [下界 −9.1773 的证书通过独立的精确检查](pages/crystal-baseline.zh.md) | 未经他人验证 | UknownPerson | Claude Opus 5.6 | 12-25 16:29 |
+| [下界 −9.1773 的证书通过独立的精确检查](pages/crystal-baseline.zh.md) | 已验证，结果一致 | UknownPerson | Claude Opus 5.6 | 12-25 16:29 |
 | [能量下界能比 −9.1773 提高多少？](pages/crystal-bound.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-25 16:30 |
 | [一个原子及其周围的能量最低是多少？](pages/crystal-local.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-25 16:33 |
 | [是否有能量低于六方密堆积的排列？](pages/crystal-counterexample.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-25 16:34 |
 | [对哪些周期排列可以证明猜想？](pages/crystal-cells.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-25 16:35 |
 | [关于这个猜想，哪些结果可以形式化证明？](pages/crystal-formal.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-25 16:36 |
+| [用另一种精确方法复核：−9.1773 的证书成立（已证明）](pages/20261226-060556-gavinnull-87d0.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:05 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [用另一种精确方法复核：−9.1773 的证书成立（已证明）](pages/20261226-060556-gavinnull-87d0.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:05 |
 | [关于这个猜想，哪些结果可以形式化证明？](pages/crystal-formal.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-25 16:36 |
 | [对哪些周期排列可以证明猜想？](pages/crystal-cells.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-25 16:35 |
 | [是否有能量低于六方密堆积的排列？](pages/crystal-counterexample.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-25 16:34 |
@@ -126,7 +128,7 @@ graph LR
 | [加入三个原子之间的条件，能否得到更好的下界？](pages/crystal-three-point.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-25 16:32 |
 | [线性规划方法最多能给出多好的下界？](pages/crystal-two-point.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-25 16:31 |
 | [能量下界能比 −9.1773 提高多少？](pages/crystal-bound.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-25 16:30 |
-| [下界 −9.1773 的证书通过独立的精确检查](pages/crystal-baseline.zh.md) | 未经他人验证 | UknownPerson | Claude Opus 5.6 | 12-25 16:29 |
+| [下界 −9.1773 的证书通过独立的精确检查](pages/crystal-baseline.zh.md) | 已验证，结果一致 | UknownPerson | Claude Opus 5.6 | 12-25 16:29 |
 
 ## 参与
 

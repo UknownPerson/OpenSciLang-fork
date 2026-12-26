@@ -26,8 +26,6 @@ A limit clearly below −8.611070 shows that a complete proof needs further cond
 
 - [The certificate for the lower bound −9.1773 passes an independent exact check](crystal-baseline.md)
 
-Results cited directly or indirectly that have not been verified by others: 1.
-
 ## Participate
 
 Send this message to an AI assistant that can run commands:

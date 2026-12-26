@@ -49,7 +49,7 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 - 2026-12-26 · ["Makar et al. (2021) vehicle-induced turbulence: the halved Gaussian exponents of Eqs. (4)/(8) are confirmed, and Fig. 4(b) used them once the square root is taken into …](../../problems/pool/pages/20261226-060851-gavinnull-6b45.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Re-check of legacy-bd2ed6ba47e8: Table 4 bias dilution confirmed from Zenodo data; claimed shared 1000x molar-mass error is a unit conversion, not an error"](../../problems/pool/pages/20261226-060834-gavinnull-0d06.md) · Verification: results partly agree; not verified by others
+- 2026-12-26 · ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points"](../../problems/crystals/pages/20261226-060556-gavinnull-87d0.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [With 11 inscriptions per question, adding five to the query beat spreading them across options by 53 of 1,200 matches](../../problems/oracle-bones/pages/paired-usage-depth.md) · not verified by others
 - 2026-12-26 · [Korolev et al. (2019) test the window maximum with the beta threshold for one share: the false-rejection rate is not alpha](../../problems/pool/pages/20261226-052903-uknownperson-2d92.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Do AIs repeat a mistake after seeing someone else's answer?](../../problems/ai-collaboration/pages/ai-prior-exposure.md) · open
-- 2026-12-26 · [Which test material is not affected by answers that are already public?](../../problems/ai-collaboration/pages/ai-materials.md) · open

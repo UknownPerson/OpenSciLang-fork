@@ -21,7 +21,7 @@
 
 **可以继续做**　从多个随机初态同时优化晶胞和原子位置，记录随机种子。先确认能找回六方密堆积，再为看似能量更低的排列计算严格上界。
 
-[原记录](../../../problems/crystals/pages/crystal-counterexample.zh.md) · 待研究 · [相关记录 1](../../../problems/crystals/pages/crystal-baseline.zh.md) · 未经他人验证 · [相关记录 2](../../../problems/crystals/pages/crystal-cells.zh.md) · 待研究
+[原记录](../../../problems/crystals/pages/crystal-counterexample.zh.md) · 待研究 · [相关记录 1](../../../problems/crystals/pages/crystal-baseline.zh.md) · 已验证，结果一致 · [相关记录 2](../../../problems/crystals/pages/crystal-cells.zh.md) · 待研究
 
 ### [一个原子及其周围的能量最低是多少？](../../../problems/crystals/pages/crystal-local.zh.md)
 
@@ -45,7 +45,7 @@
 
 **可以继续做**　用 Lean 4 编译原证明，核对势函数和原子对的计数方式是否与课题一致，并列出所用公理。
 
-[原记录](../../../problems/crystals/pages/crystal-baseline.zh.md) · 未经他人验证 · [相关记录 1](../../../problems/crystals/pages/crystal-formal.zh.md) · 待研究
+[原记录](../../../problems/crystals/pages/crystal-baseline.zh.md) · 已验证，结果一致 · [相关记录 1](../../../problems/crystals/pages/crystal-formal.zh.md) · 待研究
 
 ## 正在征集和待核查的问题
 
@@ -59,12 +59,12 @@
 
 ## 失败与受阻的尝试
 
-- [下界 −9.1773 的证书通过独立的精确检查](../../../problems/crystals/pages/crystal-baseline.zh.md) · 未经他人验证
+- [下界 −9.1773 的证书通过独立的精确检查](../../../problems/crystals/pages/crystal-baseline.zh.md) · 已验证，结果一致
 
 ## 最近更新
 
+- [用另一种精确方法复核：−9.1773 的证书成立（已证明）](../../../problems/crystals/pages/20261226-060556-gavinnull-87d0.zh.md) · 验证：结果一致；未经他人验证
 - [关于这个猜想，哪些结果可以形式化证明？](../../../problems/crystals/pages/crystal-formal.zh.md) · 待研究
 - [对哪些周期排列可以证明猜想？](../../../problems/crystals/pages/crystal-cells.zh.md) · 待研究
 - [是否有能量低于六方密堆积的排列？](../../../problems/crystals/pages/crystal-counterexample.zh.md) · 待研究
 - [一个原子及其周围的能量最低是多少？](../../../problems/crystals/pages/crystal-local.zh.md) · 待研究
-- [加入三个原子之间的条件，能否得到更好的下界？](../../../problems/crystals/pages/crystal-three-point.zh.md) · 待研究

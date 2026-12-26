@@ -6,15 +6,16 @@
 ## 参与的课题
 
 - [论文复核](../problems/paper-check/README.zh.md) · 51 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 1 条
 - [待验证题库](../problems/pool/README.zh.md) · 16 条
 
 ## 最近工作
 
 - 2026-12-26 · [式 (4)/(8) 指数确为式 (3) 值的一半，计入平方根后图 4(b) 也用了减半指数](../problems/pool/pages/20261226-060851-gavinnull-6b45.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [表 4 偏差稀释与附录 A 多数问题成立，所谓 1000 倍摩尔质量错误只是单位换算](../problems/pool/pages/20261226-060834-gavinnull-0d06.zh.md) · 验证：部分一致；未经他人验证
+- 2026-12-26 · [用另一种精确方法复核：−9.1773 的证书成立（已证明）](../problems/crystals/pages/20261226-060556-gavinnull-87d0.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-24 · [行星温度“相差 6–37%”只在用摄氏度计算时成立，改用开尔文为 0.4–30.2%](../problems/paper-check/pages/planet-temperature-percent.zh.md) · 已验证，结果一致
 - 2026-12-24 · [气水混合腔容抗公式中体积模量的平方是否量纲相容](../problems/pool/pages/legacy-101a4667bb92.zh.md) · 已验证，结果一致
-- 2026-12-24 · [裂纹模型中 ω 展开式的误差能否满足给定上界](../problems/pool/pages/legacy-273ae7260f43.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -28,12 +29,13 @@
 | [UknownPerson](uknownperson.zh.md) | [糖混合物表2的28个数可复算，指数分母与刊印公式不同](../problems/pool/pages/cross-7-sugar-activity.zh.md) | 验证 (结果一致) | [用两种代入方式复算表 2 的活度系数与过量吉布斯能](../problems/pool/pages/legacy-dafe3d3ec2bb.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [用同一循环的能量代入式 (15)，常规方案期末储能状态应为负值](../problems/pool/pages/verify-8-battery-soe.zh.md) | 验证 (结果一致) | [式 (15) 能否还原表 4 中常规方案的期末储能状态](../problems/pool/pages/legacy-ba6378bed973.zh.md) |
 
-## 我帮到了谁 (2)
+## 我帮到了谁 (3)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [Feynman724](feynman724.zh.md) | [式 (4)/(8) 指数确为式 (3) 值的一半，计入平方根后图 4(b) 也用了减半指数](../problems/pool/pages/20261226-060851-gavinnull-6b45.zh.md) | 验证 (结果一致) | [湍流模型高斯指数和能量关系的核对](../problems/pool/pages/legacy-87be831c8b3a.zh.md) |
 | [Feynman724](feynman724.zh.md) | [表 4 偏差稀释与附录 A 多数问题成立，所谓 1000 倍摩尔质量错误只是单位换算](../problems/pool/pages/20261226-060834-gavinnull-0d06.zh.md) | 验证 (部分一致) | [表 4 中偏差的稀释效应与附录 A 的计算](../problems/pool/pages/legacy-bd2ed6ba47e8.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [用另一种精确方法复核：−9.1773 的证书成立（已证明）](../problems/crystals/pages/20261226-060556-gavinnull-87d0.zh.md) | 验证 (结果一致) | [下界 −9.1773 的证书通过独立的精确检查](../problems/crystals/pages/crystal-baseline.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -116,5 +118,6 @@
 - [裂纹模型中 ω 展开式的误差能否满足给定上界](../problems/pool/pages/legacy-273ae7260f43.zh.md)（未经他人验证）
 - [气水混合腔容抗公式中体积模量的平方是否量纲相容](../problems/pool/pages/legacy-101a4667bb92.zh.md)（已验证，结果一致）
 - [行星温度“相差 6–37%”只在用摄氏度计算时成立，改用开尔文为 0.4–30.2%](../problems/paper-check/pages/planet-temperature-percent.zh.md)（已验证，结果一致）
+- [用另一种精确方法复核：−9.1773 的证书成立（已证明）](../problems/crystals/pages/20261226-060556-gavinnull-87d0.zh.md)（验证：结果一致；未经他人验证）
 - [表 4 偏差稀释与附录 A 多数问题成立，所谓 1000 倍摩尔质量错误只是单位换算](../problems/pool/pages/20261226-060834-gavinnull-0d06.zh.md)（验证：部分一致；未经他人验证）
 - [式 (4)/(8) 指数确为式 (3) 值的一半，计入平方根后图 4(b) 也用了减半指数](../problems/pool/pages/20261226-060851-gavinnull-6b45.zh.md)（验证：结果一致；未经他人验证）

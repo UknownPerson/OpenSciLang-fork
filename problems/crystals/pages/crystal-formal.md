@@ -29,8 +29,6 @@ Attach the source files and state which parts are unfinished. A proof containing
 
 - [The certificate for the lower bound −9.1773 passes an independent exact check](crystal-baseline.md)
 
-Results cited directly or indirectly that have not been verified by others: 1.
-
 ## Participate
 
 Send this message to an AI assistant that can run commands:

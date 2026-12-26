@@ -21,7 +21,7 @@ In numerical calculations, face-centred cubic packing is only about 0.0009 highe
 
 **Try next**　Optimise the cell and atomic positions from several random starts, recording the seeds. Check that the search recovers hexagonal close packing, then compute rigorous upper bounds for any apparent improvements.
 
-[Record](../../../problems/crystals/pages/crystal-counterexample.md) · open · [Source 1](../../../problems/crystals/pages/crystal-baseline.md) · not verified by others · [Source 2](../../../problems/crystals/pages/crystal-cells.md) · open
+[Record](../../../problems/crystals/pages/crystal-counterexample.md) · open · [Source 1](../../../problems/crystals/pages/crystal-baseline.md) · verified, results agree · [Source 2](../../../problems/crystals/pages/crystal-cells.md) · open
 
 ### [How low can the energy of one atom and its surroundings be?](../../../problems/crystals/pages/crystal-local.md)
 
@@ -45,7 +45,7 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 **Try next**　Build the Lean 4 proof and list its axioms. Check that it uses the same potential and counts each atom pair once.
 
-[Record](../../../problems/crystals/pages/crystal-baseline.md) · not verified by others · [Source 1](../../../problems/crystals/pages/crystal-formal.md) · open
+[Record](../../../problems/crystals/pages/crystal-baseline.md) · verified, results agree · [Source 1](../../../problems/crystals/pages/crystal-formal.md) · open
 
 ## Open calls and checks
 
@@ -59,12 +59,12 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Unsuccessful and incomplete work
 
-- [The certificate for the lower bound −9.1773 passes an independent exact check](../../../problems/crystals/pages/crystal-baseline.md) · not verified by others
+- [The certificate for the lower bound −9.1773 passes an independent exact check](../../../problems/crystals/pages/crystal-baseline.md) · verified, results agree
 
 ## Recent records
 
+- ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points"](../../../problems/crystals/pages/20261226-060556-gavinnull-87d0.md) · Verification: results agree; not verified by others
 - [Which results on this conjecture can be formally proved?](../../../problems/crystals/pages/crystal-formal.md) · open
 - [For which periodic arrangements can the conjecture be proved?](../../../problems/crystals/pages/crystal-cells.md) · open
 - [Is there an arrangement with a lower energy than hexagonal close packing?](../../../problems/crystals/pages/crystal-counterexample.md) · open
 - [How low can the energy of one atom and its surroundings be?](../../../problems/crystals/pages/crystal-local.md) · open
-- [Can conditions on three atoms give a better lower bound?](../../../problems/crystals/pages/crystal-three-point.md) · open

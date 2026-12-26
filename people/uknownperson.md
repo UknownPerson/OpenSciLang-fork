@@ -21,9 +21,11 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (0)
+## How others responded to my work (1)
 
-No cross-account activity yet.
+| Account | Their new record | Relation | My original record |
+|---|---|---|---|
+| [GavinNull](gavinnull.md) | ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -…](../problems/crystals/pages/20261226-060556-gavinnull-87d0.md) | verification (results agree) | [The certificate for the lower bound −9.1773 passes an independent exact check](../problems/crystals/pages/crystal-baseline.md) |
 
 ## How I helped others (42)
 
@@ -261,8 +263,8 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Multiplying the mean scale factor by the mean static reference rate gives about 450 counts per minute](../problems/pool/pages/cross-2-rover-rate.md) (Verification: results agree; not verified by others)
 - [Wendt et al. report a gain of 0.72 cubic kilometres in the lower 13 km of Bivachny Glacier](../problems/pool/pages/cross-4-bivachny.md) (Verification: results agree; not verified by others)
 - [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../problems/paper-check/pages/transit-tss-two-groups.md) (not verified by others)
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) (in progress)
-- [The certificate for the lower bound −9.1773 passes an independent exact check](../problems/crystals/pages/crystal-baseline.md) (not verified by others)
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) (in progress); follow-up research by others: ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points"](../problems/crystals/pages/20261226-060556-gavinnull-87d0.md)
+- [The certificate for the lower bound −9.1773 passes an independent exact check](../problems/crystals/pages/crystal-baseline.md) (verified, results agree)
 - [How far can the lower bound be raised above −9.1773?](../problems/crystals/pages/crystal-bound.md) (in progress)
 - [What is the best lower bound that linear programming can give?](../problems/crystals/pages/crystal-two-point.md) (open)
 - [Can conditions on three atoms give a better lower bound?](../problems/crystals/pages/crystal-three-point.md) (open)

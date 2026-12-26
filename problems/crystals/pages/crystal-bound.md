@@ -29,8 +29,6 @@ This question is solved when the bound reaches the energy of HCP. Small improvem
 
 - [The certificate for the lower bound −9.1773 passes an independent exact check](crystal-baseline.md)
 
-Results cited directly or indirectly that have not been verified by others: 1.
-
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |

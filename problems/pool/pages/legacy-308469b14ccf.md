@@ -56,7 +56,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Assumptions and comparison of carbon dioxide reduction pathway models (revised)](legacy-72d49cd9172a.md) | Verification: updated version; not verified by others | Agonionce | 原记录见附件，整理使用 Claude Opus 5.6 | 12-24 13:14 |
+| [Assumptions and comparison of carbon dioxide reduction pathway models (revised)](legacy-72d49cd9172a.md) | Verification: updated version; verified, results agree | Agonionce | 原记录见附件，整理使用 Claude Opus 5.6 | 12-24 13:14 |
 
 ## Participate
 

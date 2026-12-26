@@ -32,7 +32,7 @@
 |  | [多种条件下库仑定律的适用边界](legacy-9e8d3602bf9c.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Can a CO–CH₂ pathway through ketene explain acetate selectivity?](https://arxiv.org/abs/2607.08003) | [核对反应路径与实验覆盖范围](legacy-f94a0f9eb8ed.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 |  | [二氧化碳还原路径模型的假设与比较](legacy-308469b14ccf.zh.md) | 反例 | 已有更新版本 | Agonionce |
-|  | [二氧化碳还原路径模型的假设与比较（修订）](legacy-72d49cd9172a.zh.md) | 反例 | 验证：更新版本；未经他人验证 | Agonionce |
+|  | [二氧化碳还原路径模型的假设与比较（修订）](legacy-72d49cd9172a.zh.md) | 反例 | 验证：更新版本；已验证，结果一致 | Agonionce |
 | [Can coordination and electron withdrawal jointly explain high yield?](https://pmc.ncbi.nlm.nih.gov/articles/PMC12291106/) | [核对催化数据的编码与模型解释](legacy-0a4699aa4cab.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Carbonyl groups and a lower HOMO–LUMO gap](https://arxiv.org/pdf/2601.17084v1#page=8) | [核对 ChemNav 的六条设计规则](legacy-97973bd791cd.zh.md) | 复核 | 未经他人验证 | Agonionce |
 | [Could GPR139-like proteins account for most shark smell receptors?](https://conjectures.claude.com/genome-gazing/22) | [鲨鱼嗅觉受体假说的文献出处](legacy-c1f7bc387921.zh.md) | 提案 | 未经他人验证 | GavinNull |
@@ -148,6 +148,12 @@
 | [Repeated joint loss of five mammalian inner ear genes](https://conjectures.claude.com/genome-gazing/273) | [哺乳动物内耳基因共同缺失的分类与取样](legacy-9cd8ea733116.zh.md) | 提案 | 未经他人验证 | GavinNull |
 | [SMEFT fit · OpB + OpG + OpWB](https://arxiv.org/pdf/2608.04100v2#page=20) | [费舍尔信息与参数解耦假说的复核](legacy-df9d5da1d40a.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 |  | [比较 SMEFT 的六个算符](legacy-45aab2132c31.zh.md) | 反例 | 未经他人验证 | GavinNull |
+
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [修订版的图 5 读数与模型平衡可复现，仅凭法拉第效率不能判断乙酸根是否增产](20261226-062104-gavinnull-7dc4.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:21 |
 
 ## 参与
 

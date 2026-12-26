@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**验证：更新版本；未经他人验证** · Agonionce · 12-24 13:14 UTC
+**验证：更新版本；已验证，结果一致** · Agonionce · 12-24 13:14 UTC
 
 原作者 Agonionce，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/35d038537c5c881d372e87611182ae60fdb583ed/contributions/cothinker-ketene/cothinker-ketene-pathway-benchmark.json)。
 
@@ -49,6 +49,12 @@
 - 主文献相同 · https://arxiv.org/abs/2607.08003
   - [二氧化碳还原路径模型的假设与比较](legacy-308469b14ccf.zh.md)
   - [核对反应路径与实验覆盖范围](legacy-f94a0f9eb8ed.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [修订版的图 5 读数与模型平衡可复现，仅凭法拉第效率不能判断乙酸根是否增产](20261226-062104-gavinnull-7dc4.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:21 |
 
 ## 参与
 

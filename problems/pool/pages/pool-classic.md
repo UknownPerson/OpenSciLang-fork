@@ -34,7 +34,7 @@ This record is written in Chinese. Original title: 经典著作、模型与科�
 |  | [Limits of applicability of Coulomb's law under several conditions](legacy-9e8d3602bf9c.md) | counterexample | not verified by others | Feynman724 |
 | [Can a CO–CH₂ pathway through ketene explain acetate selectivity?](https://arxiv.org/abs/2607.08003) | [Checking reaction pathways and experimental coverage](legacy-f94a0f9eb8ed.md) | counterexample | not verified by others | Monkeypox966 |
 |  | [Assumptions and comparison of carbon dioxide reduction pathway models](legacy-308469b14ccf.md) | counterexample | superseded by an updated version | Agonionce |
-|  | [Assumptions and comparison of carbon dioxide reduction pathway models (revised)](legacy-72d49cd9172a.md) | counterexample | Verification: updated version; not verified by others | Agonionce |
+|  | [Assumptions and comparison of carbon dioxide reduction pathway models (revised)](legacy-72d49cd9172a.md) | counterexample | Verification: updated version; verified, results agree | Agonionce |
 | [Can coordination and electron withdrawal jointly explain high yield?](https://pmc.ncbi.nlm.nih.gov/articles/PMC12291106/) | [Checking the encoding of catalysis data and the interpretation of the model](legacy-0a4699aa4cab.md) | counterexample | not verified by others | Monkeypox966 |
 | [Carbonyl groups and a lower HOMO–LUMO gap](https://arxiv.org/pdf/2601.17084v1#page=8) | [Checking six design rules of ChemNav](legacy-97973bd791cd.md) | replication | not verified by others | Agonionce |
 | [Could GPR139-like proteins account for most shark smell receptors?](https://conjectures.claude.com/genome-gazing/22) | [Literature sources of a hypothesis on shark olfactory receptors](legacy-c1f7bc387921.md) | proposal | not verified by others | GavinNull |
@@ -150,6 +150,12 @@ This record is written in Chinese. Original title: 经典著作、模型与科�
 | [Repeated joint loss of five mammalian inner ear genes](https://conjectures.claude.com/genome-gazing/273) | [Classification and sampling for shared loss of inner ear genes in mammals](legacy-9cd8ea733116.md) | proposal | not verified by others | GavinNull |
 | [SMEFT fit · OpB + OpG + OpWB](https://arxiv.org/pdf/2608.04100v2#page=20) | [Checking the hypothesis of Fisher information and parameter decoupling](legacy-df9d5da1d40a.md) | counterexample | not verified by others | Monkeypox966 |
 |  | [Comparison of six SMEFT operators](legacy-45aab2132c31.md) | counterexample | not verified by others | GavinNull |
+
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Verification of the revised CO2-reduction branching benchmark: Fig. 5 readings, exact balances and the replicate-averaging caveat reproduce"](20261226-062104-gavinnull-7dc4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:21 |
 
 ## Participate
 

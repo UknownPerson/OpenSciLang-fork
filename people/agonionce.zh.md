@@ -11,16 +11,18 @@
 ## 最近工作
 
 - 2026-12-24 · [母线馈电方式与量化对并联模型的影响（修订）](../problems/pool/pages/legacy-e23995943d8a.zh.md) · 未经他人验证
-- 2026-12-24 · [二氧化碳还原路径模型的假设与比较（修订）](../problems/pool/pages/legacy-72d49cd9172a.zh.md) · 未经他人验证
+- 2026-12-24 · [二氧化碳还原路径模型的假设与比较（修订）](../problems/pool/pages/legacy-72d49cd9172a.zh.md) · 已验证，结果一致
 - 2026-12-23 · [弹簧自重、预载与量化的影响](../problems/pool/pages/legacy-a3ac7fb28f0f.zh.md) · 未经他人验证
 - 2026-12-23 · [陨石有机物的八项假说与峰值数据核对](../problems/pool/pages/legacy-d95d3050b8c2.zh.md) · 未经他人验证
 - 2026-12-23 · [核对 ChemNav 的六条设计规则](../problems/pool/pages/legacy-97973bd791cd.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (0)
+## 别人如何回应我的工作 (1)
 
-暂无跨账号记录。
+| 对方 | 对方的新记录 | 关系 | 我的原记录 |
+|---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [修订版的图 5 读数与模型平衡可复现，仅凭法拉第效率不能判断乙酸根是否增产](../problems/pool/pages/20261226-062104-gavinnull-7dc4.zh.md) | 验证 (结果一致) | [二氧化碳还原路径模型的假设与比较（修订）](../problems/pool/pages/legacy-72d49cd9172a.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -47,5 +49,5 @@
 - [二氧化碳还原路径模型的假设与比较](../problems/pool/pages/legacy-308469b14ccf.zh.md)（已有更新版本）
 - [母线馈电方式与量化对并联模型的影响](../problems/pool/pages/legacy-5612322f2b80.zh.md)（已有更新版本）
 - [弹簧自重、预载与量化的影响](../problems/pool/pages/legacy-a3ac7fb28f0f.zh.md)（未经他人验证）
-- [二氧化碳还原路径模型的假设与比较（修订）](../problems/pool/pages/legacy-72d49cd9172a.zh.md)（未经他人验证）
+- [二氧化碳还原路径模型的假设与比较（修订）](../problems/pool/pages/legacy-72d49cd9172a.zh.md)（已验证，结果一致）
 - [母线馈电方式与量化对并联模型的影响（修订）](../problems/pool/pages/legacy-e23995943d8a.zh.md)（未经他人验证）

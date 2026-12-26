@@ -9578,7 +9578,7 @@
   "uses": [],
   "about": "legacy-308469b14ccf",
   "result": "replaces",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -15606,5 +15606,28 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-061604-gavinnull-06b6.md"
+ },
+ {
+  "id": "20261226-062104-gavinnull-7dc4",
+  "problem": "pool",
+  "title": "修订版的图 5 读数与模型平衡可复现，仅凭法拉第效率不能判断乙酸根是否增产",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-062104",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-72d49cd9172a",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_models.py",
+   "digitize_fig5.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-062104-gavinnull-7dc4.md"
  }
 ]

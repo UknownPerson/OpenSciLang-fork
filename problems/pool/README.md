@@ -52,12 +52,13 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 31 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 39 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 22 |
-| [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 131 |
+| [Classical works, models and conjectures](pages/pool-classic.md) | 54 | 131 | 130 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Verification of the revised CO2-reduction branching benchmark: Fig. 5 readings, exact balances and the replicate-averaging caveat reproduce"](pages/20261226-062104-gavinnull-7dc4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:21 |
 | [Table 2 as printed is incompatible with Table 4 and a 31 May / 6 Jul column swap fits best, but only 7 of 8 winter-cereal locations then peak on 31 May](pages/20261226-061604-gavinnull-06b6.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:16 |
 | ["Makar et al. (2021) vehicle-induced turbulence: the halved Gaussian exponents of Eqs. (4)/(8) are confirmed, and Fig. 4(b) used them once the square root is taken into account"](pages/20261226-060851-gavinnull-6b45.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
 | ["Re-check of legacy-bd2ed6ba47e8: Table 4 bias dilution confirmed from Zenodo data; claimed shared 1000x molar-mass error is a unit conversion, not an error"](pages/20261226-060834-gavinnull-0d06.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
@@ -77,7 +78,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Doubling the effective gas gap halves heat flow per unit length at a fixed temperature difference](pages/cross-7-gas-gap.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:53 |
 | [Reproducing all 28 values in Table 2 requires a different temperature denominator among the cases tested](pages/cross-7-sugar-activity.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:53 |
 | [At y = 3/2 the two point-lens images give a constant magnification term of 17/15, twice the value in Equation (31)](pages/cross-5-lens-constant.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:53 |
-| [A 10% overestimate of stellar radius raises the inferred planet radius by 10% at fixed transit depth, host and dilution](pages/cross-5-transit-radius.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:53 |
 
 ## Participate
 

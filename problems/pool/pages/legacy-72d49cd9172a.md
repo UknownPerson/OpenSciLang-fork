@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**Verification: updated version; not verified by others** · Agonionce · 12-24 13:14 UTC
+**Verification: updated version; verified, results agree** · Agonionce · 12-24 13:14 UTC
 
 Original author: Agonionce. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/35d038537c5c881d372e87611182ae60fdb583ed/contributions/cothinker-ketene/cothinker-ketene-pathway-benchmark.json).
 
@@ -51,6 +51,12 @@ Attachments are provided by participants and are not checked for security. Read 
 - Same primary source · https://arxiv.org/abs/2607.08003
   - [Assumptions and comparison of carbon dioxide reduction pathway models](legacy-308469b14ccf.md)
   - [Checking reaction pathways and experimental coverage](legacy-f94a0f9eb8ed.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Verification of the revised CO2-reduction branching benchmark: Fig. 5 readings, exact balances and the replicate-averaging caveat reproduce"](20261226-062104-gavinnull-7dc4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:21 |
 
 ## Participate
 

@@ -1,0 +1,21 @@
+R2=600 JT=8561/1000 CT=30 NCURV=260
+x=3/5: J in [8.515086, 8.515763], P'' in [44.9352, 45.0077]
+x=2/3: J in [8.610589, 8.611279], P'' in [41.2535, 41.3061]
+x=73/100: J in [8.532984, 8.533731], P'' in [31.7699, 31.8113]
+P'' lower bound on [0.60,0.73] with 260 pieces: 30.9146286705 (worst piece starts at 0.72950) True
+x <= 1/16: J <= 4.0743475440 True
+x >= 2: J <= 4.5012014590 True
+[1/16, 3/5]: 64 contiguous closed pieces, max J upper bound 8.5569482994
+[73/100, 2]: 61 contiguous closed pieces, max J upper bound 8.5572756121
+RESULT: J bound PASS, curvature bound PASS
+--- negative control: JT=8.53 is below the enclosure J(0.73)>=8.532984, CT=32 is above P''(0.73)<=31.8113 ---
+R2=600 JT=853/100 CT=32 NCURV=260
+x=3/5: J in [8.515086, 8.515763], P'' in [44.9352, 45.0077]
+x=2/3: J in [8.610589, 8.611279], P'' in [41.2535, 41.3061]
+x=73/100: J in [8.532984, 8.533731], P'' in [31.7699, 31.8113]
+P'' lower bound on [0.60,0.73] with 260 pieces: 30.9146286705 (worst piece starts at 0.72950) False
+x <= 1/16: J <= 4.0743475440 True
+x >= 2: J <= 4.5012014590 True
+[1/16, 3/5]: 79 contiguous closed pieces, max J upper bound 8.5288318968
+J cover failed near 0.73
+RESULT: J bound FAIL, curvature bound FAIL

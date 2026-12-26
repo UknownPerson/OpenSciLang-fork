@@ -1,0 +1,33 @@
+A. Exactness of bar(t,r) for Eq. (23) with lambda=u (analytic r-derivatives, central FD in t, h=1e-4; diff ~ h^2 u_ttt/6)
+   t=0.1, r=0.3: u_t=-0.8574866558  rhs=-0.8574866514  diff=-4.4e-09
+   t=0.4, r=0.9: u_t=-0.5520234489  rhs=-0.5520234473  diff=-1.7e-09
+B. Local truncation error / dt at (t=0.25, r=0.5), dr=0.05, exact data inserted
+   dt=1e-02: tau_std/dt=+0.1385536 (leading +0.1377348)  tau_alt/dt=+0.2706213 (leading +0.2695411)
+   dt=1e-03: tau_std/dt=+0.1390527 (leading +0.1389701)  tau_alt/dt=+0.2720563 (leading +0.2719475)
+   dt=1e-04: tau_std/dt=+0.1391028 (leading +0.1390945)  tau_alt/dt=+0.2722006 (leading +0.2721898)
+C. Barenblatt, N=20, R=1, T=0.5, max-node error (record's setting)
+   M=  20 dt=0.025000 | std(25)+r0x2 3.9955e-04 p=nan | alt(28)+(33) 7.3588e-04 p=nan | midCN 5.3766e-06 p=nan
+   M=  40 dt=0.012500 | std(25)+r0x2 1.9893e-04 p=1.006 | alt(28)+(33) 3.8646e-04 p=0.929 | midCN 1.3440e-06 p=2.000
+   M=  80 dt=0.006250 | std(25)+r0x2 9.9257e-05 p=1.003 | alt(28)+(33) 1.9326e-04 p=1.000 | midCN 3.3601e-07 p=2.000
+   M= 160 dt=0.003125 | std(25)+r0x2 4.9577e-05 p=1.002 | alt(28)+(33) 9.6649e-05 p=1.000 | midCN 8.4001e-08 p=2.000
+   M= 320 dt=0.001563 | std(25)+r0x2 2.4776e-05 p=1.001 | alt(28)+(33) 4.8328e-05 p=1.000 | midCN 2.1000e-08 p=2.000
+D. Same, N=10 (sensitivity)
+   M=  20 dt=0.025000 | std(25)+r0x2 3.9958e-04 p=nan | alt(28)+(33) 7.6688e-04 p=nan | midCN 5.3791e-06 p=nan
+   M=  40 dt=0.012500 | std(25)+r0x2 1.9894e-04 p=1.006 | alt(28)+(33) 3.8377e-04 p=0.999 | midCN 1.3447e-06 p=2.000
+   M=  80 dt=0.006250 | std(25)+r0x2 9.9264e-05 p=1.003 | alt(28)+(33) 1.9195e-04 p=1.000 | midCN 3.3616e-07 p=2.000
+   M= 160 dt=0.003125 | std(25)+r0x2 4.9580e-05 p=1.002 | alt(28)+(33) 9.5987e-05 p=1.000 | midCN 8.4040e-08 p=2.000
+   M= 320 dt=0.001563 | std(25)+r0x2 2.4777e-05 p=1.001 | alt(28)+(33) 4.7997e-05 p=1.000 | midCN 2.1010e-08 p=2.000
+E. Same, N=40 (sensitivity)
+   M=  20 dt=0.025000 | std(25)+r0x2 3.9954e-04 p=nan | alt(28)+(33) 2.6918e-03 p=nan | midCN 5.3760e-06 p=nan
+   M=  40 dt=0.012500 | std(25)+r0x2 1.9893e-04 p=1.006 | alt(28)+(33) 5.9181e-03 p=-1.137 | midCN 1.3439e-06 p=2.000
+   M=  80 dt=0.006250 | std(25)+r0x2 9.9255e-05 p=1.003 | alt(28)+(33) 2.3586e-04 p=4.649 | midCN 3.3597e-07 p=2.000
+   M= 160 dt=0.003125 | std(25)+r0x2 4.9576e-05 p=1.002 | alt(28)+(33) 9.6842e-05 p=1.284 | midCN 8.3991e-08 p=2.000
+   M= 320 dt=0.001563 | std(25)+r0x2 2.4775e-05 p=1.001 | alt(28)+(33) 4.8425e-05 p=1.000 | midCN 2.0998e-08 p=2.000
+F. Printed Eq. (30) (no factor 2) with Eq. (25), N=20: r=0 error
+   M=  20 dt=0.025000 | std(25)+(30) 9.5713e-05 p=nan
+   M=  80 dt=0.006250 | std(25)+(30) 4.2766e-04 p=-1.080
+   M= 320 dt=0.001563 | std(25)+(30) 5.0263e-04 p=-0.117
+   M=1280 dt=0.000391 | std(25)+(30) 5.2134e-04 p=-0.026
+G. Control: constant lambda=1, Bessel solution, N=20, T=0.5; temporal error vs same-N dt-reference (M=20480)
+   std(25): M=20 1.708e-04 p=nan; M=40 4.271e-05 p=2.000; M=80 1.068e-05 p=2.000; M=160 2.669e-06 p=2.000;
+   alt(28): M=20 5.960e-03 p=nan; M=40 2.968e-03 p=1.006; M=80 1.472e-03 p=1.011; M=160 7.311e-04 p=1.010;

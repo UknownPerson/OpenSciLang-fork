@@ -1,0 +1,17 @@
+1) K constant from IAU GM: 203.241 (eq. 2 uses 203.25)
+2) eq.2 const m sin i: e=0.934,M=0.98 3.939 | e=0,M=0.98 11.026 | e=0.934,M=1.15 4.382 MJ
+2) IAU const  m sin i: e=0.934,M=0.98 3.939 | e=0,M=0.98 11.026 | e=0.934,M=1.15 4.383 MJ
+3) with M*+m, i=89.6: e=0.934  m=3.950  m sin i=3.949 MJ
+3) with M*+m, i=89.6: e=0.000  m=11.106  m sin i=11.106 MJ
+4) A2 circular K = 168.54; e=0.934: 471.73; e=0.934 & sin(89.29): 471.70; e=0.930 (archive) & sin(89.29): 458.50 m/s
+   e=0.925 -> m sin i from K=472, M=1.15, P=111.4367: 4.661 MJ
+   e=0.930 -> m sin i from K=472, M=1.15, P=111.4367: 4.509 MJ
+   e=0.934 -> m sin i from K=472, M=1.15, P=111.4367: 4.382 MJ
+   e=0.935 -> m sin i from K=472, M=1.15, P=111.4367: 4.350 MJ
+5) max->min 109.766 d; short interval 1.670 d; circular P/2 = 55.718 d
+   max at T0+0.271 d, min at T0-1.399 d
+6) transit  pred T0+5.702 d, Table 1 T0+5.669 d
+   eclipse  pred T0-0.121 d, Table 1 T0-0.121 d
+7) grid: half peak-to-trough 472.000 m/s, short interval 1.670 d (step 2.8e-04 d)
+8) short interval 16/50/84%: 1.559 1.670 1.781 d
+9) e=0.6 ratio 0.800000 (expect 0.8); wrong path 0.64; wrong-path mass at e=0.934: 1.407 MJ

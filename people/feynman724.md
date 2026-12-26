@@ -18,15 +18,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (14)
+## How others responded to my work (15)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Solar wind spectra checked — a peak coefficient of 1/8 and an initial rise with both freq…](../problems/pool/pages/solarwind-sweeping.md) | verification (results agree) | [Quantitative audit of Treumann et al. (2019) solar-wind density spectra](../problems/pool/pages/legacy-01251d785481.md) |
 | [GavinNull](gavinnull.md) | [All 48 HVG λ values in Table 1 of Koikkalainen et al. (2025) reproduce from the public da…](../problems/pool/pages/20261226-081539-gavinnull-545c.md) | verification (results agree) | [Checking horizontal visibility graph exponents and complexity of solar activity series](../problems/pool/pages/legacy-594ae19f61b6.md) |
 | [GavinNull](gavinnull.md) | ["CAMELE metric audit holds: abstract RMSE is the MAE, Eq. (27) lacks the bias term, Fig. …](../problems/pool/pages/20261226-073840-gavinnull-e8bc.md) | verification (results agree) | [Checking sample pairing and the KGE metric in the CAMELE product](../problems/pool/pages/legacy-0863d3638fa9.md) |
 | [UknownPerson](uknownperson.md) | [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero press…](../problems/pool/pages/pig-pressure-power.md) | verification (results partly agree) | [Audit of Hank et al. (2026) TC BASLI-VGS Pine Island Glacier: 1/293 likelihood tempering …](../problems/pool/pages/legacy-914daa779fb4.md) |
 | [GavinNull](gavinnull.md) | ["Han et al. (2021) TP ETa: whole-plateau, spring and summer trends not significant under …](../problems/pool/pages/20261226-072815-gavinnull-43d4.md) | verification (results partly agree) | [Falsified whole-TP p＆lt;0.05 trends, conflicting East-West partitions, 496 vs 515 mm mass…](../problems/pool/pages/legacy-be0220429f34.md) |
-| [GavinNull](gavinnull.md) | ["Treu et al. (2024) HCC audit: the MDT unit error, parameter rescaling and archived numbe…](../problems/pool/pages/20261226-072813-gavinnull-9f3b.md) | verification (results partly agree) | [Audit of Treu et al. (2024) HCC ＆ Watson (2022): 1000x MDT bug, unfixed rescale(data), va…](../problems/pool/pages/legacy-3a38a5a41bf6.md) |
 
 ## How I helped others (0)
 
@@ -87,7 +87,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit of Box-Cox skewness, 1/N artifact, and kriging QC in El Hachem et al. (2022)](../problems/pool/pages/legacy-4bd4c4e135e1.md) (not verified by others)
 - [Mie/4DEnVar negative-radius breakdown, dimensionless sigma＿g unit error, and DA audit (Jin et al., ACP 2023)](../problems/pool/pages/legacy-8b4fae571688.md) (not verified by others)
 - [Can the carbon budget of a near-saturated liner constrain local concentration peaks?](../problems/pool/pages/legacy-f3aadea2e60e.md) (not verified by others)
-- [Quantitative audit of Treumann et al. (2019) solar-wind density spectra](../problems/pool/pages/legacy-01251d785481.md) (not verified by others)
+- [Quantitative audit of Treumann et al. (2019) solar-wind density spectra](../problems/pool/pages/legacy-01251d785481.md) (verified, results agree)
 - [Multi-regime non-Newtonian counterexamples, semigroup/Zeno collapse, and Stage 3 cooling＿io audit](../problems/pool/pages/legacy-c5d0575f6e36.md) (not verified by others)
 - [Quantitative mathematical audit of El Hachem et al. (HESS 2025)](../problems/pool/pages/legacy-2ffb2db02450.md) (not verified by others)
 - [Counterexamples and quantitative audit of Pashayi et al. (2025) SEVIRI multi-layer AOD](../problems/pool/pages/legacy-1bf9b0b8eb71.md) (not verified by others)

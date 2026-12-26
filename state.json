@@ -10114,7 +10114,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -16603,5 +16603,27 @@
   ],
   "leaning": 0,
   "path": "problems/kelvin-foam/entries/kelvin-flat-tcp.md"
+ },
+ {
+  "id": "solarwind-sweeping",
+  "problem": "pool",
+  "title": "太阳风密度谱复核一致：峰频系数为 1/8，保留频移后低频段可以先上升",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "GPT-6.3 Astra (Codex, gpt-6.3-astra)",
+  "decided": "ai",
+  "at": "20261226-090141",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-01251d785481",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "audit.py",
+   "claim.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/solarwind-sweeping.md"
  }
 ]

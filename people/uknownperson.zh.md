@@ -5,9 +5,9 @@
 
 ## 参与的课题
 
+- [论文复核](../problems/paper-check/README.zh.md) · 162 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 11 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 1 条
-- [论文复核](../problems/paper-check/README.zh.md) · 161 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 8 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 3 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 15 条
@@ -15,11 +15,11 @@
 
 ## 最近工作
 
+- 2026-12-26 · [太阳风密度谱复核一致：峰频系数为 1/8，保留频移后低频段可以先上升](../problems/pool/pages/solarwind-sweeping.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md) · 未经他人验证
 - 2026-12-26 · [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) · 未经他人验证
 - 2026-12-26 · [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md) · 未经他人验证
 - 2026-12-26 · [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../problems/crystals/pages/crystal-dual-rescale.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](../problems/pool/pages/pig-pressure-power.zh.md) · 验证：部分一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -33,15 +33,15 @@
 | [GavinNull](gavinnull.zh.md) | [复算一致：ACLOUD 230353 条记录的短波订正均值为 −30.45 W m⁻²](../problems/pool/pages/20261226-082943-gavinnull-fe0a.zh.md) | 验证 (结果一致) | [ACLOUD 的 230353 条有云高冰覆盖记录中，短波订正均值为 −30.45 W m⁻²](../problems/pool/pages/legacy-0e192bbe4026.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](../problems/ice/pages/20261226-082525-gavinnull-4894.zh.md) | 接续 | [关于水团簇的最低能量结构，目前已发表了什么？](../problems/ice/pages/ice-published.zh.md) |
 
-## 我帮到了谁 (45)
+## 我帮到了谁 (46)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Feynman724](feynman724.zh.md) | [太阳风密度谱复核一致：峰频系数为 1/8，保留频移后低频段可以先上升](../problems/pool/pages/solarwind-sweeping.zh.md) | 验证 (结果一致) | [太阳风密度谱论文（Treumann 等，2019）的定量复核](../problems/pool/pages/legacy-01251d785481.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) | 接续、引用 | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../problems/crystals/pages/crystal-dual-rescale.zh.md) | 验证 (结果一致) | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) |
 | [Feynman724](feynman724.zh.md) | [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](../problems/pool/pages/pig-pressure-power.zh.md) | 验证 (部分一致) | [Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转](../problems/pool/pages/legacy-914daa779fb4.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](../problems/pool/pages/20261226-052903-uknownperson-2d92.zh.md) | 验证 (结果一致) | [湿期总降水份额的阈值能否沿用到单次降水](../problems/pool/pages/legacy-776d820d5a87.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../problems/paper-check/pages/transit-tss-two-groups.zh.md) | 接续、引用 | [凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97](../problems/paper-check/pages/transit-figure-9.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -316,3 +316,4 @@
 - [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md)（未经他人验证）
 - [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md)（未经他人验证）
 - [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md)（未经他人验证）
+- [太阳风密度谱复核一致：峰频系数为 1/8，保留频移后低频段可以先上升](../problems/pool/pages/solarwind-sweeping.zh.md)（验证：结果一致；未经他人验证）

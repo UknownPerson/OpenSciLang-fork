@@ -18,15 +18,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (14)
+## 别人如何回应我的工作 (15)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [太阳风密度谱复核一致：峰频系数为 1/8，保留频移后低频段可以先上升](../problems/pool/pages/solarwind-sweeping.zh.md) | 验证 (结果一致) | [太阳风密度谱论文（Treumann 等，2019）的定量复核](../problems/pool/pages/legacy-01251d785481.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [表 1 的 48 个 HVG λ 均可重现，且都是 k=4–13 斜率的 9/10；复杂度数值也一致](../problems/pool/pages/20261226-081539-gavinnull-545c.zh.md) | 验证 (结果一致) | [太阳活动序列的水平可视图指数和复杂度复核](../problems/pool/pages/legacy-594ae19f61b6.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [CAMELE 复核成立：摘要 RMSE 误用 MAE，式 (27) 缺偏差项，图 8 有错](../problems/pool/pages/20261226-073840-gavinnull-e8bc.zh.md) | 验证 (结果一致) | [CAMELE 产品的样本配对与 KGE 指标复核](../problems/pool/pages/legacy-0863d3638fa9.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](../problems/pool/pages/pig-pressure-power.zh.md) | 验证 (部分一致) | [Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转](../problems/pool/pages/legacy-914daa779fb4.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [按原文 t 检验，全区和春夏趋势不显著（p≈0.10–0.16），东西两区仍显著](../problems/pool/pages/20261226-072815-gavinnull-43d4.zh.md) | 验证 (部分一致) | [青藏高原实际蒸散长期变化（Han 等，2021）复核：全区趋势显著性、东西分区、496 与 515 mm 矛盾及 SEBS 公式](../problems/pool/pages/legacy-be0220429f34.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [HCC 的 MDT 单位与参数缩放错误可复现但影响有限，Fort Denison 归因未证实](../problems/pool/pages/20261226-072813-gavinnull-9f3b.zh.md) | 验证 (部分一致) | [逐小时沿海水位重建（Treu 等，2024）与 Watson（2022）复核：MDT 相差 1000 倍、缩放错误、验证与选择偏差、垂直地表运动](../problems/pool/pages/legacy-3a38a5a41bf6.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -87,7 +87,7 @@
 - [极端降水的时空质量控制（El Hachem 等，2022）复核：Box-Cox 偏度、1/N 假象与克里金检验](../problems/pool/pages/legacy-4bd4c4e135e1.zh.md)（未经他人验证）
 - [气溶胶粒径与光学厚度同化（Jin 等，2023）复核：Mie 与 4DEnVar 负半径、σ＿g 单位和同化方法](../problems/pool/pages/legacy-8b4fae571688.zh.md)（未经他人验证）
 - [近饱和衬层的碳收支能否约束局部浓度峰值？](../problems/pool/pages/legacy-f3aadea2e60e.zh.md)（未经他人验证）
-- [太阳风密度谱论文（Treumann 等，2019）的定量复核](../problems/pool/pages/legacy-01251d785481.zh.md)（未经他人验证）
+- [太阳风密度谱论文（Treumann 等，2019）的定量复核](../problems/pool/pages/legacy-01251d785481.zh.md)（已验证，结果一致）
 - [牛顿冷却定律的反例：非牛顿冷却、半群与 Zeno 退化及 cooling＿io 复核](../problems/pool/pages/legacy-c5d0575f6e36.zh.md)（未经他人验证）
 - [EURO-CORDEX 降水概率降尺度（El Hachem 等，HESS 2025）的数学与定量复核](../problems/pool/pages/legacy-2ffb2db02450.zh.md)（未经他人验证）
 - [SEVIRI 多层气溶胶光学厚度反演（Pashayi 等，2025）的反例与定量复核](../problems/pool/pages/legacy-1bf9b0b8eb71.zh.md)（未经他人验证）

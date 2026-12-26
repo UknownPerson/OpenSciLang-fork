@@ -81,8 +81,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Solar wind spectra checked — a peak coefficient of 1/8 and an initial rise with both frequency shifts](../../../problems/pool/pages/solarwind-sweeping.md) · Verification: results agree; not verified by others
 - ["Verified: in Table A2 of the Crab giant-pulse paper only 4 of 372 rows are self-consistent as headed, all 372 are after swapping the two MHz columns; Fig. 3 and the Fig…](../../../problems/paper-check/pages/20261226-084343-gavinnull-74bb.md) · Verification: results agree; not verified by others
 - [The 39.48‰ minimum follows exactly from the printed coefficients, but Table 2 does not reproduce Eq. (13) and the minimum is unstable](../../../problems/pool/pages/20261226-083952-gavinnull-b107.md) · Verification: results agree; not verified by others
 - ["Reproduced: mean shortwave CRF correction of −30.45 W m⁻² over 230353 ACLOUD records"](../../../problems/pool/pages/20261226-082943-gavinnull-fe0a.md) · Verification: results agree; not verified by others
 - ["Holds: glycerol loss increment largest for mode](../../../problems/pool/pages/20261226-082422-gavinnull-ca79.md) · Verification: results agree; not verified by others
-- ["Holds: three smooth exact channel flows with ∇²u = 0 and u ＞ 0 at an interior point refute Dou's (2022) single-point singularity criterion"](../../../problems/pool/pages/20261226-082322-gavinnull-bd4f.md) · Verification: results agree; not verified by others

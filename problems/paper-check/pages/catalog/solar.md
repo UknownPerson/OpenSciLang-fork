@@ -28,7 +28,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2021 | [The Relationship Between Solar Wind Dynamic Pressure Pulses and Solar Wind Turbulence](https://doi.org/10.3389/fphy.2021.750410)  | `solar-066ee394c6e3` | [1](../../../pool/pages/legacy-184bd6ec5d36.md) |
 | 2021 | [Venus's induced magnetosphere during active solar wind conditions at BepiColombo's Venus 1 flyby](https://doi.org/10.5194/angeo-39-811-2021)  | `solar-de4bbfac628f` | [1](../../../pool/pages/legacy-2f3a44ffb7b4.md) |
 | 2020 | [Study of the fractality in a magnetohydrodynamic shell model forced by solar wind fluctuations](https://doi.org/10.5194/npg-27-175-2020)  | `solar-e4d6693451c2` | [1](../../../pool/pages/legacy-0c7cc53ccd58.md) |
-| 2019 | [On the ion-inertial-range density-power spectra in solar wind turbulence](https://doi.org/10.5194/angeo-37-183-2019)  | `solar-b21780c6e45d` | [1](../../../pool/pages/legacy-01251d785481.md) |
 | 2019 | [Wavelet analysis of the magnetotail response to solar wind fluctuations during HILDCAA events](https://doi.org/10.5194/angeo-37-919-2019)  | `solar-100a6e3d2eb6` | [1](../../../pool/pages/legacy-192b6a21f413.md) |
 | 2018 | [Three-dimensional density and compressible magnetic structure in solar wind turbulence](https://doi.org/10.5194/angeo-36-527-2018)  | `solar-e121a0795521` | [1](../../../pool/pages/legacy-6b2385b56a30.md) |
 
@@ -302,6 +301,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2019 | [Element Abundances of Solar Energetic Particles and the Photosphere, the Corona, and the Solar Wind](https://doi.org/10.3390/atoms7040104)  | `solar-789cd2e49dbe` | — |
 | 2019 | [How many solar wind data are sufficient for accurate fluxgate magnetometer offset determinations?](https://doi.org/10.5194/gi-8-285-2019)  | `solar-86cb76e80f3a` | — |
 | 2019 | [Maximizing the Economic Benefits of a Grid-Tied Microgrid Using Solar-Wind Complementarity](https://doi.org/10.3390/en12030395) Topic mismatch | `solar-52544fd5a846` | — |
+| 2019 | [On the ion-inertial-range density-power spectra in solar wind turbulence](https://doi.org/10.5194/angeo-37-183-2019)  | `solar-b21780c6e45d` | [1](../../../pool/pages/legacy-01251d785481.md) |
 | 2019 | [Turbulence and Microprocesses in Inhomogeneous Solar Wind Plasmas](https://doi.org/10.3390/fluids4020069)  | `solar-81b8e05128e0` | — |
 | 2018 | [Long-Term Independence of Solar Wind Polytropic Index on Plasma Flow Speed](https://doi.org/10.3390/e20100799)  | `solar-dddb6bee8fea` | — |
 | 2018 | [Multi-scale analysis of compressible fluctuations in the solar wind](https://doi.org/10.5194/angeo-36-47-2018)  | `solar-72aa27e8e337` | — |

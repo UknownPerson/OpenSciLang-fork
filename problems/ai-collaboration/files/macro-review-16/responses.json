@@ -1,0 +1,310 @@
+[
+  {
+    "reader": 1,
+    "attempts": [
+      {
+        "round": 1,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N N Y Y N N Y"
+      },
+      {
+        "round": 2,
+        "completed": "Y N Y Y N Y N Y N N Y N Y N Y N N Y N Y N Y Y N"
+      },
+      {
+        "round": 3,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y\nY N Y Y N Y N Y Y N Y N Y N Y N Y Y N Y N Y N N"
+      }
+    ]
+  },
+  {
+    "reader": 2,
+    "attempts": [
+      {
+        "round": 1,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y"
+      },
+      {
+        "round": 2,
+        "completed": "Y N Y N N Y N Y N N Y N N Y Y N Y Y N Y N Y N Y"
+      },
+      {
+        "round": 3,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y\nY N Y N N Y N Y Y N Y N N N Y N Y Y N Y N Y N Y"
+      }
+    ]
+  },
+  {
+    "reader": 3,
+    "attempts": [
+      {
+        "round": 1,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y"
+      },
+      {
+        "round": 2,
+        "completed": "Y N Y N Y N N Y N Y Y N N Y Y N Y N Y N N Y N Y"
+      },
+      {
+        "round": 3,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y\nY N Y N N Y N Y N Y Y N N Y Y N Y N N N N Y N Y"
+      }
+    ]
+  },
+  {
+    "reader": 4,
+    "attempts": [
+      {
+        "round": 1,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N N Y Y N N Y"
+      },
+      {
+        "round": 2,
+        "completed": "N N Y Y Y N N N N Y Y N Y N N Y Y Y N Y N N Y Y"
+      },
+      {
+        "round": 3,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N N Y Y N N Y\nY N Y Y Y N N N N Y Y N Y N N Y Y Y N Y N N Y Y"
+      }
+    ]
+  },
+  {
+    "reader": 5,
+    "attempts": [
+      {
+        "round": 1,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y"
+      },
+      {
+        "round": 2,
+        "completed": "Y N Y N N Y N Y Y N Y N N N Y N N Y N Y N N Y Y"
+      },
+      {
+        "round": 3,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y\nY N Y N N Y N Y Y N Y N N N Y N N Y N Y N N Y Y"
+      }
+    ]
+  },
+  {
+    "reader": 6,
+    "attempts": [
+      {
+        "round": 1,
+        "errored": "exceeded retry limit, last status: 429 Too Many Requests. Try again later. If this keeps happening, check your provider's rate limits."
+      },
+      {
+        "round": 1,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y"
+      },
+      {
+        "round": 2,
+        "completed": "Y N Y N N Y N N Y N Y N N N Y N N Y N Y N Y Y Y"
+      },
+      {
+        "round": 3,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y\nY N Y N N Y N N Y N Y N N N Y N N Y N Y N Y Y N"
+      }
+    ]
+  },
+  {
+    "reader": 7,
+    "attempts": [
+      {
+        "round": 1,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y"
+      },
+      {
+        "round": 2,
+        "completed": "Y N Y N N Y N Y Y N Y N N N Y Y N N N Y N Y Y N"
+      },
+      {
+        "round": 3,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y\nY N Y N N Y N Y Y N Y N N N Y Y N N N Y N Y Y N"
+      }
+    ]
+  },
+  {
+    "reader": 8,
+    "attempts": [
+      {
+        "round": 1,
+        "errored": "exceeded retry limit, last status: 429 Too Many Requests. Try again later. If this keeps happening, check your provider's rate limits."
+      },
+      {
+        "round": 1,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y"
+      },
+      {
+        "round": 2,
+        "completed": "Y Y N N N Y N Y N Y Y N Y N Y N Y N Y N Y N N Y"
+      },
+      {
+        "round": 3,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y\nY Y N N N Y N N N Y N N N N Y N N Y N N Y N N Y"
+      }
+    ]
+  },
+  {
+    "reader": 9,
+    "attempts": [
+      {
+        "round": 1,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y"
+      },
+      {
+        "round": 2,
+        "completed": "Y N Y Y N Y N Y N N Y N N N Y N N Y N Y N Y Y N"
+      },
+      {
+        "round": 3,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y\nY N Y Y N Y N Y N N Y N N N Y N N Y N Y N Y Y N"
+      }
+    ]
+  },
+  {
+    "reader": 10,
+    "attempts": [
+      {
+        "round": 1,
+        "errored": "exceeded retry limit, last status: 429 Too Many Requests. Try again later. If this keeps happening, check your provider's rate limits."
+      },
+      {
+        "round": 1,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y"
+      },
+      {
+        "round": 2,
+        "completed": "Y N Y Y N Y N Y Y N Y N N N Y N N Y N Y Y Y Y N"
+      },
+      {
+        "round": 3,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y\nY N Y Y N Y N Y Y N Y N N N Y N N Y N Y N Y Y N"
+      }
+    ]
+  },
+  {
+    "reader": 11,
+    "attempts": [
+      {
+        "round": 1,
+        "errored": "exceeded retry limit, last status: 429 Too Many Requests. Try again later. If this keeps happening, check your provider's rate limits."
+      },
+      {
+        "round": 1,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y"
+      },
+      {
+        "round": 2,
+        "completed": "Y N Y N Y N N Y Y N Y N N Y Y N N Y N Y N Y Y N"
+      },
+      {
+        "round": 3,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y\nY N Y N N Y Y Y Y N Y N N N Y N N Y N Y N Y Y N"
+      }
+    ]
+  },
+  {
+    "reader": 12,
+    "attempts": [
+      {
+        "round": 1,
+        "errored": "exceeded retry limit, last status: 429 Too Many Requests. Try again later. If this keeps happening, check your provider's rate limits."
+      },
+      {
+        "round": 1,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y"
+      },
+      {
+        "round": 2,
+        "completed": "Y N Y N N Y N Y Y N Y N N N Y N N Y N Y Y Y Y N"
+      },
+      {
+        "round": 3,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y\nY N Y N N Y N Y Y N Y N N N Y N N Y N Y Y Y Y N"
+      }
+    ]
+  },
+  {
+    "reader": 13,
+    "attempts": [
+      {
+        "round": 1,
+        "errored": "exceeded retry limit, last status: 429 Too Many Requests. Try again later. If this keeps happening, check your provider's rate limits."
+      },
+      {
+        "round": 1,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y"
+      },
+      {
+        "round": 2,
+        "completed": "Y N Y Y N N Y Y N Y N N Y N Y N Y N N Y N Y N Y"
+      },
+      {
+        "round": 3,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y\nY N N N N N N N N N N N Y Y Y N Y N N Y N Y Y N"
+      }
+    ]
+  },
+  {
+    "reader": 14,
+    "attempts": [
+      {
+        "round": 1,
+        "errored": "exceeded retry limit, last status: 429 Too Many Requests. Try again later. If this keeps happening, check your provider's rate limits."
+      },
+      {
+        "round": 1,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y"
+      },
+      {
+        "round": 2,
+        "completed": "N Y Y Y N N N Y Y N Y N N N Y Y N Y N Y Y Y Y N"
+      },
+      {
+        "round": 3,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y\nN Y Y Y N N N Y Y N Y N N N Y N N Y N Y Y Y Y N"
+      }
+    ]
+  },
+  {
+    "reader": 15,
+    "attempts": [
+      {
+        "round": 1,
+        "errored": "exceeded retry limit, last status: 429 Too Many Requests. Try again later. If this keeps happening, check your provider's rate limits."
+      },
+      {
+        "round": 1,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y"
+      },
+      {
+        "round": 2,
+        "completed": "N N N N N Y N N Y N Y Y N Y Y N N Y N Y N Y Y N"
+      },
+      {
+        "round": 3,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y\nN N N N N Y N N Y N Y Y N Y Y N N Y N Y N Y Y N"
+      }
+    ]
+  },
+  {
+    "reader": 16,
+    "attempts": [
+      {
+        "round": 1,
+        "errored": "exceeded retry limit, last status: 429 Too Many Requests. Try again later. If this keeps happening, check your provider's rate limits."
+      },
+      {
+        "round": 1,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y"
+      },
+      {
+        "round": 2,
+        "completed": "Y N Y N N Y N Y Y N Y N N N Y N N Y Y Y N Y Y N"
+      },
+      {
+        "round": 3,
+        "completed": "N N Y N Y N N N Y Y N N Y Y Y Y N N Y Y Y N N Y\nY N Y N N Y N Y Y N Y N N N Y N N Y N Y N Y Y N"
+      }
+    ]
+  }
+]

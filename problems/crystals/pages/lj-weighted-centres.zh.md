@@ -311,7 +311,7 @@ python tools/hub.py replay lj-weighted-centres --strict --auto-mutate
 - [三点角矩和删点法给出每原子能量下界 −9.128074639674（已证明）](lj-three-harmonic.zh.md)
 - [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](crystal-dual-rescale.zh.md)
 
-直接和间接引用的结果中，有 2 条未经他人验证。
+直接和间接引用的结果中，有 1 条未经他人验证。
 
 ## 后续研究
 

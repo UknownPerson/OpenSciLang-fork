@@ -14769,7 +14769,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16154,7 +16154,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -16314,7 +16314,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -17138,7 +17138,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "audit.py",
@@ -17360,7 +17360,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 2,
+  "unchecked": 1,
   "files": [
    "check.py",
    "claim.json",
@@ -17630,6 +17630,35 @@
   "path": "problems/pool/entries/rodeo-rock-glacier-speed.md"
  },
  {
+  "id": "20261226-111737-gavinnull-0022",
+  "problem": "crystals",
+  "title": "每晶胞 3 原子：9R 低于面心立方（已证明），搜索的最低结果与 9R 一致（数值）",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-111737",
+  "up": "crystal-cells",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "9r.json",
+   "compare.py",
+   "ew.py",
+   "fcc_lower.py",
+   "output.txt",
+   "r9.py",
+   "r9_exact.py",
+   "run11.json",
+   "search3.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-111737-gavinnull-0022.md"
+ },
+ {
   "id": "20261226-111829-gavinnull-2c6a",
   "problem": "crystals",
   "title": "径向外移使间距局部下限低于 HCP：d ≤ d_HCP 已证明，d ≤ 0.98 为数值",
@@ -17677,7 +17706,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 2,
+  "unchecked": 1,
   "files": [
    "cap_K10_r1.044.json",
    "cap_K12_r1.05.json",
@@ -17915,7 +17944,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "check_ten.py",
    "limits.py",
@@ -17943,7 +17972,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 4,
+  "unchecked": 3,
   "files": [
    "cartesian.py",
    "claim.json",
@@ -18135,5 +18164,33 @@
   ],
   "leaning": 0,
   "path": "problems/quantum-spin-liquid/entries/j1j2-cylinder-holdout.md"
+ },
+ {
+  "id": "20261226-121853-gavinnull-395a",
+  "problem": "crystals",
+  "title": "复核成立：三点角矩加删点法给出的每原子能量下界 −9.128074639674 已证明",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-121853",
+  "up": "crystal-three-point",
+  "uses": [
+   "lj-three-harmonic",
+   "lj-fixed-80"
+  ],
+  "about": "lj-three-harmonic",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_check.py",
+   "lemma_check.py",
+   "output.txt",
+   "run_all.sh",
+   "sec3_check.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-121853-gavinnull-395a.md"
  }
 ]

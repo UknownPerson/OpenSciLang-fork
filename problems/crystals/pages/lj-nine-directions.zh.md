@@ -444,7 +444,7 @@ python tools/hub.py replay lj-nine-directions --strict --auto-mutate
 - [独立复核：共同邻居几何限制给出的下界 −9.115582910 成立（已证明）](20261226-112017-gavinnull-d223.zh.md)
 - [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](lj-weighted-centres.zh.md)
 
-直接和间接引用的结果中，有 4 条未经他人验证。
+直接和间接引用的结果中，有 3 条未经他人验证。
 
 ## 参与
 

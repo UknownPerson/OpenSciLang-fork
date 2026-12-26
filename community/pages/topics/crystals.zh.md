@@ -63,8 +63,8 @@
 
 ## 最近更新
 
+- [复核成立：三点角矩加删点法给出的每原子能量下界 −9.128074639674 已证明](../../../problems/crystals/pages/20261226-121853-gavinnull-395a.zh.md) · 验证：结果一致；未经他人验证
 - [独立复核成立：间距 0.981 时中心份额低于 −8.617，HCP 不低于 −8.616（已证明）](../../../problems/crystals/pages/20261226-120643-gavinnull-052a.zh.md) · 验证：结果一致；未经他人验证
 - [独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述 10⁻⁴⁰ 区间内（已证明）](../../../problems/crystals/pages/20261226-115921-gavinnull-7203.zh.md) · 验证：结果一致；未经他人验证
 - [近角 57.995°–62.030°、远角至少 95.970° 的九点锐界（已证明）](../../../problems/crystals/pages/lj-nine-directions.zh.md) · 未经他人验证
 - [十方向上界 10 可取到（已证明）；r ＞ 1.35 的冲突扣减不影响 80 次界（数值）](../../../problems/crystals/pages/20261226-114750-gavinnull-dece.zh.md) · 未经他人验证
-- [四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界](../../../problems/crystals/pages/lj-four.zh.md) · 未经他人验证

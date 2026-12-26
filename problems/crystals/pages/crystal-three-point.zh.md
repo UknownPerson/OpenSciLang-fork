@@ -26,8 +26,9 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](lj-neighbor-shell.zh.md) | 已验证，结果一致 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 08:50 |
-| [三点角矩和删点法给出每原子能量下界 −9.128074639674（已证明）](lj-three-harmonic.zh.md) | 未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:06 |
+| [三点角矩和删点法给出每原子能量下界 −9.128074639674（已证明）](lj-three-harmonic.zh.md) | 已验证，结果一致 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:06 |
 | [独立复核：共同邻居几何限制给出的下界 −9.115582910 成立（已证明）](20261226-112017-gavinnull-d223.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 11:20 |
+| [复核成立：三点角矩加删点法给出的每原子能量下界 −9.128074639674 已证明](20261226-121853-gavinnull-395a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 12:18 |
 
 ## 参与
 

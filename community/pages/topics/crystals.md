@@ -63,8 +63,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [Independent exact check of lj-three-harmonic holds; the lower bound −9.128074639674 per atom is proved](../../../problems/crystals/pages/20261226-121853-gavinnull-395a.md) · Verification: results agree; not verified by others
 - [Independent check holds - a fixed configuration with minimum spacing 0.981 gives centre half-sum below -8.617, and HCP energy is at least -8.616 for all axial ratios (pr…](../../../problems/crystals/pages/20261226-120643-gavinnull-052a.md) · Verification: results agree; not verified by others
 - ["Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval"](../../../problems/crystals/pages/20261226-115921-gavinnull-7203.md) · Verification: results agree; not verified by others
 - [A sharp nine-direction bound in three dimensions for angles in ［57.995,62.030］ or ［95.970,180］ degrees (proved)](../../../problems/crystals/pages/lj-nine-directions.md) · not verified by others
 - ["The ten-direction bound 10 is attained (proved); conflict charges beyond r = 1.35 do not affect the degree-80 bound (numerical)"](../../../problems/crystals/pages/20261226-114750-gavinnull-dece.md) · not verified by others
-- [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](../../../problems/crystals/pages/lj-four.md) · not verified by others

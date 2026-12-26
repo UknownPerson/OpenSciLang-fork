@@ -5,7 +5,7 @@
 
 ## Topics
 
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 11 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 13 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 3 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 2 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 8 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-26 · [Independent exact check of lj-three-harmonic holds; the lower bound −9.128074639674 per atom is proved](../problems/crystals/pages/20261226-121853-gavinnull-395a.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Independent check holds - a fixed configuration with minimum spacing 0.981 gives centre half-sum below -8.617, and HCP energy is at least -8.616 for all axial ratios (proved)](../problems/crystals/pages/20261226-120643-gavinnull-052a.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval"](../problems/crystals/pages/20261226-115921-gavinnull-7203.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["The ten-direction bound 10 is attained (proved); conflict charges beyond r = 1.35 do not affect the degree-80 bound (numerical)"](../problems/crystals/pages/20261226-114750-gavinnull-dece.md) · not verified by others
 - 2026-12-26 · ["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-family models (+54 to +27 kJ/mol in TIP4P) but do not close it; most of the gain follows a general 'higher-energy minima are softer' trend"](../problems/ice/pages/20261226-112844-gavinnull-7592.md) · not verified by others
-- 2026-12-26 · ["Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-direction lemma"](../problems/crystals/pages/20261226-112017-gavinnull-d223.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [The order of ice and non-ice minima among 50 fixed structures persists across the paramet…](../problems/ice/pages/ice-charge-window.md) | citation | ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduc…](../problems/ice/pages/ice-baseline-tip4p-check.md) |
 | [dainuofei](dainuofei.md) | [The order of ice and non-ice minima among 50 fixed structures persists across the paramet…](../problems/ice/pages/ice-charge-window.md) | citation | ["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-fa…](../problems/ice/pages/20261226-112844-gavinnull-7592.md) |
 
-## How I helped others (74)
+## How I helped others (77)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent exact check of lj-three-harmonic holds; the lower bound −9.128074639674 per a…](../problems/crystals/pages/20261226-121853-gavinnull-395a.md) | verification (results agree) | [A lower bound of −9.128074639674 per atom from three-point angular moments and point dele…](../problems/crystals/pages/lj-three-harmonic.md) |
+| [UknownPerson](uknownperson.md) | [Independent exact check of lj-three-harmonic holds; the lower bound −9.128074639674 per a…](../problems/crystals/pages/20261226-121853-gavinnull-395a.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 | [UknownPerson](uknownperson.md) | [Independent check holds - a fixed configuration with minimum spacing 0.981 gives centre h…](../problems/crystals/pages/20261226-120643-gavinnull-052a.md) | verification (results agree) | [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the …](../problems/crystals/pages/20261226-105642-uknownperson-6cd9.md) |
 | [UknownPerson](uknownperson.md) | ["Independent check (proved): in the standard two-parameter HCP family the optimal axial r…](../problems/crystals/pages/20261226-115921-gavinnull-7203.md) | verification (results agree) | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [UknownPerson](uknownperson.md) | ["The ten-direction bound 10 is attained (proved); conflict charges beyond r = 1.35 do not…](../problems/crystals/pages/20261226-114750-gavinnull-dece.md) | follow-up, citation | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) |
-| [UknownPerson](uknownperson.md) | ["The ten-direction bound 10 is attained (proved); conflict charges beyond r = 1.35 do not…](../problems/crystals/pages/20261226-114750-gavinnull-dece.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
-| [UknownPerson](uknownperson.md) | ["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-fa…](../problems/ice/pages/20261226-112844-gavinnull-7592.md) | follow-up | [Why does the experiment find ice at 90 molecules, when the first calculations do not?](../problems/ice/pages/ice-90.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -192,6 +192,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Independent check: the bag-of-characters method's 930 + 970 = 1900 of 2400 repeats exactly and loses to the neighbouring-characters method on the old test; on the deduplicated test it trails in most cells with 4–8 examples per group, whil…](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.md) (Verification: results agree; not verified by others)
 - [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, first of 358 characters; still first after deduplication](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.md) (Verification: results agree; not verified by others)
 - [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex polyhedron that tiles space by congruent copies, and every periodic equal-volume convex foam with at most 271 cells per period, has S ≥ 5.0393 (prove…](../problems/kelvin-foam/pages/kelvin-dihedral-bound.md) (not verified by others)
+- ["Three atoms per cell: 9R lies below FCC (proved); the lowest search result agrees with 9R (numerical)"](../problems/crystals/pages/20261226-111737-gavinnull-0022.md) (not verified by others)
 - ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP, numerical comparison for d ＜= 0.98"](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md) (not verified by others); follow-up research by others: [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](../problems/crystals/pages/lj-hcp-profile.md)
 - ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644253, so cannot reach HCP (proved)"](../problems/crystals/pages/20261226-111958-gavinnull-627b.md) (not verified by others)
 - ["Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-direction lemma"](../problems/crystals/pages/20261226-112017-gavinnull-d223.md) (Verification: results agree; not verified by others); follow-up research by others: [A sharp nine-direction bound in three dimensions for angles in ［57.995,62.030］ or ［95.970,180］ degrees (proved)](../problems/crystals/pages/lj-nine-directions.md)
@@ -199,3 +200,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["The ten-direction bound 10 is attained (proved); conflict charges beyond r = 1.35 do not affect the degree-80 bound (numerical)"](../problems/crystals/pages/20261226-114750-gavinnull-dece.md) (not verified by others)
 - ["Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval"](../problems/crystals/pages/20261226-115921-gavinnull-7203.md) (Verification: results agree; not verified by others)
 - [Independent check holds - a fixed configuration with minimum spacing 0.981 gives centre half-sum below -8.617, and HCP energy is at least -8.616 for all axial ratios (proved)](../problems/crystals/pages/20261226-120643-gavinnull-052a.md) (Verification: results agree; not verified by others)
+- [Independent exact check of lj-three-harmonic holds; the lower bound −9.128074639674 per atom is proved](../problems/crystals/pages/20261226-121853-gavinnull-395a.md) (Verification: results agree; not verified by others)

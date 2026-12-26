@@ -135,6 +135,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](lj-neighbor-shell.md)
 - [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](lj-three-harmonic.md)
 - [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](lj-weighted-centres.md)
+- [Independent exact check of lj-three-harmonic holds; the lower bound −9.128074639674 per atom is proved](20261226-121853-gavinnull-395a.md)
 
 ## Participate
 

@@ -1,0 +1,40 @@
+== M10A (Wang et al. Table 1) ==
+f_M recomputed = 0.002219665091 (printed 0.0022196651(14))
+Pdot = -fdot/f^2 = -3.4558 e-21 (printed -3.456(11))
+  omdot=0.00101 -> Mtot=3.0280  [free PM+px, printed 3.0(5)]
+  omdot=0.00079 -> Mtot=2.0947  [GC PM+px fixed, printed 2.1(4)]
+  omdot=0.00090 -> Mtot=2.5471  [adopted, printed 2.5(6)]
+  omdot=0.00077 -> Mtot=2.0156  [adopted -1 sigma]
+  omdot=0.00103 -> Mtot=3.1184  [adopted +1 sigma]
+  linear propagation: Mtot = 2.5471 +- 0.5519
+  Mtot=1.9000 (printed 2.5-0.6 ): Mc,min(i=90)=0.200108  Mtot-Mc,min=1.6999
+  Mtot=1.9952 (linear -1s      ): Mc,min(i=90)=0.206738  Mtot-Mc,min=1.7885
+  Mtot=2.0156 (omdot-1s        ): Mc,min(i=90)=0.208147  Mtot-Mc,min=1.8075
+  Mtot=2.5000 (printed centre  ): Mc,min(i=90)=0.240283  Mtot-Mc,min=2.2597
+  Mtot=2.5471 (unrounded centre): Mc,min(i=90)=0.243289  Mtot-Mc,min=2.3038
+  Mtot=3.1000 (printed 2.5+0.6 ): Mc,min(i=90)=0.277334  Mtot-Mc,min=2.8227
+  Mtot=3.0989 (linear +1s      ): Mc,min(i=90)=0.277270  Mtot-Mc,min=2.8217
+  Mtot range with Mc,min rounding to 0.20: [1.8277, 1.9701)
+  printed Mp,max 2.9 vs 3.1-0.20 = 2.90
+  of 10000 grid inputs printing 0.00090(13), Mc,min shows 0.20: linear-1s 743, omdot-1s 0
+  e.g. omdot=0.000896(134): Mtot=2.5301 +- 0.5676, Mc,min=0.204474, (Mtot+s)-Mc,min=2.8932
+== M92B (Yin et al. Table 1, Mp=1.35 fixed) ==
+f recomputed = 0.003550301816 (printed 3.5502e-3)
+f with x-0.5e-6, Pb+0.5e-9 = 0.0035502998
+f with x-3e-6 (1 sigma), Pb+1e-9 = 0.0035502895
+  T_sun from G=6.67430e-11, Msun=1.98847e30: f=0.0035501945
+  T_sun from G=6.674e-11, Msun=1.989e30: f=0.0035494080
+  printed    f: Mc(i=90)=0.204733  Mc(i=60)=0.239963
+  recomputed f: Mc(i=90)=0.204735  Mc(i=60)=0.239966
+  Mp=1.25 -> Mc,min=0.1950
+  Mp=1.35 -> Mc,min=0.2047
+  Mp=1.45 -> Mc,min=0.2142
+  Mp=2.00 -> Mc,min=0.2629
+== trial companion mass 0.210 (exact rationals; feasible iff f*Mtot^2 <= m^3) ==
+  M10A Mtot=2.5  f*Mt^2=0.013872907  m^3=0.009261  feasible=False
+  M10A Mtot=1.9  f*Mt^2=0.008012991  m^3=0.009261  feasible=True
+  M10A Mtot=3.1  f*Mt^2=0.021330982  m^3=0.009261  feasible=False
+  M92B Mp=1.35   f*Mt^2=0.008639767  m^3=0.009261  feasible=True
+  M10A Mtot=2.5: smallest feasible companion on 0.001 grid = 0.241
+  boundary (f,t,c)=(2e7,2000,200): True ; f+1: False
+  u64 bounds: lhs max 46772193842550000, rhs max 68590000000000000, u64 max 18446744073709551615

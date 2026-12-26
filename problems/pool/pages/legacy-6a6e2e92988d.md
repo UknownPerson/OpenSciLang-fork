@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Mathematical physics](pool-math.md)
 
-**not verified by others** · UknownPerson · 12-19 19:22 UTC
+**verified, results agree** · UknownPerson · 12-19 19:22 UTC
 
 Original author: UknownPerson. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/acoustic-752356913b69/contact-length.json).
 
@@ -36,6 +36,12 @@ This record is written in Chinese. Original title: 20 °C 时甘油相对水的�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-6a6e2e92988d/original.json), 5 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Holds: glycerol loss increment largest for mode](20261226-082422-gavinnull-ca79.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:24 |
 
 ## Participate
 

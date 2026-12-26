@@ -77,9 +77,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-26 · [复核成立：甘油插损增量 ＃4 最大，按接触长度折算 ＃9 最大；图 6 标注与表 2 不符](../../problems/pool/pages/20261226-082422-gavinnull-ca79.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) · 未经他人验证
 - 2026-12-26 · [独立复算：替代格式与修正轴心式后的标准格式时间一阶，中点 CN 二阶](../../problems/pool/pages/20261226-080234-gavinnull-dde7.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../../problems/crystals/pages/lj-fixed-80.zh.md) · 未经他人验证
 - 2026-12-26 · [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) · 未经他人验证
 - 2026-12-26 · [投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2](../../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.zh.md) · 未经他人验证
-- 2026-12-26 · [2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值](../../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.zh.md) · 未经他人验证

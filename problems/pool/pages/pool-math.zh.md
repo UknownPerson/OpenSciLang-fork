@@ -19,7 +19,7 @@
 |---|---|---|---|---|
 | [A Generalized Diffusion Equation: Solutions and Anomalous Diffusion](https://doi.org/10.3390/fluids8020034) | [η 大于 −1 且 χt 为正时，式 (24) 的核非负](legacy-1d46be014109.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 | [A solution for the neutron diffusion equation in the spherical and hemispherical reactors using the residual power seri…](https://doi.org/10.3389/fphy.2023.1229142) | [球形扩散模型的外推边界与表 5 的数值核对](legacy-f3f16658bb67.zh.md) | 反例 | 未经他人验证 | GavinNull |
-| [Acoustic Waves in Piezoelectric Layered Structure for Selective Detection of Liquid Viscosity](https://doi.org/10.3390/s23177329) | [20 °C 时甘油相对水的插损增量以模式 4 最大，按接触长度折算则模式 9 最高](legacy-6a6e2e92988d.zh.md) | 复核 | 未经他人验证 | UknownPerson |
+| [Acoustic Waves in Piezoelectric Layered Structure for Selective Detection of Liquid Viscosity](https://doi.org/10.3390/s23177329) | [20 °C 时甘油相对水的插损增量以模式 4 最大，按接触长度折算则模式 9 最高](legacy-6a6e2e92988d.zh.md) | 复核 | 已验证，结果一致 | UknownPerson |
 | [Analytical Benchmark Verification of Central Difference Time Integration and Explicit FEM Models for the One-Dimensiona…](https://doi.org/10.3390/math14173124) | [固定 20 格、波数 π/10，库朗数从 0.5 降至 0.25 使相位滞后增加 24.94%](legacy-ffbd2121f048.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Approximate Closed-Form Solutions for the Maxwell-Bloch Equations via the Optimal Homotopy Asymptotic Method](https://doi.org/10.3390/math10214118) | [Maxwell–Bloch 方程的 26 项奇次谐波近似解及其周期性](legacy-d6cc05efe486.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [Asymptotic Behavior for the Discrete in Time Heat Equation](https://doi.org/10.3390/math10173128) | [全直线上的一维离散时间热方程经精确核算，热核积分为 1，体热源逐步累加](legacy-c2f48679db86.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
@@ -68,6 +68,7 @@
 | [球面波阻抗在一倍波长处与两幅图注的近似值相符](cross-1-spherical-impedance.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
 | [沿用同一有符号波速，非零振幅和频率的行波不满足式（10）](cross-1-wave-residual.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
 | [独立复算：替代格式与修正轴心式后的标准格式时间一阶，中点 CN 二阶](20261226-080234-gavinnull-dde7.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:02 |
+| [复核成立：甘油插损增量 #4 最大，按接触长度折算 #9 最大；图 6 标注与表 2 不符](20261226-082422-gavinnull-ca79.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:24 |
 
 ## 参与
 

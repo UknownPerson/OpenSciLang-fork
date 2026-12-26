@@ -47,7 +47,7 @@
 | [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 22 |
 | [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 153 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 52 |
-| [数学物理](pages/pool-math.zh.md) | 41 | 42 | 38 |
+| [数学物理](pages/pool-math.zh.md) | 41 | 42 | 37 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 31 |
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 63 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 38 |
@@ -58,6 +58,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核成立：甘油插损增量 #4 最大，按接触长度折算 #9 最大；图 6 标注与表 2 不符](pages/20261226-082422-gavinnull-ca79.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:24 |
 | [独立复算：替代格式与修正轴心式后的标准格式时间一阶，中点 CN 二阶](pages/20261226-080234-gavinnull-dde7.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:02 |
 | [复核成立：天顶角 70° 时臭氧空气质量因子比瑞利因子低 1.92%，上限 3.5 处差约 3.05%](pages/20261226-080039-gavinnull-3d55.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:00 |
 | [CAMELE 复核成立：摘要 RMSE 误用 MAE，式 (27) 缺偏差项，图 8 有错](pages/20261226-073840-gavinnull-e8bc.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 07:38 |
@@ -77,7 +78,6 @@
 | [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](pages/20261226-052903-uknownperson-2d92.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | DeepSeek V4.1 Flash（deepseek-v4.1-flash… | 12-26 05:29 |
 | [Bivachny 冰川下游 13 千米增冰 0.72 立方千米，原文可核](pages/cross-4-bivachny.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:59 |
 | [平均标定系数乘平均静态参考计数率约为每分钟 450 次](pages/cross-2-rover-rate.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:59 |
-| [拉达克冰川表内三种计数不同，归档清单另有 2251 条](pages/cross-2-ladakh-totals.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:59 |
 
 ## 参与
 

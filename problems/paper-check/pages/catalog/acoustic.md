@@ -18,7 +18,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2025 | [Energy Transfer from Magnetohydrodynamic-scale Slow-mode Waves to Kinetic-scale Ion Acoustic Waves](https://doi.org/10.3847/2041-8213/ae2ac7)  | `acoustic-9d4a8c6c2e37` | [1](../../../pool/pages/legacy-da1192296918.md) |
 | 2025 | [Long-Term Residual Stress Monitoring via Surface Acoustic Waves Using Piezoelectric Patch Transducers](https://doi.org/10.3390/app152011132)  | `acoustic-556d44424d9e` | [1](../../../pool/pages/legacy-b139045a4671.md) |
 | 2024 | [Modulation of Surface Elastic Waves and Surface Acoustic Waves by Acoustic–Elastic Metamaterials](https://doi.org/10.3390/cryst14110997)  | `acoustic-59d9276c060f` | [1](../../../pool/pages/legacy-b7313845244b.md) |
-| 2023 | [Acoustic Waves in Piezoelectric Layered Structure for Selective Detection of Liquid Viscosity](https://doi.org/10.3390/s23177329)  | `acoustic-752356913b69` | [1](../../../pool/pages/legacy-6a6e2e92988d.md) |
 | 2023 | [Traveling Wave Solutions for Time-Fractional mKdV-ZK Equation of Weakly Nonlinear Ion-Acoustic Waves in Magnetized Electron–Positron Plasma](https://doi.org/10.3390/sym15020361)  | `acoustic-a552bf4ade14` | [1](../../../pool/pages/legacy-b26125aed053.md) |
 | 2022 | [Relative Humidity Measurement of Air in Low-Temperature Ranges Using Low-Frequency Acoustic Waves and Correlation Signal Processing Techniques](https://doi.org/10.3390/s22166238)  | `acoustic-b76017dd97bc` | [1](../../../pool/pages/legacy-7881d1c4c9aa.md) |
 | 2021 | [Elastic Properties Measurement Using Guided Acoustic Waves](https://doi.org/10.3390/s21196675)  | `acoustic-cda39dc1a2de` | [1](../../../pool/pages/legacy-f205647a7c32.md) |
@@ -94,6 +93,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2024 | [X-ray Diffraction by Surface Acoustic Waves at the Laboratory X-ray Source](https://doi.org/10.1088/1742-6596/2924/1/012018)  | `acoustic-653a78477288` | — |
 | 2023 | [A Comprehensive Review of Surface Acoustic Wave-Enabled Acoustic Droplet Ejection Technology and Its Applications](https://doi.org/10.3390/mi14081543)  | `acoustic-e087aaf83502` | — |
 | 2023 | [A Simulated Investigation of Lithium Niobate Orientation Effects on Standing Acoustic Waves](https://doi.org/10.3390/s23198317)  | `acoustic-d62a05c6273d` | — |
+| 2023 | [Acoustic Waves in Piezoelectric Layered Structure for Selective Detection of Liquid Viscosity](https://doi.org/10.3390/s23177329)  | `acoustic-752356913b69` | [1](../../../pool/pages/legacy-6a6e2e92988d.md) |
 | 2023 | [Backward Acoustic Waves in Piezoelectric Plates: Possible Application as Base for Liquid Sensors](https://doi.org/10.3390/s23020648)  | `acoustic-05f0fb2c2b1a` | — |
 | 2023 | [Computational Fluid Dynamic Simulation of Leakage Acoustic Waves Propagation Model for Gas Pipelines](https://doi.org/10.3390/en16020615)  | `acoustic-f8461e042445` | — |
 | 2023 | [Damping and Dispersion of Non-Adiabatic Acoustic Waves in a High-Temperature Plasma: A Radiative-Loss Function](https://doi.org/10.3390/physics5010017)  | `acoustic-9dcf781ef8a0` | — |

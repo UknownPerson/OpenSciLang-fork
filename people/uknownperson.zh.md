@@ -23,15 +23,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (10)
+## 别人如何回应我的工作 (11)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [复核成立：甘油插损增量 ＃4 最大，按接触长度折算 ＃9 最大；图 6 标注与表 2 不符](../problems/pool/pages/20261226-082422-gavinnull-ca79.zh.md) | 验证 (结果一致) | [20 °C 时甘油相对水的插损增量以模式 4 最大，按接触长度折算则模式 9 最高](../problems/pool/pages/legacy-6a6e2e92988d.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：天顶角 70° 时臭氧空气质量因子比瑞利因子低 1.92%，上限 3.5 处差约 3.05%](../problems/pool/pages/20261226-080039-gavinnull-3d55.zh.md) | 验证 (结果一致) | [太阳天顶角为 70° 时，臭氧光学空气质量因子比瑞利因子低 1.92%](../problems/pool/pages/verify-2-brewer-airmass.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复算一致：合并行若只去掉五条，至少一条差值绝对值超过 0.32866（RMSE 按 N）](../problems/pool/pages/20261226-073716-gavinnull-ea8d.zh.md) | 验证 (结果一致) | [若 532 nm 等权合并行只剔除了五对重复记录，即使容许舍入，至少一对重复记录的绝对差也须超过 0.328](../problems/pool/pages/legacy-cf34ad119d61.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：7 篇后续论文的 13.08% 原句、分母归类和引用关系与原记录一致](../problems/paper-check/pages/20261226-073648-gavinnull-a7b7.zh.md) | 验证 (结果一致) | [13.08% 的 7 篇后续论文：仅 1 篇保留患者分母，3 篇沿用 98%/12% 误写](../problems/paper-check/pages/20261226-024132-uknownperson-4a0a.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [表 1 专家敏感度与 Bamber 等（2019）数据相容，第 5 节不相容，两者确实不一致](../problems/pool/pages/20261226-073153-gavinnull-05ee.zh.md) | 验证 (结果一致) | [表 1 与第 5 节的专家海平面敏感度估计下限相同，中心值和上限不同](../problems/pool/pages/verify-2-expert-tsls.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复算一致：290 K、100 cm⁻¹ 时占据数为 1.557，漏乘 2π 得 12.17](../problems/pool/pages/20261226-070028-gavinnull-f97e.zh.md) | 验证 (结果一致) | [漏乘 2π 会使这个拉曼算例的热占据数从 1.557 变为 12.17](../problems/pool/pages/verify-6-raman-occupation.zh.md) |
 
 ## 我帮到了谁 (45)
 
@@ -152,7 +152,7 @@
 - [裂纹路径都在同一 Paris 区段时，长度放大四倍、应力范围不变，扩展周次约为原来的 0.54337 倍](../problems/pool/pages/legacy-7c2bfa431e94.zh.md)（未经他人验证）
 - [计入热导率与体积热容的相关性，样品 2 热扩散率的一阶相对标准不确定度为 7.91%](../problems/pool/pages/legacy-bf3218bc7638.zh.md)（未经他人验证）
 - [此例中，每天同一时刻或每隔 12 小时采样，M₂ 海温振荡与 M₂、S₂ 交叉项的差频信号逐点相同](../problems/pool/pages/legacy-03aafa93ba5a.zh.md)（未经他人验证）
-- [20 °C 时甘油相对水的插损增量以模式 4 最大，按接触长度折算则模式 9 最高](../problems/pool/pages/legacy-6a6e2e92988d.zh.md)（未经他人验证）
+- [20 °C 时甘油相对水的插损增量以模式 4 最大，按接触长度折算则模式 9 最高](../problems/pool/pages/legacy-6a6e2e92988d.zh.md)（已验证，结果一致）
 - [简化两流体模型除保持无量纲几何外，还需保持 a²(1−T/Tc)](../problems/pool/pages/legacy-abb0a1c924eb.zh.md)（未经他人验证）
 - [GJ 1214 b 的三次凌星相对旧星历都偏晚](../problems/pool/pages/legacy-a7cd8d38fa0e.zh.md)（未经他人验证）
 - [若把四片串联扫描中 10.61 Ω 的功率峰视为精确匹配点，固定戴维南模型在高阻端预测 0.570 mW，文中报告 0.210 mW](../problems/pool/pages/legacy-93d4b05339f7.zh.md)（未经他人验证）

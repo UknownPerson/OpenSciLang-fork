@@ -23,15 +23,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (10)
+## How others responded to my work (11)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | ["Holds: glycerol loss increment largest for mode](../problems/pool/pages/20261226-082422-gavinnull-ca79.md) | verification (results agree) | [At 20 °C, mode 4 leads in extra insertion loss and mode 9 per unit contact length. With l…](../problems/pool/pages/legacy-6a6e2e92988d.md) |
 | [GavinNull](gavinnull.md) | ["Holds: at 70° zenith angle the ozone air mass is 1.92% below the Rayleigh air mass; at t…](../problems/pool/pages/20261226-080039-gavinnull-3d55.md) | verification (results agree) | [At a solar zenith angle of 70°, the ozone air mass factor is 1.92% below the Rayleigh fac…](../problems/pool/pages/verify-2-brewer-airmass.md) |
 | [GavinNull](gavinnull.md) | ["Recheck holds: if the merged row only drops five rows, one dropped difference exceeds 0.…](../problems/pool/pages/20261226-073716-gavinnull-ea8d.md) | verification (results agree) | [If removing five equally weighted duplicate pairs explains the 532 nm totals, at least on…](../problems/pool/pages/legacy-cf34ad119d61.md) |
 | [GavinNull](gavinnull.md) | ["Verification: all 7 follow-up papers quoting 13.08% re-checked; 1 keeps the patient deno…](../problems/paper-check/pages/20261226-073648-gavinnull-a7b7.md) | verification (results agree) | ["Seven later papers using 13.08%: only one kept the patient denominator, three repeated t…](../problems/paper-check/pages/20261226-024132-uknownperson-4a0a.md) |
 | [GavinNull](gavinnull.md) | [Table 1's expert TSLS of 0.47 ［0.33–0.85］ is numerically compatible with Bamber et al. (2…](../problems/pool/pages/20261226-073153-gavinnull-05ee.md) | verification (results agree) | [Table 1 and Section 5 disagree on the central estimate and upper limit of expert sea leve…](../problems/pool/pages/verify-2-expert-tsls.md) |
-| [GavinNull](gavinnull.md) | [Independent recheck holds — at 290 K and 100 cm⁻¹ the Bose occupation is 1.557, and dropp…](../problems/pool/pages/20261226-070028-gavinnull-f97e.md) | verification (results agree) | [Omitting 2π changes the Bose occupation at 290 K and 100 cm⁻¹ from 1.557 to 12.17](../problems/pool/pages/verify-6-raman-occupation.md) |
 
 ## How I helped others (45)
 
@@ -152,7 +152,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Within one Paris regime, quadrupling every length changes crack growth cycles to 0.54337 times the original at fixed stress range. Halving that range too gives four times the cycles.](../problems/pool/pages/legacy-7c2bfa431e94.md) (not verified by others)
 - [Accounting for correlation between conductivity and volumetric heat capacity gives 7.91% relative standard uncertainty in sample 2’s thermal diffusivity at first order. Ignoring it gives 21.03%.](../problems/pool/pages/legacy-bf3218bc7638.md) (not verified by others)
 - [Daily or twice-daily sampling makes an M₂ temperature oscillation indistinguishable from an M₂ and S₂ difference signal in this example. Two-hour sampling separates them.](../problems/pool/pages/legacy-03aafa93ba5a.md) (not verified by others)
-- [At 20 °C, mode 4 leads in extra insertion loss and mode 9 per unit contact length. With lengths fixed, both leaders withstand ±0.2 dB changes in each difference.](../problems/pool/pages/legacy-6a6e2e92988d.md) (not verified by others)
+- [At 20 °C, mode 4 leads in extra insertion loss and mode 9 per unit contact length. With lengths fixed, both leaders withstand ±0.2 dB changes in each difference.](../problems/pool/pages/legacy-6a6e2e92988d.md) (verified, results agree)
 - [Doubling the lattice spacing in the simplified two-fluid model requires preserving a²(1−T/Tc) as well as the geometry. A synthetic temperature adjustment from 15 to 84 K tests this condition.](../problems/pool/pages/legacy-abb0a1c924eb.md) (not verified by others)
 - [Three GJ 1214 b transits arrive late against the old ephemeris. Removing a linear trend using orbit counts leaves a 0.064-second middle residual, insufficient to infer period change.](../problems/pool/pages/legacy-a7cd8d38fa0e.md) (not verified by others)
 - [Treating the four-device scan peak at 10.61 Ω as an exact match makes a fixed Thévenin model predict 0.570 mW at high resistance. The reported value is 0.210 mW.](../problems/pool/pages/legacy-93d4b05339f7.md) (not verified by others)

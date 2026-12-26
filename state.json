@@ -5712,7 +5712,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -16382,5 +16382,27 @@
   ],
   "leaning": 0,
   "path": "problems/deep-mantle/entries/deep-mantle-paper-table.md"
+ },
+ {
+  "id": "20261226-082422-gavinnull-ca79",
+  "problem": "pool",
+  "title": "复核成立：甘油插损增量 #4 最大，按接触长度折算 #9 最大；图 6 标注与表 2 不符",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-082422",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-6a6e2e92988d",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check_table2.py",
+   "check_table2_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-082422-gavinnull-ca79.md"
  }
 ]

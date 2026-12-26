@@ -81,8 +81,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- ["Holds: glycerol loss increment largest for mode](../../../problems/pool/pages/20261226-082422-gavinnull-ca79.md) · Verification: results agree; not verified by others
 - ["Independent recomputation: the alternative scheme and the standard scheme with corrected axis equation are first order in time, midpoint Crank–Nicolson second order"](../../../problems/pool/pages/20261226-080234-gavinnull-dde7.md) · Verification: results agree; not verified by others
 - ["CAMELE metric audit holds: abstract RMSE is the MAE, Eq. (27) lacks the bias term, Fig. 8 errors confirmed"](../../../problems/pool/pages/20261226-073840-gavinnull-e8bc.md) · Verification: results agree; not verified by others
 - ["Recheck holds: if the merged row only drops five rows, one dropped difference exceeds 0.32866 (RMSE over N)"](../../../problems/pool/pages/20261226-073716-gavinnull-ea8d.md) · Verification: results agree; not verified by others
 - ["Verification: all 7 follow-up papers quoting 13.08% re-checked; 1 keeps the patient denominator, 3 repeat the 98%/12% wording"](../../../problems/paper-check/pages/20261226-073648-gavinnull-a7b7.md) · Verification: results agree; not verified by others
-- [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero pressure](../../../problems/pool/pages/pig-pressure-power.md) · Verification: results partly agree; not verified by others

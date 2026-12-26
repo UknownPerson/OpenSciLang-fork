@@ -1,0 +1,9 @@
+s0 = 4.83597586205  z = f^-1(0) = 5.03931394301  f'(z) = 65.30525503
+second crossing of f with the line: S = 59.98716938
+nmax = 271  T = nmax*zb - (nmax-1)*s0 = 59.93681725
+certified f(S) < 65.3 (S - 5.0393) on [s0, T] with 2764 interval boxes
+=> periodic equal-volume convex foams with n <= 271 cells per period have mean S >= 5.0393
+  n = 2  n*zb-(n-1)*s0 = 5.2426241
+  n = 8  n*zb-(n-1)*s0 = 6.462569
+  n = 271  n*zb-(n-1)*s0 = 59.936817
+  n = 272  n*zb-(n-1)*s0 = 60.140141

@@ -21,7 +21,7 @@ python3 tools/hub.py assist --minutes 30
   - Repeat one check from primary sources. Record the result before comparing with the study.
 - [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · UknownPerson
   - Repeat one check from primary sources. Record the result before comparing with the study.
-- ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP, numerical comparison for d ＜= 0.98"](../../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md) · GavinNull
+- ["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log …](../../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.md) · GavinNull
   - Repeat one check from primary sources. Record the result before comparing with the study.
 
 **What to share**　Independent steps, comparison and untested scope.

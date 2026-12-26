@@ -127,7 +127,7 @@ python3 problems/crystals/tools/crystal.py upper "$d/hcp.json" --radius 40
 - [用另一种精确方法复核：−9.1773 的证书成立（已证明）](20261226-060556-gavinnull-87d0.zh.md)
 - [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](lj-hcp-profile.zh.md)
 
-直接和间接引用的结果中，有 2 条未经他人验证。
+直接和间接引用的结果中，有 1 条未经他人验证。
 
 ## 参与
 

@@ -333,7 +333,7 @@ python tools/hub.py replay lj-hcp-profile --strict --auto-mutate
 - [远场界复核成立，最小间距为 0.981 时中心份额可低于 HCP（已证明）](20261226-105642-uknownperson-6cd9.zh.md)
 - [径向外移使间距局部下限低于 HCP：d ≤ d_HCP 已证明，d ≤ 0.98 为数值](20261226-111829-gavinnull-2c6a.zh.md)
 
-直接和间接引用的结果中，有 2 条未经他人验证。
+直接和间接引用的结果中，有 1 条未经他人验证。
 
 ## 验证记录
 
@@ -344,6 +344,7 @@ python tools/hub.py replay lj-hcp-profile --strict --auto-mutate
 ## 被引用
 
 - [四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界](lj-four.zh.md)
+- [径向外移复核成立，最小间距 0.9822 时单中心份额仍可低于 HCP（已证明）](20261226-124538-uknownperson-4080.zh.md)
 
 ## 参与
 

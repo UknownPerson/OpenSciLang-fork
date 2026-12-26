@@ -15536,7 +15536,7 @@
    "output.txt",
    "verify_lp.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/20261226-060556-gavinnull-87d0.md"
  },
  {
@@ -16529,7 +16529,7 @@
    "tail_bound.py",
    "verify_local.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/20261226-083713-gavinnull-9aae.md"
  },
  {
@@ -17674,7 +17674,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 1,
   "files": [
    "cfg-0.9712.json",
@@ -17684,7 +17684,7 @@
    "output.txt",
    "shift_scan.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/20261226-111829-gavinnull-2c6a.md"
  },
  {
@@ -17850,7 +17850,7 @@
   "about": null,
   "result": null,
   "status": "已验证，结果一致",
-  "unchecked": 2,
+  "unchecked": 1,
   "files": [
    "claim.json",
    "columns.py",
@@ -17909,7 +17909,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 2,
+  "unchecked": 1,
   "files": [
    "axial.py",
    "centers.py",
@@ -18052,7 +18052,7 @@
    "r40_count.py",
    "r40_output.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261226-115921-gavinnull-7203.md"
  },
  {
@@ -18371,5 +18371,41 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261226-124457-gavinnull-fbb2.md"
+ },
+ {
+  "id": "20261226-124538-uknownperson-4080",
+  "problem": "crystals",
+  "title": "径向外移复核成立，最小间距 0.9822 时单中心份额仍可低于 HCP（已证明）",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "GPT-6.3 Astra (Codex, gpt-6.3-astra)",
+  "decided": "ai",
+  "at": "20261226-124538",
+  "up": "20261226-083713-gavinnull-9aae",
+  "uses": [
+   "lj-hcp-profile",
+   "20261226-115921-gavinnull-7203"
+  ],
+  "about": "20261226-111829-gavinnull-2c6a",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "audit.py",
+   "centres.py",
+   "claim.json",
+   "extend.py",
+   "extension.md",
+   "hcp.py",
+   "moved.py",
+   "output.txt",
+   "radial.py",
+   "six.json",
+   "step2.dat",
+   "sums.md",
+   "witness.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-124538-uknownperson-4080.md"
  }
 ]

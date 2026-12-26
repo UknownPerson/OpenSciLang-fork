@@ -1,0 +1,113 @@
+== python harmonic.py --control n6 n20 tip4p-n90
+monomer rotational constants (cm^-1): [27.431 14.595  9.526]
+problems/ice/files/ice-baseline/n6.xyz: E=-197.7805 resid=1.2e-05 removed |nu|max=0.02 max|dnu| h=1e-4 vs 1e-3: 0.001 cm-1; v.H.v FD-energy vs Hessian: 140.918/140.918, 113.060/113.060, 123.875/123.875
+  lowest/highest internal wavenumbers: [37.5  49.97 71.98] [759.7 817.7 892.3]
+problems/ice/files/ice-baseline/n20.xyz: E=-872.9887 resid=7.7e-06 removed |nu|max=0.01 max|dnu| h=1e-4 vs 1e-3: 0.001 cm-1; v.H.v FD-energy vs Hessian: 209.718/209.718, 194.617/194.617, 218.415/218.415
+  lowest/highest internal wavenumbers: [31.77 32.86 37.17] [903.5 963.7 975.5]
+problems/ice/files/ice-baseline/tip4p-n90.xyz: E=-4396.5961 resid=1.8e-05 removed |nu|max=0.01 max|dnu| h=1e-4 vs 1e-3: 0.001 cm-1; v.H.v FD-energy vs Hessian: 234.805/234.804, 201.138/201.138, 231.504/231.503
+  lowest/highest internal wavenumbers: [24.41 24.86 25.89] [975.5 983.8 996.8]
+== python gaps.py harmonic-out.txt
+model n | lowest-E pair: dE dE+ZPE dF50 dF100 dF150 dF150(D2O) | lowest-F150 pair: dF150 (files)
+tip4p 90 | +54.3 +39.0 +37.0 +32.3 +26.9 +29.3 | +28.3 (tip4p-n90-ice.xyz, tip4p-n90-earlier.xyz)
+tip4p 123 | +21.3 +22.5 +20.8 +17.5 +14.1 +13.5 | +14.1 (tip4p-n123-ice.xyz, tip4p-n123.xyz)
+tip4p 150 | +16.7 +3.5 +1.3 -3.9 -10.1 -8.4 | -15.2 (tip4p-n150-ice.xyz, tip4p-n150.xyz)
+tip4p 175 | -42.5 -42.3 -43.8 -47.2 -50.8 -51.4 | -40.9 (tip4p-n175-ice-from-tip4p-ice.xyz, tip4p-n175.xyz)
+tip4p 200 | -51.6 -44.4 -47.4 -53.8 -60.5 -63.3 | -58.3 (tip4p-n200-ice.xyz, tip4p-n200.xyz)
+tip4p 293 | -280.9 -208.5 -211.8 -217.8 -222.6 -239.3 | -222.6 (tip4p-n293-ice.xyz, tip4p-n293.xyz)
+tip4p-2005 90 | +64.0 +47.6 +45.6 +41.1 +35.6 +38.2 | +35.6 (tip4p-2005-n90-ice.xyz, tip4p-2005-n90.xyz)
+tip4p-2005 123 | +27.9 +28.7 +27.0 +23.6 +20.1 +19.4 | +20.1 (tip4p-2005-n123-ice.xyz, tip4p-2005-n123.xyz)
+tip4p-2005 150 | +23.2 +9.1 +7.0 +1.8 -4.4 -2.6 | -11.6 (tip4p-2005-n150-ice.xyz, tip4p-2005-n150.xyz)
+tip4p-2005 175 | -40.5 -41.0 -42.5 -45.9 -49.6 -50.1 | -40.5 (tip4p-2005-n175-ice-from-tip4p-ice.xyz, tip4p-2005-n175.xyz)
+tip4p-2005 200 | -47.5 -40.7 -43.6 -50.1 -57.1 -59.9 | -57.1 (tip4p-2005-n200-ice.xyz, tip4p-2005-n200.xyz)
+tip4p-2005 293 | -290.7 -216.7 -219.9 -226.2 -231.4 -248.9 | -231.4 (tip4p-2005-n293-ice.xyz, tip4p-2005-n293.xyz)
+tip4p-ice 90 | +72.3 +55.0 +53.1 +48.6 +43.2 +46.0 | +43.2 (tip4p-ice-n90-ice.xyz, tip4p-ice-n90.xyz)
+tip4p-ice 123 | +33.1 +33.7 +32.0 +28.5 +24.9 +24.3 | +24.9 (tip4p-ice-n123-ice.xyz, tip4p-ice-n123.xyz)
+tip4p-ice 150 | +28.1 +13.3 +11.3 +6.1 -0.1 +1.9 | -8.1 (tip4p-ice-n150-ice-from-tip4p.xyz, tip4p-ice-n150.xyz)
+tip4p-ice 175 | -40.6 -41.4 -42.9 -46.3 -50.1 -50.6 | -41.7 (tip4p-ice-n175-ice.xyz, tip4p-ice-n175-from-tip4p.xyz)
+tip4p-ice 200 | -46.4 -39.8 -42.6 -49.2 -56.2 -59.1 | -56.2 (tip4p-ice-n200-ice.xyz, tip4p-ice-n200.xyz)
+tip4p-ice 293 | -306.7 -230.3 -233.5 -239.9 -245.4 -263.6 | -245.4 (tip4p-ice-n293-ice.xyz, tip4p-ice-n293.xyz)
+== python fit.py water-check-tip4p.txt tip4p-n90-samples-noice.txt tip4p-n90-samples-ice.txt
+distinct minima: 23  (with ice core >= 10: 5)
+E ZPE F50 F100 F150 core hbonds source
+-4396.5961 1327.136 1309.772 1255.364 1164.941 0 166 tip4p-n90-samples-noice.txt
+-4379.6332 1320.673 1302.840 1247.327 1155.505 0 165 tip4p-n90-samples-noice.txt
+-4378.0434 1321.177 1303.661 1248.754 1157.579 0 165 tip4p-n90-samples-noice.txt
+-4374.6913 1319.559 1302.027 1247.110 1155.941 0 165 tip4p-n90-samples-noice.txt
+-4373.1900 1320.672 1303.087 1248.013 1156.657 0 165 tip4p-n90-samples-noice.txt
+-4372.5745 1319.450 1302.024 1247.359 1156.478 0 166 tip4p-n90-samples-noice.txt
+-4364.2744 1317.687 1300.093 1244.972 1153.504 0 164 tip4p-n90-samples-noice.txt
+-4361.2813 1321.674 1304.351 1249.961 1159.415 0 165 tip4p-n90-samples-noice.txt
+-4354.8605 1316.036 1298.168 1242.603 1150.640 0 164 tip4p-n90-samples-noice.txt
+-4353.5167 1317.755 1300.100 1244.845 1153.249 0 165 tip4p-n90-samples-noice.txt
+-4348.7030 1315.958 1297.960 1242.064 1149.784 0 165 tip4p-n90-samples-noice.txt
+-4346.5122 1317.418 1299.637 1244.125 1152.173 1 165 tip4p-n90-samples-noice.txt
+-4342.2518 1311.775 1292.405 1233.364 1137.451 12 161 tip4p-n90-samples-ice.txt
+-4340.0861 1312.181 1293.990 1237.621 1144.669 0 163 tip4p-n90-samples-noice.txt
+-4338.0095 1313.256 1293.659 1234.215 1137.899 14 161 tip4p-n90-samples-ice.txt
+-4334.5733 1309.132 1289.796 1230.772 1134.822 12 161 tip4p-n90-samples-ice.txt
+-4322.8840 1307.950 1288.421 1228.993 1132.568 8 160 tip4p-n90-samples-ice.txt
+-4316.2196 1305.402 1285.507 1225.347 1128.044 10 160 tip4p-n90-samples-ice.txt
+-4313.8472 1306.025 1286.591 1227.297 1130.948 6 161 tip4p-n90-samples-ice.txt
+-4311.5703 1305.885 1286.233 1226.526 1129.734 11 161 tip4p-n90-samples-ice.txt
+-4300.5355 1302.496 1282.606 1222.450 1125.072 3 161 tip4p-n90-samples-ice.txt
+-4285.4237 1299.638 1279.629 1219.384 1121.870 8 159 tip4p-n90-samples-ice.txt
+-4285.1754 1299.137 1279.363 1219.201 1121.679 7 160 tip4p-n90-samples-ice.txt
+fit: no ice core; compare: ice core
+ZPE: slope -0.242 +- 0.011 per kJ/mol, residual standard error (no ice, n-2) 1.55, rms residual (n) 1.46; compared minima residual mean -0.94 (min -2.37, max +0.92, n=5)
+F50: slope -0.270 +- 0.013 per kJ/mol, residual standard error (no ice, n-2) 1.78, rms residual (n) 1.68; compared minima residual mean -1.75 (min -3.11, max -0.18, n=5)
+F100: slope -0.333 +- 0.018 per kJ/mol, residual standard error (no ice, n-2) 2.41, rms residual (n) 2.27; compared minima residual mean -3.56 (min -4.84, max -1.43, n=5)
+F150: slope -0.408 +- 0.023 per kJ/mol, residual standard error (no ice, n-2) 3.21, rms residual (n) 3.03; compared minima residual mean -5.56 (min -7.30, max -2.50, n=5)
+  F150: residual of start -1.97; dE* = (r_start - mean)/(1+b) = +6.06 (with r_start = 0: +9.39)
+  F150: starting pair dE +54.3443, dF150 -27.490, b*dE -22.17, remainder dF150 - b*dE -5.32
+  F150: compared minima with core >= 10: residual mean -5.56 (n=5)
+  F150 = a + b E + c HB: b -0.242, c +2.610; compared minima residual mean -1.49 (n=5)
+fit: minima from tip4p-n90-samples-noice.txt; compare: all others
+ZPE: slope -0.200 +- 0.030 per kJ/mol, residual standard error (no ice, n-2) 1.68, rms residual (n) 1.54; compared minima residual mean -2.97 (min -3.92, max -0.38, n=10)
+F50: slope -0.211 +- 0.033 per kJ/mol, residual standard error (no ice, n-2) 1.80, rms residual (n) 1.66; compared minima residual mean -4.40 (min -5.56, max -2.02, n=10)
+F100: slope -0.237 +- 0.038 per kJ/mol, residual standard error (no ice, n-2) 2.12, rms residual (n) 1.95; compared minima residual mean -7.58 (min -9.26, max -5.56, n=10)
+F150: slope -0.270 +- 0.046 per kJ/mol, residual standard error (no ice, n-2) 2.54, rms residual (n) 2.33; compared minima residual mean -11.16 (min -13.44, max -9.48, n=10)
+  F150: residual of start +1.72; dE* = (r_start - mean)/(1+b) = +17.66 (with r_start = 0: +15.30)
+  F150: starting pair dE +54.3443, dF150 -27.490, b*dE -14.69, remainder dF150 - b*dE -12.80
+  F150: compared minima with core >= 10: residual mean -11.23 (n=5)
+  F150: compared minima with core < 10: residual mean -11.10 (n=5)
+  F150 = a + b E + c HB: b -0.196, c +2.306; compared minima residual mean -4.87 (n=10)
+== python fit.py water-check-tip4p-ice.txt tip4p-ice-n90-samples-noice.txt tip4p-ice-n90-samples-ice.txt
+distinct minima: 18  (with ice core >= 10: 6)
+E ZPE F50 F100 F150 core hbonds source
+-5310.5754 1444.996 1428.751 1378.257 1294.130 0 166 tip4p-ice-n90-samples-noice.txt
+-5296.3082 1442.605 1426.186 1375.192 1290.408 0 165 tip4p-ice-n90-samples-noice.txt
+-5290.0244 1439.652 1423.251 1372.250 1287.386 0 165 tip4p-ice-n90-samples-noice.txt
+-5284.2946 1442.528 1426.148 1375.315 1290.718 0 165 tip4p-ice-n90-samples-noice.txt
+-5259.3347 1435.497 1418.864 1367.310 1281.758 0 165 tip4p-ice-n90-samples-noice.txt
+-5238.2649 1427.675 1409.550 1354.543 1265.002 12 161 tip4p-ice-n90-samples-ice.txt
+-5234.5325 1428.407 1411.743 1360.139 1274.407 1 164 tip4p-ice-n90-samples-noice.txt
+-5228.4787 1425.283 1407.125 1351.984 1262.227 12 161 tip4p-ice-n90-samples-ice.txt
+-5227.1701 1425.438 1407.191 1351.920 1262.026 11 162 tip4p-ice-n90-samples-ice.txt
+-5225.8900 1426.347 1408.141 1353.133 1263.645 4 162 tip4p-ice-n90-samples-ice.txt
+-5217.1384 1426.651 1408.239 1352.654 1262.475 12 161 tip4p-ice-n90-samples-ice.txt
+-5215.6313 1423.564 1405.281 1349.890 1259.849 9 160 tip4p-ice-n90-samples-ice.txt
+-5210.2566 1422.472 1404.146 1348.755 1258.728 11 162 tip4p-ice-n90-samples-ice.txt
+-5209.8030 1425.493 1407.451 1352.608 1263.219 10 161 tip4p-ice-n90-samples-ice.txt
+-5208.9205 1424.583 1406.313 1350.995 1261.057 9 160 tip4p-ice-n90-samples-ice.txt
+-5180.5670 1414.739 1396.109 1340.078 1249.142 4 160 tip4p-ice-n90-samples-ice.txt
+-5171.9473 1411.581 1392.917 1336.619 1245.304 2 160 tip4p-ice-n90-samples-ice.txt
+-5144.7801 1407.521 1388.316 1330.822 1238.070 7 159 tip4p-ice-n90-samples-ice.txt
+fit: no ice core; compare: ice core
+ZPE: slope -0.237 +- 0.008 per kJ/mol, residual standard error (no ice, n-2) 1.51, rms residual (n) 1.38; compared minima residual mean +0.17 (min -1.62, max +3.01, n=6)
+F50: slope -0.257 +- 0.009 per kJ/mol, residual standard error (no ice, n-2) 1.60, rms residual (n) 1.46; compared minima residual mean -0.29 (min -2.23, max +2.97, n=6)
+F100: slope -0.303 +- 0.012 per kJ/mol, residual standard error (no ice, n-2) 2.07, rms residual (n) 1.89; compared minima residual mean -1.37 (min -3.87, max +2.81, n=6)
+F150: slope -0.359 +- 0.016 per kJ/mol, residual standard error (no ice, n-2) 2.83, rms residual (n) 2.59; compared minima residual mean -2.57 (min -5.74, max +2.70, n=6)
+  F150: residual of start -2.59; dE* = (r_start - mean)/(1+b) = -0.03 (with r_start = 0: +4.01)
+  F150: starting pair dE +72.3105, dF150 -29.128, b*dE -25.97, remainder dF150 - b*dE -3.16
+  F150: compared minima with core >= 10: residual mean -2.57 (n=6)
+  F150 = a + b E + c HB: b -0.273, c +1.855; compared minima residual mean -1.40 (n=6)
+fit: minima from tip4p-ice-n90-samples-noice.txt; compare: all others
+ZPE: slope -0.215 +- 0.027 per kJ/mol, residual standard error (no ice, n-2) 1.65, rms residual (n) 1.34; compared minima residual mean -1.59 (min -4.36, max +1.43, n=12)
+F50: slope -0.220 +- 0.027 per kJ/mol, residual standard error (no ice, n-2) 1.65, rms residual (n) 1.35; compared minima residual mean -3.11 (min -5.97, max +0.23, n=12)
+F100: slope -0.234 +- 0.027 per kJ/mol, residual standard error (no ice, n-2) 1.69, rms residual (n) 1.38; compared minima residual mean -6.55 (min -9.65, max -2.53, n=12)
+F150: slope -0.255 +- 0.029 per kJ/mol, residual standard error (no ice, n-2) 1.80, rms residual (n) 1.47; compared minima residual mean -10.39 (min -14.12, max -5.56, n=12)
+  F150: residual of start -0.35; dE* = (r_start - mean)/(1+b) = +13.48 (with r_start = 0: +13.94)
+  F150: starting pair dE +72.3105, dF150 -29.128, b*dE -18.44, remainder dF150 - b*dE -10.69
+  F150: compared minima with core >= 10: residual mean -9.57 (n=6)
+  F150: compared minima with core < 10: residual mean -11.21 (n=6)
+  F150 = a + b E + c HB: b -0.241, c +0.683; compared minima residual mean -8.48 (n=12)

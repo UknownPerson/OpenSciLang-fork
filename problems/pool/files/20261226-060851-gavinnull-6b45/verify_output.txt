@@ -1,0 +1,64 @@
+== 1. Eq. (3) two-point inversion vs printed Eq. (4) ==
+cars   k_Eq3=0.047947 [0.03987,0.05608] k_print=0.0240 k_Eq3/2=0.023974 P_Eq3=2.4289 P_print=2.43 P_Eq3*sqrt(2pi)=6.088
+       printed Eq.(4) at 2 m, 4 m = 2.415, 2.092  (Eq. 3: 2.4, 1.8; +0.6%, +16.2%)
+       1% heights: h+sqrt(ln100/k_Eq3)=11.30  h+sqrt(ln100/k_print)=15.35  sqrt(ln100/k_print)=13.85  printed l=13.56
+mid    k_Eq3=0.235475 [0.22853,0.24253] k_print=0.1180 k_Eq3/2=0.117738 P_Eq3=6.2146 P_print=15.58 P_Eq3*sqrt(2pi)=15.578
+       printed Eq.(4) at 2 m, 4 m = 15.562, 9.259  (Eq. 3: 6.2, 2.2; +151.0%, +320.9%)
+       1% heights: h+sqrt(ln100/k_Eq3)=6.32  h+sqrt(ln100/k_print)=8.15  sqrt(ln100/k_print)=6.25  printed l=6.25
+trucks k_Eq3=0.072277 [0.07096,0.07359] k_print=0.0361 k_Eq3/2=0.036138 P_Eq3=20.4178 P_print=20.43 P_Eq3*sqrt(2pi)=51.180
+       printed Eq.(4) at 2 m, 4 m = 17.397, 20.421  (Eq. 3: 14.8, 20.4; +17.5%, +0.1%)
+       1% heights: h+sqrt(ln100/k_Eq3)=12.09  h+sqrt(ln100/k_print)=15.40  sqrt(ln100/k_print)=11.29  printed l=11.28
+
+== 2. Fig. 4(b): ln K vs -(z-h)^2 for single-class curves ==
+Eq. (8): K = 0.4*l*sqrt(E), so a single-class K decays as exp(-(k_E/2)(z-h)^2); k_E = 2*slope.
+cars   n=9 z=1.0-17.5 m slope=0.01196 R2=0.99998 2*slope=0.02392 2*slope/k_print=0.997 2*slope/k_Eq3=0.499
+       RMSE(K) with exponent in K = k_print/2: 0.026; = k_Eq3/2: 1.770; = k_print (sqrt ignored): 1.771
+mid    n=14 z=0.5-8.0 m slope=0.05815 R2=0.99993 2*slope=0.11630 2*slope/k_print=0.986 2*slope/k_Eq3=0.494
+       RMSE(K) with exponent in K = k_print/2: 0.032; = k_Eq3/2: 1.477; = k_print (sqrt ignored): 1.482
+trucks n=32 z=0.5-17.5 m slope=0.01804 R2=0.99998 2*slope=0.03607 2*slope/k_print=0.999 2*slope/k_Eq3=0.499
+       RMSE(K) with exponent in K = k_print/2: 0.029; = k_Eq3/2: 3.835; = k_print (sqrt ignored): 3.830
+
+== 3. Fig. 4(b) combined curve: mid-sized prefactor 15.58 vs 6.2146 ==
+P_m*F_m is fixed by the mid-only peak, so P_m enters only through the lbar weights.
+P_m=15.5800: F={'cars': 17.937, 'mid': 1.244, 'trucks': 2.164} lbar=12.903 RMSE=0.293 max|res|=0.484 positive=34/34
+P_m=6.2146: F={'cars': 17.937, 'mid': 3.12, 'trucks': 2.164} lbar=12.365 RMSE=1.702 max|res|=2.608 positive=34/34
+best-fit P_m (all points): 21.66, RMSE=0.036
+fit on alternate points: P_m=21.80, held-out RMSE=0.036
+fit on alternate points: P_m=21.51, held-out RMSE=0.038
+
+== 4. Lowest model layer [0, 49.8 m] mean of Eq. (8), fleet 89.9/4.8/5.3 % (p. 12296) ==
+fleet: printed/Eq.(3)-consistent (l fixed) = 1.338
+mid only: printed/Eq.(3)-consistent (l fixed) = 2.022
+
+== 5. Eq. (13), p. 12301 ==
+TKE=2.43*3.08=7.4844 (text 7.48); Eq.(13) with volume/area=1.5 m -> 42.36 kg s-3 (text 84.8; ratio 2.002)
+10x VKT (F_c=30.8): Eq.(13) -> 4235.8 = 100x; text 848 = 10x
+
+== 6. Table 1 (p. 12295): h_q + sqrt(ln100/slope) ==
+Rao 80.5        computed=  3.432 printed=  3.53 diff=+0.098
+Rao 48.3        computed=  4.122 printed=  4.22 diff=+0.098
+Kim lead car    computed=  2.496 printed=  2.50 diff=+0.004
+Kim lead truck  computed=  5.129 printed=  5.13 diff=+0.001
+Kim foll car    computed=  9.414 printed=  9.41 diff=-0.004
+Kim 2nd car     computed=  4.619 printed=  4.60 diff=-0.019
+Kim 2nd truck   computed= 14.637 printed= 14.64 diff=+0.003
+Woodward pr     computed= 17.003 printed= 17.01 diff=+0.007
+Woodward pl     computed= 21.468 printed= 21.46 diff=-0.008
+Woodward tr     computed= 20.703 printed= 20.70 diff=-0.003
+Woodward tl     computed= 23.167 printed= 23.16 diff=-0.007
+Zhang VS1       computed= 41.337 printed= 41.24 diff=-0.097
+Zhang VS2       computed= 31.480 printed= 31.38 diff=-0.100
+Zhang VS3       computed= 26.720 printed= 26.62 diff=-0.100
+Zhang VS4       computed= 30.773 printed= 30.67 diff=-0.103
+Zhang VS5       computed= 37.988 printed= 37.89 diff=-0.098
+
+== 7. Relative changes, Table 2 North America (p. 12305) vs Abstract / Sec. 3.3 ==
+NO2 RMSE   |d|/NoVIT= 20.09%  |d|/VIT= 25.14%
+NO2 MGE    |d|/NoVIT= 16.19%  |d|/VIT= 19.31%
+NO2 IOA    |d|/NoVIT= 18.95%  |d|/VIT= 15.93%
+PM2.5 RMSE |d|/NoVIT=  7.98%  |d|/VIT=  8.67%
+O3 RMSE    |d|/NoVIT=  0.46%  |d|/VIT=  0.46%
+O3 |MB|    |d|/NoVIT= 17.53%  |d|/VIT= 21.25%
+
+== 8. IOA vs (1+COE)/2, Tables 2 and 3 ==
+30 pairs, outside rounding bound 0.00075: [('T3 PM2.5', -0.061, 0.467)]

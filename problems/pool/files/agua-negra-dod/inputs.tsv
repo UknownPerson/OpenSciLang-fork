@@ -1,0 +1,12 @@
+role	filename	bytes	sha256	url
+paper	article.pdf	8798666	ea2de7f85439139127c0a5a1a6fff6e5d811f2135f7ed78a020800ca17a0ae90	https://tc.copernicus.org/articles/20/2257/2026/tc-20-2257-2026.pdf
+supplement	supplement.pdf	2475424	e7007e3feadaaf938ccc8ca2e8751b2ed021ed47cd14b763e10a13597f27b9c1	https://tc.copernicus.org/articles/20/2257/2026/tc-20-2257-2026-supplement.pdf
+manifest	pan988303.tab	374045	75be80644bbb5e91ac2180ed92c1f9f27016f73b73055038b071dadd2b846f13	https://doi.pangaea.de/10.1594/PANGAEA.988303?format=textfile
+outline	IANIGLA_Inventory_OBJECTID_final.zip	89522	bfb3776c6f56a7b6bf39713d58031d59b21833966679720f7297bbf0218a127b	https://download.pangaea.de/dataset/988303/files/IANIGLA_Inventory_OBJECTID_final.zip
+forefield	DGNSS_All.csv	8453	4a962133098abac45bc3b98b2e9f2eba8562fb1f4d2a2d510b8b008e2fd8bc9b	https://download.pangaea.de/dataset/988303/files/DGNSS_All.csv
+19_22T	22T_poly60_19_poly60_nuth_x-0.19_y 0.37_z 1.43_align_diff.tif	25335438	d52e19d03e18efab8cb7d8a28128c898c94d29b1201b2ddf297417f1f15006e1	https://download.pangaea.de/dataset/988303/files/22T_poly60_19_poly60_nuth_x-0.19_y%200.37_z%201.43_align_diff.tif
+22T_23T	23T_poly60_22T_poly60_nuth_x-0.16_y-0.28_z 0.48_align_diff.tif	25543990	5fdf4a5213893e60d7490d75d698ea9b9376a9dc45c8096cfbafa86ed21e0d49	https://download.pangaea.de/dataset/988303/files/23T_poly60_22T_poly60_nuth_x-0.16_y-0.28_z%200.48_align_diff.tif
+23T_24T	24T_poly60_23T_poly60_nuth_x 0.34_y-0.61_z-0.69_align_diff.tif	26659115	08a9b409df1a155683c036e5355db4def614aef9ce7252793843818e8563a099	https://download.pangaea.de/dataset/988303/files/24T_poly60_23T_poly60_nuth_x%200.34_y-0.61_z-0.69_align_diff.tif
+24T_25T	25T_poly60_24T_poly60_nuth_x-0.11_y 0.33_z-0.02_align_diff.tif	29476857	0960911a4db6adbdb8e3969458aad63204fb67e05772dd804f8bf4b9ef750f38	https://download.pangaea.de/dataset/988303/files/25T_poly60_24T_poly60_nuth_x-0.11_y%200.33_z-0.02_align_diff.tif
+19_25T	25T_poly60_19_poly60_nuth_x-0.18_y-0.14_z 1.19_align_diff.tif	29185368	eb62412dabe443740ffc69b73937179d83d3a4eb8799481bac07b7dff4dd8ea9	https://download.pangaea.de/dataset/988303/files/25T_poly60_19_poly60_nuth_x-0.18_y-0.14_z%201.19_align_diff.tif
+19_25B	25B_poly60_19_poly60_nuth_x-0.47_y 0.48_z-0.08_align_diff.tif	28760280	3b461775a084637b43a4b158e63294aaafa163af1b91eb74463211da9255b6eb	https://download.pangaea.de/dataset/988303/files/25B_poly60_19_poly60_nuth_x-0.47_y%200.48_z-0.08_align_diff.tif

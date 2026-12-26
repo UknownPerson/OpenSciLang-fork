@@ -1,0 +1,371 @@
+{
+  "input_hashes": [
+    "bfb3776c6f56a7b6bf39713d58031d59b21833966679720f7297bbf0218a127b",
+    "4a962133098abac45bc3b98b2e9f2eba8562fb1f4d2a2d510b8b008e2fd8bc9b",
+    "75be80644bbb5e91ac2180ed92c1f9f27016f73b73055038b071dadd2b846f13"
+  ],
+  "manifest": {
+    "data_points": 2444,
+    "header_line": 48,
+    "rows": 1222,
+    "unique_names": 1222,
+    "extensions": {
+      ".csv": 1,
+      ".zip": 1,
+      ".tif": 1220
+    },
+    "lines": [
+      274,
+      518,
+      708,
+      996,
+      995,
+      853
+    ],
+    "zip_line": 50,
+    "gnss_line": 49,
+    "comments": [
+      "1 m resolution, based on tristereo Pl\u00e9iades imagery. X = 1 to 81 depending on OBJECTID. B, R, T corresponds to tile. Vertical Surface Changes are time-normalized to full years.",
+      "1 m resolution, based on tristereo Pl\u00e9iades imagery. X = 1 to 81 depending on OBJECTID. B, T corresponds to tile. Vertical Surface Changes are time-normalized to full years."
+    ]
+  },
+  "location": {
+    "glaciers": 19,
+    "stations": 21,
+    "nearest_outline": {
+      "60": 21
+    },
+    "inside": 0,
+    "area_candidates": [
+      60
+    ]
+  },
+  "rasters": [
+    {
+      "file": "22T_poly60_19_poly60_nuth_x-0.19_y 0.37_z 1.43_align_diff.tif",
+      "sha256": "d52e19d03e18efab8cb7d8a28128c898c94d29b1201b2ddf297417f1f15006e1",
+      "days": 1065,
+      "center": {
+        "n": 1095609,
+        "zero": 59,
+        "median": -4.416015625,
+        "mean": -4.2379350660725565,
+        "with_zero": -4.41552734375
+      },
+      "touched": {
+        "n": 1099716,
+        "zero": 59,
+        "median": -4.4033203125,
+        "mean": -4.2236463875602315,
+        "with_zero": -4.40283203125
+      },
+      "envelope": {
+        "fixed": 1091843,
+        "total": 1099775,
+        "free": 7932,
+        "indices0": [
+          541955,
+          541955,
+          549887,
+          549887
+        ],
+        "bounds": [
+          -4.4521484375,
+          -4.40283203125
+        ]
+      },
+      "decline_only": {
+        "limit": "0.02",
+        "count": 1047074,
+        "removed": 48535,
+        "raw_median": -4.564453125,
+        "rate": -1.5643430897887325
+      }
+    },
+    {
+      "file": "23T_poly60_22T_poly60_nuth_x-0.16_y-0.28_z 0.48_align_diff.tif",
+      "sha256": "5fdf4a5213893e60d7490d75d698ea9b9376a9dc45c8096cfbafa86ed21e0d49",
+      "days": 364,
+      "center": {
+        "n": 1095507,
+        "zero": 221,
+        "median": -0.59716796875,
+        "mean": -0.7152802287512483,
+        "with_zero": -0.59716796875
+      },
+      "touched": {
+        "n": 1099625,
+        "zero": 223,
+        "median": -0.59228515625,
+        "mean": -0.712201356819086,
+        "with_zero": -0.591796875
+      },
+      "envelope": {
+        "fixed": 1091755,
+        "total": 1099848,
+        "free": 8093,
+        "indices0": [
+          541830,
+          541831,
+          549923,
+          549924
+        ],
+        "bounds": [
+          -0.61376953125,
+          -0.5908203125
+        ]
+      },
+      "decline_only": {
+        "limit": "0.02",
+        "count": 791397,
+        "removed": 304110,
+        "raw_median": -1.0654296875,
+        "rate": -1.068356692135989
+      }
+    },
+    {
+      "file": "24T_poly60_23T_poly60_nuth_x 0.34_y-0.61_z-0.69_align_diff.tif",
+      "sha256": "08a9b409df1a155683c036e5355db4def614aef9ce7252793843818e8563a099",
+      "days": 364,
+      "center": {
+        "n": 1095713,
+        "zero": 82,
+        "median": -1.85302734375,
+        "mean": -1.7628377711091432,
+        "with_zero": -1.85302734375
+      },
+      "touched": {
+        "n": 1099630,
+        "zero": 83,
+        "median": -1.84912109375,
+        "mean": -1.7569698039944401,
+        "with_zero": -1.8486328125
+      },
+      "envelope": {
+        "fixed": 1091762,
+        "total": 1099713,
+        "free": 7951,
+        "indices0": [
+          541905,
+          541905,
+          549856,
+          549856
+        ],
+        "bounds": [
+          -1.86669921875,
+          -1.84814453125
+        ]
+      },
+      "decline_only": {
+        "limit": "0.01",
+        "count": 997516,
+        "removed": 98197,
+        "raw_median": -1.96484375,
+        "rate": -1.97024167239011
+      }
+    },
+    {
+      "file": "25T_poly60_24T_poly60_nuth_x-0.11_y 0.33_z-0.02_align_diff.tif",
+      "sha256": "0960911a4db6adbdb8e3969458aad63204fb67e05772dd804f8bf4b9ef750f38",
+      "days": 384,
+      "center": {
+        "n": 1045654,
+        "zero": 50014,
+        "median": -2.15673828125,
+        "mean": -1.8557474136327001,
+        "with_zero": -2.05419921875
+      },
+      "touched": {
+        "n": 1049634,
+        "zero": 50141,
+        "median": -2.14892578125,
+        "mean": -1.8485491644810834,
+        "with_zero": -2.0458984375
+      },
+      "envelope": {
+        "fixed": 1042008,
+        "total": 1099775,
+        "free": 57767,
+        "indices0": [
+          492120,
+          492120,
+          549887,
+          549887
+        ],
+        "bounds": [
+          -2.27294921875,
+          -2.04541015625
+        ]
+      },
+      "decline_only": {
+        "limit": "0.04",
+        "count": 867101,
+        "removed": 178553,
+        "raw_median": -2.47265625,
+        "rate": -2.350311279296875
+      },
+      "alternatives": {
+        "all_negative": {
+          "limit": "0",
+          "count": 873812,
+          "removed": 171842,
+          "raw_median": -2.4619140625,
+          "rate": -2.3401006062825522
+        },
+        "symmetric": {
+          "limit": "0.04",
+          "count": 1032114,
+          "removed": 13540,
+          "raw_median": -2.18359375,
+          "rate": -2.0755513509114585
+        },
+        "touched_decline": {
+          "limit": "0.04",
+          "count": 869038,
+          "removed": 180596,
+          "raw_median": -2.4697265625,
+          "rate": -2.3475265502929688
+        },
+        "decline_lower": {
+          "limit": "0.035",
+          "count": 867911,
+          "removed": 177743,
+          "raw_median": -2.47119140625,
+          "rate": -2.348918914794922
+        },
+        "decline_upper": {
+          "limit": "0.045",
+          "count": 866246,
+          "removed": 179408,
+          "raw_median": -2.4736328125,
+          "rate": -2.3512395222981772
+        }
+      },
+      "thresholds": {
+        "365": {
+          "cut": -2.4723287671232876,
+          "lattice_cut": -5064,
+          "in_core": 433511,
+          "shortfall": 58610
+        },
+        "365.25": {
+          "cut": -2.4706365503080083,
+          "lattice_cut": -5060,
+          "in_core": 434125,
+          "shortfall": 57996
+        },
+        "366": {
+          "cut": -2.4655737704918037,
+          "lattice_cut": -5050,
+          "in_core": 435701,
+          "shortfall": 56420
+        },
+        "stored_as_rate": {
+          "cut": -2.35,
+          "lattice_cut": -4813,
+          "in_core": 470432,
+          "shortfall": 21689
+        }
+      }
+    },
+    {
+      "file": "25T_poly60_19_poly60_nuth_x-0.18_y-0.14_z 1.19_align_diff.tif",
+      "sha256": "eb62412dabe443740ffc69b73937179d83d3a4eb8799481bac07b7dff4dd8ea9",
+      "days": 2177,
+      "center": {
+        "n": 1045754,
+        "zero": 49976,
+        "median": -9.17431640625,
+        "mean": -8.621625765114064,
+        "with_zero": -8.6982421875
+      },
+      "touched": {
+        "n": 1049685,
+        "zero": 50102,
+        "median": -9.134765625,
+        "mean": -8.590869134345214,
+        "with_zero": -8.6552734375
+      },
+      "envelope": {
+        "fixed": 1042058,
+        "total": 1099787,
+        "free": 57729,
+        "indices0": [
+          492164,
+          492164,
+          549893,
+          549893
+        ],
+        "bounds": [
+          -9.7548828125,
+          -8.65478515625
+        ]
+      }
+    },
+    {
+      "file": "25B_poly60_19_poly60_nuth_x-0.47_y 0.48_z-0.08_align_diff.tif",
+      "sha256": "3b461775a084637b43a4b158e63294aaafa163af1b91eb74463211da9255b6eb",
+      "days": 2178,
+      "center": {
+        "n": 1033301,
+        "zero": 62367,
+        "median": -9.0634765625,
+        "mean": -8.56620296443676,
+        "with_zero": -8.3837890625
+      },
+      "touched": {
+        "n": 1037244,
+        "zero": 62531,
+        "median": -9.02734375,
+        "mean": -8.53528391563138,
+        "with_zero": -8.33544921875
+      },
+      "envelope": {
+        "fixed": 1029687,
+        "total": 1099775,
+        "free": 70088,
+        "indices0": [
+          479799,
+          479799,
+          549887,
+          549887
+        ],
+        "bounds": [
+          -9.76806640625,
+          -8.3349609375
+        ]
+      }
+    }
+  ],
+  "decline_only_total_m": -10.0673828125,
+  "center": {
+    "sum_m": -9.02294921875,
+    "rate365": [
+      -1.5134701437793427,
+      -0.5988085400927198,
+      -1.8581180782108517,
+      -2.050024668375651
+    ],
+    "rate36525": [
+      -1.514506767165493,
+      -0.5992186829283997,
+      -1.8593907618260646,
+      -2.05142879486084
+    ]
+  },
+  "touched": {
+    "sum_m": -8.99365234375,
+    "rate365": [
+      -1.5091191681338028,
+      -0.5939123132726648,
+      -1.8542010967548077,
+      -2.0425987243652344
+    ],
+    "rate36525": [
+      -1.5101528113996479,
+      -0.5943191025283311,
+      -1.8554710975060096,
+      -2.0439977645874023
+    ]
+  }
+}

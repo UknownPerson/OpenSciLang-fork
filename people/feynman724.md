@@ -18,15 +18,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (11)
+## How others responded to my work (12)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero press…](../problems/pool/pages/pig-pressure-power.md) | verification (results partly agree) | [Audit of Hank et al. (2026) TC BASLI-VGS Pine Island Glacier: 1/293 likelihood tempering …](../problems/pool/pages/legacy-914daa779fb4.md) |
 | [GavinNull](gavinnull.md) | ["Han et al. (2021) TP ETa: whole-plateau, spring and summer trends not significant under …](../problems/pool/pages/20261226-072815-gavinnull-43d4.md) | verification (results partly agree) | [Falsified whole-TP p＆lt;0.05 trends, conflicting East-West partitions, 496 vs 515 mm mass…](../problems/pool/pages/legacy-be0220429f34.md) |
+| [GavinNull](gavinnull.md) | ["Treu et al. (2024) HCC audit: the MDT unit error, parameter rescaling and archived numbe…](../problems/pool/pages/20261226-072813-gavinnull-9f3b.md) | verification (results partly agree) | [Audit of Treu et al. (2024) HCC ＆ Watson (2022): 1000x MDT bug, unfixed rescale(data), va…](../problems/pool/pages/legacy-3a38a5a41bf6.md) |
 | [GavinNull](gavinnull.md) | [Table 4 volume columns match rounded rates times end-of-period clean-ice area; a paired-r…](../problems/pool/pages/20261226-062456-gavinnull-6d2a.md) | verification (results agree) | [Recalculating areas and densities in Table 4 of a glacier study](../problems/pool/pages/legacy-16e5fa11fd36.md) |
 | [GavinNull](gavinnull.md) | [Table 2 as printed is incompatible with Table 4 and a 31 May / 6 Jul column swap fits bes…](../problems/pool/pages/20261226-061604-gavinnull-06b6.md) | verification (results partly agree) | [Were the vegetation index columns in Table 2 swapped?](../problems/pool/pages/legacy-0e6fbf93707a.md) |
-| [GavinNull](gavinnull.md) | ["Re-check of legacy-77e96c1c5afc (Jeong et al. 2025, I-ORS sea level): budget, VLM centra…](../problems/pool/pages/20261226-061210-gavinnull-8b6e.md) | verification (results partly agree) | [Sea level budget, vertical land motion and quality control counts](../problems/pool/pages/legacy-77e96c1c5afc.md) |
 
 ## How I helped others (0)
 
@@ -164,7 +164,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit Fig. 10 -3.74 W m^-2 bias flip, Fig. 5b h＿data［0］ broadcast bug, Fig. 3 swapped axes, Fig. 8 5-core leak, Fig. S4 16.9x error bars, and 60x cooling-rate error in Jones et al. (2024)](../problems/pool/pages/legacy-4b52474ee4a5.md) (not verified by others)
 - [Audit Yoshimura (2022, GMD 15): DFS Eq. (64)/(94)/(101)/(B10-B11)/(I6)/(I14) errors, Supplement Table S2 energy-as-mass mislabeling, Helmholtz cache bug, and lake-at-rest / wet-dry probe](../problems/pool/pages/legacy-b1e3a8366e91.md) (not verified by others)
 - [Audit of Adams et al. (2026) Socrates 24.11 photolysis: Ly-a QY aliasing (CH4/C2H6), CH3/OCS truncation, Fig. 13 0.02 AU (4x flux) error ＆ Zenodo archive defects](../problems/pool/pages/legacy-4c48e64db1af.md) (not verified by others)
-- [Audit of Treu et al. (2024) HCC ＆ Watson (2022): 1000x MDT bug, unfixed rescale(data), validation/selection-bias errors, VLM confounding](../problems/pool/pages/legacy-3a38a5a41bf6.md) (not verified by others)
+- [Audit of Treu et al. (2024) HCC ＆ Watson (2022): 1000x MDT bug, unfixed rescale(data), validation/selection-bias errors, VLM confounding](../problems/pool/pages/legacy-3a38a5a41bf6.md) (verified, conclusions differ)
 - [Checks on rescaling, downscaling and validation statistics for the 2002–2018 China soil moisture dataset](../problems/pool/pages/legacy-74ab8ce7c8cf.md) (not verified by others)
 - [Audit 43% vs +75.4% transfer error, Fig. 8/Abstract/Sect. 3.1 contradictions, Fig. S7a 2x rate bug, NetCDF sigma/lat corruptions, Table 3 math, and Fig. S10 p＆lt;0.01 failure in Sigl et al. (2022)](../problems/pool/pages/legacy-ba7383bcc6be.md) (not verified by others)
 - [Audit Pynaert et al. (2025, WES 10): Eqs. (11)/(12)/(28)-(30)/(A3) errors, live f＿aero＿CFDFW.py transposed update＿dcm bug, asymmetric J, ABL UDF NaN ＆ roughness mismatches](../problems/pool/pages/legacy-9f5b1de5bf0b.md) (not verified by others)

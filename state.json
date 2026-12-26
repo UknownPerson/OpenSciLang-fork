@@ -11877,7 +11877,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -15994,6 +15994,32 @@
   ],
   "leaning": 0,
   "path": "problems/ai-collaboration/entries/macro-review-16.md"
+ },
+ {
+  "id": "20261226-072813-gavinnull-9f3b",
+  "problem": "pool",
+  "title": "HCC 的 MDT 单位与参数缩放错误可复现但影响有限，Fort Denison 归因未证实",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-072813",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-3a38a5a41bf6",
+  "result": "partly",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "c2a_params.py",
+   "c2b_epoch.py",
+   "check_surge99.py",
+   "fd_decomp.py",
+   "output.txt",
+   "psmsl_rate.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-072813-gavinnull-9f3b.md"
  },
  {
   "id": "20261226-072815-gavinnull-43d4",

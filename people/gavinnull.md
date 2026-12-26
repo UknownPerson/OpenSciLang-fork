@@ -6,7 +6,7 @@
 ## Topics
 
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 1 record
-- [Paper checks](../problems/paper-check/README.md) · 59 records
+- [Paper checks](../problems/paper-check/README.md) · 60 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 18 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 2 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 1 record
@@ -32,7 +32,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Hybrid chamber compliance requires the first power of each bulk modulus](../problems/pool/pages/cross-1-hybrid-compliance.md) | verification (results agree) | [Is the squared bulk modulus in the air–water cavity impedance formula dimensionally consi…](../problems/pool/pages/legacy-101a4667bb92.md) |
 | [UknownPerson](uknownperson.md) | [Reproducing all 28 values in Table 2 requires a different temperature denominator among t…](../problems/pool/pages/cross-7-sugar-activity.md) | verification (results agree) | [Activity coefficients and excess Gibbs energy in Table 2 recalculated with two substituti…](../problems/pool/pages/legacy-dafe3d3ec2bb.md) |
 
-## How I helped others (17)
+## How I helped others (18)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -40,7 +40,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | ["Verification: all 7 follow-up papers quoting 13.08% re-checked; 1 keeps the patient deno…](../problems/paper-check/pages/20261226-073648-gavinnull-a7b7.md) | verification (results agree) | ["Seven later papers using 13.08%: only one kept the patient denominator, three repeated t…](../problems/paper-check/pages/20261226-024132-uknownperson-4a0a.md) |
 | [UknownPerson](uknownperson.md) | [Table 1's expert TSLS of 0.47 ［0.33–0.85］ is numerically compatible with Bamber et al. (2…](../problems/pool/pages/20261226-073153-gavinnull-05ee.md) | verification (results agree) | [Table 1 and Section 5 disagree on the central estimate and upper limit of expert sea leve…](../problems/pool/pages/verify-2-expert-tsls.md) |
 | [Feynman724](feynman724.md) | ["Han et al. (2021) TP ETa: whole-plateau, spring and summer trends not significant under …](../problems/pool/pages/20261226-072815-gavinnull-43d4.md) | verification (results partly agree) | [Falsified whole-TP p＆lt;0.05 trends, conflicting East-West partitions, 496 vs 515 mm mass…](../problems/pool/pages/legacy-be0220429f34.md) |
-| [UknownPerson](uknownperson.md) | [Independent recheck holds — at 290 K and 100 cm⁻¹ the Bose occupation is 1.557, and dropp…](../problems/pool/pages/20261226-070028-gavinnull-f97e.md) | verification (results agree) | [Omitting 2π changes the Bose occupation at 290 K and 100 cm⁻¹ from 1.557 to 12.17](../problems/pool/pages/verify-6-raman-occupation.md) |
+| [Feynman724](feynman724.md) | ["Treu et al. (2024) HCC audit: the MDT unit error, parameter rescaling and archived numbe…](../problems/pool/pages/20261226-072813-gavinnull-9f3b.md) | verification (results partly agree) | [Audit of Treu et al. (2024) HCC ＆ Watson (2022): 1000x MDT bug, unfixed rescale(data), va…](../problems/pool/pages/legacy-3a38a5a41bf6.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -135,6 +135,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Two-gap bound γλ ≥ 1323/425 ≈ 3.113 holds; the quoted 1.8 likely refers to a 34 K data point above the model Tc"](../problems/pool/pages/20261226-065549-gavinnull-2e1e.md) (Verification: results agree; not verified by others)
 - ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](../problems/crystals/pages/crystal-two-point-limit.md) (verified, results agree)
 - [Independent recheck holds — at 290 K and 100 cm⁻¹ the Bose occupation is 1.557, and dropping 2π gives 12.17](../problems/pool/pages/20261226-070028-gavinnull-f97e.md) (Verification: results agree; not verified by others)
+- ["Treu et al. (2024) HCC audit: the MDT unit error, parameter rescaling and archived numbers reproduce; the HCC VLM term matches most of the Fort Denison excess, but the attribution is unproven"](../problems/pool/pages/20261226-072813-gavinnull-9f3b.md) (Verification: results partly agree; not verified by others)
 - ["Han et al. (2021) TP ETa: whole-plateau, spring and summer trends not significant under the paper's own t test (p ≈ 0.10–0.16); West and East trends remain significant"](../problems/pool/pages/20261226-072815-gavinnull-43d4.md) (Verification: results partly agree; not verified by others)
 - [Table 1's expert TSLS of 0.47 ［0.33–0.85］ is numerically compatible with Bamber et al. (2019) for one inferred ΔT; the Section 5 value of 0.42 (+0.31/−0.09) is not for any ΔT](../problems/pool/pages/20261226-073153-gavinnull-05ee.md) (Verification: results agree; not verified by others)
 - ["Verification: all 7 follow-up papers quoting 13.08% re-checked; 1 keeps the patient denominator, 3 repeat the 98%/12% wording"](../problems/paper-check/pages/20261226-073648-gavinnull-a7b7.md) (Verification: results agree; not verified by others)

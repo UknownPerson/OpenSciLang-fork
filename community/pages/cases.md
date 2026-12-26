@@ -99,6 +99,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
   - Compare the record and its verification. Where do the results first diverge?
 - [Falsified whole-TP p＆lt;0.05 trends, conflicting East-West partitions, 496 vs 515 mm mass contradiction, SEBS Eqs. (2)/(6)/(8) bugs, and ERA5 cross-paper audit of Han et…](../../problems/pool/pages/legacy-be0220429f34.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
+- [Audit of Treu et al. (2024) HCC ＆ Watson (2022): 1000x MDT bug, unfixed rescale(data), validation/selection-bias errors, VLM confounding](../../problems/pool/pages/legacy-3a38a5a41bf6.md) · verified, conclusions differ
+  - Compare the record and its verification. Where do the results first diverge?
 - [Direction of regression between daily energy of each photovoltaic configuration in Table 4 and the reference](../../problems/pool/pages/legacy-1bf947d3cd92.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
 - [Sea level budget, vertical land motion and quality control counts](../../problems/pool/pages/legacy-77e96c1c5afc.md) · verified, conclusions differ

@@ -142,7 +142,7 @@
 | [Recent glacier mass balance and area changes in the Kangri Karpo Mountains from DEMs and glacier inventories](https://doi.org/10.5194/tc-12-103-2018) | [若两段共用权重与 2000 年高程，下调该高程约 4.312 米可使损失速率相等](legacy-eb49c8599c9f.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Reconstructing Glacier Dynamics in Complex Terrain with ICESat-2 and Gaussian Process Interpolation](https://doi.org/10.5194/tc-20-6107-2026) | [用 ICESat-2 重建冰川动态复核：式 (1) 不确定度、log(0.24) 噪声方差、冰川编号泄漏与 TDX 面积](legacy-43d2af436dcb.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Reconstructing sea level rise from global 945 tide gauges since 1900](https://doi.org/10.5194/essd-17-5507-2025) | [945 个验潮站的海平面重建（Mu 等，2025）复核：协方差非半正定、Kalman 强迫遗漏、跳变与垂直地表运动](legacy-86b8edf4fd5b.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [Reconstruction of hourly coastal water levels and counterfactuals without sea level rise for impact attribution](https://doi.org/10.5194/essd-16-1121-2024) | [逐小时沿海水位重建（Treu 等，2024）与 Watson（2022）复核：MDT 相差 1000 倍、缩放错误、验证与选择偏差、垂直地表运动](legacy-3a38a5a41bf6.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Reconstruction of hourly coastal water levels and counterfactuals without sea level rise for impact attribution](https://doi.org/10.5194/essd-16-1121-2024) | [逐小时沿海水位重建（Treu 等，2024）与 Watson（2022）复核：MDT 相差 1000 倍、缩放错误、验证与选择偏差、垂直地表运动](legacy-3a38a5a41bf6.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
 | [Reducing cloud contamination in aerosol optical depth (AOD) measurements](https://doi.org/10.5194/amt-14-2787-2021) | [近邻算法实时估计中的单调性与尺度变换](legacy-5f2f0f89070b.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Rescue and homogenization of 140 years of glacier mass balance data in Switzerland](https://doi.org/10.5194/essd-14-3293-2022) | [瑞士冰川单点物质平衡数据集（Geibel 等，2022）复核：式 (2)、未使用的密度模型、Unteraar 单位相差 10 倍与跨论文一致性](legacy-71e3eaaafc0d.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Response of the sea surface temperature to heatwaves during the France 2022 meteorological summer](https://doi.org/10.5194/os-19-629-2023) | [海气通量表与气候平均值的核对](legacy-6fca9b24ab07.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -214,6 +214,7 @@
 | [I-ORS 海平面论文复核：收支与图表矛盾成立，Taylor 结论依赖配对样本](20261226-061210-gavinnull-8b6e.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:12 |
 | [表 2 印刷列序与表 4 不相容，互换两列最吻合，但冬季谷物峰值数应为 7/8](20261226-061604-gavinnull-06b6.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:16 |
 | [表 4 体积列与取整变化率乘期末净冰面积相符但非唯一，物质平衡无单一密度](20261226-062456-gavinnull-6d2a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:24 |
+| [HCC 的 MDT 单位与参数缩放错误可复现但影响有限，Fort Denison 归因未证实](20261226-072813-gavinnull-9f3b.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 07:28 |
 | [按原文 t 检验，全区和春夏趋势不显著（p≈0.10–0.16），东西两区仍显著](20261226-072815-gavinnull-43d4.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 07:28 |
 | [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](pig-pressure-power.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-26 07:28 |
 | [表 1 专家敏感度与 Bamber 等（2019）数据相容，第 5 节不相容，两者确实不一致](20261226-073153-gavinnull-05ee.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 07:31 |

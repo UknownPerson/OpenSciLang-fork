@@ -21,7 +21,6 @@
 | 2026 | [Korean Peninsula—Updated Sea-Level Rise Assessment](https://doi.org/10.3390/geohazards7020051)  | `sea-b5e4ac3709a6` | [1](../../../pool/pages/legacy-8c022465a346.zh.md) |
 | 2025 | [Feedback-based sea level rise impact modelling for integrated assessment models with FRISIAv1.0](https://doi.org/10.5194/gmd-18-10017-2025)  | `sea-1508f6b838f6` | [1](../../../pool/pages/legacy-b3f1d256ff41.zh.md) |
 | 2025 | [Reconstructing sea level rise from global 945 tide gauges since 1900](https://doi.org/10.5194/essd-17-5507-2025)  | `sea-35c7391114fc` | [1](../../../pool/pages/legacy-86b8edf4fd5b.zh.md) |
-| 2024 | [Reconstruction of hourly coastal water levels and counterfactuals without sea level rise for impact attribution](https://doi.org/10.5194/essd-16-1121-2024)  | `sea-9b51ab679cd7` | [1](../../../pool/pages/legacy-3a38a5a41bf6.zh.md) |
 | 2023 | [DSCIM-Coastal v1.1: an open-source modeling platform for global impacts of sea level rise](https://doi.org/10.5194/gmd-16-4331-2023)  | `sea-93842a747f46` | [1](../../../pool/pages/legacy-fbc70d004797.zh.md) |
 | 2023 | [The acceleration of sea-level rise along the coast of the Netherlands started in the 1960s](https://doi.org/10.5194/os-19-991-2023)  | `sea-3fcb4fc4c165` | [1](../../../pool/pages/legacy-dc649a39965f.zh.md) |
 | 2022 | [A newly reconciled dataset for identifying sea level rise and variability in Dublin Bay](https://doi.org/10.5194/os-18-511-2022)  | `sea-516dfcf328d6` | [1](../../../pool/pages/legacy-daa7d863c683.zh.md) |
@@ -106,6 +105,7 @@
 | 2024 | [Modeling Sea Level Rise Using Ensemble Techniques: Impacts on Coastal Adaptation, Freshwater Ecosystems, Agriculture and Infrastructure](https://doi.org/10.3390/analytics3030016)  | `sea-03b5cb922241` | — |
 | 2024 | [Modeling the Impacts of Sea Level Rise Scenarios on the Amazon River Estuary](https://doi.org/10.3390/hydrology11060086)  | `sea-609c9f3172a2` | — |
 | 2024 | [Permafrost thaw subsidence, sea-level rise, and erosion are transforming Alaska’s Arctic coastal zone](https://doi.org/10.1073/pnas.2409411121)  | `sea-633da45849c3` | — |
+| 2024 | [Reconstruction of hourly coastal water levels and counterfactuals without sea level rise for impact attribution](https://doi.org/10.5194/essd-16-1121-2024)  | `sea-9b51ab679cd7` | [1](../../../pool/pages/legacy-3a38a5a41bf6.zh.md) |
 | 2024 | [Salt Water Exposure Exacerbates the Negative Response of Phragmites australis Haplotypes to Sea-Level Rise](https://doi.org/10.3390/plants13060906)  | `sea-c55a5b941bb7` | — |
 | 2024 | [Sea Level Rise and the Future of Tombolos: The Case of Greece](https://doi.org/10.3390/jmse12091578)  | `sea-2be35e6f192c` | — |
 | 2024 | [Sea Level Rise in Europe: A knowledge hub at the ocean–climate nexus](https://doi.org/10.5194/sp-3-slre1-2-2024)  | `sea-d47e01befd2c` | — |

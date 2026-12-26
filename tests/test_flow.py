@@ -648,6 +648,18 @@ class Languages(unittest.TestCase):
         self.assertIn("[查看课题和全部记录](../problems/oracle-bones/README.zh.md)", home)
         self.assertFalse((ROOT / "README.zh.md").exists())
 
+    def test_record_links(self):
+        """正文中指向其他记录的链接，在两种语言的页面中都指向当前语言的版本；代码、外部链接和不存在的页面不变。"""
+        same = "`[甲](way.md)` [乙](https://example.org/way.md) [丙](missing.md)\n\n```\n[丁](way.md)\n```"
+        x = claim(2, by="bob", extra=f"\n[戊](way.md) [己](./way.zh.md#待解决) [庚](../pages/way.md) [辛](../README.md)\n\n{same}\n")
+        build.build()
+        for tail in (".md", ".zh.md"):
+            shown = (ROOT / f"problems/oracle-bones/pages/{x}{tail}").read_text(encoding="utf-8").split("<details>")[0]
+            self.assertIn(same, shown)
+            for target in re.findall(r"\[[戊己庚辛]\]\(([^)#]+)", shown):
+                self.assertEqual(target.endswith(".zh.md"), tail == ".zh.md", target)
+            self.assertEqual(len(re.findall(r"\[[戊己庚辛]\]\(", shown)), 4)
+
     def test_hide(self):
         """隐藏记录时删除译文，英文页面显示英文原因。"""
         x = claim(2, by="bob", title="不应保留的标题")

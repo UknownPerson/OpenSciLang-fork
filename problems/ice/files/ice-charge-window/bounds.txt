@@ -1,0 +1,693 @@
+label P12 -P6 V(d0) V(d1) V_second_derivative_enclosure
+90-T-u	[0.0009858617993243590763866234 +/- 4.79e-30]	[-0.5219575809335934720454405 +/- 2.13e-26]	[-20485.73439861305549931416 +/- 3.56e-21]	[-20032.34211948350306284821 +/- 3.98e-21]	[-9e+4 +/- 3.21e+3]
+90-T-i	[0.0009596864416735618327615061 +/- 4.00e-29]	[-0.4859298111654158181190760 +/- 4.85e-26]	[-20381.80165926650348942570 +/- 4.77e-21]	[-19923.22969838510733766780 +/- 1.34e-21]	[-1e+5 +/- 5.59e+3]
+90-V-u	[0.0008984969852957932257028863 +/- 4.87e-29]	[-0.4985179225643683105662178 +/- 4.43e-26]	[-19872.42482174223123919913 +/- 1.65e-21]	[-19431.76490788355648397221 +/- 2.71e-21]	[-9e+4 +/- 5.41e+3]
+90-V-i	[0.0008737319725372300474427738 +/- 3.09e-29]	[-0.4638146026296140559670155 +/- 1.22e-26]	[-19769.11542173340635931612 +/- 5.00e-21]	[-19323.45125249649812172904 +/- 4.55e-21]	[-9e+4 +/- 7.28e+3]
+90-I-u	[0.0008400734533480259428954406 +/- 2.30e-30]	[-0.4821528339244986102693622 +/- 7.48e-27]	[-19440.35472065698081003168 +/- 9.81e-22]	[-19008.63110283327492841940 +/- 2.36e-21]	[-9e+4 +/- 6.95e+3]
+90-I-i	[0.0008164678779153211044907959 +/- 3.06e-29]	[-0.4484376938451891861381886 +/- 3.29e-26]	[-19338.70266250756539565943 +/- 1.53e-22]	[-18902.07773781216490383185 +/- 5.47e-22]	[-9e+4 +/- 5.44e+3]
+123-T-u	[0.001359843013799309601980315 +/- 8.34e-29]	[-0.7331990071981081502067002 +/- 1.19e-26]	[-27997.78886664819587373235 +/- 1.95e-21]	[-27380.68205993676308089242 +/- 1.67e-21]	[-1.2e+5 +/- 9.25e+3]
+123-T-i	[0.001345580493288133452804478 +/- 4.08e-28]	[-0.6975466680599927270908130 +/- 2.34e-27]	[-28123.28250645168201361231 +/- 3.84e-21]	[-27502.29230925084638434813 +/- 4.28e-21]	[-1.3e+5 +/- 9.00e+3]
+123-V-u	[0.001240040070459921841193762 +/- 1.39e-28]	[-0.7008274331206463415250502 +/- 3.71e-27]	[-27159.02264547303044025821 +/- 6.17e-22]	[-26559.22362187036838935739 +/- 2.96e-22]	[-1.2e+5 +/- 5.87e+3]
+123-V-i	[0.001225805305763514059962797 +/- 3.95e-29]	[-0.6661397307711918680250266 +/- 1.38e-26]	[-27275.37558335189663600840 +/- 4.46e-21]	[-26671.90259124361474228770 +/- 3.95e-21]	[-1.2e+5 +/- 5.92e+3]
+123-I-u	[0.001159751451539621861933346 +/- 1.93e-28]	[-0.6781080364495490785025730 +/- 2.42e-26]	[-26567.68190930562360677753 +/- 3.33e-21]	[-25980.02074265860585280394 +/- 4.77e-21]	[-1.2e+5 +/- 5.14e+3]
+123-I-i	[0.001145821791471890564829658 +/- 1.95e-28]	[-0.6442257503903434021022724 +/- 3.06e-27]	[-26678.88220809490391777998 +/- 4.26e-21]	[-26087.68068743634953419243 +/- 6.92e-22]	[-1.2e+5 +/- 4.25e+3]
+150-AT-u	[0.001664895532048690803009137 +/- 3.45e-29]	[-0.8757721621217198305287638 +/- 4.92e-26]	[-34532.79043077508152119813 +/- 1.92e-21]	[-33776.26998649959253649761 +/- 1.68e-21]	[-1.5e+5 +/- 6.80e+3]
+150-AT-i	[0.001647483476531166081290530 +/- 1.50e-28]	[-0.8463761530922152545511990 +/- 1.71e-26]	[-34627.12076248424548245879 +/- 3.27e-21]	[-33858.94025851429268136575 +/- 4.91e-21]	[-1.6e+5 +/- 7.73e+3]
+150-AV-u	[0.001517388093843167520935974 +/- 1.55e-28]	[-0.8366271346562431058068889 +/- 4.62e-26]	[-33493.12574756367769660755 +/- 4.39e-21]	[-32758.02552499031100703282 +/- 2.09e-21]	[-1.4e+5 +/- 9.48e+3]
+150-AV-i	[0.001500557009395684504449271 +/- 1.88e-28]	[-0.8080941524555408610652725 +/- 2.68e-26]	[-33584.58962425916328041310 +/- 1.17e-21]	[-32838.06304593111172678712 +/- 3.05e-21]	[-1.5e+5 +/- 8.06e+3]
+150-AI-u	[0.001418725143280576673943096 +/- 1.30e-28]	[-0.8092512378091183694583488 +/- 4.96e-26]	[-32760.90808201872122477209 +/- 1.81e-21]	[-32040.81048611438975199875 +/- 8.35e-22]	[-1.4e+5 +/- 6.70e+3]
+150-AI-i	[0.001402516144437272741723303 +/- 1.83e-28]	[-0.7814173966408078975987360 +/- 3.88e-26]	[-32851.47132721138972830503 +/- 4.10e-21]	[-32120.10894277777573512423 +/- 4.99e-21]	[-1.5e+5 +/- 5.10e+3]
+150-BT-u	[0.001676373940529584762180147 +/- 3.09e-28]	[-0.8891638836266463019247123 +/- 1.61e-26]	[-34568.16442672363379902397 +/- 4.88e-21]	[-33815.68972065502317806178 +/- 3.12e-21]	[-1.5e+5 +/- 8.57e+3]
+150-BT-i	[0.001651266516691941106074370 +/- 3.23e-28]	[-0.8500509158506492637956923 +/- 4.48e-26]	[-34642.47588538112789487472 +/- 4.79e-21]	[-33875.96742875838261825190 +/- 1.16e-21]	[-1.6e+5 +/- 6.97e+3]
+150-BV-u	[0.001527958693887722499018289 +/- 1.88e-28]	[-0.8494326026532237045014516 +/- 2.96e-26]	[-33525.58717210528028840291 +/- 2.41e-21]	[-32794.20021212926525191204 +/- 1.20e-21]	[-1.4e+5 +/- 8.08e+3]
+150-BV-i	[0.001504141670089141196961463 +/- 1.48e-28]	[-0.8117224220061104820313265 +/- 4.48e-26]	[-33598.53143709988954256173 +/- 2.43e-21]	[-32853.55753046228602196458 +/- 3.86e-21]	[-1.5e+5 +/- 9.08e+3]
+150-BI-u	[0.001428643015266772141009119 +/- 3.91e-28]	[-0.8216395641906027988066529 +/- 4.87e-26]	[-32791.14487218463305124423 +/- 5.05e-21]	[-32074.56150847222774351656 +/- 4.48e-21]	[-1.4e+5 +/- 5.39e+3]
+150-BI-i	[0.001405931747795118708684613 +/- 1.82e-28]	[-0.7849869668893576789768759 +/- 5.76e-27]	[-32864.36478627737877693992 +/- 3.78e-21]	[-32134.47088809175346013614 +/- 2.48e-21]	[-1.5e+5 +/- 6.13e+3]
+175-AT-u	[0.001951075591902810660642139 +/- 1.63e-28]	[-1.043384847591277460155833 +/- 6.09e-26]	[-40317.25613075319338431639 +/- 2.14e-21]	[-39428.94776288102869210891 +/- 1.39e-21]	[-1.8e+5 +/- 6.67e+3]
+175-AT-i	[0.001942702746867510583929940 +/- 1.55e-28]	[-0.9938441147842106818566597 +/- 3.88e-26]	[-40857.44412841590508407255 +/- 3.11e-21]	[-39952.77809320584188416823 +/- 3.78e-22]	[-2e+5 +/- 2.25e+4]
+175-AV-u	[0.001778798323122599046032588 +/- 2.30e-29]	[-0.9970500109138973374164442 +/- 3.37e-27]	[-39109.03046864168473722420 +/- 2.13e-22]	[-38245.56810539916951289982 +/- 5.34e-22]	[-2e+5 +/- 3.07e+4]
+175-AV-i	[0.001769350936426108656392513 +/- 5.37e-29]	[-0.9488485808141157115348605 +/- 4.17e-26]	[-39625.73320516717328079896 +/- 3.04e-21]	[-38746.66141940303351886099 +/- 4.23e-21]	[-1.8e+5 +/- 7.06e+3]
+175-AI-u	[0.001663436214888624593424327 +/- 4.93e-28]	[-0.9645786308402063229304817 +/- 1.59e-26]	[-38257.62624418371248028632 +/- 3.80e-21]	[-37411.60008788430055772426 +/- 2.41e-21]	[-1.7e+5 +/- 8.48e+3]
+175-AI-i	[0.001653696547815633520327975 +/- 2.98e-28]	[-0.9175010370695763943873885 +/- 3.05e-26]	[-38759.66243743757619606599 +/- 4.84e-21]	[-37898.49843880623823198299 +/- 9.30e-22]	[-2e+5 +/- 3.03e+4]
+175-BT-u	[0.001957159331774488281555387 +/- 3.53e-28]	[-1.050812747317727663549843 +/- 3.47e-25]	[-40321.50478078975206061341 +/- 4.53e-21]	[-39434.98578808410941494076 +/- 2.71e-22]	[-1.8e+5 +/- 8.76e+3]
+175-BT-i	[0.001941364058690558118805505 +/- 1.99e-28]	[-1.008833258478029782273202 +/- 4.99e-25]	[-40728.27062435185844864464 +/- 6.82e-22]	[-39816.84556187618140492885 +/- 5.66e-22]	[-1.9e+5 +/- 8.82e+3]
+175-BV-u	[0.001784467483322952350280939 +/- 4.54e-28]	[-1.004223435974443936593284 +/- 4.54e-25]	[-39111.77464260874498736021 +/- 1.96e-21]	[-38250.10420555522242837446 +/- 3.73e-21]	[-2e+5 +/- 3.31e+4]
+175-BV-i	[0.001768624147980042953392345 +/- 4.05e-28]	[-0.9635326373419222603305715 +/- 3.86e-26]	[-39505.33295620150939543187 +/- 3.57e-21]	[-38619.64170993041299452259 +/- 4.72e-21]	[-1.8e+5 +/- 8.52e+3]
+175-BI-u	[0.001668787504157968973677451 +/- 4.25e-28]	[-0.9715599107163867432368108 +/- 3.66e-26]	[-38259.09802005221708043284 +/- 1.39e-21]	[-37414.86434669285759212968 +/- 1.86e-21]	[-1.7e+5 +/- 6.10e+3]
+175-BI-i	[0.001653254081023144973099491 +/- 1.29e-28]	[-0.9318915116552943792259011 +/- 9.87e-27]	[-38645.00268343596811951489 +/- 4.68e-21]	[-37777.33452514199721667346 +/- 4.29e-21]	[-1.8e+5 +/- 6.76e+3]
+200-T-u	[0.002233952778704373758934152 +/- 1.30e-28]	[-1.210087333181322444317609 +/- 2.88e-25]	[-46040.30175697754196937082 +/- 2.46e-21]	[-45018.30579507376090642879 +/- 4.15e-21]	[-2e+5 +/- 1.27e+4]
+200-T-i	[0.002214314449256833857315801 +/- 3.08e-28]	[-1.142474142759249601694388 +/- 4.79e-25]	[-46688.95255762103125167150 +/- 4.03e-21]	[-45642.18386620513775887135 +/- 3.17e-21]	[-2.2e+5 +/- 7.55e+3]
+200-V-u	[0.002038010441039506317817363 +/- 6.29e-30]	[-1.157992808045515466152976 +/- 4.95e-25]	[-44662.09085965544852639208 +/- 2.32e-21]	[-43669.85717423519676522659 +/- 1.97e-21]	[-2.0e+5 +/- 8.02e+3]
+200-V-i	[0.002017018468674550651349011 +/- 1.77e-28]	[-1.090785783627148609401511 +/- 4.40e-25]	[-45291.66640126356326177710 +/- 3.87e-21]	[-44274.26829433119762671214 +/- 4.48e-21]	[-2e+5 +/- 2.08e+4]
+200-I-u	[0.001906100066109069721659336 +/- 4.56e-28]	[-1.120376765631782409708092 +/- 2.25e-25]	[-43693.38732191401844909940 +/- 2.42e-21]	[-42721.19022042059163812064 +/- 4.53e-21]	[-2e+5 +/- 1.15e+4]
+200-I-i	[0.001885348208371087665453888 +/- 1.41e-28]	[-1.054778805472137203773677 +/- 8.95e-27]	[-44308.72492740555663529292 +/- 2.94e-21]	[-43311.89881086509165268803 +/- 3.92e-21]	[-2.1e+5 +/- 6.85e+3]
+293-T-u	[0.003292302635286973093465896 +/- 4.78e-28]	[-1.811830798552374518894134 +/- 2.33e-26]	[-67432.60147831163420492992 +/- 2.90e-21]	[-65937.30939826974603096141 +/- 1.52e-21]	[-3e+5 +/- 1.57e+4]
+293-T-i	[0.003305983209550280222080719 +/- 5.41e-29]	[-1.692167497328132364249843 +/- 1.43e-25]	[-69727.89939119670061879379 +/- 1.73e-21]	[-68176.23047237562672325635 +/- 3.82e-21]	[-3e+5 +/- 2.77e+4]
+293-V-u	[0.003003649074030529055459637 +/- 3.72e-28]	[-1.732387651168281389652824 +/- 4.59e-25]	[-65425.65890169460022667126 +/- 5.18e-21]	[-63972.16874972745856746563 +/- 5.63e-21]	[-3e+5 +/- 1.53e+4]
+293-V-i	[0.003010983779590030487782988 +/- 5.67e-30]	[-1.615442617874855566067311 +/- 4.02e-26]	[-67633.29434075389469742054 +/- 5.93e-21]	[-66125.33546643497434028714 +/- 2.94e-21]	[-3e+5 +/- 1.91e+4]
+293-I-u	[0.002809890440144757730050195 +/- 3.43e-28]	[-1.676525342039650613317608 +/- 1.90e-25]	[-64008.97167575093987240811 +/- 2.67e-21]	[-62584.83374239976595512296 +/- 5.08e-21]	[-3e+5 +/- 2.05e+4]
+293-I-i	[0.002814227508052222017833531 +/- 9.35e-29]	[-1.562023497476120260505766 +/- 4.80e-25]	[-66160.67716707027031043459 +/- 5.39e-21]	[-64683.33405010005859076448 +/- 4.15e-21]	[-3e+5 +/- 1.31e+4]
+90-E-u	[0.0009793107092914356081452998 +/- 4.00e-29]	[-0.5197128347525882705901588 +/- 2.39e-26]	[-20412.82620435469747049979 +/- 2.73e-21]	[-19955.80551380699913260435 +/- 1.04e-21]	[-9e+4 +/- 6.90e+3]
+200-X-u	[0.002234805482422382341087737 +/- 3.34e-29]	[-1.211622526511359952109354 +/- 4.66e-25]	[-46035.52238208583372377999 +/- 2.61e-21]	[-45014.75799803384797034048 +/- 5.06e-21]	[-2e+5 +/- 1.23e+4]
+switch 175 q = 0.52000 minima 175-BT-i 175-BT-u G = [-42.5002070529 +/- 3.87e-11]
+switch 175 q = 0.58970 minima 175-AT-i 175-BT-u G = [-77.2650006673 +/- 2.11e-11]
+pool 50 q >= 0.52
+cell 0 0 90-T-i > 90-T-u by 53.29846652 monotone
+cell 0 0 90-V-i > 90-V-u by 53.38649797 monotone
+cell 0 0 90-I-i > 90-I-u by 53.41268431 monotone
+cell 0 1 90-T-i > 90-I-u by 97.95090460 monotone
+cell 0 1 90-V-i > 90-I-u by 70.96496040 monotone
+cell 0 1 90-I-i > 90-I-u by 59.45982491 monotone
+cell 0 2 90-T-i > 90-I-u by 124.83290543 monotone
+cell 0 2 90-V-i > 90-I-u by 83.10934711 monotone
+cell 0 2 90-I-i > 90-I-u by 61.85780804 monotone
+cell 1 0 90-T-i > 90-T-u by 53.95074839 monotone
+cell 1 0 90-V-i > 90-V-u by 54.03486776 monotone
+cell 1 0 90-I-i > 90-I-u by 54.05065263 monotone
+cell 1 1 90-T-i > 90-T-u by 59.82740588 monotone
+cell 1 1 90-V-i > 90-V-u by 59.97137219 monotone
+cell 1 1 90-I-i > 90-I-u by 60.09779323 monotone
+cell 1 2 90-T-i > 90-V-u by 69.10634302 monotone
+cell 1 2 90-V-i > 90-V-u by 62.32548274 monotone
+cell 1 2 90-I-i > 90-I-u by 62.49577636 monotone
+cell 0 0 123-T-i > 123-T-u by 20.46761626 monotone
+cell 0 0 123-V-i > 123-V-u by 20.60432270 monotone
+cell 0 0 123-I-i > 123-I-u by 20.74025326 monotone
+cell 0 1 123-T-i > 123-I-u by 83.73468560 monotone
+cell 0 1 123-V-i > 123-I-u by 46.36777598 monotone
+cell 0 1 123-I-i > 123-I-u by 32.75401115 monotone
+cell 0 2 123-T-i > 123-I-u by 122.29458833 monotone
+cell 0 2 123-V-i > 123-I-u by 64.53049831 monotone
+cell 0 2 123-I-i > 123-I-u by 37.51804603 monotone
+cell 1 0 123-T-i > 123-T-u by 11.54877198 monotone
+cell 1 0 123-V-i > 123-V-u by 12.33510894 monotone
+cell 1 0 123-I-i > 123-I-u by 12.83723802 monotone
+cell 1 1 123-T-i > 123-T-u by 24.42134045 monotone
+cell 1 1 123-V-i > 123-V-u by 24.64968037 monotone
+cell 1 1 123-I-i > 123-I-u by 24.85099591 monotone
+cell 1 2 123-T-i > 123-T-u by 29.52593518 monotone
+cell 1 2 123-V-i > 123-V-u by 29.53300234 monotone
+cell 1 2 123-I-i > 123-I-u by 29.61503078 monotone
+cell 0 0 150-AT-i > 150-BT-u by 19.40793712 monotone
+cell 0 0 150-AV-i > 150-BV-u by 19.53210420 monotone
+cell 0 0 150-AI-i > 150-BI-u by 19.60940949 monotone
+cell 0 0 150-BT-i > 150-BT-u by 15.52817570 monotone
+cell 0 0 150-BV-i > 150-BV-u by 15.64139610 monotone
+cell 0 0 150-BI-i > 150-BI-u by 15.71612532 monotone
+cell 0 1 150-AT-i > 150-BI-u by 91.68747183 monotone
+cell 0 1 150-AV-i > 150-BI-u by 45.74916964 monotone
+cell 0 1 150-AI-i > 150-BI-u by 28.07632459 monotone
+cell 0 1 150-BT-i > 150-BI-u by 87.58468420 monotone
+cell 0 1 150-BV-i > 150-BI-u by 41.56957894 monotone
+cell 0 1 150-BI-i > 150-BI-u by 24.10700825 monotone
+cell 0 2 150-AT-i > 150-BI-u by 136.66181713 monotone
+cell 0 2 150-AV-i > 150-BI-u by 65.64489138 monotone
+cell 0 2 150-AI-i > 150-BI-u by 31.43386510 monotone
+cell 0 2 150-BT-i > 150-BI-u by 132.56994997 monotone
+cell 0 2 150-BV-i > 150-BI-u by 61.44113376 monotone
+cell 0 2 150-BI-i > 150-BI-u by 27.43439834 monotone
+cell 1 0 150-AT-i > 150-BT-u by 15.21790503 monotone
+cell 1 0 150-AV-i > 150-BV-u by 15.33879462 monotone
+cell 1 0 150-AI-i > 150-BI-u by 15.32200290 monotone
+cell 1 0 150-BT-i > 150-BT-u by 10.24685364 monotone
+cell 1 0 150-BV-i > 150-BV-u by 10.45724062 monotone
+cell 1 0 150-BI-i > 150-BI-u by 10.51237943 monotone
+cell 1 1 150-AT-i > 150-BT-u by 23.54940854 monotone
+cell 1 1 150-AV-i > 150-BV-u by 23.70223572 monotone
+cell 1 1 150-AI-i > 150-BI-u by 23.78891800 monotone
+cell 1 1 150-BT-i > 150-BT-u by 18.66433940 monotone
+cell 1 1 150-BV-i > 150-BV-u by 18.81290457 monotone
+cell 1 1 150-BI-i > 150-BI-u by 18.90326236 monotone
+cell 1 2 150-AT-i > 150-BT-u by 26.85325183 monotone
+cell 1 2 150-AV-i > 150-BV-u by 27.01874381 monotone
+cell 1 2 150-AI-i > 150-BI-u by 27.14645852 monotone
+cell 1 2 150-BT-i > 150-BT-u by 22.00227879 monotone
+cell 1 2 150-BV-i > 150-BV-u by 22.12632864 monotone
+cell 1 2 150-BI-i > 150-BI-u by 22.23065245 monotone
+cell 0 0 175-AT-u > 175-BV-i by 29.58444349 monotone
+cell 0 0 175-AV-u > 175-BV-i by 26.09079539 monotone
+cell 0 0 175-AI-u > 175-BI-i by 26.54148558 monotone
+cell 0 0 175-BT-u > 175-BV-i by 24.72378177 monotone
+cell 0 0 175-BV-u > 175-BV-i by 20.16669977 monotone
+cell 0 0 175-BI-u > 175-BI-i by 20.54667425 monotone
+cell 0 1 175-AT-u > 175-BI-i by 108.43587042 monotone
+cell 0 1 175-AV-u > 175-BI-i by 54.03964493 monotone
+cell 0 1 175-AI-u > 175-BI-i by 21.11500261 monotone
+cell 0 1 175-BT-u > 175-BI-i by 102.71565760 monotone
+cell 0 1 175-BV-u > 175-BI-i by 47.75735640 monotone
+cell 0 1 175-BI-u > 175-BI-i by 14.73677960 monotone
+cell 0 2 175-AT-u > 175-BI-i by 151.26899031 monotone
+cell 0 2 175-AV-u > 175-BI-i by 67.80879285 monotone
+cell 0 2 175-AI-u > 175-BI-i by 19.11041603 monotone
+cell 0 2 175-BT-u > 175-BI-i by 145.20792399 monotone
+cell 0 2 175-BV-u > 175-BI-i by 61.14945994 monotone
+cell 0 2 175-BI-u > 175-BI-i by 12.59055765 monotone
+cell 1 0 175-AT-u > 175-BT-i by 27.41925437 monotone
+cell 1 0 175-AV-u > 175-BV-i by 28.43848134 monotone
+cell 1 0 175-AI-u > 175-BI-i by 28.83683490 monotone
+cell 1 0 175-BT-u > 175-BT-i by 21.57941401 monotone
+cell 1 0 175-BV-u > 175-BV-i by 22.48591714 monotone
+cell 1 0 175-BI-u > 175-BI-i by 22.82153709 monotone
+cell 1 1 175-AT-u > 175-BV-i by 31.17786555 monotone
+cell 1 1 175-AV-u > 175-BV-i by 22.80907829 monotone
+cell 1 1 175-AI-u > 175-BI-i by 23.41035193 monotone
+cell 1 1 175-BT-u > 175-BV-i by 25.15570079 monotone
+cell 1 1 175-BV-u > 175-BV-i by 16.50419904 monotone
+cell 1 1 175-BI-u > 175-BI-i by 17.01164244 monotone
+cell 1 2 175-AT-u > 175-BV-i by 54.69193867 monotone
+cell 1 2 175-AV-u > 175-BI-i by 34.53139016 monotone
+cell 1 2 175-AI-u > 175-BI-i by 21.40576535 monotone
+cell 1 2 175-BT-u > 175-BV-i by 48.32892041 monotone
+cell 1 2 175-BV-u > 175-BI-i by 27.54967621 monotone
+cell 1 2 175-BI-u > 175-BI-i by 14.86542049 monotone
+cell 0 0 200-T-u > 200-V-i by 32.97626938 monotone
+cell 0 0 200-V-u > 200-I-i by 20.77787481 monotone
+cell 0 0 200-I-u > 200-I-i by 15.56105663 monotone
+cell 0 0 200-X-u > 200-V-i by 32.52105330 monotone
+cell 0 1 200-T-u > 200-I-i by 111.33380666 monotone
+cell 0 1 200-V-u > 200-I-i by 48.72461913 monotone
+cell 0 1 200-I-u > 200-I-i by 4.74856567 monotone
+cell 0 1 200-X-u > 200-I-i by 110.46398228 monotone
+cell 0 2 200-T-u > 200-I-i by 155.61527348 monotone
+cell 0 2 200-V-u > 200-I-i by 59.80685218 monotone
+cell 0 2 200-I-u > 200-I-i by 0.75434429 monotone
+cell 0 2 200-X-u > 200-I-i by 154.58103689 monotone
+cell 1 0 200-T-u > 200-T-i by 18.31635062 monotone
+cell 1 0 200-V-u > 200-V-i by 18.64781674 monotone
+cell 1 0 200-I-u > 200-I-i by 19.26834375 monotone
+cell 1 0 200-X-u > 200-T-i by 17.11886693 monotone
+cell 1 1 200-T-u > 200-V-i by 35.77449663 monotone
+cell 1 1 200-V-u > 200-I-i by 23.28448603 monotone
+cell 1 1 200-I-u > 200-I-i by 8.45585278 monotone
+cell 1 1 200-X-u > 200-V-i by 35.24434285 monotone
+cell 1 2 200-T-u > 200-V-i by 57.98271021 monotone
+cell 1 2 200-V-u > 200-I-i by 34.36671908 monotone
+cell 1 2 200-I-u > 200-I-i by 4.46163140 monotone
+cell 1 2 200-X-u > 200-V-i by 57.28814423 monotone
+cell 0 0 293-T-u > 293-V-i by 255.83533392 monotone
+cell 0 0 293-V-u > 293-I-i by 233.01278883 monotone
+cell 0 0 293-I-u > 293-I-i by 183.75468798 monotone
+cell 0 1 293-T-u > 293-I-i by 341.90319329 monotone
+cell 0 1 293-V-u > 293-I-i by 242.50911389 monotone
+cell 0 1 293-I-u > 293-I-i by 154.97870334 monotone
+cell 0 2 293-T-u > 293-I-i by 393.93925260 monotone
+cell 0 2 293-V-u > 293-I-i by 246.27486514 monotone
+cell 0 2 293-I-u > 293-I-i by 144.34862249 monotone
+cell 1 0 293-T-u > 293-V-i by 257.01538552 monotone
+cell 1 0 293-V-u > 293-I-i by 237.47606225 monotone
+cell 1 0 293-I-u > 293-I-i by 196.92487591 monotone
+cell 1 1 293-T-u > 293-V-i by 304.82930004 monotone
+cell 1 1 293-V-u > 293-I-i by 246.97238731 monotone
+cell 1 1 293-I-u > 293-I-i by 168.14889127 monotone
+cell 1 2 293-T-u > 293-V-i by 323.78982501 monotone
+cell 1 2 293-V-u > 293-I-i by 250.73813856 monotone
+cell 1 2 293-I-u > 293-I-i by 157.51881043 monotone
+floor 90 53.29846652
+floor 123 11.54877198
+floor 150 10.24685364
+floor 175 12.59055765
+floor 200 0.75434429
+floor 293 144.34862249
+pool 50 q >= .51877065
+cell 0 0 90-T-i > 90-T-u by 53.16574309 monotone
+cell 0 0 90-V-i > 90-V-u by 53.25457055 monotone
+cell 0 0 90-I-i > 90-I-u by 53.28287334 monotone
+cell 0 1 90-T-i > 90-I-u by 97.95090460 monotone
+cell 0 1 90-V-i > 90-I-u by 70.96496040 monotone
+cell 0 1 90-I-i > 90-I-u by 59.33001394 monotone
+cell 0 2 90-T-i > 90-I-u by 124.83290543 monotone
+cell 0 2 90-V-i > 90-I-u by 83.10934711 monotone
+cell 0 2 90-I-i > 90-I-u by 61.72799707 monotone
+cell 1 0 90-T-i > 90-T-u by 53.95074839 monotone
+cell 1 0 90-V-i > 90-V-u by 54.03486776 monotone
+cell 1 0 90-I-i > 90-I-u by 54.05065263 monotone
+cell 1 1 90-T-i > 90-T-u by 59.82740588 monotone
+cell 1 1 90-V-i > 90-V-u by 59.97137219 monotone
+cell 1 1 90-I-i > 90-I-u by 60.09779323 monotone
+cell 1 2 90-T-i > 90-V-u by 69.10634302 monotone
+cell 1 2 90-V-i > 90-V-u by 62.32548274 monotone
+cell 1 2 90-I-i > 90-I-u by 62.49577636 monotone
+cell 0 0 123-T-i > 123-T-u by 20.46761626 monotone
+cell 0 0 123-V-i > 123-V-u by 20.60432270 monotone
+cell 0 0 123-I-i > 123-I-u by 20.74025326 monotone
+cell 0 1 123-T-i > 123-I-u by 83.73468560 monotone
+cell 0 1 123-V-i > 123-I-u by 46.36777598 monotone
+cell 0 1 123-I-i > 123-I-u by 32.75401115 monotone
+cell 0 2 123-T-i > 123-I-u by 122.29458833 monotone
+cell 0 2 123-V-i > 123-I-u by 64.53049831 monotone
+cell 0 2 123-I-i > 123-I-u by 37.51804603 monotone
+cell 1 0 123-T-i > 123-T-u by 11.54877198 monotone
+cell 1 0 123-V-i > 123-V-u by 12.33510894 monotone
+cell 1 0 123-I-i > 123-I-u by 12.83723802 monotone
+cell 1 1 123-T-i > 123-T-u by 24.42134045 monotone
+cell 1 1 123-V-i > 123-V-u by 24.64968037 monotone
+cell 1 1 123-I-i > 123-I-u by 24.85099591 monotone
+cell 1 2 123-T-i > 123-T-u by 29.52593518 monotone
+cell 1 2 123-V-i > 123-V-u by 29.53300234 monotone
+cell 1 2 123-I-i > 123-I-u by 29.61503078 monotone
+cell 0 0 150-AT-i > 150-BT-u by 19.40793712 monotone
+cell 0 0 150-AV-i > 150-BV-u by 19.53210420 monotone
+cell 0 0 150-AI-i > 150-BI-u by 19.60940949 monotone
+cell 0 0 150-BT-i > 150-BT-u by 15.52817570 monotone
+cell 0 0 150-BV-i > 150-BV-u by 15.64139610 monotone
+cell 0 0 150-BI-i > 150-BI-u by 15.71612532 monotone
+cell 0 1 150-AT-i > 150-BI-u by 91.68747183 monotone
+cell 0 1 150-AV-i > 150-BI-u by 45.74916964 monotone
+cell 0 1 150-AI-i > 150-BI-u by 28.07632459 monotone
+cell 0 1 150-BT-i > 150-BI-u by 87.58468420 monotone
+cell 0 1 150-BV-i > 150-BI-u by 41.56957894 monotone
+cell 0 1 150-BI-i > 150-BI-u by 24.10700825 monotone
+cell 0 2 150-AT-i > 150-BI-u by 136.66181713 monotone
+cell 0 2 150-AV-i > 150-BI-u by 65.64489138 monotone
+cell 0 2 150-AI-i > 150-BI-u by 31.43386510 monotone
+cell 0 2 150-BT-i > 150-BI-u by 132.56994997 monotone
+cell 0 2 150-BV-i > 150-BI-u by 61.44113376 monotone
+cell 0 2 150-BI-i > 150-BI-u by 27.43439834 monotone
+cell 1 0 150-AT-i > 150-BT-u by 15.21790503 monotone
+cell 1 0 150-AV-i > 150-BV-u by 15.33879462 monotone
+cell 1 0 150-AI-i > 150-BI-u by 15.32200290 monotone
+cell 1 0 150-BT-i > 150-BT-u by 10.24685364 monotone
+cell 1 0 150-BV-i > 150-BV-u by 10.45724062 monotone
+cell 1 0 150-BI-i > 150-BI-u by 10.51237943 monotone
+cell 1 1 150-AT-i > 150-BT-u by 23.54940854 monotone
+cell 1 1 150-AV-i > 150-BV-u by 23.70223572 monotone
+cell 1 1 150-AI-i > 150-BI-u by 23.78891800 monotone
+cell 1 1 150-BT-i > 150-BT-u by 18.66433940 monotone
+cell 1 1 150-BV-i > 150-BV-u by 18.81290457 monotone
+cell 1 1 150-BI-i > 150-BI-u by 18.90326236 monotone
+cell 1 2 150-AT-i > 150-BT-u by 26.85325183 monotone
+cell 1 2 150-AV-i > 150-BV-u by 27.01874381 monotone
+cell 1 2 150-AI-i > 150-BI-u by 27.14645852 monotone
+cell 1 2 150-BT-i > 150-BT-u by 22.00227879 monotone
+cell 1 2 150-BV-i > 150-BV-u by 22.12632864 monotone
+cell 1 2 150-BI-i > 150-BI-u by 22.23065245 monotone
+cell 0 0 175-AT-u > 175-BV-i by 29.58444349 monotone
+cell 0 0 175-AV-u > 175-BV-i by 25.61309865 monotone
+cell 0 0 175-AI-u > 175-BI-i by 26.07443806 monotone
+cell 0 0 175-BT-u > 175-BV-i by 24.72378177 monotone
+cell 0 0 175-BV-u > 175-BV-i by 19.69479568 monotone
+cell 0 0 175-BI-u > 175-BI-i by 20.08379523 monotone
+cell 0 1 175-AT-u > 175-BI-i by 108.43587042 monotone
+cell 0 1 175-AV-u > 175-BI-i by 54.03964493 monotone
+cell 0 1 175-AI-u > 175-BI-i by 20.64795509 monotone
+cell 0 1 175-BT-u > 175-BI-i by 102.71565760 monotone
+cell 0 1 175-BV-u > 175-BI-i by 47.75735640 monotone
+cell 0 1 175-BI-u > 175-BI-i by 14.27390058 monotone
+cell 0 2 175-AT-u > 175-BI-i by 151.26899031 monotone
+cell 0 2 175-AV-u > 175-BI-i by 67.80879285 monotone
+cell 0 2 175-AI-u > 175-BI-i by 18.64336851 monotone
+cell 0 2 175-BT-u > 175-BI-i by 145.20792399 monotone
+cell 0 2 175-BV-u > 175-BI-i by 61.14945994 monotone
+cell 0 2 175-BI-u > 175-BI-i by 12.12767863 monotone
+cell 1 0 175-AT-u > 175-BT-i by 27.41925437 monotone
+cell 1 0 175-AV-u > 175-BV-i by 28.43848134 monotone
+cell 1 0 175-AI-u > 175-BI-i by 28.83683490 monotone
+cell 1 0 175-BT-u > 175-BT-i by 21.57941401 monotone
+cell 1 0 175-BV-u > 175-BV-i by 22.48591714 monotone
+cell 1 0 175-BI-u > 175-BI-i by 22.82153709 monotone
+cell 1 1 175-AT-u > 175-BV-i by 31.17786555 monotone
+cell 1 1 175-AV-u > 175-BV-i by 22.80907829 monotone
+cell 1 1 175-AI-u > 175-BI-i by 23.41035193 monotone
+cell 1 1 175-BT-u > 175-BV-i by 25.15570079 monotone
+cell 1 1 175-BV-u > 175-BV-i by 16.50419904 monotone
+cell 1 1 175-BI-u > 175-BI-i by 17.01164244 monotone
+cell 1 2 175-AT-u > 175-BV-i by 54.69193867 monotone
+cell 1 2 175-AV-u > 175-BI-i by 34.53139016 monotone
+cell 1 2 175-AI-u > 175-BI-i by 21.40576535 monotone
+cell 1 2 175-BT-u > 175-BV-i by 48.32892041 monotone
+cell 1 2 175-BV-u > 175-BI-i by 27.54967621 monotone
+cell 1 2 175-BI-u > 175-BI-i by 14.86542049 monotone
+cell 0 0 200-T-u > 200-V-i by 32.97626938 monotone
+cell 0 0 200-V-u > 200-I-i by 20.77787481 monotone
+cell 0 0 200-I-u > 200-I-i by 14.80671426 monotone
+cell 0 0 200-X-u > 200-V-i by 32.52105330 monotone
+cell 0 1 200-T-u > 200-I-i by 111.33380666 monotone
+cell 0 1 200-V-u > 200-I-i by 48.72461913 monotone
+cell 0 1 200-I-u > 200-I-i by 3.99422330 monotone
+cell 0 1 200-X-u > 200-I-i by 110.46398228 monotone
+cell 0 2 200-T-u > 200-I-i by 155.61527348 monotone
+cell 0 2 200-V-u > 200-I-i by 59.80685218 monotone
+cell 0 2 200-I-u > 200-I-i by 0.00000192 monotone
+cell 0 2 200-X-u > 200-I-i by 154.58103689 monotone
+cell 1 0 200-T-u > 200-T-i by 18.31635062 monotone
+cell 1 0 200-V-u > 200-V-i by 18.64781674 monotone
+cell 1 0 200-I-u > 200-I-i by 19.26834375 monotone
+cell 1 0 200-X-u > 200-T-i by 17.11886693 monotone
+cell 1 1 200-T-u > 200-V-i by 35.77449663 monotone
+cell 1 1 200-V-u > 200-I-i by 23.28448603 monotone
+cell 1 1 200-I-u > 200-I-i by 8.45585278 monotone
+cell 1 1 200-X-u > 200-V-i by 35.24434285 monotone
+cell 1 2 200-T-u > 200-V-i by 57.98271021 monotone
+cell 1 2 200-V-u > 200-I-i by 34.36671908 monotone
+cell 1 2 200-I-u > 200-I-i by 4.46163140 monotone
+cell 1 2 200-X-u > 200-V-i by 57.28814423 monotone
+cell 0 0 293-T-u > 293-V-i by 255.59522224 monotone
+cell 0 0 293-V-u > 293-I-i by 232.10462171 monotone
+cell 0 0 293-I-u > 293-I-i by 181.07487644 monotone
+cell 0 1 293-T-u > 293-I-i by 341.90319329 monotone
+cell 0 1 293-V-u > 293-I-i by 241.60094677 monotone
+cell 0 1 293-I-u > 293-I-i by 152.29889180 monotone
+cell 0 2 293-T-u > 293-I-i by 393.93925260 monotone
+cell 0 2 293-V-u > 293-I-i by 245.36669802 monotone
+cell 0 2 293-I-u > 293-I-i by 141.66881095 monotone
+cell 1 0 293-T-u > 293-V-i by 257.01538552 monotone
+cell 1 0 293-V-u > 293-I-i by 237.47606225 monotone
+cell 1 0 293-I-u > 293-I-i by 196.92487591 monotone
+cell 1 1 293-T-u > 293-V-i by 304.82930004 monotone
+cell 1 1 293-V-u > 293-I-i by 246.97238731 monotone
+cell 1 1 293-I-u > 293-I-i by 168.14889127 monotone
+cell 1 2 293-T-u > 293-V-i by 323.78982501 monotone
+cell 1 2 293-V-u > 293-I-i by 250.73813856 monotone
+cell 1 2 293-I-u > 293-I-i by 157.51881043 monotone
+q >= .51877065 floors 90:53.16574309 123:11.54877198 150:10.24685364 175:12.12767863 200:0.00000192 293:141.66881095
+corner 200-I rest floor 10.24685364 J'(s1) [-0.0237368448830 +/- 1.32e-14] J(s0) [-44.4455378467 +/- 1.26e-12] F slack [23.7885792961 +/- 3.35e-11]
+200-I q* = [0.5187706468664077992321 +/- 2.35e-23] G_LJ = [158.97325856450609396 +/- 8.57e-19] DeltaV(d1) = [-590.70859044450001457 +/- 2.63e-18]
+corner q = 0.518770640 ice minus other = [4.2083152616527e-6 +/- 5.31e-20]
+corner q = 0.518770650 ice minus other = [-1.9205302677860e-6 +/- 3.53e-20]
+200-R-u	[0.001422545711839944672744927 +/- 1.66e-28]	[-0.9722216227712568434931167 +/- 1.06e-26]	[-39682.98285890233468976949 +/- 4.58e-21]	[-38789.02186632964494972026 +/- 3.95e-21]	[-1.8e+5 +/- 9.40e+3]
+200-R-i	[0.001399786472288936684415128 +/- 1.53e-28]	[-0.9106066497741967822635854 +/- 3.33e-26]	[-40226.51883090065943631482 +/- 2.82e-21]	[-39310.21814317218381871210 +/- 2.09e-21]	[-2e+5 +/- 1.01e+4]
+pool 52 q >= 0.52
+cell 0 0 90-T-i > 90-T-u by 53.29846652 monotone
+cell 0 0 90-V-i > 90-V-u by 53.38649797 monotone
+cell 0 0 90-I-i > 90-I-u by 53.41268431 monotone
+cell 0 1 90-T-i > 90-I-u by 97.95090460 monotone
+cell 0 1 90-V-i > 90-I-u by 70.96496040 monotone
+cell 0 1 90-I-i > 90-I-u by 59.45982491 monotone
+cell 0 2 90-T-i > 90-I-u by 124.83290543 monotone
+cell 0 2 90-V-i > 90-I-u by 83.10934711 monotone
+cell 0 2 90-I-i > 90-I-u by 61.85780804 monotone
+cell 1 0 90-T-i > 90-T-u by 53.95074839 monotone
+cell 1 0 90-V-i > 90-V-u by 54.03486776 monotone
+cell 1 0 90-I-i > 90-I-u by 54.05065263 monotone
+cell 1 1 90-T-i > 90-T-u by 59.82740588 monotone
+cell 1 1 90-V-i > 90-V-u by 59.97137219 monotone
+cell 1 1 90-I-i > 90-I-u by 60.09779323 monotone
+cell 1 2 90-T-i > 90-V-u by 69.10634302 monotone
+cell 1 2 90-V-i > 90-V-u by 62.32548274 monotone
+cell 1 2 90-I-i > 90-I-u by 62.49577636 monotone
+cell 0 0 123-T-i > 123-T-u by 20.46761626 monotone
+cell 0 0 123-V-i > 123-V-u by 20.60432270 monotone
+cell 0 0 123-I-i > 123-I-u by 20.74025326 monotone
+cell 0 1 123-T-i > 123-I-u by 83.73468560 monotone
+cell 0 1 123-V-i > 123-I-u by 46.36777598 monotone
+cell 0 1 123-I-i > 123-I-u by 32.75401115 monotone
+cell 0 2 123-T-i > 123-I-u by 122.29458833 monotone
+cell 0 2 123-V-i > 123-I-u by 64.53049831 monotone
+cell 0 2 123-I-i > 123-I-u by 37.51804603 monotone
+cell 1 0 123-T-i > 123-T-u by 11.54877198 monotone
+cell 1 0 123-V-i > 123-V-u by 12.33510894 monotone
+cell 1 0 123-I-i > 123-I-u by 12.83723802 monotone
+cell 1 1 123-T-i > 123-T-u by 24.42134045 monotone
+cell 1 1 123-V-i > 123-V-u by 24.64968037 monotone
+cell 1 1 123-I-i > 123-I-u by 24.85099591 monotone
+cell 1 2 123-T-i > 123-T-u by 29.52593518 monotone
+cell 1 2 123-V-i > 123-V-u by 29.53300234 monotone
+cell 1 2 123-I-i > 123-I-u by 29.61503078 monotone
+cell 0 0 150-AT-i > 150-BT-u by 19.40793712 monotone
+cell 0 0 150-AV-i > 150-BV-u by 19.53210420 monotone
+cell 0 0 150-AI-i > 150-BI-u by 19.60940949 monotone
+cell 0 0 150-BT-i > 150-BT-u by 15.52817570 monotone
+cell 0 0 150-BV-i > 150-BV-u by 15.64139610 monotone
+cell 0 0 150-BI-i > 150-BI-u by 15.71612532 monotone
+cell 0 1 150-AT-i > 150-BI-u by 91.68747183 monotone
+cell 0 1 150-AV-i > 150-BI-u by 45.74916964 monotone
+cell 0 1 150-AI-i > 150-BI-u by 28.07632459 monotone
+cell 0 1 150-BT-i > 150-BI-u by 87.58468420 monotone
+cell 0 1 150-BV-i > 150-BI-u by 41.56957894 monotone
+cell 0 1 150-BI-i > 150-BI-u by 24.10700825 monotone
+cell 0 2 150-AT-i > 150-BI-u by 136.66181713 monotone
+cell 0 2 150-AV-i > 150-BI-u by 65.64489138 monotone
+cell 0 2 150-AI-i > 150-BI-u by 31.43386510 monotone
+cell 0 2 150-BT-i > 150-BI-u by 132.56994997 monotone
+cell 0 2 150-BV-i > 150-BI-u by 61.44113376 monotone
+cell 0 2 150-BI-i > 150-BI-u by 27.43439834 monotone
+cell 1 0 150-AT-i > 150-BT-u by 15.21790503 monotone
+cell 1 0 150-AV-i > 150-BV-u by 15.33879462 monotone
+cell 1 0 150-AI-i > 150-BI-u by 15.32200290 monotone
+cell 1 0 150-BT-i > 150-BT-u by 10.24685364 monotone
+cell 1 0 150-BV-i > 150-BV-u by 10.45724062 monotone
+cell 1 0 150-BI-i > 150-BI-u by 10.51237943 monotone
+cell 1 1 150-AT-i > 150-BT-u by 23.54940854 monotone
+cell 1 1 150-AV-i > 150-BV-u by 23.70223572 monotone
+cell 1 1 150-AI-i > 150-BI-u by 23.78891800 monotone
+cell 1 1 150-BT-i > 150-BT-u by 18.66433940 monotone
+cell 1 1 150-BV-i > 150-BV-u by 18.81290457 monotone
+cell 1 1 150-BI-i > 150-BI-u by 18.90326236 monotone
+cell 1 2 150-AT-i > 150-BT-u by 26.85325183 monotone
+cell 1 2 150-AV-i > 150-BV-u by 27.01874381 monotone
+cell 1 2 150-AI-i > 150-BI-u by 27.14645852 monotone
+cell 1 2 150-BT-i > 150-BT-u by 22.00227879 monotone
+cell 1 2 150-BV-i > 150-BV-u by 22.12632864 monotone
+cell 1 2 150-BI-i > 150-BI-u by 22.23065245 monotone
+cell 0 0 175-AT-u > 175-BV-i by 29.58444349 monotone
+cell 0 0 175-AV-u > 175-BV-i by 26.09079539 monotone
+cell 0 0 175-AI-u > 175-BI-i by 26.54148558 monotone
+cell 0 0 175-BT-u > 175-BV-i by 24.72378177 monotone
+cell 0 0 175-BV-u > 175-BV-i by 20.16669977 monotone
+cell 0 0 175-BI-u > 175-BI-i by 20.54667425 monotone
+cell 0 1 175-AT-u > 175-BI-i by 108.43587042 monotone
+cell 0 1 175-AV-u > 175-BI-i by 54.03964493 monotone
+cell 0 1 175-AI-u > 175-BI-i by 21.11500261 monotone
+cell 0 1 175-BT-u > 175-BI-i by 102.71565760 monotone
+cell 0 1 175-BV-u > 175-BI-i by 47.75735640 monotone
+cell 0 1 175-BI-u > 175-BI-i by 14.73677960 monotone
+cell 0 2 175-AT-u > 175-BI-i by 151.26899031 monotone
+cell 0 2 175-AV-u > 175-BI-i by 67.80879285 monotone
+cell 0 2 175-AI-u > 175-BI-i by 19.11041603 monotone
+cell 0 2 175-BT-u > 175-BI-i by 145.20792399 monotone
+cell 0 2 175-BV-u > 175-BI-i by 61.14945994 monotone
+cell 0 2 175-BI-u > 175-BI-i by 12.59055765 monotone
+cell 1 0 175-AT-u > 175-BT-i by 27.41925437 monotone
+cell 1 0 175-AV-u > 175-BV-i by 28.43848134 monotone
+cell 1 0 175-AI-u > 175-BI-i by 28.83683490 monotone
+cell 1 0 175-BT-u > 175-BT-i by 21.57941401 monotone
+cell 1 0 175-BV-u > 175-BV-i by 22.48591714 monotone
+cell 1 0 175-BI-u > 175-BI-i by 22.82153709 monotone
+cell 1 1 175-AT-u > 175-BV-i by 31.17786555 monotone
+cell 1 1 175-AV-u > 175-BV-i by 22.80907829 monotone
+cell 1 1 175-AI-u > 175-BI-i by 23.41035193 monotone
+cell 1 1 175-BT-u > 175-BV-i by 25.15570079 monotone
+cell 1 1 175-BV-u > 175-BV-i by 16.50419904 monotone
+cell 1 1 175-BI-u > 175-BI-i by 17.01164244 monotone
+cell 1 2 175-AT-u > 175-BV-i by 54.69193867 monotone
+cell 1 2 175-AV-u > 175-BI-i by 34.53139016 monotone
+cell 1 2 175-AI-u > 175-BI-i by 21.40576535 monotone
+cell 1 2 175-BT-u > 175-BV-i by 48.32892041 monotone
+cell 1 2 175-BV-u > 175-BI-i by 27.54967621 monotone
+cell 1 2 175-BI-u > 175-BI-i by 14.86542049 monotone
+cell 0 0 200-T-u > 200-V-i by 32.97626938 monotone
+cell 0 0 200-V-u > 200-I-i by 20.77787481 monotone
+cell 0 0 200-I-u > 200-I-i by 15.56105663 monotone
+cell 0 0 200-X-u > 200-V-i by 32.52105330 monotone
+cell 0 0 200-R-u > 200-R-i by 16.15497069 monotone
+cell 0 1 200-T-u > 200-I-i by 111.33380666 monotone
+cell 0 1 200-V-u > 200-I-i by 48.72461913 monotone
+cell 0 1 200-I-u > 200-I-i by 4.74856567 monotone
+cell 0 1 200-X-u > 200-I-i by 110.46398228 monotone
+cell 0 1 200-R-u > 200-R-i by 6.79673300 monotone
+cell 0 2 200-T-u > 200-I-i by 155.61527348 monotone
+cell 0 2 200-V-u > 200-R-i by 59.82343201 monotone
+cell 0 2 200-I-u > 200-R-i by 16.10246150 monotone
+cell 0 2 200-X-u > 200-I-i by 154.58103689 monotone
+cell 0 2 200-R-u > 200-R-i by 3.33972451 monotone
+cell 1 0 200-T-u > 200-T-i by 18.31635062 monotone
+cell 1 0 200-V-u > 200-V-i by 18.64781674 monotone
+cell 1 0 200-I-u > 200-I-i by 19.26834375 monotone
+cell 1 0 200-X-u > 200-T-i by 17.11886693 monotone
+cell 1 0 200-R-u > 200-R-i by 19.42599852 monotone
+cell 1 1 200-T-u > 200-V-i by 35.77449663 monotone
+cell 1 1 200-V-u > 200-I-i by 23.28448603 monotone
+cell 1 1 200-I-u > 200-I-i by 8.45585278 monotone
+cell 1 1 200-X-u > 200-V-i by 35.24434285 monotone
+cell 1 1 200-R-u > 200-R-i by 10.06776083 monotone
+cell 1 2 200-T-u > 200-V-i by 57.98271021 monotone
+cell 1 2 200-V-u > 200-I-i by 34.36671908 monotone
+cell 1 2 200-I-u > 200-I-i by 4.46163140 monotone
+cell 1 2 200-X-u > 200-V-i by 57.28814423 monotone
+cell 1 2 200-R-u > 200-R-i by 6.61075234 monotone
+cell 0 0 293-T-u > 293-V-i by 255.83533392 monotone
+cell 0 0 293-V-u > 293-I-i by 233.01278883 monotone
+cell 0 0 293-I-u > 293-I-i by 183.75468798 monotone
+cell 0 1 293-T-u > 293-I-i by 341.90319329 monotone
+cell 0 1 293-V-u > 293-I-i by 242.50911389 monotone
+cell 0 1 293-I-u > 293-I-i by 154.97870334 monotone
+cell 0 2 293-T-u > 293-I-i by 393.93925260 monotone
+cell 0 2 293-V-u > 293-I-i by 246.27486514 monotone
+cell 0 2 293-I-u > 293-I-i by 144.34862249 monotone
+cell 1 0 293-T-u > 293-V-i by 257.01538552 monotone
+cell 1 0 293-V-u > 293-I-i by 237.47606225 monotone
+cell 1 0 293-I-u > 293-I-i by 196.92487591 monotone
+cell 1 1 293-T-u > 293-V-i by 304.82930004 monotone
+cell 1 1 293-V-u > 293-I-i by 246.97238731 monotone
+cell 1 1 293-I-u > 293-I-i by 168.14889127 monotone
+cell 1 2 293-T-u > 293-V-i by 323.78982501 monotone
+cell 1 2 293-V-u > 293-I-i by 250.73813856 monotone
+cell 1 2 293-I-u > 293-I-i by 157.51881043 monotone
+floor 90 53.29846652
+floor 123 11.54877198
+floor 150 10.24685364
+floor 175 12.59055765
+floor 200 3.33972451
+floor 293 144.34862249
+pool 52 q >= .513802
+cell 0 0 90-T-i > 90-T-u by 52.63251699 monotone
+cell 0 0 90-V-i > 90-V-u by 52.72454249 monotone
+cell 0 0 90-I-i > 90-I-u by 52.76134826 monotone
+cell 0 1 90-T-i > 90-I-u by 97.95090460 monotone
+cell 0 1 90-V-i > 90-I-u by 70.96496040 monotone
+cell 0 1 90-I-i > 90-I-u by 58.80848886 monotone
+cell 0 2 90-T-i > 90-I-u by 124.83290543 monotone
+cell 0 2 90-V-i > 90-I-u by 83.10934711 monotone
+cell 0 2 90-I-i > 90-I-u by 61.20647199 monotone
+cell 1 0 90-T-i > 90-T-u by 53.95074839 monotone
+cell 1 0 90-V-i > 90-V-u by 54.03486776 monotone
+cell 1 0 90-I-i > 90-I-u by 54.05065263 monotone
+cell 1 1 90-T-i > 90-T-u by 59.82740588 monotone
+cell 1 1 90-V-i > 90-V-u by 59.97137219 monotone
+cell 1 1 90-I-i > 90-I-u by 60.09779323 monotone
+cell 1 2 90-T-i > 90-V-u by 69.10634302 monotone
+cell 1 2 90-V-i > 90-V-u by 62.32548274 monotone
+cell 1 2 90-I-i > 90-I-u by 62.49577636 monotone
+cell 0 0 123-T-i > 123-T-u by 20.46761626 monotone
+cell 0 0 123-V-i > 123-V-u by 20.60432270 monotone
+cell 0 0 123-I-i > 123-I-u by 20.74025326 monotone
+cell 0 1 123-T-i > 123-I-u by 83.73468560 monotone
+cell 0 1 123-V-i > 123-I-u by 46.36777598 monotone
+cell 0 1 123-I-i > 123-I-u by 32.75401115 monotone
+cell 0 2 123-T-i > 123-I-u by 122.29458833 monotone
+cell 0 2 123-V-i > 123-I-u by 64.53049831 monotone
+cell 0 2 123-I-i > 123-I-u by 37.51804603 monotone
+cell 1 0 123-T-i > 123-T-u by 11.54877198 monotone
+cell 1 0 123-V-i > 123-V-u by 12.33510894 monotone
+cell 1 0 123-I-i > 123-I-u by 12.83723802 monotone
+cell 1 1 123-T-i > 123-T-u by 24.42134045 monotone
+cell 1 1 123-V-i > 123-V-u by 24.64968037 monotone
+cell 1 1 123-I-i > 123-I-u by 24.85099591 monotone
+cell 1 2 123-T-i > 123-T-u by 29.52593518 monotone
+cell 1 2 123-V-i > 123-V-u by 29.53300234 monotone
+cell 1 2 123-I-i > 123-I-u by 29.61503078 monotone
+cell 0 0 150-AT-i > 150-BT-u by 19.40793712 monotone
+cell 0 0 150-AV-i > 150-BV-u by 19.53210420 monotone
+cell 0 0 150-AI-i > 150-BI-u by 19.60940949 monotone
+cell 0 0 150-BT-i > 150-BT-u by 15.52817570 monotone
+cell 0 0 150-BV-i > 150-BV-u by 15.64139610 monotone
+cell 0 0 150-BI-i > 150-BI-u by 15.71612532 monotone
+cell 0 1 150-AT-i > 150-BI-u by 91.68747183 monotone
+cell 0 1 150-AV-i > 150-BI-u by 45.74916964 monotone
+cell 0 1 150-AI-i > 150-BI-u by 28.07632459 monotone
+cell 0 1 150-BT-i > 150-BI-u by 87.58468420 monotone
+cell 0 1 150-BV-i > 150-BI-u by 41.56957894 monotone
+cell 0 1 150-BI-i > 150-BI-u by 24.10700825 monotone
+cell 0 2 150-AT-i > 150-BI-u by 136.66181713 monotone
+cell 0 2 150-AV-i > 150-BI-u by 65.64489138 monotone
+cell 0 2 150-AI-i > 150-BI-u by 31.43386510 monotone
+cell 0 2 150-BT-i > 150-BI-u by 132.56994997 monotone
+cell 0 2 150-BV-i > 150-BI-u by 61.44113376 monotone
+cell 0 2 150-BI-i > 150-BI-u by 27.43439834 monotone
+cell 1 0 150-AT-i > 150-BT-u by 15.21790503 monotone
+cell 1 0 150-AV-i > 150-BV-u by 15.33879462 monotone
+cell 1 0 150-AI-i > 150-BI-u by 15.32200290 monotone
+cell 1 0 150-BT-i > 150-BT-u by 10.24685364 monotone
+cell 1 0 150-BV-i > 150-BV-u by 10.45724062 monotone
+cell 1 0 150-BI-i > 150-BI-u by 10.51237943 monotone
+cell 1 1 150-AT-i > 150-BT-u by 23.54940854 monotone
+cell 1 1 150-AV-i > 150-BV-u by 23.70223572 monotone
+cell 1 1 150-AI-i > 150-BI-u by 23.78891800 monotone
+cell 1 1 150-BT-i > 150-BT-u by 18.66433940 monotone
+cell 1 1 150-BV-i > 150-BV-u by 18.81290457 monotone
+cell 1 1 150-BI-i > 150-BI-u by 18.90326236 monotone
+cell 1 2 150-AT-i > 150-BT-u by 26.85325183 monotone
+cell 1 2 150-AV-i > 150-BV-u by 27.01874381 monotone
+cell 1 2 150-AI-i > 150-BI-u by 27.14645852 monotone
+cell 1 2 150-BT-i > 150-BT-u by 22.00227879 monotone
+cell 1 2 150-BV-i > 150-BV-u by 22.12632864 monotone
+cell 1 2 150-BI-i > 150-BI-u by 22.23065245 monotone
+cell 0 0 175-AT-u > 175-BV-i by 29.58444349 monotone
+cell 0 0 175-AV-u > 175-BV-i by 23.69391698 monotone
+cell 0 0 175-AI-u > 175-BI-i by 24.19804041 monotone
+cell 0 0 175-BT-u > 175-BV-i by 24.72378177 monotone
+cell 0 0 175-BV-u > 175-BV-i by 17.79888643 monotone
+cell 0 0 175-BI-u > 175-BI-i by 18.22414484 monotone
+cell 0 1 175-AT-u > 175-BI-i by 108.43587042 monotone
+cell 0 1 175-AV-u > 175-BI-i by 54.03964493 monotone
+cell 0 1 175-AI-u > 175-BI-i by 18.77155745 monotone
+cell 0 1 175-BT-u > 175-BI-i by 102.71565760 monotone
+cell 0 1 175-BV-u > 175-BI-i by 47.75735640 monotone
+cell 0 1 175-BI-u > 175-BI-i by 12.41425019 monotone
+cell 0 2 175-AT-u > 175-BI-i by 151.26899031 monotone
+cell 0 2 175-AV-u > 175-BI-i by 67.80879285 monotone
+cell 0 2 175-AI-u > 175-BI-i by 16.76697087 monotone
+cell 0 2 175-BT-u > 175-BI-i by 145.20792399 monotone
+cell 0 2 175-BV-u > 175-BI-i by 61.14945994 monotone
+cell 0 2 175-BI-u > 175-BI-i by 10.26802824 monotone
+cell 1 0 175-AT-u > 175-BT-i by 27.41925437 monotone
+cell 1 0 175-AV-u > 175-BV-i by 28.43848134 monotone
+cell 1 0 175-AI-u > 175-BI-i by 28.83683490 monotone
+cell 1 0 175-BT-u > 175-BT-i by 21.57941401 monotone
+cell 1 0 175-BV-u > 175-BV-i by 22.48591714 monotone
+cell 1 0 175-BI-u > 175-BI-i by 22.82153709 monotone
+cell 1 1 175-AT-u > 175-BV-i by 31.17786555 monotone
+cell 1 1 175-AV-u > 175-BV-i by 22.80907829 monotone
+cell 1 1 175-AI-u > 175-BI-i by 23.41035193 monotone
+cell 1 1 175-BT-u > 175-BV-i by 25.15570079 monotone
+cell 1 1 175-BV-u > 175-BV-i by 16.50419904 monotone
+cell 1 1 175-BI-u > 175-BI-i by 17.01164244 monotone
+cell 1 2 175-AT-u > 175-BV-i by 54.69193867 monotone
+cell 1 2 175-AV-u > 175-BI-i by 34.53139016 monotone
+cell 1 2 175-AI-u > 175-BI-i by 21.40576535 monotone
+cell 1 2 175-BT-u > 175-BV-i by 48.32892041 monotone
+cell 1 2 175-BV-u > 175-BI-i by 27.54967621 monotone
+cell 1 2 175-BI-u > 175-BI-i by 14.86542049 monotone
+cell 0 0 200-T-u > 200-V-i by 32.97626938 monotone
+cell 0 0 200-V-u > 200-I-i by 20.77787481 monotone
+cell 0 0 200-I-u > 200-I-i by 11.77608851 monotone
+cell 0 0 200-X-u > 200-V-i by 32.52105330 monotone
+cell 0 0 200-R-u > 200-R-i by 12.81540305 monotone
+cell 0 1 200-T-u > 200-I-i by 111.33380666 monotone
+cell 0 1 200-V-u > 200-I-i by 48.72461913 monotone
+cell 0 1 200-I-u > 200-I-i by 0.96359754 monotone
+cell 0 1 200-X-u > 200-I-i by 110.46398228 monotone
+cell 0 1 200-R-u > 200-R-i by 3.45716535 monotone
+cell 0 2 200-T-u > 200-I-i by 155.61527348 monotone
+cell 0 2 200-V-u > 200-R-i by 59.82343201 monotone
+cell 0 2 200-I-u > 200-R-i by 16.10246150 monotone
+cell 0 2 200-X-u > 200-I-i by 154.58103689 monotone
+cell 0 2 200-R-u > 200-R-i by 0.00015686 monotone
+cell 1 0 200-T-u > 200-T-i by 18.31635062 monotone
+cell 1 0 200-V-u > 200-V-i by 18.64781674 monotone
+cell 1 0 200-I-u > 200-I-i by 19.26834375 monotone
+cell 1 0 200-X-u > 200-T-i by 17.11886693 monotone
+cell 1 0 200-R-u > 200-R-i by 19.42599852 monotone
+cell 1 1 200-T-u > 200-V-i by 35.77449663 monotone
+cell 1 1 200-V-u > 200-I-i by 23.28448603 monotone
+cell 1 1 200-I-u > 200-I-i by 8.45585278 monotone
+cell 1 1 200-X-u > 200-V-i by 35.24434285 monotone
+cell 1 1 200-R-u > 200-R-i by 10.06776083 monotone
+cell 1 2 200-T-u > 200-V-i by 57.98271021 monotone
+cell 1 2 200-V-u > 200-I-i by 34.36671908 monotone
+cell 1 2 200-I-u > 200-I-i by 4.46163140 monotone
+cell 1 2 200-X-u > 200-V-i by 57.28814423 monotone
+cell 1 2 200-R-u > 200-R-i by 6.61075234 monotone
+cell 0 0 293-T-u > 293-V-i by 254.63055598 monotone
+cell 0 0 293-V-u > 293-I-i by 228.45599376 monotone
+cell 0 0 293-I-u > 293-I-i by 170.30853719 monotone
+cell 0 1 293-T-u > 293-I-i by 341.90319329 monotone
+cell 0 1 293-V-u > 293-I-i by 237.95231881 monotone
+cell 0 1 293-I-u > 293-I-i by 141.53255255 monotone
+cell 0 2 293-T-u > 293-I-i by 393.93925260 monotone
+cell 0 2 293-V-u > 293-I-i by 241.71807006 monotone
+cell 0 2 293-I-u > 293-I-i by 130.90247171 monotone
+cell 1 0 293-T-u > 293-V-i by 257.01538552 monotone
+cell 1 0 293-V-u > 293-I-i by 237.47606225 monotone
+cell 1 0 293-I-u > 293-I-i by 196.92487591 monotone
+cell 1 1 293-T-u > 293-V-i by 304.82930004 monotone
+cell 1 1 293-V-u > 293-I-i by 246.97238731 monotone
+cell 1 1 293-I-u > 293-I-i by 168.14889127 monotone
+cell 1 2 293-T-u > 293-V-i by 323.78982501 monotone
+cell 1 2 293-V-u > 293-I-i by 250.73813856 monotone
+cell 1 2 293-I-u > 293-I-i by 157.51881043 monotone
+q >= .513802 floors 90:52.63251699 123:11.54877198 150:10.24685364 175:10.26802824 200:0.00015686 293:130.90247171
+corner 200-R rest floor 0.96299053 J'(s1) [-0.0157045218710 +/- 3.62e-14] J(s0) [-38.5857400660 +/- 6.74e-12] F slack [21.1687176549 +/- 1.89e-11]
+200-R q* = [0.5138017071077006447511 +/- 2.52e-23] G_LJ = [137.59174874649397668 +/- 1.81e-18] DeltaV(d1) = [-521.19627684253886899 +/- 1.85e-18]
+corner q = 0.513801000 ice minus other = [0.00037871465505027 +/- 3.85e-18]
+corner q = 0.513802000 ice minus other = [-0.00015686820262196 +/- 2.69e-18]

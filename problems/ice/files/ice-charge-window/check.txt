@@ -1,0 +1,546 @@
+$ python3 problems/ice/tools/water.py check problems/ice/files/ice-charge-window/xyz/n20.xyz
+problems/ice/files/ice-charge-window/xyz/n20.xyz: tip4p  n = 20  E = -872.9887 kJ/mol  per molecule -43.6494  hydrogen bonds 34  Ih 0  Ic 0  largest group 0  ice core: no
+$ python3 problems/ice/tools/water.py check --model tip4p problems/ice/files/ice-charge-window/xyz/inputs.xyz
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 90  E = -4396.5961 kJ/mol  per molecule -48.8511  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 90  E = -4342.2518 kJ/mol  per molecule -48.2472  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 90  E = -4390.2542 kJ/mol  per molecule -48.7806  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 5.3. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 90  E = -4335.9182 kJ/mol  per molecule -48.1769  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 6.17. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 90  E = -4378.3213 kJ/mol  per molecule -48.6480  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 8.64. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 90  E = -4324.0449 kJ/mol  per molecule -48.0449  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 10. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 123  E = -6028.1520 kJ/mol  per molecule -49.0094  hydrogen bonds 231  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 123  E = -6006.8968 kJ/mol  per molecule -48.8366  hydrogen bonds 230  Ih 11  Ic 2  largest group 12  ice core: yes
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 123  E = -6019.4829 kJ/mol  per molecule -48.9389  hydrogen bonds 231  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 6.42. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 123  E = -5998.1484 kJ/mol  per molecule -48.7654  hydrogen bonds 230  Ih 10  Ic 2  largest group 10  ice core: yes
+  not relaxed: largest force 5.62. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 123  E = -6003.1556 kJ/mol  per molecule -48.8061  hydrogen bonds 231  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 10.5. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 123  E = -5981.7175 kJ/mol  per molecule -48.6318  hydrogen bonds 230  Ih 10  Ic 2  largest group 10  ice core: yes
+  not relaxed: largest force 9.16. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 150  E = -7393.2935 kJ/mol  per molecule -49.2886  hydrogen bonds 281  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 150  E = -7387.4860 kJ/mol  per molecule -49.2499  hydrogen bonds 277  Ih 16  Ic 0  largest group 14  ice core: yes
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 150  E = -7382.5634 kJ/mol  per molecule -49.2171  hydrogen bonds 281  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 6.51. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 150  E = -7376.7249 kJ/mol  per molecule -49.1782  hydrogen bonds 277  Ih 16  Ic 0  largest group 14  ice core: yes
+  not relaxed: largest force 5.23. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 150  E = -7362.3853 kJ/mol  per molecule -49.0826  hydrogen bonds 281  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 10.6. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 150  E = -7356.5261 kJ/mol  per molecule -49.0435  hydrogen bonds 277  Ih 15  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 8.52. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 150  E = -7408.2222 kJ/mol  per molecule -49.3881  hydrogen bonds 284  Ih 1  Ic 0  largest group 1  ice core: no
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 150  E = -7391.5200 kJ/mol  per molecule -49.2768  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 150  E = -7397.4871 kJ/mol  per molecule -49.3166  hydrogen bonds 284  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 5.34. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 150  E = -7380.7561 kJ/mol  per molecule -49.2050  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 5.79. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 150  E = -7377.2815 kJ/mol  per molecule -49.1819  hydrogen bonds 284  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 8.73. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 150  E = -7360.5483 kJ/mol  per molecule -49.0703  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 9.45. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 175  E = -8666.7744 kJ/mol  per molecule -49.5244  hydrogen bonds 326  Ih 1  Ic 0  largest group 1  ice core: no
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 175  E = -8707.4206 kJ/mol  per molecule -49.7567  hydrogen bonds 326  Ih 32  Ic 0  largest group 32  ice core: yes
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 175  E = -8654.2974 kJ/mol  per molecule -49.4531  hydrogen bonds 326  Ih 1  Ic 0  largest group 1  ice core: no
+  not relaxed: largest force 6.03. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 175  E = -8694.7090 kJ/mol  per molecule -49.6841  hydrogen bonds 326  Ih 32  Ic 0  largest group 32  ice core: yes
+  not relaxed: largest force 4.76. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 175  E = -8630.8080 kJ/mol  per molecule -49.3189  hydrogen bonds 326  Ih 1  Ic 0  largest group 1  ice core: no
+  not relaxed: largest force 9.83. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 175  E = -8670.8558 kJ/mol  per molecule -49.5477  hydrogen bonds 326  Ih 32  Ic 0  largest group 32  ice core: yes
+  not relaxed: largest force 7.77. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 175  E = -8671.6084 kJ/mol  per molecule -49.5520  hydrogen bonds 329  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 175  E = -8714.1086 kJ/mol  per molecule -49.7949  hydrogen bonds 328  Ih 24  Ic 1  largest group 23  ice core: yes
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 175  E = -8659.1159 kJ/mol  per molecule -49.4807  hydrogen bonds 329  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 5.79. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 175  E = -8701.4545 kJ/mol  per molecule -49.7226  hydrogen bonds 328  Ih 23  Ic 0  largest group 22  ice core: yes
+  not relaxed: largest force 5.36. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 175  E = -8635.5900 kJ/mol  per molecule -49.3462  hydrogen bonds 329  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 9.45. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 175  E = -8677.6905 kJ/mol  per molecule -49.5868  hydrogen bonds 328  Ih 23  Ic 0  largest group 22  ice core: yes
+  not relaxed: largest force 8.76. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 200  E = -9929.6158 kJ/mol  per molecule -49.6481  hydrogen bonds 378  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 200  E = -9981.7460 kJ/mol  per molecule -49.9087  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 200  E = -9915.8835 kJ/mol  per molecule -49.5794  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 5.25. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 200  E = -9967.2905 kJ/mol  per molecule -49.8365  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 5.09. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 200  E = -9889.0887 kJ/mol  per molecule -49.4454  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 8.55. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 200  E = -9940.1497 kJ/mol  per molecule -49.7007  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 8.3. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 293  E = -14593.0059 kJ/mol  per molecule -49.8055  hydrogen bonds 554  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 293  E = -14873.9013 kJ/mol  per molecule -50.7642  hydrogen bonds 554  Ih 81  Ic 0  largest group 80  ice core: yes
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 293  E = -14572.2066 kJ/mol  per molecule -49.7345  hydrogen bonds 554  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 6.43. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 293  E = -14852.2664 kJ/mol  per molecule -50.6903  hydrogen bonds 554  Ih 81  Ic 0  largest group 80  ice core: yes
+  not relaxed: largest force 5.28. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 293  E = -14532.9720 kJ/mol  per molecule -49.6006  hydrogen bonds 554  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 10.5. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 293  E = -14811.6692 kJ/mol  per molecule -50.5518  hydrogen bonds 554  Ih 81  Ic 0  largest group 80  ice core: yes
+  not relaxed: largest force 8.58. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 90  E = -4387.5985 kJ/mol  per molecule -48.7511  hydrogen bonds 165  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p  n = 200  E = -9930.1010 kJ/mol  per molecule -49.6505  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+$ python3 problems/ice/tools/water.py check --model tip4p-2005 problems/ice/files/ice-charge-window/xyz/inputs.xyz
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 90  E = -4848.6079 kJ/mol  per molecule -53.8734  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 6.76. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 90  E = -4784.5990 kJ/mol  per molecule -53.1622  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 7.83. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 90  E = -4856.2570 kJ/mol  per molecule -53.9584  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 90  E = -4792.2373 kJ/mol  per molecule -53.2471  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 90  E = -4852.5349 kJ/mol  per molecule -53.9171  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 4.28. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 90  E = -4788.5431 kJ/mol  per molecule -53.2060  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 4.93. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 123  E = -6649.9942 kJ/mol  per molecule -54.0650  hydrogen bonds 231  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 8.07. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 123  E = -6621.9678 kJ/mol  per molecule -53.8371  hydrogen bonds 230  Ih 11  Ic 2  largest group 12  ice core: yes
+  not relaxed: largest force 7.11. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 123  E = -6660.4509 kJ/mol  per molecule -54.1500  hydrogen bonds 231  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 123  E = -6632.5194 kJ/mol  per molecule -53.9229  hydrogen bonds 230  Ih 10  Ic 2  largest group 10  ice core: yes
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 123  E = -6655.3552 kJ/mol  per molecule -54.1086  hydrogen bonds 231  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 5.16. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 123  E = -6627.4002 kJ/mol  per molecule -53.8813  hydrogen bonds 230  Ih 10  Ic 2  largest group 10  ice core: yes
+  not relaxed: largest force 4.5. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 150  E = -8152.8679 kJ/mol  per molecule -54.3525  hydrogen bonds 281  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 8.28. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 150  E = -8142.6434 kJ/mol  per molecule -54.2843  hydrogen bonds 277  Ih 16  Ic 0  largest group 14  ice core: yes
+  not relaxed: largest force 6.6. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 150  E = -8165.8106 kJ/mol  per molecule -54.4387  hydrogen bonds 281  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 150  E = -8155.6226 kJ/mol  per molecule -54.3708  hydrogen bonds 277  Ih 16  Ic 0  largest group 14  ice core: yes
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 150  E = -8159.5196 kJ/mol  per molecule -54.3968  hydrogen bonds 281  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 5.27. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 150  E = -8149.3326 kJ/mol  per molecule -54.3289  hydrogen bonds 277  Ih 15  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 4.18. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 150  E = -8170.6895 kJ/mol  per molecule -54.4713  hydrogen bonds 284  Ih 1  Ic 0  largest group 1  ice core: no
+  not relaxed: largest force 6.72. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 150  E = -8147.4453 kJ/mol  per molecule -54.3163  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 7.34. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 150  E = -8183.6412 kJ/mol  per molecule -54.5576  hydrogen bonds 284  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 150  E = -8160.4288 kJ/mol  per molecule -54.4029  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 150  E = -8177.3372 kJ/mol  per molecule -54.5156  hydrogen bonds 284  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 4.29. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 150  E = -8154.1352 kJ/mol  per molecule -54.3609  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 4.67. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 175  E = -9559.6519 kJ/mol  per molecule -54.6266  hydrogen bonds 326  Ih 1  Ic 0  largest group 1  ice core: no
+  not relaxed: largest force 7.63. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 175  E = -9596.8965 kJ/mol  per molecule -54.8394  hydrogen bonds 326  Ih 32  Ic 0  largest group 32  ice core: yes
+  not relaxed: largest force 6.03. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 175  E = -9574.7023 kJ/mol  per molecule -54.7126  hydrogen bonds 326  Ih 1  Ic 0  largest group 1  ice core: no
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 175  E = -9612.2282 kJ/mol  per molecule -54.9270  hydrogen bonds 326  Ih 32  Ic 0  largest group 32  ice core: yes
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 175  E = -9567.3732 kJ/mol  per molecule -54.6707  hydrogen bonds 326  Ih 1  Ic 0  largest group 1  ice core: no
+  not relaxed: largest force 4.83. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 175  E = -9604.8017 kJ/mol  per molecule -54.8846  hydrogen bonds 326  Ih 32  Ic 0  largest group 32  ice core: yes
+  not relaxed: largest force 3.83. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 175  E = -9565.5631 kJ/mol  per molecule -54.6604  hydrogen bonds 329  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 7.32. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 175  E = -9605.9088 kJ/mol  per molecule -54.8909  hydrogen bonds 328  Ih 24  Ic 1  largest group 23  ice core: yes
+  not relaxed: largest force 6.76. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 175  E = -9580.6330 kJ/mol  per molecule -54.7465  hydrogen bonds 329  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 175  E = -9621.1705 kJ/mol  per molecule -54.9781  hydrogen bonds 328  Ih 23  Ic 0  largest group 22  ice core: yes
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 175  E = -9573.2910 kJ/mol  per molecule -54.7045  hydrogen bonds 329  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 4.66. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 175  E = -9613.7684 kJ/mol  per molecule -54.9358  hydrogen bonds 328  Ih 23  Ic 0  largest group 22  ice core: yes
+  not relaxed: largest force 4.3. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 200  E = -10954.3893 kJ/mol  per molecule -54.7719  hydrogen bonds 378  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 6.63. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 200  E = -11002.4451 kJ/mol  per molecule -55.0122  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 6.47. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 200  E = -10972.4067 kJ/mol  per molecule -54.8620  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 200  E = -11019.8780 kJ/mol  per molecule -55.0994  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 200  E = -10964.0412 kJ/mol  per molecule -54.8202  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 4.21. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 200  E = -11011.4253 kJ/mol  per molecule -55.0571  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 4.09. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 293  E = -16103.8543 kJ/mol  per molecule -54.9620  hydrogen bonds 554  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 8.13. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 293  E = -16393.5732 kJ/mol  per molecule -55.9508  hydrogen bonds 554  Ih 81  Ic 0  largest group 80  ice core: yes
+  not relaxed: largest force 6.69. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 293  E = -16128.9398 kJ/mol  per molecule -55.0476  hydrogen bonds 554  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 293  E = -16419.6649 kJ/mol  per molecule -56.0398  hydrogen bonds 554  Ih 81  Ic 0  largest group 80  ice core: yes
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 293  E = -16116.6827 kJ/mol  per molecule -55.0057  hydrogen bonds 554  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 5.15. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 293  E = -16407.0251 kJ/mol  per molecule -55.9967  hydrogen bonds 554  Ih 81  Ic 0  largest group 80  ice core: yes
+  not relaxed: largest force 4.19. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 90  E = -4838.4905 kJ/mol  per molecule -53.7610  hydrogen bonds 165  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 6.96. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-2005  n = 200  E = -10955.2572 kJ/mol  per molecule -54.7763  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 6.67. Use water.py relax
+$ python3 problems/ice/tools/water.py check --model tip4p-ice problems/ice/files/ice-charge-window/xyz/inputs.xyz
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 90  E = -5284.8984 kJ/mol  per molecule -58.7211  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 13.4. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 90  E = -5212.6921 kJ/mol  per molecule -57.9188  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 15.4. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 90  E = -5306.2401 kJ/mol  per molecule -58.9582  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 5.19. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 90  E = -5233.9625 kJ/mol  per molecule -58.1551  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 5.96. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 90  E = -5310.5754 kJ/mol  per molecule -59.0064  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 90  E = -5238.2649 kJ/mol  per molecule -58.2029  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 123  E = -7249.5951 kJ/mol  per molecule -58.9398  hydrogen bonds 231  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 15.9. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 123  E = -7216.1944 kJ/mol  per molecule -58.6682  hydrogen bonds 230  Ih 11  Ic 2  largest group 12  ice core: yes
+  not relaxed: largest force 14. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 123  E = -7278.7800 kJ/mol  per molecule -59.1771  hydrogen bonds 231  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 6.2. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 123  E = -7245.6070 kJ/mol  per molecule -58.9074  hydrogen bonds 230  Ih 10  Ic 2  largest group 10  ice core: yes
+  not relaxed: largest force 5.42. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 123  E = -7284.7165 kJ/mol  per molecule -59.2253  hydrogen bonds 231  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 123  E = -7251.5695 kJ/mol  per molecule -58.9558  hydrogen bonds 230  Ih 10  Ic 2  largest group 10  ice core: yes
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 150  E = -8886.0153 kJ/mol  per molecule -59.2401  hydrogen bonds 281  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 16.4. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 150  E = -8872.6458 kJ/mol  per molecule -59.1510  hydrogen bonds 277  Ih 16  Ic 0  largest group 14  ice core: yes
+  not relaxed: largest force 13. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 150  E = -8922.1122 kJ/mol  per molecule -59.4807  hydrogen bonds 281  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 6.37. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 150  E = -8908.8132 kJ/mol  per molecule -59.3921  hydrogen bonds 277  Ih 16  Ic 0  largest group 14  ice core: yes
+  not relaxed: largest force 5.03. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 150  E = -8929.4411 kJ/mol  per molecule -59.5296  hydrogen bonds 281  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 150  E = -8916.1402 kJ/mol  per molecule -59.4409  hydrogen bonds 277  Ih 15  Ic 0  largest group 13  ice core: yes
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 150  E = -8906.1812 kJ/mol  per molecule -59.3745  hydrogen bonds 284  Ih 1  Ic 0  largest group 1  ice core: no
+  not relaxed: largest force 13.2. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 150  E = -8878.0657 kJ/mol  per molecule -59.1871  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 14.5. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 150  E = -8942.3218 kJ/mol  per molecule -59.6155  hydrogen bonds 284  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 5.16. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 150  E = -8914.2467 kJ/mol  per molecule -59.4283  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 5.64. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 150  E = -8949.6664 kJ/mol  per molecule -59.6644  hydrogen bonds 284  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 150  E = -8921.5778 kJ/mol  per molecule -59.4772  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 175  E = -10420.9546 kJ/mol  per molecule -59.5483  hydrogen bonds 326  Ih 1  Ic 0  largest group 1  ice core: no
+  not relaxed: largest force 15. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 175  E = -10456.8528 kJ/mol  per molecule -59.7534  hydrogen bonds 326  Ih 32  Ic 0  largest group 32  ice core: yes
+  not relaxed: largest force 11.9. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 175  E = -10462.9536 kJ/mol  per molecule -59.7883  hydrogen bonds 326  Ih 1  Ic 0  largest group 1  ice core: no
+  not relaxed: largest force 5.83. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 175  E = -10499.5690 kJ/mol  per molecule -59.9975  hydrogen bonds 326  Ih 32  Ic 0  largest group 32  ice core: yes
+  not relaxed: largest force 4.63. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 175  E = -10471.4918 kJ/mol  per molecule -59.8371  hydrogen bonds 326  Ih 1  Ic 0  largest group 1  ice core: no
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 175  E = -10508.2200 kJ/mol  per molecule -60.0470  hydrogen bonds 326  Ih 32  Ic 0  largest group 32  ice core: yes
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 175  E = -10427.6518 kJ/mol  per molecule -59.5866  hydrogen bonds 329  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 14.4. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 175  E = -10467.7353 kJ/mol  per molecule -59.8156  hydrogen bonds 328  Ih 24  Ic 1  largest group 23  ice core: yes
+  not relaxed: largest force 13.3. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 175  E = -10469.7110 kJ/mol  per molecule -59.8269  hydrogen bonds 329  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 5.62. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 175  E = -10510.2685 kJ/mol  per molecule -60.0587  hydrogen bonds 328  Ih 23  Ic 0  largest group 22  ice core: yes
+  not relaxed: largest force 5.18. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 175  E = -10478.2642 kJ/mol  per molecule -59.8758  hydrogen bonds 329  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 175  E = -10518.8904 kJ/mol  per molecule -60.1079  hydrogen bonds 328  Ih 23  Ic 0  largest group 22  ice core: yes
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 200  E = -11942.4915 kJ/mol  per molecule -59.7125  hydrogen bonds 378  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 13. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 200  E = -11989.2999 kJ/mol  per molecule -59.9465  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 12.7. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 200  E = -11991.5397 kJ/mol  per molecule -59.9577  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 5.08. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 200  E = -12037.8833 kJ/mol  per molecule -60.1894  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 4.95. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 200  E = -12001.2850 kJ/mol  per molecule -60.0064  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 200  E = -12047.7283 kJ/mol  per molecule -60.2386  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 293  E = -17559.4747 kJ/mol  per molecule -59.9299  hydrogen bonds 554  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 16. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 293  E = -17863.0547 kJ/mol  per molecule -60.9661  hydrogen bonds 554  Ih 81  Ic 0  largest group 80  ice core: yes
+  not relaxed: largest force 13.1. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 293  E = -17629.5405 kJ/mol  per molecule -60.1691  hydrogen bonds 554  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 6.21. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 293  E = -17935.7539 kJ/mol  per molecule -61.2142  hydrogen bonds 554  Ih 81  Ic 0  largest group 80  ice core: yes
+  not relaxed: largest force 5.06. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 293  E = -17643.8175 kJ/mol  per molecule -60.2178  hydrogen bonds 554  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 293  E = -17950.4770 kJ/mol  per molecule -61.2644  hydrogen bonds 554  Ih 81  Ic 0  largest group 80  ice core: yes
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 90  E = -5273.8104 kJ/mol  per molecule -58.5979  hydrogen bonds 165  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 13.7. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/inputs.xyz: tip4p-ice  n = 200  E = -11943.6607 kJ/mol  per molecule -59.7183  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 13. Use water.py relax
+$ python3 problems/ice/files/ice-charge-window/bank.py check --model I520 problems/ice/files/ice-baseline/tip4p-n200.xyz problems/ice/files/ice-baseline/tip4p-n200-ice.xyz problems/ice/files/ice-baseline/tip4p-2005-n200.xyz problems/ice/files/ice-baseline/tip4p-2005-n200-ice.xyz problems/ice/files/ice-baseline/tip4p-ice-n200.xyz problems/ice/files/ice-baseline/tip4p-ice-n200-ice.xyz problems/ice/files/ice-baseline-tip4p-check/tip4p-n200-from-tip4p-2005.xyz
+problems/ice/files/ice-baseline/tip4p-n200.xyz: I520  n = 200  E = -8460.5016 kJ/mol  per molecule -42.3025  hydrogen bonds 378  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 33.6. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-n200-ice.xyz: I520  n = 200  E = -8459.0554 kJ/mol  per molecule -42.2953  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 33.2. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-2005-n200.xyz: I520  n = 200  E = -8613.8470 kJ/mol  per molecule -43.0692  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 24.9. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-2005-n200-ice.xyz: I520  n = 200  E = -8613.4417 kJ/mol  per molecule -43.0672  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 24.6. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-ice-n200.xyz: I520  n = 200  E = -8696.9679 kJ/mol  per molecule -43.4848  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 19.3. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-ice-n200-ice.xyz: I520  n = 200  E = -8697.7223 kJ/mol  per molecule -43.4886  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 19.1. Use water.py relax
+problems/ice/files/ice-baseline-tip4p-check/tip4p-n200-from-tip4p-2005.xyz: I520  n = 200  E = -8461.9451 kJ/mol  per molecule -42.3097  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 33.8. Use water.py relax
+$ python3 problems/ice/files/ice-charge-window/bank.py check --model I518 problems/ice/files/ice-baseline/tip4p-n200.xyz problems/ice/files/ice-baseline/tip4p-n200-ice.xyz problems/ice/files/ice-baseline/tip4p-2005-n200.xyz problems/ice/files/ice-baseline/tip4p-2005-n200-ice.xyz problems/ice/files/ice-baseline/tip4p-ice-n200.xyz problems/ice/files/ice-baseline/tip4p-ice-n200-ice.xyz problems/ice/files/ice-baseline-tip4p-check/tip4p-n200-from-tip4p-2005.xyz
+problems/ice/files/ice-baseline/tip4p-n200.xyz: I518  n = 200  E = -8367.0436 kJ/mol  per molecule -41.8352  hydrogen bonds 378  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 34.1. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-n200-ice.xyz: I518  n = 200  E = -8364.3023 kJ/mol  per molecule -41.8215  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 33.8. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-2005-n200.xyz: I518  n = 200  E = -8523.1884 kJ/mol  per molecule -42.6159  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 25.4. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-2005-n200-ice.xyz: I518  n = 200  E = -8521.5283 kJ/mol  per molecule -42.6076  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 25.2. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-ice-n200.xyz: I518  n = 200  E = -8608.2788 kJ/mol  per molecule -43.0414  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 19.9. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-ice-n200-ice.xyz: I518  n = 200  E = -8607.8068 kJ/mol  per molecule -43.0390  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 19.6. Use water.py relax
+problems/ice/files/ice-baseline-tip4p-check/tip4p-n200-from-tip4p-2005.xyz: I518  n = 200  E = -8368.4945 kJ/mol  per molecule -41.8425  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 34.3. Use water.py relax
+$ python3 problems/ice/files/ice-charge-window/bank.py check --model I51380 problems/ice/files/ice-baseline/tip4p-n200.xyz problems/ice/files/ice-baseline/tip4p-n200-ice.xyz problems/ice/files/ice-baseline/tip4p-2005-n200.xyz problems/ice/files/ice-baseline/tip4p-2005-n200-ice.xyz problems/ice/files/ice-baseline/tip4p-ice-n200.xyz problems/ice/files/ice-baseline/tip4p-ice-n200-ice.xyz problems/ice/files/ice-baseline-tip4p-check/tip4p-n200-from-tip4p-2005.xyz
+problems/ice/files/ice-baseline/tip4p-n200.xyz: I51380  n = 200  E = -8171.9541 kJ/mol  per molecule -40.8598  hydrogen bonds 378  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 35.2. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-n200-ice.xyz: I51380  n = 200  E = -8166.5091 kJ/mol  per molecule -40.8325  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 34.9. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-2005-n200.xyz: I51380  n = 200  E = -8333.9424 kJ/mol  per molecule -41.6697  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 26.5. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-2005-n200-ice.xyz: I51380  n = 200  E = -8329.6632 kJ/mol  per molecule -41.6483  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 26.3. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-ice-n200.xyz: I51380  n = 200  E = -8423.1439 kJ/mol  per molecule -42.1157  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 21. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-ice-n200-ice.xyz: I51380  n = 200  E = -8420.1121 kJ/mol  per molecule -42.1006  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 20.7. Use water.py relax
+problems/ice/files/ice-baseline-tip4p-check/tip4p-n200-from-tip4p-2005.xyz: I51380  n = 200  E = -8173.4203 kJ/mol  per molecule -40.8671  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 35.5. Use water.py relax
+$ python3 problems/ice/files/ice-charge-window/bank.py check --model I51379 problems/ice/files/ice-baseline/tip4p-n200.xyz problems/ice/files/ice-baseline/tip4p-n200-ice.xyz problems/ice/files/ice-baseline/tip4p-2005-n200.xyz problems/ice/files/ice-baseline/tip4p-2005-n200-ice.xyz problems/ice/files/ice-baseline/tip4p-ice-n200.xyz problems/ice/files/ice-baseline/tip4p-ice-n200-ice.xyz problems/ice/files/ice-baseline-tip4p-check/tip4p-n200-from-tip4p-2005.xyz
+problems/ice/files/ice-baseline/tip4p-n200.xyz: I51379  n = 200  E = -8171.4914 kJ/mol  per molecule -40.8575  hydrogen bonds 378  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 35.3. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-n200-ice.xyz: I51379  n = 200  E = -8166.0401 kJ/mol  per molecule -40.8302  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 34.9. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-2005-n200.xyz: I51379  n = 200  E = -8333.4937 kJ/mol  per molecule -41.6675  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 26.6. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-2005-n200-ice.xyz: I51379  n = 200  E = -8329.2082 kJ/mol  per molecule -41.6460  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 26.3. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-ice-n200.xyz: I51379  n = 200  E = -8422.7049 kJ/mol  per molecule -42.1135  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 21. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-ice-n200-ice.xyz: I51379  n = 200  E = -8419.6670 kJ/mol  per molecule -42.0983  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 20.7. Use water.py relax
+problems/ice/files/ice-baseline-tip4p-check/tip4p-n200-from-tip4p-2005.xyz: I51379  n = 200  E = -8172.9578 kJ/mol  per molecule -40.8648  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 35.5. Use water.py relax
+$ python3 problems/ice/files/ice-charge-window/bank.py check --model I51378 problems/ice/files/ice-baseline/tip4p-n200.xyz problems/ice/files/ice-baseline/tip4p-n200-ice.xyz problems/ice/files/ice-baseline/tip4p-2005-n200.xyz problems/ice/files/ice-baseline/tip4p-2005-n200-ice.xyz problems/ice/files/ice-baseline/tip4p-ice-n200.xyz problems/ice/files/ice-baseline/tip4p-ice-n200-ice.xyz problems/ice/files/ice-baseline-tip4p-check/tip4p-n200-from-tip4p-2005.xyz
+problems/ice/files/ice-baseline/tip4p-n200.xyz: I51378  n = 200  E = -8171.0289 kJ/mol  per molecule -40.8551  hydrogen bonds 378  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 35.3. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-n200-ice.xyz: I51378  n = 200  E = -8165.5711 kJ/mol  per molecule -40.8279  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 35. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-2005-n200.xyz: I51378  n = 200  E = -8333.0450 kJ/mol  per molecule -41.6652  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 26.6. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-2005-n200-ice.xyz: I51378  n = 200  E = -8328.7532 kJ/mol  per molecule -41.6438  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 26.3. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-ice-n200.xyz: I51378  n = 200  E = -8422.2659 kJ/mol  per molecule -42.1113  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 21. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-ice-n200-ice.xyz: I51378  n = 200  E = -8419.2219 kJ/mol  per molecule -42.0961  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 20.7. Use water.py relax
+problems/ice/files/ice-baseline-tip4p-check/tip4p-n200-from-tip4p-2005.xyz: I51378  n = 200  E = -8172.4952 kJ/mol  per molecule -40.8625  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 35.5. Use water.py relax
+$ python3 problems/ice/files/ice-charge-window/bank.py check --model I513 problems/ice/files/ice-baseline/tip4p-n200.xyz problems/ice/files/ice-baseline/tip4p-n200-ice.xyz problems/ice/files/ice-baseline/tip4p-2005-n200.xyz problems/ice/files/ice-baseline/tip4p-2005-n200-ice.xyz problems/ice/files/ice-baseline/tip4p-ice-n200.xyz problems/ice/files/ice-baseline/tip4p-ice-n200-ice.xyz problems/ice/files/ice-baseline-tip4p-check/tip4p-n200-from-tip4p-2005.xyz
+problems/ice/files/ice-baseline/tip4p-n200.xyz: I513  n = 200  E = -8134.9742 kJ/mol  per molecule -40.6749  hydrogen bonds 378  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 35.5. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-n200-ice.xyz: I513  n = 200  E = -8129.0168 kJ/mol  per molecule -40.6451  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 35.2. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-2005-n200.xyz: I513  n = 200  E = -8298.0703 kJ/mol  per molecule -41.4904  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 26.8. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-2005-n200-ice.xyz: I513  n = 200  E = -8293.2945 kJ/mol  per molecule -41.4665  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 26.5. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-ice-n200.xyz: I513  n = 200  E = -8388.0510 kJ/mol  per molecule -41.9403  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 21.2. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-ice-n200-ice.xyz: I513  n = 200  E = -8384.5339 kJ/mol  per molecule -41.9227  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 20.9. Use water.py relax
+problems/ice/files/ice-baseline-tip4p-check/tip4p-n200-from-tip4p-2005.xyz: I513  n = 200  E = -8136.4434 kJ/mol  per molecule -40.6822  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 35.7. Use water.py relax
+$ python3 problems/ice/files/ice-charge-window/bank.py check --model T5897 problems/ice/files/ice-baseline/tip4p-n150.xyz problems/ice/files/ice-baseline/tip4p-n150-ice.xyz problems/ice/files/ice-baseline-tip4p-check/tip4p-n150-from-tip4p-ice.xyz problems/ice/files/ice-baseline-tip4p-check/tip4p-n150-ice-from-tip4p-ice.xyz
+problems/ice/files/ice-baseline/tip4p-n150.xyz: T5897  n = 150  E = -10064.2698 kJ/mol  per molecule -67.0951  hydrogen bonds 281  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 27.6. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-n150-ice.xyz: T5897  n = 150  E = -10065.7584 kJ/mol  per molecule -67.1051  hydrogen bonds 277  Ih 16  Ic 0  largest group 14  ice core: yes
+  not relaxed: largest force 19.8. Use water.py relax
+problems/ice/files/ice-baseline-tip4p-check/tip4p-n150-from-tip4p-ice.xyz: T5897  n = 150  E = -10081.9345 kJ/mol  per molecule -67.2129  hydrogen bonds 284  Ih 1  Ic 0  largest group 1  ice core: no
+  not relaxed: largest force 20. Use water.py relax
+problems/ice/files/ice-baseline-tip4p-check/tip4p-n150-ice-from-tip4p-ice.xyz: T5897  n = 150  E = -10070.9800 kJ/mol  per molecule -67.1399  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 22.9. Use water.py relax
+$ python3 problems/ice/files/ice-charge-window/bank.py check --model I520 problems/ice/files/ice-baseline-tip4p-check/tip4p-ice-n175-from-tip4p.xyz problems/ice/files/ice-baseline-tip4p-check/tip4p-ice-n175-ice-from-tip4p.xyz problems/ice/files/ice-baseline/tip4p-ice-n175.xyz problems/ice/files/ice-baseline/tip4p-ice-n175-ice.xyz
+problems/ice/files/ice-baseline-tip4p-check/tip4p-ice-n175-from-tip4p.xyz: I520  n = 175  E = -7577.8508 kJ/mol  per molecule -43.3020  hydrogen bonds 326  Ih 1  Ic 0  largest group 1  ice core: no
+  not relaxed: largest force 21.5. Use water.py relax
+problems/ice/files/ice-baseline-tip4p-check/tip4p-ice-n175-ice-from-tip4p.xyz: I520  n = 175  E = -7576.9193 kJ/mol  per molecule -43.2967  hydrogen bonds 326  Ih 32  Ic 0  largest group 32  ice core: yes
+  not relaxed: largest force 17.8. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-ice-n175.xyz: I520  n = 175  E = -7584.3707 kJ/mol  per molecule -43.3393  hydrogen bonds 329  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 20.7. Use water.py relax
+problems/ice/files/ice-baseline/tip4p-ice-n175-ice.xyz: I520  n = 175  E = -7596.9612 kJ/mol  per molecule -43.4112  hydrogen bonds 328  Ih 23  Ic 0  largest group 22  ice core: yes
+  not relaxed: largest force 18.2. Use water.py relax
+$ python3 problems/ice/files/ice-charge-window/bank.py check problems/ice/files/ice-charge-window/xyz/relaxed.xyz problems/ice/files/ice-charge-window/xyz/controls.xyz
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I520  n = 200  E = -8842.3427 kJ/mol  per molecule -44.2117  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I520  n = 200  E = -8845.6843 kJ/mol  per molecule -44.2284  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I520  n = 200  E = -8842.3427 kJ/mol  per molecule -44.2117  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I520  n = 200  E = -8845.6843 kJ/mol  per molecule -44.2284  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I520  n = 200  E = -8842.3427 kJ/mol  per molecule -44.2117  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I520  n = 200  E = -8845.6843 kJ/mol  per molecule -44.2284  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I520  n = 200  E = -8842.3427 kJ/mol  per molecule -44.2117  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I518  n = 200  E = -8761.7041 kJ/mol  per molecule -43.8085  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I518  n = 200  E = -8763.9619 kJ/mol  per molecule -43.8198  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I518  n = 200  E = -8761.7041 kJ/mol  per molecule -43.8085  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I518  n = 200  E = -8763.9619 kJ/mol  per molecule -43.8198  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I518  n = 200  E = -8761.7041 kJ/mol  per molecule -43.8085  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I518  n = 200  E = -8763.9619 kJ/mol  per molecule -43.8198  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I518  n = 200  E = -8761.7041 kJ/mol  per molecule -43.8085  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I51380  n = 200  E = -8594.1016 kJ/mol  per molecule -42.9705  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I51380  n = 200  E = -8594.1091 kJ/mol  per molecule -42.9705  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I51380  n = 200  E = -8594.1016 kJ/mol  per molecule -42.9705  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I51380  n = 200  E = -8594.1091 kJ/mol  per molecule -42.9705  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I51380  n = 200  E = -8594.1016 kJ/mol  per molecule -42.9705  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I51380  n = 200  E = -8594.1091 kJ/mol  per molecule -42.9705  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I51380  n = 200  E = -8594.1016 kJ/mol  per molecule -42.9705  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I51379  n = 200  E = -8593.7053 kJ/mol  per molecule -42.9685  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I51379  n = 200  E = -8593.7075 kJ/mol  per molecule -42.9685  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I51379  n = 200  E = -8593.7053 kJ/mol  per molecule -42.9685  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I51379  n = 200  E = -8593.7075 kJ/mol  per molecule -42.9685  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I51379  n = 200  E = -8593.7053 kJ/mol  per molecule -42.9685  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I51379  n = 200  E = -8593.7075 kJ/mol  per molecule -42.9685  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I51379  n = 200  E = -8593.7053 kJ/mol  per molecule -42.9685  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I51378  n = 200  E = -8593.3091 kJ/mol  per molecule -42.9665  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I51378  n = 200  E = -8593.3060 kJ/mol  per molecule -42.9665  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I51378  n = 200  E = -8593.3091 kJ/mol  per molecule -42.9665  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I51378  n = 200  E = -8593.3060 kJ/mol  per molecule -42.9665  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I51378  n = 200  E = -8593.3091 kJ/mol  per molecule -42.9665  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I51378  n = 200  E = -8593.3060 kJ/mol  per molecule -42.9665  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I51378  n = 200  E = -8593.3091 kJ/mol  per molecule -42.9665  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I513  n = 200  E = -8562.4432 kJ/mol  per molecule -42.8122  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I513  n = 200  E = -8562.0261 kJ/mol  per molecule -42.8101  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I513  n = 200  E = -8562.4432 kJ/mol  per molecule -42.8122  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I513  n = 200  E = -8562.0261 kJ/mol  per molecule -42.8101  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I513  n = 200  E = -8562.4432 kJ/mol  per molecule -42.8122  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I513  n = 200  E = -8562.0261 kJ/mol  per molecule -42.8101  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I513  n = 200  E = -8562.4432 kJ/mol  per molecule -42.8122  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: T5897  n = 150  E = -10209.8895 kJ/mol  per molecule -68.0659  hydrogen bonds 281  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: T5897  n = 150  E = -10211.4720 kJ/mol  per molecule -68.0765  hydrogen bonds 278  Ih 16  Ic 0  largest group 14  ice core: yes
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: T5897  n = 150  E = -10228.5112 kJ/mol  per molecule -68.1901  hydrogen bonds 284  Ih 1  Ic 0  largest group 1  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: T5897  n = 150  E = -10217.1236 kJ/mol  per molecule -68.1142  hydrogen bonds 279  Ih 11  Ic 0  largest group 11  ice core: yes
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I520  n = 175  E = -7706.0549 kJ/mol  per molecule -44.0346  hydrogen bonds 326  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I520  n = 175  E = -7707.7472 kJ/mol  per molecule -44.0443  hydrogen bonds 326  Ih 30  Ic 0  largest group 30  ice core: yes
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I520  n = 175  E = -7712.8043 kJ/mol  per molecule -44.0732  hydrogen bonds 329  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/ice-charge-window/xyz/relaxed.xyz: I520  n = 175  E = -7726.4696 kJ/mol  per molecule -44.1513  hydrogen bonds 328  Ih 23  Ic 1  largest group 22  ice core: yes
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8367.2332 kJ/mol  per molecule -41.8362  hydrogen bonds 378  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 34.5. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8758.3771 kJ/mol  per molecule -43.7919  hydrogen bonds 378  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 2.24. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8716.7984 kJ/mol  per molecule -43.5840  hydrogen bonds 378  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 11.8. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8432.3566 kJ/mol  per molecule -42.1618  hydrogen bonds 378  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 30.9. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8452.5331 kJ/mol  per molecule -42.2627  hydrogen bonds 378  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 29.8. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8364.4622 kJ/mol  per molecule -41.8223  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 33.7. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8762.8775 kJ/mol  per molecule -43.8144  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 2.18. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8719.0820 kJ/mol  per molecule -43.5954  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 10. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8430.1515 kJ/mol  per molecule -42.1508  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 30.4. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8450.5118 kJ/mol  per molecule -42.2526  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 29.3. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8523.2183 kJ/mol  per molecule -42.6161  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 25.5. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8760.1287 kJ/mol  per molecule -43.8006  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 2.04. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8752.4550 kJ/mol  per molecule -43.7623  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 6.03. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8571.3271 kJ/mol  per molecule -42.8566  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 22.6. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8585.9611 kJ/mol  per molecule -42.9298  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 21.7. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8521.5533 kJ/mol  per molecule -42.6078  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 25.1. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8763.0117 kJ/mol  per molecule -43.8151  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 1.86. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8754.8864 kJ/mol  per molecule -43.7744  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 4.39. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8570.0710 kJ/mol  per molecule -42.8504  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 22.1. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8584.8461 kJ/mol  per molecule -42.9242  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 21.2. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8608.2788 kJ/mol  per molecule -43.0414  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 19.9. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8760.3337 kJ/mol  per molecule -43.8017  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 1.86. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8758.8728 kJ/mol  per molecule -43.7944  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 3.14. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8645.1687 kJ/mol  per molecule -43.2258  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 17.3. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8656.1746 kJ/mol  per molecule -43.2809  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 16.5. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8607.8068 kJ/mol  per molecule -43.0390  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 19.6. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8763.0819 kJ/mol  per molecule -43.8154  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 1.64. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8762.1627 kJ/mol  per molecule -43.8108  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 2.35. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8645.0594 kJ/mol  per molecule -43.2253  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 16.9. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8656.1927 kJ/mol  per molecule -43.2810  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 16. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8368.6860 kJ/mol  per molecule -41.8434  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 34.4. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8759.7246 kJ/mol  per molecule -43.7986  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 2.36. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8718.2019 kJ/mol  per molecule -43.5910  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 11.9. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8433.8080 kJ/mol  per molecule -42.1690  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 31.1. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I518  n = 200  E = -8453.9842 kJ/mol  per molecule -42.2699  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 30.1. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I513  n = 200  E = -8135.1602 kJ/mol  per molecule -40.6758  hydrogen bonds 378  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 35.8. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I513  n = 200  E = -8558.8899 kJ/mol  per molecule -42.7944  hydrogen bonds 378  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 2.32. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I513  n = 200  E = -8506.1247 kJ/mol  per molecule -42.5306  hydrogen bonds 378  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 13. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I513  n = 200  E = -8129.1736 kJ/mol  per molecule -40.6459  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 35. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I513  n = 200  E = -8560.8179 kJ/mol  per molecule -42.8041  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 2.25. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I513  n = 200  E = -8505.3850 kJ/mol  per molecule -42.5269  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 11.2. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I513  n = 200  E = -8298.0996 kJ/mol  per molecule -41.4905  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 26.8. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I513  n = 200  E = -8560.6669 kJ/mol  per molecule -42.8033  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 2.13. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I513  n = 200  E = -8548.0725 kJ/mol  per molecule -42.7404  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 7.2. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I513  n = 200  E = -8293.3189 kJ/mol  per molecule -41.4666  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 26.4. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I513  n = 200  E = -8560.9558 kJ/mol  per molecule -42.8048  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 1.93. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I513  n = 200  E = -8547.5711 kJ/mol  per molecule -42.7379  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 5.54. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I513  n = 200  E = -8388.0510 kJ/mol  per molecule -41.9403  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 21.2. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I513  n = 200  E = -8560.8818 kJ/mol  per molecule -42.8044  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 1.96. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I513  n = 200  E = -8558.9133 kJ/mol  per molecule -42.7946  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 4.01. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I513  n = 200  E = -8384.5339 kJ/mol  per molecule -41.9227  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 20.9. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I513  n = 200  E = -8561.0292 kJ/mol  per molecule -42.8051  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 1.72. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I513  n = 200  E = -8559.3365 kJ/mol  per molecule -42.7967  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 2.81. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I513  n = 200  E = -8136.6313 kJ/mol  per molecule -40.6832  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 35.8. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I513  n = 200  E = -8560.2483 kJ/mol  per molecule -42.8012  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 2.45. Use water.py relax
+problems/ice/files/ice-charge-window/xyz/controls.xyz: I513  n = 200  E = -8507.5480 kJ/mol  per molecule -42.5377  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 13.1. Use water.py relax
+$ python3 problems/ice/files/ice-charge-window/bank.py check --model I520 .cache/charge/pair.xyz
+.cache/charge/pair.xyz: I520  n = 200  E = -8842.2302 kJ/mol  per molecule -44.2112  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 0.46. Use water.py relax
+.cache/charge/pair.xyz: I520  n = 200  E = -8845.5699 kJ/mol  per molecule -44.2278  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 0.452. Use water.py relax
+$ python3 problems/ice/files/ice-charge-window/bank.py check --model I51380 .cache/charge/pair.xyz
+.cache/charge/pair.xyz: I51380  n = 200  E = -8593.6096 kJ/mol  per molecule -42.9680  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 0.961. Use water.py relax
+.cache/charge/pair.xyz: I51380  n = 200  E = -8593.6087 kJ/mol  per molecule -42.9680  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 0.944. Use water.py relax
+$ python3 problems/ice/files/ice-charge-window/bank.py check --model I51378 .cache/charge/pair.xyz
+.cache/charge/pair.xyz: I51378  n = 200  E = -8592.8124 kJ/mol  per molecule -42.9641  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 0.965. Use water.py relax
+.cache/charge/pair.xyz: I51378  n = 200  E = -8592.8008 kJ/mol  per molecule -42.9640  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 0.948. Use water.py relax
+$ python3 problems/ice/files/ice-charge-window/bank.py check --model I513 .cache/charge/pair.xyz
+.cache/charge/pair.xyz: I513  n = 200  E = -8561.7467 kJ/mol  per molecule -42.8087  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 1.14. Use water.py relax
+.cache/charge/pair.xyz: I513  n = 200  E = -8561.3177 kJ/mol  per molecule -42.8066  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+  not relaxed: largest force 1.12. Use water.py relax

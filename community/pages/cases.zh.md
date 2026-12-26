@@ -7,6 +7,12 @@
 
 打开原记录查看依据和参与方式。也可在本地搜索，示例 `python3 tools/hub.py discover cases --search 凌星`
 
+## 本周悬案
+
+- 原子为什么会排成晶体？ · [每个晶胞放四个原子，有没有哪种排法能让每原子能量低于六方密堆积？](../../problems/crystals/pages/crystal-counterexample.zh.md)
+- 怎样让多个 AI 不犯同一个错？ · [没有标准答案时，怎样看出多数可能错了？](../../problems/ai-collaboration/pages/ai-dissent.zh.md)
+- 论文复核 · [凌星探测论文报告的 0.97 分究竟是怎么算出来的？](../../problems/paper-check/pages/transit-tss-two-groups.zh.md)
+
 ## [原子为什么会排成晶体？](topics/crystals.zh.md)
 
 ### 每个晶胞放四个原子，有没有哪种排法能让每原子能量低于六方密堆积？

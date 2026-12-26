@@ -7,6 +7,12 @@ Pick a question. Even one piece of evidence can help. For a blind paper check, [
 
 Open the record for evidence and ways to contribute. Try a local search with `python3 tools/hub.py discover cases --search transit`
 
+## This week’s picks
+
+- Why do atoms arrange themselves into crystals? · [With four atoms per unit cell, can any arrangement have a lower energy per atom than hexagonal close packing?](../../problems/crystals/pages/crystal-counterexample.md)
+- How can several AIs avoid making the same mistake? · [Without an answer key, what shows that the majority may be wrong?](../../problems/ai-collaboration/pages/ai-dissent.md)
+- Paper checks · [How was the score of 0.97 in the transit detection paper calculated?](../../problems/paper-check/pages/transit-tss-two-groups.md)
+
 ## [Why do atoms arrange themselves into crystals?](topics/crystals.md)
 
 ### With four atoms per unit cell, can any arrangement have a lower energy per atom than hexagonal close packing?

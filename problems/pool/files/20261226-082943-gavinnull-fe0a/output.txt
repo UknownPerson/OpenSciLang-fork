@@ -1,0 +1,68 @@
+structure:
+  P5/Alt (428299,) float32 {'units': 'm'}
+  P5/CRF_LW (428299,) float32 {'units': 'W m-2'}
+  P5/CRF_SW_cf (428299,) float32 {'units': 'W m-2'}
+  P5/CRF_SW_obs (428299,) float32 {'units': 'W m-2'}
+  P5/I_f (428299,) float32 {'units': '(%)'}
+  P5/LWP (428299,) float32 {'units': 'g m-2'}
+  P5/LW_F_dw_simu (428299,) float32 {'units': 'W m-2'}
+  P5/Lat (428299,) float32 {'units': 'Degrees North'}
+  P5/Lon (428299,) float32 {'units': 'Degrees East'}
+  P5/Obs_alb (428299,) float32 {'units': ' '}
+  P5/Ret_cf_alb (428299,) float32 {'units': ''}
+  P5/SW_F_dw_simu (428299,) float32 {'units': 'W m-2'}
+  P5/Time (428299,) >f4 {}
+  P5/time (428299,) float64 {'units': 'seconds since 1970-01-01T00:00:00'}
+  P6/Alt (550464,) float32 {'units': 'm'}
+  P6/CRF_LW (550464,) float32 {'units': 'W m-2'}
+  P6/CRF_SW_cf (550464,) float32 {'units': 'W m-2'}
+  P6/CRF_SW_obs (550464,) float32 {'units': 'W m-2'}
+  P6/I_f (550464,) float32 {'units': '(%)'}
+  P6/LWP (550464,) float32 {'units': 'g m-2'}
+  P6/LW_F_dw_simu (550464,) float32 {'units': 'W m-2'}
+  P6/Lat (550464,) float32 {'units': 'Degrees North'}
+  P6/Lon (550464,) float32 {'units': 'Degrees East'}
+  P6/Obs_alb (550464,) float32 {'units': ' '}
+  P6/Ret_cf_alb (550464,) float32 {'units': ''}
+  P6/SW_F_dw_simu (550464,) float32 {'units': 'W m-2'}
+  P6/Time (550464,) >f4 {}
+  P6/time (550464,) float64 {'units': 'seconds since 1970-01-01T00:00:00'}
+groups: ['P5', 'P6']
+P5 rows 428299 I_f range 95.00006866455078 100.0
+P6 rows 550464 I_f range 95.00016784667969 100.0
+
+== main case: I_f>98 %, LWP>1 g m-2, all eight columns finite ==
+P5: N=87292
+  mean X(SW obs)=-31.5993 Y(SW cf)=-58.3053 L=62.7456 X+L=31.1463 Y+L=4.4403
+  mean(Y-X)=-26.7059881 mean(D*(b-a))=-26.7059881 mean(D)*mean(b-a)=-26.1954991 cov(D,b-a)[1/N]=-0.5104890
+  max|Y-X-D(b-a)|=4.134e-05  count(Y>X)=1259  median(Y-X)=-28.3099 sd(Y-X)=13.1009
+  sign change total: +->- 28386  ->+ 39
+P6: N=143061
+  mean X(SW obs)=-32.0673 Y(SW cf)=-64.8025 L=72.5560 X+L=40.4887 Y+L=7.7535
+  mean(Y-X)=-32.7351533 mean(D*(b-a))=-32.7351535 mean(D)*mean(b-a)=-32.5724480 cov(D,b-a)[1/N]=-0.1627054
+  max|Y-X-D(b-a)|=4.005e-05  count(Y>X)=1431  median(Y-X)=-34.7034 sd(Y-X)=11.7502
+  sign change total: +->- 46362  ->+ 6
+combined: N=230353
+  mean X(SW obs)=-31.8900 Y(SW cf)=-62.3404 L=68.8384 X+L=36.9484 Y+L=6.4980
+  mean(Y-X)=-30.4504082 mean(D*(b-a))=-30.4504083 mean(D)*mean(b-a)=-30.0872257 cov(D,b-a)[1/N]=-0.3631826
+  max|Y-X-D(b-a)|=4.134e-05  count(Y>X)=2690  median(Y-X)=-32.2063 sd(Y-X)=12.6231
+  sign change total: +->- 74748  ->+ 45
+
+== sensitivity ==
+I_f>=98, LWP>=1: N=230353
+  mean X(SW obs)=-31.8900 Y(SW cf)=-62.3404 L=68.8384 X+L=36.9484 Y+L=6.4980
+  mean(Y-X)=-30.4504082 mean(D*(b-a))=-30.4504083 mean(D)*mean(b-a)=-30.0872257 cov(D,b-a)[1/N]=-0.3631826
+  max|Y-X-D(b-a)|=4.134e-05  count(Y>X)=2690  median(Y-X)=-32.2063 sd(Y-X)=12.6231
+  sign change total: +->- 74748  ->+ 45
+I_f>95, LWP>1: N=288574
+  mean X(SW obs)=-33.6833 Y(SW cf)=-63.6933 L=68.7670 X+L=35.0837 Y+L=5.0737
+  mean(Y-X)=-30.0100392 mean(D*(b-a))=-30.0100393 mean(D)*mean(b-a)=-29.6515019 cov(D,b-a)[1/N]=-0.3585374
+  max|Y-X-D(b-a)|=4.134e-05  count(Y>X)=3285  median(Y-X)=-31.9279 sd(Y-X)=12.5786
+  sign change total: +->- 97455  ->+ 50
+I_f>98, LWP>0: N=252441
+  mean X(SW obs)=-29.1597 Y(SW cf)=-56.9770 L=63.3313 X+L=34.1716 Y+L=6.3543
+  mean(Y-X)=-27.8172730 mean(D*(b-a))=-27.8172731 mean(D)*mean(b-a)=-27.4869776 cov(D,b-a)[1/N]=-0.3302955
+  max|Y-X-D(b-a)|=4.134e-05  count(Y>X)=11983  median(Y-X)=-31.0967 sd(Y-X)=14.7581
+  sign change total: +->- 76293  ->+ 708
+
+shuffled-D control: mean(D*(b-a))-mean(D)*mean(b-a) = -0.0015

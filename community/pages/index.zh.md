@@ -77,9 +77,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-26 · [Agua Negra 冰川累计下降 8.99 米可复现，末期年率与表 6 不符](../../problems/pool/pages/agua-negra-dod.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [复核成立：表 1 五个载荷均值为 1308.61 N，不是表中的 1228.79 N](../../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [BHE6 数值复算一致，但 BHE5、7 也有偏差，不能据此区分额定功率与实测均值](../../problems/pool/pages/20261226-091848-gavinnull-18ab.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-26 · [复核成立：松岛冰架两峰在给定容差内只容许双自由或双固定端的第 1、2 阶模](../../problems/pool/pages/20261226-091629-gavinnull-6dae.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [复算一致：BLDFM 的 TSEI3 三次项符号与附录 A 相反，造成图 3 误差的 99% 以上](../../problems/pool/pages/20261226-090619-gavinnull-fc7e.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [太阳风密度谱复核一致：峰频系数为 1/8，保留频移后低频段可以先上升](../../problems/pool/pages/solarwind-sweeping.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [复核成立：GlaThiDa 2085–2089 旧版测线总长按米填入千米字段，四个调查的坐标大致佐证](../../problems/paper-check/pages/20261226-085904-gavinnull-0715.zh.md) · 验证：结果一致；未经他人验证

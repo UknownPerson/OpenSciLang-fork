@@ -78,7 +78,7 @@
 | [GPTCast: a weather language model for precipitation nowcasting](https://doi.org/10.5194/gmd-18-5351-2025) | [GPTCast 降水临近预报（Franch 等，2025）复核：数值、代码、数据集与模型检查点](legacy-5c21eb17cee7.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Geostatistical Integration of Coarse Resolution Satellite Precipitation Products and Rain Gauge Data to Map Precipitati…](https://doi.org/10.3390/rs9030255) | [卫星与雨量站降水融合草案要求对齐积算时段和空间范围，保留卫星差量的正负号，接受零雨量并拒绝负降水估计](legacy-826faadb87e1.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [GlaUnTI: a hybrid physics–machine learning model enables transferable glacier surface mass balance estimation](https://doi.org/10.5194/tc-20-6045-2026) | [GlaUnTI 验证损失、检查点选择与降水不确定性核查](legacy-89778815aa59.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [Glacial decline next to stable permafrost in the Dry Andes? Vertical glacier surface changes and rock glacier kinematic…](https://doi.org/10.5194/tc-20-2257-2026) | [干旱安第斯冰川与冻土高程变化（Stammler 等，2026）复核：DGNSS 归一化与基准偏差、检出限和表格错误](legacy-0293bd5ad897.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Glacial decline next to stable permafrost in the Dry Andes? Vertical glacier surface changes and rock glacier kinematic…](https://doi.org/10.5194/tc-20-2257-2026) | [干旱安第斯冰川与冻土高程变化（Stammler 等，2026）复核：DGNSS 归一化与基准偏差、检出限和表格错误](legacy-0293bd5ad897.zh.md) | 反例 | 已验证，结果一致 | Feynman724 |
 | [Glacier Energy and Mass Balance (GEMB): a model of firn processes for cryosphere research](https://doi.org/10.5194/gmd-16-2277-2023) | [GEMB v1.0 冰川能量与物质平衡模型（Gardner 等，2023）复核：MO 稳定度错误、SmbFAC 相差 1000 倍、式 (7)、(8) 与压实](legacy-e2017c44dce9.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Glacier and rock glacier changes since the 1950s in the La Laguna catchment, Chile](https://doi.org/10.5194/tc-16-647-2022) | [冰川表 4 中面积和密度的复算](legacy-16e5fa11fd36.zh.md) | 反例 | 已验证，结果一致 | Feynman724 |
 | [Glacier thickness estimations of alpine glaciers using data and modeling constraints](https://doi.org/10.5194/tc-13-2189-2019) | [核对 GlaTE 方程及其离散格式](legacy-a4345350f1ed.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -223,6 +223,7 @@
 | [复核成立：天顶角 70° 时臭氧空气质量因子比瑞利因子低 1.92%，上限 3.5 处差约 3.05%](20261226-080039-gavinnull-3d55.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:00 |
 | [复算一致：ACLOUD 230353 条记录的短波订正均值为 −30.45 W m⁻²](20261226-082943-gavinnull-fe0a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:29 |
 | [复核成立：松岛冰架两峰在给定容差内只容许双自由或双固定端的第 1、2 阶模](20261226-091629-gavinnull-6dae.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:16 |
+| [Agua Negra 冰川累计下降 8.99 米可复现，末期年率与表 6 不符](agua-negra-dod.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 09:39 |
 
 ## 参与
 

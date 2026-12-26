@@ -19,7 +19,6 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2026 | [Compounding sub-seasonal variations in Greenland outlet glacier dynamics revealed by high-resolution observations](https://doi.org/10.5194/tc-20-3875-2026)  | `glacier-8653a2ec91d7` | [1](../../../pool/pages/legacy-a641b11f7eb5.md) |
 | 2026 | [DCG-MIP: the Debris-Covered Glacier melt Model Intercomparison exPeriment](https://doi.org/10.5194/tc-20-1895-2026)  | `glacier-699c67376162` | [1](../../../pool/pages/legacy-b8f3098a4689.md) |
 | 2026 | [Exploring Thwaites Glacier over the 20th century using a coupled ice-ocean model](https://doi.org/10.5194/tc-20-7209-2026)  | `glacier-3da2765d032c` | [1](../../../pool/pages/legacy-21ea86e28c83.md) |
-| 2026 | [Glacial decline next to stable permafrost in the Dry Andes? Vertical glacier surface changes and rock glacier kinematics based on Pléiades imagery (Rodeo basin, 2019–2025)](https://doi.org/10.5194/tc-20-2257-2026)  | `glacier-bfdd7f24a8fd` | [1](../../../pool/pages/legacy-0293bd5ad897.md) |
 | 2026 | [GlaUnTI: a hybrid physics–machine learning model enables transferable glacier surface mass balance estimation](https://doi.org/10.5194/tc-20-6045-2026)  | `glacier-84a49940f4b8` | [1](../../../pool/pages/legacy-89778815aa59.md) |
 | 2026 | [Increasing glacier runoff in northwestern Greenland simulated from 1950 to 2023](https://doi.org/10.5194/hess-30-1849-2026)  | `glacier-03708d16e046` | [1](../../../pool/pages/legacy-6e175fa0fef7.md) |
 | 2026 | [Integrating a global glacier model into local hydrological modeling: Impacts on melt contributions](https://doi.org/10.5194/hess-30-6511-2026)  | `glacier-7fd80743f107` | [1](../../../pool/pages/legacy-aabfc5245fea.md) |
@@ -59,6 +58,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2026 | [Characterising Ice Motion Variability at Helheim Glacier Front from Continuous GPS Observations](https://doi.org/10.3390/glacies3010001)  | `glacier-e3d858962fd0` | — |
 | 2026 | [Contrasting glacier mass balance changes in High Mountain Asia from 1975 to 2013](https://doi.org/10.1093/nsr/nwag486)  | `glacier-6cdbd93ed107` | — |
 | 2026 | [Distribution of landfast, drift and glacier ice in Hornsund, Svalbard](https://doi.org/10.5194/tc-20-113-2026)  | `glacier-f97f212ebf9a` | — |
+| 2026 | [Glacial decline next to stable permafrost in the Dry Andes? Vertical glacier surface changes and rock glacier kinematics based on Pléiades imagery (Rodeo basin, 2019–2025)](https://doi.org/10.5194/tc-20-2257-2026)  | `glacier-bfdd7f24a8fd` | [1](../../../pool/pages/legacy-0293bd5ad897.md) |
 | 2026 | [Glacier mass balance and its response to 2022 heatwaves for Kangxiwa Glacier in the eastern Pamir: insights from time-lapse photography](https://doi.org/10.5194/tc-20-2279-2026)  | `glacier-2a20aa0dbd28` | — |
 | 2026 | [Glacier retreat in Peruvian Andes between 2000 and 2018](https://doi.org/10.1088/1742-6596/3315/1/012004)  | `glacier-9767041e2b70` | — |
 | 2026 | [Glacier Volume Changes Across the Greater Caucasus Between 1960 and 2025](https://doi.org/10.3390/rs18203611)  | `glacier-31772d2607be` | — |

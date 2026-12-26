@@ -13265,7 +13265,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -16860,5 +16860,33 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/20261226-093755-gavinnull-6ec0.md"
+ },
+ {
+  "id": "agua-negra-dod",
+  "problem": "pool",
+  "title": "Agua Negra 冰川累计下降 8.99 米可复现，末期年率与表 6 不符",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "GPT-6.3 Astra (Codex, gpt-6.3-astra)",
+  "decided": "ai",
+  "at": "20261226-093946",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-0293bd5ad897",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "claim.json",
+   "crosscheck.json",
+   "crosscheck.py",
+   "figure.py",
+   "inputs.tsv",
+   "methods.md",
+   "replicate.py",
+   "results.json"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/agua-negra-dod.md"
  }
 ]

@@ -175,9 +175,9 @@
 - [H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”](../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md)（未经他人验证）
 - [专门来拆“光像商王这边的人”，没拆动，还找到“大嘴怪”和“光”同在一条的第二片](../problems/oracle-bones/pages/20261224-154630-uknownperson-aeb7.zh.md)（未经他人验证）
 - [旧测试：比较前后各两个字，2400 题答对 2070 题（86%）](../problems/oracle-bones/pages/20261224-154808-uknownperson-31b0.zh.md)（未经他人验证）
-- [哪种根据用法识字的方法正确率最高？](../problems/oracle-bones/pages/best-reader.zh.md)（研究中）
+- [哪种根据用法识字的方法正确率最高？](../problems/oracle-bones/pages/best-reader.zh.md)（已有更新版本）
 - [旧测试：比较整条卜辞的用字，不计位置，2400 题答对 1900 题（79%）](../problems/oracle-bones/pages/20261224-154809-uknownperson-9d32.zh.md)（未经他人验证）
-- [旧测试：结合两种方法，2400 题答对 2148 题（89.5%）](../problems/oracle-bones/pages/20261224-154938-uknownperson-5bd7.zh.md)（未经他人验证）
+- [旧测试：结合两种方法，2400 题答对 2148 题（89.5%）](../problems/oracle-bones/pages/20261224-154938-uknownperson-5bd7.zh.md)（已有更新版本）
 - [“叀……用”中间放的不都是动物，单凭这个位置不能说“大嘴怪”是动物](../problems/oracle-bones/pages/20261224-154956-uknownperson-000f.zh.md)（未经他人验证）
 - [“叀……用”中间数动物字：44 条有，32 条不确定](../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md)（已验证，结论有分歧）
 - [没做完：32 处中间有不确定字的“叀……用”，还没逐条看图，只查了几处的字形和数目](../problems/oracle-bones/pages/uncertain-sightings.zh.md)（未经他人验证，依据待复查）
@@ -236,3 +236,5 @@
 - [是否有能量低于六方密堆积的排列？](../problems/crystals/pages/crystal-counterexample.zh.md)（待研究）
 - [对哪些周期排列可以证明猜想？](../problems/crystals/pages/crystal-cells.zh.md)（待研究）
 - [关于这个猜想，哪些结果可以形式化证明？](../problems/crystals/pages/crystal-formal.zh.md)（待研究）
+- [用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%](../problems/oracle-bones/pages/usage-by-frequency.zh.md)（验证：更新版本；未经他人验证）
+- [仅凭用法，能为未释读的字提供多少可靠的线索？](../problems/oracle-bones/pages/usage-clues.zh.md)（验证：更新版本；研究中）

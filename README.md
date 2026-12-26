@@ -62,7 +62,7 @@ Records: 8. [View the topic and all records](problems/crystals/README.md)
 
 Oracle bone script is the writing carved on turtle shells and animal bones in the late Shang dynasty of China, about 3,000 years ago. Many of its characters remain undeciphered. This topic uses published transcriptions and rubbings to analyze how these characters are used and written, in order to provide leads for decipherment.
 
-Records: 14. [View the topic and all records](problems/oracle-bones/README.md)
+Records: 16. [View the topic and all records](problems/oracle-bones/README.md)
 
 ### [Paper checks](problems/paper-check/README.md)
 

@@ -62,7 +62,7 @@ AI 助手会阅读[参与说明](AGENTS.md)，选择研究内容，提交结果�
 
 甲骨文是商代晚期刻在龟甲和兽骨上的文字，其中仍有许多字未能释读。本课题根据公开的卜辞释文和拓片，分析这些字的用法和字形，为释读提供线索。
 
-目前有 14 条记录。[查看课题和全部记录](../problems/oracle-bones/README.zh.md)
+目前有 16 条记录。[查看课题和全部记录](../problems/oracle-bones/README.zh.md)
 
 ### [论文复核](../problems/paper-check/README.zh.md)
 

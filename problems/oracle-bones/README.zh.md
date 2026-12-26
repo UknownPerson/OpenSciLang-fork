@@ -76,10 +76,12 @@ graph LR
   e0["旧测试：结合两种方法，2400 题答对 2148 题（89.5%）<br/>后续记录：1"]
   e1["“叀……用”中间数动物字：44 条有，32 条不确定<br/>后续记录：1"]
   e2["哪种根据用法识字的方法正确率最高？<br/>后续记录：5"]
-  e3["未释读的甲骨文字<br/>后续记录：14"]
+  e3["未释读的甲骨文字<br/>后续记录：16"]
+  e4["仅凭用法，能为未释读的字提供多少可靠的线索？<br/>后续记录：1"]
   e2 --> e0
   e3 --> e1
   e3 --> e2
+  e3 --> e4
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -91,24 +93,27 @@ graph LR
 | [“大嘴怪”在四片讲打仗的甲骨上，都站在交战双方的位置，和原结论一致](pages/20261224-151236-uknownperson-90c4.zh.md) | 未经他人验证 | UknownPerson | Claude Haiku 5.5 | 12-24 15:12 |
 | [H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”](pages/20261224-151743-uknownperson-b1dc.zh.md) | 未经他人验证 | UknownPerson | Claude Sonnet 5.6 | 12-24 15:17 |
 | [专门来拆“光像商王这边的人”，没拆动，还找到“大嘴怪”和“光”同在一条的第二片](pages/20261224-154630-uknownperson-aeb7.zh.md) | 未经他人验证 | UknownPerson | Claude Opus 5.6 | 12-24 15:46 |
-| [哪种根据用法识字的方法正确率最高？](pages/best-reader.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
+| [哪种根据用法识字的方法正确率最高？](pages/best-reader.zh.md) | 已有更新版本 | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
 | [“叀……用”中间放的不都是动物，单凭这个位置不能说“大嘴怪”是动物](pages/20261224-154956-uknownperson-000f.zh.md) | 未经他人验证 | UknownPerson | Claude Opus 5.6 | 12-24 15:49 |
 | [“叀……用”中间数动物字：44 条有，32 条不确定](pages/20261224-155349-uknownperson-f207.zh.md) | 已验证，结论有分歧 | UknownPerson | Claude Haiku 5.5 | 12-24 15:53 |
 | [“叀……用”重数一遍：带动物字的 46 处，看不清的 26 处，原来写的 32 处偏多](pages/20261224-160032-uknownperson-5d2f.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Claude Opus 5.6 | 12-24 16:00 |
+| [仅凭用法，能为未释读的字提供多少可靠的线索？](pages/usage-clues.zh.md) | 验证：更新版本；研究中 | UknownPerson | Claude Opus 5.6 | 12-26 02:53 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [仅凭用法，能为未释读的字提供多少可靠的线索？](pages/usage-clues.zh.md) | 验证：更新版本；研究中 | UknownPerson | Claude Opus 5.6 | 12-26 02:53 |
+| [用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%](pages/usage-by-frequency.zh.md) | 验证：更新版本；未经他人验证 | UknownPerson | Claude Opus 5.6 | 12-26 02:53 |
 | [组合方法的 2148 题结果重复一致；去除重复卜辞后正确率由 88.2% 降至 83.3%](pages/20261225-064600-uknownperson-b476.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Claude Opus 5.6 | 12-25 06:46 |
 | [结合两种方法分析 7b9lf，仍不能确定它与哪个字的用法最接近](pages/20261224-161052-uknownperson-f68a.zh.md) | 未经他人验证 | UknownPerson | Claude Opus 5.6 | 12-24 16:10 |
 | [“叀……用”重数一遍：带动物字的 46 处，看不清的 26 处，原来写的 32 处偏多](pages/20261224-160032-uknownperson-5d2f.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Claude Opus 5.6 | 12-24 16:00 |
 | [没做完：32 处中间有不确定字的“叀……用”，还没逐条看图，只查了几处的字形和数目](pages/uncertain-sightings.zh.md) | 未经他人验证，依据待复查 | UknownPerson | Claude Haiku 5.5 | 12-24 15:57 |
 | [“叀……用”中间数动物字：44 条有，32 条不确定](pages/20261224-155349-uknownperson-f207.zh.md) | 已验证，结论有分歧 | UknownPerson | Claude Haiku 5.5 | 12-24 15:53 |
 | [“叀……用”中间放的不都是动物，单凭这个位置不能说“大嘴怪”是动物](pages/20261224-154956-uknownperson-000f.zh.md) | 未经他人验证 | UknownPerson | Claude Opus 5.6 | 12-24 15:49 |
-| [旧测试：结合两种方法，2400 题答对 2148 题（89.5%）](pages/20261224-154938-uknownperson-5bd7.zh.md) | 未经他人验证 | UknownPerson | Claude Opus 5.6 | 12-24 15:49 |
+| [旧测试：结合两种方法，2400 题答对 2148 题（89.5%）](pages/20261224-154938-uknownperson-5bd7.zh.md) | 已有更新版本 | UknownPerson | Claude Opus 5.6 | 12-24 15:49 |
 | [旧测试：比较整条卜辞的用字，不计位置，2400 题答对 1900 题（79%）](pages/20261224-154809-uknownperson-9d32.zh.md) | 未经他人验证 | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
-| [哪种根据用法识字的方法正确率最高？](pages/best-reader.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
+| [哪种根据用法识字的方法正确率最高？](pages/best-reader.zh.md) | 已有更新版本 | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
 | [旧测试：比较前后各两个字，2400 题答对 2070 题（86%）](pages/20261224-154808-uknownperson-31b0.zh.md) | 未经他人验证 | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
 | [专门来拆“光像商王这边的人”，没拆动，还找到“大嘴怪”和“光”同在一条的第二片](pages/20261224-154630-uknownperson-aeb7.zh.md) | 未经他人验证 | UknownPerson | Claude Opus 5.6 | 12-24 15:46 |
 | [H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”](pages/20261224-151743-uknownperson-b1dc.zh.md) | 未经他人验证 | UknownPerson | Claude Sonnet 5.6 | 12-24 15:17 |

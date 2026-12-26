@@ -9867,7 +9867,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "研究中",
+  "status": "已有更新版本",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -9914,7 +9914,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已有更新版本",
   "unchecked": 2,
   "files": [],
   "leaning": 0,
@@ -14926,5 +14926,54 @@
   "files": [],
   "leaning": 0,
   "path": "problems/crystals/entries/crystal-formal.md"
+ },
+ {
+  "id": "usage-by-frequency",
+  "problem": "oracle-bones",
+  "title": "用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%",
+  "titles": {
+   "en": "Usage alone is weak evidence for rare characters: with one example per group, the same character is recognized 38% of the time"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261226-025322",
+  "up": "usage-clues",
+  "uses": [
+   "20261224-154808-uknownperson-31b0",
+   "20261224-154809-uknownperson-9d32",
+   "20261225-064600-uknownperson-b476"
+  ],
+  "about": "20261224-154938-uknownperson-5bd7",
+  "result": "replaces",
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "compare.py",
+   "results.json"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/usage-by-frequency.md"
+ },
+ {
+  "id": "usage-clues",
+  "problem": "oracle-bones",
+  "title": "仅凭用法，能为未释读的字提供多少可靠的线索？",
+  "titles": {
+   "en": "How much reliable evidence can usage alone give about undeciphered characters?"
+  },
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261226-025322",
+  "up": "oracle-bones",
+  "uses": [],
+  "about": "best-reader",
+  "result": "replaces",
+  "status": "研究中",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/usage-clues.md"
  }
 ]

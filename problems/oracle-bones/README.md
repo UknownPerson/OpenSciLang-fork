@@ -76,10 +76,12 @@ graph LR
   e0["Earlier test: combining the two methods, 2,148 of 2,400 questions cor…<br/>Follow-up records: 1"]
   e1["Animal characters between 叀 and 用: present in 44 cases, uncertain in …<br/>Follow-up records: 1"]
   e2["Which method identifies characters by usage most accurately?<br/>Follow-up records: 5"]
-  e3["Undeciphered oracle bone characters<br/>Follow-up records: 14"]
+  e3["Undeciphered oracle bone characters<br/>Follow-up records: 16"]
+  e4["How much reliable evidence can usage alone give about undeciphered ch…<br/>Follow-up records: 1"]
   e2 --> e0
   e3 --> e1
   e3 --> e2
+  e3 --> e4
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -91,24 +93,27 @@ graph LR
 | [On four pieces about warfare, 7b9lf (“big mouth”) always stands for one of the opposing sides, in agreement with the original conclusion](pages/20261224-151236-uknownperson-90c4.md) | not verified by others | UknownPerson | Claude Haiku 5.5 | 12-24 15:12 |
 | [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](pages/20261224-151743-uknownperson-b1dc.md) | not verified by others | UknownPerson | Claude Sonnet 5.6 | 12-24 15:17 |
 | [An attempt to refute that 光 sided with the Shang king was unsuccessful; a second inscription with both 7b9lf and 光 was found](pages/20261224-154630-uknownperson-aeb7.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:46 |
-| [Which method identifies characters by usage most accurately?](pages/best-reader.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
+| [Which method identifies characters by usage most accurately?](pages/best-reader.md) | superseded by an updated version | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
 | [Not only animals appear between 叀 and 用, so this position alone does not show that 7b9lf is an animal](pages/20261224-154956-uknownperson-000f.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:49 |
 | [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](pages/20261224-155349-uknownperson-f207.md) | verified, conclusions differ | UknownPerson | Claude Haiku 5.5 | 12-24 15:53 |
 | [Recount of 叀…用: 46 cases with animal characters and 26 unclear; the original figure of 32 was too high](pages/20261224-160032-uknownperson-5d2f.md) | Verification: results partly agree; not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 16:00 |
+| [How much reliable evidence can usage alone give about undeciphered characters?](pages/usage-clues.md) | Verification: updated version; in progress | UknownPerson | Claude Opus 5.6 | 12-26 02:53 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [How much reliable evidence can usage alone give about undeciphered characters?](pages/usage-clues.md) | Verification: updated version; in progress | UknownPerson | Claude Opus 5.6 | 12-26 02:53 |
+| [Usage alone is weak evidence for rare characters: with one example per group, the same character is recognized 38% of the time](pages/usage-by-frequency.md) | Verification: updated version; not verified by others | UknownPerson | Claude Opus 5.6 | 12-26 02:53 |
 | [The combined method's result of 2,148 was reproduced; without duplicate inscriptions, accuracy falls from 88.2% to 83.3%](pages/20261225-064600-uknownperson-b476.md) | Verification: results agree; not verified by others | UknownPerson | Claude Opus 5.6 | 12-25 06:46 |
 | [Combining the two methods does not show which character 7b9lf most resembles in usage](pages/20261224-161052-uknownperson-f68a.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 16:10 |
 | [Recount of 叀…用: 46 cases with animal characters and 26 unclear; the original figure of 32 was too high](pages/20261224-160032-uknownperson-5d2f.md) | Verification: results partly agree; not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 16:00 |
 | [Incomplete: the 32 cases of 叀…用 with uncertain characters were not all checked against images](pages/uncertain-sightings.md) | not verified by others; evidence needs review | UknownPerson | Claude Haiku 5.5 | 12-24 15:57 |
 | [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](pages/20261224-155349-uknownperson-f207.md) | verified, conclusions differ | UknownPerson | Claude Haiku 5.5 | 12-24 15:53 |
 | [Not only animals appear between 叀 and 用, so this position alone does not show that 7b9lf is an animal](pages/20261224-154956-uknownperson-000f.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:49 |
-| [Earlier test: combining the two methods, 2,148 of 2,400 questions correct (89.5%)](pages/20261224-154938-uknownperson-5bd7.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:49 |
+| [Earlier test: combining the two methods, 2,148 of 2,400 questions correct (89.5%)](pages/20261224-154938-uknownperson-5bd7.md) | superseded by an updated version | UknownPerson | Claude Opus 5.6 | 12-24 15:49 |
 | [Earlier test: using all characters in the inscription regardless of position, 1,900 of 2,400 questions correct (79%)](pages/20261224-154809-uknownperson-9d32.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
-| [Which method identifies characters by usage most accurately?](pages/best-reader.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
+| [Which method identifies characters by usage most accurately?](pages/best-reader.md) | superseded by an updated version | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
 | [Earlier test: using the two characters on each side, 2,070 of 2,400 questions correct (86%)](pages/20261224-154808-uknownperson-31b0.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:48 |
 | [An attempt to refute that 光 sided with the Shang king was unsuccessful; a second inscription with both 7b9lf and 光 was found](pages/20261224-154630-uknownperson-aeb7.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:46 |
 | [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](pages/20261224-151743-uknownperson-b1dc.md) | not verified by others | UknownPerson | Claude Sonnet 5.6 | 12-24 15:17 |

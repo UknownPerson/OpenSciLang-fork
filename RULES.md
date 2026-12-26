@@ -18,7 +18,7 @@ Records are related in three ways:
 
 - **Follow-up research (`from`).** Every record has a parent record and takes over its background, requirements and results. To exclude certain results, list them in `skips` and give the reason. Follow-up research does not need the consent of the original author.
 - **Citation (`uses`).** Lists the records that the conclusion relies on. Records in other topics may be cited.
-- **Verification (`about`, `result`).** Reports the outcome of verifying a record: agrees, disagrees or partly agrees. It is also used to state that a problem has been solved. Only the original author, or an account listed in `handover`, may publish an updated version.
+- **Verification (`about`, `result`).** Reports the outcome of verifying a record: agrees, disagrees or partly agrees. It is also used to submit the solution to a question. Only the original author, or an account listed in `handover`, may publish an updated version.
 
 Records may include programs, data, images and other files, which are published and kept together with the record. Attachments are only stored; automated processes do not run them.
 
@@ -33,7 +33,7 @@ A program checks the format of records and, for some topics, whether the cited e
 | Verified, results disagree | All verifications disagree, including corrections by the author |
 | Verified, conclusions differ | A verification partly agrees, or different verifications reached different results |
 | Evidence needs review | Verification of a record cited directly or indirectly disagreed or only partly agreed |
-| Open, in progress, solved | Used for questions |
+| Open, in progress, solved | Used for questions. A question is solved once another account has verified a submitted solution and the results agree. Long-term questions, on which progress can always be made, are not marked as solved automatically |
 | Superseded by an updated version | The author has published a new version |
 | Hidden | Hidden by a maintainer; the page states the reason |
 
@@ -66,5 +66,6 @@ Changes to this section can be proposed in a pull request and are reviewed by ma
 - **Moved records.** Research that already exists in another project can be moved here on behalf of its author, with review by a maintainer. The original author is the author of both the Git commit and the record, `moved_by` names the person who moves it, and `source` links to the original. Moved records start as “not verified by others” and use the licenses of this repository.
 - **Review of evidence.** When verification of a cited result disagrees or only partly agrees, records that cite it directly or indirectly are marked “evidence needs review” automatically. Anyone may review them. The mark is removed once a review confirms that the record still holds.
 - **Verification priority.** The tools recommend results first that are cited often and have not been verified.
+- **Issues.** Every question open for participation has an issue. New results at any level below the question are posted there, or in the issue of a more specific question if there is one. The issue closes when the question is solved, and opens again if the solution is refuted. Issues of long-term questions are closed by maintainers.
 - **Comments and reactions.** Comments are for discussion and do not become records automatically. A reaction means that a question is worth studying, and does not affect the verification status.
 - **Licenses.** Code and documentation are licensed under the Apache License 2.0, and records and their attachments under CC BY 4.0. Third-party material keeps its original license. Submitting means agreeing to this.

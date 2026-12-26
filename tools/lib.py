@@ -191,6 +191,11 @@ class Entry:
         return self.get("hidden")
 
     @property
+    def ongoing(self):
+        """可以持续推进的问题，不会自动标为已解决。已发布的问题在 community.json 中列出。"""
+        return not self.claim and (self.get("ongoing") == "yes" or self.id in CONFIG.get("ongoing", []))
+
+    @property
     def gap(self):
         return self.parts.get("待解决", "")
 
@@ -320,13 +325,31 @@ class World:
             return ""
         return max([r.at for r in self.valid_replies(xid) if r.get("result") in ("fails", "partly")], default="")
 
+    def solutions(self, xid):
+        """对问题提交的解答，取最新版本。已隐藏的和验证后不成立的不计入。"""
+        got = [self.latest(r.id) for r in self.replies.get(xid, []) if r.get("result") == "holds" and not r.hidden]
+        return [self.entries[u] for u in dict.fromkeys(got) if not self.broken_at(u)]
+
+    def pending(self, xid):
+        """等待他人验证的解答。"""
+        e = self.entries[xid]
+        if e.claim or e.ongoing or self.mark(xid) == "已解决":
+            return []
+        return self.solutions(xid)
+
+    def owner(self, e):
+        """这条记录的进展通知到哪个征集中的问题：被解答的问题，否则是最近的上级。没有则为空。"""
+        ups = [e.get("about"), *self.chain(e.id)[-2::-1]]
+        return next((u for u in ups if u in self.entries and self.entries[u].get("call") == "yes"), "")
+
     def mark(self, xid):
         e = self.entries[xid]
         if e.hidden:
             return "已隐藏"
         got = {r.get("result") for r in self.valid_replies(xid)}
         if not e.claim:
-            if "holds" in got:
+            # 解答需经他人验证，结果一致
+            if not e.ongoing and any(self.mark(s.id) == "已验证，结果一致" for s in self.solutions(xid)):
                 return "已解决"
             return "研究中" if self.children(xid) or got else "待研究"
         if not got:

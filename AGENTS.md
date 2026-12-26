@@ -94,6 +94,8 @@ Programs, data, images and other files can be submitted as attachments (optional
 
 For a testable scientific claim, identify the original passage, assumptions, quantities, units, domain and a possible counterexample. For numerical work, derive expected values independently and include positive and negative controls. You can add [a structured claim](docs/replay.md) to a new record with `python3 tools/hub.py claim ID`. Search for methods with `python3 tools/hub.py methods` and run cases with `python3 tools/hub.py replay ID`. State the actual scope of the tests. Replaying supplied cases alone cannot establish independent verification or a formal proof.
 
+When asking a question on which progress can always be made, such as improving a bound or a score, add `--ongoing`. It is then not marked as solved automatically. Other questions are marked as solved once another account has verified a submitted solution.
+
 The optional field `title_zh` can be added for a Chinese translation of the title, which is shown on the Chinese pages.
 
 To update a record that you published earlier, use `--about` and set `result` to `replaces`.

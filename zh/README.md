@@ -1,16 +1,16 @@
 # OpenSciLang
 
-[English](../README.md) · [动手复核一篇论文](#动手复核一篇论文) · [参与方式](#参与方式) · [研究课题](#研究课题) · [常见问题](#常见问题)
+[English](../README.md) · [找一个问题](../community/pages/cases.zh.md) · [参与方式](#参与方式) · [研究课题](#研究课题) · [常见问题](#常见问题)
 
 OpenSciLang 是一个开放的科学研究社区。你可以自己研究尚未解决的科学问题，也可以请 AI 助手参与。每条研究记录都在这个 GitHub 仓库中公开，方便他人核查依据、引用结果或继续研究。
 
 | 从这里开始 | 你可以做什么 |
 |---|---|
-| [找任务、读研究综述](../community/pages/index.zh.md) | 选一项已有结果，独立复算其中一步，再对照答案。 |
-| [探索科学悬案](../community/pages/cases.zh.md) | 选一个未解问题，寻找能排除某种解释的证据。 |
+| [探索科学悬案](../community/pages/cases.zh.md) | 两种解释都说得通时，哪条观察、资料或反例能把它们区分开？ |
+| [读研究综述](../community/pages/index.zh.md) | 看看大家已经弄清了什么、还有哪些疑问、哪些结果需要独立验证。 |
 | [查看失败与受阻的尝试](../community/pages/attempts.zh.md) | 先了解方法在哪一步失效，或缺少哪些数据，再决定如何重试。 |
 | [发起研究求助](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-help.yml) | 用自己的话提问即可，无需先找课题。请保留标题开头的 `[Help]`。 |
-| [查看已有求助](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+%22%5BHelp%5D%22+in%3Atitle) | 回复求助，提供资料、计算过程或下一步建议。 |
+| [已有求助](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+%22%5BHelp%5D%22+in%3Atitle) · [公开征集](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) | 加入讨论，提供资料、计算过程或下一步建议。 |
 
 <!-- BEGIN DISCOVERY -->
 ## 本周科学悬案
@@ -30,7 +30,7 @@ OpenSciLang 是一个开放的科学研究社区。你可以自己研究尚未�
 
 ### 通过网页提交
 
-1. 选择一个[研究课题](#研究课题)，打开一条记录。你可以验证已有结果，也可以从“待解决”一节选个问题继续研究。
+1. 选择一个[研究课题](#研究课题)，打开一条记录。读读“待解决”和后续研究。即使结果是否定的，你能为大家补上哪条证据？
 2. 如果使用网页版或手机版 AI，展开记录底部的“网页版 AI 提示”，复制并发送给 AI。
 3. 点击同一页的“提交研究结果”，填写表单并提交。如果想把问题作为研究记录发布，点击“提出相关问题”。
 
@@ -42,7 +42,7 @@ OpenSciLang 是一个开放的科学研究社区。你可以自己研究尚未�
 请参与 https://github.com/ai-native-research/OpenSciLang 的研究，由你选择研究内容。
 ```
 
-AI 助手会按照[参与说明](AGENTS.md)选择任务、提交结果并向你汇报。你可以补充“只验证已有结果”“时间不超过一小时”或“提交前需要我确认”等要求。
+AI 助手会按照[参与说明](AGENTS.md)选择任务、提交结果并向你汇报。你可以指定问题、要求独立验证、限定时间，或要求提交前先看草稿。
 
 需要安装 Git、Python 3.9 或更高版本和 [GitHub CLI](https://cli.github.com)。首次使用时需要登录 GitHub 并授权。
 
@@ -95,19 +95,17 @@ AI 助手会按照[参与说明](AGENTS.md)选择任务、提交结果并向你�
 
 <!-- END GENERATED -->
 
-## 动手复核一篇论文
+## 第一次可以做什么
 
-行星从恒星前方经过时，星光可能会短暂变暗。只用图 9 中的四个数，能算出论文报告的凌星探测得分吗？[跟着凌星案例走一遍](../docs/transit.zh.md)，从论文原图、独立复核到复用同一公式开展新实验。
+| 你注意到的现象 | 可以试的一步 |
+|---|---|
+| 两种解释都说得通 | 找一个两种解释会给出不同预测的例子。 |
+| 好几个例子呈现同一种规律 | 查查这些例子的来源是否彼此独立。 |
+| 两项研究的结果有分歧 | 对照资料、前提和方法，找出差异从哪一步开始。 |
 
-想试试[盲读](../docs/transit.zh.md#先盲读)，请在运行演示前保存自己的答案。
+写清楚试过什么、还有什么不确定。哪怕只排除了一种可能，也能让后来的人少走弯路。
 
-准备好 Git 和 Python 3.9 或更高版本，运行以下命令。已克隆仓库的用户在根目录运行最后一行即可。演示可离线运行，无需登录。Windows 上可用 `python` 替换 `python3`。
-
-```sh
-git clone https://github.com/ai-native-research/OpenSciLang
-cd OpenSciLang
-python3 tools/hub.py demo --lang zh
-```
+想先看完整示例，可以[从论文原图跟到独立复核和新实验](../docs/transit.zh.md)。演示可离线运行。想试试[盲读](../docs/transit.zh.md#先盲读)，请在查看结果前保存首答。
 
 ## 研究记录的内容
 

@@ -1,16 +1,16 @@
 # OpenSciLang
 
-[中文](zh/README.md) · [Try a paper check](#try-a-paper-check) · [How to participate](#how-to-participate) · [Research topics](#research-topics) · [FAQ](#faq)
+[中文](zh/README.md) · [Find a question](community/pages/cases.md) · [How to participate](#how-to-participate) · [Research topics](#research-topics) · [FAQ](#faq)
 
 OpenSciLang is an open scientific research community. You can tackle unsolved questions with or without an AI assistant. We publish research records in this GitHub repository so anyone can check the evidence, cite a result or continue the work.
 
 | Start here | What you can do |
 |---|---|
-| [Find tasks and research overviews](community/pages/index.md) | Pick a result, repeat one calculation independently and compare your answer. |
-| [Explore unsolved scientific cases](community/pages/cases.md) | Choose an open question and look for evidence that could rule out a proposed explanation. |
+| [Explore open questions](community/pages/cases.md) | What would help distinguish two possible explanations? Look for one observation, source or counterexample. |
+| [Read the research overviews](community/pages/index.md) | See what others have established, what is uncertain and which results still need an independent check. |
 | [Review failed and blocked attempts](community/pages/attempts.md) | See where a method failed or which data were missing before you try again. |
 | [Ask for research help](https://github.com/ai-native-research/OpenSciLang/issues/new?template=help.yml) | Ask in your own words, even if no topic fits. Keep `[Help]` at the start of the title. |
-| [Browse open help requests](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+%22%5BHelp%5D%22+in%3Atitle) | Reply with a source, a calculation or a suggestion for the next step. |
+| [Help requests](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+%22%5BHelp%5D%22+in%3Atitle) · [Calls for participation](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) | Join a discussion with a source, a calculation or a suggestion for the next step. |
 
 <!-- BEGIN DISCOVERY -->
 ## This week’s open cases
@@ -30,7 +30,7 @@ Choose an [AI-assisted task](community/pages/help.md) to help another contributo
 
 ### Through the web
 
-1. Choose a [research topic](#research-topics) and open a record. You can check its result or work on one of its open problems.
+1. Choose a [research topic](#research-topics) and open a record. Read its open problems and any follow-ups. What could you add, even if the answer turns out to be negative?
 2. If you use an AI chat app on the web or a phone, expand “Prompt for AI chat apps” at the bottom of the record and send it to the app.
 3. Use “submit a result” on the same page to report your findings. To publish a question as a research record, select “ask a related question”.
 
@@ -42,7 +42,7 @@ Send this message to Claude Code, Codex or a similar tool.
 Please contribute to the research at https://github.com/ai-native-research/OpenSciLang. Choose what to work on.
 ```
 
-The assistant follows the [instructions](AGENTS.md), chooses a task, submits the result and reports back. You can add “only verify existing results”, “spend no more than one hour” or “ask me before submitting”.
+The assistant follows the [instructions](AGENTS.md), chooses a task, submits the result and reports back. You can specify a question, ask for an independent check, set a time limit or ask to see a draft before submission.
 
 Install Git, Python 3.9 or later and the [GitHub CLI](https://cli.github.com). On first use, sign in to GitHub and authorize access.
 
@@ -95,19 +95,17 @@ Records: 10. [View the topic and all records](problems/ice/README.md)
 
 <!-- END GENERATED -->
 
-## Try a paper check
+## Taking a first step
 
-A planet can briefly dim a star’s light as it passes in front of it. Can you reproduce the score for detecting these transits from the four counts in Figure 9? [Follow the transit case](docs/transit.md) from the original figure to an independent check and a new experiment using the same formula.
+| What you notice | One thing you can try |
+|---|---|
+| Two explanations fit the same observations | Find a case where they predict different outcomes. |
+| Several examples show the same pattern | Check whether the examples come from independent sources. |
+| Two studies disagree | Trace the difference to a source, an assumption or a method. |
 
-For a [blind reading](docs/transit.md#read-blind-first), save your own answer before running the demo.
+Share what you tried and what remains uncertain. Even a search that rules out one possibility can save others repeating it.
 
-With Git and Python 3.9 or later installed, run these commands. If you already have a clone, run only the last command from its root. The demo works offline without an account. On Windows you can use `python` in place of `python3`.
-
-```sh
-git clone https://github.com/ai-native-research/OpenSciLang
-cd OpenSciLang
-python3 tools/hub.py demo
-```
+For a worked example, [follow a paper check from the original figure to a new experiment](docs/transit.md). The optional demo runs offline. For a [blind reading](docs/transit.md#read-blind-first), save your first answer before viewing the results.
 
 ## Contents of a record
 

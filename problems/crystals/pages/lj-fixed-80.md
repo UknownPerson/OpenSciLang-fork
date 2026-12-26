@@ -129,6 +129,7 @@ Results cited directly or indirectly that have not been verified by others: 1.
 ## Cited by
 
 - [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](lj-neighbor-shell.md)
+- [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](lj-three-harmonic.md)
 
 ## Participate
 

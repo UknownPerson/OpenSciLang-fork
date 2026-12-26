@@ -26,15 +26,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (13)
+## 别人如何回应我的工作 (14)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [三点角矩和删点法给出每原子能量下界 −9.128074639674（已证明）](../problems/crystals/pages/lj-three-harmonic.zh.md) | 引用 | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) | 接续、引用 | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../problems/crystals/pages/crystal-dual-rescale.zh.md) | 验证 (结果一致) | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Korolev 等（2019）用单个份额的 beta 阈值检验最大值，误报率不是 α](../problems/pool/pages/20261226-052903-uknownperson-2d92.zh.md) | 验证 (结果一致) | [湿期总降水份额的阈值能否沿用到单次降水](../problems/pool/pages/legacy-776d820d5a87.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [铒氢化物五组临界温度中仅一组可由输入舍入解释](../problems/pool/pages/cross-0-er-hydrides.zh.md) | 验证 (结果一致) | [由修正 McMillan 方程复算 μ＊ 为 0.1 时的超导临界温度](../problems/pool/pages/legacy-03d239f44abd.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [气水混合腔声容的分母应为体积模量的一次幂](../problems/pool/pages/cross-1-hybrid-compliance.zh.md) | 验证 (结果一致) | [气水混合腔容抗公式中体积模量的平方是否量纲相容](../problems/pool/pages/legacy-101a4667bb92.zh.md) |
 
 ## 我帮到了谁 (46)
 
@@ -137,7 +137,7 @@
 - [四片中三片的位置读法属实，H7007 可能是交战地点；9 条中战争卜辞 4 到 8 条](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.zh.md)（验证：部分一致；未经他人验证）
 - [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](../problems/ice/pages/ice-baseline-tip4p-check.zh.md)（验证：结果一致；未经他人验证）
 - [两能隙下界 γλ≥1323/425≈3.113 成立；1.8 很可能取自高于模型 T＿c 的实验点](../problems/pool/pages/20261226-065549-gavinnull-2e1e.zh.md)（验证：结果一致；未经他人验证）
-- [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md)（已验证，结果一致）；他人的后续研究：[每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md)
+- [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md)（已验证，结果一致）；他人的后续研究：[每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md)、[三点角矩和删点法给出每原子能量下界 −9.128074639674（已证明）](../problems/crystals/pages/lj-three-harmonic.zh.md)
 - [复算一致：290 K、100 cm⁻¹ 时占据数为 1.557，漏乘 2π 得 12.17](../problems/pool/pages/20261226-070028-gavinnull-f97e.zh.md)（验证：结果一致；未经他人验证）
 - [HCC 的 MDT 单位与参数缩放错误可复现但影响有限，Fort Denison 归因未证实](../problems/pool/pages/20261226-072813-gavinnull-9f3b.zh.md)（验证：部分一致；未经他人验证）
 - [按原文 t 检验，全区和春夏趋势不显著（p≈0.10–0.16），东西两区仍显著](../problems/pool/pages/20261226-072815-gavinnull-43d4.zh.md)（验证：部分一致；未经他人验证）

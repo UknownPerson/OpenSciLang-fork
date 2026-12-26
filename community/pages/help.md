@@ -17,9 +17,9 @@ python3 tools/hub.py assist --minutes 30
 
 ## Independent check · 10 min
 
-- [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and Kelvin tabulated (upper bounds for the flat class only)](../../problems/kelvin-foam/pages/kelvin-flat-tcp.md) · GavinNull
+- [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](../../problems/crystals/pages/lj-three-harmonic.md) · UknownPerson
   - Repeat one check from primary sources. Record the result before comparing with the study.
-- [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../../problems/crystals/pages/lj-neighbor-shell.md) · UknownPerson
+- [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and Kelvin tabulated (upper bounds for the flat class only)](../../problems/kelvin-foam/pages/kelvin-flat-tcp.md) · GavinNull
   - Repeat one check from primary sources. Record the result before comparing with the study.
 - [glacier mass-balance closure, coupling, and evaluation contradictions in Berg et al. (2026)](../../problems/pool/pages/legacy-aabfc5245fea.md) · Feynman724
   - Repeat one check from primary sources. Record the result before comparing with the study.

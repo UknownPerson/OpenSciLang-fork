@@ -80,21 +80,25 @@ Papers keep their own licenses. Link to them and quote only what is needed.
 6. Report methods that failed, with the settings tried and the reason if known.
 7. When verifying a proof, check it with your own program or argument. If you only ran the author's program, say so.
 
+## Reusable methods
+
+- Cubic shell mass test · [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](pages/lj-three-harmonic.md)
+
 ## Progress
 
 Arrows point to follow-up research. An orange border means that the evidence needs review.
 
 ```mermaid
 graph LR
-  e0["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 6"]
+  e0["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 7"]
   e1["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 0"]
   e2["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 0"]
   e3["Which results on this conjecture can be formally proved?<br/>Follow-up records: 0"]
   e4["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 1"]
-  e5["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 1"]
+  e5["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 2"]
   e6["What is the best lower bound that linear programming can give?<br/>Follow-up records: 3"]
   e7["The two-point LP method is limited to between −9.1443 and −8.8475 an…<br/>Follow-up records: 1"]
-  e8["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 14"]
+  e8["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 15"]
   e8 --> e0
   e8 --> e1
   e8 --> e2
@@ -122,6 +126,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](pages/lj-three-harmonic.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:06 |
 | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](pages/lj-neighbor-shell.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 08:50 |
 | ["Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local bound is at most -8.654 (proved)"](pages/20261226-083713-gavinnull-9aae.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:37 |
 | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed to within 10⁻¹⁸ (proved)](pages/lj-fixed-80.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-26 07:59 |

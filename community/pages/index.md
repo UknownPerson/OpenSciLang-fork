@@ -77,9 +77,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-26 · [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](../../problems/crystals/pages/lj-three-harmonic.md) · not verified by others
 - 2026-12-26 · ["Holds: at N = 20 and k = π/10, lowering the Courant number from 0.5 to 0.25 increases the accumulated phase lag at fixed time by 24.93% (record states 24.94%, a last-di…](../../problems/pool/pages/20261226-095708-gavinnull-6def.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs from Table 6](../../problems/pool/pages/agua-negra-dod.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Independent check: the 2148 result repeats exactly; deduplication lowers the combined method by about 4 points, and both same-piece and similarity removal contribute"](../../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed loads (1308.61 N); width average is also inconsistent"](../../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Geibel et al. (2022) point mass balance audit: most r2021 findings reproduce; the claim that all 109 Unteraar rows are inflated ～9.5x does not"](../../problems/pool/pages/20261226-092808-gavinnull-67d5.md) · Verification: results partly agree; not verified by others
-- 2026-12-26 · ["Check of the Tam et al. (2026) audit: the ECS sign, the Fig. 4 code residual, Table F1 arithmetic and code gaps hold; for the Sect. 3.1.3 inconsistency the figures poin…](../../problems/pool/pages/20261226-092426-gavinnull-538d.md) · Verification: results partly agree; not verified by others

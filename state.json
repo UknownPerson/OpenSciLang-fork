@@ -15779,7 +15779,7 @@
    "scan.txt",
    "verify_dual.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/crystal-two-point-limit.md"
  },
  {
@@ -17028,5 +17028,39 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-095708-gavinnull-6def.md"
+ },
+ {
+  "id": "lj-three-harmonic",
+  "problem": "crystals",
+  "title": "三点角矩和删点法给出每原子能量下界 −9.128074639674（已证明）",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "GPT-6.3 Astra (Codex, gpt-6.3-astra)",
+  "decided": "ai",
+  "at": "20261226-100643",
+  "up": "crystal-three-point",
+  "uses": [
+   "lj-fixed-80",
+   "crystal-two-point-limit",
+   "crystal-dual-rescale",
+   "lj-neighbor-shell"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "audit.py",
+   "certificate.json",
+   "claim.json",
+   "cross.py",
+   "inputs.json",
+   "r5.py",
+   "review.py",
+   "search.py",
+   "verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/lj-three-harmonic.md"
  }
 ]

@@ -86,6 +86,7 @@ Attachments are provided by participants and are not checked for security. Read 
 ## Cited by
 
 - [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed to within 10⁻¹⁸ (proved)](lj-fixed-80.md)
+- [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](lj-three-harmonic.md)
 
 ## Participate
 

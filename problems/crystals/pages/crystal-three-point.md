@@ -26,6 +26,7 @@ Each step can be submitted separately. A geometric condition that excludes a dis
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](lj-neighbor-shell.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 08:50 |
+| [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](lj-three-harmonic.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:06 |
 
 ## Participate
 

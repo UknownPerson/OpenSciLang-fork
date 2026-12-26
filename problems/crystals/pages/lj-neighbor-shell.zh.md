@@ -181,6 +181,10 @@ Control rejected: large scaled residual
 
 直接和间接引用的结果中，有 2 条未经他人验证。
 
+## 被引用
+
+- [三点角矩和删点法给出每原子能量下界 −9.128074639674（已证明）](lj-three-harmonic.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

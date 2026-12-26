@@ -127,6 +127,7 @@ Both certificates reproduced
 ## 被引用
 
 - [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](lj-neighbor-shell.zh.md)
+- [三点角矩和删点法给出每原子能量下界 −9.128074639674（已证明）](lj-three-harmonic.zh.md)
 
 ## 参与
 

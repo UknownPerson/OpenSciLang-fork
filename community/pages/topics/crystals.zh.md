@@ -63,8 +63,8 @@
 
 ## 最近更新
 
+- [三点角矩和删点法给出每原子能量下界 −9.128074639674（已证明）](../../../problems/crystals/pages/lj-three-harmonic.zh.md) · 未经他人验证
 - [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../../../problems/crystals/pages/lj-neighbor-shell.zh.md) · 未经他人验证
 - [远处原子贡献的显式下界（已证明）；间距 ≤ 0.97 时仅凭间距的每原子局部下限不超过 −8.654（已证明）](../../../problems/crystals/pages/20261226-083713-gavinnull-9aae.zh.md) · 未经他人验证
 - [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../../../problems/crystals/pages/lj-fixed-80.zh.md) · 未经他人验证
 - [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../../../problems/crystals/pages/crystal-dual-rescale.zh.md) · 验证：结果一致；未经他人验证
-- [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../../../problems/crystals/pages/crystal-two-point-limit.zh.md) · 已验证，结果一致

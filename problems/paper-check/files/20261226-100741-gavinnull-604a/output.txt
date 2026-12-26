@@ -1,0 +1,9 @@
+pooled TSS = 0.9804335873672144 accuracy = 0.9902066666666667
+record split: A 0.9494897959183674 B 0.9905070428310746 mean 185454153/191190160 = 0.969998419374721
+p values giving min mean < 0.975: 117136 largest min(positives per group): 58795
+  p=58795: min mean = 122087877/125218384 = 0.9749996215
+  p=58796: min mean = 6715065025/6887245848 = 0.9750000469
+  A positive share 39.1967%, B positive share 60.9547%
+  same shares, FP all in A and FN all in B: 0.9839271132641308
+balanced p=75113: min mean = 0.9804334571
+random halves (20 shuffles, seed 20261226):min 0.980432 max 0.980436

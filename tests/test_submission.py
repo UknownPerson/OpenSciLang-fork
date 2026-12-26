@@ -13,6 +13,24 @@ A, B = "a" * 40, "b" * 40
 
 
 class Replies(unittest.TestCase):
+    def test_only_conclusive_permission_errors_during_merge_are_pending(self):
+        pr = dict(state="open", draft=False, base={"ref": "main"}, head={"sha": A}, title="Audit")
+        denied = RuntimeError("gh: Resource not accessible by integration (HTTP 403)")
+        with mock.patch.object(handin, "api") as api, mock.patch.object(handin, "say") as say, \
+                mock.patch.object(handin.checker, "run", return_value={"errors": [], "human": [], "added": []}):
+            api.side_effect = [pr, denied]
+            with self.assertRaises(SystemExit) as result:
+                handin.main(109, A, "ann")
+            self.assertEqual(result.exception.code, handin.DENIED)
+            self.assertEqual(api.call_args.args, (f"repos/{handin.REPO}/pulls/109/merge", "PUT"))
+            self.assertEqual(api.call_args.kwargs["sha"], A)
+            say.assert_not_called()
+            for failures in ([denied], [pr, RuntimeError("gh: secondary rate limit (HTTP 403)")],
+                             [pr, RuntimeError("gh: Server Error (HTTP 503)")]):
+                api.side_effect = failures
+                with self.assertRaises(RuntimeError):
+                    handin.main(109, A, "ann")
+
     def test_submit_opens_or_updates_without_commenting(self):
         result = dict(errors=[], human=[], warns=[], added=[{"id": "example"}])
         for existing in ("", "42"):
@@ -56,8 +74,8 @@ class Replies(unittest.TestCase):
             self.assertEqual(common.reply_language(text), "en", text)
         self.assertEqual(lib.language("配置 GitHub Actions"), "en")  # 记录和页面的原规则不变
 
-    def result(self, state, comments):
-        status = dict(creator=dict(login=submission.BOT), state=state, context=submission.NAME)
+    def result(self, state, comments, description=""):
+        status = dict(creator=dict(login=submission.BOT), state=state, context=submission.NAME, description=description)
         def api(path):
             if path.endswith("/pulls/1"):
                 return {"state": "open", "head": {"sha": B}}
@@ -71,6 +89,12 @@ class Replies(unittest.TestCase):
         with mock.patch.object(hub, "api", api), mock.patch.object(hub, "sh", return_value="test"), redirect_stdout(buf):
             hub.cmd_result(SimpleNamespace(id=1))
         return buf.getvalue()
+
+    def test_permission_denied_without_comment(self):
+        text = self.result("pending", [], submission.MERGE_DENIED)
+        self.assertIn("403", text)
+        self.assertNotIn("/retry", text)
+        self.assertNotIn("hub.py submit", text)
 
     def test_result_uses_only_current_version(self):
         def comment(sha, text, account=submission.BOT, state="pending"):

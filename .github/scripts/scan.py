@@ -2,7 +2,7 @@
 import os, re, subprocess, sys
 from common import REPO, ROOT, api, pages, reply_language, say
 from lib import tr, use
-from submission import CLOSED, NAME, checks, for_pr, message
+from submission import CLOSED, MERGE_DENIED, NAME, checks, for_pr, message
 
 MAX, ATTEMPTS = 30, 3
 RETRY_PR = os.environ.get("RETRY_PR", "")
@@ -10,6 +10,7 @@ COMMENT_AT = os.environ.get("COMMENT_AT", "")
 PASSED = ("success", "Passed and merged / 检查通过，已合并")
 FAILED = ("failure", "Failed, see comments / 检查未通过，详见评论")
 HUMAN = ("pending", "Needs maintainer review / 需要维护者审核")
+DENIED = ("pending", MERGE_DENIED)
 STALE = ("skip", "")
 
 
@@ -63,10 +64,36 @@ def look(pr):
         return STALE
     env = {**os.environ, "PR": str(n), "HEAD_SHA": sha, "AUTHOR": pr["user"]["login"]}
     code = subprocess.run([sys.executable, ".github/scripts/handin.py"], cwd=ROOT, env=env, timeout=300).returncode
-    return {0: PASSED, 3: FAILED, 4: HUMAN, 5: STALE}.get(code)
+    return {0: PASSED, 3: FAILED, 4: HUMAN, 5: STALE, 6: DENIED}.get(code)
 
 
-def interrupted(pr, count):
+def merge_denied(n, sha):
+    """给当前版本留下明确的处理方式。评论或差异查询失败也不应再次尝试合并。"""
+    print(f"::warning::PR #{n} 投稿检查通过，GitHub 拒绝机器人合并（HTTP 403），请维护者审核合并")
+    text = tr("**投稿检查已通过。GitHub 拒绝机器人自动合并（HTTP 403）。**\n\n"
+              "请维护者核对后手动合并。投稿者无需重做研究或重复请求检查。",
+              "**Submission checks passed. GitHub denied the bot permission to merge (HTTP 403).**\n\n"
+              "A maintainer can review and merge this PR manually. No need to redo the research or request another check.")
+    try:
+        workflows_changed = git("diff", "--quiet", "--no-ext-diff", "--no-textconv", "HEAD", sha,
+                                "--", ".github/workflows").returncode == 1
+    except (OSError, subprocess.TimeoutExpired):
+        workflows_changed = False
+    if workflows_changed:
+        guide = f"https://github.com/{REPO}/blob/main/"
+        text += tr("\n\n此分支与 main 的工作流版本不同，可能影响自动合并。若使用项目工具投稿，"
+                   f"也可按[同步说明]({guide}zh/CONTRIBUTING.md#自动合并遇到-403)将原投稿变基到最新 main，更新同一个 PR。",
+                   "\n\nThe workflow files differ from main, which can prevent automatic merging. "
+                   f"If you used the project tools, you can also [rebase your submission]({guide}CONTRIBUTING.md#merge-denied-with-403) "
+                   "onto the latest main and update this PR.")
+    try:
+        say(n, message(sha, "pending", text))
+    except (RuntimeError, OSError, subprocess.TimeoutExpired):
+        print(f"::warning::PR #{n} 无法发布合并权限提示，仍将写入等待维护者的状态")
+    return DENIED
+
+
+def interrupted(pr, count, *, denied=False):
     """异常可能发生在合并之后。先确认实际状态，再决定是否需要重试。"""
     n, sha = pr["number"], pr["head"]["sha"]
     current = pull(n)
@@ -77,6 +104,8 @@ def interrupted(pr, count):
     if current["state"] != "open" or current["draft"] or current["base"]["ref"] != "main":
         return STALE
     use(reply_language(current["title"]))
+    if denied:
+        return merge_denied(n, sha)
     if count < ATTEMPTS:
         text = tr("检查或合并中断，下次扫描会自动重试。无需重新提交。",
                   "The check or merge was interrupted. The next scan will retry automatically.")
@@ -137,7 +166,9 @@ def scan(pr):
         got = look(pr)
     except (subprocess.TimeoutExpired, OSError):
         got = None
-    if not got:
+    if got == DENIED:
+        got = interrupted(pr, count + 1, denied=True)
+    elif not got:
         print(f"::warning::PR #{n} 检查中断（第 {count + 1} 次）")
         got = interrupted(pr, count + 1)
     if got[0] == "success":

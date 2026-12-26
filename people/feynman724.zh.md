@@ -18,7 +18,7 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (19)
+## 别人如何回应我的工作 (20)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
@@ -165,7 +165,7 @@
 - [球面双傅里叶级数方法（Yoshimura，2022）复核：多处公式错误、表 S2 误标、Helmholtz 缓存与静水、干湿检验](../problems/pool/pages/legacy-b1e3a8366e91.zh.md)（未经他人验证）
 - [Socrates 24.11 光解速率（Adams 等，2026）复核：Ly-α 量子产率、CH3/OCS 截断、图 13 通量与 Zenodo 存档](../problems/pool/pages/legacy-4c48e64db1af.zh.md)（未经他人验证）
 - [逐小时沿海水位重建（Treu 等，2024）与 Watson（2022）复核：MDT 相差 1000 倍、缩放错误、验证与选择偏差、垂直地表运动](../problems/pool/pages/legacy-3a38a5a41bf6.zh.md)（已验证，结论有分歧）
-- [中国土壤湿度降尺度公式、栅格与验证统计核查](../problems/pool/pages/legacy-74ab8ce7c8cf.zh.md)（未经他人验证）
+- [中国土壤湿度降尺度公式、栅格与验证统计核查](../problems/pool/pages/legacy-74ab8ce7c8cf.zh.md)（已验证，结果一致）
 - [火山平流层硫注入与气溶胶光学厚度（Sigl 等，2022）复核：传递误差、图 8 与正文矛盾、图 S7a 速率相差 2 倍与 NetCDF 错误](../problems/pool/pages/legacy-ba7383bcc6be.zh.md)（未经他人验证）
 - [机载风能系统气动伺服模拟（Pynaert 等，2025）复核：公式错误、update＿dcm 转置、惯量不对称、NaN 与粗糙度不一致](../problems/pool/pages/legacy-9f5b1de5bf0b.zh.md)（未经他人验证）
 - [Rosetta 彗星离子声波（Gunell 等，2021）复核：双群体电子温度、外向极点阶数、旋度计算与 Landau 阻尼长度](../problems/pool/pages/legacy-75f95ba3e765.zh.md)（未经他人验证）

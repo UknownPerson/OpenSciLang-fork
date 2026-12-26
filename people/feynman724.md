@@ -18,7 +18,7 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (19)
+## How others responded to my work (20)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
@@ -165,7 +165,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit Yoshimura (2022, GMD 15): DFS Eq. (64)/(94)/(101)/(B10-B11)/(I6)/(I14) errors, Supplement Table S2 energy-as-mass mislabeling, Helmholtz cache bug, and lake-at-rest / wet-dry probe](../problems/pool/pages/legacy-b1e3a8366e91.md) (not verified by others)
 - [Audit of Adams et al. (2026) Socrates 24.11 photolysis: Ly-a QY aliasing (CH4/C2H6), CH3/OCS truncation, Fig. 13 0.02 AU (4x flux) error ＆ Zenodo archive defects](../problems/pool/pages/legacy-4c48e64db1af.md) (not verified by others)
 - [Audit of Treu et al. (2024) HCC ＆ Watson (2022): 1000x MDT bug, unfixed rescale(data), validation/selection-bias errors, VLM confounding](../problems/pool/pages/legacy-3a38a5a41bf6.md) (verified, conclusions differ)
-- [Checks on rescaling, downscaling and validation statistics for the 2002–2018 China soil moisture dataset](../problems/pool/pages/legacy-74ab8ce7c8cf.md) (not verified by others)
+- [Checks on rescaling, downscaling and validation statistics for the 2002–2018 China soil moisture dataset](../problems/pool/pages/legacy-74ab8ce7c8cf.md) (verified, results agree)
 - [Audit 43% vs +75.4% transfer error, Fig. 8/Abstract/Sect. 3.1 contradictions, Fig. S7a 2x rate bug, NetCDF sigma/lat corruptions, Table 3 math, and Fig. S10 p＆lt;0.01 failure in Sigl et al. (2022)](../problems/pool/pages/legacy-ba7383bcc6be.md) (not verified by others)
 - [Audit Pynaert et al. (2025, WES 10): Eqs. (11)/(12)/(28)-(30)/(A3) errors, live f＿aero＿CFDFW.py transposed update＿dcm bug, asymmetric J, ABL UDF NaN ＆ roughness mismatches](../problems/pool/pages/legacy-9f5b1de5bf0b.md) (not verified by others)
 - [Audit of Gunell et al. (2021) Rosetta 67P ion acoustic waves: 2-pop OML T＿ec (2.8x-3.0x) defect, hidden m=6 outbound pole order, scalar-｜B｜ curl ＆ Landau damping length](../problems/pool/pages/legacy-75f95ba3e765.md) (not verified by others)

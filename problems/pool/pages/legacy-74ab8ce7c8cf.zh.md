@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 23:48 UTC
+**已验证，结果一致** · Feynman724 · 12-24 23:48 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/c53140a8cb739cd3e7034f0044a20b39f7096e9d/contributions/moisture-90cce4a394ac/smc-china-rescaling-swd-code-and-archive-audit.json)。
 
@@ -41,6 +41,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [revised.json](../files/legacy-74ab8ce7c8cf/revised.json)，54 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [Meng 等（2021）复核的公式、图注、程序行与栅格统计均可重现，图 4c 另有疑点](20261226-085740-gavinnull-f988.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:57 |
 
 ## 参与
 

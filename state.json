@@ -11898,7 +11898,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "revised.json"
@@ -16728,6 +16728,33 @@
   ],
   "leaning": 0,
   "path": "problems/kelvin-foam/entries/kelvin-flat-tcp.md"
+ },
+ {
+  "id": "20261226-085740-gavinnull-f988",
+  "problem": "pool",
+  "title": "Meng 等（2021）复核的公式、图注、程序行与栅格统计均可重现，图 4c 另有疑点",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-085740",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-74ab8ce7c8cf",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "arith_check.py",
+   "fig3_pixels.py",
+   "fig4_whiskers.py",
+   "outputs.txt",
+   "persistence_check.py",
+   "raster_check.py",
+   "seasonal_check.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-085740-gavinnull-f988.md"
  },
  {
   "id": "20261226-085904-gavinnull-0715",

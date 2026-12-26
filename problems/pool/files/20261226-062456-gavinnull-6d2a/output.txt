@@ -1,0 +1,53 @@
+A. Area implied by Volume change, if V = rounded dh x A and sigmaV = rounded sigma x A
+period     A from V (m2)          A from sigmaV (m2)     intersection           end clean  start clean  end total
+1956-1978  [1238550.0,1238570.0]  [1238561.1,1238572.2]  [1238561.1,1238570.0]  1.24  1.30  1.55
+1978-2000  [1104890.0,1104910.0]  [1104905.4,1104907.6]  [1104905.4,1104907.6]  1.10  1.24  1.40
+2000-2012  [1020888.1,1020892.9]  [1020886.1,1020891.7]  [1020888.1,1020891.7]  1.02  1.10  1.30
+2012-2015  [965124.2,965125.8]  [965122.7,965131.8]  [965124.2,965125.8]  0.97  1.02  1.26
+2015-2020  [926027.6,926030.3]  [926018.8,926031.2]  [926027.6,926030.3]  0.93  0.97  1.25
+1956-2020  [926018.8,926031.2]  [926010.0,926030.0]  [926018.8,926030.0]  0.93  1.30  1.25
+
+B. Same, but if dh and sigma were unrounded (any value that prints as the table value)
+1956-1978  A from V in [1.1260,1.3762] km2   A from sigmaV in [1.1734,1.3114] km2
+1978-2000  A from V in [1.0044,1.2277] km2   A from sigmaV in [1.0930,1.1170] km2
+2000-2012  A from V in [0.9971,1.0458] km2   A from sigmaV in [0.9933,1.0501] km2
+2012-2015  A from V in [0.9576,0.9727] km2   A from sigmaV in [0.9232,1.0111] km2
+2015-2020  A from V in [0.9140,0.9384] km2   A from sigmaV in [0.8715,0.9878] km2
+1956-2020  A from V in [0.8715,0.9878] km2   A from sigmaV in [0.8418,1.0289] km2
+
+C. Paired-ratio test. Under 'unrounded dh, sigma times one area A', V/sigmaV = dh_true/sigma_true.
+   Observed relative gap g = |(V/sigmaV)/(dh_r/sigma_r) - 1|; tolerance = g + 0.5/|V| + 0.5/sigmaV
+   (integer-rounding allowance); P = Monte Carlo chance that independent uniform rounding errors
+   of dh and sigma give a gap <= tolerance (1e6 draws per row).
+1956-1978  gap=5.38e-06  tolerance=1.79e-05  P~192/1000000
+1978-2000  gap=5.90e-06  tolerance=1.59e-05  P~160/1000000
+2000-2012  gap=1.55e-06  tolerance=6.61e-06  P~234/1000000
+2012-2015  gap=2.35e-06  tolerance=7.87e-06  P~164/1000000
+2015-2020  gap=4.26e-06  tolerance=1.24e-05  P~214/1000000
+1956-2020  gap=5.40e-06  tolerance=2.29e-05  P~216/1000000
+   product over six rows ~ 5.4e-23 (Monte Carlo estimate under that model, not a bound)
+
+D. Density implied by mass balance / surface change (unrounded inputs, exact bounds), in kg m-3
+1956-1978  total: [636,1000] (rounded dh: [700.0,900.0])   clean: [818,935] (rounded dh: [843.8,906.2])
+1978-2000  total: [455,778] (rounded dh: [500.0,700.0])   clean: [831,877] (rounded dh: [841.5,865.9])
+2000-2012  total: [767,854] (rounded dh: [785.7,833.3])   clean: [787,867] (rounded dh: [804.3,847.8])
+2012-2015  total: [829,858] (rounded dh: [835.9,851.6])   clean: [844,859] (rounded dh: [847.1,855.4])
+2015-2020  total: [818,867] (rounded dh: [828.9,855.3])   clean: [839,882] (rounded dh: [848.8,872.1])
+1956-2020  total: [1235,1533] (rounded dh: [1312.5,1437.5])   clean: [707,795] (rounded dh: [725.0,775.0])
+
+E. Which constant density reproduces each MB cell (rho*dh rounded half-up, rounded dh / any unrounded dh)
+rho=850: Y Y - Y u u Y Y Y Y - -   (order: each period total, clean; Y=works with rounded dh, u=only with some unrounded dh, -=impossible)
+rho=860: Y Y - Y - u - - u Y - -   (order: each period total, clean; Y=works with rounded dh, u=only with some unrounded dh, -=impossible)
+rho=900: u Y - - - - - - - - - -   (order: each period total, clean; Y=works with rounded dh, u=only with some unrounded dh, -=impossible)
+rho=917: u u - - - - - - - - - -   (order: each period total, clean; Y=works with rounded dh, u=only with some unrounded dh, -=impossible)
+
+F. Table 3 area-change rates recomputed from the rounded two-decimal areas (% a-1)
+clean   -0.210 -0.513 -0.606 -1.634 -0.825 -0.445
+debris  -0.837 -0.147 -0.556 1.190 2.069 -0.247
+rock    0.539 1.033 0.514 -0.388 0.000 0.689
+total   -0.352 -0.440 -0.595 -1.026 -0.159 -0.400
+
+G. Text checks (Sec. 5.1, 5.2)
+  -7.44 m / 64 a = -0.1163 m a-1; Table 4 1956-2020 dh = -0.08
+  year-weighted sub-period dh = -0.1334  MB = -0.1063
+  total-area rate 1978-2000 (rounded areas) = -6818.2 m2 a-1; 2000-2012 = -8333.3 ; 2000-2012 with any unrounded areas in [ 7500 , 9167 ] m2 a-1 (magnitude)

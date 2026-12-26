@@ -1,0 +1,28 @@
+1) Equal-weight mean of all five rows
+   t: mean=10.8540 printed=11.05 strict=False loose=False
+   W: mean=16.3620 printed=16.32 strict=False loose=False
+   P: mean=1308.6080 printed=1228.79 strict=False loose=False
+2) Other location statistics of the load column (N)
+   median                    1209.400  diff= -19.390
+   trimmed(drop min,max)     1218.437  diff= -10.353
+   geometric                 1273.175  diff= +44.385
+   harmonic                  1242.538  diff= +13.748
+   mean without #1           1308.480  diff= +79.690
+   mean without #2           1155.935  diff= -72.855
+   mean without #3           1393.652  diff=+164.862
+   mean without #4           1333.410  diff=+104.620
+   mean without #5           1351.562  diff=+122.773
+3) Means of every non-empty subset of the load column
+   31 subsets; compatible (loose): []; closest rows [1, 5], |mean-printed|=5.835 N
+4) One-digit substitution or adjacent transposition in one entry
+   t: value row i would need (others fixed) = [12.03, 12.04, 12.02, 12.04, 11.04]
+   t: compatible single edits (row, printed, edited, strict) = [(1, 11.05, 12.05, True), (2, 11.06, 12.06, True), (3, 11.04, 12.04, True), (4, 11.06, 12.06, True), (5, 10.06, 11.06, True)]
+   W: value row i would need (others fixed) = [16.22, 16.06, 16.14, 16.18, 16.16]
+   W: compatible single edits (row, printed, edited, strict) = [(1, 16.43, 16.23, True), (2, 16.27, 16.07, True), (3, 16.35, 16.15, True), (4, 16.39, 16.19, True), (5, 16.37, 16.17, True)]
+   P: value row i would need (others fixed) = [910.03, 1520.21, 569.34, 810.31, 737.7]
+   P: compatible single edits (row, printed, edited, strict) = []
+   P average: 130861 -> 122879 single edit? False
+5) Load reconstructed from strength averaged over specimens
+   mean(P/(tW)) * t_avg * W_avg (printed) = 1327.867 N
+   mean(P/(tW)) * mean(t) * mean(W)       = 1307.671 N
+   P/(tW) per specimen (MPa) = [7.211, 10.666, 5.365, 6.672, 6.903]

@@ -1,0 +1,135 @@
+dainuofei | qsl-open-audit | CC BY 4.0
+compare.py
+2x2: geometry, factors and both 16-state spectra agree
+g=0
+  D42: lambda1=-8.233e-17, lambda2=1.278333410e-04, max weight error=1.198e-12, J01=1.000000000000
+  CSV: |sum-E|=3.0376e-12, max |sum_j Cij|=1.0000e-12, max |delta S|=1.8630e-13
+  swapped corner diagonals: global change=1.388e-17, max |sum_j Cij|=0.004307028515
+  Sz=0: 12 groups, 15 states, all labels agree
+  C120       120 max |delta| = 4.88165064e-13
+  edge        24 max |delta| = 3.62876396e-13
+  diagonal    18 max |delta| = 4.24743574e-13
+  Sz0         12 max |delta| = 4.19220214e-13
+  Sz1          4 max |delta| = 4.19220214e-13
+  Sz2          2 max |delta| = 2.88657986e-13
+  E,E/N        2 max |delta| = 4.39870362e-13
+  gaps         3 max |delta| = 3.39650530e-11
+  S(q)         4 max |delta| = 3.51862983e-11
+  m2,zz        2 max |delta| = 4.21153390e-11
+  horizontal  12 max |delta| = 3.50682261e-11
+  diag        18 max |delta| = 4.50108176e-09
+  D            9 max |delta| = 4.85127361e-11
+g=0.50
+  D42: lambda1=4.837e-17, lambda2=3.141103407e-04, max weight error=6.322e-13, J01=1.000000000000
+  CSV: |sum-E|=3.0695e-12, max |sum_j Cij|=1.6653e-16, max |delta S|=1.0636e-12
+  swapped corner diagonals: global change=1.041e-17, max |sum_j Cij|=5.91811850001e-05
+  Sz=0: 12 groups, 15 states, all labels agree
+  C120       120 max |delta| = 4.85125828e-13
+  edge        24 max |delta| = 3.38673534e-13
+  diagonal    18 max |delta| = 2.12552198e-13
+  Sz0         12 max |delta| = 4.91162666e-13
+  Sz1          4 max |delta| = 3.94351218e-13
+  Sz2          2 max |delta| = 4.50306459e-13
+  E,E/N        2 max |delta| = 6.92779167e-14
+  gaps         3 max |delta| = 2.24444907e-11
+  S(q)         4 max |delta| = 1.57642788e-11
+  m2,zz        2 max |delta| = 1.97352412e-11
+  horizontal  12 max |delta| = 4.68058370e-11
+  diag        18 max |delta| = 3.01221253e-09
+  D            9 max |delta| = 4.84735307e-11
+g=0.55
+  D42: lambda1=5.793e-17, lambda2=3.992868757e-04, max weight error=3.062e-13, J01=1.000000000000
+  CSV: |sum-E|=1.8456e-12, max |sum_j Cij|=8.3267e-17, max |delta S|=5.7510e-13
+  swapped corner diagonals: global change=3.469e-18, max |sum_j Cij|=0.002291995021
+  Sz=0: 11 groups, 14 states, all labels agree
+  C120       120 max |delta| = 4.97296648e-13
+  edge        24 max |delta| = 3.94018151e-13
+  diagonal    18 max |delta| = 4.54435101e-13
+  Sz0         11 max |delta| = 4.31654712e-13
+  Sz1          4 max |delta| = 1.59872116e-13
+  Sz2          2 max |delta| = 3.35731443e-13
+  E,E/N        2 max |delta| = 3.15358850e-13
+  gaps         3 max |delta| = 4.90381069e-11
+  S(q)         4 max |delta| = 4.94249086e-11
+  m2,zz        2 max |delta| = 1.64749325e-11
+  horizontal  12 max |delta| = 4.46695458e-11
+  diag        18 max |delta| = 4.56245444e-09
+  D            9 max |delta| = 4.86529324e-11
+chain: 4/4, max |delta| = 4.023448e-13
+repeat (0,1): E=-8.1057163160554 D4=0.4558420183
+  D42: lambda1=-7.899e-18, lambda2=2.675013662e-04, max weight error=6.988e-13, J01=1.999999999999
+crossing: 0.52230389108727 |delta|=1.08727e-09
+method B g=0.50: agrees as distinct levels, max |delta| counting full multiplicity = 0.0405200189
+method B g=0.55: agrees as distinct levels, max |delta| counting full multiplicity = 0.0000000000
+main 4x4 table: 24 quantities agree
+j1j2-edge-crossing: two directions, 11 quantities at each g, max |delta|=4.4083442e-10
+PASS: CSVs, printed 4x4 physics quantities and controls (method B as distinct levels).
+
+witness.py
+20g= 0, unperturbed signed test = -2.372e-11
+  omit      24 min >= 0.000616031481 at [(0, 1)]
+  repeat    24 min >= 0.000515976432 at [(0, 1)]
+  redirect 552 min >= 0.000627199746 at [(1, 5), (0, 4)]
+20g=10, unperturbed signed test = 9.304e-14
+  omit      42 min >= 0.000017622030 at [(0, 5)]
+  repeat    42 min >= 0.000017055407 at [(0, 5)]
+  redirect 858 min >= 0.000023264201 at [(0, 5), (3, 6)]
+20g=11, unperturbed signed test = -5.444e-14
+  omit      42 min >= 0.000022486223 at [(1, 4)]
+  repeat    42 min >= 0.000021706533 at [(1, 4)]
+  redirect 858 min >= 0.000030081180 at [(0, 5), (3, 6)]
+Excluded 2484 alternative Hamiltonians at tolerance 1e-8.
+
+enclose.py
+g=0, cut=-89/10, min integer margin=81448384580, variance=9.184042e-44
+  saved C, D, raw (bounds to 7 significant digits): 7.722174e-16 6.075981e-16 5.385319e-16
+  size 41 inverse test < 1/100, bound ~4.208e-07
+  size 103 inverse test < 1/100, bound ~7.786e-06
+  printed C, E and E/N, D, S etc. (bounds to 7 significant digits): 4.879326e-13 4.398132e-13 4.851273e-11 4.211513e-11
+  G,R error norms below 0.000000020 0.001437710
+  M_G,d_G,M_R,d_R <= 283806.5961 985.9355 1179006.2691 3900.4991
+  initial L1 ratio < 0.053274833311 (exact ground state)
+  CSV tol=5e-13, excess<=0: L1<=0.000000589505, max<=0.000000033907
+  CSV tol=1e-8, excess<=0: L1<=0.006024389774, max<=0.000346522025
+  CSV tol=1e-8, excess<=1e-10: L1<=0.018310103047, max<=0.001053271994
+  CSV tol=1e-8, excess<=1e-8: L1<=0.116318779438, max<=0.006694958048
+  near-state change in units of 1e-10: [8000000, 6466676, 2165269, 6677503, -1411221, 5387795, -689107, 4195321, -431293, 3063519, -499658, 755689, -132253, 4247704, 3436926, -223557, 1718105, -364160, 817913, -32195, -79058, 5292, -925699, 119987, 545636, -3352537, -20718, -132253, 274157, -1839298, -596641, -3142190, 501903, -4310403, 684212, -5311072, -2449019, 1197825, -6033158, -4428651, -6454049, -7403242]
+  L1=0.0100522864, max=0.0008, excess<=0.0000000023254
+g=0.50, cut=-71/10, min integer margin=81841319966, variance=3.499549e-44
+  saved C, D, raw (bounds to 7 significant digits): 1.663687e-15 1.212585e-15 1.109230e-15
+  size 41 inverse test < 1/100, bound ~4.078e-07
+  size 103 inverse test < 1/100, bound ~2.633e-06
+  printed C, E and E/N, D, S etc. (bounds to 7 significant digits): 4.848661e-13 7.047454e-14 4.847365e-11 1.973573e-11
+  G,R error norms below 0.000000004 0.000057056
+  M_G,d_G,M_R,d_R <= 133521.5453 441.2442 397432.0754 1254.7695
+  initial L1 ratio < 0.036541513568 (exact ground state)
+  CSV tol=5e-13, excess<=0: L1<=0.000000198717, max<=0.000000011166
+  CSV tol=1e-8, excess<=0: L1<=0.001998344707, max<=0.000112286548
+  CSV tol=1e-8, excess<=1e-10: L1<=0.008613456515, max<=0.000484013250
+  CSV tol=1e-8, excess<=1e-8: L1<=0.065798751942, max<=0.003699026446
+  near-state change in units of 1e-10: [8000000, 6821869, 3289882, 5082991, 3056744, 5038989, 1353598, 2281952, 1793358, 1739270, 170751, 154765, -473443, 3876703, 2983014, 787360, 1313445, 1141640, 921274, -91148, -993160, -74398, -1253316, -973868, -1091776, -3051794, 172658, -473443, -766102, -1679305, -867161, -2509041, -1573691, -3636603, -1566809, -4239344, -2481304, -2456889, -5632796, -3175115, -4689429, -6230328]
+  L1=0.0099960526, max=0.0008, excess<=0.0000000036669
+g=0.55, cut=-71/10, min integer margin=81870383511, variance=1.344636e-39
+  saved C, D, raw (bounds to 7 significant digits): 1.220847e-15 7.349573e-16 4.704443e-16
+  size 41 inverse test < 1/100, bound ~3.905e-07
+  size 103 inverse test < 1/100, bound ~2.800e-06
+  printed C, E and E/N, D, S etc. (bounds to 7 significant digits): 4.972009e-13 3.153495e-13 4.865285e-11 4.942368e-11
+  G,R error norms below 0.000000003 0.000024531
+  M_G,d_G,M_R,d_R <= 108099.5655 347.9247 305968.8916 935.6105
+  initial L1 ratio < 0.032879320322 (exact ground state)
+  CSV tol=5e-13, excess<=0: L1<=0.000000152985, max<=0.000000008460
+  CSV tol=1e-8, excess<=0: L1<=0.001539594711, max<=0.000085137624
+  CSV tol=1e-8, excess<=1e-10: L1<=0.007280882705, max<=0.000402644915
+  CSV tol=1e-8, excess<=1e-8: L1<=0.057455834566, max<=0.003178849464
+  near-state change in units of 1e-10: [8000000, 6742239, 3486813, 4844259, 3490798, 5042732, 1457296, 1928941, 1871675, 1470463, 118902, 44211, -551395, 3776529, 2832514, 887148, 1227731, 1210340, 951720, -80013, -1103940, -126037, -1335337, -1085173, -1202459, -2940493, 174423, -551395, -822818, -1650557, -871021, -2358712, -1662454, -3538235, -1671708, -4110061, -2566274, -2673397, -5359061, -2991610, -4404637, -5901947]
+  L1=0.0099117468, max=0.0008, excess<=0.0000000072106
+PASS: two 80H constructions, wrong sign rejected, 36 positive blocks, angles, rounding and stability.
+
+sympy_note.py
+1.14.0 eigenvals {(g + 2)/2: 2, g/2 - 1: 3, g/2 + 1: 3, -g/2: 6, g/2 - 2: 1, -3*g/2: 1} total 16
+simplify=True {g/2 + 1: 3, g/2 - 1: 3, -g/2: 6, g/2 - 2: 1, -3*g/2: 1} total 14
+multiple=True, simplify=False, length 16
+multiple=True, simplify=True, length 16
+characteristic polynomial (g + 2*t)**6*(3*g + 2*t)*(-g + 2*t - 2)**5*(-g + 2*t + 2)**3*(-g + 2*t + 4)/65536
+expand and overwrite {g/2 + 1: 3, g/2 - 1: 3, -g/2: 6, g/2 - 2: 1, -3*g/2: 1} total 14
+expand and add {g/2 + 1: 5, g/2 - 1: 3, -g/2: 6, g/2 - 2: 1, -3*g/2: 1} total 16

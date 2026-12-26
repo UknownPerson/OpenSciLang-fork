@@ -15506,7 +15506,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "paired.py",
@@ -17153,6 +17153,30 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/20261226-100741-gavinnull-604a.md"
+ },
+ {
+  "id": "20261226-101558-gavinnull-b98b",
+  "problem": "oracle-bones",
+  "title": "正文主要数字复现：11 条时多给题干多对 53 题；但从 3×1 起步时平分给选项更好",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-101558",
+  "up": "usage-by-frequency",
+  "uses": [],
+  "about": "paired-usage-depth",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "analyze.py",
+   "caps.py",
+   "depth.py",
+   "summary.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261226-101558-gavinnull-b98b.md"
  },
  {
   "id": "20261226-102005-gavinnull-44cf",

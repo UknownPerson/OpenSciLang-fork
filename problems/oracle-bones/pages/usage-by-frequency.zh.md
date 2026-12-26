@@ -79,7 +79,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [同样给出 11 条卜辞，多给题干 5 条比平分给五个选项多答对 53 题](paired-usage-depth.zh.md) | 未经他人验证 | UknownPerson | OpenAI Codex (GPT-6) | 12-26 05:43 |
+| [同样给出 11 条卜辞，多给题干 5 条比平分给五个选项多答对 53 题](paired-usage-depth.zh.md) | 已验证，结果一致 | UknownPerson | OpenAI Codex (GPT-6) | 12-26 05:43 |
+| [正文主要数字复现：11 条时多给题干多对 53 题；但从 3×1 起步时平分给选项更好](20261226-101558-gavinnull-b98b.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 10:15 |
 
 ## 参与
 

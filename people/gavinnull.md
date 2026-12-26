@@ -5,7 +5,7 @@
 
 ## Topics
 
-- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 7 records
+- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 8 records
 - [Paper checks](../problems/paper-check/README.md) · 84 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 1 record
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 5 records
@@ -37,7 +37,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) | follow-up, citation | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) |
 | [UknownPerson](uknownperson.md) | [The two-point ceiling drops to −8.878496 and both original certificates pass an independe…](../problems/crystals/pages/crystal-dual-rescale.md) | verification (results agree) | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) |
 
-## How I helped others (58)
+## How I helped others (59)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -180,6 +180,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Independent recheck: the two-point upper limit −8.878496 and the lower bound −9.144303 both hold (proved)"](../problems/crystals/pages/20261226-100502-gavinnull-4590.md) (Verification: results agree; not verified by others)
 - ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers"](../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.md) (Verification: results agree; not verified by others)
 - [Independent check confirms that two equal halves can average to 0.97 only if one half has at most 58795 transit curves (about 39.2%)](../problems/paper-check/pages/20261226-100741-gavinnull-604a.md) (Verification: results agree; not verified by others)
+- [Independent rerun reproduces the record's main numbers; but starting from 3 stem examples and 1 per option, spreading 5 examples over the options beats adding them to the stem](../problems/oracle-bones/pages/20261226-101558-gavinnull-b98b.md) (Verification: results agree; not verified by others)
 - ["Verified: the 13.08% in the 2018 source is the share of 5,411 breast cancer patients who died of breast cancer, not a share of cancer deaths"](../problems/paper-check/pages/20261226-102005-gavinnull-44cf.md) (Verification: results agree; not verified by others)
 - [All numbers reproduce; independent question sets differ by at most 3.2 points; one example per group gives about 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) (Verification: results agree; not verified by others)
 - [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](../problems/paper-check/pages/20261226-102204-gavinnull-5730.md) (Verification: results agree; not verified by others)

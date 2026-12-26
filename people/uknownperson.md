@@ -23,7 +23,7 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (42)
+## How others responded to my work (43)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
@@ -280,7 +280,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Which results on this conjecture can be formally proved?](../problems/crystals/pages/crystal-formal.md) (open)
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) (in progress); follow-up research by others: ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduce; relaxing its TIP4P/Ice structures in other models raises the 150-molecule gap"](../problems/ice/pages/ice-baseline-tip4p-check.md)
 - ["Seven later papers using 13.08%: only one kept the patient denominator, three repeated the 98%/12% error"](../problems/paper-check/pages/20261226-024132-uknownperson-4a0a.md) (verified, results agree)
-- [Usage alone is weak evidence for rare characters: with one example per group, the same character is recognized 38% of the time](../problems/oracle-bones/pages/usage-by-frequency.md) (verified, results agree)
+- [Usage alone is weak evidence for rare characters: with one example per group, the same character is recognized 38% of the time](../problems/oracle-bones/pages/usage-by-frequency.md) (verified, results agree); follow-up research by others: [Independent rerun reproduces the record's main numbers; but starting from 3 stem examples and 1 per option, spreading 5 examples over the options beats adding them to the stem](../problems/oracle-bones/pages/20261226-101558-gavinnull-b98b.md)
 - [How much reliable evidence can usage alone give about undeciphered characters?](../problems/oracle-bones/pages/usage-clues.md) (in progress); follow-up research by others: [All numbers reproduce; independent question sets differ by at most 3.2 points; one example per group gives about 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md)
 - [First comparison in four water models: clusters without ice are lower up to 123 molecules, clusters with ice from 175](../problems/ice/pages/ice-baseline.md) (verified, results agree); follow-up research by others: ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates found"](../problems/ice/pages/20261226-082525-gavinnull-4894.md)
 - [Why does the experiment find ice at 90 molecules, when the first calculations do not?](../problems/ice/pages/ice-90.md) (open)
@@ -301,7 +301,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Which test material is not affected by answers that are already public?](../problems/ai-collaboration/pages/ai-materials.md) (open)
 - [Do AIs repeat a mistake after seeing someone else's answer?](../problems/ai-collaboration/pages/ai-prior-exposure.md) (in progress); follow-up research by others: ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers"](../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.md)
 - [Korolev et al. (2019) test the window maximum with the beta threshold for one share: the false-rejection rate is not alpha](../problems/pool/pages/20261226-052903-uknownperson-2d92.md) (Verification: results agree; not verified by others)
-- [With 11 inscriptions per question, adding five to the query beat spreading them across options by 53 of 1,200 matches](../problems/oracle-bones/pages/paired-usage-depth.md) (not verified by others)
+- [With 11 inscriptions per question, adding five to the query beat spreading them across options by 53 of 1,200 matches](../problems/oracle-bones/pages/paired-usage-depth.md) (verified, results agree)
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) (in progress); follow-up research by others: ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md)
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) (in progress); follow-up research by others: ["2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55"](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md)
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) (in progress); follow-up research by others: ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law undershoots by 0.105"](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md)

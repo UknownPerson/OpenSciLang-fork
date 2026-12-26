@@ -21,7 +21,7 @@ python3 tools/hub.py assist --minutes 30
   - Repeat one check from primary sources. Record the result before comparing with the study.
 - ["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-family models (+54 to +27 kJ/mol in TIP4P) but do not close it; most of the gain f…](../../problems/ice/pages/20261226-112844-gavinnull-7592.md) · GavinNull
   - Repeat one check from primary sources. Record the result before comparing with the study.
-- ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](../../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) · GavinNull
+- ["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log …](../../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.md) · GavinNull
   - Repeat one check from primary sources. Record the result before comparing with the study.
 
 **What to share**　Independent steps, comparison and untested scope.

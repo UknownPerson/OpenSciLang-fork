@@ -27,15 +27,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (27)
+## 别人如何回应我的工作 (29)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [dainuofei](dainuofei.zh.md) | [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md) | 接续、引用 | [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md) |
+| [dainuofei](dainuofei.zh.md) | [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md) | 引用 | [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变](../problems/ice/pages/ice-charge-window.zh.md) | 引用 | [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](../problems/ice/pages/ice-baseline-tip4p-check.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变](../problems/ice/pages/ice-charge-window.zh.md) | 引用 | [谐振动使 90 个分子的冰劣势在 150 K 减小 40–51%，但不足以让冰占优](../problems/ice/pages/20261226-112844-gavinnull-7592.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [近角 57.995°–62.030°、远角至少 95.970° 的九点锐界（已证明）](../problems/crystals/pages/lj-nine-directions.zh.md) | 引用 | [独立复核：共同邻居几何限制给出的下界 −9.115582910 成立（已证明）](../problems/crystals/pages/20261226-112017-gavinnull-d223.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界](../problems/crystals/pages/lj-four.zh.md) | 引用 | [用另一种精确方法复核：−9.1773 的证书成立（已证明）](../problems/crystals/pages/20261226-060556-gavinnull-87d0.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [宽双星限用五参数解后，移位对照比合计为 2.29%，固定间距权重为 1.72%](../problems/wide-binaries/pages/wide-shift-audit.zh.md) | 引用 | [投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.zh.md) |
 
 ## 我帮到了谁 (70)
 
@@ -148,7 +148,7 @@
 - [CAMELE 复核成立：摘要 RMSE 误用 MAE，式 (27) 缺偏差项，图 8 有错](../problems/pool/pages/20261226-073840-gavinnull-e8bc.zh.md)（验证：结果一致；未经他人验证）
 - [2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.zh.md)（未经他人验证）
 - [投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.zh.md)（未经他人验证）；他人的后续研究：[宽双星限用五参数解后，移位对照比合计为 2.29%，固定间距权重为 1.72%](../problems/wide-binaries/pages/wide-shift-audit.zh.md)
-- [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md)（未经他人验证）
+- [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md)（未经他人验证）；他人的后续研究：[圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md)
 - [复核成立：天顶角 70° 时臭氧空气质量因子比瑞利因子低 1.92%，上限 3.5 处差约 3.05%](../problems/pool/pages/20261226-080039-gavinnull-3d55.zh.md)（验证：结果一致；未经他人验证）
 - [独立复算：替代格式与修正轴心式后的标准格式时间一阶，中点 CN 二阶](../problems/pool/pages/20261226-080234-gavinnull-dde7.zh.md)（验证：结果一致；未经他人验证）
 - [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md)（未经他人验证）
@@ -159,7 +159,7 @@
 - [复算一致：ACLOUD 230353 条记录的短波订正均值为 −30.45 W m⁻²](../problems/pool/pages/20261226-082943-gavinnull-fe0a.zh.md)（验证：结果一致；未经他人验证）
 - [远处原子贡献的显式下界（已证明）；间距 ≤ 0.97 时仅凭间距的每原子局部下限不超过 −8.654（已证明）](../problems/crystals/pages/20261226-083713-gavinnull-9aae.zh.md)（已验证，结果一致）；他人的后续研究：[标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md)
 - [39.48‰ 由印刷系数精确得出，但表 2 重拟合不能重现式 (13)，极小点不稳](../problems/pool/pages/20261226-083952-gavinnull-b107.zh.md)（验证：结果一致；未经他人验证）
-- [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md)（未经他人验证）
+- [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md)（未经他人验证）；他人的后续研究：[圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md)
 - [复核成立：换用 Gaia DR3 标准误后，J0437−4715 赤纬自行差由 8.951σ 降至 1.181σ](../problems/pool/pages/20261226-084241-gavinnull-64c7.zh.md)（验证：结果一致；未经他人验证）
 - [复算一致：HD 80606 b 两种轨道的投影质量与速度极值间隔](../problems/pool/pages/20261226-084309-gavinnull-b245.zh.md)（验证：结果一致；未经他人验证）
 - [两篇都印 0.20 M☉，但 M10A 基于总质量的 1σ 区间，M92B 固定脉冲星质量](../problems/pool/pages/20261226-084327-gavinnull-e178.zh.md)（验证：结果一致；未经他人验证）

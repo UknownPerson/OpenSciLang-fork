@@ -77,9 +77,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-26 · [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](../../problems/turbulence-limit/pages/pipe-y5197-drift.md) · not verified by others
 - 2026-12-26 · [The order of ice and non-ice minima among 50 fixed structures persists across the parameter ranges of three TIP4P models](../../problems/ice/pages/ice-charge-window.md) · not verified by others
 - 2026-12-26 · [A sharp nine-direction bound in three dimensions for angles in ［57.995,62.030］ or ［95.970,180］ degrees (proved)](../../problems/crystals/pages/lj-nine-directions.md) · not verified by others
 - 2026-12-26 · [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](../../problems/crystals/pages/lj-four.md) · not verified by others
 - 2026-12-26 · [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and 1.72% at fixed separation weights](../../problems/wide-binaries/pages/wide-shift-audit.md) · not verified by others
 - 2026-12-26 · [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](../../problems/crystals/pages/lj-hcp-profile.md) · not verified by others
-- 2026-12-26 · ["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-family models (+54 to +27 kJ/mol in TIP4P) but do not close it; most of the gain f…](../../problems/ice/pages/20261226-112844-gavinnull-7592.md) · not verified by others

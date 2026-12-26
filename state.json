@@ -16285,7 +16285,7 @@
    "synth.log",
    "tlim_peaks.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md"
  },
  {
@@ -16578,7 +16578,7 @@
    "tlim_errors.log",
    "tlim_errors.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/turbulence-limit/entries/20261226-084215-gavinnull-793e.md"
  },
  {
@@ -17970,5 +17970,38 @@
   ],
   "leaning": 0,
   "path": "problems/ice/entries/ice-charge-window.md"
+ },
+ {
+  "id": "pipe-y5197-drift",
+  "problem": "turbulence-limit",
+  "title": "圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-120456",
+  "up": "20261226-084215-gavinnull-793e",
+  "uses": [
+   "20261226-084215-gavinnull-793e",
+   "20261226-075019-gavinnull-36cb"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "README.md",
+   "audit_y998.py",
+   "forecast.txt",
+   "friction.py",
+   "pipe.py",
+   "profiles.csv",
+   "results.txt",
+   "sources.json",
+   "sources.py",
+   "verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/pipe-y5197-drift.md"
  }
 ]

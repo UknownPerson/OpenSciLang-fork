@@ -1,0 +1,54 @@
+# Commands run from the repository root; file names below are in this attachment directory.
+# search3.py and r9_exact.py were run on a remote Linux server (Intel Xeon Gold 6530); their console output is copied here.
+
+$ python3 search3.py 11 256 64 run11.json 15
+-8.6107798792 random ok
+-8.6107798792 random ok
+-8.6107798792 seeded ok
+-8.6107798792 random ok
+-8.6107798792 random ok
+-8.6107798792 random ok
+-8.6107798792 random ok
+-8.6107798792 random ok
+-8.6107798792 random ok
+-8.6107798792 random ok
+runs 320
+
+$ python3 compare.py run11.json
+320 runs, BFGS reported success in 0; end points (best energy seen, rounded to 1e-7, start type: number of runs, of which Nelder-Mead reported success)
+  -7.4089916  seeded: 1 (0)
+  -8.6099275  seeded: 1 (0)
+  -8.6102002  random: 230 (230)
+  -8.6102002  seeded: 52 (52)
+  -8.6107799  random: 26 (26)
+  -8.6107799  seeded: 10 (10)
+relaxed 9R: -8.6107798792, 58 neighbour distances below 1.6 (3 atoms)
+run 16: -8.6107798792, energy - 9R = 1.8e-15, same neighbour distances as 9R (to 1e-6): True
+run 75: -8.6107798792, energy - 9R = 0.0e+00, same neighbour distances as 9R (to 1e-6): True
+run 297: -8.6107798792, energy - 9R = -3.6e-15, same neighbour distances as 9R (to 1e-6): True
+
+$ python3 r9.py
+ideal 9R: -8.610779532954156
+relaxed 9R: H = 0.816420066, d = 1.013e-05, energy per atom = -8.6107798792 at scale 0.971260429 (floating point)
+gaps c-h = 0.816430197, h-h = 0.816399806; c/a of the 9-layer hexagonal cell = 7.347781, ideal 7.348469
+rational file 9r.json, energy per atom at the scale written in the file = -8.6107798792 (floating point)
+
+$ python3 problems/crystals/tools/crystal.py upper 9r.json --radius 60
+energy per atom <= -8.610749940 (rigorous)
+
+$ python3 r9_exact.py 9r.json 60
+file: |a2|^2/|a1|^2 - 1 = 425067689761/4000000000000000000000000
+radius 60: 4189510 pairs, exact hexagonal 9R energy per atom <= -8.610749940641 (rigorous)
+
+$ python3 fcc_lower.py 80
+R = 80: 1072240 lattice points with 0 < |v|^2 <= 6400
+A6 <= 1.806740538234 (tail part 4.499e-06), A12 >= 0.189560628071  (nearest distance sqrt 2)
+in nearest-distance units: A6 <= 14.453924306, A12 >= 12.131880196
+FCC energy per atom at its best scale >= -8.610204044 (rigorous)
+
+$ python3 problems/crystals/tools/crystal.py energy hcp
+c/a = 1.632763 (ideal: 1.632993)
+energy per atom = -8.611070459 at scale 0.971273861 (floating point, not a proof)
+
+$ python3 problems/crystals/tools/crystal.py energy fcc
+energy per atom = -8.610200157 at scale 0.686765929 (floating point, not a proof)

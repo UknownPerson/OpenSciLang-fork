@@ -5,6 +5,7 @@
 
 ## Topics
 
+- [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 1 record
 - [Paper checks](../problems/paper-check/README.md) · 62 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 19 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 1 record
@@ -16,11 +17,11 @@
 
 ## Recent work
 
+- 2026-12-26 · ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](../problems/deep-mantle/pages/deep-mantle-paper-table.md) · not verified by others
 - 2026-12-26 · ["Independent recomputation: the alternative scheme and the standard scheme with corrected axis equation are first order in time, midpoint Crank–Nicolson second order"](../problems/pool/pages/20261226-080234-gavinnull-dde7.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Holds: at 70° zenith angle the ozone air mass is 1.92% below the Rayleigh air mass; at the 3.5 limit the gap is about 3.05%"](../problems/pool/pages/20261226-080039-gavinnull-3d55.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law undershoots by 0.105"](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) · not verified by others
 - 2026-12-26 · ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) · not verified by others
-- 2026-12-26 · ["2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55"](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -148,3 +149,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law undershoots by 0.105"](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) (not verified by others)
 - ["Holds: at 70° zenith angle the ozone air mass is 1.92% below the Rayleigh air mass; at the 3.5 limit the gap is about 3.05%"](../problems/pool/pages/20261226-080039-gavinnull-3d55.md) (Verification: results agree; not verified by others)
 - ["Independent recomputation: the alternative scheme and the standard scheme with corrected axis equation are first order in time, midpoint Crank–Nicolson second order"](../problems/pool/pages/20261226-080234-gavinnull-dde7.md) (Verification: results agree; not verified by others)
+- ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](../problems/deep-mantle/pages/deep-mantle-paper-table.md) (not verified by others)

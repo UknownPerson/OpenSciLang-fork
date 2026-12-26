@@ -77,9 +77,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-26 · ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](../../problems/deep-mantle/pages/deep-mantle-paper-table.md) · not verified by others
 - 2026-12-26 · ["Independent recomputation: the alternative scheme and the standard scheme with corrected axis equation are first order in time, midpoint Crank–Nicolson second order"](../../problems/pool/pages/20261226-080234-gavinnull-dde7.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed to within 10⁻¹⁸ (proved)](../../problems/crystals/pages/lj-fixed-80.md) · not verified by others
 - 2026-12-26 · ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law undershoots by 0.105"](../../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) · not verified by others
 - 2026-12-26 · ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](../../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) · not verified by others
 - 2026-12-26 · ["2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55"](../../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) · not verified by others
-- 2026-12-26 · [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) · not verified by others

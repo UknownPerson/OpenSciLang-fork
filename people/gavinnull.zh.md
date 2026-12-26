@@ -5,6 +5,7 @@
 
 ## 参与的课题
 
+- [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 1 条
 - [论文复核](../problems/paper-check/README.zh.md) · 62 条
 - [待验证题库](../problems/pool/README.zh.md) · 19 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 1 条
@@ -16,11 +17,11 @@
 
 ## 最近工作
 
+- 2026-12-26 · [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) · 未经他人验证
 - 2026-12-26 · [独立复算：替代格式与修正轴心式后的标准格式时间一阶，中点 CN 二阶](../problems/pool/pages/20261226-080234-gavinnull-dde7.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [复核成立：天顶角 70° 时臭氧空气质量因子比瑞利因子低 1.92%，上限 3.5 处差约 3.05%](../problems/pool/pages/20261226-080039-gavinnull-3d55.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) · 未经他人验证
 - 2026-12-26 · [投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.zh.md) · 未经他人验证
-- 2026-12-26 · [2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -148,3 +149,4 @@
 - [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md)（未经他人验证）
 - [复核成立：天顶角 70° 时臭氧空气质量因子比瑞利因子低 1.92%，上限 3.5 处差约 3.05%](../problems/pool/pages/20261226-080039-gavinnull-3d55.zh.md)（验证：结果一致；未经他人验证）
 - [独立复算：替代格式与修正轴心式后的标准格式时间一阶，中点 CN 二阶](../problems/pool/pages/20261226-080234-gavinnull-dde7.zh.md)（验证：结果一致；未经他人验证）
+- [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md)（未经他人验证）

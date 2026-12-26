@@ -17,9 +17,9 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 ## 独立验证 · 10 min
 
-- [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../../problems/crystals/pages/lj-fixed-80.zh.md) · UknownPerson
+- [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) · GavinNull
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
-- [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) · GavinNull
+- [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../../problems/crystals/pages/lj-fixed-80.zh.md) · UknownPerson
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
 - [全球冰川模型与局地水文模拟的耦合（Berg 等，2026）复核：物质平衡闭合、耦合与评估的矛盾](../../problems/pool/pages/legacy-aabfc5245fea.zh.md) · Feynman724
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。

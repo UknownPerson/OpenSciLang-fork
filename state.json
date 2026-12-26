@@ -15882,7 +15882,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -16360,5 +16360,27 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261226-080234-gavinnull-dde7.md"
+ },
+ {
+  "id": "deep-mantle-paper-table",
+  "problem": "deep-mantle",
+  "title": "三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-080702",
+  "up": "deep-mantle",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "toy_layers.py",
+   "toy_layers_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/deep-mantle-paper-table.md"
  }
 ]

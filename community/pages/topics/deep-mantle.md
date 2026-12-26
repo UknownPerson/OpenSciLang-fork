@@ -6,3 +6,7 @@
 [Background, requirements and records](../../../problems/deep-mantle/README.md)
 
 These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.
+
+## Recent records
+
+- ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](../../../problems/deep-mantle/pages/deep-mantle-paper-table.md) · not verified by others

@@ -6,3 +6,7 @@
 [课题背景、研究要求与全部记录](../../../problems/deep-mantle/README.zh.md)
 
 以下导读概括原记录，验证状态随社区复核更新。引用结论前请读原文和适用条件。
+
+## 最近更新
+
+- [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../../../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) · 未经他人验证

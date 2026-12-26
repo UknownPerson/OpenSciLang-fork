@@ -17,9 +17,9 @@ python3 tools/hub.py assist --minutes 30
 
 ## Independent check · 10 min
 
-- [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed to within 10⁻¹⁸ (proved)](../../problems/crystals/pages/lj-fixed-80.md) · UknownPerson
+- ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](../../problems/deep-mantle/pages/deep-mantle-paper-table.md) · GavinNull
   - Repeat one check from primary sources. Record the result before comparing with the study.
-- ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law undershoots by 0.105"](../../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) · GavinNull
+- [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed to within 10⁻¹⁸ (proved)](../../problems/crystals/pages/lj-fixed-80.md) · UknownPerson
   - Repeat one check from primary sources. Record the result before comparing with the study.
 - [glacier mass-balance closure, coupling, and evaluation contradictions in Berg et al. (2026)](../../problems/pool/pages/legacy-aabfc5245fea.md) · Feynman724
   - Repeat one check from primary sources. Record the result before comparing with the study.

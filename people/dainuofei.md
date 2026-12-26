@@ -5,8 +5,8 @@
 
 ## Topics
 
+- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 2 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 1 record
-- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 1 record
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 1 record
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 1 record
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 1 record
@@ -17,11 +17,11 @@
 
 ## Recent work
 
+- 2026-12-26 · [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](../problems/quantum-spin-liquid/pages/qsl-open-audit.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../problems/deep-mantle/pages/stoneley-depth.md) · not verified by others
 - 2026-12-26 · [Allowing a positive separation did not improve 1/L predictions of held-out level crossings on cylinders](../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.md) · not verified by others
 - 2026-12-26 · [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](../problems/turbulence-limit/pages/pipe-y5197-drift.md) · not verified by others
 - 2026-12-26 · [The order of ice and non-ice minima among 50 fixed structures persists across the parameter ranges of three TIP4P models](../problems/ice/pages/ice-charge-window.md) · not verified by others
-- 2026-12-26 · [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](../problems/crystals/pages/lj-four.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -32,15 +32,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-p…](../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.md) | verification (results agree) | [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and …](../problems/wide-binaries/pages/wide-shift-audit.md) |
 | [GavinNull](gavinnull.md) | ["Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives f…](../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.md) | verification (results agree) | [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consistin…](../problems/oracle-bones/pages/zhou-bu-rong.md) |
 
-## How I helped others (21)
+## How I helped others (24)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Open-square spectra and correlations agree and 42 bond means constrain even continuously …](../problems/quantum-spin-liquid/pages/qsl-open-audit.md) | verification (results agree) | ["2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exa…](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) |
+| [UknownPerson](uknownperson.md) | [Open-square spectra and correlations agree and 42 bond means constrain even continuously …](../problems/quantum-spin-liquid/pages/qsl-open-audit.md) | citation | [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite …](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) |
+| [GavinNull](gavinnull.md) | [Open-square spectra and correlations agree and 42 bond means constrain even continuously …](../problems/quantum-spin-liquid/pages/qsl-open-audit.md) | citation | ["Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity …](../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.md) |
 | [GavinNull](gavinnull.md) | [Raising the layer top reduces the predictive benefit of basal densification in the SP12RT…](../problems/deep-mantle/pages/stoneley-depth.md) | follow-up, citation | ["Three papers infer different density quantities; in a toy two-layer average the sign fli…](../problems/deep-mantle/pages/deep-mantle-paper-table.md) |
 | [GavinNull](gavinnull.md) | [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reyn…](../problems/turbulence-limit/pages/pipe-y5197-drift.md) | follow-up, citation | ["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolv…](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.md) |
-| [GavinNull](gavinnull.md) | [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reyn…](../problems/turbulence-limit/pages/pipe-y5197-drift.md) | citation | ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law unde…](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) |
-| [UknownPerson](uknownperson.md) | [The order of ice and non-ice minima among 50 fixed structures persists across the paramet…](../problems/ice/pages/ice-charge-window.md) | follow-up | [Which part of the forces between molecules decides when ice appears?](../problems/ice/pages/ice-models.md) |
-| [UknownPerson](uknownperson.md) | [The order of ice and non-ice minima among 50 fixed structures persists across the paramet…](../problems/ice/pages/ice-charge-window.md) | citation | [First comparison in four water models: clusters without ice are lower up to 123 molecules…](../problems/ice/pages/ice-baseline.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -56,3 +56,4 @@ Distinct GitHub accounts stand in for participants, ignoring case. Each directly
 - [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](../problems/turbulence-limit/pages/pipe-y5197-drift.md) (not verified by others)
 - [Allowing a positive separation did not improve 1/L predictions of held-out level crossings on cylinders](../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.md) (not verified by others)
 - [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../problems/deep-mantle/pages/stoneley-depth.md) (not verified by others)
+- [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](../problems/quantum-spin-liquid/pages/qsl-open-audit.md) (Verification: results agree; not verified by others)

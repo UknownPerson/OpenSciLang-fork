@@ -9,7 +9,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](../../../problems/quantum-spin-liquid/pages/qsl-open-audit.md) · Verification: results agree; not verified by others
 - [Allowing a positive separation did not improve 1/L predictions of held-out level crossings on cylinders](../../../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.md) · not verified by others
 - ["Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity and all six root brackets certified; result holds"](../../../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.md) · Verification: results agree; not verified by others
-- ["2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55"](../../../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) · not verified by others
+- ["2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55"](../../../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) · verified, results agree
 - [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](../../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) · verified, results agree

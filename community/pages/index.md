@@ -78,8 +78,8 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 ## Recently posted
 
 - 2026-12-26 · [Radial shift verified. At spacing 0.9822 one central share can still fall below HCP (proved)](../../problems/crystals/pages/20261226-124538-uknownperson-4080.md) · Verification: results agree; not verified by others
+- 2026-12-26 · [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](../../problems/quantum-spin-liquid/pages/qsl-open-audit.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.109469743212 holds (proved, computer-assisted, given the 10-direction lemma)"](../../problems/crystals/pages/20261226-124457-gavinnull-fbb2.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights"](../../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["The two-point method cannot give a lower bound above −8.941643 (proved)"](../../problems/crystals/pages/20261226-123952-uknownperson-7813.md) · not verified by others
 - 2026-12-26 · [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../../problems/deep-mantle/pages/stoneley-depth.md) · not verified by others
-- 2026-12-26 · ["Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives further 'name + 不戎' parallels"](../../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.md) · Verification: results agree; not verified by others

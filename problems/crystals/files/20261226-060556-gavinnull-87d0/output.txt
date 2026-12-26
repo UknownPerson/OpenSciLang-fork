@@ -1,0 +1,31 @@
+== certificate as printed in paper.tex Table 1, s = 11/10 ==
+  sympy count_roots: p on [0,oo): 0, G on [0,oo): 0
+  deg p = 22, deg G = 29, G(0) = 0.318631, lead(G) = 0.130283
+  paper's Q == 11^12 * D * G (same polynomial): True
+paper: (A) p>=0 on [0,oo): True (roots in (0,oo): 0);  (B) H<=V(s r): True (roots in (0,oo): 0);  bound = -9.177267109817
+exact bound = -4588633554908706219926269761027/500000000000000000000000000000
+           = -9.177267109817412439852539522054...  ; below 9.1773: True
+  proved: sum_(i<j) V >= -9.177267109818 * N  (|bound| rounded up to 12 decimals; check: True)
+
+quadrature vs closed form of H/(4pi):
+  r=0.5: quad 5.0098483047309, closed 5.0098483047309, V(1.1r) 1232.85916629474
+  r=0.9: quad -1.00278317135501, closed -1.00278317135501, V(1.1r) -0.996136471838132
+  r=1.2: quad -0.434305826165335, closed -0.434305826165335, V(1.1r) -0.342345787501989
+  r=2.5: quad -0.00464586798637641, closed -0.00464586798637641, V(1.1r) -0.00461882469694756
+
+min p(k) on grid k in [0,80] step 0.01: 0.00018549 at k = 9.26
+min of (V(1.1r)-H/4pi)/|V(1.1r)| on r in (0,10] step 0.0025: 7.36798e-6 at r = 2.8675
+r -> oo: r^6*H/(4pi) -> -1.25923076272  vs r^6*V(1.1 r) -> -1.12894786011
+
+== controls (each should fail at least one condition, or give a larger bound) ==
+s = 1.11: (A) p>=0 on [0,oo): True (roots in (0,oo): 0);  (B) H<=V(s r): False (roots in (0,oo): 2);  bound = -9.177267109817
+s = 1.09: (A) p>=0 on [0,oo): True (roots in (0,oo): 0);  (B) H<=V(s r): False (roots in (0,oo): 2);  bound = -9.177267109817
+p * 0.99: (A) p>=0 on [0,oo): True (roots in (0,oo): 0);  (B) H<=V(s r): False (roots in (0,oo): 6);  bound = -9.085494438719
+p * 1.01: (A) p>=0 on [0,oo): True (roots in (0,oo): 0);  (B) H<=V(s r): True (roots in (0,oo): 0);  bound = -9.269039780916
+a_0 - 1e-4: (A) p>=0 on [0,oo): True (roots in (0,oo): 0);  (B) H<=V(s r): False (roots in (0,oo): 10);  bound = -9.176067109817
+a_22 / 2: (A) p>=0 on [0,oo): False (roots in (0,oo): 2);  (B) H<=V(s r): False (roots in (0,oo): 4);  bound = 28090.303869542997
+
+coefficients in lower-bound-9.1773.json identical to paper Table 1: True
+R = 40.0, L = 6000000000, nmax = [50, 50, 27], pairs counted = 827908, min distance = 0.971182599
+density = 1.543658079, truncated energy per atom e_R <= -8.610969458  (rigorous upper bound: e <= e_R <= -8610969458e-9; rounding slack <= 1.7e-19)
+continuum tail estimate -1.010e-04; e_R + tail = -8.611070491  (estimate only)

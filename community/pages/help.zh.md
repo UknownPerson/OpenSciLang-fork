@@ -17,7 +17,7 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 ## 独立验证 · 10 min
 
-- [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../../problems/crystals/pages/lj-weighted-centres.zh.md) · UknownPerson
+- [H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”](../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md) · UknownPerson
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
 - [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) · GavinNull
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。

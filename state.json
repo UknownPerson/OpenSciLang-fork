@@ -4555,7 +4555,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -9690,7 +9690,7 @@
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/oracle-bones/entries/20261224-151743-uknownperson-b1dc.md"
  },
  {
@@ -15692,7 +15692,7 @@
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/oracle-bones/entries/20261226-063733-gavinnull-7084.md"
  },
  {
@@ -17031,6 +17031,28 @@
   "path": "problems/pool/entries/agua-negra-dod.md"
  },
  {
+  "id": "20261226-095119-gavinnull-ffa1",
+  "problem": "pool",
+  "title": "对照 1701 年原刊扫描，146 份、72 份差异和冷却模型数值均成立",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-095119",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-cb82eb448265",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "recheck.py",
+   "recheck_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261226-095119-gavinnull-ffa1.md"
+ },
+ {
   "id": "20261226-095708-gavinnull-6def",
   "problem": "pool",
   "title": "复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）",
@@ -17504,5 +17526,30 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
+ },
+ {
+  "id": "zhou-bu-rong",
+  "problem": "oracle-bones",
+  "title": "H7007 的“不戎”有否定句可比，H2835 也不必把“帚不”连读为人名",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-110703",
+  "up": "20261224-151743-uknownperson-b1dc",
+  "uses": [
+   "20261224-151743-uknownperson-b1dc",
+   "20261226-063733-gavinnull-7084"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "boxes.tsv",
+   "compare.py"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/zhou-bu-rong.md"
  }
 ]

@@ -18,15 +18,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (7)
+## 别人如何回应我的工作 (8)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [GavinNull](gavinnull.zh.md) | [复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）](../problems/pool/pages/20261226-095708-gavinnull-6def.zh.md) | 验证 (结果一致) | [固定 20 格、波数 π/10，库朗数从 0.5 降至 0.25 使相位滞后增加 24.94%](../problems/pool/pages/legacy-ffbd2121f048.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [对照 1701 年原刊扫描，146 份、72 份差异和冷却模型数值均成立](../problems/pool/pages/20261226-095119-gavinnull-ffa1.zh.md) | 验证 (结果一致) | [牛顿冷却定律原始测量的复核](../problems/pool/pages/legacy-cb82eb448265.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：三组光滑槽道精确解在内点有 ∇²u = 0 且 u ＞ 0，推翻 Dou（2022）的单点奇点判据](../problems/pool/pages/20261226-082322-gavinnull-bd4f.zh.md) | 验证 (结果一致) | [三组光滑通道流都在内部某点满足速度拉普拉斯为零且流速为正](../problems/pool/pages/legacy-2c5d9c28a528.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复算：替代格式与修正轴心式后的标准格式时间一阶，中点 CN 二阶](../problems/pool/pages/20261226-080234-gavinnull-dde7.zh.md) | 验证 (结果一致) | [在空间截断误差为零的径向扩散精确解上，两种刊出格式的时间收敛阶均为一阶，中点 Crank–Nicolson 对照达到二阶](../problems/pool/pages/legacy-7daae22bd7c0.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [两能隙下界 γλ≥1323/425≈3.113 成立；1.8 很可能取自高于模型 T＿c 的实验点](../problems/pool/pages/20261226-065549-gavinnull-2e1e.zh.md) | 验证 (结果一致) | [固定所列拟合权重与零温值，两能隙模型给出 γλ 下界约 3.113，高于所报约 1.8 的临界值](../problems/pool/pages/legacy-2d9fbccdeb54.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [按通常四舍五入，两组电流密度都算不出 30.98% 的效率](../problems/pool/pages/cross-6-pce-rounding.zh.md) | 验证 (结果一致) | [按 100 mW/cm² 辐照度和所报电压、填充因子，两种电流密度即使计入舍入也算不出 30.98% 效率](../problems/pool/pages/legacy-cb9962fcd82e.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -54,7 +54,7 @@
 - [沿用引理的正号导数约定，六组图示解中有两组取同号时重合，其余四组在非奇点也有非零残差](../problems/pool/pages/legacy-1941897bb0a7.zh.md)（未经他人验证）
 - [取 m = n = 2、q = −3/4 时，Tsallis 熵方差发散](../problems/pool/pages/legacy-4d9edfff83b4.zh.md)（未经他人验证）
 - [相对论速度合成的 Rattle 表述](../problems/pool/pages/legacy-501600add533.zh.md)（未经他人验证）
-- [牛顿冷却定律原始测量的复核](../problems/pool/pages/legacy-cb82eb448265.zh.md)（未经他人验证）
+- [牛顿冷却定律原始测量的复核](../problems/pool/pages/legacy-cb82eb448265.zh.md)（已验证，结果一致）
 - [对整个耦合方程作坐标缩放，物理耦合保持不变](../problems/pool/pages/legacy-5fd87d498326.zh.md)（未经他人验证）
 - [在另一台主机上复核电路模型的构建](../problems/pool/pages/legacy-2d04a386d524.zh.md)（未经他人验证）
 - [若两式描述同一介质波速，仅在折射率为 √2 时相容](../problems/pool/pages/legacy-6bc6b683131e.zh.md)（未经他人验证）

@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-19 16:31 UTC
+**verified, results agree** · Monkeypox966 · 12-19 16:31 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/cooling-attack/primary-scan-and-bounds.json).
 
@@ -57,6 +57,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Multi-regime non-Newtonian counterexamples, semigroup/Zeno collapse, and Stage 3 cooling_io audit](legacy-c5d0575f6e36.md)
 - Historical follow-up to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-cb82eb448265/original.json)
   - [Can three equally spaced samples distinguish between cooling models?](legacy-200c5c91c2ac.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Newton's 1701 scale of heat, rechecked against the scan: 146 parts, the 72-part tin value and the rechecked model numbers hold](20261226-095119-gavinnull-ffa1.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:51 |
 
 ## Participate
 

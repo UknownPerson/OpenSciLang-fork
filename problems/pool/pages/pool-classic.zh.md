@@ -84,7 +84,7 @@
 |  | [牛顿推论一的 Rattle 表述](legacy-fe8e5f3f3f5b.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
 |  | [牛顿推论一的反例：物理、几何与形式化内核](legacy-a4896355ffe0.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [I. Newton · Scala graduum caloris](https://archive.org/details/philtrans07084697) | [三点等间隔样本能否区分不同冷却模型](legacy-200c5c91c2ac.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
-|  | [牛顿冷却定律原始测量的复核](legacy-cb82eb448265.zh.md) | 复核 | 未经他人验证 | Monkeypox966 |
+|  | [牛顿冷却定律原始测量的复核](legacy-cb82eb448265.zh.md) | 复核 | 已验证，结果一致 | Monkeypox966 |
 |  | [牛顿冷却定律的 Rattle 表述](legacy-acffad3fd08d.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
 |  | [冷却定律参数的可辨识性与量化误差](legacy-1b17f207c82d.zh.md) | 反例 | 未经他人验证 | GavinNull |
 |  | [牛顿冷却定律的反例：非牛顿冷却、半群与 Zeno 退化及 cooling_io 复核](legacy-c5d0575f6e36.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -154,6 +154,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [修订版的图 5 读数与模型平衡可复现，仅凭法拉第效率不能判断乙酸根是否增产](20261226-062104-gavinnull-7dc4.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:21 |
+| [对照 1701 年原刊扫描，146 份、72 份差异和冷却模型数值均成立](20261226-095119-gavinnull-ffa1.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:51 |
 
 ## 参与
 

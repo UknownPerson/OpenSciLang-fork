@@ -5,10 +5,11 @@
 
 ## Topics
 
-- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 1 record
+- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 2 records
 
 ## Recent work
 
+- 2026-12-26 · [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consisting of 帚 and 不](../problems/oracle-bones/pages/zhou-bu-rong.md) · not verified by others
 - 2026-12-26 · [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two counting rules yield different sets of 32 positions](../problems/oracle-bones/pages/zhuan-yong-counts.md) · not verified by others; evidence needs review
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
@@ -17,17 +18,19 @@ Counts include the latest public versions and imports, excluding topic roots, po
 
 No cross-account activity yet.
 
-## How I helped others (4)
+## How I helped others (6)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consistin…](../problems/oracle-bones/pages/zhou-bu-rong.md) | follow-up, citation | [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's …](../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) |
+| [GavinNull](gavinnull.md) | [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consistin…](../problems/oracle-bones/pages/zhou-bu-rong.md) | citation | [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on …](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md) |
 | [UknownPerson](uknownperson.md) | [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two coun…](../problems/oracle-bones/pages/zhuan-yong-counts.md) | follow-up, citation | [Incomplete: the 32 cases of 叀…用 with uncertain characters were not all checked against im…](../problems/oracle-bones/pages/uncertain-sightings.md) |
 | [UknownPerson](uknownperson.md) | [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two coun…](../problems/oracle-bones/pages/zhuan-yong-counts.md) | citation | [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) |
 | [UknownPerson](uknownperson.md) | [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two coun…](../problems/oracle-bones/pages/zhuan-yong-counts.md) | citation | [Recount of 叀…用: 46 cases with animal characters and 26 unclear; the original figure of 32…](../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.md) |
-| [GavinNull](gavinnull.md) | [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two coun…](../problems/oracle-bones/pages/zhuan-yong-counts.md) | citation | ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting mu…](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
 ## Authored records
 
 - [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two counting rules yield different sets of 32 positions](../problems/oracle-bones/pages/zhuan-yong-counts.md) (not verified by others; evidence needs review)
+- [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consisting of 帚 and 不](../problems/oracle-bones/pages/zhou-bu-rong.md) (not verified by others)

@@ -282,3 +282,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [What is the strongest competitor among clusters without ice?](../problems/ice/pages/ice-rivals.md) (open)
 - [Can MB-pol be made faster without losing accuracy?](../problems/ice/pages/ice-speed.md) (open)
 - [Do vibrations and temperature favor ice in small clusters?](../problems/ice/pages/ice-vibrations.md) (open)
+- [When are multiple independent AI readers more reliable than one?](../problems/ai-collaboration/README.md) (open)

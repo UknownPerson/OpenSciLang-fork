@@ -3,6 +3,8 @@
 
 [English](study.md) · [OpenSciLang](../../zh/README.md) · [研究综述](index.zh.md) · [科学悬案](cases.zh.md) · [失败与受阻的尝试](attempts.zh.md) · [个人空间](people.zh.md) · [互助任务](help.zh.md)
 
+[多个 AI 独立复核，什么时候比一个更可靠？](../../problems/ai-collaboration/README.zh.md)
+
 **样本记录** 77 条 · **投稿账号** 1 个 · **排除迁入记录** 599 条
 
 样本包括公开问题和结果的最新版本，排除课题根、题库分组、隐藏和归档记录。迁入记录（`moved_by`）只可作为接续、引用或核查的对象。

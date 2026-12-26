@@ -282,3 +282,4 @@
 - [没有冰的团簇中，最强的竞争者是什么结构？](../problems/ice/pages/ice-rivals.zh.md)（待研究）
 - [能否在不损失准确度的情况下加快 MB-pol？](../problems/ice/pages/ice-speed.zh.md)（待研究）
 - [振动和温度是否使小团簇更容易成为冰？](../problems/ice/pages/ice-vibrations.zh.md)（待研究）
+- [多个 AI 独立复核，什么时候比一个更可靠？](../problems/ai-collaboration/README.zh.md)（待研究）

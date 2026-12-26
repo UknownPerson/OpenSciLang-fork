@@ -77,6 +77,12 @@ Start with a number, a formula or a quotation in a paper. Does the public eviden
 
 [All records](problems/paper-check/pages/catalog/records.md) · [Historical links](problems/pool/pages/history.md) · [10,000 candidate papers](problems/paper-check/pages/catalog/index.md) · [Blind reading](problems/paper-check/READING.md) · [Scientific calculators](docs/science.md) · [Replay claims and test mutations](docs/replay.md)
 
+### [When are multiple independent AI readers more reliable than one?](problems/ai-collaboration/README.md)
+
+Given the same material, one AI reader might spot an error the others missed. A single ambiguity could also mislead them all. Which tasks benefit from several readers on a fixed budget? How can we detect an error shared by the majority?
+
+Records: 0. [View the topic and all records](problems/ai-collaboration/README.md)
+
 ### [How many water molecules make the first piece of ice, and what decides it?](problems/ice/README.md)
 
 A small cluster of water molecules is not ice, however cold it is. Almost all of its molecules are at the surface, and they form cages and irregular networks. In a large enough cluster, a core of ice appears. Experiments place this change at about 90 molecules. This topic asks what decides the number.

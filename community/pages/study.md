@@ -3,6 +3,8 @@
 
 [中文](study.zh.md) · [OpenSciLang](../../README.md) · [Topic guides](index.md) · [Open cases](cases.md) · [Unsuccessful and incomplete work](attempts.md) · [People](people.md) · [Help](help.md)
 
+[When are multiple independent AI readers more reliable than one?](../../problems/ai-collaboration/README.md)
+
 **Records in sample** 77 · **Contributing accounts** 1 · **Imports excluded** 599
 
 We count current public questions and results, excluding topic roots, pool groups, hidden records and archives. Imports (`moved_by`) can only be targets of follow-ups, citations or checks.

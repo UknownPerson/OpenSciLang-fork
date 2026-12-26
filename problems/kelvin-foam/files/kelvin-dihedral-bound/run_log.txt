@@ -1,0 +1,46 @@
+== Part A: certified lower bounds (V = 1) ==
+isoperimetric (36 pi)^(1/3) = 4.835975862049408
+tent     float optimum c = 0.253394473  bound = 4.993858665700
+profile  float optimum c = 0.482899142  bound = 5.039558550953
+interval, profile, c = 1/2 : [5.03931394300674726659377507034878028475192136, 5.03931394300674726659377507034878028475274788]
+interval, tent,    c = 1/4 : [4.99383240427919856556759115495771957817757807, 4.99383240427919856556759115495771957817840459]
+certified (lower end of the c = 1/2 interval, rounded down): S/V^(2/3) > 5.039313942
+
+== Part B: controls (all values scaled to V = 1) ==
+polyhedron                                          f         S        M   Lambda         D  S^2/3-M  sum a2/p - S^2/2L
+cube                                                6  6.000000   9.4248  12.0000    6.2832   2.5752             0.0000
+truncated octahedron                               14  5.314740   8.3965  16.0362   -0.0000   1.0190             0.0474
+rhombic dodecahedron                               12  5.345392   8.6377  16.4968    0.0000   0.8867            -0.0000
+hexagonal prism (height = 2 x apothem)              8  5.719106   9.0045  13.5632    3.8058   1.8982             0.0263
+triangular prism                                    5  6.546742  10.3597  12.2739    7.8662   3.9269             0.0220
+regular dodecahedron (does not tile)               12  5.311614   8.4236  15.2167    0.9123   0.9809             0.0000
+circumscribed polyhedron, 32 Fibonacci normals     32  5.005778   8.0474  24.8911   -9.9710   0.3052             0.0003
+circumscribed polyhedron, 100 Fibonacci normals   100  4.887506   7.8691  42.7031  -28.9804   0.0935             0.0001
+circumscribed polyhedron, 400 Fibonacci normals   400  4.848587   7.8130  84.0959  -72.4390   0.0233             0.0000
+Kelvin (truncated octahedron) exact: D = 0 since all 36 edges have length sqrt2 and
+  24 edges at arccos(-1/sqrt3), 12 at arccos(-1/3): 24(2pi/3-a1)+12(2pi/3-a2) = -1.865174681370263e-14
+dome volume check on a face with 4 sides: numeric 0.12522 >= bound 0.11785
+dome volume check on a face with 6 sides: numeric 0.56347 >= bound 0.53033
+
+== Part D: per-cell D in the flat equal-volume A15 (Weaire-Phelan) foam ==
+site (0, 0, 0): faces 12, V = 8.000000000000, S/V^(2/3) = 5.324305, D/V^(1/3) = +0.841049
+site (2, 2, 2): faces 12, V = 8.000000000000, S/V^(2/3) = 5.324305, D/V^(1/3) = +0.841049
+site (1, 0, 2): faces 14, V = 8.000000000000, S/V^(2/3) = 5.287832, D/V^(1/3) = -0.280350
+site (3, 0, 2): faces 14, V = 8.000000000000, S/V^(2/3) = 5.287832, D/V^(1/3) = -0.280350
+site (2, 1, 0): faces 14, V = 8.000000000000, S/V^(2/3) = 5.287832, D/V^(1/3) = -0.280350
+site (2, 3, 0): faces 14, V = 8.000000000000, S/V^(2/3) = 5.287832, D/V^(1/3) = -0.280350
+site (0, 2, 1): faces 14, V = 8.000000000000, S/V^(2/3) = 5.287832, D/V^(1/3) = -0.280350
+site (0, 2, 3): faces 14, V = 8.000000000000, S/V^(2/3) = 5.287832, D/V^(1/3) = -0.280350
+sum of V = 64.000000000000 (period volume 64); foam S = A/V^(2/3) = 5.296950417264; sum of D over the period = -4.13e-14
+
+== Part C (heuristic search, NOT a proof): min S subject to D >= 0 ==
+start dodecahedron + 3% noise, f=12, trial 0: faces 12, S = 5.311618, D = +9.12e-01 *
+start dodecahedron + 3% noise, f=12, trial 1: faces 12, S = 5.311617, D = +9.12e-01 *
+start Fibonacci + 15% noise, f=13, trial 0: faces 13, S = 5.294861, D = +1.49e-02 *
+start Fibonacci + 15% noise, f=13, trial 1: faces 13, S = 5.345181, D = +4.02e-03
+start Fibonacci + 15% noise, f=14, trial 0: faces 14, S = 5.330978, D = -6.41e-05
+start Fibonacci + 15% noise, f=14, trial 1: faces 13, S = 5.293290, D = +8.89e-03 *
+best feasible: faces 13, edges 33, vertices 22, S/V^(2/3) = 5.293290391, D/V^(1/3) = +0.008888, min dihedral 103.68 deg, max 131.49 deg
+  face sizes: [4, 4, 4, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6]
+  cross-check with scipy ConvexHull: S/V^(2/3) = 5.293290391
+  geometry written to best_D_nonneg.json

@@ -13270,7 +13270,7 @@
   "files": [
    "original.json"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/pool/entries/legacy-0293bd5ad897.md"
  },
  {
@@ -18192,5 +18192,39 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261226-121853-gavinnull-395a.md"
+ },
+ {
+  "id": "el-paso-dgnss",
+  "problem": "pool",
+  "title": "取中间两项平均时，El Paso 年化速度达不到表 9 的 0.66 米/年",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "GPT-6.3 Astra (Codex, gpt-6.3-astra)",
+  "decided": "ai",
+  "at": "20261226-122545",
+  "up": "legacy-0293bd5ad897",
+  "uses": [
+   "legacy-0293bd5ad897",
+   "agua-negra-dod"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "RUN.md",
+   "claim.json",
+   "ep.csv",
+   "ep_data.py",
+   "expected.txt",
+   "outline.csv",
+   "pairs.py",
+   "reproduce.py",
+   "rosters.csv",
+   "s7.py",
+   "s7_expected.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/el-paso-dgnss.md"
  }
 ]

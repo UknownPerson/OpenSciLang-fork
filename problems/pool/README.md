@@ -65,6 +65,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Averaging the two central ranks puts annualized El Paso speeds below the 0.66 m/yr in Table 9](pages/el-paso-dgnss.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 12:25 |
 | [ID9 leads the 47 Rodeo rock glaciers in median surface speed in 2023–24](pages/rodeo-rock-glacier-speed.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:15 |
 | [The bottom-row balance accounts for the storage deficit in Kmec et al. without identifying the drainage mechanism](pages/kmec-bottom-balance.md) | Verification: results partly agree; not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:39 |
 | ["Holds: at N = 20 and k = π/10, lowering the Courant number from 0.5 to 0.25 increases the accumulated phase lag at fixed time by 24.93% (record states 24.94%, a last-digit rounding difference)"](pages/20261226-095708-gavinnull-6def.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:57 |
@@ -84,7 +85,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | ["Holds: with Gaia DR3 standard errors the J0437−4715 declination offset in Song et al. (2025) Table 1 falls from 8.951σ to 1.181σ"](pages/20261226-084241-gavinnull-64c7.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:42 |
 | [The 39.48‰ minimum follows exactly from the printed coefficients, but Table 2 does not reproduce Eq. (13) and the minimum is unstable](pages/20261226-083952-gavinnull-b107.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:39 |
 | ["Reproduced: mean shortwave CRF correction of −30.45 W m⁻² over 230353 ACLOUD records"](pages/20261226-082943-gavinnull-fe0a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:29 |
-| ["Holds: glycerol loss increment largest for mode](pages/20261226-082422-gavinnull-ca79.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:24 |
 
 ## Participate
 

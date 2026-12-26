@@ -5,9 +5,9 @@
 
 ## Topics
 
+- [Records awaiting independent verification](../problems/pool/README.md) · 2 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 9 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 16 records
-- [Records awaiting independent verification](../problems/pool/README.md) · 1 record
 - [Paper checks](../problems/paper-check/README.md) · 164 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 1 record
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 3 records
@@ -16,11 +16,11 @@
 
 ## Recent work
 
+- 2026-12-26 · [Averaging the two central ranks puts annualized El Paso speeds below the 0.66 m/yr in Table 9](../problems/pool/pages/el-paso-dgnss.md) · not verified by others
 - 2026-12-26 · [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-error pairs](../problems/ai-collaboration/pages/macro-reader-influence.md) · not verified by others
 - 2026-12-26 · [A sharp nine-direction bound in three dimensions for angles in ［57.995,62.030］ or ［95.970,180］ degrees (proved)](../problems/crystals/pages/lj-nine-directions.md) · not verified by others
 - 2026-12-26 · [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](../problems/crystals/pages/lj-hcp-profile.md) · verified, results agree
 - 2026-12-26 · [ID9 leads the 47 Rodeo rock glaciers in median surface speed in 2023–24](../problems/pool/pages/rodeo-rock-glacier-speed.md) · not verified by others
-- 2026-12-26 · [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](../problems/crystals/pages/20261226-105642-uknownperson-6cd9.md) · Verification: results agree; verified, results agree
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -34,15 +34,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | ["Independent check (proved): in the standard two-parameter HCP family the optimal axial r…](../problems/crystals/pages/20261226-115921-gavinnull-7203.md) | verification (results agree) | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [dainuofei](dainuofei.md) | [The order of ice and non-ice minima among 50 fixed structures persists across the paramet…](../problems/ice/pages/ice-charge-window.md) | follow-up | [Which part of the forces between molecules decides when ice appears?](../problems/ice/pages/ice-models.md) |
 
-## How I helped others (57)
+## How I helped others (58)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Feynman724](feynman724.md) | [Averaging the two central ranks puts annualized El Paso speeds below the 0.66 m/yr in Tab…](../problems/pool/pages/el-paso-dgnss.md) | follow-up, citation | [DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler …](../problems/pool/pages/legacy-0293bd5ad897.md) |
 | [GavinNull](gavinnull.md) | [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-err…](../problems/ai-collaboration/pages/macro-reader-influence.md) | citation | ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come f…](../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.md) |
 | [GavinNull](gavinnull.md) | [A sharp nine-direction bound in three dimensions for angles in ［57.995,62.030］ or ［95.970…](../problems/crystals/pages/lj-nine-directions.md) | citation | ["Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-…](../problems/crystals/pages/20261226-112017-gavinnull-d223.md) |
 | [GavinNull](gavinnull.md) | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) | citation | ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -…](../problems/crystals/pages/20261226-060556-gavinnull-87d0.md) |
 | [GavinNull](gavinnull.md) | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) | citation | ["Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local …](../problems/crystals/pages/20261226-083713-gavinnull-9aae.md) |
-| [GavinNull](gavinnull.md) | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) | citation | ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP,…](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -327,3 +327,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](../problems/crystals/pages/lj-hcp-profile.md) (verified, results agree); follow-up research by others: [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](../problems/crystals/pages/lj-four.md)
 - [A sharp nine-direction bound in three dimensions for angles in ［57.995,62.030］ or ［95.970,180］ degrees (proved)](../problems/crystals/pages/lj-nine-directions.md) (not verified by others)
 - [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-error pairs](../problems/ai-collaboration/pages/macro-reader-influence.md) (not verified by others)
+- [Averaging the two central ranks puts annualized El Paso speeds below the 0.66 m/yr in Table 9](../problems/pool/pages/el-paso-dgnss.md) (not verified by others)

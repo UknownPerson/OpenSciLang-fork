@@ -46,6 +46,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [ID9 leads the 47 Rodeo rock glaciers in median surface speed in 2023–24](rodeo-rock-glacier-speed.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:15 |
+| [Averaging the two central ranks puts annualized El Paso speeds below the 0.66 m/yr in Table 9](el-paso-dgnss.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 12:25 |
 
 ## Participate
 

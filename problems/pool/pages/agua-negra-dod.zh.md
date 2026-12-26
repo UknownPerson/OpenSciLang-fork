@@ -81,9 +81,14 @@ Agua Negra 在 2024–2025 年 T 片的整格内部有效观测固定时，即�
 
 `python3 tools/hub.py replay agua-negra-dod`
 
+复用此方法的记录
+
+- [取中间两项平均时，El Paso 年化速度达不到表 9 的 0.66 米/年](el-paso-dgnss.zh.md)
+
 ## 被引用
 
 - [2023–24 年 Rodeo 的 47 个岩石冰川中，ID9 的面中位速度最高](rodeo-rock-glacier-speed.zh.md)
+- [取中间两项平均时，El Paso 年化速度达不到表 9 的 0.66 米/年](el-paso-dgnss.zh.md)
 
 ## 参与
 

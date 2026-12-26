@@ -65,6 +65,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [取中间两项平均时，El Paso 年化速度达不到表 9 的 0.66 米/年](pages/el-paso-dgnss.zh.md) | 未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 12:25 |
 | [2023–24 年 Rodeo 的 47 个岩石冰川中，ID9 的面中位速度最高](pages/rodeo-rock-glacier-speed.zh.md) | 未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:15 |
 | [Kmec 等图 4 的末行收支能解释储水差额，排水机制仍待确认](pages/kmec-bottom-balance.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:39 |
 | [复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）](pages/20261226-095708-gavinnull-6def.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:57 |
@@ -84,7 +85,6 @@
 | [复核成立：换用 Gaia DR3 标准误后，J0437−4715 赤纬自行差由 8.951σ 降至 1.181σ](pages/20261226-084241-gavinnull-64c7.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:42 |
 | [39.48‰ 由印刷系数精确得出，但表 2 重拟合不能重现式 (13)，极小点不稳](pages/20261226-083952-gavinnull-b107.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:39 |
 | [复算一致：ACLOUD 230353 条记录的短波订正均值为 −30.45 W m⁻²](pages/20261226-082943-gavinnull-fe0a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:29 |
-| [复核成立：甘油插损增量 #4 最大，按接触长度折算 #9 最大；图 6 标注与表 2 不符](pages/20261226-082422-gavinnull-ca79.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:24 |
 
 ## 参与
 

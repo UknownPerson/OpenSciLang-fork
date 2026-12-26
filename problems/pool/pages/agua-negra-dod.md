@@ -83,9 +83,14 @@ Agua Negra 在 2024–2025 年 T 片的整格内部有效观测固定时，即�
 
 `python3 tools/hub.py replay agua-negra-dod`
 
+Records reusing this method
+
+- [Averaging the two central ranks puts annualized El Paso speeds below the 0.66 m/yr in Table 9](el-paso-dgnss.md)
+
 ## Cited by
 
 - [ID9 leads the 47 Rodeo rock glaciers in median surface speed in 2023–24](rodeo-rock-glacier-speed.md)
+- [Averaging the two central ranks puts annualized El Paso speeds below the 0.66 m/yr in Table 9](el-paso-dgnss.md)
 
 ## Participate
 

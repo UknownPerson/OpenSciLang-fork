@@ -48,6 +48,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [2023–24 年 Rodeo 的 47 个岩石冰川中，ID9 的面中位速度最高](rodeo-rock-glacier-speed.zh.md) | 未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:15 |
+| [取中间两项平均时，El Paso 年化速度达不到表 9 的 0.66 米/年](el-paso-dgnss.zh.md) | 未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 12:25 |
 
 ## 参与
 

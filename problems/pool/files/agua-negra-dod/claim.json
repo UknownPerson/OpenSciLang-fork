@@ -1,0 +1,269 @@
+{
+  "version": 1,
+  "statement": "Agua Negra 在 2024–2025 年 T 片的整格内部有效观测固定时，即使其余相交位置可任意取舍或赋值，空间中位数按 384 日和 365 至 366 日年长换算的范围也与表 6 末期 −2.4 m/年的一位小数舍入区间分离。",
+  "source": {
+    "url": "https://doi.org/10.5194/tc-20-2257-2026",
+    "version": "Stammler et al., The Cryosphere 20, 2257–2277, 2026-04-21 正式版。数据为 https://doi.org/10.1594/PANGAEA.988303 的 inputs.tsv 所列版本。",
+    "locator": "表 1（p. 2260）24T、25T 日期，表 6（p. 2265）Agua Negra Glacier 的 2024–2025 VCh。清单第 996 行和第 50 行边界，crosscheck.json 第四幅图 envelope.bounds。"
+  },
+  "assumptions": [
+    "1 m 原生方格等权。保留 1042008 个完整内部非零观测。其余 57767 个相交格可选或任意改变，双数样本取两个中秩的平均。",
+    "承接离线脚本得到的区间位移中位数上下界。以正的 year/days 年化，一位小数放宽至 ±0.05 m/年，端点按相交处理。"
+  ],
+  "falsifier": "若同一栅格和固定内部样本下的某种允许选择得到可舍入到 −2.4 m/年的年率，则该界或计算有误。若两闭区间相交，本判据就不能排除相符。",
+  "limitations": [
+    "回放只检查给定区间与显示精度的相容性。不能从相交推出有某个像元选择一定达到该数值，也不读取 TIFF 或复算掩膜。",
+    "改变内部样本、权重、网格、日期或产品版本可能改变结果。单侧选择用例特意改变内部样本。"
+  ],
+  "method": {
+    "name": "区间位移的年率范围能否与印刷区间相交",
+    "description": "将年化区间的上下端分别与目标区间的相反端比较，乘正时长以避免中间舍入。返回 true 表示两个闭区间有交集。",
+    "variables": {
+      "lo": {
+        "type": "rational",
+        "unit": "m",
+        "description": "位移中位数下界"
+      },
+      "hi": {
+        "type": "rational",
+        "unit": "m",
+        "description": "位移中位数上界"
+      },
+      "year": {
+        "type": "rational",
+        "unit": "d/yr",
+        "description": "年化采用的年长"
+      },
+      "days": {
+        "type": "integer",
+        "unit": "d",
+        "description": "实际经过天数"
+      },
+      "rate": {
+        "type": "rational",
+        "unit": "m/yr",
+        "description": "待核对的年率"
+      },
+      "tol": {
+        "type": "rational",
+        "unit": "m/yr",
+        "description": "目标显示值的绝对半宽"
+      }
+    },
+    "domain": "lo <= hi and days > 0 and year > 0 and tol >= 0",
+    "expression": "lo * year <= (rate + tol) * days and hi * year >= (rate - tol) * days",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "全表面极值界 365 日",
+      "kind": "example",
+      "inputs": {
+        "lo": "-2.27294921875",
+        "hi": "-2.04541015625",
+        "year": 365,
+        "days": 384,
+        "rate": "-2.4",
+        "tol": "0.05"
+      },
+      "expected": false
+    },
+    {
+      "name": "全表面极值界 365.25 日",
+      "kind": "example",
+      "inputs": {
+        "lo": "-2.27294921875",
+        "hi": "-2.04541015625",
+        "year": "365.25",
+        "days": 384,
+        "rate": "-2.4",
+        "tol": "0.05"
+      },
+      "expected": false
+    },
+    {
+      "name": "全表面极值界 366 日",
+      "kind": "example",
+      "inputs": {
+        "lo": "-2.27294921875",
+        "hi": "-2.04541015625",
+        "year": 366,
+        "days": 384,
+        "rate": "-2.4",
+        "tol": "0.05"
+      },
+      "expected": false
+    },
+    {
+      "name": "中心规则复现原记录",
+      "kind": "positive",
+      "inputs": {
+        "lo": "-2.15673828125",
+        "hi": "-2.15673828125",
+        "year": "365.25",
+        "days": 384,
+        "rate": "-2.0514",
+        "tol": "0.00005"
+      },
+      "expected": true
+    },
+    {
+      "name": "相交规则末期",
+      "kind": "positive",
+      "inputs": {
+        "lo": "-2.14892578125",
+        "hi": "-2.14892578125",
+        "year": 365,
+        "days": 384,
+        "rate": "-2.04",
+        "tol": "0.005"
+      },
+      "expected": true
+    },
+    {
+      "name": "单侧挑选改变了内部样本",
+      "kind": "positive",
+      "inputs": {
+        "lo": "-2.47265625",
+        "hi": "-2.47265625",
+        "year": 365,
+        "days": 384,
+        "rate": "-2.4",
+        "tol": "0.05"
+      },
+      "expected": true
+    },
+    {
+      "name": "同一挑选不能得到两位小数的表值",
+      "kind": "negative",
+      "inputs": {
+        "lo": "-2.47265625",
+        "hi": "-2.47265625",
+        "year": 365,
+        "days": 384,
+        "rate": "-2.40",
+        "tol": "0.005"
+      },
+      "expected": false
+    },
+    {
+      "name": "正向区间过低",
+      "kind": "negative",
+      "inputs": {
+        "lo": "1.1",
+        "hi": "1.25",
+        "year": 365,
+        "days": 365,
+        "rate": 2,
+        "tol": "0.05"
+      },
+      "expected": false
+    },
+    {
+      "name": "正向区间过高",
+      "kind": "negative",
+      "inputs": {
+        "lo": "1.1",
+        "hi": "1.25",
+        "year": 365,
+        "days": 365,
+        "rate": 1,
+        "tol": "0.05"
+      },
+      "expected": false
+    },
+    {
+      "name": "目标完全包含于界",
+      "kind": "positive",
+      "inputs": {
+        "lo": 1,
+        "hi": 3,
+        "year": 365,
+        "days": 365,
+        "rate": 2,
+        "tol": "0.05"
+      },
+      "expected": true
+    },
+    {
+      "name": "下界恰触目标上端",
+      "kind": "boundary",
+      "inputs": {
+        "lo": "1.05",
+        "hi": "1.8",
+        "year": 365,
+        "days": 365,
+        "rate": 1,
+        "tol": "0.05"
+      },
+      "expected": true
+    },
+    {
+      "name": "上界恰触目标下端",
+      "kind": "boundary",
+      "inputs": {
+        "lo": "0.3",
+        "hi": "0.95",
+        "year": 365,
+        "days": 365,
+        "rate": 1,
+        "tol": "0.05"
+      },
+      "expected": true
+    },
+    {
+      "name": "无时长",
+      "kind": "invalid",
+      "inputs": {
+        "lo": "-2.27294921875",
+        "hi": "-2.04541015625",
+        "year": 365,
+        "days": 0,
+        "rate": "-2.4",
+        "tol": "0.05"
+      }
+    },
+    {
+      "name": "上下端倒置",
+      "kind": "invalid",
+      "inputs": {
+        "lo": "-2.04541015625",
+        "hi": "-2.27294921875",
+        "year": 365,
+        "days": 384,
+        "rate": "-2.4",
+        "tol": "0.05"
+      }
+    },
+    {
+      "name": "半宽外但在整个末位内",
+      "kind": "negative",
+      "inputs": {
+        "lo": "1.08",
+        "hi": "1.08",
+        "year": 365,
+        "days": 365,
+        "rate": 1,
+        "tol": "0.05"
+      },
+      "expected": false
+    }
+  ],
+  "mutations": [
+    {
+      "name": "不换算日数",
+      "expression": "lo <= rate + tol and hi >= rate - tol"
+    },
+    {
+      "name": "错把整个末位作半宽",
+      "expression": "lo * year <= (rate + 2*tol) * days and hi * year >= (rate - 2*tol) * days"
+    },
+    {
+      "name": "仅检查区间中点",
+      "expression": "abs((lo + hi) * year / (2 * days) - rate) <= tol"
+    }
+  ]
+}

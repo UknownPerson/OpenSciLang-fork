@@ -1,0 +1,83 @@
+$ python digitize_fig5.py paper.pdf
+pdf sha256 425706856c25d573f7323a88f8296045e21cb3dd617435d8a964ed2813e5cb3a
+raster 1377 1095 samples sha256 7308bd34c9a9e6d734d15dc80c504e900e1505628acc907f1d14d73251af50da
+
+5a: ticks [65.9, 147.5, 228.97, 310.5, 392.03, 473.88] baseline 473.88 px, 8.1596 px per pp
+  4:1     left  x=182: cumulative ['D:5.99']  segments ['D=5.99']
+  4:1     right x=209: cumulative ['B:16.04']  segments ['B=16.04']
+  3:1     left  x=308: cumulative ['D:10.03']  segments ['D=10.03']
+  3:1     right x=335: cumulative ['B:30.07']  segments ['B=30.07']
+  2:1     left  x=434: cumulative ['D:15.06']  segments ['D=15.06']
+  2:1     right x=461: cumulative ['B:28.05']  segments ['B=28.05']
+  1:1     left  x=560: cumulative ['D:30.01']  segments ['D=30.01']
+  1:1     right x=587: cumulative ['B:32.09']  segments ['B=32.09']
+
+5b: ticks [65.92, 133.89, 201.93, 269.9, 337.5, 405.92, 473.9] baseline 473.90 px, 3.3999 px per pp
+  4:1     left  x=818: cumulative ['B:78.04', 'G:81.02', 'R:87.03']  segments ['B=78.04', 'G=2.98', 'R=6.01']
+  4:1     right x=845: cumulative ['B:10.10', 'G:17.16', 'R:33.00']  segments ['B=10.10', 'G=7.06', 'R=15.84']
+  3:1     left  x=944: cumulative ['B:60.09', 'G:63.97', 'R:73.95']  segments ['B=60.09', 'G=3.88', 'R=9.98']
+  3:1     right x=972: cumulative ['G:5.11', 'R:35.05']  segments ['G=5.11', 'R=29.94']
+  2:1     left  x=1071: cumulative ['B:19.97', 'G:30.10', 'R:45.05']  segments ['B=19.97', 'G=10.13', 'R=14.95']
+  2:1     right x=1098: cumulative ['G:10.11', 'R:38.02']  segments ['G=10.11', 'R=27.91']
+  1:1     left  x=1197: cumulative ['B:18.04', 'G:26.03', 'R:55.98']  segments ['B=18.04', 'G=7.98', 'R=29.95']
+  1:1     right x=1224: cumulative ['G:6.02', 'R:38.02']  segments ['G=6.02', 'R=31.99']
+
+5c: ticks [609.9, 711.89, 813.89, 915.89, 1017.89] baseline 1017.89 px, 10.1996 px per pp
+  HCO3-   left  x=195: cumulative ['D:5.97']  segments ['D=5.97']
+  HCO3-   right x=225: cumulative ['R:32.05']  segments ['R=32.05']
+  PO4^3-  left  x=363: cumulative ['D:4.99']  segments ['D=4.99']
+  PO4^3-  right x=393: cumulative ['R:19.99']  segments ['R=19.99']
+  Cl-     left  x=532: cumulative ['D:9.01']  segments ['D=9.01']
+  Cl-     right x=561: cumulative ['R:12.05']  segments ['R=12.05']
+
+$ python check_models.py
+5b/4:1/6.8     x=0.060  H2 FE M1=0.039  CO+CH4 FE M3=0.029  M4=0.044
+5b/4:1/7.5     x=0.158  H2 FE M1=0.504  CO+CH4 FE M3=0.508  M4=0.525
+5b/3:1/6.8     x=0.100  H2 FE M1=0.138  CO+CH4 FE M3=0.131  M4=0.150
+5b/3:1/7.5     x=0.299  H2 FE M1=0.376  CO+CH4 FE M3=0.440  M4=0.421
+5b/2:1/6.8     x=0.150  H2 FE M1=0.389  CO+CH4 FE M3=0.391  M4=0.409
+5b/2:1/7.5     x=0.279  H2 FE M1=0.361  CO+CH4 FE M3=0.414  M4=0.403
+5b/1:1/6.8     x=0.300  H2 FE M1=0.165  CO+CH4 FE M3=0.230  M4=0.210
+5b/1:1/7.5     x=0.320  H2 FE M1=0.330  CO+CH4 FE M3=0.407  M4=0.378
+5a/4:1/6.8     x=0.060  H2 FE M1=0.039  CO+CH4 FE M3=0.029  M4=0.044
+5a/4:1/7.5     x=0.160  H2 FE M1=0.500  CO+CH4 FE M3=0.505  M4=0.522
+5a/3:1/6.8     x=0.100  H2 FE M1=0.138  CO+CH4 FE M3=0.131  M4=0.150
+5a/3:1/7.5     x=0.301  H2 FE M1=0.372  CO+CH4 FE M3=0.438  M4=0.417
+5a/2:1/6.8     x=0.151  H2 FE M1=0.387  CO+CH4 FE M3=0.389  M4=0.407
+5a/2:1/7.5     x=0.281  H2 FE M1=0.358  CO+CH4 FE M3=0.412  M4=0.399
+5a/1:1/6.8     x=0.300  H2 FE M1=0.165  CO+CH4 FE M3=0.230  M4=0.210
+5a/1:1/7.5     x=0.321  H2 FE M1=0.328  CO+CH4 FE M3=0.406  M4=0.376
+5c/4:1/HCO3    x=0.060  H2 FE M1=0.599  CO+CH4 FE M3=0.589  M4=0.604
+5c/1:1/HCO3    x=0.321  H2 FE M1=0.138  CO+CH4 FE M3=0.216  M4=0.186
+5c/4:1/PO4     x=0.050  H2 FE M1=0.616  CO+CH4 FE M3=0.607  M4=0.620
+5c/1:1/PO4     x=0.200  H2 FE M1=0.352  CO+CH4 FE M3=0.369  M4=0.380
+5c/4:1/Cl      x=0.090  H2 FE M1=0.546  CO+CH4 FE M3=0.537  M4=0.556
+5c/1:1/Cl      x=0.121  H2 FE M1=0.491  CO+CH4 FE M3=0.487  M4=0.506
+22/22 targets: M1==M2 terminal vectors; carbon, electron, FE-sum and acetate/ethanol checks exact
+worked example 3:1 pH 7.5 (author values): ethanol 1/400, molar ratio 299/20, FE ratio 299/30
+
+pH pairs (6.8 -> 7.5)
+  5a 4:1: threshold t*=3/8 (0.3750); M3 falls=True; M4 HER&formate current fall=True; M4x0.9 acetate 9/80
+  5a 3:1: threshold t*=100/301 (0.3322); M3 falls=True; M4 HER&formate current fall=True; M4x0.9 acetate 9/80
+  5a 2:1: threshold t*=151/281 (0.5374); M3 falls=True; M4 HER&formate current fall=True; M4x0.9 acetate 9/80
+  5a 1:1: threshold t*=100/107 (0.9346); M3 falls=True; M4 HER&formate current fall=True; M4x0.9 acetate 9/80
+  5b 4:1: threshold t*=30/79 (0.3797); M3 falls=True; M4 HER&formate current fall=True; M4x0.9 acetate 9/80
+  5b 3:1: threshold t*=100/299 (0.3344); M3 falls=True; M4 HER&formate current fall=True; M4x0.9 acetate 9/80
+  5b 2:1: threshold t*=50/93 (0.5376); M3 falls=True; M4 HER&formate current fall=True; M4x0.9 acetate 9/80
+  5b 1:1: threshold t*=15/16 (0.9375); M3 falls=True; M4 HER&formate current fall=True; M4x0.9 acetate 9/80
+
+Replicate averaging (synthetic demonstration from the record, equal area and duration)
+  J75=['3/2', '1', '1/2']: meanJ ratio=1, mean x 1501/5000 -> 1603/5000, mean j_ac 1501/5000 -> 4309/15000; charge-weighted FE 1501/5000 -> 4309/15000
+  J75=['1/2', '1', '3/2']: meanJ ratio=1, mean x 1501/5000 -> 1603/5000, mean j_ac 1501/5000 -> 5309/15000; charge-weighted FE 1501/5000 -> 5309/15000
+
+Flip condition at equal mean current: |cov| <= CV_J*Jbar*sd_x, so a reversal needs CV68*sd68 + CV75*sd75 >= x75 - x68
+  5a 4:1: 0.100, 3:1: 0.201, 2:1: 0.130, 1:1: 0.021
+  5b 4:1: 0.098, 3:1: 0.199, 2:1: 0.129, 1:1: 0.020
+  5a 4:1 with assumed CV_J=0.10, sd_x=0.02: indeterminate band t in [0.3580, 0.3924] around 0.3750
+  5a 3:1 with assumed CV_J=0.10, sd_x=0.02: indeterminate band t in [0.3234, 0.3411] around 0.3322
+  5a 2:1 with assumed CV_J=0.10, sd_x=0.02: indeterminate band t in [0.5265, 0.5484] around 0.5374
+  5a 1:1 with assumed CV_J=0.10, sd_x=0.02: indeterminate band t in [0.9226, 0.9467] around 0.9346
+
+Reversal far from the threshold (4:1-like means, t*=3/8; illustrative replicates)
+  J75=['9/10', '3/5', '3/10']: meanJ ratio=3/5, mean x 3/50 -> 4/25, mean j_ac 2/25 -> 19/250
+  J75=['3/10', '3/5', '9/10']: meanJ ratio=3/5, mean x 3/50 -> 4/25, mean j_ac 2/25 -> 29/250

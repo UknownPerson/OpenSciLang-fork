@@ -1,0 +1,99 @@
+$ python tail_bound.py
+Lemma (theta >= h, C^2 junction, subharmonic):
+  q(s) = -275*s**12 + 360*s**11 - 110*s**6 + 25  = (s-1)^3 * -275*s**9 - 465*s**8 - 570*s**7 - 590*s**6 - 525*s**5 - 375*s**4 - 250*s**3 - 150*s**2 - 75*s - 25
+  Descartes sign changes = 3, positive roots of q/(s-1)^3 = 0, sign q(1/2) = 1, sign q(2) = -1
+  Laplacian(1/r) = 0;  Laplacian(2r^-6 - r^-12) = 12*(5*r**6 - 11)/r**14  (>= 0 iff 5 r^6 >= 11)
+  theta(rho) = 85/121 > 0 and theta decreasing  ->  theta >= 0;  lemma ok: True
+
+unit check: 0.684 * 2^(1/6) = [0.7677640410436111193005366059805587891029691996599654029, 0.7677640410436111193005366059805587891029691996599707484] (Kiessling-Wales quote 0.767764 in units with pair minimum at 2^(1/6))
+Lower bounds on sum_{|x|>R} V(|x|): -B(d,R) [theta]  and  -B1(d,R) = -16/(d^3 a^3)
+  d = 0.684  Yuhjtman Cor. 3.3 (proved, refereed)
+    R = 1.5   -B = -29.972307  (exact)   -B1 = -32.197786   per atom (half): -14.986154
+    R = 2     -B = -10.881774  (exact)   -B1 = -10.969785   per atom (half): -5.440887
+    R = 3     -B = -2.661225  (exact)   -B1 = -2.662483   per atom (half): -1.330613
+    R = 4     -B = -1.021388  (exact)   -B1 = -1.021459   per atom (half): -0.510694
+    R = 6     -B = -0.276033  (exact)   -B1 = -0.276035   per atom (half): -0.138017
+    R = 10    -B = -0.055500  (exact)   -B1 = -0.055500   per atom (half): -0.027750
+  d = 0.7795 PC #2595 claim 7/8 in r^-12-r^-6 units (not reviewed)
+    R = 1.5   -B = -22.487410  (interval)   -B1 = -24.683645   per atom (half): -11.243705
+    R = 2     -B = -8.013451  (exact)   -B1 = -8.090805   per atom (half): -4.006726
+    R = 3     -B = -1.898438  (exact)   -B1 = -1.899439   per atom (half): -0.949219
+    R = 4     -B = -0.717840  (exact)   -B1 = -0.717894   per atom (half): -0.358920
+    R = 6     -B = -0.191304  (exact)   -B1 = -0.191305   per atom (half): -0.095652
+    R = 10    -B = -0.038060  (exact)   -B1 = -0.038060   per atom (half): -0.019030
+  d = 0.7839 PC #2886 claim 22/25 in r^-12-r^-6 units (not reviewed)
+    R = 1.5   -B = -22.216910  (interval)   -B1 = -24.415180   per atom (half): -11.108455
+    R = 2     -B = -7.911024  (exact)   -B1 = -7.988024   per atom (half): -3.955512
+    R = 3     -B = -1.871373  (exact)   -B1 = -1.872364   per atom (half): -0.935687
+    R = 4     -B = -0.707111  (exact)   -B1 = -0.707165   per atom (half): -0.353556
+    R = 6     -B = -0.188322  (exact)   -B1 = -0.188323   per atom (half): -0.094161
+    R = 10    -B = -0.037449  (exact)   -B1 = -0.037449   per atom (half): -0.018725
+  d = 0.9712 ~HCP nearest-neighbour distance (hypothetical)
+    R = 1.5   -B = -14.233215  (interval)   -B1 = -16.732709   per atom (half): -7.116608
+    R = 2     -B = -4.959408  (exact)   -B1 = -5.028891   per atom (half): -2.479704
+    R = 3     -B = -1.098006  (exact)   -B1 = -1.098730   per atom (half): -0.549003
+    R = 4     -B = -0.402349  (exact)   -B1 = -0.402384   per atom (half): -0.201175
+    R = 6     -B = -0.104159  (exact)   -B1 = -0.104160   per atom (half): -0.052080
+    R = 10    -B = -0.020280  (exact)   -B1 = -0.020280   per atom (half): -0.010140
+
+Controls: Yuhjtman Prop. 3.1:  24*I(0.54) = [26.94742058341152047082183656236881651423403825639788876, 26.94742058341152047082183656236881651423403825639989868]  (paper: < 26.95);  24*I(0.64) = [24.04616418355267941018554025480206971653760389486658802, 24.04616418355267941018554025480206971653760389486846965]  (paper: < 24.05)
+Local bound  sum_{x!=0} V(|x|) >= -(24/d^3) I(2^(-1/6) - d/2):
+  d = 0.684 : >= -83.423888   half (per-atom form): >= -41.711944
+  d = 0.7795: >= -59.158522   half (per-atom form): >= -29.579261
+  d = 0.7839: >= -58.291622   half (per-atom form): >= -29.145811
+  d = 0.9712: >= -33.272187   half (per-atom form): >= -16.636094
+all exact checks passed: True
+
+$ python lattice_check.py
+FCC: optimal scale s = 0.971234, nn distance = 0.971234, E/atom = -8.610200125
+   R=1.5  tail = -4.005979   -B(d=nn)=-14.232220 ok=True   -B(0.684)=-29.972307 ok=True   tail/B(nn) = 0.281
+   R=2    tail = -1.492049   -B(d=nn)=-4.959052 ok=True   -B(0.684)=-10.881773 ok=True   tail/B(nn) = 0.301
+   R=3    tail = -0.470385   -B(d=nn)=-1.097913 ok=True   -B(0.684)=-2.661224 ok=True   tail/B(nn) = 0.428
+   R=4    tail = -0.218272   -B(d=nn)=-0.402312 ok=True   -B(0.684)=-1.021387 ok=True   tail/B(nn) = 0.543
+   R=6    tail = -0.058260   -B(d=nn)=-0.104149 ok=True   -B(0.684)=-0.276033 ok=True   tail/B(nn) = 0.559
+   R=10   tail = -0.012799   -B(d=nn)=-0.020277 ok=True   -B(0.684)=-0.055500 ok=True   tail/B(nn) = 0.631
+HCP c/a=1.632763305: optimal scale s = 0.971274, nn distance = 0.971183, E/atom = -8.611070502
+   R=1.5  tail = -4.007854   -B(d=nn)=-14.233724 ok=True   -B(0.684)=-29.972307 ok=True   tail/B(nn) = 0.282
+   R=2    tail = -1.416511   -B(d=nn)=-4.959590 ok=True   -B(0.684)=-10.881773 ok=True   tail/B(nn) = 0.286
+   R=3    tail = -0.522568   -B(d=nn)=-1.098052 ok=True   -B(0.684)=-2.661224 ok=True   tail/B(nn) = 0.476
+   R=4    tail = -0.208573   -B(d=nn)=-0.402367 ok=True   -B(0.684)=-1.021387 ok=True   tail/B(nn) = 0.518
+   R=6    tail = -0.060085   -B(d=nn)=-0.104164 ok=True   -B(0.684)=-0.276033 ok=True   tail/B(nn) = 0.577
+   R=10   tail = -0.012807   -B(d=nn)=-0.020280 ok=True   -B(0.684)=-0.055500 ok=True   tail/B(nn) = 0.632
+FCC at spacing 0.684 (spacing assumption holds)
+   R=1.5  tail = -12.038176   -B(0.684) = -29.972307  bound holds: True   tail/B = 0.402
+   R=2    tail = -4.807200   -B(0.684) = -10.881773  bound holds: True   tail/B = 0.442
+   R=3    tail = -1.292525   -B(0.684) = -2.661224  bound holds: True   tail/B = 0.486
+   R=4    tail = -0.569228   -B(0.684) = -1.021387  bound holds: True   tail/B = 0.557
+   R=6    tail = -0.171405   -B(0.684) = -0.276033  bound holds: True   tail/B = 0.621
+   R=10   tail = -0.036978   -B(0.684) = -0.055500  bound holds: True   tail/B = 0.666
+NEGATIVE CONTROL: FCC at spacing 0.50 vs B(0.684)
+   R=1.5  tail = -24.976442   -B(0.684) = -29.972307  bound holds: True   tail/B = 0.833
+   R=2    tail = -11.696374   -B(0.684) = -10.881773  bound holds: False   tail/B = 1.075
+   R=3    tail = -3.488096   -B(0.684) = -2.661224  bound holds: False   tail/B = 1.311
+   R=4    tail = -1.469075   -B(0.684) = -1.021387  bound holds: False   tail/B = 1.438
+   R=6    tail = -0.440942   -B(0.684) = -0.276033  bound holds: False   tail/B = 1.597
+   R=10   tail = -0.094653   -B(0.684) = -0.055500  bound holds: False   tail/B = 1.705
+large-R limits: tail/B(d=nn) -> pi/sqrt(18) = 0.7405 ; HCP tail/B(0.684) -> (pi/sqrt18) (0.684/nn)^3
+
+$ python verify_local.py cfg-0.684.json cfg-0.7795.json cfg-0.9031.json cfg-0.95.json cfg-0.97.json
+cfg-0.684.json: d = 0.684, |Q| = 11112 (134 free), points with |x| < 1.3: 29
+  min |x| / d = 1.459712097, min pair distance / d = 1.000001999, spacing ok: True
+  E0 in [-40.125384722, -40.125384721]   =>  L(d) <= -40.125384721, L(d)/2 <= -20.062692360;  below 2 e_HCP (numerical): True
+cfg-0.7795.json: d = 0.7795, |Q| = 11058 (80 free), points with |x| < 1.3: 22
+  min |x| / d = 1.278769628, min pair distance / d = 1.000001999, spacing ok: True
+  E0 in [-28.430930069, -28.430930068]   =>  L(d) <= -28.430930068, L(d)/2 <= -14.215465034;  below 2 e_HCP (numerical): True
+cfg-0.9031.json: d = 0.9031, |Q| = 11056 (78 free), points with |x| < 1.3: 15
+  min |x| / d = 1.102022050, min pair distance / d = 1.000001999, spacing ok: True
+  E0 in [-19.975373188, -19.975373187]   =>  L(d) <= -19.975373187, L(d)/2 <= -9.987686593;  below 2 e_HCP (numerical): True
+cfg-0.95.json: d = 0.95, |Q| = 11056 (78 free), points with |x| < 1.3: 12
+  min |x| / d = 1.046441556, min pair distance / d = 1.000001999, spacing ok: True
+  E0 in [-18.039983716, -18.039983715]   =>  L(d) <= -18.039983715, L(d)/2 <= -9.019991857;  below 2 e_HCP (numerical): True
+cfg-0.97.json: d = 0.97, |Q| = 11056 (78 free), points with |x| < 1.3: 12
+  min |x| / d = 1.003960755, min pair distance / d = 1.000001999, spacing ok: True
+  E0 in [-17.308265857, -17.308265856]   =>  L(d) <= -17.308265856, L(d)/2 <= -8.654132928;  below 2 e_HCP (numerical): True
+all spacing checks passed: True
+
+$ negative control: cfg-0.97.json with the field d changed to 0.9705 (python verify_local.py NEG.json)
+  min |x| / d = 1.003443516, min pair distance / d = 0.999486800, spacing ok: False
+  E0 in [-17.308265857, -17.308265856]   (spacing fails: no bound on L(d))
+all spacing checks passed: False

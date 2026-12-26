@@ -13380,7 +13380,7 @@
   "uses": [],
   "about": "20261224-154938-uknownperson-5bd7",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -14993,7 +14993,7 @@
   "about": "20261224-154938-uknownperson-5bd7",
   "result": "replaces",
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "compare.py",
    "results.json"
@@ -15507,7 +15507,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 4,
+  "unchecked": 3,
   "files": [
    "paired.py",
    "set1.json",
@@ -16934,6 +16934,28 @@
   ],
   "leaning": 0,
   "path": "problems/paper-check/entries/20261226-093755-gavinnull-6ec0.md"
+ },
+ {
+  "id": "20261226-093845-gavinnull-4f70",
+  "problem": "oracle-bones",
+  "title": "2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-093845",
+  "up": "best-reader",
+  "uses": [],
+  "about": "20261225-064600-uknownperson-b476",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261226-093845-gavinnull-4f70.md"
  },
  {
   "id": "agua-negra-dod",

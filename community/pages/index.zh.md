@@ -21,7 +21,7 @@
 
 每组只有一条卜辞时，结合邻字和全句用字，在五个选项中找出同一未释字的正确率为 38%。只出现一次的 300 个字无法配对，未纳入测试。
 
-[原记录](../../problems/oracle-bones/pages/usage-by-frequency.zh.md) · 未经他人验证 · [相关记录 1](../../problems/oracle-bones/pages/usage-clues.zh.md) · 研究中 · [相关记录 2](../../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.zh.md) · 验证：结果一致；未经他人验证
+[原记录](../../problems/oracle-bones/pages/usage-by-frequency.zh.md) · 未经他人验证 · [相关记录 1](../../problems/oracle-bones/pages/usage-clues.zh.md) · 研究中 · [相关记录 2](../../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.zh.md) · 验证：结果一致；已验证，结果一致
 
 [研究要求和全部记录](../../problems/oracle-bones/README.zh.md) · [读综述，找下一步](topics/oracle-bones.zh.md)
 
@@ -78,8 +78,8 @@
 ## 最近的研究记录
 
 - 2026-12-26 · [Agua Negra 冰川累计下降 8.99 米可复现，末期年率与表 6 不符](../../problems/pool/pages/agua-negra-dod.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-26 · [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [复核成立：表 1 五个载荷均值为 1308.61 N，不是表中的 1228.79 N](../../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [r2021 存档的多数结论可复现，Unteraar“109 行全部约 9.5 倍”不成立](../../problems/pool/pages/20261226-092808-gavinnull-67d5.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-26 · [图 8 的西北地中海通量距平约 96 W m⁻²，正文写 125；多数表文矛盾成立](../../problems/pool/pages/20261226-092155-gavinnull-f04d.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-26 · [BHE6 数值复算一致，但 BHE5、7 也有偏差，不能据此区分额定功率与实测均值](../../problems/pool/pages/20261226-091848-gavinnull-18ab.zh.md) · 验证：部分一致；未经他人验证
-- 2026-12-26 · [复核成立：松岛冰架两峰在给定容差内只容许双自由或双固定端的第 1、2 阶模](../../problems/pool/pages/20261226-091629-gavinnull-6dae.zh.md) · 验证：结果一致；未经他人验证

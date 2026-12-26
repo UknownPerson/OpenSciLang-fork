@@ -23,15 +23,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (26)
+## 别人如何回应我的工作 (27)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) | 验证 (结果一致) | [组合方法的 2148 题结果重复一致；去除重复卜辞后正确率由 88.2% 降至 83.3%](../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：表 1 五个载荷均值为 1308.61 N，不是表中的 1228.79 N](../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.zh.md) | 验证 (结果一致) | [五个试件的平均失效载荷应为 1308.61 N，表中为 1228.79 N](../problems/paper-check/pages/five-specimen-average.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [BHE6 数值复算一致，但 BHE5、7 也有偏差，不能据此区分额定功率与实测均值](../problems/pool/pages/20261226-091848-gavinnull-18ab.zh.md) | 验证 (部分一致) | [把热响应试验分为流体功率、自然对数拟合斜率和有效导热率三步，利用原表条件明确的一行区分额定热功率和实测均值](../problems/pool/pages/legacy-a79afc9cf9e2.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：松岛冰架两峰在给定容差内只容许双自由或双固定端的第 1、2 阶模](../problems/pool/pages/20261226-091629-gavinnull-6dae.zh.md) | 验证 (结果一致) | [在指定容差内，松岛浮冰架的两个谱峰同时符合双自由端和双固定端](../problems/pool/pages/legacy-7df4941b1718.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核成立：GlaThiDa 2085–2089 旧版测线总长按米填入千米字段，四个调查的坐标大致佐证](../problems/paper-check/pages/20261226-085904-gavinnull-0715.zh.md) | 验证 (结果一致) | [冰川测厚数据库两个版本的测线长度相差 1000 倍，原因是单位由米改为千米](../problems/paper-check/pages/glacier-length-units.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) | 接续 | [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../problems/kelvin-foam/pages/kelvin-search.zh.md) |
 
 ## 我帮到了谁 (47)
 
@@ -217,7 +217,7 @@
 - [H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”](../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md)（未经他人验证）
 - [专门来拆“光像商王这边的人”，没拆动，还找到“大嘴怪”和“光”同在一条的第二片](../problems/oracle-bones/pages/20261224-154630-uknownperson-aeb7.zh.md)（未经他人验证）
 - [旧测试：比较前后各两个字，2400 题答对 2070 题（86%）](../problems/oracle-bones/pages/20261224-154808-uknownperson-31b0.zh.md)（未经他人验证）
-- [哪种根据用法识字的方法正确率最高？](../problems/oracle-bones/pages/best-reader.zh.md)（已有更新版本）
+- [哪种根据用法识字的方法正确率最高？](../problems/oracle-bones/pages/best-reader.zh.md)（已有更新版本）；他人的后续研究：[2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md)
 - [旧测试：比较整条卜辞的用字，不计位置，2400 题答对 1900 题（79%）](../problems/oracle-bones/pages/20261224-154809-uknownperson-9d32.zh.md)（未经他人验证）
 - [旧测试：结合两种方法，2400 题答对 2148 题（89.5%）](../problems/oracle-bones/pages/20261224-154938-uknownperson-5bd7.zh.md)（已有更新版本）
 - [“叀……用”中间放的不都是动物，单凭这个位置不能说“大嘴怪”是动物](../problems/oracle-bones/pages/20261224-154956-uknownperson-000f.zh.md)（未经他人验证）
@@ -226,7 +226,7 @@
 - [“叀……用”重数一遍：带动物字的 46 处，看不清的 26 处，原来写的 32 处偏多](../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.zh.md)（验证：部分一致；未经他人验证）
 - [结合两种方法分析 7b9lf，仍不能确定它与哪个字的用法最接近](../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.zh.md)（未经他人验证）
 - [论文复核](../problems/paper-check/README.zh.md)（研究中）；他人的后续研究：[凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97](../problems/paper-check/pages/transit-figure-9.zh.md)、[行星温度“相差 6–37%”只在用摄氏度计算时成立，改用开尔文为 0.4–30.2%](../problems/paper-check/pages/planet-temperature-percent.zh.md)、[复核成立：表 A2 按表头仅 4/372 行自洽，两列互换后 372 行全部自洽，图 3 也支持互换](../problems/paper-check/pages/20261226-084343-gavinnull-74bb.zh.md)、[复核成立：GlaThiDa 2085–2089 旧版测线总长按米填入千米字段，四个调查的坐标大致佐证](../problems/paper-check/pages/20261226-085904-gavinnull-0715.zh.md)、[复核成立：表 1 五个载荷均值为 1308.61 N，不是表中的 1228.79 N](../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.zh.md)
-- [组合方法的 2148 题结果重复一致；去除重复卜辞后正确率由 88.2% 降至 83.3%](../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.zh.md)（验证：结果一致；未经他人验证）
+- [组合方法的 2148 题结果重复一致；去除重复卜辞后正确率由 88.2% 降至 83.3%](../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.zh.md)（验证：结果一致；已验证，结果一致）
 - [“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例](../problems/paper-check/pages/breast-cancer-deaths-1308.zh.md)（未经他人验证）；他人的后续研究：[复核成立：7 篇后续论文的 13.08% 原句、分母归类和引用关系与原记录一致](../problems/paper-check/pages/20261226-073648-gavinnull-a7b7.zh.md)
 - [太阳天顶角为 70° 时，臭氧光学空气质量因子比瑞利因子低 1.92%](../problems/pool/pages/verify-2-brewer-airmass.zh.md)（验证：结果一致；已验证，结果一致）
 - [表 1 与第 5 节的专家海平面敏感度估计下限相同，中心值和上限不同](../problems/pool/pages/verify-2-expert-tsls.zh.md)（验证：结果一致；已验证，结果一致）

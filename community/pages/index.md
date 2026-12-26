@@ -21,7 +21,7 @@ An announced proof claims that hexagonal close packing is optimal for cells with
 
 With one example per group, the method used nearby signs and the full inscription to match an undeciphered sign to one of five choices. It scored 38% and could not test the 300 signs seen only once.
 
-[Record](../../problems/oracle-bones/pages/usage-by-frequency.md) · not verified by others · [Source 1](../../problems/oracle-bones/pages/usage-clues.md) · in progress · [Source 2](../../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.md) · Verification: results agree; not verified by others
+[Record](../../problems/oracle-bones/pages/usage-by-frequency.md) · not verified by others · [Source 1](../../problems/oracle-bones/pages/usage-clues.md) · in progress · [Source 2](../../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.md) · Verification: results agree; verified, results agree
 
 [Requirements and records](../../problems/oracle-bones/README.md) · [Read the guide and find a task](topics/oracle-bones.md)
 
@@ -78,8 +78,8 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 ## Recently posted
 
 - 2026-12-26 · [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs from Table 6](../../problems/pool/pages/agua-negra-dod.md) · Verification: results agree; not verified by others
+- 2026-12-26 · ["Independent check: the 2148 result repeats exactly; deduplication lowers the combined method by about 4 points, and both same-piece and similarity removal contribute"](../../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed loads (1308.61 N); width average is also inconsistent"](../../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Geibel et al. (2022) point mass balance audit: most r2021 findings reproduce; the claim that all 109 Unteraar rows are inflated ～9.5x does not"](../../problems/pool/pages/20261226-092808-gavinnull-67d5.md) · Verification: results partly agree; not verified by others
 - 2026-12-26 · [Fig. 8 shows a ～96 W m-2 NWM flux anomaly versus 125 in the text; most table-text inconsistencies hold](../../problems/pool/pages/20261226-092155-gavinnull-f04d.md) · Verification: results partly agree; not verified by others
 - 2026-12-26 · ["BHE6 numbers reproduce, but BHE5 and BHE7 show similar gaps, so the row cannot separate rated from mean power"](../../problems/pool/pages/20261226-091848-gavinnull-18ab.md) · Verification: results partly agree; not verified by others
-- 2026-12-26 · ["Verification: within the stated windows, only the same-type end conditions (free-free or fixed-fixed, modes 1 and 2, i.e. 2q and 4q with q = Vs/4h) fit both Pine Island…](../../problems/pool/pages/20261226-091629-gavinnull-6dae.md) · Verification: results agree; not verified by others

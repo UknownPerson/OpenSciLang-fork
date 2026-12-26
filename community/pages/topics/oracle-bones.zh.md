@@ -13,7 +13,7 @@
 
 **可以继续做**　从每组四条用例的试题中，每组随机保留一条，保持五个选项对应的字不变，比较缩减前后的正确率。
 
-[原记录](../../../problems/oracle-bones/pages/usage-by-frequency.zh.md) · 未经他人验证 · [相关记录 1](../../../problems/oracle-bones/pages/usage-clues.zh.md) · 研究中 · [相关记录 2](../../../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.zh.md) · 验证：结果一致；未经他人验证
+[原记录](../../../problems/oracle-bones/pages/usage-by-frequency.zh.md) · 未经他人验证 · [相关记录 1](../../../problems/oracle-bones/pages/usage-clues.zh.md) · 研究中 · [相关记录 2](../../../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.zh.md) · 验证：结果一致；已验证，结果一致
 
 ### [结合两种方法分析 7b9lf，仍不能确定它与哪个字的用法最接近](../../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.zh.md)
 
@@ -63,8 +63,8 @@
 
 ## 最近更新
 
+- [2148 题复现一致；去重后约降 4 个百分点，同片去重和相似去重都有作用](../../../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.zh.md) · 验证：结果一致；未经他人验证
 - [四片中三片的位置读法属实，H7007 可能是交战地点；9 条中战争卜辞 4 到 8 条](../../../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.zh.md) · 验证：部分一致；未经他人验证
 - [同样给出 11 条卜辞，多给题干 5 条比平分给五个选项多答对 53 题](../../../problems/oracle-bones/pages/paired-usage-depth.zh.md) · 未经他人验证
 - [仅凭用法，能为未释读的字提供多少可靠的线索？](../../../problems/oracle-bones/pages/usage-clues.zh.md) · 研究中
 - [用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%](../../../problems/oracle-bones/pages/usage-by-frequency.zh.md) · 未经他人验证
-- [组合方法的 2148 题结果重复一致；去除重复卜辞后正确率由 88.2% 降至 83.3%](../../../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.zh.md) · 验证：结果一致；未经他人验证

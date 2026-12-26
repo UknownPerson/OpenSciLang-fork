@@ -13,7 +13,7 @@ With one example per group, the method used nearby signs and the full inscriptio
 
 **Try next**　Take the trials with four examples per group and randomly keep one per group. Compare accuracy before and after, keeping the same five candidate signs.
 
-[Record](../../../problems/oracle-bones/pages/usage-by-frequency.md) · not verified by others · [Source 1](../../../problems/oracle-bones/pages/usage-clues.md) · in progress · [Source 2](../../../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.md) · Verification: results agree; not verified by others
+[Record](../../../problems/oracle-bones/pages/usage-by-frequency.md) · not verified by others · [Source 1](../../../problems/oracle-bones/pages/usage-clues.md) · in progress · [Source 2](../../../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.md) · Verification: results agree; verified, results agree
 
 ### [Combining the two methods does not show which character 7b9lf most resembles in usage](../../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.md)
 
@@ -63,8 +63,8 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 
 ## Recent records
 
+- ["Independent check: the 2148 result repeats exactly; deduplication lowers the combined method by about 4 points, and both same-piece and similarity removal contribute"](../../../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) · Verification: results agree; not verified by others
 - [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on H7007 it may be the battle location; of all 9 inscriptions, 4 to 8 are war conte…](../../../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md) · Verification: results partly agree; not verified by others
 - [With 11 inscriptions per question, adding five to the query beat spreading them across options by 53 of 1,200 matches](../../../problems/oracle-bones/pages/paired-usage-depth.md) · not verified by others
 - [How much reliable evidence can usage alone give about undeciphered characters?](../../../problems/oracle-bones/pages/usage-clues.md) · in progress
 - [Usage alone is weak evidence for rare characters: with one example per group, the same character is recognized 38% of the time](../../../problems/oracle-bones/pages/usage-by-frequency.md) · not verified by others
-- [The combined method's result of 2,148 was reproduced; without duplicate inscriptions, accuracy falls from 88.2% to 83.3%](../../../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.md) · Verification: results agree; not verified by others

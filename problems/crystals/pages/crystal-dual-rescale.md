@@ -5,7 +5,7 @@
 
 Part of: [Why do atoms arrange themselves into crystals?](../README.md) → [How far can the lower bound be raised above −9.1773?](crystal-bound.md) → [What is the best lower bound that linear programming can give?](crystal-two-point.md)
 
-**Verification: results agree; not verified by others** · UknownPerson, using GPT-6 (Codex) · 12-26 07:37 UTC
+**Verification: results agree; verified, results agree** · UknownPerson, using GPT-6 (Codex) · 12-26 07:37 UTC
 
 Verifies: ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](crystal-two-point-limit.md). Scope: 独立检验 primal-d26 和 dual-R5 的全部不等式、对偶推论及能量取整。未复算浮点收敛表。
 
@@ -82,6 +82,12 @@ Improved upper bound -8.878496067952
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [check_pair.py](../files/crystal-dual-rescale/check_pair.py), 8 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Independent recheck: the two-point upper limit −8.878496 and the lower bound −9.144303 both hold (proved)"](20261226-100502-gavinnull-4590.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:05 |
 
 ## Cited by
 

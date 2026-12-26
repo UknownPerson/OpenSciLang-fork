@@ -7,7 +7,7 @@
 
 - [Paper checks](../problems/paper-check/README.md) · 83 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 1 record
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 4 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 5 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 2 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 1 record
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 2 records
@@ -22,8 +22,8 @@
 - 2026-12-26 · [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](../problems/paper-check/pages/20261226-102204-gavinnull-5730.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Independent check confirms that two equal halves can average to 0.97 only if one half has at most 58795 transit curves (about 39.2%)](../problems/paper-check/pages/20261226-100741-gavinnull-604a.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers"](../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.md) · Verification: results agree; not verified by others
+- 2026-12-26 · ["Independent recheck: the two-point upper limit −8.878496 and the lower bound −9.144303 both hold (proved)"](../problems/crystals/pages/20261226-100502-gavinnull-4590.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and L(80,2) is pinned within 1e-18](../problems/crystals/pages/20261226-100203-gavinnull-5509.md) · Verification: results agree; not verified by others
-- 2026-12-26 · ["Holds: at N = 20 and k = π/10, lowering the Courant number from 0.5 to 0.25 increases the accumulated phase lag at fixed time by 24.93% (record states 24.94%, a last-digit rounding difference)"](../problems/pool/pages/20261226-095708-gavinnull-6def.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Korolev et al. (2019) test the window maximum with the beta threshold for one share: the …](../problems/pool/pages/20261226-052903-uknownperson-2d92.md) | verification (results agree) | [Can a threshold for the share of wet-period total precipitation be applied to a single pr…](../problems/pool/pages/legacy-776d820d5a87.md) |
 | [UknownPerson](uknownperson.md) | [Only one of five reported critical temperatures for erbium hydrides is consistent with ro…](../problems/pool/pages/cross-0-er-hydrides.md) | verification (results agree) | [Superconducting critical temperatures recalculated from the modified McMillan equation at…](../problems/pool/pages/legacy-03d239f44abd.md) |
 
-## How I helped others (50)
+## How I helped others (51)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius r…](../problems/paper-check/pages/20261226-102204-gavinnull-5730.md) | verification (results agree) | [Planetary temperature differences span 0.4% to 30.2% in kelvins when Venus is excluded](../problems/paper-check/pages/verify-0-planet-temperature.md) |
 | [UknownPerson](uknownperson.md) | [Independent check confirms that two equal halves can average to 0.97 only if one half has…](../problems/paper-check/pages/20261226-100741-gavinnull-604a.md) | verification (results agree) | [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../problems/paper-check/pages/transit-tss-two-groups.md) |
 | [UknownPerson](uknownperson.md) | ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come f…](../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.md) | verification (results agree) | [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it…](../problems/ai-collaboration/pages/macro-review-16.md) |
+| [UknownPerson](uknownperson.md) | ["Independent recheck: the two-point upper limit −8.878496 and the lower bound −9.144303 b…](../problems/crystals/pages/20261226-100502-gavinnull-4590.md) | verification (results agree) | [The two-point ceiling drops to −8.878496 and both original certificates pass an independe…](../problems/crystals/pages/crystal-dual-rescale.md) |
 | [UknownPerson](uknownperson.md) | [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and…](../problems/crystals/pages/20261226-100203-gavinnull-5509.md) | verification (results agree) | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
-| [Monkeypox966](monkeypox966.md) | ["Holds: at N = 20 and k = π/10, lowering the Courant number from 0.5 to 0.25 increases th…](../problems/pool/pages/20261226-095708-gavinnull-6def.md) | verification (results agree) | [At k = π/10 on 20 cells, reducing the Courant number from 0.5 to 0.25 increases phase lag…](../problems/pool/pages/legacy-ffbd2121f048.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -177,6 +177,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Independent check: the 2148 result repeats exactly; deduplication lowers the combined method by about 4 points, and both same-piece and similarity removal contribute"](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) (Verification: results agree; not verified by others)
 - ["Holds: at N = 20 and k = π/10, lowering the Courant number from 0.5 to 0.25 increases the accumulated phase lag at fixed time by 24.93% (record states 24.94%, a last-digit rounding difference)"](../problems/pool/pages/20261226-095708-gavinnull-6def.md) (Verification: results agree; not verified by others)
 - [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and L(80,2) is pinned within 1e-18](../problems/crystals/pages/20261226-100203-gavinnull-5509.md) (Verification: results agree; not verified by others)
+- ["Independent recheck: the two-point upper limit −8.878496 and the lower bound −9.144303 both hold (proved)"](../problems/crystals/pages/20261226-100502-gavinnull-4590.md) (Verification: results agree; not verified by others)
 - ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers"](../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.md) (Verification: results agree; not verified by others)
 - [Independent check confirms that two equal halves can average to 0.97 only if one half has at most 58795 transit curves (about 39.2%)](../problems/paper-check/pages/20261226-100741-gavinnull-604a.md) (Verification: results agree; not verified by others)
 - [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](../problems/paper-check/pages/20261226-102204-gavinnull-5730.md) (Verification: results agree; not verified by others)

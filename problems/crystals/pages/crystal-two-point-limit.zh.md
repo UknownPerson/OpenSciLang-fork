@@ -99,7 +99,7 @@ VALID: every two-point LP lower bound -H(0)/2 is <= E = -8.847483574253 <= -8.84
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](crystal-dual-rescale.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-26 07:37 |
+| [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](crystal-dual-rescale.zh.md) | 验证：结果一致；已验证，结果一致 | UknownPerson | GPT-6 (Codex) | 12-26 07:37 |
 
 ## 后续研究
 
@@ -110,6 +110,7 @@ VALID: every two-point LP lower bound -H(0)/2 is <= E = -8.847483574253 <= -8.84
 
 ## 被引用
 
+- [独立复核：两点法上限 −8.878496 与下界 −9.144303 均成立（已证明）](20261226-100502-gavinnull-4590.zh.md)
 - [三点角矩和删点法给出每原子能量下界 −9.128074639674（已证明）](lj-three-harmonic.zh.md)
 
 ## 参与

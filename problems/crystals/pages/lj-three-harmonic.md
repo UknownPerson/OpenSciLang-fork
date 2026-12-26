@@ -339,7 +339,7 @@ The shortest finite spatial row of lj-fixed-80 has ordered shell mass above 3311
 - [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](crystal-dual-rescale.md)
 - [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](lj-neighbor-shell.md)
 
-Results cited directly or indirectly that have not been verified by others: 2.
+Results cited directly or indirectly that have not been verified by others: 1.
 
 ## Participate
 

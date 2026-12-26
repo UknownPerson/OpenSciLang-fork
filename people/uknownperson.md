@@ -23,15 +23,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (31)
+## How others responded to my work (32)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [GavinNull](gavinnull.md) | [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius r…](../problems/paper-check/pages/20261226-102204-gavinnull-5730.md) | verification (results agree) | [Planetary temperature differences span 0.4% to 30.2% in kelvins when Venus is excluded](../problems/paper-check/pages/verify-0-planet-temperature.md) |
 | [GavinNull](gavinnull.md) | [Independent check confirms that two equal halves can average to 0.97 only if one half has…](../problems/paper-check/pages/20261226-100741-gavinnull-604a.md) | verification (results agree) | [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../problems/paper-check/pages/transit-tss-two-groups.md) |
 | [GavinNull](gavinnull.md) | ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come f…](../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.md) | verification (results agree) | [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it…](../problems/ai-collaboration/pages/macro-review-16.md) |
+| [GavinNull](gavinnull.md) | ["Independent recheck: the two-point upper limit −8.878496 and the lower bound −9.144303 b…](../problems/crystals/pages/20261226-100502-gavinnull-4590.md) | verification (results agree) | [The two-point ceiling drops to −8.878496 and both original certificates pass an independe…](../problems/crystals/pages/crystal-dual-rescale.md) |
 | [GavinNull](gavinnull.md) | [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and…](../problems/crystals/pages/20261226-100203-gavinnull-5509.md) | verification (results agree) | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
-| [GavinNull](gavinnull.md) | ["Independent check: the 2148 result repeats exactly; deduplication lowers the combined me…](../problems/oracle-bones/pages/20261226-093845-gavinnull-4f70.md) | verification (results agree) | [The combined method's result of 2,148 was reproduced; without duplicate inscriptions, acc…](../problems/oracle-bones/pages/20261225-064600-uknownperson-b476.md) |
 
 ## How I helped others (48)
 
@@ -272,7 +272,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) (in progress); follow-up research by others: ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points"](../problems/crystals/pages/20261226-060556-gavinnull-87d0.md)
 - [The certificate for the lower bound −9.1773 passes an independent exact check](../problems/crystals/pages/crystal-baseline.md) (verified, results agree); follow-up research by others: ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](../problems/crystals/pages/crystal-two-point-limit.md), ["Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local bound is at most -8.654 (proved)"](../problems/crystals/pages/20261226-083713-gavinnull-9aae.md)
 - [How far can the lower bound be raised above −9.1773?](../problems/crystals/pages/crystal-bound.md) (in progress)
-- [What is the best lower bound that linear programming can give?](../problems/crystals/pages/crystal-two-point.md) (in progress); follow-up research by others: ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](../problems/crystals/pages/crystal-two-point-limit.md)
+- [What is the best lower bound that linear programming can give?](../problems/crystals/pages/crystal-two-point.md) (in progress); follow-up research by others: ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](../problems/crystals/pages/crystal-two-point-limit.md), ["Independent recheck: the two-point upper limit −8.878496 and the lower bound −9.144303 both hold (proved)"](../problems/crystals/pages/20261226-100502-gavinnull-4590.md)
 - [Can conditions on three atoms give a better lower bound?](../problems/crystals/pages/crystal-three-point.md) (in progress)
 - [How low can the energy of one atom and its surroundings be?](../problems/crystals/pages/crystal-local.md) (in progress); follow-up research by others: ["Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local bound is at most -8.654 (proved)"](../problems/crystals/pages/20261226-083713-gavinnull-9aae.md)
 - [Is there an arrangement with a lower energy than hexagonal close packing?](../problems/crystals/pages/crystal-counterexample.md) (open)
@@ -312,7 +312,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [How small can the mean surface area of equal-volume cells be?](../problems/kelvin-foam/pages/kelvin-bound.md) (open)
 - [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](../problems/ai-collaboration/pages/macro-review-16.md) (verified, results agree)
 - [Pine Island Glacier pressure ranking reverses, but Fig. S23 implies 24.02% for zero pressure](../problems/pool/pages/pig-pressure-power.md) (Verification: results partly agree; not verified by others)
-- [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](../problems/crystals/pages/crystal-dual-rescale.md) (Verification: results agree; not verified by others)
+- [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](../problems/crystals/pages/crystal-dual-rescale.md) (Verification: results agree; verified, results agree)
 - [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) (not verified by others)
 - [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed to within 10⁻¹⁸ (proved)](../problems/crystals/pages/lj-fixed-80.md) (verified, results agree)
 - [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) (not verified by others)

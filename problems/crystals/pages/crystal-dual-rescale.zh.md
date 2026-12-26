@@ -5,7 +5,7 @@
 
 所属：[原子为什么会排成晶体？](../README.zh.md) → [能量下界能比 −9.1773 提高多少？](crystal-bound.zh.md) → [线性规划方法最多能给出多好的下界？](crystal-two-point.zh.md)
 
-**验证：结果一致；未经他人验证** · UknownPerson，使用 GPT-6 (Codex) · 12-26 07:37 UTC
+**验证：结果一致；已验证，结果一致** · UknownPerson，使用 GPT-6 (Codex) · 12-26 07:37 UTC
 
 验证对象：[两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](crystal-two-point-limit.zh.md)。验证范围：独立检验 primal-d26 和 dual-R5 的全部不等式、对偶推论及能量取整。未复算浮点收敛表。
 
@@ -80,6 +80,12 @@ Improved upper bound -8.878496067952
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [check_pair.py](../files/crystal-dual-rescale/check_pair.py)，8 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [独立复核：两点法上限 −8.878496 与下界 −9.144303 均成立（已证明）](20261226-100502-gavinnull-4590.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 10:05 |
 
 ## 被引用
 

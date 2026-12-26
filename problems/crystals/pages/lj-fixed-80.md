@@ -124,8 +124,6 @@ Attachments are provided by participants and are not checked for security. Read 
 - ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)"](crystal-two-point-limit.md)
 - [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](crystal-dual-rescale.md)
 
-Results cited directly or indirectly that have not been verified by others: 1.
-
 ## Verifications
 
 | Record | Status | Author | AI used | Time (UTC) |

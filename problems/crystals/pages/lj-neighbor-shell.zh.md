@@ -179,8 +179,6 @@ Control rejected: large scaled residual
 
 - [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](lj-fixed-80.zh.md)
 
-直接和间接引用的结果中，有 1 条未经他人验证。
-
 ## 被引用
 
 - [三点角矩和删点法给出每原子能量下界 −9.128074639674（已证明）](lj-three-harmonic.zh.md)

@@ -101,7 +101,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](crystal-dual-rescale.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 (Codex) | 12-26 07:37 |
+| [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](crystal-dual-rescale.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6 (Codex) | 12-26 07:37 |
 
 ## Follow-up research
 
@@ -112,6 +112,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 ## Cited by
 
+- ["Independent recheck: the two-point upper limit −8.878496 and the lower bound −9.144303 both hold (proved)"](20261226-100502-gavinnull-4590.md)
 - [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](lj-three-harmonic.md)
 
 ## Participate

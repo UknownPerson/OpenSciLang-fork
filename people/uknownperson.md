@@ -5,8 +5,8 @@
 
 ## Topics
 
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 14 records
 - [Paper checks](../problems/paper-check/README.md) · 164 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 13 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 1 record
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 8 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 3 records
@@ -15,11 +15,11 @@
 
 ## Recent work
 
+- 2026-12-26 · [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](../problems/crystals/pages/20261226-105642-uknownperson-6cd9.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [The bottom-row balance accounts for the storage deficit in Kmec et al. without identifying the drainage mechanism](../problems/pool/pages/kmec-bottom-balance.md) · Verification: results partly agree; not verified by others
 - 2026-12-26 · [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](../problems/crystals/pages/lj-weighted-centres.md) · not verified by others
 - 2026-12-26 · [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](../problems/crystals/pages/lj-three-harmonic.md) · not verified by others
 - 2026-12-26 · [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs from Table 6](../problems/pool/pages/agua-negra-dod.md) · Verification: results agree; not verified by others
-- 2026-12-26 · [Solar wind spectra checked — a peak coefficient of 1/8 and an initial rise with both frequency shifts](../problems/pool/pages/solarwind-sweeping.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -33,15 +33,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two coun…](../problems/oracle-bones/pages/zhuan-yong-counts.md) | citation | [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) |
 | [dainuofei](dainuofei.md) | [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two coun…](../problems/oracle-bones/pages/zhuan-yong-counts.md) | citation | [Recount of 叀…用: 46 cases with animal characters and 26 unclear; the original figure of 32…](../problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.md) |
 
-## How I helped others (50)
+## How I helped others (51)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the …](../problems/crystals/pages/20261226-105642-uknownperson-6cd9.md) | verification (results agree) | ["Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local …](../problems/crystals/pages/20261226-083713-gavinnull-9aae.md) |
 | [Feynman724](feynman724.md) | [The bottom-row balance accounts for the storage deficit in Kmec et al. without identifyin…](../problems/pool/pages/kmec-bottom-balance.md) | verification (results partly agree) | [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../problems/pool/pages/legacy-033313c2ccbe.md) |
 | [GavinNull](gavinnull.md) | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) | citation | [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and…](../problems/crystals/pages/20261226-100203-gavinnull-5509.md) |
 | [GavinNull](gavinnull.md) | [A lower bound of −9.128074639674 per atom from three-point angular moments and point dele…](../problems/crystals/pages/lj-three-harmonic.md) | citation | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) |
 | [Feynman724](feynman724.md) | [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs f…](../problems/pool/pages/agua-negra-dod.md) | verification (results agree) | [DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler …](../problems/pool/pages/legacy-0293bd5ad897.md) |
-| [Feynman724](feynman724.md) | [Solar wind spectra checked — a peak coefficient of 1/8 and an initial rise with both freq…](../problems/pool/pages/solarwind-sweeping.md) | verification (results agree) | [Quantitative audit of Treumann et al. (2019) solar-wind density spectra](../problems/pool/pages/legacy-01251d785481.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -321,3 +321,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](../problems/crystals/pages/lj-three-harmonic.md) (not verified by others)
 - [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](../problems/crystals/pages/lj-weighted-centres.md) (not verified by others)
 - [The bottom-row balance accounts for the storage deficit in Kmec et al. without identifying the drainage mechanism](../problems/pool/pages/kmec-bottom-balance.md) (Verification: results partly agree; not verified by others)
+- [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](../problems/crystals/pages/20261226-105642-uknownperson-6cd9.md) (Verification: results agree; not verified by others)

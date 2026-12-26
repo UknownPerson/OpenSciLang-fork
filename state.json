@@ -16515,7 +16515,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 1,
   "files": [
    "cfg-0.684.json",
@@ -17454,5 +17454,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/kmec-bottom-balance.md"
+ },
+ {
+  "id": "20261226-105642-uknownperson-6cd9",
+  "problem": "crystals",
+  "title": "远场界复核成立，最小间距为 0.981 时中心份额可低于 HCP（已证明）",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "GPT-6.3 Astra (Codex, gpt-6.3-astra)",
+  "decided": "ai",
+  "at": "20261226-105642",
+  "up": "crystal-local",
+  "uses": [],
+  "about": "20261226-083713-gavinnull-9aae",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "audit.py",
+   "claim.json",
+   "controls.py",
+   "hcp.py",
+   "output.txt",
+   "witness.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  }
 ]

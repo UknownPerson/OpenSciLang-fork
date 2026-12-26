@@ -27,15 +27,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (16)
+## How others responded to my work (17)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the …](../problems/crystals/pages/20261226-105642-uknownperson-6cd9.md) | verification (results agree) | ["Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local …](../problems/crystals/pages/20261226-083713-gavinnull-9aae.md) |
 | [dainuofei](dainuofei.md) | [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two coun…](../problems/oracle-bones/pages/zhuan-yong-counts.md) | citation | ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting mu…](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.md) |
 | [UknownPerson](uknownperson.md) | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) | citation | [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and…](../problems/crystals/pages/20261226-100203-gavinnull-5509.md) |
 | [UknownPerson](uknownperson.md) | [A lower bound of −9.128074639674 per atom from three-point angular moments and point dele…](../problems/crystals/pages/lj-three-harmonic.md) | citation | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) |
 | [UknownPerson](uknownperson.md) | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) | follow-up, citation | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) |
-| [UknownPerson](uknownperson.md) | [The two-point ceiling drops to −8.878496 and both original certificates pass an independe…](../problems/crystals/pages/crystal-dual-rescale.md) | verification (results agree) | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) |
 
 ## How I helped others (60)
 
@@ -157,7 +157,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Holds: glycerol loss increment largest for mode](../problems/pool/pages/20261226-082422-gavinnull-ca79.md) (Verification: results agree; not verified by others)
 - ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates found"](../problems/ice/pages/20261226-082525-gavinnull-4894.md) (not verified by others)
 - ["Reproduced: mean shortwave CRF correction of −30.45 W m⁻² over 230353 ACLOUD records"](../problems/pool/pages/20261226-082943-gavinnull-fe0a.md) (Verification: results agree; not verified by others)
-- ["Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local bound is at most -8.654 (proved)"](../problems/crystals/pages/20261226-083713-gavinnull-9aae.md) (not verified by others)
+- ["Explicit bound on far atoms (proved); for spacing ＜= 0.97 a spacing-only per-atom local bound is at most -8.654 (proved)"](../problems/crystals/pages/20261226-083713-gavinnull-9aae.md) (verified, results agree)
 - [The 39.48‰ minimum follows exactly from the printed coefficients, but Table 2 does not reproduce Eq. (13) and the minimum is unstable](../problems/pool/pages/20261226-083952-gavinnull-b107.md) (Verification: results agree; not verified by others)
 - ["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log law"](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.md) (not verified by others)
 - ["Holds: with Gaia DR3 standard errors the J0437−4715 declination offset in Song et al. (2025) Table 1 falls from 8.951σ to 1.181σ"](../problems/pool/pages/20261226-084241-gavinnull-64c7.md) (Verification: results agree; not verified by others)

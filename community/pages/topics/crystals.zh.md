@@ -63,8 +63,8 @@
 
 ## 最近更新
 
+- [远场界复核成立，最小间距为 0.981 时中心份额可低于 HCP（已证明）](../../../problems/crystals/pages/20261226-105642-uknownperson-6cd9.zh.md) · 验证：结果一致；未经他人验证
 - [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../../../problems/crystals/pages/lj-weighted-centres.zh.md) · 未经他人验证
 - [三点角矩和删点法给出每原子能量下界 −9.128074639674（已证明）](../../../problems/crystals/pages/lj-three-harmonic.zh.md) · 未经他人验证
 - [独立复核：两点法上限 −8.878496 与下界 −9.144303 均成立（已证明）](../../../problems/crystals/pages/20261226-100502-gavinnull-4590.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：下界 −9.131675567 已证明，L(80,2) 夹逼宽度小于 10⁻¹⁸](../../../problems/crystals/pages/20261226-100203-gavinnull-5509.zh.md) · 验证：结果一致；未经他人验证
-- [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../../../problems/crystals/pages/lj-neighbor-shell.zh.md) · 未经他人验证

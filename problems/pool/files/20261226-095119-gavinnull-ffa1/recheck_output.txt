@@ -1,0 +1,63 @@
+1. table rows: 17
+   g=1     printed=  12.0000 exact=  12.0000 diff=+0.0000
+   g=5/4   printed=  14.2727 exact=  14.2705 diff=+0.0022
+   g=3/2   printed=  17.0000 exact=  16.9706 diff=+0.0294
+   g=7/4   printed=  20.1818 exact=  20.1815 diff=+0.0003
+   g=2     printed=  24.0000 exact=  24.0000 diff=+0.0000
+   g=9/4   printed=  28.5455 exact=  28.5410 diff=+0.0045
+   g=5/2   printed=  34.0000 exact=  33.9411 diff=+0.0589
+   g=11/4  printed=  40.3636 exact=  40.3630 diff=+0.0006
+   g=3     printed=  48.0000 exact=  48.0000 diff=+0.0000
+   g=13/4  printed=  57.0000 exact=  57.0819 diff=-0.0819
+   g=7/2   printed=  68.0000 exact=  67.8823 diff=+0.1177
+   g=15/4  printed=  81.0000 exact=  80.7261 diff=+0.2739
+   g=4     printed=  96.0000 exact=  96.0000 diff=+0.0000
+   g=17/4  printed= 114.0000 exact= 114.1639 diff=-0.1639
+   g=9/2   printed= 136.0000 exact= 135.7645 diff=+0.2355
+   g=19/4  printed= 161.0000 exact= 161.4521 diff=-0.4521
+   g=5     printed= 192.0000 exact= 192.0000 diff=+0.0000
+   max|diff| /11 fractions=0.004484; integers g>=3: 0.452112
+2. oil thermometer
+   body                    V=10256 -> 12 = 12.0000; ratio 40/39 -> 12 = 12.0000; V/V0=1.02560 vs ratio 1.02564; printed 12
+   water begins boil       V=10705 -> 2115/64 = 33.0469; ratio 15/14 -> 234/7 = 33.4286; V/V0=1.07050 vs ratio 1.07143; printed 33
+   water boils vehemently  V=10725 -> 2175/64 = 33.9844; ratio 15/14 -> 234/7 = 33.4286; V/V0=1.07250 vs ratio 1.07143; printed 34
+   tin begins to stiffen   V=11516 -> 1137/16 = 71.0625; ratio 15/13 -> 72 = 72.0000; V/V0=1.15160 vs ratio 1.15385; printed 72
+   tin wholly stiff        V=11496 -> 561/8 = 70.1250; ratio 23/20 -> 351/5 = 70.2000; V/V0=1.14960 vs ratio 1.15000; printed 70
+   V needed for 72 parts: 11536
+3. inferred T (Ta=10 C) for true Sb 631, Pb 327, Bi 271.4
+   h= 10: Sb=389.795 Pb=292.729 Bi=259.732
+   h= 25: Sb=450.760 Pb=305.468 Bi=264.367
+   h= 50: Sb=503.203 Pb=313.682 Bi=267.164
+   h=100: Sb=549.827 Pb=319.441 Bi=269.040
+   Ta sensitivity h=25: Ta=0:453.27, Ta=5:452.07, Ta=10:450.76, Ta=15:449.31
+   Ta sensitivity h=50: Ta=0:505.48, Ta=5:504.38, Ta=10:503.20, Ta=15:501.91
+   parts->C (12->36C, 33->100C, 34->100C):
+     72: 216.0 218.2 211.8
+     81: 243.0 245.5 238.2
+     96: 288.0 290.9 282.4
+     146: 438.0 442.4 429.4
+4. flux criterion
+   h=10: eta(Ta)=0.4119 -> no admissible T
+   h=25: eta(Ta)=0.1648 -> no admissible T
+   h=50: T_crit=47.043 C; time rel err (T_crit->20 C)=0.0842 <= 1/11=0.0909
+        t_ex/t_conv(1000->20)=0.79614, bounds [0.29397, 0.92009]
+   h=100: T_crit=190.545 C; time rel err (T_crit->20 C)=0.0540 <= 1/11=0.0909
+        t_ex/t_conv(1000->20)=0.87522, bounds [0.45437, 0.95838]
+   eta(190C)=0.09976
+   t=200s kt=1.129: rel err=0.0769  envelope=0.1068
+   t=500s kt=2.824: rel err=0.1476  envelope=0.2460
+   t=1000s kt=5.647: rel err=0.2426  envelope=0.4315
+5. natural convection only
+   Ta=0: Bi:261.78, Pb:300.36, Sb:464.87, 1000:606.47
+   Ta=10: Bi:260.55, Pb:297.22, Sb:450.62, 1000:579.89
+   ODE check Sb Ta=10: 450.620
+6. Parts A-C controls
+   from (4, 2): geometric next = 1, linear next = 0
+   shift 0      : series minus shift = ['100', '60', '40', '30']
+   shift 5463/20: series minus shift = ['100', '60', '40', '30']
+   shift -100   : series minus shift = ['100', '60', '40', '30']
+   Euler k*dt=1/2: 4 steps from 80 -> 5
+   Euler k*dt=1  : 4 steps from 80 -> 0
+   Euler k*dt=3/2: 4 steps from 80 -> 5
+   Euler k*dt=2  : 4 steps from 80 -> 80
+   Euler k*dt=5/2: 4 steps from 80 -> 405

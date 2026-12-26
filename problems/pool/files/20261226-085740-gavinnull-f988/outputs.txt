@@ -1,0 +1,87 @@
+===== raster_out.txt =====
+SMC_V3.0.zip: size=404939760 entries=214 monthly-name entries=198 first=SM_V3.0/SM_2002_07.tif last=SM_V3.0/SM_2018_12.tif
+SMC_V2.0.zip: size=265974177 entries=396 monthly-name entries=198 first=SM/SM_2002_07.tif last=SM/SM_2018_12.tif
+SM_V3.0/SM_2012_06.tif: bytes=5560118 sha256=1d776c9a0c5e33d9cfc7c37fce9ee1273167f8e44e7edae4d849736678bf5d2a dtype=float64 compression=PACKBITS tiled=True gdal_nodata=False
+   tiepoint (0.0, 0.0, 0.0, 73.45, 53.55, 0.0) scale (0.05, 0.05, 0.0)
+SM_V3.0/SM_2012_07.tif: bytes=5457408 sha256=2d5fa7e89d585ba3e66e9a03e4e3d09891bcf28b9b1becc3beeafdda848f88a6 dtype=float64 compression=PACKBITS tiled=True gdal_nodata=False
+   tiepoint (0.0, 0.0, 0.0, 73.45, 53.55, 0.0) scale (0.05, 0.05, 0.0)
+SM_V3.0/SM_2015_07.tif: bytes=5457956 sha256=a362db5f164317a3e9048679dc277a273614dcc51742e30c9ad106f9eaaa14f0 dtype=float64 compression=PACKBITS tiled=True gdal_nodata=False
+   tiepoint (0.0, 0.0, 0.0, 73.45, 53.55, 0.0) scale (0.05, 0.05, 0.0)
+V3 2012-06: shape=(709, 1234) finite=384760 mean=0.128843 min=0.000092 max=0.638649 n>0.60=1181 n<=0=0
+   col-diff groups c%10: [0.02768, 0.0099, 0.0101, 0.01001, 0.01063, 0.02755, 0.01013, 0.01005, 0.01019, 0.01059]
+   even/odd=1.009 (unrounded)  groups0+5/rest=2.707
+V3 2012-07: shape=(709, 1234) finite=374226 mean=0.164324 min=0.000503 max=0.699965 n>0.60=2665 n<=0=0
+   col-diff groups c%10: [0.02097, 0.01161, 0.01908, 0.01163, 0.019, 0.01456, 0.01881, 0.01163, 0.01871, 0.01152]
+   even/odd=1.584 (unrounded)  groups0+5/rest=1.165
+   Jun->Jul 2012: lost=10535 gained=1 lost&June-interior=8993  common-mask n=374225 mean Jun=0.124377 Jul=0.164324
+V3 2015-07: shape=(709, 1234) finite=374362 mean=0.113034 min=0.000068 max=0.699914 n>0.60=1245 n<=0=0
+   col-diff groups c%10: [0.01614, 0.00824, 0.01322, 0.00809, 0.01314, 0.01201, 0.01329, 0.00819, 0.0131, 0.00803]
+   even/odd=1.546 (unrounded)  groups0+5/rest=1.320
+V2 2015-07 members: ['SM/SM_2015_07.hdr'] ['SM/SM_2015_07.tif']
+   hdr sha256 fcaea928639947a85464c0e9ecf645bd14210a0ebfae338b6167d340258053c4 bytes 599
+   hdr: ENVI | description = { | ENVI File, Created [Mon Mar 08 16:55:30 2021]} | samples = 1234 | lines   = 709 | bands   = 1 | header offset = 0 | file type = ENVI Standard | data type = 4 | interleave = bsq | sensor type = Unknown | byte order = 0 | map info = {Geographic Lat/Lon, 1.0000, 1.0000, 73.45000000, 53.55000000, 5.0000000000e-002, 5.0000000000e-002, WGS-84, units=Degrees} | coordinate system string = {GEOGCS["GCS_WGS_1984",DATUM["D_WGS_1984",SPHEROID["WGS_1984",6378137.0,298.257223563]],PRIMEM["Greenwich",0.0],UNIT["Degree",0.0174532925199433]]} | wavelength units = Unknown | band names = { | mean}
+   data bytes=3499624 sha256=8fd6bf9a52b93a6fe27573ef042a70480b28ccc71478a73345b52ed83641f471 first4=00000000
+   zeros=491600 -999=0 pos=383306 neg=0 nan=0 mean(pos)=0.129888
+V2 2015-07 (zeros as missing): shape=(709, 1234) finite=383306 mean=0.129888 min=0.014026 max=0.600000 n>0.60=0 n<=0=0
+   col-diff groups c%10: [0.00781, 0.00227, 0.00901, 0.00224, 0.00885, 0.00228, 0.00865, 0.00227, 0.00907, 0.00227]
+   even/odd=3.829 (unrounded)  groups0+5/rest=0.905
+V2 2015-07 (zeros kept): shape=(709, 1234) finite=874906 mean=0.056905 min=0.000000 max=0.600000 n>0.60=0 n<=0=491600
+   col-diff groups c%10: [0.00411, 0.00142, 0.0047, 0.00147, 0.00472, 0.0015, 0.00458, 0.00139, 0.00474, 0.00139]
+   even/odd=3.188 (unrounded)  groups0+5/rest=0.920
+   V2>0 vs V3 finite 2015-07: n_common=374362 V2-only=8944 V3-only=0 max|diff| on common=0.532907
+   V2 2015-07 cells equal to float32(0.6): 0; V3 2015-07 cells in (0.6,0.7]: 1245, >0.7: 0
+===== seasonal_out.txt =====
+V3 2003 Jun->Jul: finite 384774 -> 384787 (lost 40, gained 53); separate-mask means 0.125713 -> 0.123473 (-1.78%); common-mask 0.125716 -> 0.123459 (-1.80%); n>0.60 0 -> 0
+V3 2010 Jun->Jul: finite 384821 -> 384798 (lost 36, gained 13); separate-mask means 0.120390 -> 0.132395 (+9.97%); common-mask 0.120376 -> 0.132387 (+9.98%); n>0.60 788 -> 1204
+V3 2013 Jun->Jul: finite 374246 -> 374432 (lost 469, gained 655); separate-mask means 0.126126 -> 0.151688 (+20.27%); common-mask 0.125968 -> 0.151500 (+20.27%); n>0.60 1449 -> 3072
+V3 2015 Jun->Jul: finite 374215 -> 374362 (lost 481, gained 628); separate-mask means 0.131289 -> 0.113034 (-13.90%); common-mask 0.131186 -> 0.112845 (-13.98%); n>0.60 1539 -> 1245
+V3 2017 Jun->Jul: finite 374365 -> 374309 (lost 631, gained 575); separate-mask means 0.130793 -> 0.130357 (-0.33%); common-mask 0.130633 -> 0.130195 (-0.34%); n>0.60 2174 -> 1741
+===== arith_out.txt =====
+C printed 4/625 0.0064 C_OLS 1 ratio 625/4
+Eq1 gain 1: [-0.17, -0.25, -0.33] mean -0.25
+Eq1+2: [0.247312, 0.2468, 0.246288] mean 0.2468 SD 0.0005119999999999986 corr -1.0
+OLS form returns X: True
+printed gain in percent units 64 vs fraction 0.0064 ratio 10000
+Eq8 mean 35.0 wet cell 88.90374331550802 after rule 32.75401069518717 change -420/187 -2.2459893048128343
+Fig3a: implied xbar=0.3187, ybar=xbar+bias=0.2617, RMSE=sqrt(ub^2+bias^2)=0.079906
+Fig3b: implied xbar=0.3846, ybar=xbar+bias=0.3216, RMSE=sqrt(ub^2+bias^2)=0.072560
+Fig3c: implied xbar=0.3558, ybar=xbar+bias=0.3288, RMSE=sqrt(ub^2+bias^2)=0.055073
+A median/mean 0.56 0.556 B median/mean 0.56 0.66
+cols 1234 rows 709 float32 bytes 3499624 months Jul2002-Dec2018 198
+===== fig3_out.txt =====
+image 2067 2015
+panel a: frame L=178 R=1029 T=35 B=826 blue px=48020 mean x=0.2431 mean y=0.2072 mean(y-x)=-0.0359
+panel b: frame L=1158 R=2023 T=31 B=833 blue px=69451 mean x=0.2623 mean y=0.2296 mean(y-x)=-0.0326
+panel c: frame L=650 R=1518 T=1043 B=1855 blue px=60287 mean x=0.2319 mean y=0.2153 mean(y-x)=-0.0167
+===== fig4_out.txt =====
+month runs found: 12
+Jan NEM 0.69 NCM 0.73 SCM 0.62* SWH 0.69 NWA 0.62* QTP 0.59*
+Feb NEM 0.69 NCM 0.73 SCM 0.70 SWH 0.72 NWA 0.64* QTP 0.59*
+Mar NEM 0.74 NCM 0.89 SCM 0.93 SWH 0.75 NWA 0.69 QTP 0.63*
+Apr NEM 0.77 NCM 0.80 SCM 0.93 SWH 0.77 NWA 0.70 QTP 0.80
+May NEM 0.68 NCM 0.86 SCM 0.60* SWH 0.68 NWA 0.82 QTP 0.70
+Jun NEM 0.76 NCM 0.69 SCM 0.61* SWH 0.73 NWA 0.63* QTP 0.59*
+Jul NEM 0.80 NCM 0.86 SCM 0.70 SWH 0.61* NWA 0.63* QTP 0.65
+Aug NEM 0.68 NCM 0.71 SCM 0.70 SWH 0.71 NWA 0.62* QTP 0.61*
+Sep NEM 0.74 NCM 0.72 SCM 0.70 SWH 0.73 NWA 0.62* QTP 0.57*
+Oct NEM 0.69 NCM 0.76 SCM 0.71 SWH 0.68 NWA 0.68 QTP 0.59*
+Nov NEM 0.83 NCM 0.88 SCM 0.70 SWH 0.66 NWA 0.61* QTP 0.73
+Dec NEM 0.84 NCM 0.77 SCM 0.61* SWH 0.65 NWA 0.61* QTP 0.77
+region-months whose highest plotted R (upper whisker end) is below 0.64: 20 of 72  (* marks them)
+unrounded tops below 0.64: Sep QTP 0.5709, Feb QTP 0.5850, Jan QTP 0.5891, Jun QTP 0.5891, Oct QTP 0.5891, May SCM 0.6032, Dec SCM 0.6053, Jun SCM 0.6053, Dec NWA 0.6073, Nov NWA 0.6073, Aug QTP 0.6093, Jul SWH 0.6093, Aug NWA 0.6154, Sep NWA 0.6154, Jan SCM 0.6215, Jan NWA 0.6235, Mar QTP 0.6275, Jul NWA 0.6296, Jun NWA 0.6316, Feb NWA 0.6356
+unrounded tops <= 0.610: 12; < 0.615 (display 0.61 or lower): 12; one pixel = 0.0020 R
+===== persistence_out.txt =====
+lost set (finite 2012-06, missing 2012-07): 10535
+V3 2010_06: finite 384821; of lost set finite 10535, missing 0; finite outside lost set and outside 2012-07 mask 60
+V3 2011_06: finite 384845; of lost set finite 10535, missing 0; finite outside lost set and outside 2012-07 mask 84
+V3 2011_09: finite 384805; of lost set finite 10511, missing 24; finite outside lost set and outside 2012-07 mask 69
+V3 2011_10: finite 384595; of lost set finite 10346, missing 189; finite outside lost set and outside 2012-07 mask 28
+V3 2012_01: finite 384658; of lost set finite 10483, missing 52; finite outside lost set and outside 2012-07 mask 51
+V3 2012_08: finite 374398; of lost set finite 669, missing 9866; finite outside lost set and outside 2012-07 mask 0
+V3 2012_12: finite 373652; of lost set finite 616, missing 9919; finite outside lost set and outside 2012-07 mask 2
+V3 2013_06: finite 374246; of lost set finite 624, missing 9911; finite outside lost set and outside 2012-07 mask 0
+V3 2014_01: finite 370694; of lost set finite 641, missing 9894; finite outside lost set and outside 2012-07 mask 0
+V3 2015_07: finite 374362; of lost set finite 701, missing 9834; finite outside lost set and outside 2012-07 mask 2
+V3 2016_06: finite 374240; of lost set finite 627, missing 9908; finite outside lost set and outside 2012-07 mask 0
+V3 2017_07: finite 374309; of lost set finite 650, missing 9885; finite outside lost set and outside 2012-07 mask 0
+V3 2018_12: finite 373711; of lost set finite 695, missing 9840; finite outside lost set and outside 2012-07 mask 0

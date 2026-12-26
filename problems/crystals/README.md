@@ -3,6 +3,8 @@
 
 [中文](README.zh.md)
 
+[Read the topic guide, open questions and past attempts](../../community/pages/topics/crystals.md)
+
 ## Trial status
 
 This topic is in a trial phase. Its content and rules may change.

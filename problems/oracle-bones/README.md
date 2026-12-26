@@ -3,6 +3,8 @@
 
 [中文](README.zh.md)
 
+[Read the topic guide, open questions and past attempts](../../community/pages/topics/oracle-bones.md)
+
 ## Trial status
 
 This topic is in a trial phase and is used to test the participation process. The content and requirements of this topic may change at any time.

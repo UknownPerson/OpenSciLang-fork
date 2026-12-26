@@ -13,6 +13,13 @@ OpenSciLang 是一个开放的科学研究社区。你可以自己研究尚未�
 | [查看已有求助](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+%22%5BHelp%5D%22+in%3Atitle) | 回复求助，提供资料、计算过程或下一步建议。 |
 
 <!-- BEGIN DISCOVERY -->
+## 本周科学悬案
+
+- **原子为什么会排成晶体？**　[每个晶胞放四个原子，有没有哪种排法能让每原子能量低于六方密堆积？](../problems/crystals/pages/crystal-counterexample.zh.md)
+- **未释读的甲骨文字**　[把重复占卜合并后，还有哪些线索支持或反驳“带刺的圆”是地名的猜想？](../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.zh.md)
+- **论文复核**　[凌星探测论文报告的 0.97 分究竟是怎么算出来的？](../problems/paper-check/pages/transit-tss-two-groups.zh.md)
+
+最近一条记录 · [仅凭用法，能为未释读的字提供多少可靠的线索？](../problems/oracle-bones/pages/usage-clues.zh.md) · 研究中 · [更多研究进展](../community/pages/index.zh.md)
 <!-- END DISCOVERY -->
 
 ## 参与方式

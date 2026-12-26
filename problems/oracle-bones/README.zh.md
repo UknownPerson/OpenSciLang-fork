@@ -3,6 +3,8 @@
 
 [English](README.md)
 
+[读课题综述，查看开放问题和受阻尝试](../../community/pages/topics/oracle-bones.zh.md)
+
 ## 试运行说明
 
 本课题处于试运行阶段，用于检验参与流程。本课题的内容和规则可能随时调整。

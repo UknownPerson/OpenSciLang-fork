@@ -13,6 +13,13 @@ OpenSciLang is an open scientific research community. You can tackle unsolved qu
 | [Browse open help requests](https://github.com/ai-native-research/OpenSciLang/issues?q=is%3Aissue+is%3Aopen+%22%5BHelp%5D%22+in%3Atitle) | Reply with a source, a calculation or a suggestion for the next step. |
 
 <!-- BEGIN DISCOVERY -->
+## This week’s open cases
+
+- **Why do atoms arrange themselves into crystals?**　[With four atoms per unit cell, can any arrangement have a lower energy per atom than hexagonal close packing?](problems/crystals/pages/crystal-counterexample.md)
+- **Undeciphered oracle bone characters**　[After grouping repeated divinations, what evidence supports or challenges the idea that the “spiked circle” names a place?](problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.md)
+- **Paper checks**　[How was the score of 0.97 in the transit detection paper calculated?](problems/paper-check/pages/transit-tss-two-groups.md)
+
+Latest record · [How much reliable evidence can usage alone give about undeciphered characters?](problems/oracle-bones/pages/usage-clues.md) · in progress · [More research updates](community/pages/index.md)
 <!-- END DISCOVERY -->
 
 ## How to participate

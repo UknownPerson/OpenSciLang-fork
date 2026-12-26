@@ -3,6 +3,8 @@
 
 [English](README.md)
 
+[读课题综述，查看开放问题和受阻尝试](../../community/pages/topics/crystals.zh.md)
+
 ## 试运行说明
 
 本课题处于试运行阶段，内容和规则可能调整。

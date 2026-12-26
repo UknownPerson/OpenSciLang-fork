@@ -7,6 +7,8 @@
 
 [查看全部记录](pages/catalog/records.zh.md) · [历史关系](../pool/pages/history.zh.md) · [候选论文库（10,000 篇）](pages/catalog/index.zh.md) · [盲读与独立作答](READING.zh.md) · [科学计算工具](../../docs/science.zh.md) · [命题复算与错误注入](../../docs/replay.zh.md)
 
+[读课题综述，查看开放问题和受阻尝试](../../community/pages/topics/paper-check.zh.md)
+
 ## 试运行说明
 
 本课题处于试运行阶段，内容和规则可能调整。

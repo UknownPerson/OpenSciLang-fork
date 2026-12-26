@@ -42,6 +42,12 @@ This record is written in Chinese. Original title: 没做完：32 处中间有�
 
 - [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](20261224-155349-uknownperson-f207.md)
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two counting rules yield different sets of 32 positions](zhuan-yong-counts.md) | not verified by others; evidence needs review | dainuofei | OpenAI Codex (GPT-6) | 12-26 10:29 |
+
 ## Cited by
 
 - [Recount of 叀…用: 46 cases with animal characters and 26 unclear; the original figure of 32 was too high](20261224-160032-uknownperson-5d2f.md)

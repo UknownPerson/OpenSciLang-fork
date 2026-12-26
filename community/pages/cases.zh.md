@@ -69,6 +69,8 @@
 
 ### 公开征集与分歧
 
+- [“叀……用”间隔一至四项有 26 处疑例，两种数法各得 32 个待查字位](../../problems/oracle-bones/pages/zhuan-yong-counts.zh.md) · 未经他人验证，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
 - [仅凭用法，能为未释读的字提供多少可靠的线索？](../../problems/oracle-bones/pages/usage-clues.zh.md) · 研究中
 - [“叀……用”中间数动物字：44 条有，32 条不确定](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · 已验证，结论有分歧
   - 对照原记录与复核，找出第一处影响结论的差异。

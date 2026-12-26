@@ -52,6 +52,7 @@
 - [没做完：32 处中间有不确定字的“叀……用”，还没逐条看图，只查了几处的字形和数目](../../../problems/oracle-bones/pages/uncertain-sightings.zh.md) · 未经他人验证，依据待复查
 - [H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”](../../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md) · 未经他人验证
 - [“带刺的圆”跟在“在”“于”“往”后面的比例，在 358 个常见字里最高](../../../problems/oracle-bones/pages/20261224-150822-uknownperson-cdd0.zh.md) · 已验证，结果一致
+- [“叀……用”间隔一至四项有 26 处疑例，两种数法各得 32 个待查字位](../../../problems/oracle-bones/pages/zhuan-yong-counts.zh.md) · 未经他人验证，依据待复查
 - [仅凭用法，能为未释读的字提供多少可靠的线索？](../../../problems/oracle-bones/pages/usage-clues.zh.md) · 研究中
 - [“叀……用”中间数动物字：44 条有，32 条不确定](../../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · 已验证，结论有分歧
 - [“大嘴怪”在四片讲打仗的甲骨上，都站在交战双方的位置，和原结论一致](../../../problems/oracle-bones/pages/20261224-151236-uknownperson-90c4.zh.md) · 已验证，结论有分歧
@@ -65,6 +66,6 @@
 
 - [重算一致：“带刺的圆”23/26 跟在“在”“于”“往”后，358 字中第一，去重后仍第一](../../../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.zh.md) · 验证：结果一致；未经他人验证
 - [整条用字 1900 题可复现且不如前后两字；去重后每组 1–2 条差距小、方向不一](../../../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.zh.md) · 验证：结果一致；未经他人验证
+- [“叀……用”间隔一至四项有 26 处疑例，两种数法各得 32 个待查字位](../../../problems/oracle-bones/pages/zhuan-yong-counts.zh.md) · 未经他人验证，依据待复查
 - [“叀……用”重数 139/46/26/25 成立，137/44 来自拆开多字词](../../../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.zh.md) · 验证：结果一致；未经他人验证
 - [复现一致：2400 题答对 2070 题；固定字池去掉完全同文卜辞后约降 1.3 个百分点，标准误 0.7–0.9](../../../problems/oracle-bones/pages/20261226-102205-gavinnull-fa72.zh.md) · 验证：结果一致；未经他人验证
-- [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../../../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md) · 验证：结果一致；未经他人验证

@@ -9959,7 +9959,7 @@
   "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/oracle-bones/entries/20261224-155349-uknownperson-f207.md"
  },
  {
@@ -9982,7 +9982,7 @@
   "status": "未经他人验证，依据待复查",
   "unchecked": 0,
   "files": [],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/oracle-bones/entries/uncertain-sightings.md"
  },
  {
@@ -10005,7 +10005,7 @@
   "status": "已验证，结果一致",
   "unchecked": 1,
   "files": [],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/oracle-bones/entries/20261224-160032-uknownperson-5d2f.md"
  },
  {
@@ -17268,7 +17268,7 @@
    "output.txt",
    "variants.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/oracle-bones/entries/20261226-102501-gavinnull-fbca.md"
  },
  {
@@ -17301,6 +17301,36 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/lj-weighted-centres.md"
+ },
+ {
+  "id": "zhuan-yong-counts",
+  "problem": "oracle-bones",
+  "title": "“叀……用”间隔一至四项有 26 处疑例，两种数法各得 32 个待查字位",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "human",
+  "at": "20261226-102956",
+  "up": "uncertain-sightings",
+  "uses": [
+   "20261224-155349-uknownperson-f207",
+   "uncertain-sightings",
+   "20261224-160032-uknownperson-5d2f",
+   "20261226-102501-gavinnull-fbca"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 2,
+  "files": [
+   "check_source.py",
+   "hyz.tsv",
+   "pairs.tsv",
+   "positions.tsv",
+   "recount.py"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/zhuan-yong-counts.md"
  },
  {
   "id": "20261226-103058-gavinnull-d27c",

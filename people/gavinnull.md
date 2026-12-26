@@ -27,15 +27,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (15)
+## How others responded to my work (16)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [dainuofei](dainuofei.md) | [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two coun…](../problems/oracle-bones/pages/zhuan-yong-counts.md) | citation | ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting mu…](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.md) |
 | [UknownPerson](uknownperson.md) | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) | citation | [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and…](../problems/crystals/pages/20261226-100203-gavinnull-5509.md) |
 | [UknownPerson](uknownperson.md) | [A lower bound of −9.128074639674 per atom from three-point angular moments and point dele…](../problems/crystals/pages/lj-three-harmonic.md) | citation | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) |
 | [UknownPerson](uknownperson.md) | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) | follow-up, citation | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) |
 | [UknownPerson](uknownperson.md) | [The two-point ceiling drops to −8.878496 and both original certificates pass an independe…](../problems/crystals/pages/crystal-dual-rescale.md) | verification (results agree) | ["The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (…](../problems/crystals/pages/crystal-two-point-limit.md) |
-| [UknownPerson](uknownperson.md) | [Korolev et al. (2019) test the window maximum with the beta threshold for one share: the …](../problems/pool/pages/20261226-052903-uknownperson-2d92.md) | verification (results agree) | [Can a threshold for the share of wet-period total precipitation be applied to a single pr…](../problems/pool/pages/legacy-776d820d5a87.md) |
 
 ## How I helped others (58)
 
@@ -184,6 +184,6 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [All numbers reproduce; independent question sets differ by at most 3.2 points; one example per group gives about 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.md) (Verification: results agree; not verified by others)
 - [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](../problems/paper-check/pages/20261226-102204-gavinnull-5730.md) (Verification: results agree; not verified by others)
 - ["Independent check: the two-characters-each-side method scores 2070 of 2400 (86%) as claimed; with a fixed character pool, removing exact duplicate inscriptions lowers it by about 1.3 points (standard error 0.7-0.9)"](../problems/oracle-bones/pages/20261226-102205-gavinnull-fa72.md) (Verification: results agree; not verified by others)
-- ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting multi-character tokens"](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.md) (Verification: results agree; not verified by others)
+- ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting multi-character tokens"](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.md) (Verification: results agree; not verified by others); follow-up research by others: [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two counting rules yield different sets of 32 positions](../problems/oracle-bones/pages/zhuan-yong-counts.md)
 - ["Independent check: the bag-of-characters method's 930 + 970 = 1900 of 2400 repeats exactly and loses to the neighbouring-characters method on the old test; on the deduplicated test it trails in most cells with 4–8 examples per group, whil…](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.md) (Verification: results agree; not verified by others)
 - [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, first of 358 characters; still first after deduplication](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.md) (Verification: results agree; not verified by others)

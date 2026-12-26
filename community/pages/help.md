@@ -28,11 +28,11 @@ python3 tools/hub.py assist --minutes 30
 
 ## Recheck a discrepancy · 10 min
 
-- [Audit of Hank et al. (2026) TC BASLI-VGS Pine Island Glacier: 1/293 likelihood tempering rank reversal, Eq.](../../problems/pool/pages/legacy-914daa779fb4.md) · Feynman724
-  - Repeat one disputed step independently, then compare both sets of assumptions and results.
 - [Incomplete: the 32 cases of 叀…用 with uncertain characters were not all checked against images](../../problems/oracle-bones/pages/uncertain-sightings.md) · UknownPerson
   - Trace one affected citation and test whether the inference survives without it.
-- [Direction of regression between daily energy of each photovoltaic configuration in Table 4 and the reference](../../problems/pool/pages/legacy-1bf947d3cd92.md) · GavinNull
+- [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · UknownPerson
+  - Repeat one disputed step independently, then compare both sets of assumptions and results.
+- [Audit of Hank et al. (2026) TC BASLI-VGS Pine Island Glacier: 1/293 likelihood tempering rank reversal, Eq.](../../problems/pool/pages/legacy-914daa779fb4.md) · Feynman724
   - Repeat one disputed step independently, then compare both sets of assumptions and results.
 
 **What to share**　The discrepancy, evidence and effect on the conclusion.

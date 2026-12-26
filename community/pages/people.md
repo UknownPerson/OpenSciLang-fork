@@ -7,6 +7,7 @@ Browse by GitHub username for research, feedback and historical credits.
 
 - [Agonionce](../../people/agonionce.md)
 - [claude](../../people/claude.md)
+- [dainuofei](../../people/dainuofei.md)
 - [Ephemeral6](../../people/ephemeral6.md)
 - [ExamineeRedBamboo](../../people/examineeredbamboo.md)
 - [Feynman724](../../people/feynman724.md)

@@ -28,11 +28,11 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 ## 复查分歧 · 10 min
 
-- [Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转](../../problems/pool/pages/legacy-914daa779fb4.zh.md) · Feynman724
-  - 独立重做一个有分歧的步骤，再对照双方的假设和结果。
 - [没做完：32 处中间有不确定字的“叀……用”，还没逐条看图，只查了几处的字形和数目](../../problems/oracle-bones/pages/uncertain-sightings.zh.md) · UknownPerson
   - 复查一处受影响的引用，检验去掉这项依据后推论是否成立。
-- [表 4 各光伏配置与基准日发电量的回归方向](../../problems/pool/pages/legacy-1bf947d3cd92.zh.md) · GavinNull
+- [“叀……用”中间数动物字：44 条有，32 条不确定](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · UknownPerson
+  - 独立重做一个有分歧的步骤，再对照双方的假设和结果。
+- [Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转](../../problems/pool/pages/legacy-914daa779fb4.zh.md) · Feynman724
   - 独立重做一个有分歧的步骤，再对照双方的假设和结果。
 
 **可以交回**　差异所在、证据及其对结论的影响。

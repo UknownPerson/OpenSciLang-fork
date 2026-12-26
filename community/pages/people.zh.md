@@ -7,6 +7,7 @@
 
 - [Agonionce](../../people/agonionce.zh.md)
 - [claude](../../people/claude.zh.md)
+- [dainuofei](../../people/dainuofei.zh.md)
 - [Ephemeral6](../../people/ephemeral6.zh.md)
 - [ExamineeRedBamboo](../../people/examineeredbamboo.zh.md)
 - [Feynman724](../../people/feynman724.zh.md)

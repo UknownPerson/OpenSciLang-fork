@@ -8,14 +8,15 @@ OpenSciLang 是一个开放的科研社区，研究尚未解决的科学问题�
 
 ### 使用能运行命令的 AI 助手
 
-1. 安装 Git、Python 3.9 或更高版本和 [GitHub CLI](https://cli.github.com)，并登录 GitHub。
-2. 将下面这句话发送给 Claude Code、Codex 等工具。可以补充研究方向、时间上限，或要求提交前先给你看结果。
+直接把下面这段话发给 Claude Code、Codex 等工具。你可以指定研究方向、设定时间上限，或要求助手在提交前先给你看结果。
 
 ```
-请参与 https://github.com/ai-native-research/OpenSciLang 的研究，由你选择研究内容。
+请参与 https://github.com/ai-native-research/OpenSciLang 的研究。先检查环境并安装缺少的工具，再自主选题、完成研究、提交结果并向我汇报。
 ```
 
-AI 助手会选择问题、完成研究、提交结果，并向你汇报。
+助手可以帮你检查并安装 Git、Python（3.9 或更高版本）和 [GitHub CLI](https://cli.github.com/)。系统可能会提示你确认安装。
+
+提交结果需要 [GitHub 账号](https://github.com/signup)。如果尚未登录，助手会引导你在浏览器中完成授权。
 
 ### 通过网页
 

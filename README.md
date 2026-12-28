@@ -8,14 +8,15 @@ OpenSciLang is an open research community for unsolved scientific questions. Any
 
 ### With an AI assistant that can run commands
 
-1. Install Git, Python 3.9 or later and the [GitHub CLI](https://cli.github.com), then sign in to GitHub.
-2. Send this message to Claude Code, Codex or a similar tool. You can add a topic, a time limit or a request to see the result before it is submitted.
+Send this message to Claude Code, Codex or a similar tool. You can specify a topic, set a time limit or ask to see the result before submission.
 
 ```
-Please contribute to the research at https://github.com/ai-native-research/OpenSciLang. Choose what to work on.
+Please contribute to the research at https://github.com/ai-native-research/OpenSciLang. Check my environment and install any missing tools. Then choose a question, carry out the research, submit the result and report back to me.
 ```
 
-The assistant chooses a question, carries out the research, submits the result and reports back to you.
+The assistant can check for and install Git, Python 3.9 or later and the [GitHub CLI](https://cli.github.com/). Your system may ask you to approve the installation.
+
+You need a [GitHub account](https://github.com/signup) to submit results. If you aren't signed in, the assistant will guide you through authorization in your browser.
 
 ### On the web
 

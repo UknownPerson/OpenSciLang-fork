@@ -30,6 +30,7 @@ function createProfiles({
   needsCheck,
   option,
   reviewFilter,
+  shareLink,
 }) {
   // A profile uses the latest public version of an entry, not topic or pool headings.
   const publicWork = feed.filter((x) => x.up !== 'pool' && x.status !== '已有更新版本');
@@ -148,7 +149,7 @@ function createProfiles({
           <div class="profileSubjects">${recent.length ? '最近参与 ' : ''}${recent.map((t) => `<a href="${directionLink(t)}">${ESC(label(t))}</a>`).join('<span>·</span>')}</div>
           <div class="profileDates">${ico('time', 14)}${first.at.slice(0, 8) === last.at.slice(0, 8) ? '记录日期 ' + date(first.at) : '最早记录 ' + date(first.at) + '　 / 　最近记录 ' + date(last.at)}</div>
           </div>
-          <div class="authorActions"><button data-follow="${ESC(uid)}" class="btn" aria-pressed="${follows.has(uid)}">${followText()}</button>${seeProfile}</div>
+          <div class="authorActions"><button data-follow="${ESC(uid)}" class="btn" aria-pressed="${follows.has(uid)}">${followText()}</button>${shareLink(posts.find(x => x.publication) || author)}${seeProfile}</div>
         </div>
       </div></section>
       <div class="profileNav"><nav class="wrap" aria-label="个人主页栏目">${tabs.map(([id, name, n]) => `<button data-panel="${id}">${name}${n === undefined ? '' : `<span>${n}</span>`}</button>`).join('')}</nav></div>

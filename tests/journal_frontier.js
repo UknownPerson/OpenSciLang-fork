@@ -19,7 +19,7 @@ const data = {
   records: [
     entry('ice', 'Ada', 'Original question'),
     entry('branch', 'Bo', 'A branch', { up: 'ice' }),
-    entry('study', 'Bo', '<img onerror=oops>', { up: 'branch' }),
+    entry('study', 'Bo', '<img onerror=oops>', { up: 'branch', publication: 'result' }),
     entry('back', 'Ada', 'Back to the question', { up: 'ice', uses: ['study'] }),
     entry('check', 'Bo', 'Partial verification', { up: 'ice', about: 'back', result: 'holds', coverage: 'partial' }),
   ],
@@ -74,6 +74,8 @@ const out = decodeURIComponent(el('#fp-open').innerHTML);
 assert.match(out, /\[Help\].+\[OSL-ice\].+\[OSL-by-bo\]/);
 assert.doesNotMatch(out, /local secret/);
 assert.match(open('#inbox'), /#feedback\/check/);
+el('#fp-actor').onchange({ target: { value: 'bo' } });
+assert.match(el('main').innerHTML, /#card\/study/);
 el('#fp-actor').onchange({ target: { value: 'ada' } });
 assert.match(el('#fp-messages').innerHTML, /Partial verification/);
 assert.doesNotMatch(el('#fp-messages').innerHTML, /<script>unsafe/);

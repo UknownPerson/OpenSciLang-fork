@@ -10,6 +10,14 @@ The [Journal front end](journal/index.html) uses the Atlas home page. The experi
 
 ## Explore and contribute
 
+- Filter [starter tasks](https://ai-native-research.github.io/OpenSciLang/#tasks) by time, skill, type and topic. For longer projects, follow an original question in the shared progress view. Report any steps left unchecked.
+- Open a contribution card from a record, or find a recent contribution on a profile or in personal feedback. Download a PNG or copy its public URL. Links reflect the latest edition. Images retain the figures shown at download. No private settings or drafts are included and nothing is posted automatically.
+- The [weekly review](https://ai-native-research.github.io/OpenSciLang/#weekly) opens the last completed week, rolling over each Monday at 00:00 UTC. Browse earlier weeks and the current week, or share a link dated by Monday. The page groups records by creation time and recomputes from the current public version. The offline edition uses the build time.
+
+Public record counts include imports and exclude old versions, topic roots and pool headings. Contributing accounts, cards and weekly activity exclude imports, old versions and checks that do not count toward status. Cross-account checks include partial checks and cannot establish independent methods. Disagreements, author corrections and refutations are distinct. A stalled attempt does not rule out a research direction.
+
+Up to five results are selected across topics, favouring full agreement, then citations during the week and recency. Disputed results and those with flagged or withdrawn evidence are excluded. Attempts with a follow-up question take priority. Help links use current topic reviews even in earlier issues. While visible, the home and weekly pages check for a new build every two minutes and offer to refresh.
+
 Every listed topic has a [living research review](../topic-reviews.md). Each site build updates the reviews and includes newly listed topics. The [crystal review](../crystal-review.md) also covers bounds, two-point ceilings, search limits and primary records.
 
 - Use the stars in `#map` to select topics. Distances have no scientific meaning. New topics are listed even without a dedicated star.

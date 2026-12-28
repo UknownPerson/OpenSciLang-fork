@@ -9,6 +9,7 @@ import math
 import re
 import subprocess
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -18,6 +19,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import lib  # noqa: E402
 from community.frontier import Frontier  # noqa: E402
 from discovery.catalog import Catalog  # noqa: E402
+from discovery.reviews import excerpt, original_result, review  # noqa: E402
 
 
 def read(path):
@@ -28,14 +30,35 @@ def dump(value):
     return json.dumps(value, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
 
 
-def records(root, w=None):
+def publication(catalog, x):
+    """Public credit for this edition. A new reply is not automatically a check."""
+    w = catalog.w
+    if x.get("moved_by") or not catalog.current(x.id):
+        return None
+    if x.id == x.problem:
+        return "topic" if x.id in catalog.topics else None
+    if x.get("kind") == "未得到结论":
+        return "attempt"
+    if not x.claim:
+        return "question"
+    if original_result(w, x):
+        return "result"
+    target = w.entries.get(x.get("about"))
+    if not target or not target.claim or not catalog.current(target.id) or not w.listed(target.problem):
+        return None
+    if not w.counts(x) or x not in w.valid_replies(target.id):
+        return None
+    if x.author == target.author:
+        return "correction" if x.outcome in ("fails", "partly") else None
+    return "check"
+
+
+def records(root, w=None, catalog=None):
     """Use the same IDs, translations, statuses and visibility rules as the repository."""
     w = w or lib.world(root)
     if w.bad or w.twice:
         raise ValueError("Invalid or duplicate records")
-    from discovery.catalog import Catalog
-    from discovery.reviews import review
-    catalog = Catalog(w)
+    catalog = catalog or Catalog(w)
     for x in sorted(w.entries.values(), key=lambda item: (item.at, item.id)):
         if x.gone or x.notice or lib.archived(x.problem) or not w.listed(x.problem):
             continue
@@ -48,6 +71,16 @@ def records(root, w=None):
         extra = {}
         if x.id == x.problem and x.id in catalog.topics:
             extra["synthesis"] = review(catalog, x.id)
+        kind = publication(catalog, x)
+        if kind:
+            extra["publication"] = kind
+            if x.problem == "pool" and catalog.topic(x) != "pool":
+                extra["displayTopic"] = catalog.topic(x)
+            if kind == "attempt":
+                extra["obstacle"] = excerpt(catalog.text(x, "limit"))
+                extra["retry"] = excerpt(catalog.excerpt(x, "待解决"))
+            if kind in ("result", "check", "attempt") and w.withdrawn_evidence(x.id):
+                extra["withdrawnEvidence"] = True
         yield dict(
             id=x.id, problem=x.problem, title=x.name(), at=x.at, by=x.get("by"),
             by_id=x.by_id, ai=x.get("ai"), status=w.status(x.id),
@@ -159,16 +192,19 @@ def build(out):
     lib.use("zh")
     sha = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
     w = lib.world(ROOT)
-    items = list(records(ROOT, w))
-    frontier = dict(sha=sha, **Frontier(Catalog(w)).public())
+    catalog = Catalog(w)
+    items = list(records(ROOT, w, catalog))
+    frontier = dict(sha=sha, **Frontier(catalog).public())
+    built = datetime.now(timezone.utc).isoformat(timespec="minutes")
     xyz, energy = ice_data()
-    data = dict(sha=sha, guide=read(ROOT / "docs/start.zh.md"), records=items,
+    data = dict(sha=sha, built=built, guide=read(ROOT / "docs/start.zh.md"), records=items,
                 xyz=xyz, energy=energy, examples=list(examples()), wind=wind_data(items))
     images = {p.stem: p.read_bytes() for p in (SITE / "art/photo").glob("*.webp")}
     html, css, js = [read(SOURCE / name) for name in ("index.html", "journal.css", "journal.js")]
     # Serve the same bundle and CSP-protected code in both editions.
-    css = "\n".join([css, read(SOURCE / "lab.css"), read(SOURCE / "profiles.css"), read(SOURCE / "frontier.css")])
-    modules = ("lab.js", "sky.js", "profiles.js", "tasks.js", "frontier.js")
+    css = "\n".join([css, read(SOURCE / "lab.css"), read(SOURCE / "profiles.css"), read(SOURCE / "frontier.css"),
+                     read(SOURCE / "community.css")])
+    modules = ("lab.js", "sky.js", "profiles.js", "tasks.js", "frontier.js", "community.js")
     js = "\n".join([read(SOURCE / name) for name in modules] + [js])
     site = out / "site"
     # Each build uses a new output directory, so previously hidden records cannot linger.
@@ -180,6 +216,7 @@ def build(out):
         (site / f"art/{name}.webp").write_bytes(content)
     edition = portable(html, css, js, dict(data, frontier=frontier), images)
     (site / "frontier.json").write_text(dump(frontier), encoding="utf-8")
+    (site / "version.json").write_text(dump(dict(sha=sha, built=built)), encoding="utf-8")
     (out / "OpenSciLang-Journal.html").write_text(edition, encoding="utf-8")
     # The web edition loads only the requested bodies, keeping the first page small.
     for r in items:

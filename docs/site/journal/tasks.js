@@ -70,11 +70,11 @@ function createTasks({
     ],
     [
       'wide-cite-check',
-      15,
+      5,
       '核对引文',
-      '宽双星研究的引文支持原说法吗？',
-      '从背景中的三篇论文任选一篇，定位对应段落，核对适用条件。',
-      '论文出处、页码和与原说法的异同。',
+      '定位一条宽双星研究的引文',
+      '从背景中的三篇论文任选一篇，找到支撑对应说法的段落。找不到也请记录检索范围。',
+      '文献和页码，或无法定位的原因。完整引文核验还需检查上下文。',
     ],
     [
       'usage-clues',
@@ -132,7 +132,16 @@ function createTasks({
       lab,
       r: map.get(id),
     }));
-  for (const t of ordering)
+  for (const t of ordering) {
+    const focus = map.get(map.get(t)?.synthesis?.focus);
+    if (focus?.problem === t && focus.publication === 'result' && !jobs.some(j => j.id === focus.id)) {
+      jobs.push({
+        id: focus.id, r: focus, minutes: 30, kind: '独立复核',
+        title: '核对一项结果 · ' + focus.title,
+        step: '选一个能独立判断的数字或推理步骤，先从原始证据重做，再与记录和已有核验对照。',
+        deliver: '独立计算或推导、对照结果与尚未覆盖的部分。只检查一步时标明局部核验。',
+      });
+    }
     if (!jobs.some((x) => x.r.problem === t))
       jobs.push({
         id: t,
@@ -140,12 +149,25 @@ function createTasks({
         minutes: 30,
         kind: '继续研究',
         title: titleOf(t),
-        step: '阅读课题要求，选定一条可核对的说法，查找支持和反对它的原始资料。',
+        step: map.get(t)?.synthesis?.next || '阅读课题要求，选定一条可核对的说法，查找支持和反对它的原始资料。',
         deliver: '一个具体问题、资料出处与下一步的检验办法。',
       });
+  }
+  for (const job of jobs) {
+    job.skill = job.kind === '核对引文' ? '阅读文献'
+      : job.kind === '入门体验' ? '直接观察'
+      : job.kind === '独立复核' ? (job.lab ? '基础计算' : '独立分析')
+      : '设计方法';
+  }
+  function starter(n) {
+    const match = jobs.findIndex(j => j.minutes === n &&
+      (n === 5 ? j.kind === '核对引文' : n === 15 ? j.lab === 'transit'
+        : n === 30 ? j.kind === '独立复核' : j.kind === '继续研究'));
+    return match >= 0 ? match : jobs.findIndex(j => j.minutes === n);
+  }
   const jobRow = (i) => {
     const j = jobs[i];
-    return `<div class="jobRow"><div><div class="flow jobMeta"><span class="subject">${fieldName(j.r.problem)}</span>${j.kind}<span>${ico('time', 15)} 约 ${j.minutes} 分钟</span></div><h3><button data-job="${i}">${ESC(j.title)}</button></h3><p>${ESC(j.step)}</p></div><div class="flow">${j.lab ? `<a class="link" href="#lab/${j.lab}">动手实验</a>` : ''}<button class="btn light" data-job="${i}">查看任务 ${ico('arrow', 16)}</button></div></div>`;
+    return `<div class="jobRow"><div><div class="flow jobMeta"><span class="subject">${ESC(fieldName(j.r.problem))}</span>${j.kind} · ${j.skill}<span>${ico('time', 15)} 约 ${j.minutes} 分钟</span></div><h3><button data-job="${i}">${ESC(j.title)}</button></h3><p>${ESC(j.step)}</p></div><div class="flow">${j.lab ? `<a class="link" href="#lab/${j.lab}">动手实验</a>` : ''}<button class="btn light" data-job="${i}">查看任务 ${ico('arrow', 16)}</button></div></div>`;
   };
   main.onclick = (e) => {
     const b = e.target.closest('button[data-job]');
@@ -155,7 +177,7 @@ function createTasks({
     const j = jobs[i];
     modal(
       '任务详情',
-      `<h3 class="joinTitle">${ESC(j.title)}</h3><div class="jobMeta">${fieldName(j.r.problem)}　·　${j.kind}　·　约 ${j.minutes} 分钟</div>
+      `<h3 class="joinTitle">${ESC(j.title)}</h3><div class="jobMeta">${ESC(fieldName(j.r.problem))}　·　${j.skill}　·　约 ${j.minutes} 分钟</div>
       <p>${ESC(j.step)}</p><div class="panel wash"><b>可以交回什么</b><p>${ESC(j.deliver)}</p>${go(link(j.r), '查看研究材料')}</div>
       <div class="flow joinFoot">${j.lab ? `<a class="btn" href="#lab/${j.lab}">${ico('flask')}开始实验</a>` : ''}<a class="btn ${j.lab ? 'light' : ''}" href="#ai/${j.id}">${ico('spark')}生成 AI 任务</a>${ex(repo + '/issues/new?template=zh-contribute.yml&entry=' + j.id, '去 GitHub 投稿')}</div>
       <p class="small">时间只估算一个步骤。仅打开表单不会投稿，提交后内容立即公开，研究记录采用 CC BY 4.0。</p>`
@@ -165,9 +187,17 @@ function createTasks({
   function tasks(id) {
     const t = map.get(id)?.problem;
     main.innerHTML = `<div class="wrap page"><div class="row between"><div>${crumb('任务大厅')}<h1 class="pageTitle">找一件你能做的事</h1></div><div class="flow">${go('#ideas', '自主发现问题')}${go('#progress', '接续原问题')}${go('#participate', '参与指南')}<a class="btn" href="#ai">${ico('spark')}让我的 AI 参与</a></div></div>
-    <p class="lead">选一个课题，核对一步就有价值。用时为单步估算。</p>
+    <p class="lead">第一次参加？从一个能完成的小步骤开始。时间只估算这一步。</p>
+    <section class="starterPath" aria-label="新手任务">${[5,15,30,60].map(n => {
+      const i = starter(n);
+      if (i < 0) return '';
+      const j = jobs[i];
+      return `<button data-job="${i}"><span>${n === 60 ? '1 小时' : n + ' 分钟'}</span><b>${j.skill}</b><small>${ESC(fieldName(j.r.problem))} ↗</small></button>`;
+    }).join('')}<a href="#progress"><span>长期</span><b>持续研究</b><small>跟进开放问题 ↗</small></a></section>
+    <h2 class="sub">按条件选任务</h2>
     <div class="filter"><select id="timeFilter" aria-label="时间预算"><option value="0">不限时长</option>${[5, 15, 30, 60].map((n) => option(n, n + ' 分钟以内')).join('')}</select>
     <select id="typeFilter" aria-label="任务类型">${option('', '全部类型') + Array.from(new Set(jobs.map((x) => x.kind)), (t) => option(t, t)).join('')}</select>
+    <select id="skillFilter" aria-label="参与能力">${option('', '全部能力') + Array.from(new Set(jobs.map(j => j.skill)), s => option(s, s)).join('')}</select>
     <select id="fieldFilter" aria-label="课题">${option('', '全部课题') + Array.from(new Set(jobs.map((x) => x.r.problem)), (p) => option(p, fieldName(p))).join('')}</select>
     <button id="clearJobs" class="link">重置筛选</button></div><div class="muted" id="found" aria-live="polite"></div><div id="work"></div></div>`;
     if (jobs.some((j) => j.r.problem === t)) $('#fieldFilter').value = t;
@@ -178,8 +208,10 @@ function createTasks({
           const j = jobs[i],
             n = +$('#timeFilter').value,
             kind = $('#typeFilter').value,
+            skill = $('#skillFilter').value,
             field = $('#fieldFilter').value;
-          return (!n || j.minutes <= n) && (!kind || kind === j.kind) && (!field || field === j.r.problem);
+          return (!n || j.minutes <= n) && (!kind || kind === j.kind) &&
+            (!skill || skill === j.skill) && (!field || field === j.r.problem);
         })
         .sort((a, b) => jobs[a].minutes - jobs[b].minutes);
       $('#found').textContent = '共 ' + ids.length + ' 个任务';
@@ -269,5 +301,5 @@ function createTasks({
     };
   }
 
-  return { tasks, agent, jobs, jobRow };
+  return { tasks, agent, jobs, jobRow, starter };
 }

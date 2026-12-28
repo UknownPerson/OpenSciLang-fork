@@ -380,6 +380,7 @@ function communityView(context) {
     const who = read('actor', '');
     const actor = people.has(who) ? who : '';
     const owned = (i) => actor && key(get(i)) === actor;
+    const latest = actor && ids.find(i => owned(i) && get(i).publication);
     const scope = 'seen.' + (actor || 'guest');
     const seen = read(scope, {});
     const rows = [];
@@ -438,7 +439,8 @@ function communityView(context) {
     }
     page('inbox', `<div id="feedback-view" class="fp-intro"><div><div class="fp-kicker">个人反馈　/　${day} UTC</div>
       <h1>谁接着你的工作往前走了？</h1><p>选择公开署名，查看别人怎样接续、核验或引用你的成果。也可只看收藏和关注。</p></div>
-      ${go('#saved', '管理收藏与关注')}</div>
+      <div class="flow">${go('#saved', '管理收藏与关注')}
+      ${latest ? go('#card/' + encodeURIComponent(latest), '分享最近一次贡献') : ''}</div></div>
       <div class="fp-layout"><div>
       <div class="fp-toolbar"><label>查看署名　<select id="fp-actor"><option value="">仅看关注</option>
         ${[...people].map(([k, name]) => `<option value="${ESC(k)}" ${k === actor ? 'selected' : ''}>@${ESC(name)} · ${ESC(k)}</option>`).join('')}</select></label>

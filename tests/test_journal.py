@@ -47,6 +47,10 @@ class JournalWorkflow(unittest.TestCase):
 
 
 class Journal(unittest.TestCase):
+    @unittest.skipUnless(shutil.which("node"), "Node.js required for the weekly report test")
+    def test_outreach(self):
+        subprocess.run(["node", "tests/journal_community.js"], cwd=ROOT, check=True)
+
     def test_wind_requires_visible_attachments(self):
         spec = importlib.util.spec_from_file_location("journal_build", ROOT / "docs/site/tools/journal.py")
         builder = importlib.util.module_from_spec(spec)
@@ -115,6 +119,15 @@ class Journal(unittest.TestCase):
             self.assertEqual(len(index["records"]), len(offline["records"]))
             self.assertTrue(index["records"])
             record_ids = {r["id"] for r in index["records"]}
+            by_id = {r["id"]: r for r in index["records"]}
+            for r in index["records"]:
+                if r.get("publication"):
+                    self.assertNotEqual(r["status"], "已有更新版本")
+                    self.assertNotEqual(r["up"], "pool")
+                if r.get("publication") == "check":
+                    self.assertIn(r["result"], ("holds", "fails", "partly"))
+                    self.assertNotEqual(r.get("by_id"), by_id[r["about"]].get("by_id"))
+                    self.assertFalse(r.get("review_state") or r.get("answer") or r.get("progress"))
             topics = {r["id"] for r in index["records"] if r["id"] == r["problem"] and r["id"] != "pool"}
             reviews = {r["id"]: r["synthesis"] for r in index["records"] if "synthesis" in r}
             self.assertEqual(set(reviews), topics)
@@ -144,7 +157,9 @@ class Journal(unittest.TestCase):
             # The artifact contains rendered data only. Untrusted attachments stay in GitHub.
             self.assertFalse(any(p.is_symlink() for p in site.rglob("*")))
             self.assertEqual({p.name for p in site.iterdir()},
-                             {"index.html", "journal.js", "journal.css", "art", "records", "research.json", "frontier.json"})
+                             {"index.html", "journal.js", "journal.css", "art", "records", "research.json", "frontier.json", "version.json"})
+            self.assertEqual(json.loads((site / "version.json").read_text(encoding="utf-8")),
+                             {"sha": index["sha"], "built": index["built"]})
             self.assertEqual(offline["frontier"], json.loads((site / "frontier.json").read_text(encoding="utf-8")))
             self.assertEqual(offline["frontier"]["sha"], index["sha"])
             self.assertLessEqual(set(offline["frontier"]["nodes"]), {r["id"] for r in index["records"]})

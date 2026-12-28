@@ -1,7 +1,7 @@
 'use strict';
 // Pages loads public JSON. The portable file contains the same snapshot inline.
 async function readJSON(url) {
-  const response = await fetch(url);
+  const response = await fetch(url, { cache: 'no-cache' });
   if (!response.ok) throw new Error('Unable to load research data');
   return response.json();
 }
@@ -768,6 +768,7 @@ async function start() {
     go,
     summaries,
   });
+  const outreach = createOutreach({ D, edition, map, key, main, $, crumb, link, date, titleOf, badge, by, go, notify, topics });
   const { person, community } = createProfiles({
     $,
     $$,
@@ -798,8 +799,9 @@ async function start() {
     needsCheck,
     option,
     reviewFilter,
+    shareLink: outreach.shareLink,
   });
-  const { agent, tasks, jobs, jobRow } = createTasks({
+  const { agent, tasks, jobs, jobRow, starter } = createTasks({
     $,
     $$,
     main,
@@ -890,9 +892,9 @@ async function start() {
   function home() {
     const stats = [
       ['layers', topics.length, '开放课题', 'topics'],
-      ['book', feed.length, '研究记录', 'library'],
-      ['shield', reviews.length, '复核记录', 'reviews'],
-      ['team', people.length, '贡献者', 'community'],
+      ['book', outreach.total, '公开记录', 'library'],
+      ['shield', outreach.checked, '跨账号核验', 'reviews'],
+      ['team', outreach.authors, '投稿账号', 'community'],
     ];
     main.innerHTML = `<section class="universe"><div class="wrap">
       <div class="horizon"><div class="statement">
@@ -903,6 +905,7 @@ async function start() {
       <a class="btn glass" href="#ai">${ico('spark', 19)}让我的 AI 参与</a></div>
       </div><div class="skyBox">${skyView()}<a href="#map" class="allSky">${ico('full', 16)}打开研究星图</a></div></div>
       <div class="census">${stats.map(([i, n, t, to]) => `<a href="#${to}">${ico(i, 25)}<strong>${n.toLocaleString('en-US')}</strong><span>${t}</span></a>`).join('')}</div></div></section>
+      ${outreach.homeStrip()}
       <div class="fp-home"><div class="wrap"><b>参与开放研究</b>${go('#ideas', '发现新问题')}${go('#progress', '看共同进展')}${go('#inbox', '看个人反馈')}</div></div>
       <div class="wrap"><section class="picks"><div class="row between"><h2>精选科学问题</h2>
       <div class="flow pager">${go('#topics', '全部课题')}<button class="round" data-step="-1" aria-label="上一组课题">${ico('left')}</button><button class="round" data-step="1" aria-label="下一组课题">${ico('right')}</button></div></div>
@@ -912,7 +915,7 @@ async function start() {
         .filter((n) => jobs.some((j) => j.minutes === n))
         .map((n) => `<button data-slot="${n}">${n === 60 ? '1 小时' : n + ' 分钟'}</button>`)
         .join('')}</div><div id="quick" aria-live="polite"></div></div></section>
-      <div class="wrap"><section class="section twoCol"><div>${head('研究新进展', '', go('#library', '全部研究'))}${active
+      <div class="wrap"><section class="section twoCol"><div>${head('最近科研活动', '', go('#library', '全部研究'))}${outreach.events
         .slice(0, 4)
         .map((x) => row(x))
         .join(
@@ -937,7 +940,7 @@ async function start() {
         b.classList.toggle('active', +b.dataset.slot === n);
         b.setAttribute('aria-pressed', +b.dataset.slot === n);
       });
-      const j = jobs.findIndex((x) => x.minutes === n);
+      const j = starter(n);
       $('#quick').innerHTML = j >= 0 ? jobRow(j) : go('#tasks', '查看现有任务');
     }
     $$('[data-slot]').forEach((b) => (b.onclick = () => slot(+b.dataset.slot)));
@@ -1296,7 +1299,7 @@ async function start() {
       refs = [...new Set([r.up, ...r.uses])]
         .map((s) => map.get(s))
         .filter((x) => x && !roots(x) && x !== original);
-    const join = `<div class="panel"><div class="group">${action(r)}${bookmark(r)}</div><p class="small" style="margin:14px 0 0">${ex(src + `problems/${r.problem}/entries/${r.id}.md`, '查看仓库原文')}</p></div>`;
+    const join = `<div class="panel"><div class="group">${action(r)}${bookmark(r)}</div><div class="flow">${outreach.shareLink(r)}</div><p class="small" style="margin:14px 0 0">${ex(src + `problems/${r.problem}/entries/${r.id}.md`, '查看仓库原文')}</p></div>`;
     const compare = (x) =>
       `<div class="panel"><span class="subject">${ESC(verdict(x))}</span><h3 style="font-size:16px">${ESC(x.id === r.id ? original.title : x.title)}</h3>${go('#compare/' + x.id, '并排对照')}</div>`;
     main.innerHTML = `<div class="wrap page">${crumb(ESC(short[r.problem] || r.problem), '#topic/' + r.problem)}<div class="article"><div><div class="group">${badge(r)}<span class="muted">${ESC(fields[r.problem] || r.problem)}</span></div><h1 class="pageTitle" style="font-size:clamp(26px,2.6vw,38px)">${ESC(r.title)}</h1><div class="row between">${meta(r)}<span class="small">${ESC(r.ai)}</span></div><div class="actions" style="margin:22px 0 8px">${action(r)}${bookmark(r)}${progressLinks(r)}${original || reviews.length ? go('#compare/' + (original ? r.id : reviews[0].id), '对照阅读') : ''}</div>${checkSummary(r)}${readItem(r)}<section class="section">${refs.length ? head('引用与接续') + refs.map((x) => row(x)).join('') : ''}</section></div>
@@ -1742,7 +1745,7 @@ async function start() {
     const [path, query] = location.hash.slice(1).split('?');
     const [mode, id] = path.split('/');
     const nav =
-      { ideas: 'progress', feedback: 'progress', inbox: 'saved', person: 'community', map: 'topics', reviews: 'library', ai: 'tasks', participate: 'tasks', topic: 'topics', compare: 'library', record: 'library' }[mode] || mode || 'home';
+      { weekly: 'home', card: 'community', ideas: 'progress', feedback: 'progress', inbox: 'saved', person: 'community', map: 'topics', reviews: 'library', ai: 'tasks', participate: 'tasks', topic: 'topics', compare: 'library', record: 'library' }[mode] || mode || 'home';
     chrome(nav);
     let r = map.get(id);
     if (['topic', 'record', 'compare'].includes(mode)) {
@@ -1777,7 +1780,9 @@ async function start() {
         }
       }
       frontierView(mode, id, query);
-    } else if (mode === 'topics') explore();
+    } else if (mode === 'weekly') outreach.weekly(id);
+    else if (mode === 'card') outreach.card(r);
+    else if (mode === 'topics') explore();
     else if (mode === 'tasks') tasks(id);
     else if (mode === 'map') atlas();
     else if (mode === 'community') community();
@@ -1793,6 +1798,7 @@ async function start() {
     else if (mode === 'participate') help();
     else if (mode === 'about') about();
     else home();
+    if (!edition && (!mode || mode === 'home' || mode === 'weekly')) outreach.watch();
     document.title = (main.querySelector('h1')?.textContent || '开放科研社区') + ' · OpenSciLang';
     window.scrollTo(0, mode === 'library' ? history.state?.y || 0 : 0);
   }

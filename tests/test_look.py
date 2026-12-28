@@ -24,7 +24,7 @@ class Look(unittest.TestCase):
         self.add("sky")
 
     def add(self, xid, topic="sky", parent=None, claim=False, gap="", by="ann", **fields):
-        meta = dict(by=by, at="20260101-000000", **fields)
+        meta = dict(by=by, at=fields.pop("at", "20260101-000000"), **fields)
         meta["from"] = "" if xid == topic else (parent or topic)
         head = "\n".join(f"{k}: {v}" for k, v in meta.items())
         body = "## Evidence\nData\n" if claim else ""
@@ -42,12 +42,79 @@ class Look(unittest.TestCase):
         settings = dict(settings or {})
         with patch.object(sys, "argv", ["hub.py", "look", *args]), redirect_stdout(io.StringIO()) as out, \
                 patch.object(hub, "world", return_value=lib.World(self.files)), \
+                patch.object(hub, "discussions", return_value={}), \
                 patch.object(hub, "problems", return_value=["sky"]), \
                 patch.object(hub, "saved", return_value=lang), patch.object(hub, "login", return_value=login), \
                 patch.object(hub, "get", side_effect=lambda k: settings.get(k, "")), \
                 patch.object(hub, "put", side_effect=settings.__setitem__):
             hub.main()
         return out.getvalue()
+
+    def test_checks_suggest_research_only_for_default_look(self):
+        self.add("open", gap="What would disprove the model?")
+        self.add("untested", claim=True)
+        for i in range(10):
+            self.add(f"study-{i}", claim=True)
+            self.add(f"check-{i}", claim=True, gap="Repeat this check", by="bob", about=f"study-{i}", result="holds",
+                     coverage="partial", at=f"20260201-0000{i:02d}")
+        # An older record with a later-sorting ID is outside the window.
+        self.add("z-old", claim=True, by="bob")
+        self.add("import", claim=True, by="bob", moved_by="ann", at="20260301-000000")
+        self.add("hidden", claim=True, by="bob", hidden="隐私", at="20260302-000000")
+        text = self.run_look(login="bob")
+        self.assertIn("last 10 records were checks", text)
+        self.assertIn("read open", text)
+        self.assertIn("寻找反例", self.run_look(login="bob", lang="zh"))
+        self.add("lead", claim=True, gap="Test another sample")
+        self.assertIn("read lead", self.run_look(login="bob"))
+        self.assertNotIn("last 10", self.run_look())
+        self.assertNotIn("last 10", self.run_look("--all", login="bob"))
+        self.assertNotIn("last 10", self.run_look("--do", "verify", login="bob"))
+        scoped = self.run_look(login="bob", settings={"where": "untested"})
+        self.assertIn("read untested", scoped)
+        self.assertNotIn("last 10", scoped)
+        self.add("new", claim=True, by="bob", at="20260303-000000")
+        self.assertNotIn("last 10", self.run_look(login="bob"))
+
+    def test_research_including_answers_suggests_check_by_account_id(self):
+        self.add("ask")
+        self.add("untested", claim=True)
+        for i in range(9):
+            self.add(f"own-{i}", by="oldname", by_id=1234, claim=True)
+        settings = {"userid": "1234"}
+        self.add("namesake", by="bob", by_id=5678)
+        self.assertNotIn("last 10", self.run_look(login="bob", settings=settings))
+        self.add("answer", by="bob", by_id=1234, parent="ask", about="ask", result="holds", claim=True)
+        text = self.run_look(login="bob", settings=settings)
+        self.assertIn("independently check", text)
+        self.assertIn("read untested", text)
+        self.assertNotIn("read own-", text)
+        self.assertIn("独立核验", self.run_look(login="bob", settings=settings, lang="zh"))
+
+    def test_only_one_alternative_and_fallback_when_unavailable(self):
+        for i in range(8):
+            self.add(f"t{i}", f"t{i}")
+        for i in range(10):
+            self.add(f"own-{i}", by="bob", claim=True)
+        self.assertNotIn("last 10", self.run_look(login="bob"))
+        before = list(hub.starting_points(self.catalog(), "bob", "fixed"))
+        outside = next(f"t{i}" for i in range(8) if f"t{i}" not in {t.id for t, _, _ in before})
+        self.add("other", outside, claim=True)
+        c = self.catalog()
+        after, hint = hub.shortlist(c, "bob", "fixed")
+        self.assertTrue(hint)
+        self.assertEqual([t.id for t, _, _ in after], [outside] + [t.id for t, _, _ in before[:4]])
+        self.assertEqual(after[0][1].id, "other")
+        self.assertEqual(self.run_look(login="bob").count("last 10"), 1)
+
+    def test_following_up_on_another_check_does_not_trigger_a_research_hint(self):
+        for i in range(10):
+            self.add(f"study-{i}", claim=True)
+            self.add(f"check-{i}", by="bob", about=f"study-{i}", result="holds", claim=True,
+                     gap="Repeat this check")
+        text = self.run_look(login="bob")
+        self.assertIn("read check-", text)
+        self.assertNotIn("last 10", text)
 
     def test_small_and_new_topics_are_visible_without_annotations(self):
         self.add("idea", gap="Look for the missing band")

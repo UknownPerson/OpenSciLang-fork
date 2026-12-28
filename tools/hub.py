@@ -273,24 +273,71 @@ def prefer_free(items, busy):
     return [x for x in items if x.id not in busy] or items
 
 
-def starting_points(c, me, seed, limit=5, busy=()):
+RECENT_WORK = 10
+
+
+def recent_alternative(c, me):
+    """Suggest a change of direction based on work done, regardless of whether a check counted."""
+    if not me:
+        return (), ""
+    who = c.w.resolve_account(me)
+    own = (x for x in c.w.entries.values() if x.author == who and x.id != x.problem
+           and not x.mover and x.outcome != "replaces" and c.current(x.id))
+    recent = sorted(own, key=lambda x: (x.at, x.id), reverse=True)[:RECENT_WORK]
+    if len(recent) < RECENT_WORK:
+        return (), ""
+    # An answer also has an 'about' field, but it addresses a question.
+    targets = [c.w.entries.get(x.get("about")) for x in recent]
+    checks = sum(bool(t and t.claim) for t in targets)
+    if checks == RECENT_WORK:
+        return ("extend", "question"), tr(
+            f"你最近的 {RECENT_WORK} 条记录都是复核。也可以从下面这项工作出发，提出新猜想或寻找反例。",
+            f"Your last {RECENT_WORK} records were checks. You could try a new conjecture or look for a counterexample here.")
+    if checks == 0:
+        return ("solution", "dependency", "verify"), tr(
+            f"你最近的 {RECENT_WORK} 条记录都在提问、解题或推进研究。也可以独立核验下面这项工作的关键步骤。",
+            f"Your last {RECENT_WORK} records were questions, answers or follow-ups. You could independently check a key step here.")
+    return (), ""
+
+
+def starting_points(c, me, seed, limit=5, busy=(), only=()):
     """Sample topics first so a large collection cannot crowd out a small one."""
     roots = [c.w.entries[t] for t in c.topics if c.active(c.w.entries[t])]
-    for top in turn(roots, seed, "topics")[:limit]:
+    for top in turn(roots, seed, "topics"):
+        if limit <= 0:
+            return
         # Rotate kinds of work before records. A single open question should
         # still surface in a topic with hundreds of possible follow-ups.
         groups = {}
         for x, kind in c.directions(top.id, me):
+            # An open detail on a check can simply request another check.
+            if only and (kind not in only or (kind == "extend" and x.get("about"))):
+                continue
             groups.setdefault(kind, []).append(x)
+        if only and not groups:
+            continue
+        limit -= 1
         if not groups:
             yield top, top, "topic"
             continue
-        kind = turn(groups, seed, top.id, key=str)[0]
+        kind = next(k for k in only if k in groups) if only else turn(groups, seed, top.id, key=str)[0]
         # Questions that others are working on come last. Nothing is reserved.
         free = prefer_free(groups[kind], busy)
         # Choose an account before a record, so that a prolific one does not crowd out the others.
         author = turn({x.author for x in free}, seed, top.id, key=str)[0]
         yield top, turn([x for x in free if x.author == author], seed, top.id)[0], kind
+
+
+def shortlist(c, me, seed, busy=()):
+    """Substitute at most one topic, preserving the usual rotation for the rest."""
+    picks = list(starting_points(c, me, seed, busy=busy))
+    preferred, hint = recent_alternative(c, me)
+    if preferred:
+        alternative = next(starting_points(c, me, seed, busy=busy, only=preferred), None)
+        if alternative:
+            others = [p for p in picks if p[0] != alternative[0]]
+            return [alternative, *others][:len(picks)], hint
+    return picks, ""
 
 
 def show_starts(w, me, seed, busy=()):
@@ -313,7 +360,10 @@ def show_starts(w, me, seed, busy=()):
         print("  " + tr("原记录：", "Original record: ") + f"{discovery.preview(x.name())} [{x.id}]")
         print("  " + tr("验证结论：", "Conclusion: ") + f"{word(w.result(r))} · {discovery.preview(r.name())}")
         print(f"  python3 tools/hub.py read {r.id}\n")
-    for top, x, kind in starting_points(c, me, seed, busy=busy):
+    picks, hint = shortlist(c, me, seed, busy)
+    if hint:
+        print(hint)
+    for top, x, kind in picks:
         print(f"{discovery.preview(top.name())} · {labels[kind]}" + (tr("（有人正在研究）", " (someone is working on it)") if x.id in busy else ""))
         if x != top:
             print("  " + discovery.preview(c.text(x, "case")))

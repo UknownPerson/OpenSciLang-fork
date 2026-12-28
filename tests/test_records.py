@@ -114,6 +114,86 @@ class Records(unittest.TestCase):
                          "“依据”第 3 行")
         self.assertEqual(check.limited_scope("", "未复核原记录的对照", {}), "redid")
 
+    def test_scope_false_positives_and_target_boundaries(self):
+        # 1. Cross-comma independence verb bleeding & bibliographic page numbers (f945, 817a).
+        self.assertFalse(check.limited_scope(
+            "", "未运行原记录代码，未用原记录的 123 dpi PDF 渲染和像素坐标，未核对 PMC PDF 页码。", {}))
+        self.assertTrue(check.limited_scope(
+            "", "未运行原记录代码，未用原记录的 123 dpi PDF 渲染，未核对表 2。", {}))
+        self.assertFalse(check.limited_scope(
+            "", "", {"不确定之处": "- 没有审查原记录中的拟议契约（kernel/、Rattle/AnTT），也没有检验任何实验数据。"}))
+        self.assertTrue(check.limited_scope(
+            "", "", {"不确定之处": "- 没有审查原记录中的拟议契约（kernel/、Rattle/AnTT），也没有检验表 2。"}))
+
+        # 2. Unbuilt drafts / contracts alone are exempt; concrete items mixed in still trigger (56fc vs 4127).
+        self.assertFalse(check.limited_scope(
+            "", "", {"不确定之处": "- 原记录中的 Rattle/AnTT 等式和引理是未构建的草案，我没有核对。"}))
+        self.assertTrue(check.limited_scope(
+            "", "未复核原稿中 k 扫描、J1 零点对照和 Rattle/AnTT 草稿；", {}))
+
+        # 3. Secondary citations & references are exempt; bare 原文 still triggers (0397, b996 vs 767b).
+        self.assertFalse(check.limited_scope(
+            "", "", {"不确定之处": "- 我没有核对原文引用的 [15–17]，也没有联系作者。"}))
+        self.assertTrue(check.limited_scope(
+            "", "", {"依据": "关键点本次无法核对原文，因此记为部分一致。"}))
+        self.assertFalse(check.limited_scope(
+            "", "I did not run the script, and did not check the proofs in the paper's references [26] and [29].", {}))
+
+        # 4. Target-side non-claim in the same sentence exempts restating it (56fc, 8c93 EN).
+        self.assertFalse(check.limited_scope(
+            "", "", {"不确定之处": "- 图 3、5、6 的解是否满足式 (1)，原记录没有判断，我也没有检验。"}))
+        redid_8c93 = (
+            "All checked. The other 12 impact categories and Figures 6–8 were not checked; "
+            "the original record does not include them in its conclusions either.")
+        self.assertFalse(check.limited_scope(
+            "", redid_8c93,
+            {"不确定之处": "- Only GWP was checked; the other 12 categories and Figures 6–8 were not checked."}))
+        # Adding a figure NOT mentioned in target's non-claim still triggers.
+        self.assertTrue(check.limited_scope(
+            "", redid_8c93,
+            {"不确定之处": "- The other 12 categories and Figures 6–9 were not checked."}))
+
+        # 5. Target-declared Uncertainties (PR #915: 235d vs 9cb4) are exempt, omissions mixed in still trigger.
+        target_path = "problems/topic/entries/target.md"
+        target_text = (
+            "---\nby: a\nat: 20260101-000000\nfrom: topic\nuses: []\n---\n# Target\n"
+            "## 研究过程\nmethod\n## 依据\nevidence\n"
+            "## 不确定之处\n- 没有复算原文的 90% 置信区间，也没有检查图 2 中的 IPCC AR6 比较。\n")
+        target = lib.Entry(target_path, target_text)
+        self.assertFalse(check.limited_scope(
+            "", "", {"不确定之处": "- 未复算原文 90% 置信区间（需作者模型），也未核对图 2 中 IPCC AR6 情景区间。"},
+            target=target))
+        self.assertTrue(check.limited_scope(
+            "", "", {"不确定之处": "- 未核对图 2 和表 4。"}, target=target))
+        self.assertTrue(check.limited_scope(
+            "", "", {"不确定之处": "- 未复核原记录的图 2。"}, target=target))
+
+        # 6. check_translations uses target context when old is provided.
+        source_path = "problems/topic/entries/check.md"
+        source_text = (
+            "---\nby: b\nat: 20260102-000000\nfrom: topic\nuses: []\nabout: target\n"
+            "result: holds\ncoverage: full\nredid: Checked all.\n---\n# Check\n"
+            "## 研究过程\nm\n## 依据\ne\n## 不确定之处\nu\n")
+        tr_ok = (
+            "---\nredid: Checked all.\n---\n# Check\n"
+            "## Method\nm\n## Evidence\ne\n"
+            "## Uncertainties\nWe did not recompute the 90% confidence interval or check Fig. 2 IPCC AR6.\n")
+        tr_bad = (
+            "---\nredid: Checked all.\n---\n# Check\n"
+            "## Method\nm\n## Evidence\ne\n"
+            "## Uncertainties\nWe did not check Table 4 or Fig. 2.\n")
+        target_en = "problems/topic/translations/target.en.md"
+        target_en_text = (
+            "# Target\n## Method\nm\n## Evidence\ne\n"
+            "## Uncertainties\nWe did not recompute the 90% confidence interval or check Fig. 2 IPCC AR6.\n")
+        review_ok, review_bad = [], []
+        check.check_translations({source_path: source_text}, {"problems/topic/translations/check.en.md": tr_ok},
+                                 {}, [], [], review_ok, old={target_path: target_text, target_en: target_en_text})
+        self.assertEqual(review_ok, [])
+        check.check_translations({source_path: source_text}, {"problems/topic/translations/check.en.md": tr_bad},
+                                 {}, [], [], review_bad, old={target_path: target_text, target_en: target_en_text})
+        self.assertEqual(len(review_bad), 1)
+
     def test_legacy_agreement_with_counterevidence(self):
         xid = "20261226-132117-uknownperson-8a08"
         path = f"problems/turbulence-limit/entries/{xid}.md"

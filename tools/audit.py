@@ -49,7 +49,7 @@ def inspect(w):
             review.append(dict(id=uid, field="source"))
         for lang, (title, parts) in x.other.items():
             redid = x.fields.get(lang, {}).get("redid", "")
-            if x.get("coverage") == "full" and limited_scope(title, redid, parts or {}):
+            if x.get("coverage") == "full" and limited_scope(title, redid, parts or {}, target=target):
                 review.append(dict(id=uid, field=lang))
     for key, edges in graph.items():
         try:

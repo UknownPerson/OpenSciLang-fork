@@ -359,13 +359,17 @@ def run_check(problem, name, entry):
     return m.errors(entry) if hasattr(m, "errors") else [tr(f"check 指定的 {name} 不是检查程序", f"The program {name} given in check is not a check program")]
 
 
-def check_translations(new, translations, attachments, errors, warns, human=None):
+def check_translations(new, translations, attachments, errors, warns, human=None, old=None):
     """A translation belongs to one new record. It never creates a second submission."""
+    known = None
+    if human is not None and old is not None:
+        known = World({**old, **new}).entries
     for source, text in new.items():
         try:
             x = Entry(source, text)
         except ValueError:
             continue  # entries() reports the source error.
+        target = known.get(x.get("about")) if known and x.get("about") else None
         for lang in ("en", "zh"):
             path = f"problems/{x.problem}/translations/{x.id}.{lang}.md"
             if path not in translations:
@@ -401,7 +405,7 @@ def check_translations(new, translations, attachments, errors, warns, human=None
             elif x.get("redid") and "redid" not in fields:
                 warns.append(at(path, tr("请在译文开头的两行 --- 之间补译 redid", "Translate redid between --- lines above the title")))
             if human is not None and x.get("coverage") == "full":
-                where = limited_scope(title, fields.get("redid", ""), parts)
+                where = limited_scope(title, fields.get("redid", ""), parts, target=target)
                 if where:
                     human.append(at(path, scope_conflict(where)))
             if prose_language("\n\n".join(parts.values()), lang) != lang:
@@ -482,8 +486,8 @@ def run(base, head=None, author=None, mine=False, *, author_id=None, can_review=
         for path in git("ls-files", "--others", "--ignored", "--exclude-standard", "-z", "--", "problems/*/files/*").split("\0"):
             if path and "__pycache__" not in path:
                 errors.append(at(path, tr("此文件被 Git 的忽略规则排除，不会提交。请改名或删除", "this file is excluded by Git ignore rules and would not be submitted; rename or delete it")))
-    check_translations(new, translations, sizes, errors, warns, human)
     old = read_files()
+    check_translations(new, translations, sizes, errors, warns, human, old=old)
     e, h, w, added = entries(old, new, author, author_id=author_id)
     human += h
     count, late = len(new) - sum(map(len, moved.values())), 0
@@ -555,38 +559,164 @@ UNRUN_PLAN = re.compile(
     r"(?:(?:未构建|未执行|待跑|未实施)的?(?:[“「][^”」\n;。]{1,20}[”」]及)?"
     r" *[a-zA-Z/]{0,24} *(?:计划|草案|方案)"
     r"|(?:计划|草案|方案),?(?:原作者|原记录)?(?:未构建|未执行|待跑|未实施)),?也?$")
+UNRUN_DRAFT = re.compile(
+    r"(?:(?:未构建|未执行|待跑|未实施|拟议|未运行)(?:的)?[^,;。！？!?\n]{0,20}(?:草案|草稿|契约|计划|方案)"
+    r"|Rattle/AnTT[^,;。！？!?\n]{0,12}(?:草案|草稿|契约|等式|引理))", re.I)
+CONCRETE_ITEM = re.compile(
+    r"表 *\d|图 *\d|式 *\d|第 *[一二三四五六七八九十0-9]+ *[章节项行组]"
+    r"|扫描|对照|奇异值|jacobian|table *\d|fig(?:ure|ures|\.)? *\d|eq\.? *\d|section *\d", re.I)
+INDEP_PREFIX = re.compile(
+    r"(?:未|没有|不)(?:运行|使用|用|调用|依赖|借助|采用|审查|查看|打开|读取|复现)[^,;。！？!?\n]{0,24}$")
 TARGET_LIMIT = re.compile(
     r"原(?:稿|记录)(?:在[^,;。:\n]{1,24}(?:中|里))?(?:同样|明确|已|也)?(?:说明|写明|注明)"
     r"(?:(?!本次|此次|本文|复核者)[^我,;。:\n]){0,30}(?:没有|未)(?:检验|验证|检查|复核|复算|重算|核对)")
+TARGET_NONCLAIM = re.compile(
+    r"原(?:稿|记录)(?:本身|自身)?(?:同样|明确|已|也)?(?:没有|未)(?:判断|涉及|包含|纳入|涵盖|覆盖|检查|核对|验证|复核|复算|重算|检验|讨论)"
+    r"|\b(?:the\s+)?original\s+record\s+(?:also\s+)?(?:does|did)\s+not\s+(?:include|cover|check|verify|test|recompute|judge|contain)\b", re.I)
+TARGET_REF = re.compile(
+    r"原(?:记录|稿|附件)|original\s+(?:record|attachment)", re.I)
+EN_PAPER_REFS = re.compile(
+    r"^\s+(?:in|of|from)\s+(?:the\s+)?(?:paper(?:'s)?|article(?:'s)?|original\s+paper(?:'s)?)\s+references?\b", re.I)
+ZH_CITED_ORIG = re.compile(r"^\s*(?:(?:所)?引用(?:的)?|参考文献)")
+PAGE_NUM_OBJ = re.compile(r"^(?:[\sA-Za-z0-9\-/（）()]{0,20}(?:页码|page\s+numbers?))[\s。.;,!?]*$", re.I)
+SCOPE_TOKEN = re.compile(
+    r"(?:表|table) *(\d+)"
+    r"|(?:图|fig(?:ure|ures|\.)?) *(\d+)(?:\s*[–—\-]\s*(\d+))?"
+    r"|(?:式|eq\.?) *(\d+)"
+    r"|第 *(\d+) *[章节项行组]|section *(\d+)"
+    r"|(\d+)\s*%"
+    r"|(置信区间|confidence\s+interval)"
+    r"|(\bipcc\b)"
+    r"|(\bar6\b)"
+    r"|(\d+)\s*(?:个|项)?(?:影响)?类别|(\d+)\s*(?:impact\s+)?categor(?:y|ies)", re.I)
 
 
-def scope_limit_in_line(line):
+def _normalize_scope_text(line):
     # NFKC also turns Chinese semicolons into ASCII semicolons.
-    text = unicodedata.normalize("NFKC", line).replace("’", "'")
-    text = re.sub(r"[*\x60_]", "", text)
-    for match in LIMITED_SCOPE.finditer(text):
+    return re.sub(r"[*\x60_]", "", unicodedata.normalize("NFKC", line).replace("’", "'"))
+
+
+def _span_bounds(text, start, end, seps):
+    lo = start
+    while lo > 0 and text[lo - 1] not in seps:
+        lo -= 1
+    hi = end
+    while hi < len(text) and text[hi] not in seps:
+        hi += 1
+    return lo, hi
+
+
+def _scope_tokens(text):
+    tokens = set()
+    for m in SCOPE_TOKEN.finditer(text):
+        if m.group(1):
+            tokens.add(f"table:{int(m.group(1))}")
+        elif m.group(2):
+            a = int(m.group(2))
+            b = int(m.group(3)) if m.group(3) else a
+            for k in range(a, min(b, a + 20) + 1):
+                tokens.add(f"fig:{k}")
+        elif m.group(4):
+            tokens.add(f"eq:{int(m.group(4))}")
+        elif m.group(5) or m.group(6):
+            tokens.add(f"sec:{int(m.group(5) or m.group(6))}")
+        elif m.group(7):
+            tokens.add(f"pct:{int(m.group(7))}")
+        elif m.group(8):
+            tokens.add("kw:ci")
+        elif m.group(9):
+            tokens.add("kw:ipcc")
+        elif m.group(10):
+            tokens.add("kw:ar6")
+        elif m.group(11) or m.group(12):
+            tokens.add(f"cat:{int(m.group(11) or m.group(12))}")
+    return tokens
+
+
+def _declared_target_tokens(target, redid=""):
+    tokens = set()
+    if target is not None:
+        sources = [(target.get("unchecked"), target.parts.get("不确定之处", ""))]
+        for lang, (_, parts) in (target.other or {}).items():
+            sources.append((target.fields.get(lang, {}).get("unchecked", ""), (parts or {}).get("不确定之处", "")))
+        for unchecked, uncert in sources:
+            lines = [unchecked] if unchecked else []
+            lines.extend(line for line, code in code_lines(uncert)[0]
+                         if not code and not line.lstrip().startswith(">"))
+            for line in lines:
+                if line and scope_limit_in_line(line):
+                    tokens |= _scope_tokens(_normalize_scope_text(line))
+    if redid:
+        text = _normalize_scope_text(redid)
+        for sent in re.split(r"[。！？!?\n]+", text):
+            if TARGET_NONCLAIM.search(sent):
+                tokens |= _scope_tokens(sent)
+    return tokens
+
+
+def scope_limit_in_line(line, target_tokens=None, *, in_uncertainties=False):
+    text = _normalize_scope_text(line)
+    pos = 0
+    while True:
+        match = LIMITED_SCOPE.search(text, pos)
+        if not match:
+            return False
+        m_text = match[0]
+        m_start, m_end = match.start(), match.end()
+        pos = m_end
+        # If a branch starting with 原稿/原记录/附件中 bled across a comma after an
+        # independence verb (e.g. 未运行原记录代码，...，未核对 ...), re-scan after the comma.
+        if m_text.startswith(("原稿", "原记录", "附件中")) and "," in m_text:
+            s_lo, _ = _span_bounds(text, m_start, m_end, "。；;！？!?\n")
+            if INDEP_PREFIX.search(text[s_lo:m_start]):
+                pos = m_start + m_text.index(",") + 1
+                continue
         # Only exempt an explicitly unexecuted proposal in this clause.
         # Continue looking for omissions in the rest of the same line.
-        if (match[0].startswith(("不在", "未纳入", "排除在"))
-                and UNRUN_PLAN.search(text, max(0, match.start() - 64), match.start())):
+        if (m_text.startswith(("不在", "未纳入", "排除在"))
+                and UNRUN_PLAN.search(text, max(0, m_start - 64), m_start)):
             continue
         # A statement about what the target did not do is not itself a
         # limitation of the verification. Never cross into the next clause.
-        if TARGET_LIMIT.fullmatch(match[0]):
+        if TARGET_LIMIT.fullmatch(m_text):
             continue
+        c_lo, c_hi = _span_bounds(text, m_start, m_end, ",;。！？!?\n")
+        clause = text[c_lo:c_hi]
+        s_lo, s_hi = _span_bounds(text, m_start, m_end, "。！？!?\n")
+        sentence = text[s_lo:s_hi]
+        # Exempt unbuilt/unexecuted drafts or contracts when no other concrete item is listed.
+        if UNRUN_DRAFT.search(clause) and not CONCRETE_ITEM.search(clause):
+            continue
+        # Exempt references only to secondary citations or bibliographic page numbers.
+        if m_text.endswith("原文") and ZH_CITED_ORIG.search(text[m_end:]):
+            continue
+        if EN_PAPER_REFS.search(text[m_end:c_hi]):
+            continue
+        if PAGE_NUM_OBJ.match(text[m_end:c_hi]):
+            continue
+        # Exempt when the same sentence explicitly states the target itself omitted/did not judge it.
+        if TARGET_NONCLAIM.search(sentence):
+            continue
+        # In Uncertainties, exempt restatements of concrete boundaries already declared by the target.
+        if in_uncertainties and target_tokens and not TARGET_REF.search(clause):
+            c_tokens = _scope_tokens(clause)
+            if c_tokens and c_tokens <= target_tokens:
+                continue
         return True
-    return False
 
 
-def limited_scope(title, redid, parts):
+def limited_scope(title, redid, parts, target=None):
     """Locate the first lead without quoting untrusted Markdown in a public comment."""
     if scope_limit_in_line(title):
         return tr("标题", "title")
     if scope_limit_in_line(redid):
         return "redid"
+    target_tokens = _declared_target_tokens(target, redid)
     for section, en in (("研究过程", "Method"), ("依据", "Evidence"), ("不确定之处", "Uncertainties")):
+        in_uncert = (section == "不确定之处")
         for i, (line, code) in enumerate(code_lines(parts.get(section, ""))[0], 1):
-            if not code and not line.lstrip().startswith(">") and scope_limit_in_line(line):
+            if (not code and not line.lstrip().startswith(">")
+                    and scope_limit_in_line(line, target_tokens, in_uncertainties=in_uncert)):
                 return tr(f"“{section}”第 {i} 行", f"{en}, line {i}")
 
 
@@ -607,7 +737,7 @@ def check_verification(x, old, say, human):
                    "Submit unfinished work on a question as follow-up research"))
         return
     if coverage == "full":
-        where = limited_scope(x.title, x.get("redid"), x.parts)
+        where = limited_scope(x.title, x.get("redid"), x.parts, target=old)
         if where:
             human(scope_conflict(where))
     for k in ("about", "result", "redid", "coverage", "unchecked", "disagreement"):

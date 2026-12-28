@@ -270,7 +270,9 @@ def page_errors(route, dom):
     """Check the rendered route, excluding the navigation, footer and dialogs."""
     match = re.search(r"<main\b[^>]*>(.*?)</main>", dom, re.S)
     body = match[1] if match else ""
-    markers = {"home": "<canvas", "topics": 'href="#topic/pool"', "library": 'id="items"',
+    markers = {"map": 'id="starInfo"', "tasks": 'id="work"', "ai": 'id="instruction"',
+               "reviews": 'id="reviewRows"', "community": 'id="contrib"', "person": 'id="profileMain"',
+               "home": "<canvas", "topics": 'href="#topic/pool"', "library": 'id="items"',
                "lab": 'id="experiment"', "about": "<h2>", "topic": 'id="topicBody"'}
     # Loading placeholders and unavailable() have text, but no route-specific content.
     if not re.search(r"<h1\b[^>]*>.+?</h1>", body, re.S) or markers[route.split("/")[0]] not in body:
@@ -340,7 +342,12 @@ def browser_check(site, topics, shots):
         errors.extend(cover_errors(site, origin, flags))
         flags.append("--virtual-time-budget=8000")
         labs = ["lab/" + name for name in ("wind", "math", "ice", "oracle", "transit")]
-        for route in ["home", "topics", "library", "lab", "about"] + labs + [f"topic/{t}" for t in topics]:
+        routes = ["home", "topics", "library", "lab", "about", "tasks", "ai", "reviews", "community", "map"]
+        index = json.loads((site / "research.json").read_text(encoding="utf-8"))
+        author = next((r["by_id"] for r in index["records"] if r.get("by_id")), None)
+        if author:
+            routes.append(f"person/{author}")
+        for route in routes + labs + [f"topic/{t}" for t in topics]:
             result = subprocess.run(flags + ["--dump-dom", f"{base}#{route}"], capture_output=True,
                                     text=True, encoding="utf-8", timeout=90)
             if result.returncode:
@@ -362,7 +369,7 @@ def browser_check(site, topics, shots):
 def check(browser=False, shots=None):
     errors, notes = [], []
     if shutil.which("node"):
-        for script in (JS, JS.with_name("lab.js")):
+        for script in sorted(JS.parent.glob("*.js")):
             r = subprocess.run(["node", "--check", str(script)], capture_output=True, text=True)
             if r.returncode:
                 errors.append(script.name + ": " + r.stderr.strip())

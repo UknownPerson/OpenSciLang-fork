@@ -1,7 +1,7 @@
 'use strict';
 // Run the Journal with an in-memory index. No browser, network or third-party packages.
 const assert = require('node:assert/strict');
-const fs = require('node:fs');
+const journal = require('./journal_bundle');
 const vm = require('node:vm');
 
 const entry = (id, title, by = 'Ada', problem = 'ice', status = '研究中') =>
@@ -15,7 +15,7 @@ const records = [
 const element = () => ({ value: '', innerHTML: '', focus() { this.focused = true; } });
 const pageInput = element(), dialogInput = element(), dialogResults = element(), showAll = element();
 const dialog = {
-  ...element(), showModal() { this.open = true; }, close() { this.open = false; },
+  ...element(), setAttribute() {}, showModal() { this.open = true; }, close() { this.open = false; },
   querySelector: (q) => q === '.search input' ? dialogInput : null,
 };
 const results = { insertAdjacentHTML(_, html) { this.innerHTML += html; } };
@@ -40,7 +40,7 @@ const document = {
 const location = { hash: '#library' };
 const history = { replaceState(state, _, url) { this.state = state; if (url) location.hash = url; } };
 const window = { addEventListener: document.addEventListener, scrollTo(_, y) { this.scrollY = y; } };
-vm.runInNewContext(fs.readFileSync('docs/site/journal/journal.js', 'utf8'), {
+vm.runInNewContext(journal, {
   document, location, history, window, URLSearchParams,
 });
 

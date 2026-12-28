@@ -157,8 +157,9 @@ def build(out):
     images = {p.stem: p.read_bytes() for p in (SITE / "art/photo").glob("*.webp")}
     html, css, js = [read(SOURCE / name) for name in ("index.html", "journal.css", "journal.js")]
     # Serve the same bundle and CSP-protected code in both editions.
-    css += "\n" + read(SOURCE / "lab.css")
-    js = read(SOURCE / "lab.js") + "\n" + js
+    css = "\n".join([css, read(SOURCE / "lab.css"), read(SOURCE / "profiles.css")])
+    modules = ("lab.js", "sky.js", "profiles.js", "tasks.js")
+    js = "\n".join([read(SOURCE / name) for name in modules] + [js])
     site = out / "site"
     # Each build uses a new output directory, so previously hidden records cannot linger.
     if site.exists() and any(site.iterdir()):

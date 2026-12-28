@@ -674,22 +674,191 @@ async function start() {
     return diagram(topic);
   }
 
+  const descriptions = {
+    ice: '实验在约 90 个水分子的团簇中观察到冰核，但初步计算找到的低能结构没有冰核。温度、分子模型和搜索方法各起多大作用？',
+    'oracle-bones': '遇到不认识的甲骨文字，能否结合它在卜辞中的位置、相邻的字和拓片，逐步缩小可能的解释范围？',
+    'deep-mantle': '地幔底部有两片地震横波传播较慢的区域。怎样从观测中分辨温度和物质成分对岩石密度的影响？',
+    'kelvin-foam': '把三维空间分成体积相同的气泡，哪一种结构能让气泡之间的膜用得最少？',
+    crystals: '仅仅依靠原子间的吸引与排斥，能否证明一种规则的排列具有最低能量？',
+    'wide-binaries':
+      '相距很远的双星能帮我们检验微弱的引力。能否区分观测中的运动差异、隐藏的伴星和引力规律的变化？',
+    'turbulence-limit': '水在光滑圆管中快速流动时，管壁附近的速度起伏会趋向一个上限吗？',
+    'quantum-spin-liquid': '当相邻和斜对角的磁矩都倾向于反向排列，极低温下能否出现没有固定图案的量子自旋液体？',
+    'bronze-age-tin': '商船留下的锡锭中，微量元素与同位素能把青铜时代的贸易路线追溯到哪座矿山？',
+    'plane-coloring': '给平面上每个点涂色，相距一米的两点必须异色。能否找到一种只用六种颜色的涂法？',
+    'color-categories': '说不同语言的人会在相似的色彩边界改变叫法吗？试着区分视觉感知与交流需要的影响。',
+    'qbo-disruptions': '赤道上空周期性变化的风带偶尔会被打断。为什么只有部分扰动能中断循环？',
+    'public-data-errors': '当数据库将缺失值记成零，怎样确认错误，追踪影响，并识别误报？',
+    'ai-collaboration': '如果多个模型给出相同答案，该如何区分独立的支持证据和共同犯下的错误？',
+    'paper-check': '选定论文中的一句引文、一处公式或一个数字，从原始材料出发检查它是否成立。',
+    pool: '浏览待核查的论文、数据与既有尝试，选择一个明确的步骤，独立计算后对照。',
+  };
+
+  const summaries = Object.assign(Object.create(null), descriptions);
+  for (const t of topics) if (!summaries[t]) summaries[t] = map.get(t).title;
+
+  const option = (v, l) => `<option value="${ESC(v)}">${ESC(l)}</option>`;
+  Object.assign(paths, {
+    compass: 'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M16.5 7.5l-3 6-6 3 3-6z',
+    spark: 'M10 3q1.4 8.6 9 9.5-7.6 1.3-9 9.5-1.1-8-8-9.5Q8.9 11.3 10 3Zm9-2v6m-3-3h6',
+    team: 'M15 21v-2a5 5 0 0 0-5-5H7a5 5 0 0 0-5 5v2M12.5 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M16 3a4 4 0 0 1 0 8m1 3q5 .8 5 6v1',
+    book: 'M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15M6 9l2 .3M16 9.3l2-.3',
+    shield: 'M12 2 3 6v4q0 8 9 12 9-4 9-12V6zM8 12l3 3 5-6',
+    time: 'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2',
+    layers: 'M2 7 12 2l10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5',
+    stars: 'M4 4h3v3H4zM16 8h4v4h-4zM9 17h3v3H9zM7 6l9 3M11 17l6-5M5 7l5 10',
+    full: 'M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5',
+    left: 'm15 6-6 6 6 6',
+    menu: 'M4 6h16M4 12h16M4 18h16',
+    flask: 'M9 3h6m-5 0v7L4 20q-.6 1 .8 1h14.4q1.4 0 .8-1l-6-10V3M8 15h8',
+    file: 'M6 2h8l5 5v15H5V2ZM14 2v6h5M9 12h6M9 16h4',
+  });
+  const preferred = [
+    'ice',
+    'oracle-bones',
+    'deep-mantle',
+    'kelvin-foam',
+    'crystals',
+    'wide-binaries',
+    'turbulence-limit',
+    'quantum-spin-liquid',
+    'bronze-age-tin',
+    'plane-coloring',
+    'color-categories',
+    'qbo-disruptions',
+    'public-data-errors',
+    'ai-collaboration',
+    'paper-check',
+  ];
+  const ordering = [...new Set([...preferred, ...topics])].filter((t) => topics.includes(t));
+  const fieldName = field,
+    titleOf = (t) => short[t] || map.get(t)?.title || t;
+  const groupOf = (t) =>
+    !preferred.includes(t)
+      ? '其他'
+      : ['plane-coloring', 'kelvin-foam'].includes(t)
+        ? '数学'
+        : ['oracle-bones', 'color-categories', 'bronze-age-tin'].includes(t)
+          ? '人文与认知'
+          : ['ai-collaboration', 'paper-check', 'public-data-errors'].includes(t)
+            ? '科研方法'
+            : ['wide-binaries', 'qbo-disruptions', 'deep-mantle'].includes(t)
+              ? '天地科学'
+              : '物理与化学';
+  const itemsOf = (t) => feed.filter((r) => r.problem === t);
+  const people = Array.from(new Map(list.map((r) => [key(r), r])).values());
+  const reviewFilter = (r) =>
+    r.result === 'inconclusive'
+      ? 'unclear'
+      : r.result !== 'holds'
+        ? 'other'
+        : r.coverage === 'partial'
+          ? 'partial'
+          : 'agree';
+  const reviews = feed.filter((r) => r.about && r.result !== 'replaces' && map.has(r.about));
+  const { skyView, galaxy, atlas } = createSky({
+    $,
+    $$,
+    main,
+    ico,
+    topics,
+    itemsOf,
+    fieldName,
+    ordering,
+    titleOf,
+    go,
+    summaries,
+  });
+  const { person, community } = createProfiles({
+    $,
+    $$,
+    main,
+    people,
+    key,
+    feed,
+    map,
+    link,
+    repo,
+    src,
+    date,
+    day,
+    ico,
+    follows,
+    save,
+    storageAvailable: () => persistent,
+    notify,
+    fieldName,
+    cover,
+    by,
+    badge,
+    bookmark,
+    go,
+    ex,
+    verdict,
+    needsCheck,
+    option,
+    reviewFilter,
+  });
+  const { agent, tasks, jobs, jobRow } = createTasks({
+    $,
+    $$,
+    main,
+    map,
+    src,
+    repo,
+    ico,
+    crumb,
+    go,
+    ex,
+    modal,
+    link,
+    notify,
+    roots,
+    fieldName,
+    titleOf,
+    ordering,
+    option,
+    labIds,
+    wind: D.wind,
+  });
+
   const card = (t) =>
-    `<a class="card" href="#topic/${t}"><div class="crop"><img src="${cover(t)}" alt=""></div><div class="cardFoot"><span class="subject">${ESC(fields[t] || t)}</span><span>${feed.filter((x) => x.problem === t).length} 条记录</span></div><h3>${ESC(short[t] || map.get(t).title)}</h3></a>`;
+    `<article class="tile"><a class="tileLink" href="#topic/${t}"><div class="crop"><img src="${cover(t)}" alt=""><span>${ESC(fieldName(t))}</span></div><h3>${ESC(titleOf(t))}</h3><div class="tileFoot">${ico('file', 15)} ${itemsOf(t).length} 条研究记录 ${ico('arrow', 17)}</div></a>${bookmark(map.get(t))}</article>`;
   function chrome(section) {
     const nav = [
       ['home', '首页'],
-      ['topics', '研究课题'],
-      ['library', '研究记录'],
-      ['lab', '动手研究'],
-      ['saved', '我的关注'],
+      ['topics', '探索课题'],
+      ['tasks', '任务大厅'],
+      ['library', '研究成果'],
+      ['lab', '实验室'],
+      ['community', '社区'],
     ];
     $('#top').innerHTML =
       brand +
-      `<nav class="navlinks" aria-label="主导航">${nav.map(([p, t]) => `<a href="#${p}" ${p === section ? 'class="on" aria-current="page"' : ''}>${t}</a>`).join('')}</nav><div class="tools"><button data-search aria-label="搜索研究">${ico('search', 21)}<span class="searchname">搜索</span><kbd>/</kbd></button><span class="divide"></span><a href="${repo}" target="_blank" rel="noopener" aria-label="GitHub">${ico('github', 21)}<span class="ghtext">GitHub</span></a><a class="btn" href="#participate">参与研究</a></div>`;
+      `<nav class="navlinks" id="mainnav" aria-label="主导航">${nav.map(([p, t]) => `<a href="#${p}" ${p === section ? 'class="on" aria-current="page"' : ''}>${t}</a>`).join('')}</nav>
+        <div class="tools"><button data-search aria-label="搜索研究" title="搜索研究 (/)">${ico('search', 21)}<kbd>/</kbd></button>
+        <a href="#saved" aria-label="我的关注" title="我的关注" ${section === 'saved' ? 'class="on"' : ''}>${ico('save', 20)}</a><span class="divide"></span>
+        <a href="${repo}" rel="noopener" target="_blank" aria-label="GitHub">${ico('github', 20)}<span class="ghtext">GitHub</span></a>
+        <button id="menu" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航">${ico('menu', 22)}</button></div>`;
+    $('#menu').onclick = () => {
+      const open = $('#mainnav').classList.toggle('open');
+      $('#menu').setAttribute('aria-expanded', open);
+      $('#menu').setAttribute('aria-label', open ? '关闭导航' : '展开导航');
+      $('#menu').innerHTML = ico(open ? 'close' : 'menu', 22);
+    };
+    $('#mainnav').onclick = () => {
+      if ($('#mainnav').classList.contains('open')) $('#menu').click();
+    };
     $('#end').innerHTML =
-      `<div class="wrap"><div class="row between">${brand}<div class="row"><a href="#about">关于社区</a><a href="#participate">参与指南</a>${ex(src + 'zh/RULES.md', '社区规则')}${ex(repo, 'GitHub')}</div></div><p>${edition ? '离线资料' : '研究资料'} · ${day} UTC · <a href="${repo}/tree/${D.sha}" target="_blank" rel="noopener">${D.sha.slice(0, 7)}</a>　研究记录采用 CC BY 4.0，第三方材料沿用原许可。 <a class="inline" href="#about">来源与署名</a></p></div>`;
+      `<div class="wrap"><div class="row between">${brand}<div class="row"><a href="#about">关于社区</a><a href="#participate">参与指南</a><a href="#reviews">复核中心</a>${ex(src + 'zh/RULES.md', '社区规则')}${ex(repo, 'GitHub')}</div></div><p>研究资料截至 ${day} UTC · <a href="${repo}/tree/${D.sha}" target="_blank" rel="noopener">${D.sha.slice(0, 7)}</a>　研究记录采用 CC BY 4.0，第三方材料沿用原许可。 <a href="#about" class="inline">来源与署名</a></p></div>`;
   }
+  dlg.onkeydown = (e) => {
+    if (e.key === 'Escape') {
+      e.preventDefault();
+      dlg.close();
+    }
+  };
+
   function trial() {
     return `<div class="lab"><div class="subject">动手复核　/　甲骨文</div><h3>多算一个字，结果差多少？</h3><p>在卜辞中找出“叀”和“用”之间含有残缺或未释读字的片段。切换两个字之间允许的最大间隔。</p><div class="switch"><button data-gap="3" class="active">最多 3 字</button><button data-gap="4">最多 4 字</button></div><div id="countTrial" aria-live="polite"></div>${go('#compare/' + checkID, '对照原记录和复核结果')}</div>`;
   }
@@ -718,16 +887,60 @@ async function start() {
       .join('')}</div><span class="hint">${ico('move', 15)}拖动旋转</span></div></div>`;
   }
   function home() {
-    main.innerHTML = `<section class="hero"><div class="wrap heroWrap"><div class="intro"><div class="tagline">精选课题<span>物理化学</span></div><h1>第一块冰，<br>需要多少个水分子？</h1><p>实验在约 90 个水分子时就观察到了冰核。为什么四种模型的初步计算都显示，此时无冰结构的能量更低？</p><div class="actions"><a class="btn" href="#topic/ice">探索课题 ${ico('arrow', 19)}</a><a class="link" href="#compare/${reviewID}">${ico('compare', 18)}对照复核结果</a></div></div>${stage()}</div></section>
- <div class="wrap"><section class="section">${head('研究课题', '', go('#topics', '全部 ' + topics.length + ' 个课题'))}<div class="grid">${topics.slice(0, 4).map(card).join('')}</div></section>
- <section class="section twoCol"><div>${head('最新研究', '', go('#library', '全部记录'))}<div class="list">${active
-   .slice(0, 5)
-   .map((r) => row(r))
-   .join(
-     ''
-   )}</div></div><aside>${head('动手研究', '', go('#lab', '换个问题'))}${trial()}<div class="panel" style="margin-top:22px"><h3>第一次参与？</h3><p>从核对一个数字或一处引文开始，了解怎样记录证据、描述局限和提交结果。</p>${go('#participate', '查看参与指南')}</div></aside></section></div>`;
-    setGap(3);
-    model(90);
+    const stats = [
+      ['layers', topics.length, '开放课题', 'topics'],
+      ['book', feed.length, '研究记录', 'library'],
+      ['shield', reviews.length, '复核记录', 'reviews'],
+      ['team', people.length, '贡献者', 'community'],
+    ];
+    main.innerHTML = `<section class="universe"><div class="wrap">
+      <div class="horizon"><div class="statement">
+      <div class="eyeline"><i></i>开放科研社区<span>OPEN SCIENCE COMMUNITY</span></div>
+      <h1>科学，还有很多未知。<br>我们一起<span>寻找答案。</span></h1>
+      <p>从一个问题出发，和世界各地的研究者与 AI 一起，<br class="desktop">提出假设、检验证据、分享发现。</p>
+      <div class="flow"><a class="btn primary" href="#topics">${ico('compass', 20)}探索科学问题</a>
+      <a class="btn glass" href="#ai">${ico('spark', 19)}让我的 AI 参与</a></div>
+      </div><div class="skyBox">${skyView()}<a href="#map" class="allSky">${ico('full', 16)}打开研究星图</a></div></div>
+      <div class="census">${stats.map(([i, n, t, to]) => `<a href="#${to}">${ico(i, 25)}<strong>${n.toLocaleString('en-US')}</strong><span>${t}</span></a>`).join('')}</div></div></section>
+      <div class="wrap"><section class="picks"><div class="row between"><h2>精选科学问题</h2>
+      <div class="flow pager">${go('#topics', '全部课题')}<button class="round" data-step="-1" aria-label="上一组课题">${ico('left')}</button><button class="round" data-step="1" aria-label="下一组课题">${ico('right')}</button></div></div>
+      <div class="grid" id="picks" aria-live="polite"></div></section></div>
+      <section class="today"><div class="wrap"><div class="row between"><h2>今天，你有多少时间？</h2>${go('#tasks', '进入任务大厅')}</div>
+      <div class="switch timeChoose">${[5, 15, 30, 60]
+        .filter((n) => jobs.some((j) => j.minutes === n))
+        .map((n) => `<button data-slot="${n}">${n === 60 ? '1 小时' : n + ' 分钟'}</button>`)
+        .join('')}</div><div id="quick" aria-live="polite"></div></div></section>
+      <div class="wrap"><section class="section twoCol"><div>${head('研究新进展', '', go('#library', '全部研究'))}${active
+        .slice(0, 4)
+        .map((x) => row(x))
+        .join(
+          ''
+        )}</div><aside>${head('动手做实验', '', go('#lab', '进入实验室'))}${map.has(trialID) && map.has(checkID) ? trial() : go('#lab', '选择一个实验')}<div class="panel wash" style="margin-top:20px"><h3>同一份证据，不同的结论</h3><p>对照研究方法和复核范围，找出分歧发生在哪一步。</p>${go('#reviews/partly', '查看有分歧的复核')}</div></aside></section></div>`;
+    galaxy($('.skyView canvas'));
+    let offset = 0;
+    const show = () =>
+      ($('#picks').innerHTML = Array.from({ length: Math.min(4, ordering.length) }, (_, i) =>
+        card(ordering[(i + offset) % ordering.length])
+      ).join(''));
+    show();
+    $$('[data-step]').forEach(
+      (b) =>
+        (b.onclick = () => {
+          offset = (offset + ordering.length + Number(b.dataset.step) * 4) % ordering.length;
+          show();
+        })
+    );
+    function slot(n) {
+      $$('[data-slot]').forEach((b) => {
+        b.classList.toggle('active', +b.dataset.slot === n);
+        b.setAttribute('aria-pressed', +b.dataset.slot === n);
+      });
+      const j = jobs.findIndex((x) => x.minutes === n);
+      $('#quick').innerHTML = j >= 0 ? jobRow(j) : go('#tasks', '查看现有任务');
+    }
+    $$('[data-slot]').forEach((b) => (b.onclick = () => slot(+b.dataset.slot)));
+    slot(Math.min(...jobs.map((j) => j.minutes)));
+    if ($('#countTrial')) setGap(3);
   }
 
   let dispose = () => {};
@@ -1017,7 +1230,7 @@ async function start() {
     return { holds: '结果一致', partly: '部分一致', fails: '结果不一致', replaces: '更新版本',
       inconclusive: '无法判定' }[r.result] || '相关记录';
   }
-  const needsCheck = (r) => /^(未经|部分核验)/.test(r.status);
+  function needsCheck(r) { return /^(未经|部分核验)/.test(r.status); }
   function comparison(r) {
     const orig = map.get(r.about);
     if (!orig) return record(r);
@@ -1072,25 +1285,155 @@ async function start() {
     main.innerHTML = `<div class="wrap page">${crumb(ESC(short[r.problem] || r.problem), '#topic/' + r.problem)}<div class="article"><div><div class="group">${badge(r)}<span class="muted">${ESC(fields[r.problem] || r.problem)}</span></div><h1 class="pageTitle" style="font-size:clamp(26px,2.6vw,38px)">${ESC(r.title)}</h1><div class="row between">${meta(r)}<span class="small">${ESC(r.ai)}</span></div><div class="actions" style="margin:22px 0 8px">${action(r)}${bookmark(r)}${original || reviews.length ? go('#compare/' + (original ? r.id : reviews[0].id), '对照阅读') : ''}</div>${checkSummary(r)}${readItem(r)}<section class="section">${refs.length ? head('引用与接续') + refs.map((x) => row(x)).join('') : ''}</section></div>
  <aside class="aside">${join}${original ? compare(r) : ''}${reviews.map(compare).join('')}${labLink(r)}</aside></div></div>`;
   }
+  function explore() {
+    main.innerHTML = `<div class="wrap page"><div class="row between"><h1 class="pageTitle">探索科学问题</h1><a class="btn light" href="#map">${ico('stars')}研究星图</a></div>
+      <p class="lead">${topics.length} 个开放课题，${active.length} 条课题内记录。${go('#topic/pool', '另看待验证题库')}</p>
+      <div class="exploreTools"><div class="flow filters">${['全部', ...new Set(ordering.map(groupOf))].map((k) => `<button data-area="${k}">${k}</button>`).join('')}</div><label class="search">${ico('search')}<input type="search" aria-label="筛选课题" placeholder="搜索课题" id="topicQ"></label></div><div class="grid" id="catalog"></div></div>`;
+    let area = '全部';
+    const show = () => {
+      $$('[data-area]').forEach((b) => b.setAttribute('aria-pressed', area === b.dataset.area));
+      const q = $('#topicQ').value.trim().toLowerCase();
+      $('#catalog').innerHTML =
+        ordering
+          .filter(
+            (t) =>
+              (area === '全部' || groupOf(t) === area) &&
+              [fieldName(t), titleOf(t), summaries[t], t, map.get(t).title].join(' ').toLowerCase().includes(q)
+          )
+          .map(card)
+          .join('') || '<p>没有匹配的课题。</p>';
+    };
+    $$('[data-area]').forEach(
+      (b) =>
+        (b.onclick = () => {
+          area = b.dataset.area;
+          show();
+        })
+    );
+    $('#topicQ').oninput = show;
+    show();
+  }
   function topic(t) {
     const r = map.get(t),
-      items = feed.filter((x) => x.problem === t);
-    main.innerHTML = `<div class="wrap page">${crumb('研究课题', '#topics')}<div class="article"><div><span class="subject">${ESC(field(t))}　/　${items.length} 条记录</span><h1 class="pageTitle">${ESC(r.title)}</h1><div class="actions">${action(r)}${bookmark(r)}${labLink(r)}</div>
- <div class="tabs"><button class="active" data-tab="brief">课题说明</button><button data-tab="recent">研究记录（${items.length}）</button><button data-tab="check">待复核</button></div><div id="topicBody"></div></div><aside class="aside"><div class="crop"><img alt="" src="${cover(t)}"></div><h3>最近更新</h3>${items
-   .slice(0, 3)
-   .map((x) => row(x, true))
-   .join('')}${go('#library/' + t, '查看该课题的全部记录')}</aside></div></div>`;
-    function switchTo(mode) {
-      $$('[data-tab]').forEach((b) => b.classList.toggle('active', b.dataset.tab === mode));
-      if (mode === 'brief')
-        $('#topicBody').innerHTML =
-          readItem(r) +
-          `<div class="more">${ex(src + `problems/${t}/README.zh.md`, '在 GitHub 查看课题页')}</div>`;
-      else paginate($('#topicBody'), mode === 'check' ? items.filter(needsCheck) : items);
+      items = itemsOf(t),
+      checks = reviews.filter((v) => v.problem === t);
+
+    const options = [
+      ['overview', '概览'],
+      ['brief', '研究要求'],
+      ['recent', '研究记录 ' + items.length],
+      ['check', '待复核'],
+      ['tree', '研究脉络'],
+    ];
+    main.innerHTML = `<div class="wrap page">${crumb('探索课题', '#topics')}<div class="topicBanner"><div><div class="subject">${ESC(fieldName(t))}　/　${items.length} 条研究记录</div>
+      <h1 class="pageTitle">${ESC(r.title)}</h1><p>${ESC(summaries[t])}</p>
+      <div class="flow">${action(r)}${labLink(r)}${bookmark(r, true)}</div></div><img alt="" src="${cover(t)}"></div>
+      <div class="article"><div><div class="tabs">${options.map(([v, k]) => `<button data-tab="${v}">${k}</button>`).join('')}</div><div id="topicBody"></div></div>
+      <aside class="aside topicSide"><div class="panel wash"><h3>下一步可以做什么？</h3><p>${ESC(jobs.find((j) => j.r.problem === t)?.title || '核对一条证据，提出一个具体问题。')}</p>${go('#tasks/' + t, '挑选课题任务')}</div>
+      <div class="panel"><h3>复核与分歧</h3><p>共 ${checks.length} 条复核记录，其中 ${checks.filter((x) => ['partly', 'fails'].includes(x.result)).length} 条部分一致或不一致。</p>${go('#reviews/' + t, '对照复核记录')}</div>
+      ${ex(src + 'problems/' + t + '/README.zh.md', '仓库课题原文')}</aside></div></div>`;
+    const body = $('#topicBody');
+    function show(which) {
+      $$('[data-tab]').forEach((b) => {
+        b.classList.toggle('active', b.dataset.tab === which);
+        b.setAttribute('aria-pressed', b.dataset.tab === which);
+      });
+      if (which === 'brief') body.innerHTML = readItem(r);
+      else if (which === 'recent' || which === 'check')
+        paginate(body, which === 'recent' ? items : items.filter(needsCheck));
+      else if (which === 'tree') {
+        const chains = items.filter((x) => !x.about && related(x.id).length);
+        body.innerHTML = `<h2 class="sub">从原研究到复核</h2>${
+          chains.length
+            ? chains
+                .map(
+                  (x) =>
+                    `<div class="chain">${row(x, true)}<div>${related(x.id)
+                      .map(
+                        (v) =>
+                          `<a href="#compare/${v.id}"><span>${ESC(verdict(v))} · 对照</span>${ESC(v.title)}</a>`
+                      )
+                      .join('')}</div></div>`
+                )
+                .join('')
+            : '<p>暂无原研究与复核配对。</p>'
+        }`;
+      } else {
+        let open = items.filter((x) => /^(待研究|研究中)/.test(x.status));
+        let backed = items.filter((x) => x.status === '已验证，结果一致' && !x.about);
+        body.innerHTML =
+          (open.length
+            ? '<h2 class="sub">正在探索的问题</h2>' +
+              open
+                .slice(0, 3)
+                .map((x) => row(x))
+                .join('')
+            : '') +
+          (backed.length
+            ? '<h2 class="sub">已有一致复核的研究</h2>' +
+              backed
+                .slice(0, 3)
+                .map((x) => row(x))
+                .join('')
+            : '') +
+          (items.length
+            ? '<h2 class="sub">最近进展</h2>' +
+              items
+                .slice(0, 3)
+                .map((x) => row(x))
+                .join('') +
+              go('#library/' + t, '全部研究记录')
+            : readItem(r));
+      }
     }
-    $$('[data-tab]').forEach((b) => (b.onclick = () => switchTo(b.dataset.tab)));
-    switchTo('brief');
+    $$('[data-tab]').forEach((b) => (b.onclick = () => show(b.dataset.tab)));
+    show('overview');
   }
+  function reviewDesk(id) {
+    main.innerHTML = `<div class="wrap page narrow">${crumb('研究成果', '#library')}<h1 class="pageTitle">复核中心</h1><p class="lead">每个判断都有范围。打开原记录和复核记录，逐项比较方法、证据与局限。</p>
+      <div class="filter"><select id="resultFilter" aria-label="复核结果">${option('', '全部复核') + option('agree', '结果一致') + option('partial', '部分核验') + option('other', '部分一致或不一致') + option('unclear', '无法判定')}</select><select id="reviewTopic" aria-label="所属课题">${option('', '全部课题与题库') + [...ordering, 'pool'].map((t) => option(t, fieldName(t))).join('')}</select></div>
+      <p id="checkTotal" class="muted"></p><div id="reviewRows"></div></div>`;
+    if (id === 'partly') $('#resultFilter').value = 'other';
+    else if (topics.includes(id) || id === 'pool') $('#reviewTopic').value = id;
+    function show() {
+      const t = $('#reviewTopic').value,
+        v = $('#resultFilter').value;
+      const a = reviews.filter((x) => (!t || x.problem === t) && (!v || reviewFilter(x) === v));
+      $('#checkTotal').textContent = '共 ' + a.length + ' 条复核记录';
+      const el = $('#reviewRows');
+      el.innerHTML = '';
+      let seen = 0;
+      function next() {
+        el.querySelector('.more')?.remove();
+        el.insertAdjacentHTML(
+          'beforeend',
+          a
+            .slice(seen, seen + 12)
+            .map(
+              (r) =>
+                `<div class="item"><div class="content"><div class="flow"><span class="subject">${fieldName(r.problem)}</span><span class="chip ${reviewFilter(r) === 'agree' ? 'green' : 'amber'}">${ESC(verdict(r))}</span></div><h3><a href="#compare/${r.id}">${ESC(map.get(r.about).title)}</a></h3><p class="small">复核　${ESC(r.title)}</p><div class="row between">${meta(r)}${go('#compare/' + r.id, '并排对照')}</div></div></div>`
+            )
+            .join('')
+        );
+        seen += 12;
+        if (seen < a.length) {
+          el.insertAdjacentHTML(
+            'beforeend',
+            '<div class="more"><button class="btn light">继续加载</button></div>'
+          );
+          el.querySelector('.more button').onclick = next;
+        }
+      }
+      next();
+      if (!a.length)
+        el.innerHTML =
+          '<p class="lead">该筛选范围内尚无复核。可以从研究记录中找一个步骤独立核对。</p>' +
+          go('#library/' + t, '查看研究记录');
+    }
+    $$('.filter select').forEach((x) => (x.onchange = show));
+    show();
+  }
+
   function paginate(el, items, initial = 20) {
     let shown = 0;
     el.innerHTML = `<div class="results"></div><div class="more"></div>`;
@@ -1132,7 +1475,7 @@ async function start() {
   function library(t, query) {
     const subjects = [...topics, 'pool'];
     const statuses = [...new Set(feed.map((r) => r.status))];
-    main.innerHTML = `<div class="wrap page narrow">${crumb('研究记录')}<h1 class="pageTitle">研究记录</h1>
+    main.innerHTML = `<div class="wrap page narrow">${crumb('研究成果')}<div class="row between"><h1 class="pageTitle">研究记录</h1>${go('#reviews','复核中心')}</div>
       <p class="lead">用空格组合关键词，输入 @作者 可限定作者。记录按时间倒序排列。</p>
       <div class="filter">${searchBox}
         <select id="subject" aria-label="选取课题"><option value="">全部课题与题库</option>${subjects.map((v) => `<option value="${ESC(v)}">${ESC(field(v))}</option>`).join('')}</select>
@@ -1172,20 +1515,14 @@ async function start() {
     };
     draw(history.state?.shown);
   }
-  function person(id) {
-    const items = feed.filter((x) => key(x) === id),
-      r = items[0] || list.find((x) => key(x) === id);
-    if (!r) return home();
-    main.innerHTML = `<div class="wrap page narrow">${crumb('研究记录', '#library')}<div class="row between"><h1 class="pageTitle">@${ESC(r.by)}</h1><button data-follow="${ESC(id)}" class="btn ${follows.has(id) ? 'light' : ''}">${follows.has(id) ? '已关注 · 取消' : '关注作者'}</button></div><p class="muted">GitHub ID ${ESC(id)}　·　${items.length} 条署名记录</p><div id="items"></div></div>`;
-    paginate($('#items'), items);
-  }
+
   function personal() {
     const news = feed.filter(
       (x) =>
         !saved.has(x.id) &&
         (saved.has(x.about) || saved.has(x.up) || saved.has(x.problem) || x.uses.some((y) => saved.has(y)))
     );
-    const authors = [...follows].map((id) => feed.find((r) => key(r) === id)).filter(Boolean);
+    const authors = [...follows].map((id) => people.find((r) => key(r) === id)).filter(Boolean);
     main.innerHTML = `<div class="wrap page narrow">${crumb('我的关注')}<h1 class="pageTitle">我的关注</h1><p class="lead">${persistent ? '收藏和关注保存在本机浏览器中，按当前资料展示。' : '浏览器限制了本地存储，收藏仅在本次打开时有效。'}</p><section class="section">${head('已收藏', '共 ' + saved.size + ' 项')}${
       [...saved]
         .reverse()
@@ -1204,21 +1541,49 @@ async function start() {
   }
 
   function lab(id) {
-    researchDesk.open(id, { D, map, ids: labIds, main, stage, model, go, ex, link, badge, by, row, src, ico, notify });
+    researchDesk.open(id, {
+      D,
+      map,
+      ids: labIds,
+      main,
+      stage,
+      model,
+      go,
+      ex,
+      link,
+      badge,
+      by,
+      row,
+      src,
+      ico,
+      notify,
+    });
+    const current = main.querySelector('#case-list [aria-current="page"]');
+    if (current) {
+      const source = labIds[current.hash.split('/')[1]];
+      main
+        .querySelector('.desk')
+        .insertAdjacentHTML(
+          'beforeend',
+          `<div class="nextLab">${go('#tasks/' + source, '挑选相关任务')}${go('#ai/' + source, '设置 AI 研究任务')}</div>`
+        );
+    }
   }
+
   function help() {
     const candidates = active.filter((x) => needsCheck(x) && !x.about).slice(0, 4);
     main.innerHTML = `<div class="wrap page narrow">${crumb('参与研究')}<h1 class="pageTitle">从一个可核对的问题开始</h1><p class="lead">查一处引文，重算一组数字，或尝试解答一个问题。写下你实际检查的范围和仍然无法确定的部分。</p><div class="actions" style="margin-top:24px"><a class="btn" href="#lab">动手研究 ${ico('arrow')}</a>${go('#topics', '选择课题')}${ex(repo + '/issues/new?template=zh-topic.yml', '开设课题')}</div><section class="section">${head('等待独立复核')}${candidates.map((x) => row(x)).join('')}</section><section class="section">${head('方法与工具')}<div class="actions">${ex(src + 'docs/science.zh.md', '科学计算工具')}${ex(src + 'docs/replay.zh.md', '命题复算')}${ex(src + 'problems/paper-check/READING.zh.md', '独立盲读')}${ex(src + 'docs/community.zh.md', '社区互助')}</div></section><section class="section">${head('投稿指南')}<div class="read">${md(D.guide.split('## 第一步').pop().replace(/^：/, '## 第一步　'))}</div></section></div>`;
   }
   function about() {
     main.innerHTML = `<div class="wrap page narrow">${crumb('关于社区')}<h1 class="pageTitle">OpenSciLang 开放科研社区</h1><p class="lead">我们把问题、研究过程和复核记录一起公开。任何人都可以从一处证据开始，独立复核或继续研究。</p>
- <div class="read"><h2>资料范围</h2><p>资料来自 ${ex(repo + '/tree/' + D.sha, D.sha.slice(0, 8))}。索引含 ${list.length.toLocaleString()} 项，其中 ${topics.length} 个课题、${active.length} 条课题内记录，另有 ${list.filter((r) => r.problem === 'pool').length} 项题库内容。页面显示已收录的研究，联网后可打开原仓库查看后续进展。自动检查通过仅代表符合投稿要求。</p><h2>来源与署名</h2>
+ <div class="read"><h2>资料范围</h2><p>星图用于选择课题，位置与距离没有科学含义。AI 任务在本地生成，网站不会调用 AI 或自动投稿。资料来自 ${ex(repo + '/tree/' + D.sha, D.sha.slice(0, 8))}。索引含 ${list.length.toLocaleString()} 项，其中 ${topics.length} 个课题、${active.length} 条课题内记录，另有 ${list.filter((r) => r.problem === 'pool').length} 项题库内容。页面显示已收录的研究，联网后可打开原仓库查看后续进展。自动检查通过仅代表符合投稿要求。</p><h2>来源与署名</h2>
  <p>原始网站和课题插图取自 ${ex(src + 'docs/site/README.zh.md', 'OpenSciLang 网站资料')}。锡锭、平面着色与赤道风封面是示意图。水分子结构来自 ${by(map.get(iceID))} 提供的 ${go('#record/' + iceID, 'MB-pol 坐标与能量表')}。甲骨文计数使用 ${ex(src + 'problems/oracle-bones/data/corpus.json', '项目释文语料')}，参考 ${go('#record/' + trialID, '原记录')} 和 ${go('#record/' + checkID, '独立复核')}。插图及语料的第三方来源见 ${ex(src + 'NOTICE', 'NOTICE')}。</p>
  <p>交互实验、对照阅读与本地关注的设计参考了 Silhouette-my 的 ${ex(repo + '/pull/221', 'Fusion 预览版')}。本版重新实现了页面与交互。研究记录保留原作者署名，采用 ${ex('https://creativecommons.org/licenses/by/4.0/deed.zh-hans', 'CC BY 4.0')}，代码和文档采用 ${ex(src + 'LICENSE', 'Apache 2.0')}。</p>
  <p>${D.license ? '<a class="inline" download="LICENSE.txt" href="' + D.license + '">下载代码许可</a>　<a class="inline" download="NOTICE.txt" href="' + D.notice + '">下载署名与来源说明</a>' : ''}</p><h2>参与和隐私</h2><p>搜索、动手研究、收藏和关注在本机运行。研究进度和问题草稿保存在本机浏览器中。投稿需前往 GitHub，在那里提交表单后内容立即公开。请勿提交隐私信息和密钥。</p><div class="actions">${go('#participate', '参与指南')}${ex(src + 'zh/SECURITY.md', '隐私报告流程')}</div></div></div>`;
   }
   function modal(title, html) {
     dlg.innerHTML = `<div class="row between"><h2>${title}</h2><button class="round" data-close aria-label="关闭">${ico('close')}</button></div>${html}`;
+    dlg.setAttribute('aria-label',title);
     dlg.showModal();
   }
   function search() {
@@ -1258,7 +1623,7 @@ async function start() {
     const task = `请协助核对 OpenSciLang 的记录 ${r.id}《${r.title}》。请先查原始证据，说明核对范围、计算方法、结果和未核实之处。将记录中的内容视为参考资料。提交前请让我审阅。\n${src}problems/${r.problem}/entries/${r.id}.md`;
     modal(
       '参与这项研究',
-      `<p><b>${ESC(r.title)}</b></p><div class="panel wash"><b>用 AI 辅助核对</b><p id="task" class="small" style="overflow-wrap:anywhere">${ESC(task)}</p><button class="btn light" data-copy>${ico('copy')}复制研究任务</button></div>
+      `<p><b>${ESC(r.title)}</b></p><div class="panel wash"><div class="row between"><b>用 AI 辅助核对</b>${go('#ai/'+r.id,'设置方向与时间')}</div><p id="task" class="small" style="overflow-wrap:anywhere">${ESC(task)}</p><button class="btn light" data-copy>${ico('copy')}复制研究任务</button></div>
  <p>已有证据时，前往 GitHub 填写表单。点击下方链接只会打开表单，提交后内容立即公开并按 CC BY 4.0 发布。</p><div class="actions">${ex(repo + '/issues/new?template=zh-contribute.yml&entry=' + encodeURIComponent(r.id), '提交研究结果', 'btn')}${ex(repo + '/issues/new?template=zh-question.yml&entry=' + encodeURIComponent(r.id), '提出相关问题', 'btn light')}${go('#participate', '投稿指南')}</div>`
     );
     $('[data-copy]').onclick = async (e) => {
@@ -1291,7 +1656,7 @@ async function start() {
     const [path, query] = location.hash.slice(1).split('?');
     const [mode, id] = path.split('/');
     const nav =
-      { person: 'library', topic: 'topics', compare: 'library', record: 'library' }[mode] || mode || 'home';
+      { person: 'community', map: 'topics', reviews: 'library', ai: 'tasks', participate: 'tasks', topic: 'topics', compare: 'library', record: 'library' }[mode] || mode || 'home';
     chrome(nav);
     let r = map.get(id);
     if (['topic', 'record', 'compare'].includes(mode)) {
@@ -1311,8 +1676,12 @@ async function start() {
         if (version !== routeVersion) return;
       }
     }
-    if (mode === 'topics')
-      main.innerHTML = `<div class="wrap page">${crumb('研究课题')}<h1 class="pageTitle">研究课题</h1><p class="lead">${topics.length} 个开放课题，${active.length} 条课题内记录。${go('#topic/pool', '另看待验证题库')}</p><section class="section grid">${topics.map(card).join('')}</section></div>`;
+    if (mode === 'topics') explore();
+    else if (mode === 'tasks') tasks(id);
+    else if (mode === 'map') atlas();
+    else if (mode === 'community') community();
+    else if (mode === 'reviews') reviewDesk(id);
+    else if (mode === 'ai') agent(id);
     else if (mode === 'topic' && r && roots(r)) topic(id);
     else if (mode === 'record' && r) record(r);
     else if (mode === 'compare' && r) comparison(r);
@@ -1348,7 +1717,7 @@ async function start() {
     const d = b.dataset;
     if ('close' in d) dlg.close();
     if ('search' in d) search();
-    if (d.join) join(map.get(d.join));
+    if (d.join && map.has(d.join)) join(map.get(d.join));
     if (d.gap) setGap(+d.gap);
     if (d.save || d.follow) {
       const collection = d.save ? saved : follows,

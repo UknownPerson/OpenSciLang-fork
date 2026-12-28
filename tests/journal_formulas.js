@@ -1,10 +1,10 @@
 'use strict';
 // Show records with formulas in the Journal. No browser, network or third-party packages.
 const assert = require('node:assert/strict');
-const fs = require('node:fs');
+const journal = require('./journal_bundle');
 const vm = require('node:vm');
 
-const code = fs.readFileSync('docs/site/journal/journal.js', 'utf8');
+const code = journal;
 const element = () => ({ value: '', innerHTML: '', close() {} });
 
 // The text of a record as the page shows it.

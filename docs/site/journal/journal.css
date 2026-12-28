@@ -96,7 +96,6 @@ svg {
 .link,
 .sectionHead,
 .meta,
-.tagline,
 .tabs,
 .chip,
 .by,
@@ -245,48 +244,7 @@ kbd {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
-.hero {
-  background: radial-gradient(ellipse at 73% 48%, #153b64 0%, #0a2445 27%, #071a34 54%, #06152b 90%);
-  color: white;
-  overflow: hidden;
-  position: relative;
-}
-.heroWrap {
-  display: grid;
-  grid-template-columns: 48% 52%;
-  min-height: 520px;
-  position: relative;
-}
-.intro {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding: 60px 0 62px;
-  position: relative;
-  z-index: 2;
-}
-.tagline {
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 2px;
-  color: #92c8ff;
-  gap: 15px;
-}
-.tagline:before {
-  content: '';
-  display: block;
-  width: 32px;
-  height: 2px;
-  background: currentColor;
-}
-.tagline span {
-  font: 12px/1.3 var(--mono);
-  letter-spacing: 1.4px;
-  color: #9ab2d2;
-  border-left: 1px solid #557298;
-  padding-left: 15px;
-}
-.hero h1,
+
 .pageTitle,
 .serif,
 .artTitle {
@@ -296,39 +254,7 @@ kbd {
   line-height: 1.24;
   text-wrap: balance;
 }
-.hero h1 {
-  font-size: clamp(44px, 4.1vw, 61px);
-  margin: 23px 0 19px;
-  letter-spacing: -0.03em;
-}
-.intro p {
-  font-size: 17px;
-  line-height: 1.9;
-  color: #c2d2e7;
-  max-width: 470px;
-  letter-spacing: 0.015em;
-}
-.hero .actions {
-  gap: 26px;
-  margin-top: 34px;
-}
-.hero .btn {
-  background: #f7fbff;
-  color: #0a274b;
-  padding: 12px 23px;
-  min-height: 47px;
-  font-size: 15px;
-  gap: 20px;
-}
-.hero .btn:hover {
-  background: #cdeaff;
-}
-.hero .link {
-  color: #e0ecff;
-  align-items: center;
-  font-size: 15px;
-  gap: 9px;
-}
+
 .figure {
   position: relative;
   isolation: isolate;
@@ -506,10 +432,7 @@ kbd {
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 26px 22px;
 }
-.card {
-  display: block;
-  min-width: 0;
-}
+
 .crop {
   position: relative;
   overflow: hidden;
@@ -523,21 +446,7 @@ kbd {
   object-fit: cover;
   transition: transform 0.4s ease;
 }
-.card:hover img {
-  transform: scale(1.045);
-}
-.card h3 {
-  font-size: 19px;
-  line-height: 1.55;
-  margin: 7px 0 8px;
-  font-weight: 650;
-}
-.cardFoot {
-  padding-top: 16px;
-  gap: 8px;
-  color: var(--soft);
-  font-size: 13px;
-}
+
 .subject {
   color: var(--blue);
   font-size: 13px;
@@ -1016,18 +925,8 @@ dialog p {
   .modelbar .hint svg {
     display: none;
   }
-  .heroWrap {
-    min-height: 463px;
-  }
-  .intro p {
-    font-size: 16px;
-    max-width: 92%;
-  }
   .twoCol {
     gap: 4%;
-  }
-  .hero h1 {
-    font-size: 4.4vw;
   }
   .scene {
     min-height: 320px;
@@ -1057,28 +956,6 @@ dialog p {
   }
   .tools .searchname {
     display: none;
-  }
-  .heroWrap {
-    grid-template-columns: 49% 51%;
-    min-height: 398px;
-  }
-  .intro {
-    padding: 42px 0;
-  }
-  .intro .actions {
-    gap: 16px;
-    margin-top: 23px;
-  }
-  .intro p {
-    font-size: 14px;
-  }
-  .hero h1 {
-    font-size: 4.55vw;
-    margin: 16px 0;
-  }
-  .hero .btn {
-    padding: 10px 14px;
-    gap: 8px;
   }
   .grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1143,33 +1020,6 @@ dialog p {
     min-height: 34px;
     font-size: 13px;
   }
-  .heroWrap {
-    display: flex;
-    flex-direction: column;
-  }
-  .intro {
-    padding: 32px 0 0;
-  }
-  .hero h1 {
-    font-size: clamp(31px, 8.5vw, 44px);
-    line-height: 1.3;
-  }
-  .intro p {
-    max-width: none;
-    font-size: 15px;
-    line-height: 1.75;
-  }
-  .hero .actions {
-    margin-top: 20px;
-    gap: 19px;
-  }
-  .hero .btn {
-    font-size: 14px;
-    min-height: 39px;
-  }
-  .hero .link {
-    font-size: 14px;
-  }
   .figure {
     padding: 14px 0 19px;
   }
@@ -1213,16 +1063,6 @@ dialog p {
   }
   .grid {
     gap: 20px 13px;
-  }
-  .card h3 {
-    font-size: 16px;
-    line-height: 1.5;
-  }
-  .cardFoot {
-    padding-top: 10px;
-    font-size: 11px;
-    gap: 4px;
-    flex-wrap: wrap;
   }
   .item h3 {
     font-size: 16px;
@@ -1281,9 +1121,6 @@ dialog p {
   .read {
     font-size: 15px;
   }
-  .tagline {
-    font-size: 12px;
-  }
   .modelbar .choices {
     gap: 2px;
   }
@@ -1326,12 +1163,6 @@ dialog p {
 .read .inline svg {
   margin: 0 2px 2px 3px;
 }
-.hero .intro p {
-  text-wrap: pretty;
-}
-.hero .intro h1 {
-  white-space: nowrap;
-}
 @media (min-width: 901px) and (max-width: 1010px) {
   .navbar {
     gap: 23px;
@@ -1360,9 +1191,6 @@ dialog p {
   }
 }
 @media (max-width: 450px) {
-  .intro p {
-    font-size: 14px;
-  }
   .navbar .brand {
     font-size: 21px;
   }
@@ -1385,25 +1213,16 @@ dialog p {
     font-size: 10px;
     max-width: none;
   }
-  .hero .link {
-    font-size: 13px;
-  }
 }
 @media (max-width: 360px) {
   .navbar .tools a[aria-label='GitHub'] {
     display: none;
-  }
-  .hero .intro h1 {
-    font-size: 8.4vw;
   }
   .navbar .navlinks {
     font-size: 13px;
   }
   .figure .choices button {
     padding: 4px 7px;
-  }
-  .card h3 {
-    font-size: 15px;
   }
   .panel,
   .lab {
@@ -1414,5 +1233,1150 @@ dialog p {
   * {
     transition: none !important;
     scroll-behavior: auto !important;
+  }
+}
+
+:root {
+  --blue: #235dd9;
+  --ink: #102344;
+  --serif: var(--sans);
+  --space: #051328;
+}
+body {
+  font-family: Inter, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif;
+}
+button,
+a,
+input,
+select {
+  font-family: inherit;
+}
+.wrap {
+  width: min(1216px, 87.5%);
+}
+.narrow {
+  max-width: 900px;
+}
+.btn {
+  border-radius: 9px;
+  padding: 10px 19px;
+  font-weight: 600;
+}
+.btn:hover {
+  box-shadow: 0 6px 16px #0c469c15;
+}
+.flow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+header,
+.universe,
+.atlas {
+  background: var(--space);
+  color: #fff;
+}
+header {
+  border-bottom: 1px solid #a6ceff26;
+}
+.navbar {
+  height: 74px;
+  gap: clamp(32px, 5.2vw, 88px);
+  padding: 0;
+}
+.brand,
+.navbar .brand {
+  font:
+    650 25px/1.1 'Segoe UI',
+    Arial,
+    sans-serif;
+  letter-spacing: -0.86px;
+  gap: 9px;
+}
+.brand svg {
+  width: 35px;
+}
+header .brand,
+header .brand:hover {
+  color: white;
+}
+header .brand svg {
+  color: #74beff;
+}
+.navlinks {
+  gap: clamp(22px, 2.45vw, 40px);
+  font-size: 15px;
+  height: 100%;
+  color: #c9d5e9;
+}
+.navlinks .on,
+header a:hover,
+header button:hover,
+.tools .on {
+  color: #fff;
+}
+.navlinks .on:after {
+  background: #68b2ff;
+  height: 3px;
+  box-shadow: 0 -3px 12px #48b6ff77;
+}
+.tools {
+  gap: 20px;
+  color: #e4edfc;
+}
+.tools kbd {
+  color: #b3c7e3;
+  border-color: #ffffff38;
+}
+.tools .divide {
+  background: #ffffff38;
+}
+.navbar .tools #menu {
+  display: none;
+}
+.universe,
+.atlas {
+  background:
+    radial-gradient(ellipse 52% 88% at 73% 45%, #102e59 0%, #091c38 53%, transparent 100%),
+    linear-gradient(108deg, #06152c, #051226);
+  overflow: hidden;
+  position: relative;
+  isolation: isolate;
+}
+.universe:before,
+.atlas:before {
+  content: '';
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: 0.43;
+  background-image:
+    radial-gradient(1px 1px at 14px 16px, #cee1ff, transparent),
+    radial-gradient(1.6px 1.6px at 27% 60%, #83bfff, transparent),
+    radial-gradient(1px 1px at 39px 35px, #fff, transparent);
+  background-size:
+    89px 123px,
+    193px 154px,
+    141px 99px;
+  mask-image: linear-gradient(100deg, #0001, #000 64%);
+}
+.horizon {
+  position: relative;
+  display: grid;
+  grid-template-columns: 47% 53%;
+  min-height: clamp(422px, 34vw, 491px);
+  align-items: stretch;
+}
+.statement {
+  position: relative;
+  z-index: 1;
+  align-self: center;
+  padding: 55px 0 54px;
+  pointer-events: none;
+}
+.statement a {
+  pointer-events: auto;
+}
+.eyeline {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #a2d7ff;
+  font-size: 13px;
+  letter-spacing: 2.3px;
+  font-weight: 500;
+}
+.eyeline i {
+  width: 27px;
+  height: 1.5px;
+  background: #63b7ff;
+}
+.eyeline span {
+  font:
+    500 10px/1.6 'Segoe UI',
+    sans-serif;
+  color: #96b2d6;
+  letter-spacing: 2px;
+  border-left: 1px solid #7ea1cd60;
+  padding-left: 13px;
+}
+.statement h1 {
+  font-size: clamp(39px, 3.95vw, 58px);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.28;
+  margin: 19px 0 17px;
+  white-space: nowrap;
+}
+.statement h1 span {
+  background: linear-gradient(110deg, #58a4ff 6%, #89dcff);
+  color: #76c2ff;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.statement p {
+  font-size: clamp(15px, 1.2vw, 17.5px);
+  line-height: 1.85;
+  color: #c0d1e7;
+  letter-spacing: 0.025em;
+  max-width: 96%;
+}
+.statement .flow {
+  margin-top: 30px;
+}
+.statement .btn {
+  padding: 0 24px;
+  min-height: 49px;
+  font-size: 15px;
+  font-weight: 550;
+}
+.primary {
+  background: #2874f6;
+  box-shadow: 0 3px 22px #0b6aff2a;
+}
+.primary:hover {
+  background: #478aff;
+}
+.glass {
+  background: #102b4e99;
+  border-color: #809cc878;
+  color: #edf5ff;
+}
+.glass svg {
+  color: #8eccff;
+}
+.glass:hover {
+  border-color: #85bbff;
+  background: #14335f;
+}
+.skyBox {
+  position: relative;
+  min-width: 0;
+}
+.skyView {
+  width: 136%;
+  position: absolute;
+  top: 49%;
+  left: 52%;
+  transform: translate(-50%, -50%);
+  aspect-ratio: 1600 / 950;
+}
+.skyView canvas,
+.orbits {
+  width: 100%;
+  height: 100%;
+  display: block;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.skyView canvas {
+  mix-blend-mode: screen;
+  mask-image: radial-gradient(ellipse, #000 15%, #000e 51%, transparent 75%);
+}
+.orbits {
+  mask-image: linear-gradient(90deg, transparent 2%, #000 24%, #000 87%, transparent);
+}
+.pin {
+  position: absolute;
+  color: white;
+  transform: translate(-50%, -50%);
+  height: 36px;
+  width: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+}
+.pin i {
+  width: 6px;
+  height: 6px;
+  background: #dffbff;
+  border-radius: 50%;
+  box-shadow:
+    0 0 6px 1px #80e4ff,
+    0 0 16px 5px #1c93ff;
+  position: relative;
+}
+.pin i:after {
+  content: '';
+  position: absolute;
+  inset: -5px;
+  border-radius: 50%;
+  border: 1px solid #94daffbf;
+  transition: transform 0.2s;
+}
+.pin.named i {
+  width: 8px;
+  height: 8px;
+  background: white;
+}
+.pin span {
+  position: absolute;
+  left: 100%;
+  white-space: nowrap;
+  font-weight: 500;
+  font-size: 13px;
+  letter-spacing: 0.09em;
+  text-shadow:
+    0 1px 4px #001024,
+    0 0 9px #001024;
+  color: #ebf5ff;
+  pointer-events: auto;
+}
+.pin:hover i:after,
+.selected i:after,
+.pin:focus-visible i:after {
+  transform: scale(1.55);
+  border-color: white;
+}
+.pin:hover span,
+.pin:focus-visible span {
+  color: #99e8ff;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.pin.selected i {
+  background: #ffdb7d;
+  box-shadow: 0 0 8px 4px #ffc35a;
+}
+.allSky {
+  position: absolute;
+  right: 0;
+  bottom: 24px;
+  font-size: 13px;
+  color: #c9e3ff;
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  z-index: 1;
+  background: #05172e88;
+  border: 1px solid #a6d1ff48;
+  border-radius: 20px;
+  padding: 7px 15px;
+}
+.allSky:hover {
+  color: white;
+  border-color: #7dbbff;
+}
+.census {
+  border-top: 1px solid #a8cffe40;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  position: relative;
+  padding: 25px 0 30px;
+  align-items: center;
+}
+.census a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  line-height: 1.22;
+  border-left: 1px solid #a8cffe38;
+}
+.census a:first-child {
+  border: 0;
+}
+.census svg {
+  color: #78b8ff;
+  margin-right: 4px;
+}
+.census span {
+  font-size: 14px;
+  color: #bfd0e6;
+}
+.census strong {
+  font:
+    600 30px/1.1 'Segoe UI',
+    Arial,
+    sans-serif;
+  letter-spacing: -0.3px;
+}
+.census a:hover {
+  color: #94daff;
+}
+.picks {
+  padding: 40px 0 53px;
+}
+.picks h2,
+.today h2 {
+  font-size: 27px;
+  line-height: 1.25;
+  letter-spacing: -0.03em;
+}
+.pager {
+  gap: 10px;
+}
+.pager .link {
+  margin-right: 12px;
+}
+.round:hover {
+  border-color: var(--blue);
+}
+#picks {
+  margin-top: 24px;
+}
+.tile {
+  border: 1px solid #e2e8f1;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 3px 8px #14346206;
+  position: relative;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+  min-width: 0;
+}
+.tileLink {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.tileLink:focus-visible {
+  outline-offset: -4px;
+}
+.tile .crop {
+  border-radius: 0;
+  aspect-ratio: 1.86;
+  background: #0e1d32;
+}
+.tile .crop span {
+  position: absolute;
+  top: 13px;
+  left: 14px;
+  background: #05172cc4;
+  color: white;
+  backdrop-filter: blur(9px);
+  border: 1px solid #fff3;
+  padding: 3px 10px;
+  font-size: 12px;
+  border-radius: 6px;
+}
+.tile:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 30px #0f2b5317;
+}
+.tile:hover img {
+  transform: scale(1.045);
+}
+.tile h3 {
+  font-size: 18px;
+  line-height: 1.55;
+  padding: 16px 18px;
+}
+.tileFoot {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 18px 17px;
+  font-size: 13px;
+  color: var(--soft);
+}
+.tileFoot svg:last-child {
+  margin-left: auto;
+}
+.tile .mark {
+  position: absolute;
+  right: 13px;
+  top: 12px;
+  color: white;
+  background: #091d37a6;
+  border: 1px solid #fff3;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+}
+.tile .mark:hover,
+.tile .mark.saved {
+  color: white;
+  background: var(--blue);
+}
+.today {
+  padding: 44px 0 50px;
+  background: #f4f7fc;
+  border-block: 1px solid var(--line);
+}
+.timeChoose {
+  margin: 23px 0 17px;
+  flex-wrap: wrap;
+}
+.jobRow {
+  border-bottom: 1px solid var(--line);
+  padding: 27px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 19px;
+}
+.jobRow > div:last-child {
+  flex-shrink: 0;
+}
+.jobRow p,
+.chain p {
+  font-size: 14px;
+  color: var(--soft);
+}
+.jobRow h3 {
+  font-size: 19px;
+  margin: 9px 0;
+}
+.jobRow h3 button {
+  text-align: left;
+  line-height: 1.6;
+}
+.jobMeta {
+  color: var(--soft);
+  font-size: 13px;
+}
+#quick .jobRow {
+  background: white;
+  padding: 24px 28px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.joinTitle {
+  font-size: 20px;
+  line-height: 1.5;
+  margin: 24px 0 13px;
+}
+.joinFoot {
+  margin-top: 22px;
+}
+#catalog,
+#picks {
+  gap: 22px;
+}
+.exploreTools {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin: 32px 0;
+}
+.filters {
+  gap: 6px;
+}
+.filters button {
+  font-size: 14px;
+  padding: 8px 14px;
+  border-radius: 20px;
+}
+.filters button[aria-pressed='true'] {
+  background: var(--blue);
+  color: white;
+}
+.exploreTools .search {
+  flex: 0 1 245px;
+}
+.topicBanner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr);
+  gap: 6%;
+  align-items: center;
+  margin: 30px 0 16px;
+}
+.topicBanner img {
+  width: 100%;
+  aspect-ratio: 1.78;
+  border-radius: 15px;
+  object-fit: cover;
+}
+.topicBanner p {
+  font-size: 16px;
+  line-height: 1.9;
+  color: var(--body);
+  margin: 14px 0 22px;
+}
+.topicBanner h1 {
+  font-size: clamp(29px, 2.7vw, 40px);
+  margin: 10px 0;
+  line-height: 1.4;
+}
+.topicSide {
+  margin-top: 39px;
+}
+.sub {
+  font-size: 21px;
+  margin: 32px 0 6px;
+}
+.chain > div + div {
+  border-left: 2px solid #c1d9fd;
+  padding: 0 0 0 21px;
+  margin: 10px 0 10px 16px;
+}
+.chain > div + div a {
+  display: block;
+  padding: 12px;
+  background: #f6f8fd;
+  margin-top: 7px;
+  border-radius: 9px;
+}
+.chain span {
+  color: var(--blue);
+  margin-right: 12px;
+}
+.communityLinks {
+  margin: 20px 0 30px;
+  gap: 26px;
+}
+#contrib {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(335px, 100%), 1fr));
+  gap: 14px;
+}
+.writer {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  padding: 19px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.writer:hover {
+  border-color: #8abdff;
+}
+.writer b {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e6edfe;
+  color: #2052ba;
+  width: 46px;
+  height: 46px;
+  font-size: 20px;
+  flex: none;
+}
+.writer h3 {
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+.writer p {
+  font-size: 13px;
+  color: var(--soft);
+}
+.writer svg {
+  margin-left: auto;
+}
+#reviewRows .content {
+  width: 100%;
+}
+#reviewRows p {
+  margin-bottom: 15px;
+}
+.config {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  gap: 48px;
+  margin-top: 35px;
+}
+.settings label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 22px;
+}
+.settings select {
+  width: 100%;
+  font-weight: 400;
+  max-width: 100%;
+  margin: 9px 0 0;
+  padding: 12px;
+  border-radius: 8px;
+  text-overflow: ellipsis;
+}
+.sheet {
+  background: #f1f6ff;
+  border: 1px solid #d4e1fb;
+  border-radius: 16px;
+  padding: 28px;
+}
+.sheet h2 {
+  font-size: 19px;
+  color: #153f99;
+}
+.sheet textarea {
+  margin: 18px 0;
+  width: 100%;
+  max-width: 100%;
+  padding: 15px 17px;
+  background: #fff;
+  border: 1px solid #d8e4f5;
+  color: var(--ink);
+  font: 14px/1.8 var(--sans);
+  border-radius: 10px;
+  resize: vertical;
+}
+.nextLab {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--line);
+  padding-top: 24px;
+}
+.astroGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 2.25fr) minmax(0, 1fr);
+  gap: 45px;
+  align-items: center;
+}
+.astroGrid .skyView {
+  position: relative;
+  width: 109%;
+  top: 0;
+  left: 0;
+  transform: translateX(-5%);
+}
+.atlas p {
+  color: #bbd1ed;
+}
+.atlas .link,
+.atlas .subject {
+  color: #92caff;
+}
+#starInfo {
+  z-index: 1;
+}
+#starInfo h2 {
+  font-size: 25px;
+  line-height: 1.5;
+  margin: 12px 0;
+}
+#starInfo p {
+  margin-bottom: 20px;
+}
+.skyNames {
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 16px 0 0;
+  gap: 8px;
+}
+.skyNames button {
+  font: 14px/1.6 var(--sans);
+}
+#topicBody,
+.config > *,
+.topicBanner > *,
+.settings,
+select,
+.search,
+.lead,
+.jobRow > div,
+.writer > div {
+  min-width: 0;
+  max-width: 100%;
+}
+.pageTitle {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 1150px) {
+  .wrap {
+    width: 91%;
+  }
+  .navbar {
+    gap: 32px;
+  }
+  .navlinks {
+    gap: 22px;
+  }
+  .tools {
+    gap: 15px;
+  }
+  .statement .desktop {
+    display: none;
+  }
+  .horizon {
+    min-height: 393px;
+  }
+  .statement {
+    padding-block: 44px;
+  }
+  .skyView {
+    width: 142%;
+  }
+  .eyeline span {
+    font-size: 9px;
+  }
+  .census {
+    padding: 22px 0;
+  }
+  .picks {
+    padding-top: 31px;
+  }
+  #picks,
+  #catalog {
+    gap: 15px;
+  }
+  .tile h3 {
+    font-size: 16px;
+    padding: 14px;
+  }
+  .tileFoot {
+    padding-inline: 14px;
+  }
+}
+@media (max-width: 989px) {
+  .navbar {
+    height: 66px;
+    gap: 16px;
+    flex-wrap: nowrap;
+  }
+  .navbar .brand {
+    font-size: 22px;
+  }
+  .navlinks {
+    display: none;
+  }
+  .navbar .tools #menu {
+    display: flex;
+  }
+  .navlinks.open {
+    display: grid;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    height: auto;
+    background: #081a34;
+    border-block: 1px solid #a4cfff55;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    justify-items: center;
+    width: 100%;
+    padding: 16px;
+    box-shadow: 0 8px 20px #152f4d33;
+  }
+  .navlinks a {
+    height: 40px;
+  }
+  .statement h1 {
+    font-size: 4.45vw;
+  }
+  .statement p {
+    font-size: 14px;
+  }
+  .statement .btn {
+    font-size: 14px;
+    min-height: 44px;
+    padding: 0 16px;
+    gap: 8px;
+  }
+  .statement .flow {
+    gap: 10px;
+  }
+  .allSky {
+    bottom: 18px;
+  }
+  .eyeline span {
+    display: none;
+  }
+  .census a {
+    gap: 9px;
+  }
+  .census strong {
+    font-size: 25px;
+  }
+  .census span {
+    font-size: 13px;
+  }
+  .census svg {
+    width: 21px;
+  }
+  .astroGrid {
+    gap: 20px;
+  }
+  .skyNames {
+    margin-top: 24px;
+  }
+  .pin span {
+    font-size: 12px;
+  }
+  .jobRow {
+    flex-wrap: wrap;
+  }
+  .topicBanner {
+    gap: 4%;
+  }
+  .config {
+    gap: 22px;
+  }
+  .sheet {
+    padding: 20px;
+  }
+}
+@media (max-width: 800px) {
+  .statement .btn {
+    padding: 0 13px;
+  }
+  .config {
+    grid-template-columns: 100%;
+  }
+  .settings {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 0 15px;
+  }
+  .settings p {
+    grid-column: 1/-1;
+  }
+  .astroGrid {
+    grid-template-columns: 100%;
+    gap: 10px;
+  }
+  .topicBanner {
+    grid-template-columns: 1fr;
+  }
+  .topicBanner img {
+    display: none;
+  }
+  .topicSide {
+    margin-top: 8px;
+  }
+  .tile h3 {
+    font-size: 18px;
+  }
+  .census a {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 3px 8px;
+  }
+  .census svg {
+    grid-row: span 2;
+  }
+  .census span {
+    font-size: 12px;
+  }
+}
+@media (max-width: 720px) {
+  .wrap {
+    width: 90%;
+  }
+  .navbar {
+    height: 62px;
+  }
+  .navbar .brand,
+  .brand {
+    font-size: 21px;
+    gap: 6px;
+  }
+  .brand svg {
+    width: 28px;
+  }
+  .tools kbd,
+  .tools .divide,
+  .tools .ghtext {
+    display: none;
+  }
+  .tools {
+    gap: 16px;
+  }
+  .tools svg {
+    width: 19px;
+  }
+  .horizon {
+    display: block;
+  }
+  .statement {
+    padding: 36px 0 0;
+  }
+  .statement h1 {
+    font-size: clamp(29px, 8.5vw, 45px);
+    margin: 14px 0;
+  }
+  .statement .flow {
+    margin-top: 21px;
+  }
+  .statement .btn {
+    font-size: 14px;
+    min-height: 43px;
+    padding: 0 17px;
+  }
+  .statement p {
+    max-width: 420px;
+    line-height: 1.8;
+  }
+  .eyeline {
+    font-size: 12px;
+    gap: 9px;
+    letter-spacing: 1.3px;
+  }
+  .eyeline span {
+    display: inline;
+    letter-spacing: 1.5px;
+  }
+  .horizon .skyBox {
+    height: min(63vw, 340px);
+  }
+  .horizon .skyView {
+    width: min(139%, 775px);
+    left: 49%;
+    top: 49%;
+  }
+  .pin span {
+    font-size: 11px;
+  }
+  .allSky {
+    bottom: 9px;
+    font-size: 11px;
+    padding: 5px 11px;
+  }
+  .census {
+    padding: 16px 0 18px;
+  }
+  .census a {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .census svg {
+    display: none;
+  }
+  .census strong {
+    font-size: 23px;
+  }
+  .census span {
+    font-size: 12px;
+  }
+  .picks,
+  .today {
+    padding: 28px 0;
+  }
+  .picks h2,
+  .today h2 {
+    font-size: 22px;
+  }
+  .picks .pager button {
+    display: none;
+  }
+  .pager .link {
+    margin: 0;
+  }
+  #picks {
+    margin-top: 17px;
+  }
+  #picks,
+  #catalog {
+    gap: 16px 12px;
+  }
+  .tile .crop {
+    aspect-ratio: 1.42;
+  }
+  .tile .crop span {
+    font-size: 10px;
+    top: 8px;
+    left: 8px;
+    padding: 2px 6px;
+  }
+  .tile .mark {
+    width: 27px;
+    height: 27px;
+    top: 7px;
+    right: 6px;
+  }
+  .tile .mark svg {
+    width: 15px;
+  }
+  .tile h3 {
+    font-size: 15px;
+    padding: 12px;
+  }
+  .tileFoot {
+    font-size: 11px;
+    padding: 0 12px 12px;
+    gap: 4px;
+  }
+  .tileFoot svg {
+    width: 14px;
+  }
+  .today .timeChoose button {
+    padding: 7px 11px;
+    font-size: 13px;
+  }
+  #quick .jobRow {
+    padding: 18px;
+  }
+  .jobRow h3 {
+    font-size: 17px;
+  }
+  .settings {
+    display: block;
+  }
+  .exploreTools .search {
+    flex: 1 1 100%;
+  }
+  .filters {
+    gap: 1px;
+  }
+  .filters button {
+    padding: 6px 10px;
+  }
+  .sheet {
+    padding: 15px;
+  }
+  .astroGrid .skyView {
+    width: 116%;
+    transform: translateX(-8%);
+  }
+  .skyView.large .pin span {
+    display: none;
+  }
+  .skyView.large .pin {
+    height: 24px;
+    width: 24px;
+  }
+  .topicBanner {
+    margin-top: 19px;
+  }
+  .topicBanner .flow {
+    gap: 10px;
+  }
+  .topicBanner .flow .btn {
+    padding-inline: 12px;
+  }
+  .tabs {
+    font-size: 14px;
+  }
+  .topicBanner p {
+    font-size: 15px;
+  }
+  .config {
+    margin-top: 22px;
+  }
+}
+@media (max-width: 400px) {
+  .statement .btn {
+    padding: 0 12px;
+    font-size: 13px;
+  }
+  .statement .btn svg {
+    width: 16px;
+  }
+  .statement h1 {
+    font-size: 8.3vw;
+  }
+  .navbar .tools {
+    gap: 12px;
+  }
+  .navbar .tools a[aria-label='GitHub'] {
+    display: none;
+  }
+  .flow.jobMeta {
+    gap: 8px;
+  }
+  .today .timeChoose button {
+    padding: 6px 8px;
+  }
+  .tileFoot svg:last-child {
+    display: none;
+  }
+  .tile h3 {
+    font-size: 14px;
+    padding: 10px;
+  }
+  .pin span {
+    font-size: 10px;
   }
 }

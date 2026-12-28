@@ -1,7 +1,7 @@
 'use strict';
 // Exercise the real pointer handlers without a browser or any external packages.
 const assert = require('node:assert/strict');
-const fs = require('node:fs');
+const journal = require('./journal_bundle');
 const vm = require('node:vm');
 
 // Six markers along the coordinate axes. The nearest marker is drawn last.
@@ -22,8 +22,10 @@ const document = {
   querySelectorAll: () => [],
   addEventListener: noop,
 };
-vm.runInNewContext(fs.readFileSync('docs/site/journal/journal.js', 'utf8'), {
-  document, location: { hash: '' }, window: { addEventListener: noop, scrollTo: noop },
+vm.runInNewContext(journal, {
+  // The molecule viewer lives in the ice experiment.
+  researchDesk: { open(_, {model}) { model(90); } },
+  document, location: { hash: '#lab/ice' }, window: { addEventListener: noop, scrollTo: noop },
   devicePixelRatio: 1, cancelAnimationFrame: noop, ResizeObserver: class { observe() {} },
 });
 

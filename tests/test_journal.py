@@ -38,6 +38,10 @@ class Journal(unittest.TestCase):
     def test_model_drag(self):
         subprocess.run(["node", "tests/journal_drag.js"], cwd=ROOT, check=True)
 
+    @unittest.skipUnless(shutil.which("node"), "Node.js required for the Atlas test")
+    def test_atlas(self):
+        subprocess.run(["node", "tests/journal_atlas.js"], cwd=ROOT, check=True)
+
     def test_build_both_editions(self):
         with tempfile.TemporaryDirectory() as folder:
             out = Path(folder)
@@ -54,6 +58,11 @@ class Journal(unittest.TestCase):
             self.assertEqual(index["sha"], offline["sha"])
             self.assertEqual(index["wind"], offline["wind"])
             self.assertIn("researchDesk.open", html)
+            script = (site / "journal.js").read_text(encoding="utf-8")
+            for name in ("createSky", "createProfiles", "createTasks"):
+                self.assertIn(f"function {name}(", script)
+            self.assertIn("<script>" + script + "</script>", html)
+            self.assertIn(".authorCover", (site / "journal.css").read_text(encoding="utf-8"))
             self.assertIn("const researchDesk", (site / "journal.js").read_text(encoding="utf-8"))
             wind = index["wind"]
             self.assertEqual((wind["total"], len(wind["months"]), len(wind["days"])), (432, 175, 30))

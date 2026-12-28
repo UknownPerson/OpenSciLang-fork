@@ -40,13 +40,18 @@ def records(root):
             text = read(translation)
         body = re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S)
         body = re.sub(r"<!--.*?-->", "", body, flags=re.S).strip()
+        extra = {}
+        if x.id == "crystals":
+            from discovery.catalog import Catalog
+            from discovery.crystals import review
+            extra["synthesis"] = review(Catalog(w))
         yield dict(
             id=x.id, problem=x.problem, title=x.name(), at=x.at, by=x.get("by"),
             by_id=x.by_id, ai=x.get("ai"), status=w.status(x.id),
             up=x.get("from") or None, uses=x.list("uses"), about=x.get("about") or None,
             **w.response_data(x), scope=x.scope(),
             files=[name for name, _ in lib.attached(x, root) if not name.endswith(".hidden")],
-            body=re.sub(r"^# .+\n?", "", body).strip(),
+            body=re.sub(r"^# .+\n?", "", body).strip(), **extra,
         )
 
 

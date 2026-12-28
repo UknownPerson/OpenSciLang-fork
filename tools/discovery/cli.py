@@ -1,13 +1,14 @@
 """Read-only search of the same cases and attempts shown on the community pages."""
 import json
 
+from discovery import crystals
 from discovery.catalog import Catalog
 from lib import LANGS, tr, word
 
 
 def configure(parser):
-    parser.add_argument("category", nargs="?", choices=("cases", "attempts"), default="cases",
-                        help=tr("研究求助与悬案（默认）或受阻的尝试", "Open questions (default) or past attempts"))
+    parser.add_argument("category", nargs="?", choices=("cases", "attempts", "review"), default="cases",
+                        help=tr("研究求助与悬案（默认）、受阻尝试或晶体综述", "Open questions (default), past attempts or the crystal review"))
     parser.add_argument("--topic", metavar="ID", help=tr("按课题筛选", "Filter by topic"))
     parser.add_argument("--lang", choices=LANGS, help=tr("仅本次使用", "For this run only"))
     parser.add_argument("--json", action="store_true")
@@ -37,6 +38,19 @@ def preview(text, n=440):
 
 def run(w, a):
     c = Catalog(w)
+    if a.category == "review":
+        from discovery.pages import path, synthesis
+        if a.search or (a.topic and a.topic != crystals.TOPIC):
+            raise SystemExit(tr("综述试点仅支持 --topic crystals，不支持 --search。",
+                                "The pilot supports --topic crystals only, without --search."))
+        data = crystals.review(c)
+        if a.json:
+            print(json.dumps(data, ensure_ascii=False, indent=2))
+        elif data:
+            print("\n".join(synthesis(c, path("topics/crystals"), data)))
+        else:
+            print(tr("暂无可展示的晶体研究。", "No public crystal review available."))
+        return
     if a.category == "cases":
         entries, key, label = c.cases, "case", tr("问题", "Question")
         description = tr("研究求助与科学悬案，包括公开征集、未决分歧和待复查的依据。",

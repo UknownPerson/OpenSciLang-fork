@@ -10,6 +10,8 @@ The [Journal front end](journal/index.html) uses the Atlas home page. The experi
 
 ## Explore and contribute
 
+The crystal overview includes a [living scientific review](../crystal-review.md). Expand it for bounds, two-point ceilings, search limits and primary records. Each site build refreshes the snapshot. The live site still requires the usual deployment.
+
 - Use the stars in `#map` to select topics. Distances have no scientific meaning. New topics are listed even without a dedicated star.
 - Filter `#tasks` by estimated time for one step, type and subject. `#ai` prepares a prompt locally for copying or downloading. The site never invokes a model.
 - Open an author from `#community`. Counts exclude superseded versions, topic roots and pool headings. Profiles separate reviews of other authors from incoming reviews, citations and follow-ups. Incoming entries count once each. Pool records use their original group. Follows stay in the local browser.

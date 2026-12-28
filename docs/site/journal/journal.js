@@ -1324,6 +1324,41 @@ async function start() {
     $('#topicQ').oninput = show;
     show();
   }
+  // A short scientific synthesis. The progress view owns question threads.
+  function synthesis(s) {
+    if (!s) return '';
+    function source(row) {
+      const r = map.get(row.id);
+      if (!r) return '';
+      return `<div class="synthSource"><a href="${ESC(link(r))}">${ESC(row.method || r.title)}</a>${badge(r)}</div>`;
+    }
+    function measure(value, sources) {
+      return `<div class="synthMeasure"><b>${ESC(value.replace('-', '−'))}</b><div>${sources.map(source).join('')}</div></div>`;
+    }
+    function notes(rows, field) {
+      return rows.map(r => `<div class="synthNote"><p>${ESC(r[field])}</p>${source(r)}</div>`).join('');
+    }
+    const question = map.get('crystal-bound');
+    const progress = !question ? '' : typeof progressLinks === 'function'
+      ? progressLinks(question) : go(link(question), '追踪下界问题');
+    return `<section class="synthesis" aria-label="晶体研究综述">
+      <div class="synthMeta"><h2>晶体研究综述</h2><span>课题最近记录 · ${date(s.at)}</span></div>
+      ${s.summary ? `<p class="synthLead">${ESC(s.summary)}</p>` : ''}
+      ${s.bounds.length ? measure(s.best, s.bounds[0].sources) : ''}
+      ${s.limits.map(r => `<div class="synthLimit">${go(link(map.get(r.id)), ESC(r.method) + '的一次局部复核')}　${ESC(r.text)}</div>`).join('')}
+      ${s.pending.length ? `<details><summary>待审读 · ${s.pending.length} 条未计入比较</summary>${notes(s.pending, 'reason')}</details>` : ''}
+      <details><summary>下界、方法上限与证据范围</summary>
+        <p>${ESC(s.scope)}</p>
+        ${s.change ? `<p>${ESC(s.change)}</p>` : ''}
+        ${s.bounds.length > 1 ? '<h3>其他每原子能量下界 · 越高越强</h3>' + s.bounds.slice(1).map(g => measure(g.value, g.sources)).join('') : ''}
+        ${s.ceilings.length ? '<h3>连续正定两点法的上限 · 越低越强</h3>' + s.ceilings.map(r => measure(r.value, [r])).join('') : ''}
+        ${s.comparison ? `<p>${ESC(s.comparison)}</p>` : ''}
+        ${s.context.length ? '<h3>适用范围与反例搜索</h3>' + notes(s.context, 'text') : ''}
+      </details>
+      <div class="synthNext"><b>下一步</b>　${ESC(s.next)}
+        ${progress}</div>
+    </section>`;
+  }
   function topic(t) {
     const r = map.get(t),
       items = itemsOf(t),
@@ -1373,6 +1408,7 @@ async function start() {
         let open = items.filter((x) => /^(待研究|研究中)/.test(x.status));
         let backed = items.filter((x) => x.status === '已验证，结果一致' && !x.about);
         body.innerHTML =
+          synthesis(r.synthesis) +
           (open.length
             ? '<h2 class="sub">正在探索的问题</h2>' +
               open

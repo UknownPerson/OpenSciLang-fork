@@ -2,6 +2,7 @@
 import os
 from collections import Counter
 
+from discovery import crystals
 from lib import tr, word
 from page_parts import NOTE, URL, day, link, local, plain, state_of, switch
 
@@ -80,7 +81,12 @@ def overview(c, here):
         yield "### " + title
         yield ""
         lead = next((x for x in items if x.id in c.notes), None)
-        if lead:
+        digest = crystals.review(c) if topic == crystals.TOPIC else None
+        if digest and digest["summary"]:
+            yield digest["summary"]
+            yield ""
+            yield " · ".join(review_source(c, here, r) for r in digest["bounds"][0]["sources"])
+        elif lead:
             yield plain(c.text(lead, "finding"), 400)
             yield ""
             yield sources(c, lead, here)
@@ -121,11 +127,65 @@ def incubator(c, here):
         yield tr("目前没有孵化中的课题。", "There are no topics in the incubator at present.")
 
 
+def review_source(c, here, row):
+    x = c.w.entries[row["id"]]
+    return record(here, x, row.get("method") or x.name()) + " · " + row["status"]
+
+
+def synthesis(c, here, data):
+    yield tr("## 晶体研究综述", "## Crystallization review")
+    yield ""
+    yield tr("课题最近记录", "Latest topic record") + " · " + day(data["at"])
+    yield ""
+    yield data["scope"]
+    yield ""
+    if data["summary"]:
+        yield data["summary"]
+        yield ""
+        if data["change"]:
+            yield data["change"]
+            yield ""
+        yield tr("| 每原子能量下界 ↑ | 方法与核验范围 |", "| Lower bound per atom ↑ | Method and review status |")
+        yield "|---:|---|"
+        for g in data["bounds"]:
+            refs = " · ".join(review_source(c, here, r) for r in g["sources"])
+            yield f'| {crystals.number(g["value"])} | {refs} |'
+        yield ""
+    if data["ceilings"]:
+        yield tr("### 连续正定两点法的上限", "### Ceiling for continuous positive-definite two-point methods")
+        yield ""
+        for r in data["ceilings"]:
+            yield "- " + crystals.number(r["value"]) + " · " + review_source(c, here, r)
+        yield ""
+        if data["comparison"]:
+            yield data["comparison"]
+            yield ""
+    for r in data["limits"]:
+        yield (tr("最高下界的一次局部复核", "A partial check of the leading bound") + " · " +
+               record(here, c.w.entries[r["id"]], r["method"]) + " · " + plain(r["text"], 300))
+        yield ""
+    for key, title, field in (("context", tr("适用范围与反例搜索", "Scope and counterexample searches"), "text"),
+                              ("pending", tr("待审读，未计入比较", "Pending reading, excluded from comparisons"), "reason")):
+        if data[key]:
+            yield "### " + title
+            yield ""
+            for r in data[key]:
+                yield "- " + r[field] + " · " + review_source(c, here, r)
+            yield ""
+    yield "**" + tr("下一步", "Next step") + "**　" + data["next"]
+    yield ""
+
+
 def topic_guide(c, topic, here):
     top = c.w.entries[topic]
     yield from heading(here, top.name())
     yield record(here, top, tr("课题背景、研究要求与全部记录", "Background, requirements and records"))
     yield ""
+    digest = crystals.review(c) if topic == crystals.TOPIC else None
+    if digest:
+        yield from synthesis(c, here, digest)
+        yield tr("## 早期导读", "## Earlier reading notes")
+        yield ""
     yield tr("以下导读概括原记录，验证状态随社区复核更新。引用结论前请读原文和适用条件。",
              "These notes summarise the cited records. Verification status follows community checks. Read the source and its limits before citing a finding.")
     yield ""
@@ -136,7 +196,8 @@ def topic_guide(c, topic, here):
             yield plain(c.text(x, "finding"), 500)
             yield ""
             if c.active(x):
-                yield tr("**可以继续做**　", "**Try next**　") + plain(c.text(x, "next"), 440)
+                label = tr("当时的建议", "Original suggestion") if digest else tr("可以继续做", "Try next")
+                yield f"**{label}**　" + plain(c.text(x, "next"), 440)
                 yield ""
             yield sources(c, x, here)
             yield ""

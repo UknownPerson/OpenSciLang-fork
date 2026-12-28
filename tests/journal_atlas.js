@@ -22,6 +22,8 @@ const records = [
   entry('old', 'Ada', { status: '已有更新版本' }),
   entry('ice-baseline', 'Ada', { title: '<script>unsafe</script>' }),
   entry('other', 'Ben'),
+  entry('question', 'Ben', { status: '研究中' }),
+  entry('answer', 'Ada', { about: 'question', result: 'holds', answer: true }),
   entry('self', 'Ada', { about: 'ice-baseline', result: 'holds' }),
   entry('partial', 'Ada', { about: 'other', result: 'holds', coverage: 'partial' }),
   entry('unclear', 'Ada', { about: 'other', result: 'inconclusive' }),
@@ -71,7 +73,7 @@ vm.runInNewContext(journal, {
   window: { addEventListener: document.addEventListener, scrollTo() {} },
 });
 const html = (id) => el(id).innerHTML;
-assert.match(html('main'), /研究记录<span>4</);
+assert.match(html('main'), /研究记录<span>5</);
 assert.match(html('main'), /复核他人<span>2</);
 assert.match(html('main'), /他人回应<span>1</);
 assert.match(html('#featuredWork'), /#compare\/reply/);
@@ -93,6 +95,13 @@ function go(hash) {
   location.hash = hash;
   events.hashchange();
 }
+// An answer is a contribution and a reply, not a successful verification.
+go('#person/ben');
+openPanel('replies');
+el('#authorType').oninput({ target: { value: '解答' } });
+assert.equal(el('#profileMatchCount').textContent, '1 条');
+assert.match(html('#profileResults'), /#compare\/answer/);
+assert.doesNotMatch(html('#profileResults'), /结果一致/);
 go('#tasks');
 assert.match(html('#work'), /&lt;img onerror=bad&gt;/);
 assert.doesNotMatch(html('#work'), /<img onerror|#lab\/wind|#lab\/oracle/);
@@ -101,6 +110,7 @@ assert.match(el('#instruction').value, /ice-baseline/);
 assert.doesNotMatch(el('#instruction').value, /unsafe/);
 assert.match(el('#instruction').value, /不要自动投稿/);
 go('#reviews');
+assert.doesNotMatch(html('#reviewRows'), /#compare\/answer/);
 el('#resultFilter').value = 'unclear';
 el('#resultFilter').onchange();
 assert.match(html('#reviewRows'), /无法判定/);

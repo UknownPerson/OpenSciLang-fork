@@ -755,7 +755,8 @@ async function start() {
         : r.coverage === 'partial'
           ? 'partial'
           : 'agree';
-  const reviews = feed.filter((r) => r.about && r.result !== 'replaces' && map.has(r.about));
+  const isReview = (r) => r.about && !r.answer && r.result !== 'replaces' && map.has(r.about);
+  const reviews = feed.filter(isReview);
   const { skyView, galaxy, atlas } = createSky({
     $,
     $$,
@@ -785,6 +786,7 @@ async function start() {
     ico,
     follows,
     save,
+    isReview,
     storageAvailable: () => persistent,
     notify,
     fieldName,
@@ -1346,8 +1348,8 @@ async function start() {
       else if (which === 'recent' || which === 'check')
         paginate(body, which === 'recent' ? items : items.filter(needsCheck));
       else if (which === 'tree') {
-        const chains = items.filter((x) => !x.about && related(x.id).length);
-        body.innerHTML = `<h2 class="sub">从原研究到复核</h2>${
+        const chains = items.filter((x) => (!x.about || x.answer) && related(x.id).length);
+        body.innerHTML = `<h2 class="sub">解答与复核</h2>${
           chains.length
             ? chains
                 .map(
@@ -1360,7 +1362,7 @@ async function start() {
                       .join('')}</div></div>`
                 )
                 .join('')
-            : '<p>暂无原研究与复核配对。</p>'
+            : '<p>暂无解答或复核。</p>'
         }`;
       } else {
         let open = items.filter((x) => /^(待研究|研究中)/.test(x.status));

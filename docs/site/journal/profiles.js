@@ -17,6 +17,7 @@ function createProfiles({
   follows,
   save,
   storageAvailable,
+  isReview,
   notify,
   fieldName,
   cover,
@@ -32,7 +33,6 @@ function createProfiles({
 }) {
   // A profile uses the latest public version of an entry, not topic or pool headings.
   const publicWork = feed.filter((x) => x.up !== 'pool' && x.status !== '已有更新版本');
-  const isReview = (r) => r.about && r.result !== 'replaces' && map.has(r.about);
   const authorCache = new Map(),
     profileMemory = new Map();
   const directionsByRecord = new Map();
@@ -66,7 +66,8 @@ function createProfiles({
         if (index.has(id) && !links.some((l) => l.original.id === id && l.kind === kind))
           links.push({ kind, original: index.get(id) });
       }
-      if (isReview(other)) connect(other.about, '复核');
+      if (other.answer) connect(other.about, '解答');
+      else if (isReview(other)) connect(other.about, '复核');
       connect(other.up, '接续');
       other.uses.forEach((id) => connect(id, '引用'));
       if (links.length) replies.push({ other, links });
@@ -170,14 +171,15 @@ function createProfiles({
       `<span class="chip ${r.result === 'holds' && r.coverage !== 'partial' ? 'green' : 'amber'}">${ESC(verdict(r))}</span>`;
     const reviewLink = (r) => `<a class="link" href="#compare/${r.id}">${ico('compare', 16)}并排对照</a>`;
     function entry(r, mode = 'works', links = []) {
-      const isReview = mode === 'checks',
+      const checking = mode === 'checks',
         response = mode === 'replies';
       const direct = links[0]?.kind === '复核';
+      const compare = checking || direct || links[0]?.kind === '解答';
       const kinds = [...new Set(links.map((l) => l.kind))];
-      const source = isReview ? map.get(r.about) : null;
+      const source = checking ? map.get(r.about) : null;
       const rel = links.map(
         (l, i) =>
-          `<div class="responseTo"><span>${l.kind}了</span>${originalLine(l.original)}${i !== 0 && l.kind === '复核' ? reviewLink(r) : ''}</div>`
+          `<div class="responseTo"><span>${l.kind}了</span>${originalLine(l.original)}${i !== 0 && ['复核', '解答'].includes(l.kind) ? reviewLink(r) : ''}</div>`
       );
       const orig = source
         ? `<div class="responseTo"><span>复核对象</span>${by(source)}${originalLine(source)}</div>`
@@ -188,21 +190,22 @@ function createProfiles({
               : '')
           : '';
       return `<article class="entryLine"><div class="entryHead"><div class="entryMeta">${response ? by(r) : `<a href="${directionLink(direction(r))}" class="subject">${ESC(label(direction(r)))}</a>`}
-        ${response ? `<span>${kinds.join('、')}</span>` : ''}${isReview || direct ? profileResult(r) : response ? '' : badge(r)}${profileDate(r)}</div>${bookmark(r)}</div>
+        ${response ? `<span>${kinds.join('、')}</span>` : ''}${checking || direct ? profileResult(r) : response ? '' : badge(r)}${profileDate(r)}</div>${bookmark(r)}</div>
         <h3>${originalLine(r)}</h3>${orig}
-        ${isReview || direct ? reviewLink(r) : ''}</article>`;
+        ${compare ? reviewLink(r) : ''}</article>`;
     }
     function showExample() {
       const x = samples[state.example];
       if (!x) return;
       const { original: r, other: v } = x,
-        canCheck = v.about === r.id;
+        canCheck = v.about === r.id && isReview(v),
+        answer = v.about === r.id && v.answer;
       $('#featuredWork').innerHTML =
         `<div class="exampleTop"><a href="${directionLink(direction(r))}">${ESC(label(direction(r)))}</a>
         ${samples.length > 1 ? `<div class="arrows"><span>${state.example + 1} / ${samples.length}</span><button aria-label="上一例" data-example="-1">${ico('left', 15)}</button><button aria-label="下一例" data-example="1">${ico('right', 15)}</button></div>` : ''}</div>
         <div class="threadBlock"><div class="branch"><div class="entryMeta"><b>原记录</b>${profileDate(r)}${/待复查|分歧|不一致/.test(r.status) ? badge(r) : ''}</div><h3>${originalLine(r)}</h3></div>
-        <div class="branch nextBranch"><div class="entryMeta"><b>${canCheck ? '复核' : '回应'}</b>${by(v)}${canCheck ? profileResult(v) : ''}${profileDate(v)}</div><h3>${originalLine(v)}</h3></div></div>
-        <div class="exampleFoot">${canCheck ? reviewLink(v) : go(link(v), '阅读回应')}${go(link(r), '阅读原记录')}</div>`;
+        <div class="branch nextBranch"><div class="entryMeta"><b>${canCheck ? '复核' : answer ? '解答' : '回应'}</b>${by(v)}${canCheck ? profileResult(v) : ''}${profileDate(v)}</div><h3>${originalLine(v)}</h3></div></div>
+        <div class="exampleFoot">${canCheck || answer ? reviewLink(v) : go(link(v), '阅读回应')}${go(link(r), '阅读原记录')}</div>`;
     }
     function drawSide() {
       const dirs = state.expanded ? directions : directions.slice(0, 5);
@@ -218,7 +221,7 @@ function createProfiles({
           : ''
       }
       <details class="scopeNote"><summary>这些数字如何统计？</summary>
-      <p>截至 ${day} UTC，按公开账号归集署名记录。只计最新版本，含待验证题库的研究，不含课题首页和分组页。参与方向按课题统计，题库按原有分组细分，“经典与模型”指“经典著作、模型与科学猜想”。日期来自记录，与注册时间无关。</p><p>“复核他人”只计该作者对其他账号所作的复核。“他人回应”按对方记录去重，包含对作者当前记录的直接复核、引用与接续。引用不代表赞同，复核只在其声明的范围内有效。</p><p>关注保存在本机浏览器。头像由作者名首字母生成。</p></details>`;
+      <p>截至 ${day} UTC，按公开账号归集署名记录。只计最新版本，含待验证题库的研究，不含课题首页和分组页。参与方向按课题统计，题库按原有分组细分，“经典与模型”指“经典著作、模型与科学猜想”。日期来自记录，与注册时间无关。</p><p>“复核他人”只计该作者对其他账号所作的复核。“他人回应”按对方记录去重，包含对作者当前记录的解答、直接复核、引用与接续。引用不代表赞同，复核只在其声明的范围内有效。</p><p>关注保存在本机浏览器。头像由作者名首字母生成。</p></details>`;
     }
     function overview() {
       const preview = posts.slice(0, 4);
@@ -294,11 +297,11 @@ function createProfiles({
                 ['other', '部分一致或不一致'],
                 ['unclear', '无法判定'],
               ]
-            : ['复核', '引用', '接续'].map((x) => [x, x]);
+            : ['复核', '解答', '引用', '接续'].map((x) => [x, x]);
       const note = {
         works: '按发表时间排列，显示每条记录当前的验证状态。',
         checks: '这里展示作者复核别人的工作时得出的结果。',
-        replies: '其他作者如何复核、引用或接续这些研究。每条回应只计一次。',
+        replies: '其他作者提交的解答、复核、引用及接续研究。每条回应只计一次。',
       }[mode];
       const areas = directions.filter(
         ([t]) =>

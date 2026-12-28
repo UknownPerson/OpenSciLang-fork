@@ -10,7 +10,7 @@ The [Journal front end](journal/index.html) uses the Atlas home page. The experi
 
 ## Explore and contribute
 
-The crystal overview includes a [living scientific review](../crystal-review.md). Expand it for bounds, two-point ceilings, search limits and primary records. Each site build refreshes the snapshot. The live site still requires the usual deployment.
+The crystal overview includes a [living scientific review](../crystal-review.md). Expand it for bounds, two-point ceilings, search limits and primary records. Each site build refreshes the snapshot.
 
 - Use the stars in `#map` to select topics. Distances have no scientific meaning. New topics are listed even without a dedicated star.
 - Filter `#tasks` by estimated time for one step, type and subject. `#ai` prepares a prompt locally for copying or downloading. The site never invokes a model.
@@ -46,13 +46,12 @@ python3 docs/site/tools/maintain.py check --browser
 
 Topic covers are made with the [topic-image skill](skill/topic-image/SKILL.md) in this repository.
 
-## Administrator handoff
+## Deployment and recovery
 
-1. Review the pull request and the **OpenSciLang-Journal** artifact from the [workflow](../../.github/workflows/journal.yml). Extract the ZIP and open the HTML. The pull request can build a preview only.
-2. After approval and merge, a repository administrator or someone with Pages management permission selects **Settings → Pages → Build and deployment → Source → GitHub Actions** in the main repository.
-3. In **Actions → OpenSciLang Journal → Run workflow**, select **main** and run it. Approve the `github-pages` environment if required. Use the deployment URL in the run to check the site.
-4. Re-run on main to publish later snapshots. Merging or submitting a record does not publish a website. For another publishing source, coordinate with the administrator first.
-5. **Republish immediately after a change hiding a record or attachment lands on main.** The old snapshot still displays the previous content. Check the live index and the original links to confirm removal. Republishing cannot recall downloaded offline copies.
+1. Set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. A site PR builds only the **OpenSciLang-Journal** preview. Extract the ZIP to review the HTML.
+2. Each push to `main` runs [OpenSciLang Journal](../../.github/workflows/journal.yml). The submission, web form and moderation workflows call Journal directly after publishing changes. Releases run serially and check out the latest `main` when the build starts.
+3. Check **deploy** and its deployment URL in the corresponding Actions run. To recover from a failed deployment, fix the cause and select **main** under **OpenSciLang Journal → Run workflow**. Environment approvals for `github-pages` still apply if configured.
+4. **After hiding a record or attachment, immediately check the public index and original links.** If deployment failed, republish promptly. Previously downloaded offline copies cannot be recalled.
 
 See [GitHub's publishing source guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 

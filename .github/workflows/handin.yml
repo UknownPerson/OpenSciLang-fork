@@ -73,3 +73,13 @@ jobs:
     permissions:
       contents: write
       issues: write
+
+  # Writes made with GITHUB_TOKEN do not fire a push workflow.
+  journal:
+    needs: check
+    if: ${{ !cancelled() && needs.check.outputs.merged == 'true' }}
+    uses: ./.github/workflows/journal.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

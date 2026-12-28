@@ -12,6 +12,40 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 
+class JournalWorkflow(unittest.TestCase):
+    workflows = ROOT / ".github/workflows"
+
+    def test_release_is_main_only_and_pr_is_read_only(self):
+        text = (self.workflows / "journal.yml").read_text(encoding="utf-8")
+        triggers, jobs = text.split("permissions: {}", 1)
+        self.assertIn("  push:\n    branches: [main]\n  workflow_call:", triggers)
+        self.assertIn("  workflow_dispatch:", triggers)
+        self.assertIn("  pull_request:", triggers)
+        queue, build = jobs.split("\njobs:\n", 1)
+        self.assertIn("journal-preview-", queue)
+        self.assertIn("journal-pages", queue)
+        build, deploy = build.split("\n  deploy:\n")
+        self.assertNotIn(": write", build)
+        self.assertIn("github.event_name == 'pull_request' && github.sha || 'refs/heads/main'", build)
+        gate = "github.event_name != 'pull_request' && github.ref == 'refs/heads/main'"
+        self.assertIn("if: " + gate, build.split("Package the static directory for Pages")[1])
+        self.assertIn("github.repository == 'ai-native-research/OpenSciLang' && " + gate, deploy)
+        self.assertIn("needs: build", deploy)
+        self.assertIn("name: github-pages", deploy)
+
+    def test_bot_publications_also_invoke_journal(self):
+        # GITHUB_TOKEN writes suppress follow-up push events. Publish under
+        # the same conditions as the corresponding generated Markdown refresh.
+        for workflow in ("handin", "webform", "moderate"):
+            with self.subTest(workflow=workflow):
+                text = (self.workflows / (workflow + ".yml")).read_text(encoding="utf-8")
+                refresh, journal = text.split("\n  refresh:\n")[1].split("\n  journal:\n")
+                self.assertEqual(refresh.split("    uses:")[0], journal.split("    uses:")[0])
+                self.assertIn("uses: ./.github/workflows/journal.yml", journal)
+                self.assertNotIn("contents: write", journal)
+                self.assertNotIn("secrets: inherit", journal)
+
+
 class Journal(unittest.TestCase):
     def test_wind_requires_visible_attachments(self):
         spec = importlib.util.spec_from_file_location("journal_build", ROOT / "docs/site/tools/journal.py")

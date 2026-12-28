@@ -10,7 +10,7 @@
 
 ## 探索和参与
 
-晶体课题的概览包含[自动更新的科学综述](../crystal-review.zh.md)。展开可查看下界、两点法上限、反例搜索范围和原始证据。新快照随站点构建生成，线上仍需按维护流程发布。
+晶体课题的概览包含[自动更新的科学综述](../crystal-review.zh.md)。展开可查看下界、两点法上限、反例搜索范围和原始证据。每次站点构建都会更新综述快照。
 
 - `#map` 的星标用于选题，位置和距离没有科学含义。新课题即使没有单独星标，也能从文字列表进入。
 - `#tasks` 按单步预计时长、类型、方向筛选。`#ai` 在本机生成任务提示，复制或下载后自行决定是否交给助手。网站不调用模型。
@@ -46,13 +46,12 @@ python3 docs/site/tools/maintain.py check --browser
 
 课题封面用仓库内的 [topic-image skill](skill/topic-image/SKILL.zh.md) 制作。
 
-## 请管理员处理
+## 发布与恢复
 
-1. 请先审核 PR 和[工作流](../../.github/workflows/journal.yml)生成的 **OpenSciLang-Journal** 预览包。下载并解压 ZIP 后，打开其中的 HTML。PR 阶段只生成预览。
-2. 审核合并后，请主仓库管理员或有 Pages 管理权限的成员进入 **Settings → Pages → Build and deployment → Source**，选择 **GitHub Actions**。
-3. 在 **Actions → OpenSciLang Journal → Run workflow** 中选择 **main** 并运行。若 `github-pages` 环境要求审批，请完成审批，然后通过运行结果中的部署链接验收。
-4. 后续更新需在 main 再次手动运行。合并代码和投稿都不会自动发布网站。如需改用其他发布来源，请先与管理员确认。
-5. **隐藏记录或附件的改动合入 main 后，请立即重新发布。** 旧快照仍会显示原有内容。发布后核对线上索引和原链接，确认需要撤下的内容已经移除。重新发布无法撤回已下载的离线副本。
+1. 管理员在 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**。涉及研究站的 PR 只生成 **OpenSciLang-Journal** 预览包，解压后可打开 HTML 审核。
+2. 每次推送到 `main` 都会运行 [OpenSciLang Journal](../../.github/workflows/journal.yml)。机器人合并研究、发布网页投稿或执行管理操作时，由相应工作流直接调用 Journal。发布按顺序执行，每次开始构建时读取最新的 `main`。
+3. 在 **Actions** 查看对应运行的 **deploy** 和发布链接。发布失败时，修复原因后可在 **OpenSciLang Journal → Run workflow** 选择 **main** 补发。若 `github-pages` 环境要求审批，仍需批准。
+4. **隐藏记录或附件后立即核对线上索引和原链接。** 如果自动部署失败，请及时补发。已下载的离线副本无法撤回。
 
 详见 [GitHub 发布来源设置说明](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)。
 

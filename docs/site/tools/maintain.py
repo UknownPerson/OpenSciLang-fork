@@ -206,7 +206,7 @@ def status(live=False, items=None, js=None):
                 task(out, "A", "live-unknown", sha[:10], tr("本地没有线上版本对应的提交，先 git fetch", "The published commit is not in this clone; run git fetch"), "")
             elif behind != "0":
                 task(out, "A", "live-behind", sha[:10], tr(f"线上版本之后有 {behind} 个提交改了 Journal 的输入", f"{behind} commits since the published edition change its inputs"),
-                     tr("请维护者运行 journal.yml 发布", "Ask a maintainer to run journal.yml"))
+                     tr("先检查自动部署，失败时请维护者补发 journal.yml", "Check the automatic deployment. If it failed, ask a maintainer to rerun journal.yml"))
     return out
 
 

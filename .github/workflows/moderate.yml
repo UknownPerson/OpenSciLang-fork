@@ -69,3 +69,12 @@ jobs:
     permissions:
       contents: write
       issues: write
+
+  # Writes made with GITHUB_TOKEN do not fire a push workflow.
+  journal:
+    needs: change
+    uses: ./.github/workflows/journal.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

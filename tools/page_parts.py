@@ -123,9 +123,9 @@ def page(x):
     return local(f"problems/{x.problem}/" + ("README.md" if xid == x.problem else f"pages/{xid}.md"))
 
 
-def link(x, here, label=None):
+def link(x, here, label=None, *, anchor=""):
     path = os.path.relpath(page(x), os.path.dirname(here) or ".").replace(os.sep, "/")
-    return f"[{safe(label or x.name(), 240)}]({path})"
+    return f"[{safe(label or x.name(), 240)}]({path}{anchor})"
 
 
 def when(x):

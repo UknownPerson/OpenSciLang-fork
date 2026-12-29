@@ -39,10 +39,12 @@ const data = {
   },
 };
 const location = { hash: '#progress?view=return' };
+const treeTab = { ...el('tree-tab'), dataset: { tab: 'tree' }, classList: { toggle() {} } };
+el('.results').insertAdjacentHTML = function (_, html) { this.innerHTML += html; };
 const ctx = vm.createContext({
   document: {
     getElementById: () => ({ textContent: JSON.stringify(data) }),
-    querySelector: el, querySelectorAll: () => [], addEventListener() {},
+    querySelector: el, querySelectorAll: (q) => q === '[data-tab]' ? [treeTab] : [], addEventListener() {},
   },
   URLSearchParams, location, clearTimeout() {}, setTimeout() {},
   window: { addEventListener(k, cb) { handlers[k] = cb; }, scrollTo() {} },
@@ -90,3 +92,15 @@ assert.match(el('main').innerHTML, /#feedback\/check/);
 open('#feedback/check');
 el('#fp-delete').onclick();
 assert.doesNotMatch(open('#inbox'), /class="fp-branch" href="#feedback\/check"/);
+
+// The topic tree includes unreviewed leaves. Only up determines indentation.
+open('#topic/ice');
+treeTab.onclick();
+const branches = el('.results').innerHTML.split('<div class="chain"').slice(1);
+assert.equal(branches.length, 4);
+assert.match(branches[0], /#compare\/check/);
+assert.match(branches[1], /margin-left:0px.*直属课题.*引用依据（1）.*#record\/study/s);
+assert.match(branches[2], /直接后续 1/);
+assert.match(branches[3], /margin-left:12px.*上级.*#record\/branch.*#record\/study/s);
+assert.doesNotMatch(el('.results').innerHTML, /<img onerror/);
+assert.match(open('#record/back'), /上级记录.*#topic\/ice.*引用依据.*#record\/study/s);

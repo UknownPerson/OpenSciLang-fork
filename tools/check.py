@@ -895,6 +895,14 @@ def check_entry(w, x, say, human, warn, author, system, author_id):
                     warn(tr(f"引用的 {u} 已有验证记录：“{r.title}”。请先阅读（python3 tools/hub.py read {r.id}），如有引用请加入 uses", f"the cited record {u} has a verification: “{r.name()}”. Read it first (python3 tools/hub.py read {r.id}), and add it to uses if you cite it"))
     if loops(w, x.id, lambda e: e.list("uses")):
         say(tr("uses 形成了循环", "uses forms a loop"))
+    if top and up == x.problem and not x.get("about") and not top.get("pool"):
+        candidates = [u for u in w.deps(x.id) if (e := w.entries.get(u)) and e.problem == up
+                      and e.id != x.id and e.claim and e.gap and not e.gone and e.at <= x.at
+                      and w.latest(u) == u and x.id not in w.chain(u)]
+        if candidates:
+            ids = ", ".join(candidates[:3])
+            warn(tr(f"若直接推进 {ids} 中某项成果的“待解决”，请阅读该记录并考虑将 from 指向它。独立探索可保留课题为上级。uses 仍按实际依据填写。",
+                    f"If you pursue an open problem in one of these results ({ids}), read it and consider using its ID in from. Keep the topic for independent work. List actual dependencies in uses either way."))
     # 验证
     a, res = x.get("about"), x.get("result")
     check_verification(x, old, say, human)

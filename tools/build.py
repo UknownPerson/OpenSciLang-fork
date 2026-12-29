@@ -11,7 +11,7 @@ from credits import record_credit
 from community.activity import Activity
 from community import profiles, study, tasks
 from lib import archived, ROOT, CONFIG, IMAGES, LANGS, PARTIAL, UNVERIFIED, attached, hidden_file, size_text, tr, use, word, world
-from page_parts import NOTE, URL, clean, day, full_links, language_targets, link, local, page, safe, same_language, state_of, switch, table, when
+from page_parts import NOTE, URL, clean, day, full_links, language_targets, link, local, page, plain, safe, same_language, state_of, switch, table, when
 from discovery.catalog import Catalog
 from discovery.cli import preview
 from discovery import pages as discovery
@@ -20,17 +20,82 @@ from discovery import pages as discovery
 NODES = 60  # 研究进展图中最多显示的记录数量，过多时 GitHub 无法显示
 
 
+def node_kind(w, x):
+    if x.gone or (not x.claim and not x.get("about")):
+        return word(w.status(x.id))
+    if x.get("about"):
+        if x.outcome == "replaces":
+            return tr("更新", "Update")
+        target = w.entries.get(x.get("about"))
+        if target and not target.gone and not target.claim:
+            return word(w.result(x))
+        return tr("验证", "Verification")
+    return tr("尝试", "Attempt") if x.get("kind") == "未得到结论" else tr("成果", "Result")
+
+
+def relation_table(w, top, numbers):
+    """图中序号只用于当前概览。链接始终指向对应语言的记录页。"""
+    here = page(w.entries[top])
+
+    def ref(xid):
+        x = w.entries[xid]
+        return link(x, here, str(numbers[xid]) if xid in numbers else plain(x.name(), 30))
+
+    out = [tr("| 图中记录 | 上级 from | 引用依据 uses | 验证、解答或更新对象 about |",
+              "| Record in diagram | Parent (from) | Evidence (uses) | Target (about) |"),
+           "|---|---|---|---|"]
+    for xid, number in numbers.items():
+        x = w.entries[xid]
+        name = link(x, here, plain(x.name(), tr(44, 80)))
+        if not x.gone and x.sections().get("待解决"):
+            name += " · " + link(x, here, word("待解决"), anchor=tr("#待解决", "#open-problems"))
+        up, about = x.get("from"), x.get("about")
+        sources = [u for u in w.deps(xid) if u in w.entries] if not x.gone else []
+        cites = ", ".join(ref(u) for u in sources[:5])
+        if len(sources) > 5:
+            cites += " " + link(x, here, f"+{len(sources) - 5}")
+        target = ref(about) if about in w.entries and not x.gone else "—"
+        out.append(f"| {number} · {name} | {ref(up) if up in numbers else '—'} | {cites or '—'} | {target} |")
+    return "\n".join(out)
+
+
 def tree(w, top):
-    """只显示问题和有后续记录的结果。后续记录多的优先，因此上级记录总在图中。"""
-    show = [x for x in w.under(top) if x == top or w.children(x) or not (w.entries[x].claim or w.entries[x].gone)]
-    show = sorted(show, key=lambda x: (-len(w.under(x)), w.entries[x].at, x))[:NODES]
-    n = {x: f"e{i}" for i, x in enumerate(sorted(show))}
-    out = ["```mermaid", "graph LR"]
-    for x in n:
-        t = re.sub(r'["\[\](){}#;]', "", safe(w.entries[x].name(), tr(40, 70)))
-        out.append(f'  {n[x]}["{t}<br/>{tr("后续记录", "Follow-up records")}{tr("：", ": ")}{len(w.under(x)) - 1}"]' + (":::changed" if w.shaken_at(x) else ""))
-    out += [f"  {n[w.entries[x].get('from')]} --> {n[x]}" for x in n if w.entries[x].get("from") in n]
-    return "\n".join(out + ["  classDef changed stroke:#d9480f,stroke-width:3px", "```"])
+    """只用 from 连线。把引用和验证放在图旁，避免把多重依赖画成继承关系。"""
+    sizes, shown = w.branch_overview(top, NODES)
+    # 按时间编号，图中引用前作时可直接回看对应的节点。
+    numbers = {xid: i for i, xid in enumerate(sorted(shown, key=lambda u: (u != top, w.entries[u].at, u)), 1)}
+    out = [tr("箭头从上级指向后续记录（`from`）。引用编号指向图中的依据（`uses`）。橙框表示依据待复查。",
+              "Arrows run from parent to child (`from`). Citation numbers identify sources in this diagram (`uses`). Orange borders flag evidence needing review."), ""]
+    if len(shown) < len(sizes):
+        out += [tr(f"含课题共 {len(sizes)} 个节点，图中显示 {len(shown)} 个。优先显示较大的分支、开放问题和近期成果。沿表中链接查看折叠的后续记录。",
+                   f"Showing {len(shown)} of {len(sizes)} nodes including the topic. Larger branches, open questions and recent results take priority. Follow the table links to browse omitted branches."), ""]
+    out += ["```mermaid", "graph LR"]
+    punctuation = str.maketrans('"(){};', '＂（）｛｝；')
+    for xid, i in numbers.items():
+        x = w.entries[xid]
+        title = plain(x.name(), tr(34, 54)).translate(punctuation)
+        label = node_kind(w, x)
+        refs = [str(numbers[u]) for u in w.deps(xid) if u in numbers and not w.entries[u].gone]
+        if refs and not x.gone:
+            label += tr(" · 引用 ", " · cites ") + ", ".join(refs[:3]) + ("…" if len(refs) > 3 else "")
+        if sizes[xid] > 1:
+            label += tr(f" · 后续 {sizes[xid] - 1}", f" · {sizes[xid] - 1} follow-ups")
+        omitted = sum(sizes.get(c.id, 0) for c in w.children(xid) if c.id not in numbers)
+        if omitted:
+            label += tr(f" · 折叠 {omitted}", f" · {omitted} omitted")
+        style = ":::changed" if w.shaken_at(xid) else ""
+        out.append(f'  e{i}["{i} · {title}<br/>{label}"]{style}')
+    for xid, i in numbers.items():
+        parent = numbers.get(w.entries[xid].get("from"))
+        if parent:
+            out.append(f"  e{parent} --> e{i}")
+    out += ["  classDef changed stroke:#d9480f,stroke-width:3px", "```"]
+    if len(shown) > 1:
+        rows = relation_table(w, top, numbers)
+        if len(shown) > 12:
+            rows = "<details><summary>" + tr("展开图中记录、引用与验证对象", "Show records, citations and targets") + "</summary>\n\n" + rows + "\n\n</details>"
+        out += ["", rows]
+    return "\n".join(out)
 
 
 def most_needed(w, top, n=5):
@@ -331,7 +396,7 @@ def entry_page(w, x, index=None, unavailable=(), pages=frozenset()):
         out += [tr("## 论文和记录", "## Papers and records"), "", *(pool_top if top else pool_group)(w, x, here), ""]
     if top and not x.get("pool"):
         heading = tr("## 本课题直接提交的记录", "## Records submitted directly to this topic") if x.id == "paper-check" else tr("## 研究进展", "## Progress")
-        out += [heading, "", tr("箭头指向后续研究。橙色边框表示依据待复查。", "Arrows point to follow-up research. An orange border means that the evidence needs review."), "", tree(w, x.id), ""]
+        out += [heading, "", tree(w, x.id), ""]
         needed = most_needed(w, x.id) if not x.gone else []
         if needed:
             out += [tr("## 优先验证", "## Verification needed most"), "", tr("以下结果已被其他记录引用，仍需完整验证。", "The following results are cited by other records and still need complete verification."), "",

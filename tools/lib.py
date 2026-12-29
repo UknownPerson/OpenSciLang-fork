@@ -479,6 +479,27 @@ class World:
                 todo += [k.id for k in self.children(x)]
         return list(out)
 
+    def branch_overview(self, top, limit):
+        """按 from 遍历一次。返回含自身的分支大小和按树序排列的概览编号。"""
+        order = self.under(top)
+        sizes = {}
+        for xid in reversed(order):
+            children = sum(sizes.get(c.id, 0) for c in self.children(xid))
+            # 仅在保持后续路径所需时保留隐藏或撤回的占位节点。
+            if children or xid == top or not self.entries[xid].gone:
+                sizes[xid] = 1 + children
+
+        def priority(xid):
+            x = self.entries[xid]
+            # 每个上级的分支都严格大于下级，截断时不会丢失祖先。
+            open_question = not x.claim and self.status(xid) in ("待研究", "研究中")
+            return sizes[xid], open_question, not x.get("about"), x.at, xid
+
+        keep = sizes
+        if len(sizes) > limit:
+            keep = set(sorted(sizes, key=priority, reverse=True)[:limit])
+        return sizes, [xid for xid in order if xid in keep]
+
     def skipped(self, xid):
         return {s for u in self.chain(xid) for s in self.entries[u].list("skips")}
 

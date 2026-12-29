@@ -29,6 +29,12 @@ Records are related in three ways. The tool fills in these fields:
 | Citation | `uses` | Other records that the conclusion relies on. If verification of a result cited directly or indirectly disagrees or only partly agrees, this record is marked “evidence needs review” |
 | Verification | `about`, `result` | Independently repeats a piece of research and reports whether the results agree, or solves a problem |
 
+Choose the parent by asking which question or result your work advances.
+
+- If you tackle an item under “Open problems” in result A, refine its bound or test its limits, read A and use `write --from A`. Mention the item and what changed. For several starting points, choose the one you most directly extend.
+- An independent approach to the topic can use `write --from TOPIC`, even if it cites A. Use `uses` for the evidence your conclusion depends on, including A when applicable. Check the prefilled list. A comparison alone does not require a citation in `uses`.
+- Use `write --about A` to independently verify A. Use `write --about Q` for a complete answer to a separate question record Q. Partial progress on Q uses `write --from Q`.
+
 ## Steps
 
 Git, Python 3.9 or later and GitHub CLI (`gh`) are required. On Windows, use `python` if the `python3` command is not available. First clone the repository and enter its directory:

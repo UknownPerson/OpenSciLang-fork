@@ -1714,8 +1714,7 @@ header button:hover,
 .jobRow > div:last-child {
   flex-shrink: 0;
 }
-.jobRow p,
-.chain p {
+.jobRow p {
   font-size: 14px;
   color: var(--soft);
 }
@@ -1803,21 +1802,26 @@ header button:hover,
   font-size: 21px;
   margin: 32px 0 6px;
 }
-.chain > div + div {
+.chain {
+  margin: 20px 0;
+  padding-left: 16px;
   border-left: 2px solid #c1d9fd;
-  padding: 0 0 0 21px;
-  margin: 10px 0 10px 16px;
+  overflow-wrap: anywhere;
 }
-.chain > div + div a {
-  display: block;
-  padding: 12px;
-  background: #f6f8fd;
-  margin-top: 7px;
-  border-radius: 9px;
+.chain .item {
+  border-bottom: 0;
+  padding: 8px 0;
 }
-.chain span {
+.chain > a, .chain .small a, .chain details {
+  font-size: 14px;
   color: var(--blue);
-  margin-right: 12px;
+}
+.chain summary {
+  cursor: pointer;
+}
+.chain details a {
+  display: block;
+  margin-top: 6px;
 }
 .communityLinks {
   margin: 20px 0 30px;

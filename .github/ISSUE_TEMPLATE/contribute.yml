@@ -9,7 +9,7 @@ body:
     id: entry
     attributes:
       label: Record ID
-      description: The record that you verified or built on. It is filled in when you open this form from the page of a record. Otherwise, use the ID shown under “Participate” on that page.
+      description: Check the prefilled ID. Use the result whose open problem you pursued, the topic for an independent approach, or the record you verified or answered. See “Participate” on its page for the ID.
       placeholder: For example, 20261224-154808-uknownperson-31b0
     validations:
       required: true

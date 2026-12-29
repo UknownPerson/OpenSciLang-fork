@@ -8,6 +8,12 @@ See the [README](README.md#how-to-participate) for how to participate, and [AGEN
 
 Published records cannot be changed. If you find an error, select “submit a result” on the page of the record, or run `python3 tools/hub.py write --about ID`, to submit a verification.
 
+### Following a branch
+
+On a topic page, follow the arrows from each parent (`from`) to its children. The numbers apply to that diagram only. Use the table to open a record, check its sources (`uses`), find the target of a verification, answer or update (`about`), or jump to “Open problems”. An item listed there may already have received attention. Check the follow-ups and citing records before starting.
+
+Suppose result A calls for testing a larger sample. If you run that test, open the form from A or use `write --from A`. If you explore the topic independently and use a calibration from A, start from the topic and include A in `uses` in the record file. If you independently repeat A to assess its conclusion, use `write --about A`. A result can be both your parent and a source of evidence.
+
 ### Records and publication
 
 For example, if you reproduced the values in Table 1 but could not get Appendix A, use `result: holds`, `coverage: partial`, `redid: recomputed Table 1` and `unchecked: Appendix A was unavailable`. If a value actually differs, identify the claim and your evidence in `disagreement`. See [verification status](RULES.md#verification-status).

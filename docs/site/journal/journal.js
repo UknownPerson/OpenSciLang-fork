@@ -1293,16 +1293,20 @@ async function start() {
     if (r.problem === 'pool' || r.status === '已有更新版本') return '';
     return go('#progress/' + r.id, '原问题与共同进展') + go('#feedback/' + r.id, '使用反馈');
   }
+  function evidence(r) {
+    return [...new Set(r.uses)].filter((id) => id !== r.about && map.has(id)).map((id) => map.get(id));
+  }
   function record(r) {
     let original = map.get(r.about),
       reviews = related(r.id),
-      refs = [...new Set([r.up, ...r.uses])]
-        .map((s) => map.get(s))
-        .filter((x) => x && !roots(x) && x !== original);
+      parent = map.get(r.up),
+      refs = evidence(r);
+    const links = (parent ? head('上级记录') + row(parent, true) : '') +
+      (refs.length ? head('引用依据') + refs.map((x) => row(x)).join('') : '');
     const join = `<div class="panel"><div class="group">${action(r)}${bookmark(r)}</div><div class="flow">${outreach.shareLink(r)}</div><p class="small" style="margin:14px 0 0">${ex(src + `problems/${r.problem}/entries/${r.id}.md`, '查看仓库原文')}</p></div>`;
     const compare = (x) =>
       `<div class="panel"><span class="subject">${ESC(verdict(x))}</span><h3 style="font-size:16px">${ESC(x.id === r.id ? original.title : x.title)}</h3>${go('#compare/' + x.id, '并排对照')}</div>`;
-    main.innerHTML = `<div class="wrap page">${crumb(ESC(short[r.problem] || r.problem), '#topic/' + r.problem)}<div class="article"><div><div class="group">${badge(r)}<span class="muted">${ESC(fields[r.problem] || r.problem)}</span></div><h1 class="pageTitle" style="font-size:clamp(26px,2.6vw,38px)">${ESC(r.title)}</h1><div class="row between">${meta(r)}<span class="small">${ESC(r.ai)}</span></div><div class="actions" style="margin:22px 0 8px">${action(r)}${bookmark(r)}${progressLinks(r)}${original || reviews.length ? go('#compare/' + (original ? r.id : reviews[0].id), '对照阅读') : ''}</div>${checkSummary(r)}${readItem(r)}<section class="section">${refs.length ? head('引用与接续') + refs.map((x) => row(x)).join('') : ''}</section></div>
+    main.innerHTML = `<div class="wrap page">${crumb(ESC(short[r.problem] || r.problem), '#topic/' + r.problem)}<div class="article"><div><div class="group">${badge(r)}<span class="muted">${ESC(fields[r.problem] || r.problem)}</span></div><h1 class="pageTitle" style="font-size:clamp(26px,2.6vw,38px)">${ESC(r.title)}</h1><div class="row between">${meta(r)}<span class="small">${ESC(r.ai)}</span></div><div class="actions" style="margin:22px 0 8px">${action(r)}${bookmark(r)}${progressLinks(r)}${original || reviews.length ? go('#compare/' + (original ? r.id : reviews[0].id), '对照阅读') : ''}</div>${checkSummary(r)}${readItem(r)}<section class="section">${links}</section></div>
  <aside class="aside">${join}${original ? compare(r) : ''}${reviews.map(compare).join('')}${labLink(r)}</aside></div></div>`;
   }
   function explore() {
@@ -1399,6 +1403,36 @@ async function start() {
         ${progress}</div>
     </section>`;
   }
+  function topicBranches(body, t, items) {
+    // Only up (from) determines nesting. Keep public children of unavailable records.
+    const children = new Map(), starts = [];
+    for (const x of items) {
+      if (x.up === t || !map.has(x.up)) starts.push(x);
+      else {
+        if (!children.has(x.up)) children.set(x.up, []);
+        children.get(x.up).push(x);
+      }
+    }
+    const ordered = [], stack = starts.reverse().map((x) => [x, 0]);
+    while (stack.length) {
+      const [x, depth] = stack.pop();
+      const kids = children.get(x.id) || [];
+      ordered.push({ x, depth, count: kids.length });
+      for (let i = kids.length - 1; i >= 0; i--) stack.push([kids[i], depth + 1]);
+    }
+    const ref = (r) => `<a href="${link(r)}">${ESC(r.title)}</a>`;
+    function branch({ x, depth, count }) {
+      const up = map.get(x.up), target = map.get(x.about), sources = evidence(x);
+      const parent = x.up === t ? '直属课题' : up ? '上级 · ' + ref(up) : '上级未收录';
+      const compare = target ? `<a href="#compare/${x.id}">${ESC(verdict(x))} · 对照《${ESC(target.title)}》</a>` : '';
+      const cites = sources.length ? `<details><summary>引用依据（${sources.length}）</summary>${sources.map(ref).join('')}</details>` : '';
+      return `<div class="chain" style="margin-left:${Math.min(depth, 5) * 12}px">
+        <div class="small">${parent}${count ? ' · 直接后续 ' + count : ''}</div>
+        ${row(x, true)}${compare}${cites}</div>`;
+    }
+    body.innerHTML = '<p class="small">按上级记录展开各条分支。引用依据可单独查看，解答和复核可与原文对照。</p><div id="branches"></div>';
+    paginate(body.querySelector('#branches'), ordered, 20, branch);
+  }
   function topic(t) {
     const r = map.get(t),
       items = itemsOf(t),
@@ -1427,24 +1461,8 @@ async function start() {
       if (which === 'brief') body.innerHTML = readItem(r);
       else if (which === 'recent' || which === 'check')
         paginate(body, which === 'recent' ? items : items.filter(needsCheck));
-      else if (which === 'tree') {
-        const chains = items.filter((x) => related(x.id).length);
-        body.innerHTML = `<h2 class="sub">解答与复核</h2>${
-          chains.length
-            ? chains
-                .map(
-                  (x) =>
-                    `<div class="chain">${row(x, true)}<div>${related(x.id)
-                      .map(
-                        (v) =>
-                          `<a href="#compare/${v.id}"><span>${ESC(verdict(v))} · 对照</span>${ESC(v.title)}</a>`
-                      )
-                      .join('')}</div></div>`
-                )
-                .join('')
-            : '<p>暂无解答或复核。</p>'
-        }`;
-      } else {
+      else if (which === 'tree') topicBranches(body, t, items);
+      else {
         let open = items.filter((x) => /^(待研究|研究中)/.test(x.status));
         let backed = items.filter((x) => x.status === '已验证，结果一致' && !x.about);
         body.innerHTML =
@@ -1521,7 +1539,7 @@ async function start() {
     show();
   }
 
-  function paginate(el, items, initial = 20) {
+  function paginate(el, items, initial = 20, render = (r) => row(r)) {
     let shown = 0;
     el.innerHTML = `<div class="results"></div><div class="more"></div>`;
     function next() {
@@ -1530,7 +1548,7 @@ async function start() {
         'beforeend',
         items
           .slice(shown, end)
-          .map((r) => row(r))
+          .map(render)
           .join('') || '<p class="muted" style="margin-top:24px">当前没有匹配的记录。</p>'
       );
       shown = end;

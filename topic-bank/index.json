@@ -1,0 +1,44 @@
+[
+  {
+    "domain_key": "asteroid",
+    "topic_id": "osl-762aa31b3d79",
+    "title": "近地飞掠表逐条复算 / Close-approach distances",
+    "url": "https://ssd-api.jpl.nasa.gov/doc/cad.html",
+    "observation": "固定一次 CAD 响应和 orbit_id。按字段名读取距离（au），检查 dist_min ≤ dist ≤ dist_max，交换上下界做反例。通过只说明表内自洽。 Freeze a CAD response and orbit_id. Read fields by name and test dist_min ≤ dist ≤ dist_max in au. Swap distinct bounds as a negative control. This checks table consistency only."
+  },
+  {
+    "domain_key": "asteroid",
+    "topic_id": "osl-11f54ae78c5d",
+    "title": "雷达测距光学轨道盲预测 / Radar measurements",
+    "url": "https://ssd-api.jpl.nasa.gov/doc/sb_radar.html",
+    "observation": "用 JPL 示例按 units 和 bp 分组。分别检查时延（us）与多普勒（Hz）的 sigma，注入零值看检查能否检出。此步不评价轨道精度。 Group the JPL example by units and bp. Check for positive sigma separately for delay (us) and Doppler (Hz). Inject zero to test detection. This does not measure orbit accuracy."
+  },
+  {
+    "domain_key": "storm-surge",
+    "topic_id": "osl-55335e757e41",
+    "title": "验潮钟差相位盲检 / Tide gauge clock shifts",
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/",
+    "observation": "保留一段已核实、连续的六分钟水位序列。给副本注入 12 分钟钟差，隐藏偏移量。与原序列比对，记录恢复误差，并用无偏移副本测误报。 Use a continuous stretch of verified six-minute water levels. Blindly recover a 12-minute shift injected into a copy by comparing it with the original. Report error and false alarms on an unshifted copy."
+  },
+  {
+    "domain_key": "storm-surge",
+    "topic_id": "osl-7e8b1b14dfb4",
+    "title": "调和分析软件互校基准 / Tidal harmonics",
+    "url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/",
+    "observation": "从 harcon 选一个非零分潮。统一单位和相位基准，在整周期合成序列上反算振幅与相位。故意把度当作弧度，确认能检出偏差。 Select a nonzero constituent from harcon. Match units and phase reference, then recover amplitude and phase from synthetic data over complete cycles. Treat degrees as radians in a control with nonzero phase."
+  },
+  {
+    "domain_key": "tectonics",
+    "topic_id": "osl-a2087ed69b3e",
+    "title": "首报震级与终版偏差审计 / Magnitude revisions",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/",
+    "observation": "用 eventid 和 includesuperseded=true 查询一次事件。限定同一来源、产品和震级类型，排除删除项后按更新时间排序。只有一个版本时记为无法比较，不能记为零变化。 Query one event with eventid and includesuperseded=true. Match source, product and magnitude type, exclude deletions and sort by update time. Flag a single version as insufficient for comparison."
+  },
+  {
+    "domain_key": "tectonics",
+    "topic_id": "osl-69888ecf7484",
+    "title": "采石爆破污染盲检基准 / Catalog event labels",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/",
+    "observation": "在固定地区和时段，比较按 eventtype 筛选和在完整下载后按类型筛选得到的事件 ID 集合。先排除分页遗漏。两者一致也不能证明标签准确。 Fix a region and time window. Compare IDs returned by an eventtype filter with IDs filtered locally from the complete catalog slice. Check pagination first. Agreement does not establish label accuracy."
+  }
+]

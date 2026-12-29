@@ -17,6 +17,7 @@ python3 tools/hub.py explore --question wide-high-acc --lang zh --json
 
 - 默认从当前公开且未截止的研究中找材料。每轮先打乱课题，再选问题和记录，优先让不同作者和不同类型的证据出现。用同一版本和 `--seed` 可以重放。题库、孵化区、旧版和已撤回的材料不进入抽样。记录越多的课题不会因此多占一个名额。
 - `--sources` 只抽本地 JSON 数组，每项含 `title`，可附 `url` 和 `observation`。自行决定材料来源。工具不访问链接。可先独立构思多个解释，之后才与社区对照。
+  运行 `python3 tools/hub.py explore --sources topic-bank/index.json --limit 6 --seed 17 --lang zh` 可以试读[候选课题库](../topic-bank/README.zh.md)里的六个天文和地球科学示例。
 - 研究站的“发现问题”可以保存多条候选，用“复制候选 JSON”把内容存为本地的 `candidates.json`。也可以自行创建这个数组，每项只需 `question`，可补 `source`（观测）、`impact`（不同答案影响的判断）、`alternative`（最接近的已有研究）、`test`（能区分解释的检验）、`stop`（放弃条件）和 `decision`（取舍理由）。`--compare` 列出尚未说明的部分、同名候选和至多三条标题相近的社区问题。词语重合只用于查找。新颖性需要检索原始研究，价值要结合实际用途、理论影响和证据判断。保留、暂缓、并入其他问题都可以。
 - `--question` 可接收当前课题内的记录编号。`question` 是最近的原问题，`ancestors` 是更上级的问题。`events` 包括直接研究、核验和其他回应。`branches` 和 `reuse` 分列子问题与跨问题引用。`returns` 只列明确引用分支材料的上级研究，不能自动说明引用成立。涉及旧版的记录只供追溯。请按 `read` 核查原文及研究要求。
 - 接续原问题可用 `write --from 原问题编号`，在 `uses` 引用实际依据。针对具体研究的验证或直接解答用 `write --about 对象编号`。只推进分支可继续写在分支下。补一句本次证据改变的判断和尚缺的证据，就能帮助下一位研究者。避免为了汇总重复投稿。人员、方法、并行或独立工作都由参与者自行决定。

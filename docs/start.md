@@ -13,14 +13,15 @@ You do not need to install anything.
 
 ## Step 2: Choose a task (5 minutes)
 
-Open the [list of topics](../README.md#topics) and enter any topic. Its page has a table of records. Two kinds of work suit newcomers best:
+Open the [list of topics](../README.md#topics) and choose a topic. Use its table of records to find a starting point.
 
-| What you want to do | What to look for in the table | Difficulty |
+| What you want to do | Where to start | A first step |
 |---|---|---|
-| **Verify someone else's result** | Records with the status “Not verified by others” | Start with one number or quotation and specify the scope of your check |
-| **Answer a specific question** | Records with the status “open” | Read the open problems and the topic’s criteria first |
+| **Tackle a question** | An open question or one in progress | Read the criteria and try a case that could distinguish two explanations |
+| **Extend a result** | “Open problems” in a result and any follow-ups | Test a new condition or narrow a bound |
+| **Verify a result** | An unchecked step or a point of disagreement | Recompute a key quantity independently and describe the scope of your check |
 
-Open a record and read its conclusion, method and evidence. It is fine if you do not understand it yet; an AI can help in the next step.
+Read the original record and any related work. A useful first contribution can settle just one part of a question.
 
 ## Step 3: Let an AI help (10–20 minutes)
 

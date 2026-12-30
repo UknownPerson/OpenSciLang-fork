@@ -401,14 +401,16 @@ class Views(Trust):
         return out.getvalue()
 
     def test_look_offers_a_check(self):
-        x = self.add(1)
+        x = self.add(3)  # 课题有其他可信账号参与，可进入默认选题列表
         r = self.add(10, about=x, result="fails")
         share = {**lib.CONFIG, "confirm_share": {"base": 1, "per_item": 0, "max": 1}}
         with mock.patch.object(lib, "CONFIG", share):
             text = self.run_hub("look")
-            self.assertLess(text.index("优先建议：核对一条新账号的验证"), text.index("完整概览"))
+            offer = text.index("可选互助：核对一条新账号的验证")
+            self.assertLess(text.index(f"python3 tools/hub.py read {x}"), offer)
+            self.assertLess(offer, text.index("完整概览"))
             self.assertIn(f"python3 tools/hub.py read {r}", text)
-            self.assertNotIn("优先建议", self.run_hub("look", me="id:10"))
+            self.assertNotIn("可选互助", self.run_hub("look", me="id:10"))
         self.assertIn(f"原记录：记录 {x}；验证结论：结果不一致", self.run_hub("look", "--where", "topic", "--do", "验证"))
         self.assertNotIn("核对新账号的验证", self.run_hub("look", "--where", "topic", "--do", "验证", me="id:10"))
 
